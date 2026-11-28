@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:02:01.345Z",
+ "updated": "2026-11-28T18:12:02.247Z",
  "minute": [
   "تناولت الأخبار المحلية المصرية متابعة لأسعار الدولار في البنوك وإعلان مواعيد الإجازات وتفاصيل برنامج التحول الاقتصادي ومستجدات حادث دائرى الوراق.",
   "على الصعيد الإقليمي والدولي، تناولت العناوين مطالبات بإجراء انتخابات فلسطينية، وتصريحات بشأن إغلاق مضيق هرمز، وضغوطاً اقتصادية وارتفاعاً في الأسعار في إيران.",
@@ -9,7 +9,9 @@
   "at": "2026-11-28T17:52:01.309Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-11-28T18:12:02.247Z"
  },
  "markets": [
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59336,
-   "change": -0.89,
-   "asOf": "2026-11-28T18:01:57.000Z",
+   "value": 59353,
+   "change": -0.86,
+   "asOf": "2026-11-28T18:12:04.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,25 +139,25 @@
    "title": "مصر",
    "items": [
     {
-     "title": "تحديد هوية 30 جثمانًا من ضحايا حادث الوراق.. وDNA لحسم هوية الجثمان الأخير",
-     "url": "https://www.elbalad.news/7197879",
+     "title": "إصابات واعتقالات في اشتباكات عنيفة بين الشرطة ومتظاهرين جنوب غرب فرنسا",
+     "url": "https://www.elbalad.news/7197900",
      "source": "صدى البلد",
-     "time": "2026-11-28T18:01:54.000Z",
-     "seen": "2026-11-28T18:02:01.345Z"
+     "time": "2026-11-28T18:11:36.000Z",
+     "seen": "2026-11-28T18:12:02.247Z"
     },
     {
-     "title": "هيئة الاستثمار: تحقيق التكامل الصناعي الأفريقي يتطلب إقامة شراكات إنتاجية واستثمارية مشتركة",
-     "url": "https://www.elbalad.news/7197877",
+     "title": "المستشار نجاح موسي ينضم لفريق المحامي الجنائي أشرف نبيل",
+     "url": "https://www.elbalad.news/7197897",
      "source": "صدى البلد",
-     "time": "2026-11-28T18:01:45.000Z",
-     "seen": "2026-11-28T18:02:01.345Z"
+     "time": "2026-11-28T18:11:33.000Z",
+     "seen": "2026-11-28T18:12:02.247Z"
     },
     {
-     "title": "الصحة: 31 وفاة و26 مصابًا في حادث الوراق.. و18 حالة تتلقى العلاج بالمستشفيات",
-     "url": "https://www.elbalad.news/7197876",
+     "title": "الزمالك يشارك مولودية الجزائر صدارة المجموعة بعد الجولة الأولى في دوري أبطال أفريقيا",
+     "url": "https://www.elbalad.news/7197895",
      "source": "صدى البلد",
-     "time": "2026-11-28T18:01:02.000Z",
-     "seen": "2026-11-28T18:02:01.345Z"
+     "time": "2026-11-28T18:10:29.000Z",
+     "seen": "2026-11-28T18:12:02.247Z"
     },
     {
      "title": "قيمة وشروط صرف حافز التدريس لمعلمات رياض الأطفال",
@@ -243,11 +245,40 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "الحوثيون يبدون استعداداً مشروطاً للسلام مع السعودية",
+     "url": "https://www.bbc.com/arabic/articles/cwj057rlqd82o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-11-28T18:09:32.000Z",
+     "seen": "2026-11-28T07:09:11.087Z",
+     "impact": "تؤثر الاضطرابات الملاحية قبالة اليمن على تكاليف الشحن التأميني وحركة التجارة عبر البحر الأحمر."
+    },
+    {
+     "title": "مقتل 10 طلاب على الأقل وإصابة 110 أشخاص إثر انفجار قرب مدرسة شرقي أفغانستان",
+     "url": "https://www.bbc.com/arabic/articles/cx30g6mq5y9mo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-11-28T18:04:01.000Z",
+     "seen": "2026-11-28T09:29:42.028Z"
+    },
+    {
+     "title": "تعرف على سعر الدولار مقابل الجنيه اليوم السبت فى بنك الإسكندرية",
+     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQMVBFY3ppWDRldDhrYTdaVnl1dXFZemJWNnFKSmFrbEtXUzRzQzhsWUxyZ09Pb2RqRG5sQ3U0d21USElLRjVEempzeHhIWXBBbDRiUU9kdXJKRXpFTUdXVGJxa2hXV2lDbmdxb2xoNWVjamN2WlNzSGVFeU5aZkdIMldNdlppWkFQMjdaYU4yUVpVenQ4clFCdEpXcXJzVklqdUZ2ejNiMmhRTENaQVJqSWN6cDNhQ1Y4OTRzeUJsLVFoQUJvd3lxNzdNczVvWm0yOGpkS1pUUGJ2YVNZQnNPTFJUTnN1aE02eVRIemNPcU5ENVpHY0RiQzhQbGJsUkRMMkpiRVNyNTF0V0VwTFhES3dWQVBDRlRULWp2alAtM184anVGRURLWkk3MFp2SC1CSUZkY1VaNlctV3ZqQnhPVlk2S3p6aFBCcjJzYldfbVNLN3oxWFhTY1ZXaUx5M2tfcUU3NWFGelVUb19PcUdGZEl2WGgwdjlzUzQ3MjNWRUVNdjZ1QmZzYmZHVDI1VU9JWFM5eFotTFFyYkFyWHhUVW9SZ095LW5qdHByQ1dIY2xBQUlBejgxbXNoMjF3TzjSAboDQVVfeXFMTXZhMEM0UzhJdWpnQ1BESXlZOHVTZk02VVNFZS1QaFBFQ3cwVExXY21jRDRCQTBJWGNWMjE1VG9oV0FRVTFyeFRtcFIzMEhaZ0ViUmlwRjRaTUI5S0UtMkxHMmFFTGRyZXFVOFFSYUFSLW1ybGdUbHYwN2ZLdkExcXEteVppdjZGLXNFVmlPaXlzVVgycFM0U2dPRWVtN1RSS2w5dnk3MXd3eXlZWjNCenE1LXdiS05GUUd4MGlNU2tIamExZWI1OTFidXp4ZHJmVkpMM0p6U3pvM0dlQ3gySndSYmFkT0p3ZWNpREdUVTZHYVFxT0tyVGtSTVkzVWE0akFTeU81WURjd3FiY24xZGJYYnAtLVhXOTZ0YXZQOUo4WERwZVJyMUV1RnBfUVUwUEZhRHQzQTFNSzNUMlB4VU84dXE2U25EQkFKV1pBTS1BdjlxTnJqZlVsVFg1T2JsNkozUFZRMXMzTHEtMjkwSmMxN0RJbEdQWmI2aFlxNjhiZHo0Q0VsQ0pqOEdPUkVlNk5MeEFzRlJMdkZsclFEYUU4RWx5blVoTWZweEFGZVFrQmxNdElHZl9wQQ?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-11-28T18:00:00.000Z",
+     "seen": "2026-11-28T18:12:02.247Z"
+    },
+    {
      "title": "سعر الدولار اليوم السبت في البنوك المصرية",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaLXFyUUpOdXBueWE5al90TnZaclVEV2JhVXNOcFJiTHBNSVhBVnZVWGNHX2JldTZ6NVFscWxBMFE4VGNw?oc=5",
      "source": "جريدة الدستور",
      "time": "2026-11-28T17:42:41.000Z",
      "seen": "2026-11-28T17:52:01.309Z"
+    },
+    {
+     "title": "“مصر لتأمينات الحياة”.. ترقب بدء التداول",
+     "url": "https://alborsaanews.com/2026/11/28/2009603",
+     "source": "البورصة",
+     "time": "2026-11-28T17:40:02.000Z",
+     "seen": "2026-11-28T18:12:02.247Z"
     },
     {
      "title": "سعر الدولار اليوم في البنوك المصرية.. آخر تحديث للبيع والشراء",
@@ -281,34 +312,12 @@
      "impact": "تفيد توقعات استمرار نقص معروض الأسمدة العالمي المستثمرين والشركات الزراعية في تقدير تكاليف الإنتاج واستراتيجيات التوريد."
     },
     {
-     "title": "«مطاحن مصر العليا» تستثمر 188 مليون جنيه لإنشاء بنكر غلال وتطوير مطحن",
-     "url": "https://alborsaanews.com/2026/11/28/2009614",
-     "source": "البورصة",
-     "time": "2026-11-28T16:26:05.000Z",
-     "seen": "2026-11-28T17:12:01.687Z"
-    },
-    {
-     "title": "مقتل 10 طلاب على الأقل وإصابة 110 أشخاص إثر انفجار قرب مدرسة شرقي أفغانستان",
-     "url": "https://www.bbc.com/arabic/articles/cx30g6mq5y9mo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-11-28T15:08:23.000Z",
-     "seen": "2026-11-28T09:29:42.028Z"
-    },
-    {
      "title": "أسعار العملات اليوم السبت 28-11-2026 في البنك المركزي المصري",
      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQLW9Ualp0emFCTm9acUo2YjRaYldwS2wyMkNJcjlDY2xjOHhZQXU3TThFWmVPeEt5cUtPVWVYbXJOYUJKMUY3Y2d5ZFZuMnotRjBoTVNfTFBFQldkZGd1S2pCaEwtUXJaOHN1Szk2NVlvOUVObWRITlJDdWVmeUhDUUhBb0FYMXdacFo3MDNwUjFkcnJxWk9IWTE1M0lqSWh3enVtdTZ3R1ZpRHFFMmtEelJidEJ3eERTY3E4RndjUmtaVFRVZXlmLXl3Yng2MlZZSTNKemN6VlVmX09qbDBuMlRKcUlmMEcyOXVlcEI4U3M1ZXBYVHd1amI3TlYtUW5jWjVXcG9ORXo?oc=5",
      "source": "جريدة المال",
      "time": "2026-11-28T14:30:06.000Z",
      "seen": "2026-11-28T14:32:01.877Z",
      "impact": "تزود الأفراد والمستثمرين في مصر بأسعار الصرف الرسمية اللازمة لتقييم تعاملاتهم المالية والتجارية."
-    },
-    {
-     "title": "مسلحون يغادرون سفينة شحن بعد اختطافها قبالة اليمن، والسعودية تعلن اعتراض صاروخين حوثيين",
-     "url": "https://www.bbc.com/arabic/articles/cwj057rlqd82o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-11-28T14:23:24.000Z",
-     "seen": "2026-11-28T07:09:11.087Z",
-     "impact": "تؤثر الاضطرابات الملاحية قبالة اليمن على تكاليف الشحن التأميني وحركة التجارة عبر البحر الأحمر."
     },
     {
      "title": "الجنيه الإسترليني يصل إلى 72.09 جنيه للبيع.. أعلى سعر للعملة البريطانية اليوم في البنوك المصرية",
@@ -339,13 +348,6 @@
      "source": "بوابة أخبار اليوم الإلكترونية",
      "time": "2026-11-28T13:05:41.000Z",
      "seen": "2026-11-28T17:12:01.687Z"
-    },
-    {
-     "title": "سعر الذهب اليوم السبت في مصر بعد قفزة مفاجئة لعيار 21",
-     "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNTVNGRjVZLTV1R1paY1Fad01CZ1NZUWJwMTlhWW5qd19UWDhXenV4TllZV3B6MFdpd2F4MkpTR2pQblRldXRyUWZib3BPWFBSNnBObmVIS2RrLWxsSG9IeTA5TjdEcjhTclIwUzd0b3BMbjQxWjgzSnRMU3RCZWM5TV9odHpsNDZSSTZXcG90QmdQU211RkhEZGJLMFZQNGpaMWN2eXUyVmFVZjFQRklKR3lIR2xyaW1XVXFlc3RTaXZMMUVpZHlkcV9IazBvUTBhcC0wNzY4ekRvTkN1X3JHSEpWelM5bUFxclhVc1hubjIteTY2TUcwWWpWRHk4Um5SSHlLeHRFTkV4Uk0tVXdVLTVMU3lMODR6WnVjNEZ5ZEFwbzRTVy1UY1FweWgwdzdIUHZEdjlIX3FSVHZBTV9RM042Tl9ES3k3VnlfaXk4cHp5ekhLVXRUVktfX3dTdlRBM1lfS1BMX3JSWUxTejNGV1BFRVgwX0pXb0FTYmxhM1pEMHRQVWdkV2JVcXlWYmwtRzgzWHZpM1B6LUU5ZmJDYkVyc05XcG1JWlNSdHVsa9IBqgNBVV95cUxNRkQyN3JGQ2RrUElUSW1zMkdWaS0tb3VYbVBCeV8tZy1naWZOTGpyejFQa2RBbWN0aktwY1d5STZaSEZtR2YtdW82cVhtaEsydGtyc1huWnl5UkZ6S1lJRDNvc0tnaWZYSEpxY3F5NXQxRTdCTzlNZVpVY1NvWFB0bU9nZlQ2M2JJbWFZVmluYnRKSmI4SFBHRjJsb2Jibzg4MEFOc0lzTHBFcER3bEtDeFpTRjdZMUVXSk1TSG5hMno2UndGZ3FvOTlsc0dIYmxOTVJoeXNlN0ZrbXRkYjR0ZlVNSlE0NzF1TlJ2U3pVN2pEV3Rpd1JFbXVLZDBmYV9naXBvclFZU0F1MU13Z1FSeGQ4dEVuYTk3NDdGcGdCVUJrdWQtUGQ0SnFoY0pRVzg5bDFzZWYzZEI4ZXlCcEZfa04yYjdyN1F6bThPY3BRZHVLb2FCZ2xTbnZsRE04YlRSbGpQR01zNmFibDhrSWdEOGRjbjBfa0syMGswQmFYb3h2YWxvbjZjaGUtcXM3RV9oVmZGVWpLckNCek1iSWJ2RW9jb1JDRFZLOFE?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-11-28T13:00:00.000Z",
-     "seen": "2026-11-28T16:12:01.781Z"
     }
    ]
   },
@@ -482,6 +484,20 @@
      "impact": "يمكّن استئناف عمليات السحب على منصة بينانس المتعاملين بالعملات المشفرة من إدارة سيولتهم ومخاطرهم المالية."
     },
     {
+     "title": "تحذير دولى خطير.. الذكاء الاصطناعى يقترب من كسر شفرات البنوك والحكومات",
+     "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNR3RoRVRmRTV3UkcxTElSZUlJdnpBU3lUY3NfdDdKOGhvVUVxaGhmdERYSlZDaFQ3dm9HTE1Gbm5mX0pyRUp2TWxNc3VXdGR3MmNyU2tULTFqRzgtS2FQSVQ5c19uNmY3Z2c1bl9vaXlFYjBrLVVzQmtpSjFQOGV2QTZhdllEVklBNnlnR19KSUlpMWlGUDY4c19jcVIwQUplZ21ZcnNjLVhWSGpqb0xJV1ZpVENPbVlzelBQaDVCOElYOEJXSFg3WXRtNGNzeWNaQl80bTE0TUdmYV8yazhrZUhxbUpobzl6TmxFdlozd2k4RWpYZ194REQ2TXBoY1ZlRzZsTmFxZ29ERkVNaWxtLWJpdF9JUVRrWVp5alduUXlCbUprZlJDRXotYzF1d3J5MkRHY1dhekdSUUwzcS1WdmZ4M2ptVExUNi03ZTRDbjNTeWdWMEg0VXBZeGJaV05FN1JDTllXMWhDTm9RbGZrUFZic2wyYkFyYld1TkwwQy1jZngySkhkX3BJeU53NkRCUndtZ3QxSXlDT2lGSGNFQjBmOWotTHFuLWEyTE5yOEJtbnplWW1TSnJZQVhGVFR0cVdiSC1RMGNQLTVMSWZUODVlRmdIZW8xcUZHcGpsVlRYU2poeTFYbUQ2NEVpbG_SAeoDQVVfeXFMTlh5V0F6aDNmczVSQVdIS3lmYWN5NDBDREZ3eDFUa3o1UUg3S3pJbjZucHJsdmd2Y3Z3X1pOMTd0bm1Ec1NWNmo2b2NuQXhITnp4YWIwR0FhQkk0T0RmLW9rY3hTd0tmdU5NWk9sTnA5U2pTOHFEcEdQNjU3RjVhbTlqaE9HVTBFVEJTcWp6bTY3eGI1czg4dHFtRWE2ODNPQmJOZEtLdE4tWk1WV0pLU0ZKVFNONU9QdmhVYWF3djJHYzdIaU81Q0lsUkdhNlpqaldwSDlaR25wdUlmbFRld0pHTG1WdUNkNG9HMVBMM3RxcE5ObDRYOXl2T21YODZPY1psYzJDYUNPUzdTZHl6XzZCa2dScjhLRmRvLU16WmdXbzFRUV9vY0hZaWF6V1poLU1YREJxY2tjYjltRXhWa3p0VmZob3gySHotNkJMSTFCYXp4S2tSSUtNeEptalhRQWVDWURRMlNLeFo2bTMybnJCblU5WF95TDZMb1VWSEVUSTdtWU05YS1yejJqYklCZGY3WnllWEVneFYtalJ3dXBkNGdMV19JVWUyQkxSdnJoU1BuTWo4eUE3LUJ5Skw5QWZ6a3ZBUHZ6d3N6R3dicUJMUjQxdm9CTk5ZQnpCalU1dktPXzg5TVlQZw?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-11-28T16:52:00.000Z",
+     "seen": "2026-11-28T18:12:02.247Z"
+    },
+    {
+     "title": "«التوبة أم الدمار»..إيران تهدد مقار «أمازون» و«مايكروسوفت» بفيديو بالذكاء الاصطناعي",
+     "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxOTUhlb2NmQ0o4d3RmbXhmSXdNVTUzMFNtT19uZkl4WEE3aG1WeVNLOWdrb1dEdTQzMktNdjRiTjZBZlRfQ2QwZVZVT21VQUd5ODltWnlPTWQza0tLWFhjaEd0TFhETVRWWXppRWYxR0tWc1RkbGcyMGdUQWFpSzY1aTc5aG1uVENBNXBJbGkwakN6cHBVQkdJbm9Wd0FpV0FzczMxa2t1dThSclZwMU42S0VTQjFSUjRsaHU4SWpZUkVWUkhMN1lBUEtWck5wSm51dkhMMGMyMk1QUTQ0aXRlNDNTSWhvRkcySHg1bVM5ZU5oaG43aTVMeDhWZmtPOFpDT0txQUZ6Ull1TWxncGJkZGh4djdaMjB5elBFYmNKR1k1SmpLeV9NNlNlWmFURkl1YS04d3hVRXVCdHdqVV9Xb0F5ZHRyQW50VnQwNjFuN3pnRzlvOUNWTXlpVVpGWEhMblFvQ2FGY29iVGplMUZKUFV3ampBYkYySE1YbFZBZUplbU9fS2FJRmJGYlJiVlFSRmQxX2tIc3pOU0tlSmo0NG9KM19lUmVKbU9tS0FIQklXOUN2N29FR1AyS2xVNXg2OVNnTXhRTVFsTmZQM1ZYUkdTTldOdFQtbHQ3T1VoZlZYYmd0ejdCQkxXM1pObVlfQm5wa0k0V2h3enBZc013ODBfMDFjb3dHc1plc1dXR2pxOUVTdHgxZDMtZVBTbWdUeHRlSVJKLUNPT3F0Wl9qcjV4UFVYY2dkdWVmSHlsZ0owZWNSUEVKS25IV29zS1Y2V2pxcjVWUjZfdXN3bTk00gHaBEFVX3lxTE1DSnpucHpyWElpZjRCZkVFcG8wck0xellWMFdNNEN4S0E0YmNiOWp0ZWM1RlNocVkxRHNqNEx2SXJkUVhPeWJrdTQxbnd5OHQyeGZVSm02QW5HclhMT1N5Wmp2TzU5Q1UyY2FRU0NXTVVYYm1jeU9pQkdqMTk4bTlmSlROTjQ1dGhUd1pLSng5Y08zaVdUQ3lNZllGVlZhZ3hlWFF1TGNEaVR2cEJKbmtxTDVxRkpCX1RuR25fMDE3QkpCekRsbWtUSmV0VTBlemFSQWR1VkVxYm94TWZaYUFGamNDaVgzWm54bzBHWkVMZi04RGg3UE9IVWtNRjBIWmJsQUhmMEdpM2xPUVdYell5c0lMQ0pXWXliWFp4clRmd2hfMGd0Q0hGcVd4V2tpRnhILXlQTXBqZnRlVm9OeEt5eHpJa0s4akh2aVZtUVBOUFppWVJVcUpBcGdxZTNjTUpjNVZud2ZQaFY5V01lSExYcFBBRGZCZnk1M0txbEgwbG9sRG12d0F0UGVka2JzMk1UWExYQUZSMVJxMmhoOS0tOUw3TTh6V0pYV25JSGE4VmRNbzFfUnl6bUlLeko0SFMyYUVpckd3ckJaVXhiZUU2NlRuRlhyZ0lwT3FWeGllNjVvTXRNQ2tNMXZ6Q2xNV2JKNXcxd3ptMkFLYWJPRF9vcmFNb1U4N0RRR3c5VkRyUW5GNmNudUo3X2o4ZFRwTDFibkVqOF9FaUlRSl9fTEI1NU1PeHZNeFFzRHhzZUduOHRyWWlKdWViRXR2WUo2b2ZoYklZZ0FGUnFR?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-11-28T13:16:00.000Z",
+     "seen": "2026-11-28T18:12:02.247Z"
+    },
+    {
      "title": "الهجمات الحوثية تلقي بظلالها على الاقتصاد السعودي - مقال في التلغراف",
      "url": "https://www.bbc.com/arabic/articles/cqly461l0vlro?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -549,25 +565,16 @@
      "time": "2026-11-28T08:35:29.000Z",
      "seen": "2026-11-28T09:39:41.605Z",
      "impact": "تسلط مناقشة مستقبليات التعليم والذكاء الاصطناعي الضوء على المهارات المطلوب تطويرها لدى الأفراد والطلاب."
-    },
-    {
-     "title": "الأردن.. إصابة 20 شخصا جراء استنشاق مبيدات حشرية",
-     "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxObEk2SC03aEdoandwSTA4YkFSUjgxRzBBelRvRmFWcW8wLVZkWWVtYmF1Vnc4b1lOYy0tZF94WmVYMWtyREtyYzYyMmRKQ2xDdmhnaFV6eDRoY3ZWdjRuTERtdWFCWHlyOW9rb1BNSjFwU2toSVQ3Y3RXQ1dKTEJfWm9xc3l1WUlQbHg1SUdweUFxd1FwNElTWFdqUkZkQVlEUTF5ckZFcWN1N01Kc3VSejQxOTA4Q3FTT0ExSWlpYXpuRmh6cjBwSGktTFo4LW1FaVA1QmN2cGRYZzJxeExnR05SOXVRZm5mOXFxMHV4SkVMamVFbmFHQVZvSzM4NGI2NUdaT3E1TWwtSlZna19nTHREb3JKRHRLZXhwS1pPbFhLTjlEYnZTTnNLR3ZPNVVIWWxxYkxITGFHRTZZeFVxWWNiY0RwZkpGRmlsM3ZuejhLU1dSX1czdURXdWVpemxVZEVvdF9ZZWVNX2pMQlViamV0c21HNnB2NFhLY3ZjckRWdlFmZG41VTUxSC1lVDBLWm5B0gGYA0FVX3lxTE1UOUpNRkZCTGlfOW4tUUQ5ZzE3aFMzM25TNUU4UDRyaGMtTW1XS05IcGNfVmxzUUQ1QlFQdXNKRGxxR2t4Q0pQRmN2djAxRU1iSHA4bVNHVTBrc2VHUncwYjk3ODhtVjhQZnRWTk40RkpiRlZ4SUVNVG13RDNVSFoyZ05ZbVVGZWVueElaeUs0X1pNd29WTTlOb2lUcHBNVEVnbF9VcjhaQWN6SVFHWUtfWWt4UVd4VDI1TEc3WUtEUXhPc21vM0tnTkxlMVV5UVo4LUtfWHlCNVd4TklNSnBIRGRQSmVLNFdkQW9wUW9oOGt0TkU4bnNkeEV5OXlRVlphUjhLNHBkdnRVUkNwVHg2M1RneVkycFhJdEdPcnVRcjBySXpXYU9HOE02b295N2F0T0hsSDg2NEswMlVZaGRrN2FwZXR1S2YxQ3l4enBXZHVoeGNIbWhrbXZBS0ZHclBrejhHcy0zNi1qY0xCcFlXSWctbEJ3UW96YmpoeEhPNURRaENkR1NYdm40Wi1CY3dIMWsta0M5Rw?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-11-28T08:34:12.000Z",
-     "seen": "2026-11-28T09:59:41.930Z"
-    },
-    {
-     "title": "رغم مؤشرات التعافي.. ثقب الأوزون يسجل اتساعا لافتا",
-     "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxObkptZVJGWS1MczF1LWk0dldGRk1RSnlkQWMtRHUwRXM2OTBlV3oxZnFld0ozM2ZsNnpSdkJYX1A1bjh5U3lLZjZfUW1pcVJKSHZLY1QyNVBIbmNoeE1vZUlsQWRTeUhRcVp4UU5pTlJKUE5XZEVaWVVXUkxrX0dtanNjbVJvZWtsNlMtd3RVUzRxNXhoMm9abDdPTjd6UDU4UmtLM0l3a0dGMXYtRXhlOFlQTGJ3VFdkSE9ackU4YWlPbHZSR0lpLXFGUUd0Z0J3ZUpaZzB2eDNrbzZyZEtYNGNLUnlSeDY3RkFza0FobUwwS0tOTmhlZV9haHJvWFp2THFFa0pKUDltVlZkaGlVaWVjY29EbFFXVGRFV0FLR1JjaC1GSlNtc1l2MkNhTHQ1WGxhdXB3Mlo2OXVNSGsxQ0dqWXlJTGhFWG5sR2pSalFWY3BpZ0lzSjFXa2hlcUJjT09SeXYxNTc3M3NaRldMV3JoQzFXTmxPcDV5VmMxUEg2T194S1VhWW1UeWdaNU1UMTZJQzZFVk5rOXRQMTBrS3VsdXBYbDdGS2FXRmxKd9IBtANBVV95cUxQNzJ4TnpPUnhQdDJPS0NFYVE3WWd1aXdlanRkanNFZ2ZPYnVqdW1VNU1zR0EwRnVIZDN0TUVBLXk5UHlHaFg3b3dfOEFYZmloa2Flc2d3dG9wWDNsVWk4Z1FGblM1ZFZRSU1Ralhka1h1Nnpka1ByOG5EelJpcmhCTk5qWHJ1Z0pTWm4wQVpEREVkWFBfYlU2VkZWWU1sdmhmYTBiLUhDQTlWWnY2QjE4V1pjNzRWSHFMUVd4MVFTYWhKVkRjd2hGbE9kdTVkMkQtVVNuVl9XcUx0cDVITTEyTC1kSXpCSktSWEQ3bmhjVHU0aFFiTVlhckdVZVplNXA3YVQtZ0p6YVBJd0JxcmpLY0VQLTh5VXhoYU9vVFVrT1Z1SnRPbUJfdnhWMEF4WVA3VmJ1aVk4Q0lvMlZHalBIeGdNX1pVMjNydUxSdEY4OWVjb0Z0R0tFbXdCNmpVbkVSSHdtOUFUTUFoNjJDQWNwelVEeE4teWg5Q29Da05XUldxOGdMY2lETUpIc2NoOEdMdVdqSHNTVWZsNkk4Wll5ZEpTa2dMZ05rYTBBUlR6T2FlakNO?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-11-28T08:28:12.000Z",
-     "seen": "2026-11-28T17:22:01.804Z"
     }
    ]
   }
  ],
  "failed": [
+  {
+   "section": "economy",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
   {
    "section": "tech",
    "feed": "البوابة العربية للأخبار التقنية",
