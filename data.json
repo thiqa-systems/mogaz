@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:24:05.508Z",
+ "updated": "2026-11-29T11:34:05.418Z",
  "minute": [
   "شهدت مصر متابعة حكومية لتقديم الدعم لضحايا حريق الوراق، بالتوازي مع تذبذب في سعر صرف الدولار أمام الجنيه بين الارتفاع والتراجع.",
   "على الصعيد الإقليمي، استمرت التوترات العسكرية والسياسية المتعلقة بقطاع غزة وجبهة اليمن والأردن والحدود العراقية الإيرانية.",
@@ -9,7 +9,9 @@
   "at": "2026-11-29T11:13:46.894Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-11-29T11:34:05.418Z"
  },
  "markets": [
   {
@@ -52,9 +54,9 @@
    "id": "egx30",
    "name": "البورصة المصرية EGX30",
    "unit": "نقطة",
-   "value": 50666,
-   "change": 0.25,
-   "asOf": "2026-11-29T11:09:04.000Z",
+   "value": 50751,
+   "change": 0.42,
+   "asOf": "2026-11-29T11:21:18.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 58695,
-   "change": -1.06,
-   "asOf": "2026-11-29T11:24:01.000Z",
+   "value": 58904,
+   "change": -0.7,
+   "asOf": "2026-11-29T11:36:18.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,25 +139,46 @@
    "title": "مصر",
    "items": [
     {
-     "title": "هل تغيرت طريقة التعامل مع لاعبي الأهلي؟ إبراهيم فايق يوضح كواليس التدريبات مع قمصان",
-     "url": "https://www.elbalad.news/7198586",
+     "title": "إندونيسيا تجدد دعمها للفلسطينيين في \"اليوم الدولي للتضامن مع الشعب الفلسطيني\"",
+     "url": "https://www.elbalad.news/7198604",
      "source": "صدى البلد",
-     "time": "2026-11-29T11:23:32.000Z",
-     "seen": "2026-11-29T11:24:05.508Z"
+     "time": "2026-11-29T11:32:44.000Z",
+     "seen": "2026-11-29T11:34:05.418Z"
     },
     {
-     "title": "بالأرقام.. ماذا قدم كولر مع زيورخ السويسري قبل أنباء عودته إلى الأهلي؟",
-     "url": "https://www.elbalad.news/7198590",
+     "title": "بعد التحقيقات.. مفاجأة مدوية بشأن مستقبل أحمد رضا مع الأهلي",
+     "url": "https://www.elbalad.news/7198599",
      "source": "صدى البلد",
-     "time": "2026-11-29T11:23:26.000Z",
-     "seen": "2026-11-29T11:24:05.508Z"
+     "time": "2026-11-29T11:32:43.000Z",
+     "seen": "2026-11-29T11:34:05.418Z"
     },
     {
-     "title": "لتوفير السلع بأسعار مخفضة.. المحافظات تنظم فاعليات ومبادرات لرفع الأعباء عن المواطنين",
-     "url": "https://www.elbalad.news/7198587",
+     "title": "فخامة الرئيس السيسى يجتمع بجوهر نبيل وزير الشباب والرياضة",
+     "url": "https://www.youm7.com/story/2026/11/29/فخامة-الرئيس-السيسى-يجتمع-بجوهر-نبيل-وزير-الشباب-والرياضة/7636606",
+     "source": "اليوم السابع",
+     "time": "2026-11-29T11:32:00.000Z",
+     "seen": "2026-11-29T11:34:05.418Z"
+    },
+    {
+     "title": "عفت السادات لـ«صدى البلد»: تكريم الكونجرس إنصاف لتاريخ بطل الحرب والسلام.. ومتحف عالمي في فيلته بالجيزة بمباركة الرئيس السيسي",
+     "url": "https://www.elbalad.news/7197679",
      "source": "صدى البلد",
-     "time": "2026-11-29T11:22:36.000Z",
-     "seen": "2026-11-29T11:23:46.893Z"
+     "time": "2026-11-29T11:31:17.000Z",
+     "seen": "2026-11-29T11:34:05.418Z"
+    },
+    {
+     "title": "مدبولي يوجه بوضع استراتيجية للحد من حوادث الطرق على مستوى الجمهورية",
+     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPaEZ5dEV3WDh2VE9GM0JiQV9Od0hLN0Y1WHlwZ3Nuai0tSlBmTVlqbXZnVlpVQzkwaFFxWVRlLVQ1OHRrdkU3Zkh6a1hRSWZjRlFKQVBpMElDR09jakpRcTZjOVdZQ1I5a3VneUhlUWo2OFBLUkJTcHlkNDQwRWNIOWZkVW5DT0NDUGR1VXlVTFpaQ29KVE1YUW9DRi16LU5qREg2UFo2M2tEazl6WGFzSTJpWmJBZkE0Y3BPbGtTbTNEZWNzV2ZUMU9oQXg4bHJvVXcxWmFjT0pkZnBsU2tpd2F1RFMtRXA4OFFkNFh6SDZVTGlWd0JNSGJrMDhtRmlVeGx6Y1lna2V2U3lIcTE4OEJwQWY4VWFjM01JRTBfSUpNZW1oUWZpYkZZTG5Hdlkwb0V6NmVNYU54bnU0WTZnTWJCS1EzTzNYdlBxOGxvUFU0U1E0bVRVVWtHcDlyclk3Q21GZUk2Sm1wMVE1aDN3VlQ0RVBpbFk?oc=5",
+     "source": "بوابة أخبار اليوم الإلكترونية",
+     "time": "2026-11-29T11:30:45.000Z",
+     "seen": "2026-11-29T11:34:05.418Z"
+    },
+    {
+     "title": "لمواجهة حوادث الطرق.. اجتماع استثنائي لمجلس الوزراء المصري",
+     "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxNT1BlcFNtdld2ZkhSMk9qOGlpQU1rdHVseHpxbUtWekdMejhyaC1FZjl0ZXBzV09VaU1KUklNTExBazYzaTl1UE5VSUNBWkZpNGJQaGk2STlFTlRoclZnQVJQSUpoWm5YOXVNaVRaVVFoUkFHNVowMlo1RkVPalpTNHRpS2g0TGJGSThxQ0xTWm1jbk9lS2QyblJwSzNGcG5WVVhWcHR2WVZ0WDctS0pMZFh6ZlFMem1tanhVdUVVQS0tVHhISTdBcElVVDBScmJVVF9YNjFPUmdkVmExTGxBTXBob1JHdnItS2VXbnd6NkF6ZEYwX01uTTEyY1lSRDg0dmdCcWhBOFpIVmhQbjY4YzR5RlB0ZW45X2g3V0RWWHVTU0tPOW96cVJ6N09uV2ExbTJoejJVc3ZlZU9yNkJOS0ZQRGVCeFQyM2J6bzNZdENWSlRDb3BvUUhSOFRxeU42Y1lnRjJuM19YNWxmamxFYzliV0pJbzVFQjd1bFpKREZwV1hOSmt4TmJxdGFhRmtkMGliZWJnUjhXOEpybUd5Z2VwZ21rVGVzb0hDLUtWcmU5N0RYUVVqNGJRbmRVMkxxemVuVFpjOGRlWEl2RnJpcWlJeDRFWEJCTEQ4bkltUVNHZUVYMW52eExQNUdpY1RV0gH2A0FVX3lxTE1nNTN5ZEpNNl9XdndnV1hoTF9kd1ZWSHR1VVZfbjdxdUpaQlpZcldYX3libkRhNUdEVTRWSzVkOGNpcDQwOWdKWGV5aDY3NHdHdWxmaG9mOHJCWnRpa19ibzJEd1ZQQlBVbkhPc3g4SXdkMjFzenVQVmNOWlFLM1JVckU0QXNaaWN5enVNeTB2S3ctbnBMTW5PUTlEYzJRUkVUSUVHbDRsRVpyNElpN1VFQTk5QnRXY1lrdGRQbDZrN0pvWm9yVVpobHVhbS1yV1l4UWtTZU5JcHlWbkhDdHJrU3FORTI5WjVqR0EtZXBpSTJncmZIWWJiaG1NTEwwX1h5MzlhZkNGOUtLSUtMU2RPSzhCOHRSRHcxSGQtQ05OTzFMWGZrYnMyeHAzNGI0QlU3ekZGQVYzaHhwWFRfSFhkLXZpLXRic01oTUZZRHNWSm1FWDlTd0tMdVJMbDQ4V3VWOTY2cklGeTRKbEt0VUg5Wkc0SWdTYnhCdU1GT2tFWk5HWWtnUFJlUm5KYVp0MkFNS2dYZkN0UHh2Mk5lMnhLekNTeXo0Z2szUjE1TU1KMGZ0TUFXbzZCcjNJNzY3S2t0Vko1clJ2TlVPZ1E2bDFBYXBVcmw3VEhoUUw5X2k4OFAyREJQaXFMZTVVcE14V183UF9aWGc?oc=5",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-11-29T11:18:01.000Z",
+     "seen": "2026-11-29T11:34:05.418Z"
     },
     {
      "title": "مدبولي: سيتم البدء في دعم أسر الضحايا والمصابين «حادث الوراق» بعد الانتهاء من تحديد هوية الضحايا",
@@ -203,20 +226,6 @@
      "impact": "استرداد آلاف القطع الأثرية لمصر يعزز الأصول الثقافية ويدعم قطاع السياحة الذي يهم المستثمرين والأفراد."
     },
     {
-     "title": "مسئول أمريكى يكشف كيف أعادت صورة كيم كارداشيان قطعة أثرية منهوبة لمصر",
-     "url": "https://www.youm7.com/story/2026/11/29/مسئول-أمريكى-يكشف-كيف-أعادت-صورة-كيم-كارداشيان-قطعة-أثرية/7636447",
-     "source": "اليوم السابع",
-     "time": "2026-11-29T10:48:00.000Z",
-     "seen": "2026-11-29T10:53:46.578Z"
-    },
-    {
-     "title": "«مدبولي»: بدء دعم أسر ضحايا حادث الوراق بعد تحديد هوية المتوفين",
-     "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQMXEyS3FVeEtGOWs0VkR0OUw5SVJsd2dIeFM2aXlPNG9HTXVZNmM4aGVtLUNYYXBWMjY4RkJYSDZCVUs4blE3LVNtbmNKNC1lWVZNZGtPN0RXbU1KWWJDYUI1WnROOWJlcnhPcHZ2WlRTcnMwSFJKbG5HQVVYRnFHVDNJTGU4NENFR0Ricm9WbXhZUEVLa2NscHNLa1FjTU1QMDQxOF9oeFZnQmM0X2hNWUNjTmtuclVvTURuZk5WX0QxNGNkanZYVUQzcmhiY3dsVk1reEdVcG1sUHdNMDFBS1BIa2dnNk1BR2tYWXUwel9KNldoZXpTWi1GZDduNm9nT2Z4U1g5S3JZWEh2R2tBZ0NGMk1hc3JNN2hMcGRxb0prbDlFVVZ0ekpsZk81NnpyRVpFNkF2VEJxSnRXay1FUXdCZXdVNUtIaEozVTVWbWxfaXJrT0pwTXpudEIzNVgyLUtF?oc=5",
-     "source": "بوابة أخبار اليوم الإلكترونية",
-     "time": "2026-11-29T10:44:28.000Z",
-     "seen": "2026-11-29T10:53:46.578Z"
-    },
-    {
      "title": "السيسي يوجه باطلاعه على إجراءات دعم وتعويض متضرري حادث الوراق أولًا بأول",
      "url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxPS1FWOGVSNHZQTHRjVzQtalJsaWhsMTZ6YTdkdGEtcUZZUkEtVVR0VjRfU3FMLXdncVd2Yk5PWUlXU1pWZ2RtTVMxQXlQeFlNRGxheVhJZ1MtUDh2TXdLNWJPcFREaVlXSHJUOGpveDBpMFBpX1RZaWRtbEFLbkhKTERRZVYxMnd2RTB4X3hqYkJlQjBsU1hMWTZvRTR0UHVNVHhnR3RLYnF4aWlKT3FBTzQ4ZkRqR0VOX2hqSEpoSkd5OU1iXzVOUWZVdFpaS1Z3UlpoSWl4M2RpeE9DNzNlZF95VG1MVVRhdW5uNUJaWDdyLXRlV3JrQ0FON250UnhtWV8tckdkNC1ON2NyT2VSdnlxbmpXWERBYlBxUzRwWDkzRmt1UXhvOHRKOTFTVlFfRjJpaEJtOXdmVU5QMl9ESTgwZjhJbjNBYWtYaS1GT0dsY0JIZ0p6Zk9reHhsVElINFotR1pBb3hJWktSamlVWi12OGdZdHFQUWQ5WjBsMHNFcE40Wkc0dEVRal8tY0ZHZVJsTjlNR0RzaGFDSzNNb0ZtOFpZbDNXQjVhRW96ZWdmS29MZU4zcGQ0bV95MURXTlktNWo4Y3RyOU9OaUZVSlZ1WVEwVktwTVJ1VTdZRkN2aEI5WlRpU3VxajJIbTlsZTdDdTRJSFUxalJDU2hCSFNZVTBManNCcUtQUHlvbVNWSkozU3B3M1dRbERIbXN4QzQwSHd0cEtNdkItamF2RDlmb0dvTXNBeHl0dE9DSS16a3JCT01OTHZKNTlnLVg4TWVTcFlXT0djMTJlOWpCWmRzVHZXZ9IB6wRBVV95cUxPTXdKZldPcG55cXQtSjdQNGd5TXc3U0ZpaTRvV3hnVVdEcVhzVzduelI5YXdOaDRYdjZRLUs1RThKQXhoZUlxM2N4OUxnRDFET25PdGF6RFlNZmdsUFVpTVNNSmN5U3k0aXc2TFlya1JmSlNXbEprNVN1WVc3YXk4dFhiZHpLcTR0VkN2ZEVaUUR6bW1SODhLcWZ4cUlpbWQ4cEg0Z01oc1hxbXpKU0l0d1BtRDhNS0p6NVFzbUtfNGNoOUhBTWhyZDF3V2hHaGg1MmtGUWVqa0hCeGwyazVOX0lkWG9oQnY5bVpIU0hmZnc0aWoyYktjeGFPeEEzdG45N2RqcTF3U3JhSDNKQVVjcDlPcFYzSHBhbDZxdDlxZUk3eXFNdVFwajlKamFmUTZvRUd1QlJFc2lOdGNmZFRYUnhiVUtYWlI2aUxZSERRdThUNWxIc0w3UVpZcWF4TFVEZDRhQ1c2TVk2Z1dDaVh1ZGNsNUFlWWZ3MmYwcUZkamRQUzNpcUJXeG9qY0haWHlocGFvbTBaTGdFUEpUeWthZTh3YXB6SW0ybGc2Y0tmSzFQb3A2MkNMR1k0dzFXbGlsR2RMLXVrX3dyMW5vUDJyYVVhVEtVemtLeEZnaW5lZXBILUtSTmE4SXpKbGhER1NreS1HODk5ZUxZbmlUaXpza293X0hWZWM3c2lFSkowdFNWbjIxRWxkZXNVNUF6ZC1mWEJ1cERyMzJNVjdwd0o5QlpzdDVWZXIwbW1PR29HY1ZxRHlwRW43LVBHVWhwRWwwbHVQWVNXRDgzdVhCV1ZPb0RYdC1LcFd1QU1J?oc=5",
      "source": "Masrawy",
@@ -229,14 +238,6 @@
      "source": "فيتو",
      "time": "2026-11-29T10:30:00.000Z",
      "seen": "2026-11-29T10:43:46.793Z"
-    },
-    {
-     "title": "رئيس الوزراء: استراتيجية للحد من حوادث الطرق وتعويض متضرري حادث الوراق بالكامل",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE53QUJYUHFtWVh3SXc4QlFIUl9ycGV2VXNmTmp1N3Y5UE4ydkpXTTRMNUtFa21qdjJmcGM3OW51QW9vWjFx?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-11-29T10:28:55.000Z",
-     "seen": "2026-11-29T10:33:46.209Z",
-     "impact": "تساهم استراتيجية الحد من الحوادث وتعويض المتضررين في تحسين السلامة المرورية والدعم الاجتماعي للأفراد في مصر."
     }
    ]
   },
@@ -357,6 +358,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "رحيل مايك لوف... الموسيقي الذي نقل أجواء شواطئ كاليفورنيا إلى العالم عبر \"بيتش بويز\"",
+     "url": "https://www.france24.com/ar/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/20261129-%D8%B1%D8%AD%D9%8A%D9%84-%D9%85%D8%A7%D9%8A%D9%83-%D9%84%D9%88%D9%81-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A-%D8%A7%D9%84%D8%B0%D9%8A-%D9%86%D9%82%D9%84-%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D8%B4%D9%88%D8%A7%D8%B7%D8%A6-%D9%83%D8%A7%D9%84%D9%8A%D9%81%D9%88%D8%B1%D9%86%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%B9%D8%A8%D8%B1-%D8%A8%D9%8A%D8%AA%D8%B4-%D8%A8%D9%88%D9%8A%D8%B2",
+     "source": "فرانس 24",
+     "time": "2026-11-29T11:28:50.000Z",
+     "seen": "2026-11-29T11:34:05.418Z"
+    },
+    {
+     "title": "التحالف بقيادة السعودية ينفذ غارات على ميناء رأس عيسى بالحديدة",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261129-%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A8%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%8A%D9%86%D9%81%D8%B0-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%B1%D8%A3%D8%B3-%D8%B9%D9%8A%D8%B3%D9%89-%D8%A8%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-11-29T11:18:58.000Z",
+     "seen": "2026-11-29T11:34:05.418Z"
+    },
+    {
      "title": "لمواجهة حوادث الطرق.. اجتماع استثنائي لمجلس الوزراء المصري",
      "url": "https://www.skynewsarabia.com/middle-east/1907898-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AD%D9%88%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
      "source": "سكاي نيوز عربية",
@@ -378,25 +393,11 @@
      "seen": "2026-11-29T11:13:46.894Z"
     },
     {
-     "title": "🔴 مباشر: الحوثيون يهددون باستهداف موانئ سعودية بعد دعوة التحالف إلى إخلاء ميناء يمني",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261129-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B3%D9%82%D8%B7-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D8%A7-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D8%AA-%D8%B3%D8%AA%D8%A7%D8%B1%D9%84%D9%8A%D9%86%D9%83-%D9%81%D9%8A-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%82%D9%88%D8%A7%D8%AA-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-11-29T11:02:58.000Z",
-     "seen": "2026-11-29T11:24:05.508Z"
-    },
-    {
      "title": "إصابة 36 أردنيًا في انقلاب حافلة سياحية بسوريا.. والخارجية توضح حالة المصابين",
      "url": "https://arabic.cnn.com/middle-east/article/2026/11/29/36-jordanians-injured-tourist-bus-overturns-syria-foreign-ministry",
      "source": "CNN بالعربية",
      "time": "2026-11-29T10:56:16.000Z",
      "seen": "2026-11-29T11:13:46.894Z"
-    },
-    {
-     "title": "آيزنكوت ونتانياهو يتفاوضان بشأن تشكيل حكومة وحدة وطنية في إسرائيل",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261129-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AA%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D9%86-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%88%D8%AD%D8%AF%D8%A9-%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
-     "source": "فرانس 24",
-     "time": "2026-11-29T10:56:07.000Z",
-     "seen": "2026-11-29T11:24:05.508Z"
     },
     {
      "title": "الأردن.. ارتفاع حصيلة قتلى هجوم كنيسة الكرك",
