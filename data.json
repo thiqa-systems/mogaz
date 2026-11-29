@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:04:05.862Z",
+ "updated": "2026-11-29T15:14:05.689Z",
  "minute": [
   "تراجع سعر الدولار أمام الجنيه المصري في تعاملات اليوم الأحد، بالتوازي مع الإعلان عن طرح مصر لأذون خزانة بقيمة 900 مليون دولار.",
   "تسلم وزير الصحة المصري وسام الشجاعة الذهبي لنجاح مصر في القضاء على التراخوما، كما أُعلن أن مصر قدمت 70% من المساعدات لغزة.",
@@ -10,7 +10,9 @@
   "at": "2026-11-29T14:54:05.843Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 6
+  "impacts": 6,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-11-29T15:14:05.689Z"
  },
  "markets": [
   {
@@ -89,9 +91,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59821,
-   "change": 0.84,
-   "asOf": "2026-11-29T15:04:03.000Z",
+   "value": 59805,
+   "change": 0.82,
+   "asOf": "2026-11-29T15:14:15.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -138,39 +140,53 @@
    "title": "مصر",
    "items": [
     {
-     "title": "وزير الصحة يكشف التسلسل الزمني لحادث الطريق الدائري بالوراق",
-     "url": "https://www.elbalad.news/7198857",
+     "title": "وزير البترول: سيارة حادث دائري الوراق مرخصة ومراقبة بالـ GPS",
+     "url": "https://www.elbalad.news/7198897",
      "source": "صدى البلد",
-     "time": "2026-11-29T15:03:09.000Z",
-     "seen": "2026-11-29T15:04:05.862Z"
+     "time": "2026-11-29T15:13:42.000Z",
+     "seen": "2026-11-29T15:14:05.689Z"
     },
     {
-     "title": "مدبولي: أجهزة الدولة تحركت بتنسيق كامل منذ اللحظات الأولى لحادث الوراق",
-     "url": "https://www.elbalad.news/7198850",
+     "title": "التفاصيل الكاملة لهجوم سيبراني يوقف خدمات المعاشات والمعونات في بريطانيا دون تسريب بيانات",
+     "url": "https://www.elbalad.news/7198903",
      "source": "صدى البلد",
-     "time": "2026-11-29T15:00:27.000Z",
-     "seen": "2026-11-29T15:04:05.862Z"
+     "time": "2026-11-29T15:13:24.000Z",
+     "seen": "2026-11-29T15:14:05.689Z"
     },
     {
-     "title": "محمود فؤاد عن أزمة سفر بعثة الزمالك للجزائر: النادي مديون لشركة السياحة",
-     "url": "https://www.elbalad.news/7198874",
+     "title": "في اليوم الدولي للتضامن مع الشعب الفلسطيني.. منسق أونسكو يجدد التزامه بحق تقرير المصير",
+     "url": "https://www.elbalad.news/7198900",
      "source": "صدى البلد",
-     "time": "2026-11-29T15:00:08.000Z",
-     "seen": "2026-11-29T15:04:05.862Z"
+     "time": "2026-11-29T15:13:03.000Z",
+     "seen": "2026-11-29T15:14:05.689Z"
     },
     {
-     "title": "الطقس غدا غير مستقرر وأمطار رعدية وبرق ورعد والصغرى بالقاهرة 14 درجة",
-     "url": "https://www.youm7.com/story/2026/11/29/الطقس-غدا-غير-مستقرر-وأمطار-رعدية-وبرق-ورعد-والصغرى-بالقاهرة/7636720",
+     "title": "وزير التعليم العالي يوجه بتعزيز انتشار أفرع للجامعات المصرية خارج مصر",
+     "url": "https://www.youm7.com/story/2026/11/29/وزير-التعليم-العالي-يوجه-بتعزيز-انتشار-أفرع-للجامعات-المصرية-خارج/7636920",
+     "source": "اليوم السابع",
+     "time": "2026-11-29T15:10:00.000Z",
+     "seen": "2026-11-29T15:14:05.689Z"
+    },
+    {
+     "title": "مدبولي: مجلس الوزراء ناقش اتخاذ إجراءات جديدة للحد من حوادث الطرق",
+     "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxPQk9sWTdBaTM5LUVrUHdIRTd3UU40cnRyMmRtT2pHVXJIU0JtbFJjVGZuQ1ozczFNVnR0RlBzSzM5MjBmdURZY2tSX1Uxem1EOWdGcUd6VWdGOWxmOGNfNXZscUZRMmd6RnlTcXkzWTVfbXVkbHZIYmp2RnBjQXBScEZBbW9LcnNHX25USml4NzNxUGlfWlp3NU9NNnZialJJZHhEdXNLRHpGRDhQM0tySHlKVGo3VGQwMDVYbVNQZlRsRVNvSmNISUtyQ1N1SGRCZFU1TVJlUUgwYlRYRl9aSzlIRE9seGFWMHN1TlNjcWlQRTFuczdoWjZGRWdMbjMyV01wdjN1eEh1STBaVjNKUndyYk9ERVVERDY2bEJqMWtWaFZfMEZfZXlzZnpJSWZ3QTI5cTYtTjRkVlVfZnlTbjhrY2lMalBxMXVkclZWWVI2aEJERDRsLUZ0YzJyVVVkYzd3VDhDcnNNbVZIaWtQcmhsYnZUR2FXNEN2WkU1ck0yVS1ZcUtjcGdWbnNISmpiellNYTd6UjhTRDUyVFVJR3JDc3dRakU1MGNQQXl1YWFSQjZ2cXJ1MEdZQmQzc0hUOFFfUUFsdFd1bzdxTEFtZGFjQVBSRGR0VnNNeXJmS3B1Q2RYRmU1MUJfVnd0b0Mta2pUVlNZS2M2Q19Oa3NYaDB3MTVCVG1VQWo5Ym41YkgzeUVDVU0zMTBB?oc=5",
+     "source": "الهيئة الوطنية للإعلام",
+     "time": "2026-11-29T15:09:00.000Z",
+     "seen": "2026-11-29T15:14:05.689Z"
+    },
+    {
+     "title": "«القومي للمرأة» يطلق حملة «طرق الأبواب» للتوعية بأسس اختيار شريك الحياة",
+     "url": "https://www.youm7.com/story/2026/11/29/«القومي-للمرأة»-يطلق-حملة-«طرق-الأبواب»-للتوعية-بأسس-اختيار-شريك/7636914",
+     "source": "اليوم السابع",
+     "time": "2026-11-29T15:04:00.000Z",
+     "seen": "2026-11-29T15:14:05.689Z"
+    },
+    {
+     "title": "الطقس غدا غير مستقر وأمطار رعدية وبرق ورعد والصغرى بالقاهرة 14 درجة",
+     "url": "https://www.youm7.com/story/2026/11/29/الطقس-غدا-غير-مستقر-وأمطار-رعدية-وبرق-ورعد-والصغرى-بالقاهرة/7636720",
      "source": "اليوم السابع",
      "time": "2026-11-29T15:00:00.000Z",
-     "seen": "2026-11-29T15:04:05.862Z"
-    },
-    {
-     "title": "وزير النقل: ندرس تصميم حارة مرورية خاصة بالنقل الثقيل",
-     "url": "https://www.youm7.com/story/2026/11/29/وزير-النقل-ندرس-تصميم-حارة-مرورية-خاصة-بالنقل-الثقيل/7636907",
-     "source": "اليوم السابع",
-     "time": "2026-11-29T14:58:00.000Z",
-     "seen": "2026-11-29T15:04:05.862Z"
+     "seen": "2026-11-29T15:14:05.689Z"
     },
     {
      "title": "مدبولي: الدولة تقف إلى جانب أسر الضحايا والمصابين بحادث الوراق",
@@ -187,11 +203,18 @@
      "seen": "2026-11-29T15:04:05.862Z"
     },
     {
-     "title": "النيابة العامة تنتهي من إجراءات التعرف على هويات ضحايا حادث الوراق وتسليم جثامينهم",
-     "url": "https://www.youm7.com/story/2026/11/29/النيابة-العامة-تنتهي-من-إجراءات-التعرف-على-هويات-ضحايا-حادث/7636902",
-     "source": "اليوم السابع",
-     "time": "2026-11-29T14:54:00.000Z",
-     "seen": "2026-11-29T15:04:05.862Z"
+     "title": "مدبولي: سرعة نقل المصابين أحياء إلى المستشفيات كانت الأولوية عقب حادث الوراق",
+     "url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxORHdvYjZJM1FYNTFOOThBNzl5eXh1R01zV2FRdlFCdmlidUdKVjdldUNhS0RLUUpzSWZZWTIzb0tpanVmbTlSN1RnSG5LYXJRLTJxSnhwdG4zMTIxc0RuM01JaEhnWWlueVkxd1dtR2Ywd0xpYm1zaHNTQ1NHV2FCaGZOdnMxZU0tVFZKZTJKcDUwYThUZUIxMlY1aXkwSFk4QlZfNW1EYXNlTjR1RXFsOXNkOTJIRm5FcjhZbjRIbFRtejhiZEZ5QjFYZmhZUk5FZFZVN1NldjZVTWQyRUZDMzFvMV9LaF9xTTVmYUsyQTVVdFgtM25CZkM2SHZoVmVSc2E4U3ZSREU3VU1NbXJ4cW9jVlBRX3A5UC1PSFNoR185LWQ2c3RlYVcxbFVfVzVYSTAyODMtRkdHdXF3NW41VF9MQkJDbEUtOGxIREpXTWlURVlvSU55cFZwSGdlVzVILUJnaS1DNVpmTU9qX2tMeTkzdDJrNFBzY2YydlpGS0tVcUtCZ3FKX2ZjcW9PRjM4cDdQdVFCSHJyTURla0gwbnRCVU5hYko5a21iQ2xXNHJlSWozVHc2aHFEUkIyX212VThfU3pxNFUydUpNUFIyNkYyMW9ITXlxbVczaDRobENhY1NBemxSYkRoRTFaOXZtaTNCcGJaUHBFZkJfZlhwXzN3TTVXODYxZTFqUFVrSXYtVjZULWpONzFRVkhMWTZTRldER3hhTThjOXdPdXd2TnBZeFZtT0JjUHRTWWFLeXZEQ2NiZDIxTC04TjgxREx0M3JYMG0wcGJLY3UxSTBVNDZwZUZzNWR2YXpyZF9mMUdrbU9XRHAyM3I5TXNHTkNOT05WV9IBigVBVV95cUxNa09oMU1ieDN6UFMyNUhvejVoUTNrclZVVzJ1ekkwSy03SnB1TGV4QVRtZXFFa0VFZ3J6c1ZVYWFRQTlLcWcyd0hRaWVQVGtoLThnOHBka0JJYjIzVFQydGs3VDNvR1o4OWNUREk5VlM0ajhkdlR6NkctRXhlUkhKc0puR1pNeG81YjJnQlZHTlp6VFF0NXNwRlk4a1hoRW85MFNXTk9hb21WTnRiWXdZWUprNjFybzRsQmlQRF94MDNVdVhYcFdZTF9rN1ZjTWk1WFhzQ2tRc1hKSWZ0dHVnSGMyNDg1ZEJRZ3Vnc0ZvRGVIbFg2b0FRbzdBWE03cWktVEQ0ajAwVmNIR2JRajRFLXk4ckZldnExMkdUVWQwcGxUQnQ2N2F6a0psNjBhV202cl9ncTJDZ0dRaGZpYldSNTlSOEdVUGgyRExiWmw4SmE3MU5JcjNaajlQejdRMzVvSG1fZi1vWW9qTl9MUHFIRGNfdkFsTTVEcXBuYnE1WGYxS1lLVkliV1plYlB6alptR0pHM2MxOGJ3YkZLRmpseWNZT2N2RU1Oc0ZNdEVjWjBOM1k3Q05GR2NQSmFzSkhiN1FqNDBCMW9UaGpnWmQyMXROSjFabGJXVG9INUswUEJ3THA3MjFOS01kcy1NZGN0YkZ6NmFlalltdUZleV9FQXVNR0lSWEc1bTA3X2RKYVRiOWVRX1RQZ0VwZFg3UFdUSDRJeXowNEJRR1dCOXh3UThGUjdtZmJlazdYY3VrLXU5Rktsb0x1LWZCbW9VOXdQajF1S2xmcDZfMTk2RUJwYTg0YzJvcVF0b05VQkpISFloUW83c253U0R2amkxUDJYWkh5cDAxUzRpQQ?oc=5",
+     "source": "Masrawy",
+     "time": "2026-11-29T14:52:59.000Z",
+     "seen": "2026-11-29T15:14:05.689Z"
+    },
+    {
+     "title": "مدبولي: الدولة لن تتأخر أبدا عن تقديم أي دعم لأسر ضحايا ومصابي الطريق الدائري",
+     "url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxOM2ZwazJoMG0zRW1RWHpyeG51NjZJY3I3NnF6SkJJc0hBckJOaTZtRHpmckZScW5fb2g4QXJWa1dmX2JTY05QdGgzQWtVbnk1S1htYlJWaDlIdGJILVFfTktmbHY5LVVwNUNhZHFuMUxGNnBiY1FwUWRzTVlqVjlGejM2MzhjY0k0d2xzVGhONU55cnUxTlNnTGRtV3hyUjhCaXY2dEs5MG02RUJhTEMyR2ZDN1FPcldjT1pISmdfbEE0OWNjXy1NTDJDMjdTSG52dnk2alhucHp6aXhsMEpTQWZERXN2TG1zaGVmSmVZNWJmUzYtZmtxUWNFbVV4ZXl3Y2traW96TGQzV3hRd3lxc2Y0SjBHdGFSRERKbXFGVURNX2Y4TktnUmJWNzF3cXRqb3JNOTd6RUloNW43UXRwYjRfOG1wS1lMRWNTS2tzb1JhNTZFbC1QMDgzUWdtZEpRMWZpaXJDLVppYktsOGJTb2xqdVlmejBhaTJUbkxVVGxoYnV6eG1NUXE4SHVJZFE2WEttUHA2aldOY0lROFRaRnhIWEVxdnhPOWQxZWJqUTdDelVVUTZub2RqQzZXSFUzS1U0MFdPLWs4WlV0d256UC1HQnBCWDU4dktrVFBKZ0ZJWHpTZEdFRi1FdDFKNnYtQUdGWDhwa1IwaUVWV3FoSGkyU0U2QTQxNnJwZWp6elBQZlNRUGF5c3hjTTgtV3R2VkxaVjBLNnlPV3M3M1dtak5mSWZ0M3ZkU1dBbGszVkphdFVZRUtBSU1MYUtiLVFHWXJJVkt6YnNVaW9qLUg3UktUY2pBUQ?oc=5",
+     "source": "الهيئة الوطنية للإعلام",
+     "time": "2026-11-29T14:52:00.000Z",
+     "seen": "2026-11-29T15:14:05.689Z"
     },
     {
      "title": "مدبولي: الدولة لن نتأخر أبدا عن تقديم أي دعم لأسر ضحايا ومصابي الدائري",
@@ -214,27 +237,6 @@
      "source": "Masrawy",
      "time": "2026-11-29T14:48:02.000Z",
      "seen": "2026-11-29T15:04:05.862Z"
-    },
-    {
-     "title": "مدبولي: الخط الساخن تلقى 28 بلاغاً بشأن مفقودي «حادث الوراق».. والتبرعات تؤكد تلاحم المصريين",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83U05GZmt5WFJ4NjhaRGlKX0txdVlwREJYRUpwR2JZWmI5VVp6dU1ka0RBaXFwaFFQX0pQRHhNUDFEVmpxcVpHRy1hRnQ2bGVlWHRITktn?oc=5",
-     "source": "بوابة الأهرام",
-     "time": "2026-11-29T14:48:00.000Z",
-     "seen": "2026-11-29T15:04:05.862Z"
-    },
-    {
-     "title": "مدبولي يعلق على تضامن المصريين مع أسر ضحايا ومصابي حادث الوراق",
-     "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxOWWdnMDY3Z3BsRU9NQmlVd2ZxX0xpenRmXzlfVWQ5bUlkMHpPUmtUZF9zamNqZzl6OWI5X1hNV2N1WmdhQ1RLQmljY1VjazAzNE50OW10c2g4RzktSFNKd1NlNVl4R1ktZS1obEo0ZlA4bmV1WjdhMjV1bW1CUnRILWQxS1BkaGU5cDlhQS1xMDNsSkNzaWtFOXJtdmpBdjlwYVJMdENGczJ0MVRKZFkyTmt6Y292WEFEejVUNHp6U3c5X2p4N0N6OHowNWRZbUw1YVBzWHA3UFpmemtNd2NCbTBFT3JYOTExbndYZnpOUXp6LXBxdHc4UXI3bWVtQnZITUZWNjV2a3hnMnlTWk1UamZHSUxSMUZRaDFSd0YtMVR5b1hyRzlDbC11dEtXZ25YeTI3b2k4eWNuekJsZzNJTnZ0bkhMQjM5NEhtZHNkWW9vWUxLR2htaXNiVzRtNnFaWnpzbXBsMlJjaGppWVRkNmx0M0FZVDA5a1FaN2s1WlcybzkzSVA2Z2RrdXZsSGU3M0pkNzR6ZEtmTlhUNHI5NmRHNlZpNzJWdThxZDlsS0hhMzZzeE9NR2x0VkhsVTZtQ1hJZy1EN2FqQUdXN0J1VFVUQmlHcTBSdDNVZ25jcXMtaUZsN0N0TnIzb09PTEVtMHpFS0JvOEk0SlpQeG1CV0FUWXlRajRLS2stMWtSQXVMMF94b2VVaGg1UkdsVTAza0JN0gGoBEFVX3lxTE9QSTFRSFVQemViN3g3dFpmNHVfSkF5aDFlQnhpVzhvMXBJX3BXWG9BbUFKMzR3SzBZbWVrMTh2TmtsU2RXVGNMaVpERXFjVmFZNi1JbWFkMHFXc0JIdnZHS1lrdy1uSVJTSHI3V1F3Z2NoU1hHaDZhclNiWDJJb2VKYTZ5ZFZWb2Z5VnFRekJaSzVzVTREcEZQVVdUUUI1RFIxWWVCWlRya3FpbkViZnpZWGd1aG91TjYycW5IV1pXTDQwVXZnWHdSMUl0QTJQaWZMbHRIbW90U2RlTDlyeXc1SERsT2dxc0lNU0hCS2EtSmNjMy1KTHJjLUl0SVNyM3YtYVVJZEt0cTEtTTNkazRJTkwtWlBpZlRfRndsRlNGWUxZQnFLNkpJTGxRN2E4T2dHazJQSEJpRWNEM3d5eUEtcmU4cVkwdHVGQ2VvdlNjMlpuMmw0QnlEaXZ4bEkxNFMzYUNza0d0Tm9FTW45MlZYZm0xeHgtb0tsbFVGOGZTRjItdl9FeUYwMXJCdWMxZzdiN0pET1FucTJjc3BLWWVOSUFEZmJLUmdtMTlkeGdfUWgzdERFN08xRDNOYW9MWHBEeEdBa1BPYjFmeElDdU96TmpZVmZhTk9MQzhScjhIbmxOancxX2FqanRya1NqWFNZcENGRmZ4RHF4Qjh2bndqa2JYN3NZVmdadEt4SldhaG01SjVrV0w0RmhleHVMYzB2cmp0ODFVTg?oc=5",
-     "source": "Masrawy",
-     "time": "2026-11-29T14:44:17.000Z",
-     "seen": "2026-11-29T14:54:05.843Z"
-    },
-    {
-     "title": "عاجل.. مدبولي: تلقينا 28 بلاغا تخص البحث عن المفقودين في حادث الطريق الدائري",
-     "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxPRE9fNnd0NGlGclhBWmI5MFhBV29rQ3g4dzQ0WWhmNFY1Nm5NWWNwLVQ3dy12VVRHaVRWOF9NMjFoUy1tRGxpOE1FVEVIQkNpV0pZQkdvYVg4UEQ2QmktYVpSVnhmUUpsSFQ4ZDhTT2Y2WjFiRDI4YzlrX3ZxWnN5YzRJMlUtMXVFemt5MUpNMDJLT1VUVDAzOGw2bHBqT1hSR05zUl9PRnhuYkNROWtxUnRxU2ZZTXNGRTZZclAxYXkzU2tIMElydDdGUFZ2ZThLTHExRzMyYy1ySm9tckNLTFM4UUE0dWxibHNHZnFlS29aTkE4YW9qVnBuQUx2N2dVUENSZ3ZCTFpYcWhkY0pZeWNvZE1MRXBCTkJtckhQTlhnckxQQjEycVRtMHpsNlNsSnMxT0FLaUdSZGVlclVxcjVYZWxZakZoeHRHX1ZKWnlCN0tYVnBITkV4Yjd0dnZwamRadFE3Z0JrRGppX0gxdGpDZDZtWHl0NW82bFVHR1V4NkpjTzFIRVRJd0NzbElQQ3dHWjBNaTFjTXdoc0tXSnZ0M3AxWXlKNmdKZktiZkhtQjZTa2lvd01fUVU0SWRxYmVic3hqVFBUTUJad0pDZWhxbDdnSkY5Zk41bUpNV3NiWUhOaURRME5zd2VIMHFnX1g3T3NLeFlua1Z5anA5cVJIY3dyRUo1cTBoYms5d01WOER6QnBjV3hxdVZWb2VHNy1ucllDTk1NazFiMnFabUVfSWJHMDRVd2dIN2hoeldzc003VzRwZg?oc=5",
-     "source": "الهيئة الوطنية للإعلام",
-     "time": "2026-11-29T14:44:00.000Z",
-     "seen": "2026-11-29T14:54:05.843Z"
     }
    ]
   },
@@ -352,6 +354,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "مباشر-الانتخابات الإسبانية: مشاركة انتخابية لافتة تضع مستقبل حكومة سانشيز على المحك",
+     "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261129-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D9%8A%D8%A9-%D9%84%D8%A7%D9%81%D8%AA%D8%A9-%D8%AA%D8%B6%D8%B9-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%B3%D8%A7%D9%86%D8%B4%D9%8A%D8%B2-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AD%D9%83",
+     "source": "فرانس 24",
+     "time": "2026-11-29T15:07:04.000Z",
+     "seen": "2026-11-29T15:14:05.689Z"
+    },
+    {
      "title": "فاجعة الوراق.. النيابة تكشف تفاصيل جديدة عن المتسبب بالكارثة",
      "url": "https://www.skynewsarabia.com/varieties/1907930-%D9%81%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D8%B3%D8%A8%D8%A8-%D8%A8%D8%A7%D9%84%D9%83%D8%A7%D8%B1%D8%AB%D8%A9",
      "source": "سكاي نيوز عربية",
@@ -380,6 +389,13 @@
      "seen": "2026-11-29T14:44:05.841Z"
     },
     {
+     "title": "نتانياهو يقر بوجود \"خلافات جوهرية\" مع آيزنكوت عقب اجتماعهما بشأن تشكيل حكومة إسرائيلية",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261129-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D9%82%D8%B1-%D8%A8%D9%88%D8%AC%D9%88%D8%AF-%D8%AE%D9%84%D8%A7%D9%81%D8%A7%D8%AA-%D8%AC%D9%88%D9%87%D8%B1%D9%8A%D8%A9-%D9%85%D8%B9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%B9%D9%82%D8%A8-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%87%D9%85%D8%A7-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-11-29T14:23:02.000Z",
+     "seen": "2026-11-29T15:14:05.689Z"
+    },
+    {
      "title": "الأردن.. \"حكم نهائي\" بإعدام منفذي هجوم كنيسة حمود",
      "url": "https://www.skynewsarabia.com/middle-east/1907924-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%AD%D9%83%D9%85-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D8%A8%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D9%85%D9%86%D9%81%D8%B0%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%AD%D9%85%D9%88%D8%AF",
      "source": "سكاي نيوز عربية",
@@ -398,13 +414,6 @@
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261129-%D9%87%D9%84-%D8%AF%D8%AE%D9%84-%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%88%D8%A7-%D9%87%D9%88%D9%84%D8%A7%D9%86%D8%AF-%D9%81%D8%B9%D9%84%D9%8A%D8%A7-%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9",
      "source": "فرانس 24",
      "time": "2026-11-29T13:50:49.000Z",
-     "seen": "2026-11-29T14:04:05.355Z"
-    },
-    {
-     "title": "الجيش الباكستاني يعلن نشر قوات في السعودية بعد أيام من اجتماع لدول \"تحالف مكة\"",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261129-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%86%D8%B4%D8%B1-%D9%82%D9%88%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A3%D9%8A%D8%A7%D9%85-%D9%85%D9%86-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D9%84%D8%AF%D9%88%D9%84-%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%85%D9%83%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-11-29T13:44:02.000Z",
      "seen": "2026-11-29T14:04:05.355Z"
     },
     {
@@ -434,13 +443,6 @@
      "source": "DW عربية",
      "time": "2026-11-29T13:04:00.000Z",
      "seen": "2026-11-29T13:24:06.244Z"
-    },
-    {
-     "title": "🔴 إسرائيل: آيزنكوت ينهي محادثاته مع نتانياهو دون التوصل إلى اتفاق بشأن تشكيل الحكومة",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261129-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AA%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D9%86-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%88%D8%AD%D8%AF%D8%A9-%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
-     "source": "فرانس 24",
-     "time": "2026-11-29T13:00:32.000Z",
-     "seen": "2026-11-29T13:04:05.552Z"
     },
     {
      "title": "ماذا نعرف عن القوات الباكستانية التي أُرسلت إلى السعودية؟",
@@ -484,6 +486,13 @@
      "source": "عالم التقنية",
      "time": "2026-11-29T12:47:39.000Z",
      "seen": "2026-11-29T13:24:06.244Z"
+    },
+    {
+     "title": "سقطت ضحيتها وزيرة أسترالية.. كيف تحمي نفسك من هجمات واتساب الاحتيالية؟",
+     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNMlJhQ2Y0ejd5QzFWTHdHRGkwdEFVMjNjWHNxYkZJQmFjOFdKQ25SMjBUbWVvcFJKUnJoX2ZCYkktYk9tSUp4dUdQNkxiS1VXWmR4UjlNcUhhQVYyU25GWWhTRW5nUjkzUmJGY2E0eVNBdl8zbVJNY2xzdVBITnE1b0FWZEhBZVM0Y0FDRzBQVzFWaDBMYTRaRUhSM2JGRk5YWHZ3SlJyU0FVM25vSmFpeUpkbW9Lbk5uS3pKVW9kcDBlYi1QV0FLeno0eWNNVGg4eTBVaWtLbks3aWFEXzI5NGxUeHMwdVA5dmRoTFlHSm1HTnVIZkNOYVlZX0RLYldqVTR4QzJxWTVBNHZ1OUk2N2hROHRRY1NFVW1sWUxIR0w1WHNHQUQ2Qm9lREZMRkRlbXhMVFd1WVBWbEVmbElWTFkybE16bjNySmJN?oc=5",
+     "source": "الجزيرة نت",
+     "time": "2026-11-29T12:46:01.000Z",
+     "seen": "2026-11-29T15:14:05.689Z"
     },
     {
      "title": "ماذا نعرف عن القوات الباكستانية التي أُرسلت إلى السعودية؟",
@@ -543,13 +552,6 @@
      "seen": "2026-11-29T12:44:05.589Z"
     },
     {
-     "title": "فوضى داخل \"ميتا\".. موظفون يكشفون أسرار مراقبة المحتوى بالذكاء الاصطناعي",
-     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQZnVVdWhqMG4zMS12X24yb1E0eExlUXpld082emotbFhscFdwTFZKWmVONXRjU0x0QjVzRFJRTjNaVndDMDNBcVVkNDl6TDgwLUhWQlJkNVJCbzJQS0o1bDBBYXFuc1hfalBGc3FuZjZRVTU5bHBXOFMydmVHNlVzSUtpc2NRR0k4YkJZRjdRQ2VseE9ZenBLaUR5aGtWS2NYUHJBY2Q1NWRfOUZ3eUJJM1JRTHp4V09Xc2E3Z05RUi1SbUFvQ0g0M0ZaTl9DYWRNZUtrTWRVelNkaURMMG5qQWRFOGhQdVlNYzI1djhmNHBBYk80bm9qNllPT2NWZDdBdE1nNVZwSmhNUzU0RkxzZ1pfc20xblJuLWNIemI1RUZPVVJuTS1LV3U0WmRRNFpBRkRSZm55dGxrN2s0TTctbEp4SQ?oc=5",
-     "source": "الجزيرة نت",
-     "time": "2026-11-29T09:37:18.000Z",
-     "seen": "2026-11-29T11:54:05.856Z"
-    },
-    {
      "title": "إيران تصعد وتهدد أمريكا بتدمير شركات التكنولوجيا في فيديو \"التوبة أو الدمار\"",
      "url": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxNdjRWT1FqaUVKNUtVcU91Ny1nU3V1R3hwOF9McFRUbFpHNkF1OUh4UU93cGxYdkhGSGdWMEd6YWRHVURvbktOSUFIaEJhVmZTdElYaEVMV3c0NUt6X2VyYjBGV2tfaDQ4eG80NzJ6NUhvSXZQa01haW8xUWlodjdzMFlRQWczOS1BOWJ6Q19mQjFScllsWWdrUmJhNGtOckZxMm1hRE54QS1PUFluUWlOTDJnZnhsSHg3emtDa1AxWUZDWnpISjdxNVB3Ujl0eHBnTGlQcTJ2YTB3TVdWNGlLd0xvblcyX0c3WFpOb0hHRXdCRERFMC0wSmEzRkdUVTRtQnNwX0ExcS1HYk1nQ1BIOGpYenZQdXEwaEJzTHFkTWV1bEtiTzc0d0pOcnNuUjNqbUxmWGtXSzBLRW4wTENvUnNzSGVSVG1HQ1VXa2JWMmhZOE80eE9pZ0ZrNkl1cVY1dEplQnE3ZDFERG9ZdXB1RXhvU19LakxienFnNHF0d1VCclZYY1JKMkFiRVh3TUFMN3NCYWNSRDRBaTlXcDh3SnBSQ08zVjlIUFNDSGJKLUplZFFnb2dvUENoR2xHdEdIV2JLbnZJdnI1LVpybmFfNXJLNmhQdHZuUTh3U0dOX25CWndBSkwzMnZ4QVBUY2s1aDRSazRXSkdCenRxS2FBcTNSS1hrdzFaUFh4Q1JGOGY0dkRBWXh0anBFX3NqSE9JQ29CMGpoejRCRVByNHBMS1dEanozVnhaNUFLNzRCVG9CaFhHeW1aN2tBS2w0eHlnZi0zcWl5dmZSaU9scGNCMUpTVHdsUHp0MGRaTlZ0MTlwVW9qZGFuY24wYzltdmRtNmNGYnpwcETSAY4FQVVfeXFMT1ZCUGxnNUNVQndCNExFOFA3ckVIOFpNOXZvQ0dtMnNfZzVLS29YNlFGQXFnQ21YZTEtRTZDY3JFZWNrU3J0OTE1QVE1UTZROGp5TG00al9hNThka1k3emJKMjdLcmRVVzM1S0R3d09YUWFTRjlzRW9jZXdlTlVobXgyVEhrT3RlbkdXbVZUdHBKb0h5ZGhCUENGOHZWMnZzRWY0UDJtWUxMbnIxLUl1LWNuSGxfOXNiT0NkMlh2blBENW10eC15WTZLcU5PY1hySEZ5RWxHMXQ4OE9IemRXQkhSOEREOG1PUnJXSS1zd19yWWMzbUkxeksxaTFfUVpMZXFsSTVRZDBzSmpiTXd5WVhzMzlJSFhiUUt1RDJJTTVXREpqSHQzZnRxM3dncnZaeTQ5NkhFZ0s0aS1KZWtKeE54MVozdjhPSTBFSG0ydDNDNDJKMjBzejZfdHUtZGRoV1R5c2hqWGl5Q0lZVEpER2Q0TU9RbHN4Z2tHSk0tTEE4QWNXRFlBVmIzSTQtSUdXeG5wZ3Q0SWNrSHpFYzJZZjI1Yy1xUFhER2JaVmw2dHBwbmo2SFVNR2NYWGltSnNXN19zSWxqNUVWbFdzUTVSdkx2VzhNWWJVNUZPRXBoeHJoZUxaRzZtcjZ3REpwbTFZMVBtVXFDZW9PanBkdmRwd3NTeUtsQTVmT1lpQU01YnYtQW9ib3BRd2pSeHNhckNGVnI0Sko3ZWlwUjV5X3VlYUlOeTlLOXh5UFpEVm5ZQ1VySlVUQU40dkdXa2t2RmFSVXJfMVFObVBrT3dJazN6TGFxZk9qMC1DVndqRV9DVHlfclZLZmhJMHMwbm82TGYwdC0yUmJobko3VTV2dExB?oc=5",
      "source": "Masrawy",
@@ -560,6 +562,11 @@
   }
  ],
  "failed": [
+  {
+   "section": "world",
+   "feed": "news.google.com",
+   "error": "HTTP 429"
+  },
   {
    "section": "tech",
    "feed": "البوابة العربية للأخبار التقنية",
