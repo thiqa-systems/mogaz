@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:14:21.099Z",
+ "updated": "2026-11-29T22:24:21.260Z",
  "minute": [
   "شهدت مصر تراجعاً في سعر صرف الدولار أمام الجنيه في ختام التعاملات، بالتوازي مع طرح البنك المركزي أذون خزانة دولارية بقيمة 900 مليون دولار.",
   "بحث وزير الاستثمار والتجارة الخارجية المصري التوسع في مشروعات الطاقة المتجددة، بينما قدمت المتحدة للخدمات الإعلامية تبرعاً لدعم متضرري حريق الوراق.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 1,
   "impacts": 8,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-11-29T22:14:21.099Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-11-29T22:24:21.260Z"
  },
  "markets": [
   {
@@ -63,9 +63,9 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0945,
-   "change": -0.25,
-   "asOf": "2026-11-29T22:14:59.000Z",
+   "value": 1.0943,
+   "change": -0.27,
+   "asOf": "2026-11-29T22:24:00.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59242,
-   "change": -0.13,
-   "asOf": "2026-11-29T22:15:00.000Z",
+   "value": 59445,
+   "change": 0.21,
+   "asOf": "2026-11-29T22:24:21.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -139,25 +139,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "كرم جبر: ترامب يتسول تسوية مع إيران للحفاظ على ماء وجهه بعد 275 يوما من الحرب",
-     "url": "https://www.elbalad.news/7199491",
+     "title": "أبو العينين: إعادة رسم الخريطة الاستثمارية لمصر ضرورة لمواكبة المتغيرات العالمية",
+     "url": "https://www.elbalad.news/7199453",
      "source": "صدى البلد",
-     "time": "2026-11-29T22:13:33.000Z",
-     "seen": "2026-11-29T22:14:21.099Z"
+     "time": "2026-11-29T22:23:30.000Z",
+     "seen": "2026-11-29T22:24:21.260Z"
     },
     {
-     "title": "أبو العينين: توطين الصناعات وتطوير التعليم والتدريب أساس بناء الاقتصاد المصري الحديث",
-     "url": "https://www.elbalad.news/7199487",
+     "title": "أبو العينين: الاقتصاد المصري قوي رغم التحديات والأزمات العالمية المتتالية",
+     "url": "https://www.elbalad.news/7199449",
      "source": "صدى البلد",
-     "time": "2026-11-29T22:12:08.000Z",
-     "seen": "2026-11-29T22:14:21.099Z"
+     "time": "2026-11-29T22:22:48.000Z",
+     "seen": "2026-11-29T22:24:21.260Z"
     },
     {
-     "title": "الحكومة تقترب من إنهاء من مسودة قانون حرية تداول المعلومات تمهيداً لإصداره",
-     "url": "https://www.elbalad.news/7199478",
+     "title": "أبو العينين: تدريب 5 آلاف شاب على الصناعات المستقبلية ضرورة لتأهيل العمالة المصرية للمنافسة عالميا",
+     "url": "https://www.elbalad.news/7199476",
      "source": "صدى البلد",
-     "time": "2026-11-29T22:09:24.000Z",
-     "seen": "2026-11-29T22:14:21.099Z"
+     "time": "2026-11-29T22:21:48.000Z",
+     "seen": "2026-11-29T22:24:21.260Z"
+    },
+    {
+     "title": "أخبار 24 ساعة.. صور السيارات الجديدة المخصصة لتعويض متضررى حادث الوراق",
+     "url": "https://www.youm7.com/story/2026/11/30/أخبار-24-ساعة-صور-السيارات-الجديدة-المخصصة-لتعويض-متضررى-حادث/7637266",
+     "source": "اليوم السابع",
+     "time": "2026-11-29T22:00:00.000Z",
+     "seen": "2026-11-29T22:24:21.260Z"
+    },
+    {
+     "title": "حالة الطقس اليوم الإثنين 30 نوفمبر 2026.. أمطار ورياح مثيرة للأتربة",
+     "url": "https://www.youm7.com/story/2026/11/30/حالة-الطقس-اليوم-الإثنين-30-نوفمبر-2026-أمطار-ورياح-مثيرة/7636727",
+     "source": "اليوم السابع",
+     "time": "2026-11-29T22:00:00.000Z",
+     "seen": "2026-11-29T22:24:21.260Z"
     },
     {
      "title": "درجات الحرارة اليوم الإثنين 20 نوفمبر 2026.. انخفاض ملحوظ والعظمى بالقاهرة 22",
@@ -167,18 +181,11 @@
      "seen": "2026-11-29T22:14:21.099Z"
     },
     {
-     "title": "مواقيت الصلاة اليوم الإثنين 30 نوفمبر 2026 بمحافظات الجمهورية",
-     "url": "https://www.youm7.com/story/2026/11/30/مواقيت-الصلاة-اليوم-الإثنين-30-نوفمبر-2026-بمحافظات-الجمهورية/7636335",
-     "source": "اليوم السابع",
-     "time": "2026-11-29T22:00:00.000Z",
-     "seen": "2026-11-29T22:14:21.099Z"
-    },
-    {
-     "title": "نقيب البيطريين: مهنة الطب البيطري خط الدفاع الأول عن صحة الإنسان",
-     "url": "https://www.youm7.com/story/2026/11/29/نقيب-البيطريين-مهنة-الطب-البيطري-خط-الدفاع-الأول-عن-صحة/7636865",
-     "source": "اليوم السابع",
-     "time": "2026-11-29T21:52:00.000Z",
-     "seen": "2026-11-29T21:54:21.097Z"
+     "title": "هل تحصل أسرة سائق شاحنة البترول على تعويضات حادث الوراق؟ | مصراوي",
+     "url": "https://news.google.com/rss/articles/CBMiswRBVV95cUxOZGRCLTluZUZTbG9JdmJ6bmhneGlLeS11Vjd1VWZmUVRTSUlJeFVYTU9LVUtXZlZ3NDc1R2h1eHI1RXBLZHk0ZExITFc2OWNxZ0tyNEt1bnlsN1ZOR2JrVmV5Yld3N1BCMDVrVlptSmRLRDZMcHN2UVB6WmEwWnpSMXBLNFNWNUM1WVF2NktqWkNFX0t4MG1PY0NJLUgxRTZ5aURHcDhZVi1hcF9lU0JfdmtZdjlBc0ZLWWt2RHJIMHVnTVhlS2wxeUN3TnJhY3AwcV9TblZjd0ZmdDNyRmkxVlZVX2EtYWZFV1JIUlhKVXJYWk9wbVByeGM0bzZVRzFHay1KSTRXZ0d6dkFDbmlDUi1MWXRlX3FrRHd0N2lLbWdHOFlLTERUSlFKT204T2FVYlZhTlJVemExdTdjNnpyZC03NUVTczlFSlFsLUQ2YTY0LWROcXlXel9fYU5SSzhZMTloUHVfbWJIWXgzZGJkRVZJaWc1OUFMbTBySlBMcVBQbzZzTGhyMjdaMVdmU2ZZVzFzWmdQT2RxMEJ4OFpJdmtYTzVhM3gtUnRTUDd4VzhqeFR4czJXbmo4QnhsZ0oteFV2a1JEYWVkUWFRdlFEdmoyNG1WSzV1bmRrM1FrOFA5cjFaY2hJSWo2OTAxWHp6YXR6TmRYNjhjYThoc1ZmcHp1YUo5MmFnRllGRGlYWHRDVEx5VlNkSXd3SEFQQWM3THNVSHM2elBxeUdGOHZYdUhpaw?oc=5",
+     "source": "Masrawy",
+     "time": "2026-11-29T20:50:13.000Z",
+     "seen": "2026-11-29T22:24:21.260Z"
     },
     {
      "title": "مدبولي يعقد اجتماعا لاستعراض مسودة مشروع قانون تنظيم وإتاحة البيانات وتداول المعلومات",
@@ -223,13 +230,6 @@
      "seen": "2026-11-29T17:54:20.817Z"
     },
     {
-     "title": "الحكومة تعلن تلقي 44 مليون جنيه جديدة من 4 جهات لمساندة أسر ضحايا حادث الوراق",
-     "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxNN1FkMEJ3d0lVZkdxM21nTmFvMWpWbWRoLV9YTFV0bkpQYkNFNEwwYW10VzBwMEZpQjNyb0ZXTjdjSE9Ed0gyUVByanpjajFwYnNEZGZqWjBUT0FNbmpsS2ZZdjdBTmM0eDFCUWgzcnF0U3hhdFpCOTlKa3lXbVdYLU5vX3JJcFRDRTFYTGh2T1MxcEFwd3kwR2NNMVZNWUs3alJrTUxVdFBYYTBOQjNYQVlzSm5xZVY0SDRNUElRbGU2RzlkZ1RWaWctdS1kQ3dPOWMtQkh6WVZJSFVRR25VMFFCRTNaZzlsdHZuWWRlSERWVmtxNml6Rk5KOUlGQWk5SmhWeUpkdi1OanI5Uk9BU1lZb1lvdkw0c1BCNFRkSm1oWDg4MGZwVV9mZndyMUlET2pTRzVNYWljM09hUjlkNEZlWGY5MVQ1bkdpWnJtcnlsMjkwUU9UVjJUOVJpTW9BWThsRlA0TDVkbkF0Q3RQWXJoakQwdVVPSXJaVTdmeVRtTXh0YXBNZ0RsQll0bzZFdkkwRDJueFMxeHo2RVA5V3pBY3EwZEVBRENOaC13cnFVbmEtR2NVdWxxTDZZZDI5ZDREM0ZtYVVycUVkTXRfRVFieS1QZFpOd2xuckNNa2lSS0Z3WjJfOGNHUEtuS3otUy1ZYjFndnRGaDl2SEpmaXJZMWFIX2Q1MXZvb1Q4Y0dPT2JTTHEyN21uYWhFUnBZTXVwbTlvZ2lnNDhMNHJEaHhUbDhPN3RJMk43Z2lDc2ZPRzdxOFNvQlVBbTh4UzNFeDFjVUpPVUE1eVI3RnRxbTk3ZWhldV94UEdKZdIB8gRBVV95cUxPV1VCQndKRUlCaFBqZDF4TW9aNktCQVJPaEV5YVYwM2pLb245THlYVzJ5ajY3T3pGRC1OSFA3R1FFRV9BX2tXZE5XRlgwX1dzb042TVg2R0xKcU1XT3h0S0dvUHpFdWl4YmFpQ2VKdF9LWjhwaDRjVE9sQjVCUUx6d2lJS29pVVNQMjJ3Y0ZxNHM4aFFtRk85MnlZLVhCc2pjNjF5eEF5cmU0QXpYM2ZQZFNhaVhxZHI2dkljRy1iQWNpcGtrUmx5SHB6M01OenNvX2dyTG16Q01hb0liTlA4QjFRUC0yenNzdkFfLU1RQVNpV2ppVnBQOE5nUVpCYVJyNzFPLXhwa3djVTZDTU4wajRlU1RnMDBpSTJGNDRlS1l5VjlZaVEzb0ptWl84SGw4dnNxRmFUaDNIbWE0MWRTajJjSlJSSVY4V2pheEpIWndzRzJqaHV2NzgtckJqaVRmc21BZGxRQTFJOWV4SWlDVFhrTG5oYlYxWjNzSXpnbVBQVnd1aDBfUVY1Wl9QdzBhalhWUVVSbXlPNlpzRnVaZDBSaFZPbkJtTlo5dW5aWlNGT0JDWC1ucGgycVFiTlYxSzliVEZoSUVaYmVtR2N6dFVfVF9FcGh2OGotT0hva21aeVc4X0ZwUHdrblRxOGtyb3gyUlZTNGxGblFZZjgzcE9Jb2xmZEdUYnJGYmVvMDByLXNXM0dxTXQyQXY2RUU1azl5Yk80QUlxM0R0VUU1UVR4YXZCUGFJblJ3MHc2TEh0WnNCX2FkVHRMa0ZEVnVFdUV5WWw3MDdPSXl6LWJSM0p2ODBlSURuaklTUU5VTlpYZw?oc=5",
-     "source": "Masrawy",
-     "time": "2026-11-29T17:36:01.000Z",
-     "seen": "2026-11-29T19:54:20.770Z"
-    },
-    {
      "title": "14 توصية من مجلس الوزراء خاصة بإجراءات الحد من حوادث الطرق",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pZDhFWDFIQ2htdDdLc2xnT3VjRWE1c1NSX0Y3SExXSTVBNzF1a0ZIYS02bW9uTk1xVlFGb1gtWHJMeVpiN2s5MkFTeXdyd3J5NnBYRWstSno2T0F4ZmlR?oc=5",
      "source": "المصري اليوم",
@@ -242,6 +242,14 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "التحالف يعترض صواريخ ومسيرة أطلقها الحوثيون، ويشترط موافقتهم على خطة سلام أممية لوقف الحرب",
+     "url": "https://www.bbc.com/arabic/articles/cvze7wxd652lo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-11-29T22:17:00.000Z",
+     "seen": "2026-11-29T04:13:27.476Z",
+     "impact": "تلقي التهديدات الموجهة للموانئ الإقليمية بظلالها على حركة التجارة وسلاسل الإمداد وأسعار الشحن البحري."
+    },
     {
      "title": "رئيس الوزراء الإسباني سانشيز يقر بالهزيمة في الانتخابات",
      "url": "https://www.bbc.com/arabic/articles/cmp3vqg9641zo?at_medium=RSS&at_campaign=rss",
@@ -319,13 +327,6 @@
      "source": "بوابة أخبار اليوم الإلكترونية",
      "time": "2026-11-29T17:46:38.000Z",
      "seen": "2026-11-29T21:34:20.963Z"
-    },
-    {
-     "title": "تعز: هل بات خطر المجاعة محدقا باليمن؟",
-     "url": "https://www.bbc.com/arabic/articles/c9j3ky33py4no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-11-29T17:40:05.000Z",
-     "seen": "2026-11-29T17:44:21.319Z"
     },
     {
      "title": "البنك المركزي يطرح أذون خزانة دولارية بقيمة 900 مليون دولار",
@@ -481,6 +482,13 @@
      "seen": "2026-11-29T18:24:20.702Z"
     },
     {
+     "title": "تعز: هل بات خطر المجاعة محدقا باليمن؟",
+     "url": "https://www.bbc.com/arabic/articles/c9j3ky33py4no?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-11-29T17:40:05.000Z",
+     "seen": "2026-11-29T17:44:21.319Z"
+    },
+    {
      "title": "نتنياهو وآيزنكوت يقرّان بوجود \"خلافات جوهرية\" عقب انتهاء مباحثاتهما",
      "url": "https://www.bbc.com/arabic/articles/cwe9krrp88yzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -494,14 +502,6 @@
      "time": "2026-11-29T16:52:37.000Z",
      "seen": "2026-11-29T16:54:20.575Z",
      "impact": "تساعد التقنيات الحديثة في الطاقة الشمسية وتخزينها الشركات والمستثمرين في مصر والمنطقة على خفض تكاليف الطاقة المستدامة."
-    },
-    {
-     "title": "التحالف: الحرب في اليمن قد تنتهي غداً إذا وافقت جماعة الحوثي على خطة السلام الأممية",
-     "url": "https://www.bbc.com/arabic/articles/cvze7wxd652lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-11-29T15:44:55.000Z",
-     "seen": "2026-11-29T04:13:27.476Z",
-     "impact": "تلقي التهديدات الموجهة للموانئ الإقليمية بظلالها على حركة التجارة وسلاسل الإمداد وأسعار الشحن البحري."
     },
     {
      "title": "6 هواتف آيفون جديدة مرتقبة في 2027.. عام استثنائي في تاريخ أجهزة \"أبل\"",
@@ -556,12 +556,6 @@
    ]
   }
  ],
- "failed": [
-  {
-   "section": "egypt",
-   "feed": "اليوم السابع",
-   "error": "fetch failed"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
