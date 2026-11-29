@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:03:28.040Z",
+ "updated": "2026-11-29T02:13:28.095Z",
  "minute": [
   "تستقر أسعار الدولار في البنوك المصرية تحت مستوى 55 جنيهاً، بينما تستهدف شركة ناوي مبيعات بقيمة 270 مليار جنيه خلال عام 2027.",
   "تشهد المنطقة تطورات أمنية وسياسية تشمل اعتراض صواريخ بالستية في السعودية وتوترات بحرية قبالة سواحل اليمن ومفاوضات لتشكيل الحكومة الإسرائيلية.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 1,
   "impacts": 8,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-11-29T02:03:28.040Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-11-29T02:13:28.095Z"
  },
  "markets": [
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59215,
-   "change": -1.09,
-   "asOf": "2026-11-29T02:03:24.000Z",
+   "value": 59254,
+   "change": -1.02,
+   "asOf": "2026-11-29T02:14:27.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -139,6 +139,27 @@
    "title": "مصر",
    "items": [
     {
+     "title": "ستاد المحور: إسلام عيسى يعود لتدريبات سيراميكا كليوباترا بعد إصابة الصليبي",
+     "url": "https://www.elbalad.news/7198224",
+     "source": "صدى البلد",
+     "time": "2026-11-29T02:11:10.000Z",
+     "seen": "2026-11-29T02:13:28.095Z"
+    },
+    {
+     "title": "بعد رحيل سامي قمصان.. المقاولون العرب يستقر على تشكيل الجهاز الفني الجديد.. وطلعت محرم مديرًا فنيًا",
+     "url": "https://www.elbalad.news/7198223",
+     "source": "صدى البلد",
+     "time": "2026-11-29T02:07:55.000Z",
+     "seen": "2026-11-29T02:13:28.095Z"
+    },
+    {
+     "title": "بعد مأساة دائري الوراق.. دار الإفتاء: مُخالفة قوانين المرور وتعريض حياة الآخرين للخطر حرام شرعًا",
+     "url": "https://www.elbalad.news/7198222",
+     "source": "صدى البلد",
+     "time": "2026-11-29T02:06:46.000Z",
+     "seen": "2026-11-29T02:13:28.095Z"
+    },
+    {
      "title": "مواعيد قطارات القاهرة - الإسكندرية والعكس اليوم الأحد 29 / 11/ 2026",
      "url": "https://www.youm7.com/story/2026/11/29/مواعيد-قطارات-القاهرة-الإسكندرية-والعكس-اليوم-الأحد-29-11-2026/7635550",
      "source": "اليوم السابع",
@@ -156,27 +177,6 @@
      "title": "تجارة عين شمس تواصل فتح باب المشاركة في مسابقة «الطالب المثالي»",
      "url": "https://www.youm7.com/story/2026/11/29/تجارة-عين-شمس-تواصل-فتح-باب-المشاركة-في-مسابقة-«الطالب/7635109",
      "source": "اليوم السابع",
-     "time": "2026-11-29T02:00:00.000Z",
-     "seen": "2026-11-29T02:03:28.040Z"
-    },
-    {
-     "title": "خلاف على أرض يُشعل معركة بالرصاص في دار السلام بسوهاج .. وإصابة 3 أشخاص",
-     "url": "https://www.elbalad.news/7198218",
-     "source": "صدى البلد",
-     "time": "2026-11-29T02:00:00.000Z",
-     "seen": "2026-11-29T02:03:28.040Z"
-    },
-    {
-     "title": "هل صلاة التوبة تغفر جميع الذنوب حتى الكبائر؟.. الإفتاء تجيب",
-     "url": "https://www.elbalad.news/7197825",
-     "source": "صدى البلد",
-     "time": "2026-11-29T02:00:00.000Z",
-     "seen": "2026-11-29T02:03:28.040Z"
-    },
-    {
-     "title": "الثلاثاء.. فتح باب الاشتراك في مشروع علاج الصحفيين وأسرهم لعام 2027",
-     "url": "https://www.elbalad.news/7197767",
-     "source": "صدى البلد",
      "time": "2026-11-29T02:00:00.000Z",
      "seen": "2026-11-29T02:03:28.040Z"
     },
@@ -242,6 +242,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "بيانات جديدة من الأقمار الصناعية تُظهر مدى سرعة غرق بعض المدن منها الإسكندرية",
+     "url": "https://www.bbc.com/arabic/articles/crz6q98llq0do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-11-29T02:01:38.000Z",
+     "seen": "2026-11-29T02:13:28.095Z"
+    },
     {
      "title": "سعر الدولار على مدار الساعة.. 54.75 جنيه شراء الأخضر فى بنك كريدى اجريكول",
      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxOTGtoYk5LYXBDZlZKSE9fMUZRS1NnTFlpaENzUUVnMTVvaWJJTzVvUnpaWmFoNlRYekJzX1RabkhoejlMWXRYS0lhRGFoTWNWMlZrYXA5TnA3M21oZE9MVkNUakdVWFIyUnBRZm9mSU00cUxNRWEwY0UzaWZoTWk2cUVETENVYk5ucFRXMHp2VGtVaGFVc3hOSVJPWk0zY2gza09JU2dKcTVEVFRtRjdXaUNUd2JPd3NreVJTa1k0SF9sdTZVbzV3Sy1KVkF5VzBEbThTcm1WcHJyVTk3Nm0wS0hjRzQwNE93b3hVYWd1R0JyM1FLTzVsa1hzYThDaXpUMzY2c2tJVFdTdjJpeUhZd05Ob2FPZG5wUWItRzFkamkxT0NvTFpXTnByWnhMNEdDUVU3VjFmZHBoU3RuRjFvQUxsT1FlLXkycTlIUE8zUG9rZHNBd0JrMnAwcXgyYlpMVVdPRHdQblNyN3B6YThya3k5Ni1hb1FpQkNuVi1HWDB1ZUpnYkZTczFXZ2YzTmx1aGZEStIBjwNBVV95cUxQRTY3QS12UVFPSU96UHZ3aHBIX1dpeU1zMXEwWVlhRExEUENnWDkycVBQenBGanFQZlA3bDdLalFKbVNuNThsSklxVGhLYzJtM1FrcDFIQnZub1FtUVY5ajNqYVVjLWJ4ZlY1eHUxTXZyOGk1UExEU29mbXBQaEFwMWtQM3JVU0FoZkpCa1djUEt0a1hQOG1oeF9Zcnd2V3otQlE5dllzWFkyNzNLdjZCNGpSc2h2Z3lZaE9wcUVBenAwTVVXU243ZEgzNkJKcmFBeFZiNmplRGxfc1RRQ3c5RW8wRkp4Z2VYakdJS3I2SmVjNVlGYkU2REZhcHJGSVF5NDF1ay1qbkdCWlNLS3RkMmhvNDRxMU5VZmhha1dYRzNjOTJwTl9LdHN0MmV4Y3BTN0hpRUhXU1l4NXQwbTZIUEo5UWV5b3ZDUnJ6UUFHYkFablJzVlM4dmlWRWdOLWNFN2VGUFNKSk9uWmdZODJnOXpMWnNXblNPLWs1X1BJb3ppbzgtWG9HTjR6dDItbmM?oc=5",
@@ -334,13 +341,6 @@
      "time": "2026-11-28T18:09:32.000Z",
      "seen": "2026-11-28T07:09:11.087Z",
      "impact": "يهم قطاع الأعمال في مصر لصلة استقرار الأوضاع في اليمن بحركة الملاحة والتجارة في البحر الأحمر وقناة السويس."
-    },
-    {
-     "title": "مقتل 10 طلاب على الأقل وإصابة 110 أشخاص إثر انفجار قرب مدرسة شرقي أفغانستان",
-     "url": "https://www.bbc.com/arabic/articles/cx30g6mq5y9mo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-11-28T18:04:01.000Z",
-     "seen": "2026-11-28T09:29:42.028Z"
     },
     {
      "title": "«أودن للاستثمارات» و«ألفا لإدارة الأصول» تخططان للتوسع في البورصة والعقار والمعادن والملكية ...",
@@ -528,6 +528,13 @@
      "seen": "2026-11-28T22:22:14.584Z"
     },
     {
+     "title": "مقتل 10 طلاب على الأقل وإصابة 110 أشخاص إثر انفجار قرب مدرسة شرقي أفغانستان",
+     "url": "https://www.bbc.com/arabic/articles/cx30g6mq5y9mo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-11-28T18:04:01.000Z",
+     "seen": "2026-11-28T09:29:42.028Z"
+    },
+    {
      "title": "شراكة ليبية - أوروبية لتأمين الحدود البرية والبحرية لمواجهة التهريب",
      "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxQLV85cXZUNU5yb3k5d1ptV3AtRzdxTFJoelZXZU9JSW80MjQ3dkVGX0Y5ZUVwd2ttMEI4Tk9ZZXgzMmI1b2JwU3hVVVlGa2hhc0swdUNRZFZWTVROOWMzZllXTno1M0pBdXhla2VySW5CZlcxME1Sc05DQVZiZVNtQUptQU1QcUM3bnV6bVZ5REhVN3JNMW1CSk1YenI0UHB1ZUdtQ0VBSzBTdkh2VEY4YXBKdjk4U2tyY0JfdFpnWFdxbWFTck5uclJKbzFPWEFubFIyR0VPaEF6cVlMU3MxWDBzTHByVDd5a2ZMMDRLTTAxLUEwUi1MNmNOekFQQ1lOU0g4eUFUYTAtX0ZlMjQtcmZGcFFHWjd4WjBMZGZ5Mm1NZGRqS1hWaG5MRnRiOW1PT2NadElPWHpKTTg5VUM0b0NDTWozVEJiVEZvMG5yZHY0SGJEY2lQWmJCMTFCcUV1NHF6WnRQWWFhUzFBV0NIcEdPTlNGN09sNGljLU9FUDVxRzdrV0wyUGxod0V5WVBsRXEzQW52UkxkQkE4cHFpNDgxdWdab1NkY0xEM19xMXVyaTMxaVZSYVl1a2F0Nno0ZTItOS1zbmM5Tm01THdoeHhONFl0SHNFTTA5Q0xtRDZxMDdFcDZtLTlCYmdkUlMwWU1iQVVqcVZFcWNhYmRiazZtcEdQckFnbExQX19mT2dtdk16SzB3eldSMzNTM3NwVE1SQ0NUUDg0aWV3bjRLbjQzOUVkR0xUZFRtWllYdEIwZXpVZFNYWDhQemo3c3EtNldWZFBhRk1QU1prUDdyc3N0Vl9fa1hwRlFiMHN1b2pST1h3M2ZjVXhmLUc2VEliUVJKN0lJMkZoeGxtcnNnYm9EX3VLVHc?oc=5",
      "source": "الشرق الأوسط",
@@ -557,13 +564,6 @@
      "time": "2026-11-28T17:09:41.000Z",
      "seen": "2026-11-28T17:12:01.687Z",
      "impact": "يهم المتعاملين في الأصول المشفرة في مصر للاطمئنان على جاهزية إجراءات سحب الأموال بعد حوادث الاختراق الرقمية."
-    },
-    {
-     "title": "تحذير دولى خطير.. الذكاء الاصطناعى يقترب من كسر شفرات البنوك والحكومات",
-     "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNR3RoRVRmRTV3UkcxTElSZUlJdnpBU3lUY3NfdDdKOGhvVUVxaGhmdERYSlZDaFQ3dm9HTE1Gbm5mX0pyRUp2TWxNc3VXdGR3MmNyU2tULTFqRzgtS2FQSVQ5c19uNmY3Z2c1bl9vaXlFYjBrLVVzQmtpSjFQOGV2QTZhdllEVklBNnlnR19KSUlpMWlGUDY4c19jcVIwQUplZ21ZcnNjLVhWSGpqb0xJV1ZpVENPbVlzelBQaDVCOElYOEJXSFg3WXRtNGNzeWNaQl80bTE0TUdmYV8yazhrZUhxbUpobzl6TmxFdlozd2k4RWpYZ194REQ2TXBoY1ZlRzZsTmFxZ29ERkVNaWxtLWJpdF9JUVRrWVp5alduUXlCbUprZlJDRXotYzF1d3J5MkRHY1dhekdSUUwzcS1WdmZ4M2ptVExUNi03ZTRDbjNTeWdWMEg0VXBZeGJaV05FN1JDTllXMWhDTm9RbGZrUFZic2wyYkFyYld1TkwwQy1jZngySkhkX3BJeU53NkRCUndtZ3QxSXlDT2lGSGNFQjBmOWotTHFuLWEyTE5yOEJtbnplWW1TSnJZQVhGVFR0cVdiSC1RMGNQLTVMSWZUODVlRmdIZW8xcUZHcGpsVlRYU2poeTFYbUQ2NEVpbG_SAeoDQVVfeXFMTlh5V0F6aDNmczVSQVdIS3lmYWN5NDBDREZ3eDFUa3o1UUg3S3pJbjZucHJsdmd2Y3Z3X1pOMTd0bm1Ec1NWNmo2b2NuQXhITnp4YWIwR0FhQkk0T0RmLW9rY3hTd0tmdU5NWk9sTnA5U2pTOHFEcEdQNjU3RjVhbTlqaE9HVTBFVEJTcWp6bTY3eGI1czg4dHFtRWE2ODNPQmJOZEtLdE4tWk1WV0pLU0ZKVFNONU9QdmhVYWF3djJHYzdIaU81Q0lsUkdhNlpqaldwSDlaR25wdUlmbFRld0pHTG1WdUNkNG9HMVBMM3RxcE5ObDRYOXl2T21YODZPY1psYzJDYUNPUzdTZHl6XzZCa2dScjhLRmRvLU16WmdXbzFRUV9vY0hZaWF6V1poLU1YREJxY2tjYjltRXhWa3p0VmZob3gySHotNkJMSTFCYXp4S2tSSUtNeEptalhRQWVDWURRMlNLeFo2bTMybnJCblU5WF95TDZMb1VWSEVUSTdtWU05YS1yejJqYklCZGY3WnllWEVneFYtalJ3dXBkNGdMV19JVWUyQkxSdnJoU1BuTWo4eUE3LUJ5Skw5QWZ6a3ZBUHZ6d3N6R3dicUJMUjQxdm9CTk5ZQnpCalU1dktPXzg5TVlQZw?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-11-28T16:52:00.000Z",
-     "seen": "2026-11-28T23:32:14.308Z"
     }
    ]
   }
