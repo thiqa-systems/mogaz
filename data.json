@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:14:21.304Z",
+ "updated": "2026-11-29T17:24:21.058Z",
  "minute": [
   "شهدت القطاعات الاقتصادية والصحية في مصر متابعة حركة تداول البضائع بالموانئ وأسعار صرف الدولار، إلى جانب توقيع اتفاقيات لتعزيز خدمات الرعاية الصحية.",
   "نفت وزارة الصحة المصرية الشائعات المتعلقة بإخفاء أعداد ضحايا حادث الوراق، بالتزامن مع تبرع هشام طلعت مصطفى بـ 20 مليون جنيه لأسر الضحايا.",
@@ -9,7 +9,9 @@
   "at": "2026-11-29T17:04:20.358Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-11-29T17:24:21.058Z"
  },
  "markets": [
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 60061,
-   "change": 1.25,
-   "asOf": "2026-11-29T17:14:21.000Z",
+   "value": 59806,
+   "change": 0.82,
+   "asOf": "2026-11-29T17:24:32.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,25 +139,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "إسرائيل توسّع نطاق الضغط العسكري على حزب الله من الجنوب إلى البقاع الغربي",
-     "url": "https://www.elbalad.news/7199042",
+     "title": "التنسيقية تناقش مستقبل العملات الرقمية في مصر بين الابتكار المالي والتنظيم",
+     "url": "https://www.elbalad.news/7199062",
      "source": "صدى البلد",
-     "time": "2026-11-29T17:12:50.000Z",
-     "seen": "2026-11-29T17:14:21.304Z"
+     "time": "2026-11-29T17:23:05.000Z",
+     "seen": "2026-11-29T17:24:21.058Z"
     },
     {
-     "title": "أسعار الأسماك اليوم.. الجمبري الجامبو يسجل 671 جنيهًا والسبيط يتجاوز 380 جنيهًا",
-     "url": "https://www.elbalad.news/7199060",
+     "title": "وزير النقل: الدراجات الكهربائية «غير قانونية».. ودراسة لتنظيم استخدامها «حال وجود طلب جماهيري»",
+     "url": "https://www.elbalad.news/7199082",
      "source": "صدى البلد",
-     "time": "2026-11-29T17:12:42.000Z",
-     "seen": "2026-11-29T17:14:21.304Z"
+     "time": "2026-11-29T17:21:50.000Z",
+     "seen": "2026-11-29T17:24:21.058Z"
     },
     {
-     "title": "مؤسس حملة التضامن مع فلسطين في اسكتلندا: إسرائيل فشلت في قمع التعاطف العالمي مع الفلسطينيين",
-     "url": "https://www.elbalad.news/7199063",
+     "title": "مؤسس حملة التضامن مع فلسطين: الرأي العام الأوروبي يرفض الجرائم الإسرائيلية",
+     "url": "https://www.elbalad.news/7199071",
      "source": "صدى البلد",
-     "time": "2026-11-29T17:12:27.000Z",
-     "seen": "2026-11-29T17:14:21.304Z"
+     "time": "2026-11-29T17:21:28.000Z",
+     "seen": "2026-11-29T17:24:21.058Z"
+    },
+    {
+     "title": "مدبولي: الرئيس السيسي يتابع إجراءات دعم متضرري حادث الوراق أولا بأول",
+     "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxPWUoycmdvLWxSZUxSaWlkdWlzUkduWDdBZWZBd3M0Z3k5bkdadHpEamZLdzVGS3JoeUlvVURRWE1ka2swUnVIajNuQjluVkc4VGhEUmQ2RHlSY1ltY1kwS2szQV8yckwzRjJGLWNSTk9SVzZUajFVV190QmN5QWh1dHZ0VWpGXzB3cG95eEJVUWZIYk51ckZHaENVdHVUNFhVajFnWVR2MFhXRlBMZy14cFVfVlZaeENISHJVeEVwWDNDQ0YzWEhnQkRyZGp4d0VVVXBOWS1PcnU0dU82UGlBaFgxVGdMOXhhNDZISWhmdXBXVjU2UDBUdXFEWERsV2pLQkRlS0w0UXBBTHZuTHktOThqUy03NWdYc3ZKRlQ1akd5ZlV0UGpudnhLZEQ0dWxFSTNGaDlvMTA3ZGJBbHlvR2xPV1lFZ1pIOGdNS0NnLWxEVjhnelVKUVZCLTRLWWE3Mk5TbWdBOHMyNlZWako0SGROYVh2SWN0aG03VUJQU28tNUhacXNZZkw3LUlPSGh4R0hlLVd6ZXFwX2hWeFF5cV9RSTVOVWc0Tms5cUtsNXE1eW1MMnlmdndxTzBzUG9aM3ZXaTBfYjh5bWctZUh5Vl9Vem5aSU5vak1iVHM3WE51YlJsVElyYW5IckhONEx3dG5mUGVBSTF5bjdqNzEwZkJwTmpFR1FqOS00NVVzTU9Ca0t2V21iNGpIVU1wMFM3UmJKOWpkdFBvRHBOZWQxdmJNSmZaZEFJMnUyVWdJM3BFbzRlYktlbVpn?oc=5",
+     "source": "Masrawy",
+     "time": "2026-11-29T17:13:33.000Z",
+     "seen": "2026-11-29T17:24:21.058Z"
+    },
+    {
+     "title": "وزير السياحة يشيد بالتعاون مع واشنطن فى استرداد الآثار",
+     "url": "https://www.youm7.com/story/2026/11/29/وزير-السياحة-يشيد-بالتعاون-مع-واشنطن-فى-استرداد-الآثار/7637066",
+     "source": "اليوم السابع",
+     "time": "2026-11-29T17:07:00.000Z",
+     "seen": "2026-11-29T17:24:21.058Z"
     },
     {
      "title": "هشام طلعت مصطفى يتبرع بـ 20 مليون جنيه إضافية لأسر ضحايا حادث الوراق",
@@ -171,13 +187,6 @@
      "source": "اليوم السابع",
      "time": "2026-11-29T16:52:00.000Z",
      "seen": "2026-11-29T16:54:05.425Z"
-    },
-    {
-     "title": "وزير الخارجية يلتقى بالعاملين بالكادر الإدارى بوزارة الخارجية",
-     "url": "https://www.youm7.com/story/2026/11/29/وزير-الخارجية-يلتقى-بالعاملين-بالكادر-الإدارى-بوزارة-الخارجية/7637043",
-     "source": "اليوم السابع",
-     "time": "2026-11-29T16:39:00.000Z",
-     "seen": "2026-11-29T16:44:06.077Z"
     },
     {
      "title": "14 توصية من مجلس الوزراء خاصة بإجراءات الحد من حوادث الطرق",
@@ -227,13 +236,6 @@
      "source": "Masrawy",
      "time": "2026-11-29T15:20:10.000Z",
      "seen": "2026-11-29T15:34:05.780Z"
-    },
-    {
-     "title": "مدبولي: مجلس الوزراء ناقش اتخاذ إجراءات جديدة للحد من حوادث الطرق",
-     "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxPQk9sWTdBaTM5LUVrUHdIRTd3UU40cnRyMmRtT2pHVXJIU0JtbFJjVGZuQ1ozczFNVnR0RlBzSzM5MjBmdURZY2tSX1Uxem1EOWdGcUd6VWdGOWxmOGNfNXZscUZRMmd6RnlTcXkzWTVfbXVkbHZIYmp2RnBjQXBScEZBbW9LcnNHX25USml4NzNxUGlfWlp3NU9NNnZialJJZHhEdXNLRHpGRDhQM0tySHlKVGo3VGQwMDVYbVNQZlRsRVNvSmNISUtyQ1N1SGRCZFU1TVJlUUgwYlRYRl9aSzlIRE9seGFWMHN1TlNjcWlQRTFuczdoWjZGRWdMbjMyV01wdjN1eEh1STBaVjNKUndyYk9ERVVERDY2bEJqMWtWaFZfMEZfZXlzZnpJSWZ3QTI5cTYtTjRkVlVfZnlTbjhrY2lMalBxMXVkclZWWVI2aEJERDRsLUZ0YzJyVVVkYzd3VDhDcnNNbVZIaWtQcmhsYnZUR2FXNEN2WkU1ck0yVS1ZcUtjcGdWbnNISmpiellNYTd6UjhTRDUyVFVJR3JDc3dRakU1MGNQQXl1YWFSQjZ2cXJ1MEdZQmQzc0hUOFFfUUFsdFd1bzdxTEFtZGFjQVBSRGR0VnNNeXJmS3B1Q2RYRmU1MUJfVnd0b0Mta2pUVlNZS2M2Q19Oa3NYaDB3MTVCVG1VQWo5Ym41YkgzeUVDVU0zMTBB?oc=5",
-     "source": "الهيئة الوطنية للإعلام",
-     "time": "2026-11-29T15:09:00.000Z",
-     "seen": "2026-11-29T15:14:05.689Z"
     }
    ]
   },
@@ -241,6 +243,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "البنك المركزي يطرح أذون خزانة دولارية بقيمة 900 مليون دولار",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EeTRsN28xSDJOQllsVk43RjFHa0Q4WGJtN292Qm5GSW5sZ2doY0lDU2ZvQW1IWUY4VGFkaHZaQlBOQzZDTER4RlR1cE5JMTVsN1JnV0lB?oc=5",
+     "source": "بوابة الأهرام",
+     "time": "2026-11-29T17:16:00.000Z",
+     "seen": "2026-11-29T17:24:21.058Z"
+    },
     {
      "title": "نتنياهو وآيزنكوت يقرّان بوجود \"خلافات جوهرية\" عقب انتهاء مباحثاتهما",
      "url": "https://www.bbc.com/arabic/articles/cwe9krrp88yzo?at_medium=RSS&at_campaign=rss",
@@ -339,13 +348,6 @@
      "source": "اليوم السابع",
      "time": "2026-11-29T14:00:00.000Z",
      "seen": "2026-11-29T15:24:05.943Z"
-    },
-    {
-     "title": "البنك المركزي يطرح غدا أذون خزانة بقيمة 900 مليون دولار لأجل عام",
-     "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNekg5YktZM0tJaF9UaXlrdGhLbDhFbW0wbWc5a2FXa0RXSGZseVNKdkxqbFRlN0o0YzVxUjFLaVdSY3NOc2VUOGVWbV85YmRXNUw2QUFpSzZ1bUlIXzFQM2hyZ3U1ZmxzNFJyRjUyLXhJbGZiY2N6RkdOSWZiblNUNVh3TjBuMU1wVzVLUUJQOXJOQXF4dVktNjZYdDZlYVZ3WndiVlBCcnBwbWdHX0MtWEtyOTRlWmFxV1pRbmNueUEzYXFocHhQNU9ibURvZDJYZnRMRWdYZTZKZFR5cTVfODVXVGwxdHFaUXFSYTJRb1FUUFBnb0dyQWc1aDJJbUk0YkxYS1VRYWNRWm84Nmc0bWNmbGZBZjN5ZGlrX2VsdnExTmZsMXhQb1ZnLW9jcVY0a09XOEhWMjVOVHVsVnc2ekZOcWxlVTNmWEN2RXozYUlvQnZkMnc?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-11-29T13:54:24.000Z",
-     "seen": "2026-11-29T14:04:05.355Z"
     }
    ]
   },
@@ -368,6 +370,13 @@
      "seen": "2026-11-29T17:14:21.304Z"
     },
     {
+     "title": "استغلال الذكاء الاصطناعي التوليدي ووسائل التواصل الاجتماعي للتحريض ضد المهاجرين واللاجئين",
+     "url": "https://www.dw.com/ar/استغلال-الذكاء-الاصطناعي-التوليدي-ووسائل-التواصل-الاجتماعي-للتحريض-ضد-المهاجرين-واللاجئين/a-80063497?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-11-29T17:05:00.000Z",
+     "seen": "2026-11-29T17:24:21.058Z"
+    },
+    {
      "title": "النيابة الجزائرية تطالب بسجن صحفية عامين بسبب تصريحات حول\"رجال الفجر\"",
      "url": "https://www.dw.com/ar/النيابة-الجزائرية-تطالب-بسجن-صحفية-عامين-بسبب-تصريحات-حول-رجال-الفجر/a-80091190?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
@@ -380,6 +389,13 @@
      "source": "CNN بالعربية",
      "time": "2026-11-29T17:01:48.000Z",
      "seen": "2026-11-29T17:04:20.358Z"
+    },
+    {
+     "title": "عيدروس الزبيدي: الحوار هو السبيل الأمثل لمعالجة الاختلافات",
+     "url": "https://www.skynewsarabia.com/middle-east/1907941-%D8%B9%D9%8A%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D8%B2%D8%A8%D9%8A%D8%AF%D9%8A-%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D8%A8%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D8%AB%D9%84-%D9%84%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9-%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81%D8%A7%D8%AA",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-11-29T17:00:35.000Z",
+     "seen": "2026-11-29T17:24:21.058Z"
     },
     {
      "title": "الزبيدي: الحوار هو السبيل الأمثل لمعالجة الاختلافات",
@@ -419,6 +435,13 @@
      "impact": "يهتم به المستثمرون والمحللون في مصر لمتابعة تأثيرات تقلبات العملات الإقليمية على الأسواق."
     },
     {
+     "title": "الإسبان يصوتون في الانتخابات العامة وسط منافسة محتدمة لرئيس الوزراء سانشيز",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPUHFCaTdXUGJOajdneTFOTkQtb0J3RVBVb0R3ODVTallMVWNFN0prME85SEh2S2FxT1B5bkRxTENNaVZBNjlGMEFJejdLWXc5YktOVFBvbFBGd3diZEHSAWNBVV95cUxOWVZhZ0dZTUl3VG5JMGtCWi1kUUhEN05lTGV4dFVFNEYxOVh4U0RvZlRpWUNUaE80MmpJNElJamxyenhTdzhOTzA2ekZrX3BtdEdtZFd6SnJqVW4zaXRyYlIwLUU?oc=5",
+     "source": "BBC",
+     "time": "2026-11-29T16:25:51.000Z",
+     "seen": "2026-11-29T17:24:21.058Z"
+    },
+    {
      "title": "ألمانيا: تمجيد هتلر أمام الكاميرا ينتهي بإدانة \"هتلر هولندا\" والحكم عليه بالسجن والغرامة",
      "url": "https://www.dw.com/ar/ألمانيا-تمجيد-هتلر-أمام-الكاميرا-ينتهي-بإدانة-هتلر-هولندا-والحكم-عليه-بالسجن-والغرامة/a-80086737?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
@@ -426,32 +449,11 @@
      "seen": "2026-11-29T16:04:06.054Z"
     },
     {
-     "title": "لأول مرة.. إسرائيل تطبق قانون إعدام الفلسطينيين",
-     "url": "https://www.skynewsarabia.com/middle-east/1907933-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B7%D8%A8%D9%82-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-11-29T15:44:46.000Z",
-     "seen": "2026-11-29T15:54:05.543Z"
-    },
-    {
-     "title": "من خطوط الإنتاج إلى جبهة الردع: الناتو يسعى لحل معضلة الذخائر أمام روسيا",
-     "url": "https://www.dw.com/ar/من-خطوط-الإنتاج-إلى-جبهة-الردع-الناتو-يسعى-لحل-معضلة-الذخائر-أمام-روسيا/a-80089950?maca=ara-rss-ar-all-1125-rdf",
-     "source": "DW عربية",
-     "time": "2026-11-29T14:32:00.000Z",
-     "seen": "2026-11-29T14:44:05.841Z"
-    },
-    {
-     "title": "مبادرة رجال الفجر: بين التشجيع الديني وبين اتهام تنظيم الإخوان المسلمين باستغلال الأطفال",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBETk5QQUtyUGlYX3d4dmlZT3BqR05LUTR2SXg2RFk1OS16WDRQNFQtVkFpeS1ST2ladHlXcjA4elhjSkY2MU1rb0tIWWY4eVJKbzdEbWN6d1hYblNkVEHSAWNBVV95cUxPRndsWXIxMkZkR2lZY3BmdXZ3LTlZeUxnX0hUTXMycHh3OWNFMnZjRDM0UGhMamVmeHJfZEl3Y29GNTVlUnJ2aWtNSmthWC10dGViNjlkS0c2MkJVaXlHVG5RSFU?oc=5",
-     "source": "BBC",
-     "time": "2026-11-29T14:11:24.000Z",
-     "seen": "2026-11-29T16:24:05.840Z"
-    },
-    {
-     "title": "مبادرة \"رجال الفجر\" بين التشجيع الديني والجدل المجتمعي",
-     "url": "https://www.bbc.com/arabic/articles/cj1dvqln2kvxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-11-29T14:02:29.000Z",
-     "seen": "2026-11-29T14:14:05.374Z"
+     "title": "فجر اليمن.. ضربات تطال معاقل ميليشيا الحوثي وعدن \"خط أحمر\"",
+     "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNdkxkWUdZNnowWVBlbDRPMVE3WDAwa01acXB1LWQ3YmFtaldtZ2RUMlh2TUtnSU9wZHhjM0tuc2JWYzk3R2VRRWJhTGd1bzdxT1FUQ0hDc0cycm9mUEVwVXJvTUE1Y0JCX1prb1FPdnBPbEJGSU1oN3JSTnhPSFVYNkRWbVI1RmViQ0pCTlBPaC1TWGNXTGZvUkR0WExja2llclZUbkdCbjZFSlNLaXpHdXQ0TXRvOEQ5SWlyZHEtN3AzWDRkTHJoRllzal9jNXNQTVRaTnZlWVBPVGN1MzN5S19RSGp3TzA3Tk84a1JkVjBscFR5T3FUemx3Ukg2R21xV2g1ZFRjdzRYSmg2WlotZ3pvMkIyT05TVXRsZzd3TFBjWmNocU4tOVIwbzlIdTFNQ0E4R1VjTXZVNnJtQWNtODY1OEFOWFM4NFJ3aE1vMWxEd05oX3VQaDRlYlhqSGtjbWg2SXdxWWRzRE5jcUc0OU9OZllYQk1HWEtfOXhDbThwLXIwQW1WNkhfemdjdUNCbXIzcU1Xek54ajBfYnJNODBZaWxncm1tc0E3VFkzQ2VWVWdTc1dyc1ctdGhZSHlRdnlV?oc=5",
+     "source": "العربية",
+     "time": "2026-11-29T15:40:00.000Z",
+     "seen": "2026-11-29T17:24:21.058Z"
     }
    ]
   },
@@ -466,6 +468,13 @@
      "time": "2026-11-29T16:52:37.000Z",
      "seen": "2026-11-29T16:54:20.575Z",
      "impact": "يفيد المستثمرين والشركات المهتمة بحلول الطاقة الشمسية وتخزينها في السوق المصري والإقليمي."
+    },
+    {
+     "title": "مبادرة \"رجال الفجر\" بين التشجيع الديني والجدل المجتمعي",
+     "url": "https://www.bbc.com/arabic/articles/cj1dvqln2kvxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-11-29T14:02:29.000Z",
+     "seen": "2026-11-29T14:14:05.374Z"
     },
     {
      "title": "لماذا ترفض BMW إتاحة نظام أبل CarPlay Ultra على سياراتها؟",
@@ -554,13 +563,6 @@
      "source": "CNN Arabic",
      "time": "2026-11-29T11:52:09.000Z",
      "seen": "2026-11-29T15:04:05.862Z"
-    },
-    {
-     "title": "آبل تفرض سقفا يوميا على ذكاء آيفون وتقيد استخدام سيري",
-     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPaE5NSFNMZFV3UWNIWkh2b211WU1hSE5mSzFCOVVTWXpLTGIzbDliZ3BBLVdia3NGbXZKbDltTHpkMG5qUmVfOFpxdzNrd0ZvNWNoWFNjQ0xDaWtERUU3UlhNMl9GN2FTLTlfNTlwcVR4WkpOaWJ3QzUzeWU5dmhPd3NFQVVqVENuQnM1MnFPaGlEOVVUVFVSRGlNcHNkSXBORExrc2hvLURTV3FrYk4tSG0xR0RNTk9BTDFWU3lwaGd4bDhyd2Iyd210ajU4QzRRTUZlbnRQaVh5eGlIbUE1cmEzWXBVNldEZlduTzFHN3N0d0plV09SajlLbXFMcHd0eTlMckcwcGFvQUJneFdFcFNPM25fTFhiNVl0OXRfYWloVU94Q240YmNvTVRYWVlpOC1Hd0NlbS1KLVds?oc=5",
-     "source": "الجزيرة نت",
-     "time": "2026-11-29T11:50:41.000Z",
-     "seen": "2026-11-29T17:04:20.358Z"
     }
    ]
   }
