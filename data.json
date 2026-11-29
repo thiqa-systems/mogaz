@@ -1,17 +1,16 @@
 {
- "updated": "2026-11-29T09:33:46.193Z",
+ "updated": "2026-11-29T09:43:46.609Z",
  "minute": [
-  "شهد قطاع النقل والخدمات اللوجستية في مصر دخول استثمارات جديدة لدعم التحول الرقمي مع متابعة أعمال تقنين أراضي أملاك الدولة بالجيزة.",
-  "استقر سعر صرف الدولار الأمريكي مقابل الجنيه في البنوك المصرية.",
-  "تستمر المتابعات لتدفق النفط عبر مضيق هرمز وللتطورات الأمنية والإقليمية في المنطقة."
+  "تراجع سعر صرف الدولار أمام الجنيه المصري في البنوك بمستهل تعاملات اليوم.",
+  "عقد رئيس مجلس الوزراء اجتماعاً استثنائياً لمناقشة إجراءات الحد من حوادث الطرق.",
+  "توقع بنك بي إن بي باريبا تباطؤ نمو الاقتصاد المصري واتساع عجز الطاقة.",
+  "شهدت المنطقة تطورات ميدانية وإقليمية في اليمن والخليج إلى جانب إعلانات وتحديثات تقنية جديدة."
  ],
  "ai": {
-  "at": "2026-11-29T09:13:46.507Z",
-  "model": "gemini-3.8-flash",
-  "key": 2,
-  "impacts": 9,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-11-29T09:33:46.193Z"
+  "at": "2026-11-29T09:43:46.609Z",
+  "model": "gemini-3.6-flash",
+  "key": 1,
+  "impacts": 7
  },
  "markets": [
   {
@@ -54,9 +53,9 @@
    "id": "egx30",
    "name": "البورصة المصرية EGX30",
    "unit": "نقطة",
-   "value": 50629,
-   "change": 0.18,
-   "asOf": "2026-11-29T09:20:55.000Z",
+   "value": 50796,
+   "change": 0.51,
+   "asOf": "2026-11-29T09:29:54.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -90,9 +89,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 58610,
-   "change": -1.2,
-   "asOf": "2026-11-29T09:35:53.000Z",
+   "value": 58525,
+   "change": -1.34,
+   "asOf": "2026-11-29T09:45:00.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -139,32 +138,49 @@
    "title": "مصر",
    "items": [
     {
-     "title": "تحالف دعم الشرعية في اليمن يطالب المدنيين بإخلاء ميناء رأس عيسى بالحديدة",
-     "url": "https://www.elbalad.news/7198456",
+     "title": "تراجع جماعي في سعر صرف الدولار بمستهل تعاملات اليوم بالبنوك",
+     "url": "https://www.elbalad.news/7198470",
      "source": "صدى البلد",
-     "time": "2026-11-29T09:28:29.000Z",
-     "seen": "2026-11-29T09:33:46.193Z"
+     "time": "2026-11-29T09:43:38.000Z",
+     "seen": "2026-11-29T09:43:46.609Z",
+     "impact": "قد يسهم تراجع سعر الدولار في البنوك في خفض تكاليف الاستيراد وتخفيف الضغوط على أسعار السلع."
+    },
+    {
+     "title": "محافظ الغربية يتابع جهود صيانة ورفع كفاءة منظومة الإنارة العامة بعدد من المراكز والمدن",
+     "url": "https://www.elbalad.news/7198468",
+     "source": "صدى البلد",
+     "time": "2026-11-29T09:43:31.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "من لغات العالم إلى العربية.. القومي للترجمة يطلق الدورة الثالثة من مسابقة \"ترجم.. أبدع\" لشباب الجامعات المصرية",
+     "url": "https://www.elbalad.news/7198469",
+     "source": "صدى البلد",
+     "time": "2026-11-29T09:43:03.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
     },
     {
      "title": "وزيرة التنمية المحلية تطالب المواطنين ضرورة الالتزام بالإرشادات الوقائية بفترات الشبورة",
      "url": "https://www.youm7.com/story/2026/11/29/وزيرة-التنمية-المحلية-تطالب-المواطنين-ضرورة-الالتزام-بالإرشادات-الوقائية-بفترات/7636357",
      "source": "اليوم السابع",
      "time": "2026-11-29T09:28:00.000Z",
-     "seen": "2026-11-29T09:33:46.193Z"
+     "seen": "2026-11-29T09:33:46.193Z",
+     "impact": "يساعد الالتزام بإرشادات الوقاية أثناء الشبورة في الحفاظ على سلامة المواطنين والسائقين على الطرق."
     },
     {
-     "title": "العراق يدعو إلى توحيد الجهود البرلمانية العربية والإسلامية لدعم القضية الفلسطينية",
-     "url": "https://www.elbalad.news/7198455",
-     "source": "صدى البلد",
-     "time": "2026-11-29T09:26:43.000Z",
-     "seen": "2026-11-29T09:33:46.193Z"
+     "title": "مدبولي يترأس اجتماعًا استثنائيًا للحكومة لمناقشة إجراءات الحد من حوادث الطرق",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBqeXJrLTF6ZW5hTThtallhNlpQRFdHYXhiOTVlaTdpd3JzN2poYjJUbHZWRWxPQ2xpWV9iTkVZLTJHT3B6?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-11-29T09:25:05.000Z",
+     "seen": "2026-11-29T09:43:46.609Z",
+     "impact": "تساهم القرارات الحكومية للحد من حوادث الطرق في تقليل الخسائر البشرية والمادية للمواطنين وشركات النقل."
     },
     {
-     "title": "تقرير: الذهب يحقق مكاسب أسبوعية مدعوما بتحسن الطلب الفعلي في الأسواق الآسيوية وهدوء التداولات في الأسواق الأمريكية",
-     "url": "https://www.elbalad.news/7198451",
-     "source": "صدى البلد",
-     "time": "2026-11-29T09:22:53.000Z",
-     "seen": "2026-11-29T09:23:46.234Z"
+     "title": "الحكومة تقف دقيقة حداد على ضحايا حادث الطريق الدائري بالوراق",
+     "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQZWh2dDVfeVdQU0Iwb0Y2bU1DdWpEMTJsemlOdWZUYzIxNzBNeEd6YkdkSGZTVW9xSlY0VkdMd01iZ0xyQ0ZjWWt4eThqTkRyLVFLa0F2R2cxZ29ncnJMWW5xRlA1WjRIaURrODh4bkZ6QXhTZHlFYlE2bWdxOEVMeFVRTEZLNkhqZHJTM2I1ZGVLNm1sOFJzVVItczlKa2VkNGpkaHZua2p4QjF0VGVtT3pBX2ozWDhOT2xiQTh2VEpBRS1BZmxIWFZFMGpZYWxvOWFNSUxZOVhEaWpLdzE2R0RmdHVySFNZV2k0bVpmTmV4Q29DekY4eWxlTGFZd2hWVjlTXy1SQjROb3pQMDNYTXU5SDdydVhpLUt0NTBEeVZCdUYtS1lKVkpVOHVwYjZqY1V3LUJCQlBMVi05Y1JpZkhFc1RVbUFlU1RWRDhCV19BbXJPRTdCelJBTm8zMEVNWTVKT2NFYVBMRHB4ZncwXzRsd0xIWFNNSFV2RTRmRDhjTWdmalpXb3NjeU9NaXhRVHdVSjZicmlCZmxyQVY2ZEhOdk5oVXZ3RVVVOGRWWEdua2xEWGhQLUY4TzRDMFRBTW8tODRGaUduQS1aZjJtOG5JZjJnaUxiN2FxbzNJaTdOTFAwSi0wcEk4Wmd1ZE4xWEdrUGUxWHNpbGFxYWdjV051amgtYVYxWlJSaGZ2QWpFdTVQZmROQnB30gGfBEFVX3lxTFAxajQ0QVJ5ZlE4UnEzaEoyLVV1Z2htdGlKR3laQS1uc3dMQy01dTJyNXNTRGstWjB2TjM3MVZGZWVUekpOcG5icHh4b2pzdXczYXk4NFhlMlp6TmhzVTVpWXhPWE9wM19rbXZYcXlpZVQyUTNYRU4xNFNPTFpaZ0xob0lHZUtrRlBHbi1JcXluNXFEWXlTa1ZoSHg3bWxrT3VKX21aQVotU1ltLVZDcjNkTTdKSl83bElDLW82eEVBcS1lYTdmeWhFeWktaWxVWFZFbEZGYU4tMW5QRExXenNEbXZNWG1kWW90dXhGdzRpaEJHb1RzRGJRM2ZFM1Q0UVVYdEVOODloRUhfVVFCaHo5Znp0cHdodHByQTAxVE9QTG5fd3pjWTQwV3F5ZHExOGtnTy14RHBqMzg1OUI2clByQkRKclBXWS1qRFZ0cXE4YjI3VURoLVdlZU56UHowanlEX1k3dGtWLVBYVktFMWdEdkpQZHN0RE5IX2sweXdrUVphR1UxVktXWVJjWnVSUTBoaWZ6NWQ1aXBqZ0VkUExtcUJxZnN6YTFiZFpYVkVlZmFwZ2JERUtlb0otaEw1N1BIN3drU3A2cTg4ZGlLRUlBNEVCdzlvLXVta1lUNWxWMldtYi1tNnM0bGs5VHVocDZOYjJibFhqVXVxMVNOOFNwVEs1cHhfclNJdWd6b3FGWTFMd0p0VzVnMWFST2wyWQ?oc=5",
+     "source": "Masrawy",
+     "time": "2026-11-29T09:22:12.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
     },
     {
      "title": "البيئة: سرعة احتواء تلوث زيتي بشاطئ بورسعيد وسحب عينات لتحديد مصدر التلوث",
@@ -181,60 +197,46 @@
      "seen": "2026-11-29T09:23:46.234Z"
     },
     {
-     "title": "مفاجأة بشأن الطريق الدائري.. ماذا قال كامل الوزير عن منع سير الميكروباص؟",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkNHFBRVZKY1hXR19leGZ0UXI0X1VDWDYwSFR6TC1GVVVsaHZPSHNVYkxUano0eThkQV9qZFBCazNCNVFYcXoyMVVkZVd6RUxHeVVFdHNKY0JIbVVIWFFJ?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-11-29T02:26:00.000Z",
-     "seen": "2026-11-29T04:43:27.456Z"
-    },
-    {
-     "title": "استغل حادث الوراق لجلب المشاهدات.. القبض على صانع صور شاحنات الصحراوي المزيفة",
-     "url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxPR1RkWGlmN2lCV1JjMU1rU3dUelBSLXM0V1N0cVdsdzhzNk5MWG9lNTQwVGtVWE9GenlJQ3NoZ1l1RzlfY0JnM0hoZGNyUXk1aFM5M1dmOXpRT2RmbmZTZW9aeksxOWpYdUJrTVVucHowYXlURDQ4c1FiZ1c0RVphNHd2QzNWT2ZiN0NGbWNxQ0lDdTVKNXhycGpoMzFPbG5sMXM0TXpxYmJ3ZUJ1TkRvZTRWa0xINElFNThJa1lxblh5UmRaRTZGWTYybjNDZnl5ckxyUFNQTzFaYlVvQWZiSG8waW1uWmxRTVV0cTBPYXRLOWdJRVdrQ2kxUnJaWUtvYmFXXzlQelpHbE9fYUR2eDF1UTk4UW5UWks0Z0VJMU4xd3FMd0pDNEx5azRZdTNBM3dMUk03TDRYaHpyNHNmWi1RdzRDTUFuWm1YcDF5WmE3S3JqTE5VQWtDNXZmT08xTFh4VFNHM0FBQTVQVnFDdDRhV1lIWHk4QVphOXlTaGk1cG83OF92NmEwSmxBWl9JSmxmNi0xQlJvajhFeU9XNjZBYlBGbi1DUHE3ZWJhb0VuVnBOSENfMDVZWGowVzBzNzJHZENSUmU5UnllS0lSWGEyaWZsRnk1RTE5V3RDWU52M0JuU1FUUldvM3VIb3ZQZkM4dEZrYm1aMFZTWVlBdHJVdnN1S3F4OGRlV1FKVHFpbDh1d0lFYkJ4YW9SZzdkYjJsZ2RxX3hPcjk0MkdJbXVPdUFvcmRRQ2hocXRiVFVjZUo2eGxRSDNnazZHQmtLWmJTeklESG5pVU5XeE1ZS3BYVDd4RHBYLVRIeWtSYVU5UE1YeFJyT3NwN3NDd3VFTUVudNIBigVBVV95cUxOcEM3Z3FhWE9pdjdfSTJnUjN6ZFd0MTRfUGJKblhQcEYyLThFbWpJb0tLSklTZHVad0FYQjBlY1VLWDRydDR6RDdycWtaaUdtLWxCSzE0RXhDNkxZTUZrN2UxZVVVWnE1bTFCTEhEcTZhanpFa2VxZFd3OWRWSjJaY2pITUdmOV9UWXlLdnVpTWNEQXJmWmVnOG1WSWw5NmxGRDhoQ2toZ1BNc0ZZUTlDRmlKa2hoSUdWVkhlSDFjX0ZrSWVfZFcxVUVUTzI1UUY4YWV0UW1qMnV6cjlIU2ItTG9WTDhRUFl0VTVUR19ad3d2RlU1cFVOSzJEYkl6WEU2aGtDcldIdkVnRlBaa3pVSU9rdk9pRGtYTDRtWm4wVVk4QlU2OUE3TEUxalp4Q2dnNWZncENUdzg1OWlGR3BwbXJ6ZGtvMEc2dU5jajJsekNlMS1lNlhwQ1FYM18xRDZpQUJ2SWJURkw5Q19abUk2VTF1cGNEZFUxdGs3UnBVUDBJWEptcS1nRDZQX09ucmh3QXpIY2E0T3dFazMwMHFHWk1iZGRlWW1UV1Bpb0ZiNnhfZThtMTdvS2g2SFdRYmJuX24xaU9fUmVKVi1Ic3BwSENFSHpMSVdSWkFRNXBYTkdJcWU0WHI5RXZMQVRHLVY1VkRsTEtOMXdCa3UzYkE5bGdBcFV3RjVyQjlMMDZ3bTN5VVhkSHdncEllaWNURmxyVm1ZMi1lcll0SllMNjZQTWJVQjNtV3VWVjByTUZnZGlhdnVXd01pb0k0Y2IyQ0s1ellsQV91ZFpqVnlvUWVCMVdvdi13akRpOXpHeHZmc0M5bkZ5M2M5MVJTOU1DOThJTnc3dkU4c3VpUQ?oc=5",
-     "source": "Masrawy",
-     "time": "2026-11-29T01:12:13.000Z",
-     "seen": "2026-11-29T04:23:27.305Z"
-    },
-    {
-     "title": "«رزق ابني وربنا جبر بخاطري».. أول تعليق من «ملاك» بعد تسلمه سيارة جديدة بدلًا من المحترقة في حادث دائري الوراق",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16ay12VTUtTzVPU3ZxbFN2RHdzYmtYNThJZWdDckNOVWFaRExydFdoRHowamxsbmVrenJ3T3hoZExlNkxhU3lYc3FCZFdmV2FzRTYtRmVudGgyV0pRbmFB?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-11-29T00:55:00.000Z",
-     "seen": "2026-11-29T04:23:27.305Z"
-    },
-    {
-     "title": "منخفض جوي يضرب البلاد.. تحذير من الخروج في هذا الموعد (سيول رعدية ورياح شديدة)",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PTGFOeDZNelhpU0x2MFpxWmgyNU02NjBBQmhNZjMwMlBpWUJWU05zTVp4RTJsekt0TmdPNElMc2RUbTdyTTdjVnpKdWJ1cUx5cktCMm9hWmdYNHprUjBZ?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-11-29T00:10:00.000Z",
-     "seen": "2026-11-29T05:23:27.845Z"
-    },
-    {
-     "title": "إبراهيم عيسى: حكومة مدبولي والشعب المصري لا يمكن أن يستمرا معًا",
-     "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxNUUpDOGEwdWdLOURvMHg4ejhYcmpBbU94QktlWnZENjhpckxiZFBTNXdoTHhGTkthNUNLbC0wNWprZnZIU2RvVjJlRnBOYVBlYTd1MjlBMnlHWkpBd3dKV3gwdWJwTVhTM3Q1Nkx4MHd3QTRXeXM5R25rU2lodmVBOWtDRnV0cEVsSmVPc0ZiN3FpUGRKcGM0YnIyRXpHN2ZvaF8yUEhneXdTSzZrc25uV0VMM3I3RUs3cnhlakV0c3ZnMlBCRkJxd2FvY0hGQi10MHRFSF9QdEo4ZnBLV2xUWm43V0tHSDBWVXgzTTMxXzhYRDZrVEJ5OFFVRkQ4dnpMRVNWd2hwS2R2ZDI4R01HSVpRLXNGQmdwcXAweGV4UElFYWVUbXBSeUxWMXBwVEZzVkRrdEJrTTZ5MWJjZ0pCV0tob0lHcFpreUxhQXdrdlF0ZDhTMjBHQkZnbHVxaG1tZS1jeF9RWWxLSjZqWXpVblk4WHZRc3NBaEVIZzRqZ0VlTnRqOU84S2MwUUNqVTRWcEdrVXFrVHhES1YyVmhNbThJYmNzSDI0VVNqdXNHeUNKSHJZSlViMVo2N2kxLWFseDNvUEd5UHM0R1JsS2l4TzJXN0hFZi01cUpjdHdsS1ltTWdtM3ZSYjViMTRZUEwtelpLc0lrUUlVenlMMTNiamNLakFTYXN2Zlk4WkpHNTFIWFdVUjVaZ2dfSFZwd9IBowRBVV95cUxQdzRPQWV0ZWw1OHRtSllaOWNvOHFzUS1Fa25aLVRDRW53U01QT2hEVzd2eFF3eF9Pa0VQQ3YwRVAtUG4zXzRNSXNHOG00TzlMalo5QlBNREozT0JwdUU2UkZYQjQ2Q0VMSV9nVFU2TlgxOFVqYlVDSUsybVg2T3BIWVVUS0VTX2hXYXFyTTZGMk1vNUZwam1GMjc2VUdWX2lSSHhJc0NlSTdUem9EWGMyQXZZV2ZwaUVQWDNLWC1NZjJGeUpVNDB2RkhUcVQxb2xMakFzbzlOSXpTbUlOeHBGc0tFQTExTzBNelJIU1FrMER3MUhUTF9TOU1oREx5cWJDRmRCN3dHQ1drZVdVejltbGVqVkpvQXVLNENYRXc2UXFsa0lWcTBDLXNBbXhXTjNINnF6LW82ODFLN0l1WVg2dUdBUUFPODRacFFRbWc5MWJseV96dU5GMy1ydGRCeUM0ZmFTcnhFRU00UUZ4cldRNWNIZGxPTzVBUERzQWdXVkFnR0pCTWtkcENJZUdpSUF2MzlFR2Qwbm9wbnl0Wm02X2ppV2Q0Ym9HLVFjaHdmRWxRVlZxcEhpWjhreTVYTWRrRi1hQXVfMGk3eXNHNTJoRkh2YzFpMXlhdklUSXZXYjNEbld5V3d1cnlTdFhFSGZPaW1xOVRmM0lXbXlnM0NCaDVQUTZHNnM5WjdMUVpOVWFibjJkX2dqRXE1bHFXa0UxOHhV?oc=5",
-     "source": "Masrawy",
-     "time": "2026-11-28T21:19:50.000Z",
-     "seen": "2026-11-28T21:32:15.065Z"
-    },
-    {
-     "title": "تبرعات الوراق تجاوزت 400 مليون.. أين تذهب وكيف تتبرع بأمان؟",
-     "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPTDZqV0p5WWtVZ2FWcjhVSFdJRW8yRGNHaGRHVlZXZTZ2ejktMTYwLVcwNEpPbnZDMXRubWs0bnNyRHhGOUtrSmlPUWMxV21NeGtTdzBrYW9KS3dkdzNGRXpnckxoSDJIT1JIendTWXQ3UmU2TEJtSk1KZ1k4MHJBeS1EWm9PQ3d6M3J6ejgwOHp6S2hDUE9fN1dPUER1TVM1ZnN6NFdFSUtJZHlxd2JsQmI0bjk3eFZzOEJxM1RkZzBmczhrajZVUXF2cFZBei1LTUQzMThZdm9ZdC1ubGU5dTFxQmQzdjQwZV92TWRaSGdKaFprUDlCR0tXLUpTbFdjaFJTVXFEYlJDYXRxM3BJQUVpbWo2UU5KYXBuTk5JbXphemQ4UlZOVTVsSU1hOTh0SUU0RU9tLXdJQmZBbGFjQzZLZzlBbjFhQVBhLWZrWWVqaHRDZ3UtdnlsUE52Qm1vZ012LVF6Sk1ILWRmUnZLeUZJZS1vNjdnc2ZmRFVwN2ptU2xiX3hEOHdMRVROYU83SzZLbXZQVjMwYnVwTUpNOThNVmkxYnBYUG5fbHZZRmwxRUhPUWVuelFtbklhRmRONVAyR0pOOF8yZHdGMFE3Z21vTi1taTVTcVRBalhfY0VhQWh6RjVF0gHsA0FVX3lxTE1xaTBrcjJ5ZkNUR3ZqNzQ3dGZYU1RXajFNZW1NZFVWYjdMSFRFbDUxSk5DQVlfcG9BeWMxRG9OU0tXZVoxVUhEdUFxQ1M4ckhSdnB6dEFEaVRRYkl4WkloMDRsa213MFduNGVLRjF5VURzSTZmeHlwTjcycGdWdlU4TXA5RnJpRE1iYWdHamY3bHNWc2tnSUVLTG9kODgxTERPN3RDSGtwQV9KMnFjd1F0TWFwT2hkQlhjNGM3NWdMb29DeHJqSnRaR0xoZkpXdF9GWTZldVlfMnBzM1ExY2FaX3I0SzNrZDlpdHJnQ3I0cDBnbVZSVU5xblMydldMYjJBWnE0QkUtNjZFc2IwbGFONFg0Y200Mk1LWnMwMkRZemZwVDB6SloydHJiUGtkaENrRVU1UUswWVpYU1IwRk9jcWVzWHF1RFRJRUtXejNrUmFSYmY3dzZlNkE1dkdtZTRYd3RuNlBvNUdlSjhyWjQtalNGNnBBU2J3clJUWF9Jdm5iTWNRZkNMb0J4dmI1SjF2V3lfWVo3dUV5b2hSVlF4NnlpSkZ5N0d6Q3ZYa3J1c2Y3R1FlWEh3MEdEdUVUZk01QzBobG5ZVXA1aEdWVHh4U01uVWRWQURjSEdHbDNWOVRuNk5sNFFiTWFiVA?oc=5",
-     "source": "Masrawy",
-     "time": "2026-11-28T20:20:00.000Z",
-     "seen": "2026-11-29T05:53:27.342Z"
-    },
-    {
-     "title": "بيانات جديدة من الأقمار الاصطناعية تكشف عن سرعة غرق بعض المدن الأفريقية",
-     "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOZG1zckp6aVVOZm1hMGNja1o2aTBBYzVTdXRyZVJ1SDRPVGJ2Y21sZXdmYWw1N2ozZDdRMS1CYlhwYm94Um91QkVlUWp3N19xSnZ1TWd4WWN2S3FKNWloaXFBN1Mtbk01RkFOMXFaTVRmNDZoVUhrbUtWeXY1cmZQMl8xc1RJckZWUF9Ga1BlMTNHWjI5dWRtT2Z2WVRYVHJrS3d5X20xYUpSZ2NIaVY2aGlYUEp2VlZvRURrMkNLcTRBV3BDSnJ5NDZIaFhKVUdiY212OUNzS0VWU3pheF91cnl5ZzhGYzNfNHhHdTRRa1p3RzdKR3VHMTBxb2V5MVBQVGRTMW1DOENpYzZCN3JZbXlVSGZJLUg1d2RucG9wSFF2VE1mNWc5ajczWERFVGhIWlNWZWJkVy1NaDEyd2pRd2lIX29vWE1BRnhmSlJwNlhObmdtRUxkcWVNV2lYek9SZlZHaUQyNjV6MXkzTy14QlFYQm52V2QwT3BuZlRTVGlZdVlyZk8zSlhCaXhQUUtIVjc1VktlSnNueHIyUnpKWmJ2TVRoV1hib2ZkTlFJUFlKMEY3dmh5N1VDcktzZENIWWtFYUhZOVpoelJ5Y0FYRXZoVmFwVEhibUdaUGpsQVZ6c3BzOEFveDlxQnVicmhjaXluUlVKSC1KNFlLc0syQlJmUUhrVndSY2dOVTBQaGNwUllLeGlQeF9PSFBURndPNXFqVVVIOG8tYm1WWG1jZzVsSlFhSlROMnlPT1l1OXdWU2RtWFhj0gHMBEFVX3lxTE52X1ZtNl9tZmpIMG1tYWs1WGlXQWo4MWlXN2czbDBuYU9leWxuazVYS2xOeGdtYnNneUppdlU3V2ZOV2ZweXdPcTg3a29nNGplYUEtd2JSNUdxa0lWNTdYRHJKeURsZTZ4azVjSVBoYVBDM0twMEdoZGJ5TXVqcE9VV0czZUZaZFhOaGlVZG92d0VuWnhJUXNFV21taEVTaWZ1ZXNqTjFnSlJDTWNscm5nazhnX0lmTG9CenNJN3kzOS0taW5JWTZwSGpxNWlIQjN5Ny03aFlEOWRqMl9BTkFNUWg0RDRSY1lMLVBULWZ0c0tFNFRTVWJkeUd4bHVORTFpWXBsVHRqU19fQzFaZ0hobk1acXg0Sm1tYVp6cDdLYnRpWHM1ejVxcERBVW5Qcnk1MW5RcURGM1RKZHhkLUx5WXJfOHp0QzZSVDdXMmpwcHN0MU5fZTk4Y3U4WVQzcGNLMGtjdzg3YUxQZUlxTmJFdE1oUTJmOUxuQ1kyY1ktWUQ0VkRvcXRjYlNoTDdDeG1FdkRfdGdwaFNnZ1RBTGFtTW4yRWRmOW53ZTM0ZUJ5MjZ4SHlQLXpYSGpTSW5Jdlp1TWR0bFhJeTFDM3dOWUV6T291R1NMTEZ6RkRWZlBYN3BYcDdnUmVyc3NTU3hqRXY3SVhOQnNxa2QxdDRYU2VhT29yZ1NkNkZ5Sk93enhpbk1BbmZTcnpIb08ya2RHaWZKM3JQZWJuUHZ5akFSRXpfQ1Y3MU1RU1FxMXYtTGNIMklHdUNBeGZ6d0VpMw?oc=5",
-     "source": "العربية",
-     "time": "2026-11-28T17:38:00.000Z",
-     "seen": "2026-11-28T21:22:15.010Z"
-    },
-    {
-     "title": "عقب انتهاء زيارة مدبولي، محافظ بني سويف ينقل تكليفات رئيس الوزراء للجهاز التنفيذي",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRMkNpU2dMSFZKaHBrcXI0LVNMM2ZtS2d0RnhwZDVWbXlvaXpHekRCR211Tl82R2taWG94MUxYeDhHcTlVNGVV?oc=5",
+     "title": "برئاسة مدبولي، بدء اجتماع الحكومة \"الاستثنائي\" لمناقشة إجراءات الحد من حوادث الطرق",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0ybUFQMXZIb0RHMFpzbTNzWlQtdzVZaWVneEUwR3p1QzJBaVEzbzJYMFN1VEhiT2V5MmR5T3MtOTAyOFZlSVpZ?oc=5",
      "source": "فيتو",
-     "time": "2026-11-28T16:02:00.000Z",
-     "seen": "2026-11-28T16:32:01.945Z"
+     "time": "2026-11-29T09:08:00.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "بدء اجتماع مجلس الوزراء برئاسة الدكتور مصطفى مدبولي",
+     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUUVpNGFpV2VaUE1TbkpjdG90SVNHWmVDZUhyeFRZWDU5OFQtZ3NiUUNqWVBBcWhjd3RkU3ZEaUdPTUJleU4tYWpTMjRqbnhjdVBCNEJDQVltR1B3MFl0SzE1c3pUOUJOc2ZyaGtJQjh5WS1acE5iUGNyNlYtX05QdWdsNTVodTgyLWlpNlZSYWVBTFMyWkpzeEI5b29Ea2ZKTXd3cUh0Ymh1TlBpbHA2bU1xSEFvMWNQTnJKSnFLWnVSMEZDd21fWUVXYTVPVnQ3VUNQQ1lDZzg3TmF2MUNvSVJMX2xjZU9EenZETElXSFV4R05vUVUySmRad2JFRFh1OENhSHl6QzNQMTJFNk9vSnk2NkpoWlktZk9IbUtlZ0dDcjZCazIxUzdfVThjaTd5TkgzOUkwOXQ0RDFtSXA5UUlTRQ?oc=5",
+     "source": "قناة صدى البلد",
+     "time": "2026-11-29T08:51:47.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "بدء اجتماع استثنائي للحكومة لمواجهة حوادث الطرق والحد منها",
+     "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxOaVFXeFQxdWk4a3p0THhuN1dMM0ltbkJKOTZPX1d5NGpJa2FNVHlxckk2WmVTQTVUVU9XRkwtVzJ6bnQyZElNZ05IR2xNV2dqUllMeWdaTmdZbFJTbHkzc0FBeEhxOG9GSGNNa1doY1FMLWZSX3c4NjJDYjNobFdOSWtuRU1fWF9xUUxSZ3RRMlhOekxtaGVURHd5OEhOVFZERXVnckh1Rk0tZWoyaFcxcEZwVDVwTVplRmFCLWstWHBHUXE3dU95eFlHZmZNWXFRZDUwbWV1ZjhIS3ozS1plTjBNN0NWNDVJYmQtWjVqY25vbmlaTktuQlc3R2xkOWtBUlFKZ185aGZEN0x4cklvRHBLeHhxbGRPZnZtQVNWVmN1V0hobHlYVk9SRXdfdVhhLVdMaFVoU05Db094aVctVmMxRzdEWnBkQXRsTWZVaGVMdktSOFhfclNGbWJqcmRHQk1NNEJrM3Zwb2ZmUFFrbU9nb3hQdFJBcHBXeGk4a0V0SExKenk2b2dfWVhmWkNpOEtDbXd0Sm9oNUVieXZtMGlRazAyeGpfVHNMRzRSellHMS1oWGlIckc0UWVFMUE2dkhxWExFdk8tMlZOUjAzMV9BZFRQWXRZdTVPaWp3MG5HVk5fVGtnSE9qanRIUjZadG03MkMwY2RYSldtcUgyVVhVQ2hMaGRDZUQ3WHdocmTSAZYEQVVfeXFMTm1hVDh0WHVETlAtcEZjcnppdXVMZjM2WHFiTkx1SEpRb0swWkxqajMyYlh4cUhYcHhGYjlweHkyUkEzeGJTWjFlbG5pWlNJRDZVN0xibFN6LXdhcWlYWnI3WC1pS0hJclFGZmR2bHkxUVZQYVNBUThqTDJpcmhwOWZvVEF5TW9uX2Y3ZXY4UXEyOVNSZjZQYmp6YnNGRjRtRjlCWWVwNzBPNEcxNXYzZmpJaGl0Qk4tMWtqVGFlUVVIZ0hNQjlTMTBPQ2dKaDFNNTUtdzVMQUVBYUduVS1wQ2FmV1ZMZzlSZ2xSd2lKcWc5QlUtWVhFOENUUUJNTlAtT1U1blhjT0ZtZUdJRE02TmJBUlNJQnRuN09YSVhZSjMzSkxTMDFqVzBQd2N6X3FsWTN6d2NfNlE1NUlWU0Jvblh6eVNNY1RzcTIzMGhOTUdFYmc4eXJCTzg4Rjd3aHNCcE9fUTJyY3FrYVNOM0FZcmltSEtmbFJJdC13SklUOGEzQk1PMWE1M1pjWFQyTExvYWxKVk55ZmJ3dThDMl9pYWxWYTJhc2NwbER1Q0FmbkY4Y01OT1R5ekFzQ3p5SDhwTTVBZU92T0JkQ3BvQWVFS2gxbEpIZFZFQXYyak5hcFFQSkNpZGxiTEMyNFBCWkpxUnMtWlRyRjVndlFUU1ZUMGZyWDNsSlZ6U3l3dHlNSE5XXzh1aURR?oc=5",
+     "source": "Masrawy",
+     "time": "2026-11-29T08:39:26.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "لمناقشة حوادث الطرق.. بدء اجتماع مجلس الوزراء برئاسة مصطفى مدبولي",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZM0VILWxzWFJQaFpGWGlmVGNnWDFVR3lkM2l3MGdONE9GVll4ai11T2JDMG1aeG0wcWpHZVJUTDUyRHhtb1E?oc=5",
+     "source": "القاهرة 24",
+     "time": "2026-11-29T08:31:54.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "بدء الاجتماع الاستثنائي لمجلس الوزراء برئاسة الدكتور مصطفى مدبولي",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xX1BaeU16MzdsSGI1RGRubmNPbEh4NUdsaVJ3WW12RElySDZzYnBQY0hhR3JUeV9DRGIzOWVaMmdvR25BQURaVDNzZGN0bU85dHpZbmdZd2tUR25G?oc=5",
+     "source": "الوطن",
+     "time": "2026-11-29T08:25:43.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "اجتماع استثنائي اليوم الأحد بحضور «مدبولي» لمناقشة إجراءات الحد من حوادث الطرق",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjZ1RNQ21id21uOXQzYjJkazI0cTZTQ2JiUXpXNnhyTGhQU0c5WlAtSmh3WGlnOVMtaVpVN3BGZFJUa2VKekF4NHRYVXdtZkFWU0NFQm8telc3RzVEY2M4?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-11-29T07:58:00.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
     }
    ]
   },
@@ -242,6 +244,79 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الدولار اليوم الأحد 29-11-202.. العملة الأمريكية تفقد قيمتها أمام الجنيه في بداية التعاملات داخل البنوك",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UN2djT0p5S3J3VmNRMmM0OFZBY19IRXA1b1VLSWV6M1JLWmxQeGo0NUlyb3J0NTRrVTA2dnJTQzNYSEFWLUY3QV9ZZzMwRDlhN2I2eVFxeUxSTEFxem1F?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-11-29T09:40:00.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "بي إن بي باريبا يتوقع تباطؤ نمو اقتصاد مصر واتساع عجز الطافة لهذه الأسباب",
+     "url": "https://news.google.com/rss/articles/CBMi6gRBVV95cUxNWlU1RzRpV2lrQTJUZG5UQjFLQVhWc05yU0IzY2RWWElfXzFteW1nREhfT0czS0VvcjZiTXVJdTZTRlZNMUZKRm91aXRJenRyQVlBbGJjaGVHUGJGdlRpVUdXSFV6NUtkc0FNd0xpRndYdEV2cDVRTjI5MHNuRGxzenBPUjliN0U0MkZaNHUyQzBEcU40OE1IRXUyd18wNWpnQmtSNVNtQVVicmxWWXQzWTNKdzJzcTE5WnhBdjhPem9taHhDMVN0MjFDZnlzYnhlNF9TbVRtVUJhc2hoVU1qUjFBWnh0eTFFb003N0Eyam9DU3hfX3VDS016N25XNkxpaGpCYmI1eFExR1BWeS10YXE0U0FrNXl0dzFocDMzVjhfS2JiWjFXV29rWlM0ZmpwUXp2MGttRVoxZ2d1b045RnBWLW50MU1HUm5ycHF5Zk9rek5Pc2pWTkNCV192QVVrVlp6MngzNEJGRjB5VHNmWmlITDd3Z1lvOXdDODRHbUpQWVFobnVBbGZWU2hOY1NMVFRDQWM4cXl1SmpxMGdfZmNjXzB3X3MzalR4dk9DdHIyNFlBSDFFbWhJcWNGSERwVFp2UHRYaEZ4QlZ4eEdkME5lM2Z6OUFCUnZSR08zTWRxb0NkUFFDVWdBTmdKZ0FYR0Y1RXBRYjkyLXJtT0ZodnY0cmpRQjVBeW1sUzU2MFpHX2dQWDBQb0F2TUliUUVzaXk0YW5yX2FUeExWNV9IMk44UGhMTF9RTnppd1RxaFU3VjEzaXh5a1JEaHM1RXNoUmVOVzhwcXlTRDRyOU9LX1kwZGNocVo3d0HSAe8EQVVfeXFMTTNXOGlNaGlfZG00U2dVblZSQ3dmT0pqRDNTemVMSnZ6TzVCVWNYRUVJUkRiOGFEY0F4eldrTGF6TzhSSU85TnAwcTdWak1KWnFWMGRSS2lWS3VyWS1oRnktbEQ3YXRacG8zWkJwRHJqbTFwaExNZ0FTSXNYUmgzMGlTNXNWYzNJeVMzZjlKSDdtSVY2aENUZG1tUktNbUN2M3pzR0R1N1JIbGJRczZUVVFxQUw4dkRsVkdFWUlTSTFXRGhLa0NHdlV4Ynh3WVN0NlR6V0E2NmJKYUJ2VDl5dzVDRGZDWHNDUl83MUN4c3Ata09Sa1lCSTE0aC1lOFpCNGozR1BabFNGZmYwMUNrUWtpaENVdlgxZ3dqTWJNeUFZYzNBMi1SUjBxYWIxMl81Yk52eE1XN29UekVXTjkwMEp1b3B5OV9TNzVtVHRrV2xCaE43OUhKT0ZKQ1J2RnRwWE9vMFFtS1hhVEhSX3pwbS1LS1pkR3dwRV9OcXpWRUpNZnlidG82dUxEbG1qbVpIUS12a3FjY0pOWnNVRzQ0dGowTUIxdGlBNGc5am1Yd2RjZjAxcVFwcTBpSWY5OENRV3lkU2tncWV4M0g4QU4tNWtOenVBZ2ZUZ3pBdHlrTkZzTUFNVnVISWdwNzYyUmhvWmVPeUVjWWQxYmhhYkhOUGxBbnctdUt5bUlydXlHYzY1cUo3S3pSVUd0blFQNDh1bnhhU3N4YzFjZHlQM2J1Sm9SQk5IbzdZSlByZ0dZN1V5N0gtZGY0anJIakFWQjh4ZVdkeTRtNGpmUGsyc2NQRXNqZGw3LWVBY0dUNENWMWM?oc=5",
+     "source": "Masrawy",
+     "time": "2026-11-29T09:24:00.000Z",
+     "seen": "2026-11-29T09:43:46.609Z",
+     "impact": "تساعد توقعات المؤسسات الدولية المستثمرين في مصر على تقييم مخاطر تكلفة الطاقة ومراجعة خطط الأعمال."
+    },
+    {
+     "title": "أسعار العملات اليوم الأحد 29-11-2026 في البنك المركزي",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTEVlUk0zMnNPbVdkYkZNNTB2a2ZKZHY2X2ZPY1c0OTZpRmpsYkw3dkRjQ3JnZFJiSUY1bGpQcnFjR2t5eTlsdmFyQk45ZlM0OUNja0tZOExPSWJ1QzNyQjBHbnk1d2ZXLUxtQzdEaW8wNlgzaWNSM29yRDFHOV9IdE5rbmhCNzI3TnVodVdRZkp2TzI2V3ZrNEtwUEUyemNUTUh2Ml8zVkF5aUhBT3VyckpkSWZ0WVEzMUJRSGN6eHpYbVRnSkVPREpUU0RTWHQ2bzNmZ282TWVKNXk3UmlYRm4yNUE2YWNBM3VWYy1FaDJmXzcyNUowRWxrSDBmQWh4Umc5RFppRUw?oc=5",
+     "source": "جريدة المال",
+     "time": "2026-11-29T09:16:58.000Z",
+     "seen": "2026-11-29T09:43:46.609Z",
+     "impact": "تمكن متابعة أسعار العملات الرسمية الأفراد والمستوردين من حساب تكاليف المعاملات والتحويلات المالية بوضوح."
+    },
+    {
+     "title": "شعبة المستوردين: ارتفاع الدولار يضغط على الأسواق ويزيد التكلفة والأسعار",
+     "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxQMG1Zdm9qVUMwZDJUcXR2VC1pcGVSdFJVTE5hLVh3LXloZVNZaXNoWEhsV3RLbF9nN1pLb2hnanlQX0pBak1VUmZiaTU1MXFwMThrakdQbGY0REo5bEQ1RU5aTjJwX1pzS2pxM1pQTzNkZkROVjl1Vjh6YVhhalYyeHhhWGMwU1RWMEhvY0dud3RkMV9EMVhWbWFvWHBEa0pyX1hvUHZpemRZNzlaRTFaa05uNmVkUDZxRThLaG1kYmZ6STlzeW9adDhkTVlBOUF4RTV5VXFJams5NC1qNVJ4VDBSY3JBd0JSSkhnZ1pQRjlfNF93NHlMSkdGdzVELUR0c3VJVVZ4aVI5TzFpY1YtWnBzMHFoYWdFOFB0NTZScEVOR0l2VDloN3htUFUyZmhqTEp5OGJkTHR5X2tWdjNxQmJXTEZ4cnNVaFVhT3VSaGptVmF4XzMyRV93SEdMaGNsYnRVUUhxdS1oU0lFeURPbVBXdzhsOHM0a0ZjbGdxdXFHeE9BWTZRQWl6Wm9ITTNIVXctalBnbGNCT21RLVA0QktfdkszUEZDWjNMRnR5RzZSbVpZUDRSRkd1QUMwWmZWNWkwUUFubWxld3h2eU1ybE9veGI2NWhiLXRhTGNURnptbjFzbmY3Tk5mZzAyNWsxZmt0LXR2X1lkYmxvTUpSeWtYeDJORlFlUmRGbGdEVmVLaXhaYjNqMXNNLXo2LUduYnU4WXJpVm9XOVJKcy1iSEx5ZkFkZmNyZHRmREhMOFkzN1pMaGRNTnFhTkZCVXZuaDFYSHN4aW1GUTNmM0dGMkFBYnVTYmFFeTFjYtIB8gRBVV95cUxPR0c4bmo1cXRtVXlYWUR2R01WeGotVndhWFJmSWgxUS1ZUmM0Y2cyT0hSNEYxcktsTkplYmFCWHZiYTFqVkE1aTEyc3NGX2VRQnUzaDBTcm5HMWlwWUlOZF92RlhxcE1UTkk2ZEFJNlIzYjdBNkgyR2k4bUFqaTlhU1E2azEzVlA1WVdzZWVfUmtJQXlUZW5aWGVpX1p1RTVfc2M2MC11NUd2VHJwMDkxR1NaZEZCU3JUczY3OEZzRGp5UU52YkhaMG9xX2RSUHhXS1pCbjlZVFNVWkI4NFJiRmpzLUtGUWVQY1ZDcXdtZENCc012VG1iSk9SLUJUV3dUVGVnN1VYai1XTTNOUTZWd1gzZnlPZl9JNzFqLV9oaXFTc1ZLQnlHUHl1UHd0TFdlZXowcjVyN2VzUE8wamRaZXRKY2N2Zi1IajVnTk9LdDRCZzZvT3VfM1B0RjZrYnpVNjdpY3V5aHFZR2hhaTRfRFh4MnRUcnU2ODBpTWF2clFleGxLWWVMNERFUXk2NWZKMHlfM2RlMzNSN01DWmRvbnNoOE5zT0tWVzdVZnRPSmNXOTEyU2ZpWUtZWWN4UzUxTUhNX3A1RXhLYlFCTnB2aTUzbXJHUElhcVF3UV9tNTJIbWR4OTd3T1poTW44b1k4NFg0cHBGblE2VGFKY0VnYjFMRWhjRUFveHo2SkxrSW4xTm0zUDAyYmdMYngxanVmLUh5WlBoTm8wRmFlYmc2blpQdHkxNVlaU1NXYUpoUFNhcnhiWVhkT092WmdQWXpzWXI5OUtNc0o1TndvRmJlc0VNa1RlRllaRGx5QnFOYzFLQQ?oc=5",
+     "source": "Masrawy",
+     "time": "2026-11-29T09:10:00.000Z",
+     "seen": "2026-11-29T09:43:46.609Z",
+     "impact": "توضح تصريحات المستوردين للمستهلكين والمستثمرين أسباب تغير تكلفة الإنتاج وأسعار السلع بالأسواق."
+    },
+    {
+     "title": "تراجع سعر الدولار مقابل الجنيه فى مستهل التعاملات الصباحية",
+     "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPODA5R0gzT2tBSThlSF9rbGhaOW1zbXIzY1RJVEFMMU1wMFhkU2VqZXJJUTItVXVPU1RldlpKWHZMMlRURmxvMllXTlFEcGZQWk1WQnA0VjAtNENSOU8zOHRpNFNOVEdOR28zSzRTV1VKZkpsbHEzM2hTZWN4aGZBc3JUcmtweElRNlc2eDFnT0xDenNWRUxaY3dqaTl6OVhpbjdOLWhES29hX2pVRXhPX1U5aDFRQy1xU2ZFMnBHYlJvbWxxZXhVWXVGX2tVSE90UEkwcXFDMG9uYzE2ZEpOQV9wQnpwMTdsYkJaM1licE5vaHlXOUhlT0ZERnJwTFZoM2lsTG0zN2VjWFlLOGQ1V2FXY3VrVnFBMDc5S3EwYXp6OVFxbHEwOE5pNFVPNVR1RFgwRGcxY05GMFRwTjlQcWdWX0l2R3BubVk3MkxIZFJrM0NZYVF2RUlSYjd3RlRHWUdhY1FNdTRZZHZRTllvTG45RWo1cWJaSGZxT21lRVlfYnU0OVlkU2tVQldHWmMxdEJhQ29fNExtZ1NSd3ZQNVYzclZzeDdNNjhBZVNNRHhyMXVCcUtkZl9BZlZfNEtDYjVTa19OUWhMWFhiNktJVDBWYldLZHBGWEJuWWFaOUhoUmN5SUNwT2VXOFRIdlpoVHdIWGR30gHwA0FVX3lxTE5NWFotNFJFUU9zUFR2YVNlbmEycS1UdFBuN2FSTEFBVGVhX0J4SzU2VDZQcnU5Znd6Zk5SU0ktSHNxM3VNTWR4aHNaUVlHZTRDVjVoV2hES1EtSWVSdTNaRmxjSjluM2R0SVZBenU2UTBvUDBXS0s3TGw3bndWVm1nSUk4c1RuZnJqUDZVMlpYNDhvTkY4bGlJM2x2WDRUU2ZIVjltdm1pT3VobFBVQzExY1g1WXBNb05qUzhfaVMzcjF6aEFVeFlTdGJ1NTdWRDFnclBnclhIdncyWjFhY2trR2FMeUdaMk1mb3BOcHA5S3VfM0F3b1BmblJ3OUdGTWVKVVRXR24tRzl5MVNRc0lQdmlTRDRiSHhYRmlvNl9PNTY2akUwTmU0NmlNS21xOGZWQkc4WXFsZWl2MThQWFhhYU1mSktzNmotakJhZ3cxSnExdm1oR2xpaXlrLUVQeVI2ek43MXZCaHJzamVHREVPSi1hanFobXpkY2xOMFFkTXR2QmxEeGxGd3BJWVpndHlWaHZWaEFhU2ZWbnRzZ2NIZWRYVDVrMUlJcEVNN1Z0LTNLYVlqVlR6NW1xQi1kQlRDLTRYeFlPZVhCOE1PaXV4em9pTG42T3B3VkdLOEd1UXVBaERFc0dKSW1QU3M0YVo?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-11-29T08:38:00.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "سعر الدولار اليوم الأحد 29 نوفمبر",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ScUZFODdLV2FXcDJnWlZuYzRZb25IYzJ1MzloSnNNVnRjQUlsZ0xJc3R1N3JHd1lZOXExdmtVaVpvbmY1RHZvZC0taUZPbG5OYmhDN3BB?oc=5",
+     "source": "بوابة الأهرام",
+     "time": "2026-11-29T08:29:00.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "سعر اليورو اليوم الأحد 29 نوفمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12QzlNdkRHNTIzUXlqMDZQR1FVbnJaQnBJMklFUGdiYjM5bHlNZ2M5MW5NbW4tTC0wN3p2TUVLVWFrazBrYWVLbDlVVFRCd1RlZHlkSkhn?oc=5",
+     "source": "بوابة الأهرام",
+     "time": "2026-11-29T08:15:00.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "استقرار سعر الدولار مقابل الجنيه فى بداية تعاملات اليوم الأحد",
+     "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxNRk1wOUVKM3FjTVhRWk84VzlqUWFQNHpUQ04yWkY1U29pQ1k5NW51NmRmdUhyMHVfWFluUnZYY2FJdEVNRHRIUVJJck00Z29iWXRHQ01FX1kyN2dpbUpwcFdiSi0zWWNVMTNneThZMlU0SUE4N2dRZURUb3ZNMk9iY1I5ay10ZGI5LXRXelZCY3gyVnJQYm5lUUhScGRIVW1ldkMtVmkyRk9uVU9IN29nOFhObEYtVjl5MWFVLVZGQXMxX2ZkU19Cd1FBT2JGSUxaR0FmM29WOWlWdmtRTnR6bXZtTnNFbDBacmNNVXlGSldUVHhLQ1YyMmJQWUo3c0VyY1loNVI4dWVfZlBDNnNTRi1oTlM0SHRsRVhISWRuZW9qRS1yUGxoZXZ2OU9WeGg4QWZIeC04V2V4aFVjZ0FoQWp4U2xMOGlxWm52TGRSQUdBOUs4aDV1bFdrT0tQUDJsQW16blJEWjZXQkVYVzVtZG5DS3B5aG05d21hLWF0bFYxeFJDU2RLQWRic0R2LTA2M0tlVGFhb3ZoNzNEc20yTVliWnlUNXNXdEotVlJXaXlUMXgzQl9NeXdLa3AtMDhQLWFVUVZucUNFdm1VWWpTOHhJdHQ0Q3Fvb01MSjFuNDh0dUhsSU1DM1RGWUhMdTVXc09VdDB5VGFxYzNhNEo5Z2xzN0JndVHSAYIEQVVfeXFMT1p0aUFlYVdab2RIbmNsZE9kbDhtR0ZkbUdvVnl0ZHNJSlZaMzdlVk9OZlQxSmN6ZjMybG1UcVhHSFBiRDUzRE5PUzJGNzd0UDdwT3Vnb0ZQOWV0ZnJhM3hhNGxvcEV6VWRvdlYydUpSclRGOHRBaE5qbUhFSWVxNnRHTzdRV09zend5WDN3YVRoQUhNWDkyVXE3OFk2SmlIa3RzY0JkYzAwWjFoNVpudjVYcExCTHZILUlleGlQQXhQY0ZNN2hpeFdBLVpaVVdNRXdRYmF6c3JPeWI5VUNiRHIzaWtQRHc1RnRiQUsyM0lIc0sxVzYxZFltcHJwYmswdHJTd2xHd0ZSY1ptTDAzV0h1LVRWTF8yOXVMT0RlVVh3WFFiQzdwRVI0c21SQ3djVnlxejhmLTBVZ1hmYjVLZjhGMmRzLXJrSWRJRUhPd1dCZUZCRHBkdmlfQVc4VlVOaGk2QU55OEEyYWFaT2E2ZWg2M28wSWdHWlB4TVNQVVEzbGhoalVCWGdYNndsM19xa3ptVXVrVzZIaGxNcmlGb0todlVkMk9FWEJtMTRXRGUySmc5Zk5KeTZ2dFZwb0pQWXVTTzFfZEtrX2xzbkw5YU4zZmJrZTFuakx6aDIzOFBnek93MGpGOTRUZlNydzhnbUt3M0stTmo5eWFMendYQ2RlQQ?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-11-29T08:03:07.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "استقرار سعر الدولار في مصر اليوم الأحد 29 نوفمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxObVdhZ3oyekpYYTBMTkkxTS13cUthVkZKVG85Nlk4d0FLOExKUVBLS0lKZUpCZExqN2pXTXBWcFdLSjFIMmt2RnRocWRUTG5NV09mdU9HSDc0bUVIVEx2cDZMUlh6SkpkRTlJNWFCY08wMElFNjBWUDhIOXlfMmlfNHF5NGZRVzhieG1DTE9TeDl0MEdfWEVxbmVFbldjTmlJWHVIUmlPaHpLd3hQS3pKcDZnWHlHTF9PaGlqU2w2QWZxeWZhWUFORUtaTUlTY3BrUjNlcmoySkRNSjMxdEl5VGJRTVJmZWRMNXZ4YXBJaGV0N0k5aWJVU1ZGc2pob1ZzUER6OWdhTk9xQlVKMl92QlVsVk9lQWZHanpoS0pIMXd5ZWNpaWJQcHVUWnRCWFlpTVR5M3VZaExhVUsyM0pkRGRUbk12NDQwM2d1WlU1U1JqQjV6V1FrUHcxZktJbWI4TzQ4alJJVVlMZ1NMMHpzNVNYRTRhcHlwTWhwODNrRUpKWUpEZE4zemVnd0hLSjdvNndsZm5vX1hRSmR4UmdHUkJYN1ZBV0tR?oc=5",
+     "source": "CNN الاقتصادية",
+     "time": "2026-11-29T07:58:18.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "سعر الدولار اليوم الأحد 29-11-2026 مقابل الجنيه المصري في البنوك",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hZWxkeFJ3Qk9zY3ptZ1UwMWRUUUR6UjBRa1p0cTQ2RnVmaW5xcDdHWTlSWXpFSEhUMTFIU0MzdTZ2RXZQTW9VQkxjTkxLeFdWal9ZUTlRdkRERnpa?oc=5",
+     "source": "الوطن",
+     "time": "2026-11-29T07:57:27.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
     {
      "title": "الريال الإيراني تحت ضغط قوي وسط تفاقم التضخم وتشديد العقوبات",
      "url": "https://alborsaanews.com/2026/11/29/2009737",
@@ -257,91 +332,19 @@
      "seen": "2026-11-29T09:03:47.074Z"
     },
     {
+     "title": "سعر الدولار والعملات اليوم الأحد 29 نوفمبر 2026 في البنوك المصرية.. استقرار الأخضر واليورو والريال السعودي",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XVFRxZGhGdzczWFMxcW91b1FoTndSdjZBMVdFMDctRHYwSS11bzcyQUEzdURVc2E4ZWxhZVVXWnpBdTMzbGh0ektXMWVLWnJ0SVFtSDFCOHFUeHJKNjE4?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-11-29T07:45:00.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
      "title": "الإنفاق عبر الإنترنت في أمريكا يقفز 11% رغم ضغوط التضخم",
      "url": "https://alborsaanews.com/2026/11/29/2009733",
      "source": "البورصة",
      "time": "2026-11-29T07:43:53.000Z",
      "seen": "2026-11-29T09:03:47.074Z",
      "impact": "يقدم لمسؤولي التجارة الإلكترونية في مصر مؤشراً حول اتجاهات وتماسك الإنفاق الرقمي عالمياً في بيئة تضخمية."
-    },
-    {
-     "title": "استقرار سعر الدولار مقابل الجنيه في البنوك المصرية اليوم الأحد 29 نوفمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE84eGpnUE9nNmZ3X0RVeWl0ZGtCVXMxc1RFUFBWYWNXdC12Q1hadVN6NjRZWUY3bXdYZ1M5Zzh5aGkxM0RiSFE?oc=5",
-     "source": "القاهرة 24",
-     "time": "2026-11-29T07:31:19.000Z",
-     "seen": "2026-11-29T07:33:47.103Z",
-     "impact": "يهم المستثمر والمستهلك في مصر لتقييم تكاليف الاستيراد وتسعير السلع بناءً على استقرار أسعار الصرف الرسمية."
-    },
-    {
-     "title": "سعر صرف الدولار مقابل الجنيه في البنوك اليوم الأحد 29 نوفمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1jYURmUmEtazAtSHFlOElHcXBXUmFoS2hFNE5JS1EzYzRhRjhIZzk3YnFGRVh0LWlYZXZWd3BzMmw3NUtLZUg4?oc=5",
-     "source": "فيتو",
-     "time": "2026-11-29T07:30:21.000Z",
-     "seen": "2026-11-29T07:33:47.103Z"
-    },
-    {
-     "title": "سعر الجنيه الاسترليني اليوم الأحد 29 نوفمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBJZC1TVzhnSWVQMGJhOGZ5UHVNMVExZkJ1MkpadVZrdWNiVGpDeGc2a2tKd3BwQm5iVXRVZEE4djNxc00t?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-11-29T07:22:25.000Z",
-     "seen": "2026-11-29T07:33:47.103Z",
-     "impact": "يهم الأفراد والمستثمرين الذين لديهم تعاملات تجارية أو تحويلات مالية ببريطانيا لمتابعة تغيرات سعر الصرف."
-    },
-    {
-     "title": "آيزنكوت ونتنياهو يلتقيان اليوم للتفاوض بشأن تشكيل الحكومة بعد مقترح للتناوب على رئاستها",
-     "url": "https://www.bbc.com/arabic/articles/cwe9krrp88yzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-11-29T07:21:08.000Z",
-     "seen": "2026-11-28T19:32:13.907Z"
-    },
-    {
-     "title": "الملل: متى يكون مفيداً ومتى يصبح ضاراً؟",
-     "url": "https://www.bbc.com/arabic/articles/c4gk39ggwd1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-11-29T07:17:09.000Z",
-     "seen": "2026-11-29T07:23:46.470Z"
-    },
-    {
-     "title": "سعر اليورو اليوم الأحد 29 نوفمبر 2026 في البنوك المصرية مقابل الجنيه",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TUm1jYjZNTERicDdlX2t6dzlseURSVWVPNXc4d2lIX1BtSXZPM1BxWFRUYU5zbHFCSjBhRnlzSi1NWGVZ?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-11-29T07:11:01.000Z",
-     "seen": "2026-11-29T07:23:46.470Z"
-    },
-    {
-     "title": "\"المركزي\" المصري يشدد الرقابة على التمويلات المليارية للشركات",
-     "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxOMEpIclBRRmpMYmQyQmNZOUVoemxmZlFZaWNZdDY3VjhrUU9IaWtTTWgwRkRpQWxqaXVET3g2YkJ4QU5SYXdZMklqSDJDeTRTcThvREJNYjd3VTFBNDhNVkpOamg4YkN2WENnUVRtWmNmT2xoOVVnQ0tPeTNyMVpnU1E0SDcyelE3VFo3THU1V2x6cks1dmhMV0J3MTBJRGY0ekptdzdsRF83RkZyckZzWm02UUlHSDZkeThHTHFUdkljODBtVG93MWc3STM5aW44VHBmQkJ5N19mRkZNZ3VCbUU4eHA2WnBvbm5BWjZxX2ZWX0Vzem5zemt2WGswRG9aSXRPU3pwYjU1VHVvMHNETEdZTThuSnNiaTRzU1Y2Qm5KYng4NFQ5NmpxTjcyeFNNcXNWZ2lHWVQybnpSNkdvSV9mdUdCNDNpLWlFd2g5Z3g3QW1tV0tFajJsdjF3bVJYcVJLbzZkS0l1alltWUdqdzNfdi1QSWoyZTN6ZDRZcENjby10ellVcDU3UHhtUlNnZFVXTkpyc3dIOXJDdVVYYlJmZ1U4U000N0JOU191TlZJa1RmQkQtUl82NjVFd1VleXBYTnI5SHgyakp5QjFPQkRmX3ZiaTJmblNDMDd1SUtvU1RDaDFzdjR1VjJ6YWd4dDBN?oc=5",
-     "source": "الشرق بلومبرغ",
-     "time": "2026-11-29T07:07:30.000Z",
-     "seen": "2026-11-29T06:43:45.689Z"
-    },
-    {
-     "title": "سعر الدولار اليوم الأحد 29 نوفمبر 2026 في البنوك مقابل الجنيه",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBPNjBrYUt2T09XRTUzd0hmQW1WbmRUTFdTb0pMeF9YMVFrdGJHTEJQRlBJaTVtdXFBTm54R2tQNWoweFBr?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-11-29T06:43:03.000Z",
-     "seen": "2026-11-29T06:53:45.221Z"
-    },
-    {
-     "title": "أسعار العملات اليوم الأحد 29 نوفمبر 2026: الدولار عند 54.77 جنيه للشراء واليورو والإسترليني في البنوك",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IeUxSTHpubnYzNVd4Mi0xczVId3pvSW9tYi1nc3dXTk9IbGJCVWFJUjV0QUpfMEVMRXFhd1ZDRndOOURyYk9iYWkyQW93dTNaa2VUV3RIZ25HLVYyQ25KMmJQVkZ3bHFhOTRueklncFR4UzZEUkYwcEluT0dMQQ?oc=5",
-     "source": "الوطن اليوم",
-     "time": "2026-11-29T05:48:34.000Z",
-     "seen": "2026-11-29T05:53:27.342Z"
-    },
-    {
-     "title": "سعر الدولار اليوم الأحد 29 نوفمبر 2026.. استقرار «الأخضر» في البنوك المصرية عند مستويات قياسية",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwazRRc29ISmZEUmJaeUE4bUNnWHdKckZsdGR0RnN5eFR6YjNuWkRkQ2l2amhlTmQwa2p5TFgwbW1WNGdfM2dJYW9jcUxJcEZWYjh3YVdwVGpNb3FGcGkw?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-11-29T05:45:00.000Z",
-     "seen": "2026-11-29T05:53:27.342Z"
-    },
-    {
-     "title": "استقرار أسعار الذهب اليوم الأحد 29 نوفمبر 2026 بعد قفزة 355 جنيها",
-     "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOYWZUcUlPdzF0eWlBMmVfUHdOa0JkNTF1MUcxaXdGUW00Z280SWpRX09YMkl3ZS1iay11bFRyekJSZ0VUU0ZMZWgxR25nbXFGTVJ6MTlpSllFd2pBdFZFSlBXQVJFbXJuSmc0Snh0bjlpUU5sWlZzTElCR0RTbWg4b1pQX1ZKTC1UcU94VlFMeFZMRTk2ZE9pdjk2S0E1eW96c3BwRGstaG52dzFEazhodFdKcDlYc2ZEc05xYjJBVFF3bktpM3ctdHpGamI5QkhFVTU2X1JRLWY5bW9YRkVLa1pDblNOTUxKV2dlSmlzcHM0M0tuZ01zUU83UG8wTWNQVzQ3MC1ZYzZZT00teWVmbmpudFljMjZCT2lmWVlJNTQ1d3dHMWlCdURzUUF4dkVWVGxCQTMySlJkaFQxMjd1STQ3WERPNnlnZm5qUjN3X0NuWDZ5aXowMmRMNXFYakVGOThYMXp2NnhuNnllZXVYcEJKa1RiUjZwc1ZveERBZVpoWEF4N2dscm0wTnRRNkg2anpCdlFhS0E0cFhXaWY3ZFhYMjBoNWtkMUZxMDVoTdIBqgNBVV95cUxPeDcydnZhNmplYjNxT1g0SEdMUjBmVkpnMWQzbWZxZ3VTTjJFNXZwcUZiWmFvbDJFZ1Z6Y24tN3FRLUo1ODh6OHpOQVR5SnQxSEFFeXppdVZPN2RzQ0FGSWlTVjg5LXhvRXpaNWI2TDNQQUNsWHFaZlFEVW1RQVRBYUNYVHhzc0N4cFhTLUZVbnBEM2tSdzBkQWNoWFAzQS1XWDNJM2s5YTRrLXhabVdiY1RSelE1amotenlqcW9uMExtV1JUT0NmYkpiZWJ0MHFKM0Ewc3hmTGplbDgxMDllRlVtLUMyaGxPOThITHdQSWNOVThrU0dLX1lJWGpIajcyU3ZleHYtU0NJQlRGOWpadVdsZHlsVm1VdjBQYkpZaHcwWlNSRGZ0NklBalFMTVg0VWlwVDJlOGc3SjVHYVNSNFNYWXZTaUFaRi1EUjF2Skl5dDM5Tnh4a1lYbmhFZDd3T0VjM0tudkRwTjlQNW5Fckp3UlEwTWI2RWkyWFZjc3RsVmVJbTZoTEItUzBLN3RzSG5yakExTVlJa0dMckMwQjNwb2JRTDh0NUE?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-11-29T05:00:00.000Z",
-     "seen": "2026-11-29T06:23:45.827Z"
     }
    ]
   },
@@ -350,25 +353,39 @@
    "title": "العالم",
    "items": [
     {
+     "title": "السعودية تدعو إلى إخلاء ميناء رأس عيسى باليمن",
+     "url": "https://www.skynewsarabia.com/middle-east/1907879-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A5%D8%AE%D9%84%D8%A7%D8%A1-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%B1%D8%A3%D8%B3-%D8%B9%D9%8A%D8%B3%D9%89-%D8%A8%D8%A7%D9%84%D9%8A%D9%85%D9%86",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-11-29T09:42:02.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "\"التحالف\" يطلب من المدنيين إخلاء ميناء رأس عيسي بالحديدة في اليمن وينشر خريطة",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/11/29/cjfcspox-demanding-evacuation-ras-issa-port-hodeidah",
+     "source": "CNN بالعربية",
+     "time": "2026-11-29T09:39:22.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "الدولة الإيرانية العُظمى... بل الأعظم!",
+     "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPN2NFaTg1cW9PSXpLeXRBRmRXTTN5V29GcDRSY0M2dHE1YmpKYnlCQ1d5UHowalI1NTNzaS1tOVdFTnRmYkh4Vk1GNzNLYnBOdW9vVFlIUjI0QkxZOFIwUHRLUHFOQjVTNDlsbDM3UzVQaFlYSE5qYW9LbjJNN0V5Yk9QNVVuSzNpSkV2ZVJQME5OODM4dWp5YWg0ZU42cFVQUWc3b2JRR0FqWHFrdG1VVW9QWTBRQlRvYjJMcjN5R3ZhZXNNcG50ajRxOUFsWlZmTTdreldFcXBkQmpLY2pBc1M5a2JDQmRUTzl0bFlFQzNPTDR0Uk9yUDZoazBSdnNjVWZoYkpQeEdUbzQ5dEVKNElIUUlNQnE3RmtBZUhaUnNHaFNid0ZMaVRpRVV4U1l4bnJTRnI2NXRROGNtUzloVmx6QXlDdG03NWd5Q091d2FObmx6NnJnWlBnN0V2OE0?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-11-29T09:18:20.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
      "title": "9 أشهر على بدء أمريكا وإسرائيل الحرب مع إيران.. هذا مقدار تدفق النفط عبر مضيق هرمز",
      "url": "https://arabic.cnn.com/middle-east/video/2026/11/29/v206154-9-months-since-war-with-iran-started",
      "source": "CNN بالعربية",
      "time": "2026-11-29T09:00:52.000Z",
      "seen": "2026-11-29T09:03:47.074Z",
-     "impact": "يساعد مجتمع الأعمال في مصر على متابعة حركة إمدادات الطاقة وأسعار النفط المرتبطة بالنقل عبر مضيق هرمز."
+     "impact": "تؤثر متابعة تدفقات النفط عبر مضيق هرمز على توقعات أسعار الوقود العالمية والتضخم في السوق المحلي."
     },
     {
      "title": "نتنياهو يستعد للقاء آيزنكوت في \"اجتماع حاسم\".. وهذا ما سيقترحه عليه",
      "url": "https://arabic.cnn.com/middle-east/video/2026/11/29/v206153-netanyahu-offers-power-sharing-deal-to-rival-eisenkot",
      "source": "CNN بالعربية",
      "time": "2026-11-29T08:52:55.000Z",
-     "seen": "2026-11-29T08:53:46.843Z"
-    },
-    {
-     "title": "غامضة وبلا تفسير.. وثائق وفيديو من إيران والمنطقة يكشفها البنتاغون حول \"أجسام غامضة مجهولة\"",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/11/29/iran-middle-east-ufo-seeing-pentagon-classified-documents",
-     "source": "CNN بالعربية",
-     "time": "2026-11-29T08:44:39.000Z",
      "seen": "2026-11-29T08:53:46.843Z"
     },
     {
@@ -388,10 +405,17 @@
     },
     {
      "title": "باكستان ترسل قوات إلى السعودية لتعزيز قدراتها الدفاعية",
-     "url": "https://www.skynewsarabia.com/middle-east/1907844-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%B1%D8%B3%D9%84-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D9%8A%D8%A9",
+     "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQNmJqLWQ2X0wtdkdOZGhaMEY1Z29TX0R4UGhSN2F6VGtySXh0VUVJZkh4UVI1UVJkUHhJUzQtblgySXhqc0s4ZVd3STBRT1RZaURfQTJOU24wVVV0UFBaejQyRGF2UXBwOGhIdUcwZm9SZFk2bk1KLXM0b1FsUGlydnFDeGZHcDNzdGhGa3NWd0Z1czNkT094WE5SWDZnM292N01RcUFTM0dBZDZsSmRlVGhmWkhqTmVacXN5ZmVvVmV3OEI2UW5GbWxhQlpkS215UnlMa2QzWDh4MUpVc1pqX3p5SVpRVm50cU5Sb2NaTkE1dVFnM2x1Wnd6cXlwSkYwOUVDWTQ0MkNNQS1kMXRUNmE1SEh2SVVId2NkR1ZzN29pVXIyY1dISERuQ3FVZUpZUkR1eWtZS2t0elcwUXR0NnZzLW4wZFRmRFZhaGdGOHl4TV81TlQwNWJ1SEVwR1FMMGVXdG5GUWNmT1l6U0ljSFdVSWZjUUdFYU1lSXhvUDFpaG0yYnZFOXdLSTRRQnRGNVNqV2pSejVFWjhRWElvd0lmQ1M2UUN3TzktSnc2azlCQ2Q0bGh3VmFVWlFSRzg1STZrc01vWdIBzANBVV95cUxORTlJRUZjeHQ2NloyeWFMTGpLUlBfUTJPeWtoX3RabGFnOXU2N2RIdXdMRTFERjhMRTBvTUdidEtIb3I3TFVwQjNmd3EtVWlhS2pRaU5xTE1KZXFrbjBpSXo5R3B4cG9jWG9LWFFneHRKOTdEVTF3Y3c5NE1TWVJSbjAxUnRvTk0zTVpoYldyMVo5dzgzYjgycjdBWTRnd3BMc2ZKa2NBYUV3Xy0yb1BtMnc1RktwcDZHbmN5azFUdndkQjd4V19BaTNmYllpYzEzYWVEazcxWTFkaHlsOUE5cUVhaHM4UkRqNzc5MUZMb0ZvRnhheE9FY09NTnlGNFhYX0p2Z3VaejZaYzU1ZjdxTUItOFdfdU9meWVfMk5qNUxwRFRkUEtiTmVDblFpNjVfYVpLZ2lhZUFxbDZjRUxSd1lRbk50Yjd5QVFFZzJob1JfRkZacUEtcUQyckxNLWZZVjdDMm1VeUthS2RZQVlHNEppcXFwUTE1V2puSVFydlUzaWR4Q2doZlV6NzFvdXdxUndnYmNFQUIxeWJxeWViTU5FNnprbmpENm1VUC1iQktrSHpTY1BFTmlRVmRtSy1HalpHX0lndG10Qi1M?oc=5",
      "source": "سكاي نيوز عربية",
-     "time": "2026-11-29T07:39:56.000Z",
-     "seen": "2026-11-29T07:43:46.901Z"
+     "time": "2026-11-29T07:41:21.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
+     "title": "باكستان ترسل قوات إلى السعودية، والتحالف يعلن إسقاط صاروخ حوثي استهدف الرياض عقب ضربات في اليمن",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GbU82Zk9DVmdmZFNXcjZiLVdSUXp0VXduQTNmNTFxYnhQd0JVOXRBVTgxbDhsM1FXRUJqdDRiYlRtZW1WZnNQUllINklXaEJ2dUw4VTYzTkN1T0VlTlHSAWNBVV95cUxNbzRYVXJSM2Y0S29CaUNLOXdndEkwbGpBTDI2aHdqMnk3NVFXY3NCWGhyeUUwUURCLTl0UTRBejFoUVBkSnQ4ZUNxNHROZ1hlUWV2MVVzNVdtcW9MUnpNUjNOX1E?oc=5",
+     "source": "BBC",
+     "time": "2026-11-29T07:41:15.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
     },
     {
      "title": "رئيس \"القائمة العربية\" في إسرائيل يقر ضمنيا بأن حماس إرهابية",
@@ -408,10 +432,17 @@
      "seen": "2026-11-29T07:53:46.600Z"
     },
     {
-     "title": "العراق يدين مسؤولين في قضية تهريب النفط.. رشاوى وإتاوات",
-     "url": "https://www.skynewsarabia.com/middle-east/1907840-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%AF%D9%8A%D9%86-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D9%86-%D9%82%D8%B6%D9%8A%D8%A9-%D8%AA%D9%87%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%B1%D8%B4%D8%A7%D9%88%D9%89-%D9%88%D8%A5%D8%AA%D8%A7%D9%88%D8%A7%D8%AA",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-11-29T07:15:43.000Z",
+     "title": "آيزنكوت ونتنياهو يلتقيان اليوم للتفاوض بشأن تشكيل الحكومة بعد مقترح للتناوب على رئاستها",
+     "url": "https://www.bbc.com/arabic/articles/cwe9krrp88yzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-11-29T07:21:08.000Z",
+     "seen": "2026-11-28T19:32:13.907Z"
+    },
+    {
+     "title": "الملل: متى يكون مفيداً ومتى يصبح ضاراً؟",
+     "url": "https://www.bbc.com/arabic/articles/c4gk39ggwd1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-11-29T07:17:09.000Z",
      "seen": "2026-11-29T07:23:46.470Z"
     },
     {
@@ -420,34 +451,6 @@
      "source": "فرانس 24",
      "time": "2026-11-29T06:59:18.000Z",
      "seen": "2026-11-29T07:03:45.710Z"
-    },
-    {
-     "title": "إسبانيا تنتخب.. ماذا ينتظر فلسطين والعالم العربي؟",
-     "url": "https://www.aljazeera.net/politics/2026/11/29/%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a7-%d8%aa%d9%86%d8%aa%d8%ae%d8%a8-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d9%86%d8%aa%d8%b8%d8%b1-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-11-29T06:06:58.000Z",
-     "seen": "2026-11-29T09:13:46.507Z"
-    },
-    {
-     "title": "مباشر: السعودية تسقط صاروخا باتجاه الرياض وطهران استخدمت ستارلينك في هجمات على قوات أمريكية",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261129-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B3%D9%82%D8%B7-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D8%A7-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D8%AA-%D8%B3%D8%AA%D8%A7%D8%B1%D9%84%D9%8A%D9%86%D9%83-%D9%81%D9%8A-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%82%D9%88%D8%A7%D8%AA-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-11-29T05:58:07.000Z",
-     "seen": "2026-11-29T06:23:45.827Z"
-    },
-    {
-     "title": "شاهد.. بالميراس يتوج بلقب كأس ليبرتادوريس ويمنح البرازيل الصدارة التاريخية",
-     "url": "https://www.aljazeera.net/sport/2026/11/29/%d8%b4%d8%a7%d9%87%d8%af-%d8%a8%d8%a7%d9%84%d9%85%d9%8a%d8%b1%d8%a7%d8%b3-%d9%8a%d8%aa%d9%88%d8%ac-%d8%a8%d9%84%d9%82%d8%a8-%d9%83%d8%a3%d8%b3?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-11-29T05:54:13.000Z",
-     "seen": "2026-11-29T09:13:46.507Z"
-    },
-    {
-     "title": "هربوا من الحرب فلاحقهم الموت إلى عدن",
-     "url": "https://www.aljazeera.net/politics/2026/11/29/%d9%87%d8%b1%d8%a8%d9%88%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d9%81%d9%84%d8%a7%d8%ad%d9%82%d9%87%d9%85-%d8%a7%d9%84%d9%85%d9%88%d8%aa-%d8%a5%d9%84%d9%89-%d8%b9%d8%af%d9%86?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-11-29T05:52:33.000Z",
-     "seen": "2026-11-29T09:13:46.507Z"
     }
    ]
   },
@@ -479,6 +482,13 @@
      "impact": "يفيد المستهلكين والمهتمين بالتقنية في مصر بمتابعة مواصفات الهواتف الذكية الجديدة المطروحة في الأسواق."
     },
     {
+     "title": "سامسونغ تستعد للكشف عن أول روبوت شبيه بالإنسان",
+     "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOXzR6MC1DNXA0N3RKLWVUZ1B0ejRoWFJWX1drNF9BZi1Za2FraVZpM08wRnlRaHF3UjVXLWFGTWk1R0FVa1R3YTNDWVZFUmNIdDYwVFExNWZUMUwwdF9XaDVWekQ4MV9XZGlmNDczc1pwTnBBLWgxM3VMRTNwcVJlS0tPMkRKcm50UzhRU1M3Zl9CT0FRbXIzakxXRHZGR2xrRHVnTmltOHlvTnlIZ200ODlNbi14c083Z3Bkc01ER2hOeS1rdkJ6VGxHNWdLMndGMk9QUElqb0Q3VFU5QjdENVpVSEtfeXRFYnBMbkpSbVQwTHNQWXlxbFdnVDE1dGtfWUtXOU45NC1iakZ3bVEzbUQzNHNjbUc2N0U5RjQ2ZUZpVFkxT1pRTU55ZDVnWWtBZE5CWm1jMHNfWkVVSERYR3c0U0JweVF4eDA5eHNodGp4Z2J1M01lRElJbFlwbFBnYmpQTm5KNUExTlNFdjUxbXNYdFFWMGJzSE43V0RNVVJLOWtiQnFtTzFMeFNnQdIBkwNBVV95cUxNU19wTGlXeThfbHBwN194emFIWURKYkM0U21oTDQwWkdySmQyWGV0amJnQWNhRlFUazVUUjNZaUJOYVdKSS16cER4N1hXcDFTUG1ITTZrMHU2S0Uta0NXdTM1bExScEN0ckMxWVNHYXBNN2lwM3Zpb2tyT01xODRxTldiTzlRZW9OdXdpSmkxd1RNX1FBQzI1RVVvTzltdUVMTXJHdzlhYVR5bGlTSUU1UUdoelNkeXlyUE5SZk03LXhXeXEwOFVHQ3RRZ1ZwNGp3NFkydlc0X2RLT1lWVDAzVldXbWM5NXZRdlY0d3N3NmVzN2t1V1hkZEd6TXlGclRFbU94d2NhLVFWMElHVkRxWXc5Y2RITnFSSTlmUkdGUV94NEdvaFU0Z0tIaVdVU3pfRjU2WjIxcWIzaHBIRGdManBnT1hGUUZkRjRKbmJUU1hURjVzRTZJTUM1VGZnMUhmdUN6ZDNBT1hLZWt6WGY4cDBIM2g4UDNoSGM5NlM2R1EtaERLUnYxUWUtY01Fb2hfcGJR?oc=5",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-11-29T06:10:26.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
      "title": "\"أنصار الله\" تعلن ميناء جدة وكل الموانئ السعودية هدفاً لها، وباكستان ترسل قوات إلى السعودية",
      "url": "https://www.bbc.com/arabic/articles/cvze7wxd652lo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -493,12 +503,26 @@
      "seen": "2026-11-29T07:03:45.710Z"
     },
     {
+     "title": "دراسة: مدينتا لاغوس والإسكندرية الإفريقيتان تغرقان بوتيرة أسرع مما كان متوقعاً",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PRDR6MGd1VW5oOFJyeWdkUjVCdV84N2tKQV9qMWRmdmxNdWR3Q2JObDhtby0yZEJDTVllLWpCWTRPSDNLcFNPOU5rVExtSDI4MUtZSHRWN0dhMzVwSFHSAWNBVV95cUxQWkdDQmNORGs0R055QmlxY05Ia2E2bG9tMnlQb09TUFMtMWpmT2hjQTBlWklqRjZINkIzUXZhcTFta3pXRDA1bFVzMmw0SlZzQkxpdU9ILTFZSERyRGhHVkw4ZVU?oc=5",
+     "source": "BBC",
+     "time": "2026-11-29T02:02:56.000Z",
+     "seen": "2026-11-29T09:43:46.609Z"
+    },
+    {
      "title": "بيانات أقمار صناعية تُظهر مدى سرعة غرق بعض المدن منها الإسكندرية",
      "url": "https://www.bbc.com/arabic/articles/crz6q98llq0do?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
      "time": "2026-11-29T02:01:38.000Z",
      "seen": "2026-11-29T02:13:28.095Z",
      "impact": "يسترعي انتباه المستثمرين وأصحاب العقارات في الإسكندرية لرصد التقييمات البيئية للأقمار الصناعية حول سلامة وسرعة غرق المناطق الساحلية."
+    },
+    {
+     "title": "استغل حادث الوراق لجلب المشاهدات.. القبض على صانع صور شاحنات الصحراوي المزيفة",
+     "url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxPR1RkWGlmN2lCV1JjMU1rU3dUelBSLXM0V1N0cVdsdzhzNk5MWG9lNTQwVGtVWE9GenlJQ3NoZ1l1RzlfY0JnM0hoZGNyUXk1aFM5M1dmOXpRT2RmbmZTZW9aeksxOWpYdUJrTVVucHowYXlURDQ4c1FiZ1c0RVphNHd2QzNWT2ZiN0NGbWNxQ0lDdTVKNXhycGpoMzFPbG5sMXM0TXpxYmJ3ZUJ1TkRvZTRWa0xINElFNThJa1lxblh5UmRaRTZGWTYybjNDZnl5ckxyUFNQTzFaYlVvQWZiSG8waW1uWmxRTVV0cTBPYXRLOWdJRVdrQ2kxUnJaWUtvYmFXXzlQelpHbE9fYUR2eDF1UTk4UW5UWks0Z0VJMU4xd3FMd0pDNEx5azRZdTNBM3dMUk03TDRYaHpyNHNmWi1RdzRDTUFuWm1YcDF5WmE3S3JqTE5VQWtDNXZmT08xTFh4VFNHM0FBQTVQVnFDdDRhV1lIWHk4QVphOXlTaGk1cG83OF92NmEwSmxBWl9JSmxmNi0xQlJvajhFeU9XNjZBYlBGbi1DUHE3ZWJhb0VuVnBOSENfMDVZWGowVzBzNzJHZENSUmU5UnllS0lSWGEyaWZsRnk1RTE5V3RDWU52M0JuU1FUUldvM3VIb3ZQZkM4dEZrYm1aMFZTWVlBdHJVdnN1S3F4OGRlV1FKVHFpbDh1d0lFYkJ4YW9SZzdkYjJsZ2RxX3hPcjk0MkdJbXVPdUFvcmRRQ2hocXRiVFVjZUo2eGxRSDNnazZHQmtLWmJTeklESG5pVU5XeE1ZS3BYVDd4RHBYLVRIeWtSYVU5UE1YeFJyT3NwN3NDd3VFTUVudNIBigVBVV95cUxOcEM3Z3FhWE9pdjdfSTJnUjN6ZFd0MTRfUGJKblhQcEYyLThFbWpJb0tLSklTZHVad0FYQjBlY1VLWDRydDR6RDdycWtaaUdtLWxCSzE0RXhDNkxZTUZrN2UxZVVVWnE1bTFCTEhEcTZhanpFa2VxZFd3OWRWSjJaY2pITUdmOV9UWXlLdnVpTWNEQXJmWmVnOG1WSWw5NmxGRDhoQ2toZ1BNc0ZZUTlDRmlKa2hoSUdWVkhlSDFjX0ZrSWVfZFcxVUVUTzI1UUY4YWV0UW1qMnV6cjlIU2ItTG9WTDhRUFl0VTVUR19ad3d2RlU1cFVOSzJEYkl6WEU2aGtDcldIdkVnRlBaa3pVSU9rdk9pRGtYTDRtWm4wVVk4QlU2OUE3TEUxalp4Q2dnNWZncENUdzg1OWlGR3BwbXJ6ZGtvMEc2dU5jajJsekNlMS1lNlhwQ1FYM18xRDZpQUJ2SWJURkw5Q19abUk2VTF1cGNEZFUxdGs3UnBVUDBJWEptcS1nRDZQX09ucmh3QXpIY2E0T3dFazMwMHFHWk1iZGRlWW1UV1Bpb0ZiNnhfZThtMTdvS2g2SFdRYmJuX24xaU9fUmVKVi1Ic3BwSENFSHpMSVdSWkFRNXBYTkdJcWU0WHI5RXZMQVRHLVY1VkRsTEtOMXdCa3UzYkE5bGdBcFV3RjVyQjlMMDZ3bTN5VVhkSHdncEllaWNURmxyVm1ZMi1lcll0SllMNjZQTWJVQjNtV3VWVjByTUZnZGlhdnVXd01pb0k0Y2IyQ0s1ellsQV91ZFpqVnlvUWVCMVdvdi13akRpOXpHeHZmc0M5bkZ5M2M5MVJTOU1DOThJTnc3dkU4c3VpUQ?oc=5",
+     "source": "Masrawy",
+     "time": "2026-11-29T01:12:13.000Z",
+     "seen": "2026-11-29T04:23:27.305Z"
     },
     {
      "title": "بغداد: مستشار الأمن ناقش مع رضائي ضبط الحدود الإيرانية العراقية",
@@ -536,72 +560,20 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-11-28T19:14:24.000Z",
      "seen": "2026-11-28T22:52:14.743Z"
-    },
-    {
-     "title": "انهيار عملة رقمية مدعومة من عائلة ترمب وفقدانها 90% من قيمتها",
-     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNcDREYUp3RkIwLUpaeW9Xb0prY3JYd0xlTGU0ZFlUMmdwUjJfekNCYlI4Z0x5c3JFaHBiclBSS0dSREdKRDJnbEhDVmpmUmNCQzZBN3UxYkdaaHB4TDE5d0JNWXp6ejBjLUFuWmJZOElQY1o0UllnWDFLd054WVZSMmVndG00aE9kb2ljWkhWZHZOZ3RxbTBIb29wZGdhb1ZTTmRBRWZyWWx4Ync5aFA4dEtGSUxlcWRmOUk2M19rN1I0LUxWNkNhNHprZzRhXzk0dlhUOXhtN3NKT1FRUHpKcktQZFJ2MFhROHVvLWhERUZMQTF3aGcwSEV3UHBtS1lBSUhkYXdfQXl1TkdfcDNIT1ZPTjhVbFlDWGxkSE9lazFob0NOenYtOGtLdFgtdnR0YzlJV2h0bjlsWFlsZXdUdHdn?oc=5",
-     "source": "الجزيرة نت",
-     "time": "2026-11-28T19:12:25.000Z",
-     "seen": "2026-11-28T21:32:15.065Z",
-     "impact": "يزيد وعي الأفراد والمستثمرين في مصر بشأن تقلبات العملات المشفرة والمخاطر المرتفعة لتداولها."
-    },
-    {
-     "title": "أكاديمي بجامعة هارفارد يقترح الاستعانة بكاميرات المواطنين لضبط المخالفات المرورية",
-     "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxPT21LblBfakJTUlROME5VV2VrNDNHUmJMYnZqZUtpRklnWllJT3M1bFVuWFhkdGJOLUZYQk40SGdqeWJYTWQzR2ZNVWdmQURBTVZ3RGtlanB5R1dxU25XVGZORlphV01zSU9Zd3phUzF5Sk53dEY0ZmVNYmtjMjV1Vmo3M3FmY05EdjRMYkFjNnZNRGEzanE2Tm5CWUViVTA5bFNGZ3BqaVR1Wk1IU01HaS1ISG5hWEh2eS12SFgtdndYekFBc0JvOU40NXJqTmJtZEtqWTdqVW1XYmlkcldfQlFuRllrWU1jTmFBSVdyaThfRVZ4VW5wcC1WQ1poXy1zMjRWSFZvd0JDbHZNYlZwOTVpOXVDeWdEaG9oSlhnYXlEMlpCUW5KNVhCcjhQNENYaXU2OVhxYVVVaFRpekxhQ1I0VFpZTzBRRGFRT1h4VUZzSkdqclY1eDBLR3NEa1R1eUVWNkN6cm5TQnNBVE1sTVN5WnFfcVBha2FTSzNIa2xxQVZGYnpUbmR2NEp2LTVGUTR2MndhQW53R3BDLW5tOW5QWDBVbzJ6dnpnS2RGeGZLYW9yTzFEVzJBWWFqZlJwbXpMMmx6eW15M1ltUkw5SlJVOEM2RU9JSDMzNlZrRDhOZUVFOTN6c0tlYzdiSmp1UGZ3Ymx4V1IwaWFjSDU1UVpDTzktdVNWWXV4d3FNbVVfeC0xNlB1Q25yOVpuNTZPaFQwdEN4aGcyaWItWnB2NlhzZldlUHJucVVLNFFLamF4ZEI2UzZZSEhxM29LbTVuM1VKUUo5S0hWTmFqZEFyRzRuZkZqRllHS2wzeWk3NDB0MXlfTzdrY1JzR01Jby1RaC1VN0lBUndCQUNwdTloaEJmN29CSDZ4YU5IUE5EN2ZvM1gzMGxkUE9iSGVIbFVGRGlDTTkxZERSMlh2Zk9jYXVB0gHHBUFVX3lxTE9FNzdUSTRnOGJ1TVhteXF2bHFyUXpUcFNoV2poeE1kSXZFT21mM1QwT2xhRkZVZno0YVY0S1JjZndxQ2o4a2o0ZGRxaTZiQ0d1VjVLNDk3VGR1RTFqZWdNUl95WHprLUR2V3hIZFZYLXVGcmNpN21faHU3dEZfSG5QZGpIRkItX2RVWXYtdWU3bmJNQk1zb0VlR1AwbUFIZGFBeUFDQm9XRXo3Zm1qWTRzLVlQVXVQRmY2OEpvREF1ZFFyNW8wMGlLNVVvTEhidzR6UW5vVXV6UndDUFAyOXhSbzNpdnVvNndmYXBwaUtNend2bXBrZFBSaWR6VWNzV3ZzU1Jza1Nrd1Z4S05FOXBOWDc0NUpCOGFMU3BxNEZ0SW5jU0huckVKb0RGQjZDbUZ4YndUYS1nUGRLVFNZVTFUS3kyNGg0OUZtSjk1eE5IdkR3LVZRQW9vUlFXZHB3RE5qSE1WelR6OWJqckwtZ09WYVIycEZCZ2ZjSk5TYjhmWHhTbHFwNjBGa2lFUG1vdHdtaldFaEh6LWV4Q1cwWUVUTVNzOUhMaDV4dTRLdG40V0wxcVRvN1NHRkQ1YWdxZlBsRmd2NGs0NEZhX29xeUY1bFdSdkIwcXpoVkRhOVJCUC1qUmtaUWdmd05UcVRNb1dqMm5BRVlVZG5Ib2UzQ3R0VXZ4Z1Nvb051TU5kREhVd1ltdnVpRnRYMURPNlBGRGVVemRnMkRmZTg3U2tqNHFSNTFiY29kTUlSb1lZZkZZSVIyeS1WZHdoY3RSbVhhREVqc01QckRoY0lDUlM0bnRFb293Sk5jcUhxRW1nUDBGQ3FNMGhZX21pMlB3akRkSHJIT1JYMEFta1FXOEk3cjFhV0Y5SXhTOFpVMlktN0xBYWJpSGxKejVfZHJKcDJRM1VPeUM4NGNYODZrcG9DamZiT25MbUtUMA?oc=5",
-     "source": "Masrawy",
-     "time": "2026-11-28T19:00:00.000Z",
-     "seen": "2026-11-28T20:42:13.396Z"
-    },
-    {
-     "title": "تصميم خيالى لإصدار الذكرى العشرين.. تسريبات تكشف ملامح «آيفون 20 برو» القادم",
-     "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxOWDJvMjFub09sZEMxS2ZOVUpkTGVIQ0NEZllRSU9BSmk3d1hXUHZfREJtZ0psZS1RRDdaYmVlZHVrUFQ0MmI4bEcxRDFJLTdzdVN1UW5uR3YtVkVQbUNKVkJGWVBNcjQybEUtbV9UVEQ0c29rbkhCN25RM0MtRWFTQVJ5Z0tkaVBZYXJWLVZUUFdzcmIwZDhBN2VlZ1Z0ek5uMTlWVXEyM1Nmc1ctYk9PbEZBWVRlakxkN3AwU2lyNTlIalZNM1l1MmZnc0M5ZTB0UW5pdWU1X21nUVhST19oNVlFcUtZZzkyZTJJMTZoZnFNSmNvSVJKbnNUWmF0ODZMOGVfTnJZU05lbmVESVBuVFl0VHk2djlpSXdxVGZ2WExac2xyZDE2Yjlmb0pjaFVVWWdUM25ick8zb2NVQzNXc2gxWTNseDVFZFZkMlhyMW5DdkdOWWVueThKNjFLN2gxS2QxaW5yMTE3dDMzSlVnN1pkQkt2aW44c0hrOEo1SlVVNm5yakc2UDdmd0dta0VXeGlMeG94WUhVLWlONG5jcjRhX2pnYldNdG9CRzFkLWotWXVuWVhUU29yNUt2ZFB4TjN4U3ZMMUt5TGtSUV9jVVRJUVRtOVVKQk1ySjEzWHI0MkF4cGlSSkoySzExaTNxUFd1elBraW5LMkk4cC1NbGJ30gH8A0FVX3lxTE02WkwyTjV6di1GbFpIUFhFUkdNSENMYnF2ckhFYXhQOGFyYnFfWFFNbGkzRFFROHo5S19ucENZSTdETXJheVRpT1h2akhsS1dhQ2lpY2hVeE1NZEhHWE5nTjNJRkVlQmdScE1TUzJlMHlPRnlQYmdtZVlNaEtSLWZadThERC1iUF9LTGRVZ3RwcnBmRkplbkxMeTQxVzd2dmp5U1BIcTNlbTNISVl2QVY4eXNRamZ5WDVBNXlNWWtmMFdaYmRQUEc2MjZ3bG50Y3R0c0F6R0V2b2ZfMm5ZT0dpaWp2VjlLd2JQWHF0THhjSURDX2VjRjV3Y0NaVWpyNUhVaVN4ampfWmluXzVfVEVKcDlHcmRLV1VpZGgxOUZfek9CbjF5TlUwYWVUNXB5R09DdGw1SEJ5NXlqLTN2eUY1R1VTVUllVFplSnhQU2FKTjZ1bFZTbml5UVBhdFZzM0EtTnV4dVpPTmNRemxxX2tlV0Y1SXRENWlCd1NDMmxkXzIwNnlMZ3puM3A0UkhsdWlNeGJsQTNsSTBCRlJVbFVFblQ5Z1pDdS1wUEdXOEw4bTBPSE1FRWxJQTAwY3YwN2FzZWl1WHVEOEJtMjhsSV91c1lDRFFuV19ZZ3JEN3c3blh4UzVfSnQ2cmhiZXlfcDZodklyUDJyejdQX0c?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-11-28T19:00:00.000Z",
-     "seen": "2026-11-28T20:12:13.452Z"
     }
    ]
   }
  ],
  "failed": [
   {
-   "section": "egypt",
-   "feed": "news.google.com",
-   "error": "HTTP 503"
-  },
-  {
-   "section": "egypt",
-   "feed": "news.google.com",
-   "error": "HTTP 503"
-  },
-  {
-   "section": "economy",
-   "feed": "news.google.com",
-   "error": "HTTP 503"
-  },
-  {
-   "section": "economy",
-   "feed": "news.google.com",
-   "error": "HTTP 503"
-  },
-  {
    "section": "world",
    "feed": "فرانس 24",
    "error": "HTTP 403"
   },
   {
-   "section": "world",
-   "feed": "news.google.com",
-   "error": "HTTP 503"
-  },
-  {
    "section": "tech",
    "feed": "البوابة العربية للأخبار التقنية",
    "error": "no items"
-  },
-  {
-   "section": "tech",
-   "feed": "news.google.com",
-   "error": "HTTP 503"
   }
  ],
  "marketErrors": []
