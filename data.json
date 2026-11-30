@@ -1,81 +1,78 @@
 {
- "updated": "2026-11-30T11:27:29.889Z",
+ "updated": "2026-11-30T11:37:29.763Z",
  "minute": [
-  "شهدت البنوك المصرية انخفاضاً في سعر الدولار مع تسجيل تحركات جديدة في أسعار العملات العربية.",
-  "أعلن مجلس الوزراء المصري عن تلقي تبرعات لدعم أسر ضحايا حادث الوراق.",
-  "أكد الرئيس الأمريكي ترامب عدم منحه الضوء الأخضر لشن ضربات إسرائيلية جديدة على إيران.",
-  "تداولت التقارير السياسية فوز اليمين في الانتخابات الإسبانية وتطورات الأوضاع الإقليمية والتكنولوجية."
+  "شملت الأخبار المصرية توجيهات رئاسية بتحسين أوضاع العاملين بالقطاع الصحي ومتابعة دور جهاز الشرطة.",
+  "اقتصادياً، شهدت مصر انخفاضاً في سعر الدولار وتجاوز التمويل العقاري 120 مليار جنيه، مع بحث تعزيز الشراكة الاستثمارية مع بريطانيا واستعدادات لمؤتمر حابي الاقتصادى.",
+  "تكنولوجياً ودولياً، تتجه عدة دول لتوطين البيانات وتوسيع استخدامات الذكاء الاصطناعي، بالتوازي مع متابعة الانتخابات التشريعية في إسبانيا والتطورات الإقليمية."
  ],
  "ai": {
-  "at": "2026-11-30T11:07:29.392Z",
-  "model": "gemini-3.8-flash",
-  "key": 2,
-  "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-11-30T11:27:29.889Z"
+  "at": "2026-11-30T11:37:29.763Z",
+  "model": "gemini-3.6-flash",
+  "key": 1,
+  "impacts": 7
  },
  "markets": [
   {
    "id": "usdegp",
    "name": "الدولار / جنيه",
    "unit": "ج.م",
-   "value": 54.4,
-   "change": -0.71,
-   "asOf": "2026-11-30T11:25:21.000Z",
+   "value": 54.43,
+   "change": -0.66,
+   "asOf": "2026-11-30T11:38:02.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5647,
-   "change": 0.66,
-   "asOf": "2026-11-30T11:18:51.000Z",
+   "value": 5649,
+   "change": 0.7,
+   "asOf": "2026-11-30T11:28:00.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6448,
-   "change": 0.66,
-   "asOf": "2026-11-30T11:18:51.000Z",
+   "value": 6450,
+   "change": 0.7,
+   "asOf": "2026-11-30T11:28:00.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3690,
-   "change": 1.39,
-   "asOf": "2026-11-30T11:18:51.000Z",
+   "value": 3689,
+   "change": 1.36,
+   "asOf": "2026-11-30T11:28:00.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "egx30",
    "name": "البورصة المصرية EGX30",
    "unit": "نقطة",
-   "value": 51337,
-   "change": 1.16,
-   "asOf": "2026-11-30T11:14:13.000Z",
+   "value": 51386,
+   "change": 1.26,
+   "asOf": "2026-11-30T11:22:58.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0905,
-   "change": -0.61,
-   "asOf": "2026-11-30T11:29:02.000Z",
+   "value": 1.0908,
+   "change": -0.58,
+   "asOf": "2026-11-30T11:37:03.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 88.58,
-   "change": -7.19,
-   "asOf": "2026-11-30T11:17:55.000Z",
+   "value": 88.69,
+   "change": -7.07,
+   "asOf": "2026-11-30T11:27:29.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -91,9 +88,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59615,
-   "change": -0.57,
-   "asOf": "2026-11-30T11:29:13.000Z",
+   "value": 59540,
+   "change": -0.7,
+   "asOf": "2026-11-30T11:38:00.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -140,46 +137,47 @@
    "title": "مصر",
    "items": [
     {
-     "title": "الحكومة: مشروع الدلتا الجديدة يسهم فى إعادة رسم الخريطة الزراعية فى مصر",
-     "url": "https://www.youm7.com/story/2026/11/30/الحكومة-مشروع-الدلتا-الجديدة-يسهم-فى-إعادة-رسم-الخريطة-الزراعية/7637873",
+     "title": "فخامة الرئيس السيسى يؤكد أهمية دور جهاز الشرطة فى حماية الوطن من الأخطار الداخلية",
+     "url": "https://www.youm7.com/story/2026/11/30/فخامة-الرئيس-السيسى-يؤكد-أهمية-دور-جهاز-الشرطة-فى-حماية/7637902",
      "source": "اليوم السابع",
-     "time": "2026-11-30T11:26:00.000Z",
-     "seen": "2026-11-30T11:27:29.889Z"
+     "time": "2026-11-30T11:35:00.000Z",
+     "seen": "2026-11-30T11:37:29.763Z"
     },
     {
-     "title": "سول : انخفاض الناتج الصناعي ومبيعات التجزئة والاستثمار في المنشآت في أكتوبر",
-     "url": "https://www.elbalad.news/7199967",
-     "source": "صدى البلد",
-     "time": "2026-11-30T11:25:32.000Z",
-     "seen": "2026-11-30T11:27:29.889Z"
-    },
-    {
-     "title": "أسامة الأزهري: 2805 متسابقين تقدموا للمسابقة العالمية للقرآن.. و85 يمثلون 61 دولة",
-     "url": "https://www.youm7.com/story/2026/11/30/أسامة-الأزهري-2805-متسابقين-تقدموا-للمسابقة-العالمية-للقرآن-و85-يمثلون/7637815",
+     "title": "من فلسطين إلى إسرائيل.. هل ينهي صعود اليمين الإسبانى سياسة دعم غزة؟",
+     "url": "https://www.youm7.com/story/2026/11/30/من-فلسطين-إلى-إسرائيل-هل-ينهي-صعود-اليمين-الإسبانى-سياسة/7637855",
      "source": "اليوم السابع",
-     "time": "2026-11-30T11:24:00.000Z",
-     "seen": "2026-11-30T11:27:29.889Z"
+     "time": "2026-11-30T11:35:00.000Z",
+     "seen": "2026-11-30T11:37:29.763Z"
     },
     {
-     "title": "لحسم هوية جثمان الطفل.. استعجال تقرير DNA في قضية مذيع الطالبية",
-     "url": "https://www.elbalad.news/7199958",
-     "source": "صدى البلد",
-     "time": "2026-11-30T11:24:00.000Z",
-     "seen": "2026-11-30T11:27:29.889Z"
-    },
-    {
-     "title": "وزير المجالس النيابية: حضور الوزراء أمام البرلمان التزام دستوري وليس تفضلا من الحكومة",
-     "url": "https://www.elbalad.news/7199962",
-     "source": "صدى البلد",
-     "time": "2026-11-30T11:23:44.000Z",
-     "seen": "2026-11-30T11:27:29.889Z"
-    },
-    {
-     "title": "التضامن: استمرار استقبال أسر ضحايا حادث الوراق لتقديم الدعم وإنهاء الأوراق",
-     "url": "https://www.youm7.com/story/2026/11/30/التضامن-استمرار-استقبال-أسر-ضحايا-حادث-الوراق-لتقديم-الدعم-وإنهاء/7637859",
+     "title": "فخامة الرئيس السيسى يشهد اختبار كشف الهيئة للطلاب المتقدمين للالتحاق بأكاديمية الشرطة",
+     "url": "https://www.youm7.com/story/2026/11/30/فخامة-الرئيس-السيسى-يشهد-اختبار-كشف-الهيئة-للطلاب-المتقدمين-للالتحاق/7637898",
      "source": "اليوم السابع",
-     "time": "2026-11-30T11:22:00.000Z",
-     "seen": "2026-11-30T11:27:29.889Z"
+     "time": "2026-11-30T11:34:00.000Z",
+     "seen": "2026-11-30T11:37:29.763Z"
+    },
+    {
+     "title": "الصحة: توجيهات من الرئيس السيسي بتحسين أوضاع العاملين بالقطاع",
+     "url": "https://www.elbalad.news/7199981",
+     "source": "صدى البلد",
+     "time": "2026-11-30T11:34:00.000Z",
+     "seen": "2026-11-30T11:37:29.763Z",
+     "impact": "يهتم العاملون بالقطاع الصحي والمواطنون في مصر بمدى انعكاس هذه التوجيهات على تحسين الأوضاع المادية وجودة الخدمات الطبية."
+    },
+    {
+     "title": "ليلة تجمع النجوم وصناع الموسيقى.. حميد الشاعري يحتفل بعيد ميلاده",
+     "url": "https://www.elbalad.news/7199973",
+     "source": "صدى البلد",
+     "time": "2026-11-30T11:33:33.000Z",
+     "seen": "2026-11-30T11:37:29.763Z"
+    },
+    {
+     "title": "بعد الهزيمة في الانتخابات.. رئيس وزراء إسبانيا يعتزم الاستقالة من زعامة الحزب الاشتراكي",
+     "url": "https://www.elbalad.news/7199982",
+     "source": "صدى البلد",
+     "time": "2026-11-30T11:33:30.000Z",
+     "seen": "2026-11-30T11:37:29.763Z"
     },
     {
      "title": "«النواب المنسحبون»: تصريحت وزير الإعلام طالت استقلالية المجلس.. واستغربنا زيارة «مدبولي» لرئيس البرلمان",
@@ -248,14 +246,16 @@
      "url": "https://alborsaanews.com/2026/11/30/2010124",
      "source": "البورصة",
      "time": "2026-11-30T10:49:50.000Z",
-     "seen": "2026-11-30T11:27:29.889Z"
+     "seen": "2026-11-30T11:27:29.889Z",
+     "impact": "يوفر المؤتمر للمستثمرين والمتعاملين في السوق المصري فرصة لمتابعة التحليلات والرؤى حول مستجدات الاقتصاد المحلي."
     },
     {
      "title": "مي عبد الحميد: التمويل العقاري تجاوز 120 مليار جنيه لنحو 750 ألف مواطن",
      "url": "https://alborsaanews.com/2026/11/30/2010119",
      "source": "البورصة",
      "time": "2026-11-30T10:35:39.000Z",
-     "seen": "2026-11-30T11:27:29.889Z"
+     "seen": "2026-11-30T11:27:29.889Z",
+     "impact": "يعكس نمو التمويل العقاري استمرار تيسير حصول المواطنين على الوحدات السكنية ودعم حركة السوق العقاري في مصر."
     },
     {
      "title": "\"نتحمّل العنف كله عشان ولادنا\": نساء معنّفات في غزة بلا مأوى بديل",
@@ -269,7 +269,8 @@
      "url": "https://alborsaanews.com/2026/11/30/2010116",
      "source": "البورصة",
      "time": "2026-11-30T10:32:10.000Z",
-     "seen": "2026-11-30T11:27:29.889Z"
+     "seen": "2026-11-30T11:27:29.889Z",
+     "impact": "يفتح بحث الشراكة الاستثمارية بين مصر وبريطانيا آفاقاً لفرص تجارية جديدة وتدفقات استثمارية للمستثمرين."
     },
     {
      "title": "انخفاض سعر الدولار في مصر خلال تعاملات اليوم الاثنين",
@@ -277,7 +278,7 @@
      "source": "CNN الاقتصادية",
      "time": "2026-11-30T10:27:31.000Z",
      "seen": "2026-11-30T10:37:29.996Z",
-     "impact": "يهم المستوردين والأفراد في مصر لمتابعة تكلفة الواردات وأسعار السلع المتأثرة بانخفاض الدولار."
+     "impact": "يمس انخفاض سعر الدولار القدرة الشرائية للمستهلكين وتكاليف الاستيراد والإنتاج للشركات في مصر."
     },
     {
      "title": "سعر الدولار اليوم الاثنين 30 نوفمبر 2026 في البنوك المصرية.. 54.79 جنيه أعلى سعر للشراء",
@@ -352,6 +353,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "ضحايا الوراق.. أب يطالب بحذف اسم نجله من قوائم التعويضات",
+     "url": "https://www.skynewsarabia.com/middle-east/1908104-%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D9%82-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AD%D8%B0%D9%81-%D8%A7%D8%B3%D9%85-%D9%86%D8%AC%D9%84%D9%87-%D9%82%D9%88%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D9%88%D9%8A%D8%B6%D8%A7%D8%AA",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-11-30T11:33:36.000Z",
+     "seen": "2026-11-30T11:37:29.763Z"
+    },
+    {
+     "title": "الحوثيون يعلنون تقديم مقترح بوقف إطلاق نار للسعودية.. ويكشفون شروطهم",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/11/30/houthis-say-they-have-sent-a-ceasefire-proposal-to-saudi-arabia",
+     "source": "CNN بالعربية",
+     "time": "2026-11-30T11:30:21.000Z",
+     "seen": "2026-11-30T11:37:29.763Z"
+    },
+    {
      "title": "مشاركة قياسية في انتخابات إسبانيا التشريعية تجاوزت 79 في المئة.. ما السبب؟",
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261130-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%D9%8A%D8%A9-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D8%AA-79-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%A6%D8%A9-%D9%85%D8%A7-%D8%A7%D9%84%D8%B3%D8%A8%D8%A8",
      "source": "فرانس 24",
@@ -387,18 +402,18 @@
      "seen": "2026-11-30T11:27:29.889Z"
     },
     {
-     "title": "صحيفة إيرانية تشبه الزيدي بصدام.. وإعلاميو العراق يحتجون",
-     "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxNcEEyRFBqMW1iQTVENHFBeXdwRlFkVXdnYkFGVmhySHhmUV92MFZhdnhPN1ppX3NzcE9wVkJDa3lVRUl6SE5iSjJmVThlM0gyLWJ6dEM0THhnaWVBSk04TXFOd2t2ZmZfN2Y1TjR1NTJQaFlYUUdqWUhQZFhSYVRNaTFmbmFBSG5scW9SWVRZXzlqX3dCZ3RZYXVVR1hEUkxQaU9HeU1FZ2IxTkQ4RkNTblJDTUNpNHIxTVlmTUREYzI0LVI0ajNRLTBoS0FrVzA2TTJRSk9hWHRBTE9ZQ0gyQXRwUEpYUHhjQ1BlN1VyZTRTUTRVZ0NqRXQ2dHk5bXl2NkdpWnAtdW04dnhmdHktSE1kal9rRlN3Sm8wckJXTGhVcnlyN3B1TUZJUzJsSjA3V0NFREt2OFctcFpaMTEtRlNjVXoxV1A0SlMwdnltMEJBQ0tsaERXUG51bldLUzNOTlpkZ3Bkd1dPcDhKZ2xjU2pWTGFTaEE1N0hrMmExT0F4dUI3VE5OVk9EdGJ0NGpJYVVMRG1UbHZBSTNSdHBhVNIBpgNBVV95cUxPblF5aE43TzRGMDVPQk8tMFliTG5pdXdudWlWdVVFV2pYX09xcmowTzQweDZuclF0c0pDc29NZGNaQnVrV2dDd3hSWUJUODRUbG9IUWVUay10dUQyRVpXQ2Q3LTB0cjNDYTB6aWVvYlJzdU9yZFZxM3VmVG9ndUdDMlNzLTl0OC1SRDg1S0luN2psNkV0Y2lrZ3hVYkVOeVVFRlJmUklZaDJ0U3dyUkkwZ05sOUhEaU5HVG9QeEdCc2d3SExzZWVDR3ppbVNlZmEweFVwbUF3VFFoNWhVTWNCU0JuRWgtMXp4UEM4SEZlRjY5R25jNm5GazJhYTNtYWN6cWFZWmQ1RnBQaF9CZ3dPaXIwMU9ybmZRZUJwR3VsLXoyS09qZXlGZV9vYmNreXluTkMyZHNIR3FUeUJySEZYdFFGNENqMGdkZlZWcHlvT1p2SXFPbi12cjlSVjhTQUZDM3JUT1B3ZWxUWktPSHY1R2JFOVJiRWlNRGxEa0xaVGtQUW50UFNvVXh5eDNiaTJzenE1b2o0b0pFVUFkd0VLZFljOVRiQQ?oc=5",
-     "source": "العربية",
-     "time": "2026-11-30T10:16:02.000Z",
-     "seen": "2026-11-30T10:37:29.996Z"
-    },
-    {
      "title": "صحيفة إيرانية تهاجم الزيدي.. وتشبهه بصدام حسين",
      "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxNcEEyRFBqMW1iQTVENHFBeXdwRlFkVXdnYkFGVmhySHhmUV92MFZhdnhPN1ppX3NzcE9wVkJDa3lVRUl6SE5iSjJmVThlM0gyLWJ6dEM0THhnaWVBSk04TXFOd2t2ZmZfN2Y1TjR1NTJQaFlYUUdqWUhQZFhSYVRNaTFmbmFBSG5scW9SWVRZXzlqX3dCZ3RZYXVVR1hEUkxQaU9HeU1FZ2IxTkQ4RkNTblJDTUNpNHIxTVlmTUREYzI0LVI0ajNRLTBoS0FrVzA2TTJRSk9hWHRBTE9ZQ0gyQXRwUEpYUHhjQ1BlN1VyZTRTUTRVZ0NqRXQ2dHk5bXl2NkdpWnAtdW04dnhmdHktSE1kal9rRlN3Sm8wckJXTGhVcnlyN3B1TUZJUzJsSjA3V0NFREt2OFctcFpaMTEtRlNjVXoxV1A0SlMwdnltMEJBQ0tsaERXUG51bldLUzNOTlpkZ3Bkd1dPcDhKZ2xjU2pWTGFTaEE1N0hrMmExT0F4dUI3VE5OVk9EdGJ0NGpJYVVMRG1UbHZBSTNSdHBhVA?oc=5",
      "source": "العربية",
      "time": "2026-11-30T10:16:02.000Z",
      "seen": "2026-11-30T11:07:29.392Z"
+    },
+    {
+     "title": "صحيفة إيرانية تشبه الزيدي بصدام.. وإعلاميو العراق يحتجون",
+     "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxNcEEyRFBqMW1iQTVENHFBeXdwRlFkVXdnYkFGVmhySHhmUV92MFZhdnhPN1ppX3NzcE9wVkJDa3lVRUl6SE5iSjJmVThlM0gyLWJ6dEM0THhnaWVBSk04TXFOd2t2ZmZfN2Y1TjR1NTJQaFlYUUdqWUhQZFhSYVRNaTFmbmFBSG5scW9SWVRZXzlqX3dCZ3RZYXVVR1hEUkxQaU9HeU1FZ2IxTkQ4RkNTblJDTUNpNHIxTVlmTUREYzI0LVI0ajNRLTBoS0FrVzA2TTJRSk9hWHRBTE9ZQ0gyQXRwUEpYUHhjQ1BlN1VyZTRTUTRVZ0NqRXQ2dHk5bXl2NkdpWnAtdW04dnhmdHktSE1kal9rRlN3Sm8wckJXTGhVcnlyN3B1TUZJUzJsSjA3V0NFREt2OFctcFpaMTEtRlNjVXoxV1A0SlMwdnltMEJBQ0tsaERXUG51bldLUzNOTlpkZ3Bkd1dPcDhKZ2xjU2pWTGFTaEE1N0hrMmExT0F4dUI3VE5OVk9EdGJ0NGpJYVVMRG1UbHZBSTNSdHBhVNIBpgNBVV95cUxPblF5aE43TzRGMDVPQk8tMFliTG5pdXdudWlWdVVFV2pYX09xcmowTzQweDZuclF0c0pDc29NZGNaQnVrV2dDd3hSWUJUODRUbG9IUWVUay10dUQyRVpXQ2Q3LTB0cjNDYTB6aWVvYlJzdU9yZFZxM3VmVG9ndUdDMlNzLTl0OC1SRDg1S0luN2psNkV0Y2lrZ3hVYkVOeVVFRlJmUklZaDJ0U3dyUkkwZ05sOUhEaU5HVG9QeEdCc2d3SExzZWVDR3ppbVNlZmEweFVwbUF3VFFoNWhVTWNCU0JuRWgtMXp4UEM4SEZlRjY5R25jNm5GazJhYTNtYWN6cWFZWmQ1RnBQaF9CZ3dPaXIwMU9ybmZRZUJwR3VsLXoyS09qZXlGZV9vYmNreXluTkMyZHNIR3FUeUJySEZYdFFGNENqMGdkZlZWcHlvT1p2SXFPbi12cjlSVjhTQUZDM3JUT1B3ZWxUWktPSHY1R2JFOVJiRWlNRGxEa0xaVGtQUW50UFNvVXh5eDNiaTJzenE1b2o0b0pFVUFkd0VLZFljOVRiQQ?oc=5",
+     "source": "العربية",
+     "time": "2026-11-30T10:16:02.000Z",
+     "seen": "2026-11-30T10:37:29.996Z"
     },
     {
      "title": "الزيدي يتعهد بحصر السلاح وملاحقة الفساد وتهريب النفط",
@@ -422,13 +437,6 @@
      "seen": "2026-11-30T09:47:30.211Z"
     },
     {
-     "title": "وزير الطاقة السعودي: أعدنا تشغيل خط \"شرق- غرب\" خلال 5 أيام بعد استهدافه وأتحدى أن تفعل أي دولة ذلك",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/11/30/saudi-energy-minister-east-west-pipeline-restored-5-days",
-     "source": "CNN بالعربية",
-     "time": "2026-11-30T09:34:38.000Z",
-     "seen": "2026-11-30T09:47:30.211Z"
-    },
-    {
      "title": "في اجتماعاتها السنوية.. المحكمة الجنائية الدولية تبحث عن طوق نجاة من العقوبات الأمريكية",
      "url": "https://www.dw.com/ar/في-اجتماعاتها-السنوية-المحكمة-الجنائية-الدولية-تبحث-عن-طوق-نجاة-من-العقوبات-الأمريكية/a-80094929?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
@@ -436,18 +444,11 @@
      "seen": "2026-11-30T09:27:29.958Z"
     },
     {
-     "title": "عقوبة الإعدام في إسرائيل..ساعة التنفيذ تقترب",
-     "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPbS1OMjJsaWI3V0JmODRlbUJVc1FXdkh5NTVZV0VXNzdKaDFQWXU1RjluRmM3NkN5dmxnWVFuWTh4X1lQb1QyYWp3VmZxVG82WkpBMmktR0dtRnozSGNqaWhjOTdROW5kSE5TdTBWa2M0Mm1EZmhYWXVFTnphMzg3cHN3d1AyTFZya3VkdXRCeFUzOXlLNXdVNVFudU1fSV8yb0NocUlsTVN0dE1yU0xJRGRTNGxIdEFRQWpfeExIRG9oSHp5aG9yN1ZtSkxoRU5yT3RMZTNPTGJhWVBzQU5GSW0yczk2aERuZ0hzVDNyQ2hqV1RPNjlGVUNjbGZXZWJRc3ZlUUNld0xzQ2tNLWx1d09IN0FEcmlGT2JEcXhjTi1HVktGampvZWkyU2NMRWlZZl9ZeEZucXZheUh4OFpuaGczeW1neXdOQzZFYUo3ZXh4WEhjZ2ZCTmhLZVRZNW84bWI3ZUxlWG8yZmFtbkZnZ05VQW52WU1BLWQycWl30gGDA0FVX3lxTFBHVEJMSENNX2pNUGJkMHVoNjB5R1RsR1VkOGVsc1dDaFpCcWEzNFhuWDg4Z0tYLXB1OXZyMkV5dFpHbGdYSXlfWFhHMUlYM3hLZjFGUG8xX1Q1dVBpMHZub0VPTVJwQW43X0JWbFAtSV83OXVIV0Y5ckdzaEpKdjNVb2h1SUJaZ3lsYndiQ3dlSFN1T1EzUTZvWVQ0VlNHZll0ZkV5Uy1rbk1CNVlnNlp4SGZFRElrUHhnRllnc3h6dlJmRjlNeFAyRmZEcGFFeWZpMldwUDYzUGVUUXNpN2NCWEZpbGUyQ3lybVNObGRGUG8ybGNDNlVyUXNGMzJnOWNuQ1RJQndZZndxdnZHS1A5czZqRUswcG9hamFVc2R2STE2ZVVUbmUteXMyZ3hBSjN3MDVRNW9QRGxzVzBXUHhmVEJBM0lBTHA5YVp2STVlNWc1Yk9tLUlId193eXc1ejR2QmF2Z0dGLV9JaXNqTF95cTh4ZHZaejk2Wm9fT2poSG5KWQ?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-11-30T08:20:26.000Z",
-     "seen": "2026-11-30T10:57:29.696Z"
-    },
-    {
-     "title": "فوز اليمين في إسبانيا.. لماذا احتفى به إسرائيليون وأمريكيون وغضب منه عرب وأوروبيون؟",
-     "url": "https://www.aljazeera.net/news/2026/11/30/%d9%81%d9%88%d8%b2-%d8%a7%d9%84%d9%8a%d9%85%d9%8a%d9%86-%d9%81%d9%8a-%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a7-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%a7%d8%ad%d8%aa%d9%81%d9%89-%d8%a8%d9%87?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-11-30T08:05:38.000Z",
-     "seen": "2026-11-30T11:27:29.889Z"
+     "title": "\"فجر اليمن\".. ضربات متلاحقة تضيق الخناق على الحوثيين",
+     "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQamtnY0pMQ3lveEtyMzhEMlNxc3hLMndPd3MxZUNjMm41Nnl3SGhndDI0TGJyTFYxNG1qNGEwY2xTYXBMLUFTM2kzWXFlckpRaGszaHFKNUY0UmVzTEx3UGctZzh4dEhpUC1pcDBjY1M2Zy1MdHFUZlZuZ3dwaFl5dm8tUGVhTUhqQ2VFTjgwb2hka0ZqV0VLOWxXVzZGSWRnWkZ6NTQxdE10WGJ1T2ZYdnlrazJyTWt4RWV6WnZxMGswRlltcVFGcGhrRHpockxwbDVxRnZESVdWWjlpbmo4NThGX296WFI1MnczTnlxZ2ZPeWprQjZNMk8tRmh2VElFMjRGM3JqTkVNZUFzQjE3ZHhmcERPTEd5a1pseFpUcUtraVlLUFI5YTZXcmxyZDJrbnZsMnZBLUoxdWI4TVZHYnc2d3BhUnhlSU1ZejJEQm5PS2Zsel9tMDBTNElJZDA5Mnc2LWd0dFA0ZnQ5aWc0dldNelgxRGVVbmFnY2p3VVhINDQ0Y1dXTktzQW1CWUQ4bjNLSjIyZWVPM3M1M2N3RFJTVDF4WGVjaXdEbkxsd3RIei1remt1UF9aUQ?oc=5",
+     "source": "العربية",
+     "time": "2026-11-30T09:07:00.000Z",
+     "seen": "2026-11-30T11:37:29.763Z"
     }
    ]
   },
@@ -468,7 +469,7 @@
      "source": "البوابة العربية للأخبار التقنية",
      "time": "2026-11-30T09:54:02.000Z",
      "seen": "2026-11-30T09:57:29.513Z",
-     "impact": "يفيد الشركات ورواد الأعمال في مصر لمواكبة حلول الذكاء الاصطناعي وتطبيقها لتحسين كفاءة خدمة العملاء وخفض التكاليف."
+     "impact": "تساعد التوقعات حول وكلاء الذكاء الاصطناعي شركات التكنولوجيا والأعمال في مصر على التخطيط لتطوير خدمات العملاء."
     },
     {
      "title": "أومودا وجايكو تستعرضان نظام صف السيارات الذكي تمهيدًا لطرحه في الإمارات مطلع 2027",
@@ -483,7 +484,8 @@
      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNSGU5ZGU0TUJnV2tzSkpNeTVqcFhiY1YxZEdURC1sZjZGUk96YklvZi0wUFJRZHJ1V2o0bDc0TWJUUzF5SHU4RDBJN3FIYVBWTXh3blNKWXJwbi1GYWktSGp3cXVrMzJ5dzM5MGVMSzhWZnBxLVNENi1NcDNiSEhlbkVpOXpUUVR5UVR4Y3EtOG5GclY1akZWUFJwVlJXMHRXSy1TMVVzQTdnRjVGb0I1VjNadWpSX1lkeE9TUndvdEZ6VGxvRk96dS1zZWNxdzN2UWhuM2RNdHNFYUdDc2tQZmRNZ1Q1YzNUakNqY3Q0RVNBTmhJV3lGaktBVzZWXzdoT3RZaUZZeGdRdlZ0bEdmLW10a0J4eHJGWUhKYTdFLU41MFo5Ym1VX003QUxZRXBZU2d1THN2TUVaRG1WeFJiLUhKZDRXNEZR?oc=5",
      "source": "الجزيرة نت",
      "time": "2026-11-30T08:34:55.000Z",
-     "seen": "2026-11-30T11:17:29.381Z"
+     "seen": "2026-11-30T11:17:29.381Z",
+     "impact": "يؤثر التوجه العالمي لتوطين البيانات على قطاع التكنولوجيا والأمن السيبراني واستراتيجيات حماية البيانات للشركات."
     },
     {
      "title": "استخبارات إيران.. إعادة الهيكلة تصطدم بأزمة الاختراقات",
@@ -505,6 +507,13 @@
      "source": "BBC عربي",
      "time": "2026-11-30T07:43:58.000Z",
      "seen": "2026-11-30T07:04:52.919Z"
+    },
+    {
+     "title": "«سبايس إكس» و«تسلا» تقتربان من الاندماج في صفقة تعيد تشكيل إمبراطورية ماسك",
+     "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxPUDhVSm9nOWpmTkZlRFhwVm1KZzRaUlV2QzEzUkVrVVBiUGpvdzEtLVpEcXJIbms4b2NPRzZVTVMtSVRDa2JVajQ5clJzaVU1dXJjQVFMY3djT3hkZFp3WkxtdE1RU1hKNEh6OG5DT1N1ckpDMEpaVEtHTlUxUllpcWRva240WlJaeHdNYnh1dXlEekVibVViWXd1SEZfNFRoc1dpSzRDQUFrSF9uMExFSzc2Y1J6ZnpYWDU1aHBYTUJEdklMdS05ZS15UkNIWVhLM2plVjg5aUttNms5QWgzMFBERFZNQ3JjSGRNcTEzdXN0dWRPcXc2TTJlNWJxLVJJN3lkejdCN0t6U2V0Q0xFYUdWdFlnYkpmNGNjVmMwbVNKYTV5RUxaYXFMcGJzMjBXX1RLdk5fM3BfeGdJRzVfSlp0NGpQRWJNVWRzSmgxekhPUFZqSUkzM3BnYUZrRG1pSGpDM0MzdlNKRi1jN20wNDV0TWFLMlVEQzluTThtSDAybDlRVXpMbHhXVDRvVHVOYnVpRDdiMnloYmd3NWhmd1ZUZXEtTG96d1lGQzJ6VDdhNGpVWW90ZWFWcE1vdElzYUN1c1pGaUEyYzRTUjFjQ0tLNEhDc0xCbEJZaUNmMVpxOEFDWGw1RWI2dnJ6ajJka0VTUExsTWlhYnQtUkt1c2M3WWlJWmotSFFWamlaNjVWNXhYVk9UdEIyQU9YUllkNGY4cThKU0RBczJmTnVpNUNlaWdnTUdlemVTSWdwSmpkcHFaNEdPa2FLZlBfQWF1WUZKYzJ0Um1iU1hURFJDdE9mdnk2RUhI?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-11-30T07:32:32.000Z",
+     "seen": "2026-11-30T11:37:29.763Z"
     },
     {
      "title": "لماذا لا نرى أثرا لـ\"إنجازات\" الحوسبة الكمومية في حياتنا؟",
@@ -529,6 +538,13 @@
      "impact": "يهم المستثمرين في الأسواق المالية للتعرف على الاتجاه العام للأسهم العالمية وفرص الاستثمار في قطاع التكنولوجيا والذكاء الاصطناعي."
     },
     {
+     "title": "ارتفاع العقود الآجلة للأسهم الأميركية مع استقرار أسهم الذكاء الاصطناعي وترقب بيانات الوظائف",
+     "url": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5347283-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D8%A2%D8%AC%D9%84%D8%A9-%D9%84%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%85%D8%B9-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D8%AA%D8%B1%D9%82%D8%A8",
+     "source": "الشرق الأوسط",
+     "time": "2026-11-30T03:18:00.000Z",
+     "seen": "2026-11-30T11:37:29.763Z"
+    },
+    {
      "title": "إسبانيا: الحزب الشعبي المحافظ وحزب فوكس يحققان أغلبية في الانتخابات العامة المبكرة، وسانشيز يقر بالهزيمة",
      "url": "https://www.bbc.com/arabic/articles/cmp3vqg9641zo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -542,22 +558,6 @@
      "time": "2026-11-29T20:39:38.000Z",
      "seen": "2026-11-29T20:44:20.962Z",
      "impact": "يفيد الراغبين في التحديث التقني بمعرفة المواصفات الفنية لأجهزة الحواسيب الجديدة المطروحة."
-    },
-    {
-     "title": "ون بلس تطلق Turbo 6Xs في الصين ببطارية 7000mAh وشاشة 144Hz بنحو 290 دولار",
-     "url": "https://www.tech-wd.com/wd/2026/11/29/%d9%88%d9%86-%d8%a8%d9%84%d8%b3-%d8%aa%d8%b7%d9%84%d9%82-turbo-6xs-%d9%81%d9%8a-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a8%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-7000mah-%d9%88%d8%b4%d8%a7%d8%b4%d8%a9-144hz/",
-     "source": "عالم التقنية",
-     "time": "2026-11-29T20:35:03.000Z",
-     "seen": "2026-11-29T20:44:20.962Z",
-     "impact": "يتيح للمستهلكين والمهتمين بالهواتف الذكية معرفة أسعار ومواصفات الأجهزة الجديدة عند الشراء."
-    },
-    {
-     "title": "Asus تطرح NUC 16 Pro بمعالجات Panther Lake في متجرها الأمريكي بدءاً من 559 دولار",
-     "url": "https://www.tech-wd.com/wd/2026/11/29/asus-%d8%aa%d8%b7%d8%b1%d8%ad-nuc-16-pro-%d8%a8%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d8%a7%d8%aa-panther-lake-%d9%81%d9%8a-%d9%85%d8%aa%d8%ac%d8%b1%d9%87%d8%a7-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83/",
-     "source": "عالم التقنية",
-     "time": "2026-11-29T20:31:34.000Z",
-     "seen": "2026-11-29T20:34:20.789Z",
-     "impact": "يقدم طرح جهاز Asus NUC 16 Pro بسعر يبدأ من 559 دولاراً بيانات للمهتمين باقتناء المعدات التقنية الحديثة."
     }
    ]
   }
