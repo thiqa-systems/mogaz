@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:14:52.570Z",
+ "updated": "2026-11-30T05:24:52.309Z",
  "minute": [
   "تتنوع الأخبار المحلية في مصر بين طرح وظائف جديدة في عدة محافظات، واستحداث لجان طبية بالتأمين الصحي، ومتابعة أسعار الصرف والذهب وطروحات أذون الخزينة.",
   "على المستوى الاقليمي والدولي، تواصلت الدعوات والتحركات السياسية والأمنية في المنطقة، إلى جانب الإعلان عن نتائج الانتخابات العامة المبكرة في إسبانيا.",
@@ -9,7 +9,9 @@
   "at": "2026-11-30T05:04:53.125Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-11-30T05:24:52.309Z"
  },
  "markets": [
   {
@@ -25,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5684,
-   "change": 1.32,
-   "asOf": "2026-11-30T05:04:49.000Z",
+   "value": 5673,
+   "change": 1.12,
+   "asOf": "2026-11-30T05:14:44.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6490,
-   "change": 1.32,
-   "asOf": "2026-11-30T05:04:49.000Z",
+   "value": 6476,
+   "change": 1.12,
+   "asOf": "2026-11-30T05:14:44.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3703,
-   "change": 1.73,
-   "asOf": "2026-11-30T05:04:49.000Z",
+   "value": 3695,
+   "change": 1.52,
+   "asOf": "2026-11-30T05:14:44.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -61,18 +63,18 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0923,
-   "change": -0.45,
-   "asOf": "2026-11-30T05:14:03.000Z",
+   "value": 1.0924,
+   "change": -0.44,
+   "asOf": "2026-11-30T05:24:04.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 91.85,
-   "change": -3.76,
-   "asOf": "2026-11-30T05:02:48.000Z",
+   "value": 91.91,
+   "change": -3.7,
+   "asOf": "2026-11-30T05:14:27.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 60311,
-   "change": 1.67,
-   "asOf": "2026-11-30T05:14:52.000Z",
+   "value": 60238,
+   "change": 1.54,
+   "asOf": "2026-11-30T05:24:49.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -357,6 +359,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "مسؤول سابق بخارجية أمريكا: تغيير الحكومة في إسرائيل قد يحدث \"في أي لحظة\"",
+     "url": "https://arabic.cnn.com/middle-east/video/2026/11/30/v206192-israel-netanyahu-eisenkot-meeting-power-sharing-joel-rubin-intv-nrtf",
+     "source": "CNN بالعربية",
+     "time": "2026-11-30T05:20:35.000Z",
+     "seen": "2026-11-30T05:24:52.309Z"
+    },
+    {
      "title": "\"هتك عرض\" و\"تحرش بالنساء\" في السوق.. داخلية الكويت تعلن ضبط 5 مصريين وتكشف التفاصيل",
      "url": "https://arabic.cnn.com/middle-east/article/2026/11/30/kuwait-arrests-five-egyptians-for-harrassing-women",
      "source": "CNN بالعربية",
@@ -371,18 +380,18 @@
      "seen": "2026-11-30T05:04:53.125Z"
     },
     {
-     "title": "الجيش الأمريكي يعلن استهداف سفينة إيرانية كانت تزرع ألغامًا بمضيق هرمز",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/11/30/us-forces-strike-iranian-vessel-mines-in-strait-of-hormuz",
-     "source": "CNN بالعربية",
-     "time": "2026-11-30T04:33:50.000Z",
-     "seen": "2026-11-30T04:34:53.174Z"
-    },
-    {
      "title": "بغداد تتخذ إجراءات لمنع استخدام أراضيها لمهاجمة دول الجوار",
      "url": "https://www.skynewsarabia.com/middle-east/1907992-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%AA%D8%AE%D8%B0-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D9%84%D9%85%D9%86%D8%B9-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%87%D8%A7-%D9%84%D9%85%D9%87%D8%A7%D8%AC%D9%85%D8%A9-%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D8%B1",
      "source": "سكاي نيوز عربية",
      "time": "2026-11-30T04:13:15.000Z",
      "seen": "2026-11-30T04:24:52.772Z"
+    },
+    {
+     "title": "بيدرو سانشيز يخسر الانتخابات في إسبانيا.. وترامب يعلق",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWXpRNi01MnlXVk9Eb2hFUDB1Y2Jhd1RsaEsybGxIcmxrS2gxWkxwNTdJc09IdEpSYVdZQzhPbnFFQkljdDhKaVhRTE1qN2IwUVpSVkJsZE1Meks5RGY0VmYtTlFqdkNhZFVMcGd1QVRCb054WHFxVFBMaWFNNnlhZUt0RmdDZjFRSTAyd3dFN3oteG42WjBZVm44NHdzMkZISXY2RmpFakhxU0RXSWN5WDhkcFQ5QnNIOFE?oc=5",
+     "source": "CNN Arabic",
+     "time": "2026-11-30T04:06:47.000Z",
+     "seen": "2026-11-30T05:24:52.309Z"
     },
     {
      "title": "ماذا قال صدام حسين للمحقق الأميركي؟",
@@ -427,6 +436,13 @@
      "seen": "2026-11-30T04:34:53.174Z"
     },
     {
+     "title": "إسرائيل توافق على نشر قوات استقرار دولية في غزة",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BMGNLVExHdkx3SjVQMHpKTHZNa2hudElOTmJma3pJaWRVUnNiN3FWVldvQWE2aHdPS2o4NGctbjJwLURwTDlJenpqVlJIUFVxX0F6TTRUN3VXNHJZRVHSAWNBVV95cUxOOHpRUmlfRU1ldi10V011bENoQkMtTGxLc09abzZrTUsxVmdMWW9GRXlOODJvWnAzT29oSzBDOVNsVmF3bzJlc2QzYjUzY0tNclhhdmJDU19Pc052RzJSVjZBMEE?oc=5",
+     "source": "BBC",
+     "time": "2026-11-30T02:34:05.000Z",
+     "seen": "2026-11-30T05:24:52.309Z"
+    },
+    {
      "title": "إسبانيا تطوي صفحة سانشيز وتفتح أبوابها أمام اليمين.. ما الذي جرى؟",
      "url": "https://www.aljazeera.net/news/2026/11/30/%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a7-%d8%aa%d8%b7%d9%88%d9%8a-%d8%b5%d9%81%d8%ad%d8%a9-%d8%b3%d8%a7%d9%86%d8%b4%d9%8a%d8%b2-%d9%88%d8%aa%d9%81%d8%aa%d8%ad?traffic_source=rss",
      "source": "الجزيرة",
@@ -439,20 +455,6 @@
      "source": "الجزيرة",
      "time": "2026-11-30T01:15:05.000Z",
      "seen": "2026-11-30T04:24:52.772Z"
-    },
-    {
-     "title": "ألبانيا: تجدد الاحتجاجات المناهضة للحكومة واشتباكات مع الشرطة لليوم الثاني على التوالي",
-     "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261130-%D8%A3%D9%84%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83%D8%A7%D8%AA-%D8%B9%D9%86%D9%8A%D9%81%D8%A9-%D8%AA%D9%8A%D8%B1%D8%A7%D9%86%D8%A7-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B6%D8%AF-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-11-30T01:06:53.000Z",
-     "seen": "2026-11-30T03:04:39.071Z"
-    },
-    {
-     "title": "منصور عباس يصف «حماس» بـ«الإرهابية» تمهيداً للانضمام لائتلاف آيزنكوت",
-     "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxQaUNtYTdWSm9BMjBwTW1vZW5vemNkb3c0eXZwVFlJYUdGalFFb1pfdGtyVldKWXlvTHI2cW5nX1h4aG9WSTZIS2s4UkVaazZYYnI3MHpwdzl0NnktWTNMdkJ1Z01ZMFpWRkJ2U0Ewc3N0cW9yQjNjNmJsdnI5NXFqaWlrZC1YcjcweGdCRHpUVkVQT2U0YVMwVG1BMVYyVVRFa1ZXQlFhY3dzQUhEdzJiV1lUeDNVU2F6UDRZRllyaGh1d1NLWVU5bFpaa0xsSmIyM2d4aXZ5VFB4c0RyUjJkSEVzRzE4Ymh6dE9naFZDUEJsbS1Ed1l4ZmctUjhfQUs1V1pFWDVBSG0wU2VGMUZCYUp1SmZfczZBUW4xOW5WcnZmamYzV2ZUNWdvbHVrYXVEQkhLM2F2RUM5VVdjd1NjekJfaEtjZVhHT0hRdWlZRWpNQ3gyZE9mYlAzWjBqWVVKcjVqMUJnOHh4d0JvQmFQQ2VHV1g0M1AyekRrc1Vubmh4V1hPSHdlTklrYnQwZGpLN0hmVXkycGNrTTdMY2hNLTBfcmhSb0M4MUUzSWdOeGxPSDBZOFFZX3ZFY2g3SFZKSV9WRWlYSWw2a2NXdlJSNTFKLUhwRmZQNlo5QWtMS3RINGMwOU5ZbWxOZDUwcnNwTmNEYWpHMVNzbEk4QW1IUGNzaW5PNExTVDR2NFRoNDczV0JGUHhGNVNQZ0JlN1F0Vkw0ajU3MV9CMVBBOEdnVVVVUzhjY0dVMWVHdlE1OGVJbWhZaUp6UlQxbDNzTzZqUzE5STA2Zml4aHdfeTROMFZmTlpzYXhFMEVUWjJhb096b25BVDJtNmZTM3c3ZU1IX1N4emdOdmFOWFB6ejJXc2xzc3NYRkU?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-11-30T00:59:47.000Z",
-     "seen": "2026-11-29T23:14:38.650Z"
     }
    ]
   },
