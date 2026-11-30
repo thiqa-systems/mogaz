@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:44:52.966Z",
+ "updated": "2026-11-30T05:54:52.669Z",
  "minute": [
   "تتنوع الأخبار المحلية في مصر بين طرح وظائف جديدة في عدة محافظات، واستحداث لجان طبية بالتأمين الصحي، ومتابعة أسعار الصرف والذهب وطروحات أذون الخزينة.",
   "على المستوى الاقليمي والدولي، تواصلت الدعوات والتحركات السياسية والأمنية في المنطقة، إلى جانب الإعلان عن نتائج الانتخابات العامة المبكرة في إسبانيا.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 9,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-11-30T05:44:52.966Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-11-30T05:54:52.669Z"
  },
  "markets": [
   {
@@ -27,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5655,
-   "change": 0.8,
-   "asOf": "2026-11-30T05:35:11.000Z",
+   "value": 5644,
+   "change": 0.62,
+   "asOf": "2026-11-30T05:44:51.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6456,
-   "change": 0.8,
-   "asOf": "2026-11-30T05:35:11.000Z",
+   "value": 6444,
+   "change": 0.62,
+   "asOf": "2026-11-30T05:44:51.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3684,
-   "change": 1.21,
-   "asOf": "2026-11-30T05:35:11.000Z",
+   "value": 3677,
+   "change": 1.02,
+   "asOf": "2026-11-30T05:44:51.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -65,16 +65,16 @@
    "unit": "$",
    "value": 1.0922,
    "change": -0.46,
-   "asOf": "2026-11-30T05:45:04.000Z",
+   "asOf": "2026-11-30T05:54:04.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 91.89,
-   "change": -3.72,
-   "asOf": "2026-11-30T05:35:11.000Z",
+   "value": 91.87,
+   "change": -3.74,
+   "asOf": "2026-11-30T05:44:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 60025,
-   "change": 1.19,
-   "asOf": "2026-11-30T05:45:18.000Z",
+   "value": 60039,
+   "change": 1.21,
+   "asOf": "2026-11-30T05:54:49.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -139,6 +139,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "الاختيارات الآمنة.. موقف الخطيب وياسين منصور وعبدالحفيظ من عودة كولر للأهلي",
+     "url": "https://www.elbalad.news/7199565",
+     "source": "صدى البلد",
+     "time": "2026-11-30T05:45:00.000Z",
+     "seen": "2026-11-30T05:54:52.669Z"
+    },
+    {
      "title": "غزة ترفع التأهب للعاصفة الشتوية.. تحذيرات من كارثة جديدة تهدد النازحين",
      "url": "https://www.elbalad.news/7199590",
      "source": "صدى البلد",
@@ -148,13 +155,6 @@
     {
      "title": "موعد مباراة طرابزون سبور وجوزتيبي اليوم في الدوري التركي.. والقناة الناقلة",
      "url": "https://www.elbalad.news/7199562",
-     "source": "صدى البلد",
-     "time": "2026-11-30T05:30:00.000Z",
-     "seen": "2026-11-30T05:34:52.447Z"
-    },
-    {
-     "title": "سيد معوض: بن شرقي أفضل محترف في الأهلي واللاعب الأهم للفريق",
-     "url": "https://www.elbalad.news/7199559",
      "source": "صدى البلد",
      "time": "2026-11-30T05:30:00.000Z",
      "seen": "2026-11-30T05:34:52.447Z"
@@ -462,6 +462,13 @@
    "title": "تكنولوجيا",
    "items": [
     {
+     "title": "الأسهم العالمية تواصل الصعود مع تعافي تداولات الذكاء الاصطناعي",
+     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPOWVPdE9KSnJUa2E3VWprWGxjZlRWS2wzUHNPQ0JYLU51MU11VXVHaTdwQkhvQmE1WVRvZ3gtUFFXZE9FTVlxYm5tQUhTZnRUdlpPa2NMNEd0eWlRb3VmWUlhcVdqMVRZMW8xS3ZpTWNPd2hlVXRhVDZHVlZyVmg0Ty1fVkItbENiMjZvMGdzMEhtUG5wZ0Eyazhod1k5QzFIeTFGNnhXbXdobnhNUTNEVHlXSk05bzNnMGNIdHF1SDNLcUFOUFRxc0RuQzhzY1ZrVHFENERodUp1UDBYV3dkVG1rZXJXUm5vMTZ6VFIyNW5NVGljLXc4QzhZcFZQUWtJa2g0VlZqSDUtdHNyTDBIZU1wZjV5QXkyRUJYU0VxRkk1Rk1kWm8xblVB?oc=5",
+     "source": "الشرق بلومبرغ",
+     "time": "2026-11-30T04:44:22.000Z",
+     "seen": "2026-11-30T05:54:52.669Z"
+    },
+    {
      "title": "Asus تطرح ExpertCenter PN55 بمعالج Ryzen AI 7 450 ودعم ذاكرة حتى 96GB",
      "url": "https://www.tech-wd.com/wd/2026/11/29/asus-%d8%aa%d8%b7%d8%b1%d8%ad-expertcenter-pn55-%d8%a8%d9%85%d8%b9%d8%a7%d9%84%d8%ac-ryzen-ai-7-450-%d9%88%d8%af%d8%b9%d9%85-%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d8%ad%d8%aa%d9%89-96gb/",
      "source": "عالم التقنية",
@@ -556,13 +563,6 @@
      "source": "العربية",
      "time": "2026-11-29T14:49:00.000Z",
      "seen": "2026-11-29T21:44:20.449Z"
-    },
-    {
-     "title": "بعد 13 عاما.. معتز نجم يلاحق خاطفيه في حمص ويواجههم داخل السجن",
-     "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNU01iUkJZb0tHbHdyMEprc191aFZkakktWFhCSFBhQTladlNnWTM1elJBa1JpWlNidmdweGdsWWhVNDYyRU5VZ185WGxYTHhFVG52LVpIYjFOVU1yaHdIcUhQc0lMSWlTeDItYVE4aW94UHc4Q0xKWjdMZjZ5UTZHejlqTDd4bTBzRFBmMWp3RUQyT3lLa3JQYTJ2SGZKekhxNllUbjVTWF94V084S085cmRPUTFpZnNDRnE0SUI1SzNBMm90eFR4VXU4SS1XQ25fUHVfWkJyNFpqTVNwejE0dDZjSWZmZFh4OENVcVVpcXozamplS2MwcUFUdHIxUEI0Z0hhblozTzMzRjFLX1A5UXpNNWNFZ3FQM21PbnBEY1Y1VUtTUU0zenlhZ1U5TmJlVkJJckdGc0JFZ2FCdVJ1WjBTd0RLbWVBUld3QWNoNExpZw?oc=5",
-     "source": "الجزيرة نت",
-     "time": "2026-11-29T14:30:18.000Z",
-     "seen": "2026-11-29T17:34:20.518Z"
     }
    ]
   }
