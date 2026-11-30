@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:44:53.616Z",
+ "updated": "2026-11-30T08:54:53.989Z",
  "minute": [
   "ارتفعت أرباح البنك المركزي المصري لتصل إلى 27.75 مليار جنيه بنهاية يونيو الماضي، بالتزامن مع طرحه أذون خزانة دولارية بقيمة 900 مليون دولار.",
   "استقر سعر صرف الدولار مقابل الجنيه المصري في البنوك خلال بداية تعاملات اليوم الإثنين.",
@@ -10,52 +10,54 @@
   "at": "2026-11-30T08:34:53.244Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-11-30T08:54:53.989Z"
  },
  "markets": [
   {
    "id": "usdegp",
    "name": "الدولار / جنيه",
    "unit": "ج.م",
-   "value": 54.55,
-   "change": -0.43,
-   "asOf": "2026-11-30T08:44:46.000Z",
+   "value": 54.51,
+   "change": -0.51,
+   "asOf": "2026-11-30T08:52:35.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5652,
-   "change": 0.75,
-   "asOf": "2026-11-30T08:34:52.000Z",
+   "value": 5643,
+   "change": 0.6,
+   "asOf": "2026-11-30T08:45:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6453,
-   "change": 0.75,
-   "asOf": "2026-11-30T08:34:52.000Z",
+   "value": 6443,
+   "change": 0.6,
+   "asOf": "2026-11-30T08:45:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3683,
-   "change": 1.19,
-   "asOf": "2026-11-30T08:34:52.000Z",
+   "value": 3680,
+   "change": 1.11,
+   "asOf": "2026-11-30T08:45:30.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "egx30",
    "name": "البورصة المصرية EGX30",
    "unit": "نقطة",
-   "value": 51252,
-   "change": 0.99,
-   "asOf": "2026-11-30T08:29:53.000Z",
+   "value": 51294,
+   "change": 1.08,
+   "asOf": "2026-11-30T08:40:31.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -64,16 +66,16 @@
    "unit": "$",
    "value": 1.0919,
    "change": -0.48,
-   "asOf": "2026-11-30T08:44:03.000Z",
+   "asOf": "2026-11-30T08:55:04.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 91.39,
-   "change": -4.24,
-   "asOf": "2026-11-30T08:34:53.000Z",
+   "value": 91.82,
+   "change": -3.79,
+   "asOf": "2026-11-30T08:45:29.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -89,9 +91,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59458,
-   "change": -0.84,
-   "asOf": "2026-11-30T08:44:52.000Z",
+   "value": 59470,
+   "change": -0.82,
+   "asOf": "2026-11-30T08:55:30.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -138,6 +140,41 @@
    "title": "مصر",
    "items": [
     {
+     "title": "د. صابر حارص يكتب: حول تلاوة المرأة للقرآن في المحافل",
+     "url": "https://www.elbalad.news/7199748",
+     "source": "صدى البلد",
+     "time": "2026-11-30T08:54:12.000Z",
+     "seen": "2026-11-30T08:54:53.989Z"
+    },
+    {
+     "title": "لا نستبعد تورطها.. إيران تتهم أوكرانيا بالهجوم على الكويت",
+     "url": "https://www.elbalad.news/7199738",
+     "source": "صدى البلد",
+     "time": "2026-11-30T08:53:46.000Z",
+     "seen": "2026-11-30T08:54:53.989Z"
+    },
+    {
+     "title": "محافظ بنك اليابان المركزي يلمح إلى رفع الفائدة في ديسمبر وسط استمرار مخاطر التضخم",
+     "url": "https://www.elbalad.news/7199747",
+     "source": "صدى البلد",
+     "time": "2026-11-30T08:53:33.000Z",
+     "seen": "2026-11-30T08:54:53.989Z"
+    },
+    {
+     "title": "بدء فعاليات المؤتمر الدولي لسياسة واقتصاد القاهرة حول الفرص والتحديات",
+     "url": "https://www.youm7.com/story/2026/11/30/بدء-فعاليات-المؤتمر-الدولي-لسياسة-واقتصاد-القاهرة-حول-الفرص-والتحديات/7637478",
+     "source": "اليوم السابع",
+     "time": "2026-11-30T08:45:00.000Z",
+     "seen": "2026-11-30T08:54:53.989Z"
+    },
+    {
+     "title": "محافظة الجيزة تعلن تخصيص غرفة عمليات لدعم أسر ضحايا ومصابى حادث الوراق",
+     "url": "https://www.youm7.com/story/2026/11/30/محافظة-الجيزة-تعلن-تخصيص-غرفة-عمليات-لدعم-أسر-ضحايا-ومصابى/7637485",
+     "source": "اليوم السابع",
+     "time": "2026-11-30T08:43:00.000Z",
+     "seen": "2026-11-30T08:54:53.989Z"
+    },
+    {
      "title": "محافظة الجيزة تعلن تخصص غرفة عمليات لدعم أسر ضحايا ومصابى حادث الوراق",
      "url": "https://www.youm7.com/story/2026/11/30/محافظة-الجيزة-تعلن-تخصص-غرفة-عمليات-لدعم-أسر-ضحايا-ومصابى/7637485",
      "source": "اليوم السابع",
@@ -145,39 +182,11 @@
      "seen": "2026-11-30T08:44:53.616Z"
     },
     {
-     "title": "الكنيسة ترسم كهنة جددا فى الوادى الجديد ونجع حمادى",
-     "url": "https://www.youm7.com/story/2026/11/30/الكنيسة-ترسم-كهنة-جددا-فى-الوادى-الجديد-ونجع-حمادى/7637469",
-     "source": "اليوم السابع",
-     "time": "2026-11-30T08:41:00.000Z",
-     "seen": "2026-11-30T08:44:53.616Z"
-    },
-    {
-     "title": "معهد تاريخ الكنيسة بالمعادي يحتفل باليوبيل الماسى لرحيل القديس حبيب جرجس",
-     "url": "https://www.youm7.com/story/2026/11/30/معهد-تاريخ-الكنيسة-بالمعادي-يحتفل-باليوبيل-الماسى-لرحيل-القديس-حبيب/7637461",
-     "source": "اليوم السابع",
-     "time": "2026-11-30T08:40:00.000Z",
-     "seen": "2026-11-30T08:44:53.616Z"
-    },
-    {
-     "title": "إزالة فورية في المهد لمنزل وأعمدة خرسانية مخالفة على مساحة ١٧٥ مترًا مربعًا بقرية عين غصين بالإسماعيلية",
-     "url": "https://www.elbalad.news/7199721",
-     "source": "صدى البلد",
-     "time": "2026-11-30T08:37:41.000Z",
-     "seen": "2026-11-30T08:44:53.616Z"
-    },
-    {
-     "title": "38 عامًا على رحيل صاحب الحنجرة الذهبية.. صباح الخير يا مصر يستعيد مسيرة الشيخ عبد الباسط عبد الصمد",
-     "url": "https://www.elbalad.news/7199720",
-     "source": "صدى البلد",
-     "time": "2026-11-30T08:37:32.000Z",
-     "seen": "2026-11-30T08:44:53.616Z"
-    },
-    {
-     "title": "الشباب والرياضة بالغربية تختتم الدورة التدريبية لإعداد مدربي الحساب الذهني",
-     "url": "https://www.elbalad.news/7199719",
-     "source": "صدى البلد",
-     "time": "2026-11-30T08:37:07.000Z",
-     "seen": "2026-11-30T08:44:53.616Z"
+     "title": "مصدر بالصحة: اسم أحمد رضا غير مدرج بقوائم وفيات حريق الوراق",
+     "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxQOGoxNEt6ZE5fUEZwM19KOHljbnhPV3hKTUZaTlNjaGZtOHlkaDNqMGw5SVloajYxd3VYUVpjSG9JcDR2QUZPdjJUX2xWa3VNQy1jUjYzSHlpcXU5M0Y0ei1UZ3JWX0s2OVptbm9UWWJMQVZtMUxSU2Y3SGoxNmYtMmY2R1BzVTVKSE9BS2pwdWM1dWFrdWtYWGZoX3ZQVE5RU2pITWJlRjY4WERCQ25TSVBCbWhvWm9CbzhCMnFmYW1NQ2pDWjJIRldldjJuSkJfNUh2SzU5dVJWT0phWmJBbWt6ZXZCeXFIRWFWaUJJSFMyUXNfUk1sa0NOcTNiMkRYbzAzUjQ5bjNMRXd6VWd0NFRPOUJwZWFsMUJOZThpaW1ZV1JQZUYzamtoY21qM0tVME5HRUI3NTNOME0ydFdkalVzTThVenBsdzFHT2R0ZWFzMEp2UFJIU0tOR2NGaUJwUG45QkZBN1NJR2E2UThiNXFJMFczWXBrQ3p2MThGZGJhT0M3b3VQb09KLWxGRGxxSVVKYXJ1NlZLUUw0cFNfUHFSTkdtbGlmSE9SdE9ISmdfUFlmbWFqejZoUThtUFJuTURTSjgzOHpNV1BBR0tRSEszMzhGT0dQdi1LQXVMc1I2bERpcndwdmIyS0M3cTU3U3ZlaHAxY2drdXluR21MNjhUQdIBiARBVV95cUxNcC1kYUdXanpiMjhtSXRIaV85RVViQ3otelM1RWlSVlVfSTl1ZkVZeEs3M3JiWC1QRTlCRnpYZEdmdFZUd1BmdnZOckZFUENaOWZ5SUhpQ19CXzRqb1J2NUl6NUhUdXlnLVFlUGJiU0JwYy1MTDBoblJJcVZrbUJTRkQwMmk4eGs4eXdrN09FUUpscGtVR1Y3em40elNRTUNYZE5UWHBqLVFOdk5FeGlReFJIaW5vUVdZRVFENTRwVW53SU9yRnRzUkRqUFFTWlN4MlFDSEJyM2ZyYkxCVlFuMEVtTzVEbVhWWWpLYWI4UlA5WTZpWWZkSWV2X3lSQTd1RnRwTXBLS3YySGY4WWZDMEFGc3RlRDNYTHhiMmV4cUU5SHlLeS1ka3VvQzJYYmtsdWpqbEI5UlJpTThqOXdvZWpuWnQyRzBBYlpEUVJ2MlBrZlp5b0cyS2RsUDdQNHF5cDZDb29lLW9NU0N6ZEp2blVtcWZEMHpvbUF2aUpPNFVNYk9GTnNVSnFaMlpoX0F5VUY3ZDhyOEtsWXZiLTBkQk8zcXRTaG9iT21JTnRBWDJ1VFp1dHJJYTltSURTV2lRUFdfMlItaXhHLUxtdkw2M09LaGhJaEFENm95Uk43bmxhMWFsZlZ0Vi15RHNCRUVJYm5Jc2I3UWlOSlR4c3ZYQ3Z5RkNEY3NW?oc=5",
+     "source": "Masrawy",
+     "time": "2026-11-30T07:20:13.000Z",
+     "seen": "2026-11-30T08:54:53.989Z"
     },
     {
      "title": "رسميًا تبدأ في يوم خميس.. إجازة 3 أيام متواصلة للطلاب والموظفين في القطاعين العام والخاص",
@@ -214,13 +223,6 @@
      "source": "Masrawy",
      "time": "2026-11-29T21:14:09.000Z",
      "seen": "2026-11-30T06:14:52.754Z"
-    },
-    {
-     "title": "هل تحصل أسرة سائق شاحنة البترول على تعويضات حادث الوراق؟ | مصراوي",
-     "url": "https://news.google.com/rss/articles/CBMiswRBVV95cUxOZGRCLTluZUZTbG9JdmJ6bmhneGlLeS11Vjd1VWZmUVRTSUlJeFVYTU9LVUtXZlZ3NDc1R2h1eHI1RXBLZHk0ZExITFc2OWNxZ0tyNEt1bnlsN1ZOR2JrVmV5Yld3N1BCMDVrVlptSmRLRDZMcHN2UVB6WmEwWnpSMXBLNFNWNUM1WVF2NktqWkNFX0t4MG1PY0NJLUgxRTZ5aURHcDhZVi1hcF9lU0JfdmtZdjlBc0ZLWWt2RHJIMHVnTVhlS2wxeUN3TnJhY3AwcV9TblZjd0ZmdDNyRmkxVlZVX2EtYWZFV1JIUlhKVXJYWk9wbVByeGM0bzZVRzFHay1KSTRXZ0d6dkFDbmlDUi1MWXRlX3FrRHd0N2lLbWdHOFlLTERUSlFKT204T2FVYlZhTlJVemExdTdjNnpyZC03NUVTczlFSlFsLUQ2YTY0LWROcXlXel9fYU5SSzhZMTloUHVfbWJIWXgzZGJkRVZJaWc1OUFMbTBySlBMcVBQbzZzTGhyMjdaMVdmU2ZZVzFzWmdQT2RxMEJ4OFpJdmtYTzVhM3gtUnRTUDd4VzhqeFR4czJXbmo4QnhsZ0oteFV2a1JEYWVkUWFRdlFEdmoyNG1WSzV1bmRrM1FrOFA5cjFaY2hJSWo2OTAxWHp6YXR6TmRYNjhjYThoc1ZmcHp1YUo5MmFnRllGRGlYWHRDVEx5VlNkSXd3SEFQQWM3THNVSHM2elBxeUdGOHZYdUhpaw?oc=5",
-     "source": "Masrawy",
-     "time": "2026-11-29T20:50:13.000Z",
-     "seen": "2026-11-29T22:24:21.260Z"
     },
     {
      "title": "كارثة الوراق وشماتة «أولاد العم»",
@@ -303,11 +305,18 @@
      "seen": "2026-11-30T08:14:52.615Z"
     },
     {
-     "title": "\"سبيس إكس\" تنفي تقارير حول استخدام إيران ستارلينك، والجيش الأمريكي يعلن استهداف زورق مسير إيراني",
+     "title": "\"سبيس إكس\" تنفي تقارير حول استخدام إيران ستارلينك، والجيش الأمريكي يعلن استهداف زورق مسيّر إيراني",
      "url": "https://www.bbc.com/arabic/articles/cr5y1pqd34pwo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
      "time": "2026-11-30T07:43:58.000Z",
      "seen": "2026-11-30T07:04:52.919Z"
+    },
+    {
+     "title": "تراجع سعر اليورو اليوم الاثنين 30 نوفمبر 2026 أمام الجنيه بالبنوك المصرية",
+     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPVlRib3hjYnphdGRiRTk5ekpleHl2MW5MTUtzUFRwT1RSUUlIRWJNbU1Lb2p1SlN3Qi1JcHBndW1YV0c2US1lYnNCY2hNQmU2SVJCNzRGZ0pzUTlOeUZ1dlVpTm1IVkVMWVdsSEZzdHk0emdBQ2c1WXo1QTQ3MVZ3ZVBfdXN0RWNfYlZITUVpX2lHeEktN3ZyT2tINHF2dlJidGYzRkVBVkV6QTMtNy1Ed2pKWjQ2WjI4YUFVbzdnMnYtTXl0QnV4NzBRd3ZFN1pfQlpBLXVNRC1qRXlfNWdldTVxU2xTNHBqcG84V2NibDBqN3FmRERpYTI4X1NXcUc1SVBkSjl0NkF4NkRLb2dtSUFtSlFFN3JpUE1yc3hwZmhtRk5Vek5lZ0xFdHphYkxXa2ZhSjBuUGNlTDRQOEREYUYwM2RodmY0SkVPWGFKOUFYaUZTblRDZjNHc0Zma1pyV3dZbTBUSnN0Vl9aZHVqR1ZVY2RfbUlrcnoxWVZWRzRHcjNrTFF1Q3BUSldJVGNmRElfRFFJMWxlLV82NTh6TUM3eUcyWU1jVElWMXc4T25QMGp3UTdQQzAyUTFNMHfSAboDQVVfeXFMT29NbElNdklZN3FaNGg4cHVlSjh2WVRnZXdKWkZkUGJFUUpZSWFRM1VTX21KcDJScjB6Z1VtNTNuN3dnWVZGU1JTQnFMRF9iWVVZNjRtUlBNZlNWRHJCXzNYQTBIY1dmOEZmZ0cyUi16YlZfY3JkcGhaaEVJZmdEMmthcEozczRiZ0pqcU9FU0RmVXFqcUxzOUVEMkk2bm9EZExWNEtQVl96djk2NlpqbjVEeEVUWGZDcWVJVGNWUEFvYUNTRllfbW9JdldBdElDaGxxS2JKWUhZMU1EbWp5RDRWS2FTSFh6YnlHWVd4cGZQV0VmU1EwMlkySERJUTlsZUM0TmpFcjhvZm1yX1FzcFZGdUpkaVJER3BDMXhEbktja0pCQm1sOWV1WUhXNnQwd0IzSE9hd2ZvcUNqX0hBME5TUEVLQVNZZ2ZBdWhlcGlYY21adTVndEZNclNKd2UyVFdvb0xXSHQ2Skw3U3dmeHJBWDltOURQWDgyUTZaRXBjU3d6Qy1KU1YxbWxTNFdiRTg1WlYzOTRxeTVEcEdRWDg2bDd2NE45SWc2b3pBZkFaRUhBTENHSENkQQ?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-11-30T07:40:00.000Z",
+     "seen": "2026-11-30T08:54:53.989Z"
     },
     {
      "title": "أسعار العملات اليوم في 7 بنوك مصرية.. أبرزها الدولار واليورو والدينار الكويتي",
@@ -338,13 +347,6 @@
      "source": "قناة صدى البلد",
      "time": "2026-11-30T06:52:37.000Z",
      "seen": "2026-11-30T07:24:53.206Z"
-    },
-    {
-     "title": "قبل أن يسدد وكلاء الذكاء الاصطناعي فواتيرك نيابة عنك.. البنك المركزي يدرس القواعد المنظمة",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93REp1M3BHSHUteF9SOHlIelN6b3JXTzJpVmhVQVFVMTJ5R2NpMV8zdkl6TmhwQkpSV3MwZ3d5N0MwNUJqUTJtdE9LT3ZfMWczNlpfYVlUWHNRUmN0eHIyR3ExLTlNcTZ4QzdN?oc=5",
-     "source": "EnterpriseAM",
-     "time": "2026-11-30T06:08:53.000Z",
-     "seen": "2026-11-30T08:24:53.206Z"
     }
    ]
   },
@@ -352,6 +354,13 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "قضية التمويل الليبي: قرار قضائي جديد بحق الرئيس الفرنسي السابق نيكولا ساركوزي",
+     "url": "https://www.france24.com/ar/%D9%81%D8%B1%D9%86%D8%B3%D8%A7/20261130-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%82%D8%B6%D8%A7%D8%A1-%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D9%86%D9%8A%D9%83%D9%88%D9%84%D8%A7-%D8%B3%D8%A7%D8%B1%D9%83%D9%88%D8%B2%D9%8A-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A-%D8%A7%D9%84%D9%82%D8%B0%D8%A7%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D8%B3%D8%A7%D8%AF",
+     "source": "فرانس 24",
+     "time": "2026-11-30T08:45:04.000Z",
+     "seen": "2026-11-30T08:54:53.989Z"
+    },
     {
      "title": "عقوبة الإعدام في إسرائيل..ساعة التنفيذ تقترب",
      "url": "https://www.skynewsarabia.com/middle-east/1908052-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%AA%D9%82%D8%AA%D8%B1%D8%A8",
@@ -399,13 +408,6 @@
      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261130-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%B9%D9%84%D9%89-%D8%B3%D8%A8%D8%B9%D8%A9-%D8%AC%D9%87%D8%A7%D8%AF%D9%8A%D9%8A%D9%86-%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D9%8A%D9%86-%D9%85%D9%86-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B4%D8%AE%D8%B5-%D8%AA%D8%A8%D9%86%D9%89-%D9%87%D8%AC%D9%88%D9%85-%D9%86%D9%8A%D8%B3-2016-%D8%A8%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%A7%D9%84%D9%85%D8%A4%D8%A8%D8%AF",
      "source": "فرانس 24",
      "time": "2026-11-30T06:47:35.000Z",
-     "seen": "2026-11-30T06:54:52.603Z"
-    },
-    {
-     "title": "العراق: الحكم على سبعة جهاديين فرنسيين من بينهم شخص تبنى هجوم نيس 2016 بالسجن المؤبد",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261130-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%B9%D9%84%D9%89-%D8%B3%D8%A8%D8%B9%D8%A9-%D8%AC%D9%87%D8%A7%D8%AF%D9%8A%D9%8A%D9%86-%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D9%8A%D9%86-%D9%85%D9%86-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B4%D8%AE%D8%B5-%D8%AA%D8%A8%D9%86%D9%89-%D9%87%D8%AC%D9%88%D9%85-%D9%86%D9%8A%D8%B3-2016-%D8%A8%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%A7%D9%84%D9%85%D8%A4%D8%A8%D8%AF",
-     "source": "فرانس 24",
-     "time": "2026-11-30T06:44:10.000Z",
      "seen": "2026-11-30T06:54:52.603Z"
     },
     {
@@ -467,7 +469,7 @@
      "title": "الأسهم العالمية تواصل الصعود مع تعافي تداولات الذكاء الاصطناعي",
      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPOWVPdE9KSnJUa2E3VWprWGxjZlRWS2wzUHNPQ0JYLU51MU11VXVHaTdwQkhvQmE1WVRvZ3gtUFFXZE9FTVlxYm5tQUhTZnRUdlpPa2NMNEd0eWlRb3VmWUlhcVdqMVRZMW8xS3ZpTWNPd2hlVXRhVDZHVlZyVmg0Ty1fVkItbENiMjZvMGdzMEhtUG5wZ0Eyazhod1k5QzFIeTFGNnhXbXdobnhNUTNEVHlXSk05bzNnMGNIdHF1SDNLcUFOUFRxc0RuQzhzY1ZrVHFENERodUp1UDBYV3dkVG1rZXJXUm5vMTZ6VFIyNW5NVGljLXc4QzhZcFZQUWtJa2g0VlZqSDUtdHNyTDBIZU1wZjV5QXkyRUJYU0VxRkk1Rk1kWm8xblVB?oc=5",
      "source": "الشرق بلومبرغ",
-     "time": "2026-11-30T04:44:22.000Z",
+     "time": "2026-11-30T04:44:58.000Z",
      "seen": "2026-11-30T05:54:52.669Z",
      "impact": "يفيد صعود الأسهم العالمية وتداول الذكاء الاصطناعي المستثمرين المصريين المهتمين بالتداول في الأسواق المالية الدولية."
     },
