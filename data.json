@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:44:38.675Z",
+ "updated": "2026-11-30T00:54:38.933Z",
  "minute": [
   "أصدر مجلس الوزراء المصري 14 قراراً تهم المواطنين، كما بحث اجتماع حكومي مسارات التعامل مع حادث دائري الوراق وسط رد رسمي على ادعاءات تخص الضحايا.",
   "طرح البنك المركزي المصري أذون خزانة بقيمة 900 مليون دولار، بالتزامن مع تراجع رسمي في سعر صرف الدولار مقابل الجنيه في البنوك.",
@@ -9,7 +9,9 @@
   "at": "2026-11-30T00:34:38.862Z",
   "model": "gemini-3.8-flash",
   "key": 2,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-11-30T00:54:38.933Z"
  },
  "markets": [
   {
@@ -25,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5690,
-   "change": 1.43,
-   "asOf": "2026-11-30T00:34:37.000Z",
+   "value": 5681,
+   "change": 1.27,
+   "asOf": "2026-11-30T00:45:19.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6497,
-   "change": 1.43,
-   "asOf": "2026-11-30T00:34:37.000Z",
+   "value": 6487,
+   "change": 1.27,
+   "asOf": "2026-11-30T00:45:19.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3706,
-   "change": 1.82,
-   "asOf": "2026-11-30T00:34:37.000Z",
+   "value": 3700,
+   "change": 1.67,
+   "asOf": "2026-11-30T00:45:19.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -63,16 +65,16 @@
    "unit": "$",
    "value": 1.0929,
    "change": -0.39,
-   "asOf": "2026-11-30T00:44:02.000Z",
+   "asOf": "2026-11-30T00:55:03.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 90.68,
-   "change": -4.99,
-   "asOf": "2026-11-30T00:34:41.000Z",
+   "value": 90.65,
+   "change": -5.02,
+   "asOf": "2026-11-30T00:35:40.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59984,
-   "change": 1.12,
-   "asOf": "2026-11-30T00:44:36.000Z",
+   "value": 60019,
+   "change": 1.18,
+   "asOf": "2026-11-30T00:55:19.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,18 +139,25 @@
    "title": "مصر",
    "items": [
     {
-     "title": "روسيا تضع شرطاً لمشاركة أوروبا في مفاوضات إنهاء الحرب بأوكرانيا",
-     "url": "https://www.elbalad.news/7199556",
+     "title": "ستاد القاهرة يستضيف مباراتي الأهلي والزمالك في 20 ديسمبر بقرار جديد",
+     "url": "https://www.elbalad.news/7199549",
      "source": "صدى البلد",
-     "time": "2026-11-30T00:37:41.000Z",
-     "seen": "2026-11-30T00:44:38.675Z"
+     "time": "2026-11-30T00:53:53.000Z",
+     "seen": "2026-11-30T00:54:38.933Z"
     },
     {
-     "title": "سهام صالح لمسؤولي الأهلي: امنحوا سامي قمصان الفرصة ووفروا الدولارات",
-     "url": "https://www.elbalad.news/7199512",
+     "title": "حسين السيد يتحمل جزءا من مستحقات لاعبي الزمالك قبل السفر إلى الجزائر",
+     "url": "https://www.elbalad.news/7199547",
      "source": "صدى البلد",
-     "time": "2026-11-30T00:32:27.000Z",
-     "seen": "2026-11-30T00:34:38.862Z"
+     "time": "2026-11-30T00:52:22.000Z",
+     "seen": "2026-11-30T00:54:38.933Z"
+    },
+    {
+     "title": "ارتفاع الذهب بأكثر من 1% مع تجدد مخاوف التضخم في أمريكا",
+     "url": "https://www.elbalad.news/7199560",
+     "source": "صدى البلد",
+     "time": "2026-11-30T00:51:16.000Z",
+     "seen": "2026-11-30T00:54:38.933Z"
     },
     {
      "title": "«حدث في آخر 24 ساعة».. 14 قرارًا جديدًا من مجلس الوزراء تهم المواطنين",
@@ -157,14 +166,6 @@
      "time": "2026-11-30T00:32:00.000Z",
      "seen": "2026-11-30T00:34:38.862Z",
      "impact": "تساعد معرفة قرارات مجلس الوزراء الأفراد وأصحاب الأعمال في مصر على مواكبة الإجراءات والتنظيمات الحكومية المؤثرة على أنشطتهم."
-    },
-    {
-     "title": "متحدث الوزراء: الاجتماع الحكومي بشأن حادث دائري الوراق ناقش مسارين رئيسيين",
-     "url": "https://www.elbalad.news/7199503",
-     "source": "صدى البلد",
-     "time": "2026-11-30T00:31:34.000Z",
-     "seen": "2026-11-30T00:34:38.862Z",
-     "impact": "يهم المواطنين لمتابعة كيفية تعامل الحكومة المصرية وإجراءاتها إزاء حادث دائري الوراق وتداعياته."
     },
     {
      "title": "مواعيد قطارات القاهرة - الإسكندرية والعكس اليوم الإثنين 30/ 11/ 2026",
@@ -536,6 +537,13 @@
      "seen": "2026-11-29T23:44:39.160Z"
     },
     {
+     "title": "هل يثبت وكلاء الذكاء الاصطناعي أنفسهم في موسم التخفيضات؟",
+     "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNVXA5cHZBSUNnelRLM1lYMW5YcG1NVThCRjlOZGVMRU1tYUQ1S2NvdjVrX3VVMU9CQUt4a1gyVF9McGFpd3BlYXAwVHUxU3hHNmRFTWVDa1VLSl9JZmpnSWVrRjNQUElxWkFGR2J2V09QMncwRnJKYXJYWDQwam9JczlxbXhLaWc0c0RvSFJib08zbXhZal8wSXluNEtOdmN4Tk5MLUU2dXdYT3lZYXQ3ZEM0Y2N4V2tRMTBCLUZzMU9WS3F5MHZVZUtCdjh1QVBSMHlldHpORXVjZlVuNDJORFdQQU9ubURXcFFvcHhDbzJibS1JYldwVHdVNWdlUHJrRjduN1FUUDZBVW5YbzAxd1lNQkZTeG1EQ2JwWnN4b3R3YjFrcDNxWk4yeFV5QmxlZ1Y2UUU5LWRJWDhWZWxzTWZPdnpLaEtuVjJrWG1QYnViV2IzQXFET0ZkTQ?oc=5",
+     "source": "الجزيرة نت",
+     "time": "2026-11-29T15:35:04.000Z",
+     "seen": "2026-11-30T00:54:38.933Z"
+    },
+    {
      "title": "6 هواتف آيفون جديدة مرتقبة في 2027.. عام استثنائي في تاريخ أجهزة \"أبل\"",
      "url": "https://news.google.com/rss/articles/CBMijARBVV95cUxOQzNRZEtNZkk1ekdodGlwbW5Sck05cFQzN0NuRW1LRV9jOHRJa09pdHhJaVptQmdYd0ZCbjRUN1lGckFRd2RFdVpHeDdpZS1aeVNhTGt5cEhSNklNaG5vNGVRdWFTRUtJbGttU0JzUUNhUnoxY0Nzb1dBTkF3aHBoVER0TDN0OTJXSDJsOGE2UGg5MmpaTkRlSDJxblpXUzE1WFFoV1h2T1JPM1hXeFgwdmtnMXgtN2syTTRBVVFZcl9fVGxtRHM2TThoQWVZVUE0V1E0QklPQjVycG5iRkJLeW5HX19uSnNfdGg0Qi1JUVNDVjV6Um9uMWYzb0RteUx1eDRiQXRHcGZTR0Rxd3FiRjRGblRucVNjSlFIWXVWelB1bXRlNFE0ajJCSHlEU0hZeFFfY3ZIUmRfS1NNMTJhTUZsRFdJeUxaVVIwSmJyUG1ucDNVMEtmYzZPNXZESVNOdEtiZm9BTGxFUF9TaldhRzh5b2doRzdTeWhhaE5Uek52ZHlvdjRORzhfdkxGQ2dmX3prc0h2cVphMTNIdmJlQXZBdFJlcDA3eDZ3SE15enBjMm5GSjh2dnprQnpoYW9ObDU0QjlmV0ViZzRtb0ZjTWthdkZpRzVia1czQlliVUhGOFRDWExLUHpZNjctdjUwX19QZW9KMGF6Y1ZWTVpsNkJYTkFYTjdzYjBuTdIBkgRBVV95cUxOcWRZaFktRXBhZnN3VGItNUtEQ1RJSS1HV2xzSFZYZzcwSFExQ0RmUWUtOG9PTlBGWmU4UzNudUZGck9GZjMyU2hfb0lzcDBLdy1MbEthUUJhbVMtc1ZyTXFMcHViUGU1Z21JSTNpdHhRdG5Dak4tMDgtaEhaREk2OVBrMFV5cnBwcHh3VlloS0c1cnZLaWJqZF9VU3BkTUxRc0pHamsyaEh3RktGMWZmZGdZdl9Pcld1NGNGT2tfMFItVmYwTkN0S0szNUZuUzd1Y1dCcGFiMDdCcXVGSGgzSVFVbW1RVEQ2VVJEWUJjbTVVODg0d20talhIRXA5dE1Fbi1xYmhEaE5EVy1BSlBKVVhIRGZHaFhQS3FXU2YxZm9abnBlVUdDMlRpX3RjQ25VWnEwOU96ZmxlMy14VTZDdmN2QWZ0VklTYThhaTNiTk5OYm5yalNkT1ZZNGtENHpSTWJBRHhJVWNTT1ItUFloQXhXcUVxUVJiMWkySkk0T2dKaC1SdkhzVnRmN3ZtZ1NqQm5TOV9BQS1QQ1BITU9hQUlxcV9zNG4tdkJFMXdqdkZPZkFXS0xfRHRGVGJ0dDNQWUxHZ0RMQ0FKeVBvdV9BZ3J6TmlVWlpxblNqdTk0Q0FkTzBYT1RTSU9yRUR6N0VqbUVPSDdfa05IRmQ2MUdOOV9jUzdaRENVU1lNRWxraGNVZw?oc=5",
      "source": "العربية",
@@ -550,13 +558,6 @@
      "seen": "2026-11-29T17:34:20.518Z"
     },
     {
-     "title": "سوريا.. الطاقة المتجددة تؤمن نحو 61% من الكهرباء بحلول 2040",
-     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNWHBNS2FHUFZrTE51UGVuQXNRQVdZeElqNWtTVGZUUEtSTkphNGFGdFdkMVR4djB6Ujlnem1KMEU1RVlhOEhCbm11NU1nLWlMMW9zUjFISnFOeDcwdmhRRmJ2eHFxU1JXVjdsT2JaeDBFNnFMVW14TGhBT2V2MTVEUkdXaWRmNW5zVDZCdUJQS05EdFMwQWxTcm0zVlpWV2FVUlBMRGdFTzhERjJNc2ZzS2dIZnU1SHUzOGF0ZkZqSEZ2amZ1NGU1MWdWSnhSLVBhNm1jUXZXQy1VbXBTeUVTU09HbkFiR1FmQVoyTlB5UlY3WEs1UmJGM2phZjBZbVlTdWQ1QjNFLW5xZjZILWVsX3BhenJFb0FxRjl5bVpDTTlQWjhrLWZvZ2E2Rk1pbGdaeVlnSHEyTmU1UHc1N2dJ?oc=5",
-     "source": "الجزيرة نت",
-     "time": "2026-11-29T14:22:27.000Z",
-     "seen": "2026-11-29T18:34:20.918Z"
-    },
-    {
      "title": "خلي بالك.. أبل تقرر إصلاح شاشة iPhone Duo المكسورة بدلا من استبدال الهاتف",
      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQX3BiQXdQQ2UxVjUxMGFYWUxiTEdVellEenFicVkwemhGUGlnNEFlMHZxUFVWREdJNXNtN09CQWVBakhaVGNBeWJIMEZQSkFkRU5EX29lRk1lc25KRmxXa2Y5d3VpUzVSWkZSbWtLTi0zbkFoTGNxUk50UENWbTdiRkt4MmRTbm9jSnRhSHdXbDcwRXZkb2MxemxfaTZnVnc4ZWdFSzZRUDdocjV2SUxSTUt3am9qeVpCSU5DdlM5UGZGRHljU2RfQWVETm5lTWZIOFd5WTdMbU5rNGxnOXFoTlN3QjRBN2NYdHZha2xaOS1CLUwxUVZudUpIQ1ZHM3A2SVJMeGZaa2FIX0Rqb2hzbm5tRnRSQWYxVVZpV2hVOGJfdURqazI4dDRlcmNBOGRTNHVvWU12em1ZWU05bUh6bVM2VDlVQ09QRFJrQlY0LU5uSndhZ21RQm5aZWswMGF2c2phMk84VVJBSGNXVWs5UnBQdkhxSHBBZ2UzUllEYlhuMGxpb2ZOM2lxb9IBhgNBVV95cUxPZnVRRlJTdVhJVWw2ZldFaXB2ci1obEFfZXpoUEpKS0JiZFdYanFYRnhESUpaeElIODkxbTlMYUJqZEZySnZSTlFCWmxJN2ZRcXZfN2h0dE04bVhSUnhaMC1ldmxDeDlWM0lZNDh6bDdGQ2hfZnVQQ0NxdWhrZEtmemtNdzZ6QlJWbG1nNjRhek53aW9FNE9iajktY1hQS2NWMy1sZFMxSHZOb3YzTHJBMmxvVVBMdUVwUDdyZ2Y0aXFQNU9sRzhXbGlfN2VsclUweVRwRmNQVVFOVmozaHlhcW5FcUpiM0kwN25IYVdIdGxFQzJmVkpQTU15UnVtOXNSb0UwbnROLWszZ1A1NlBWVGo0dkdjWHpUcExtWk1ZM0E0UFBWZzF6d3pvTzZwamNYcFQzRG40VE44YVA2dHlpQmJULW5JVzJRU2JBUm1rNkI2OEI4Yy15N25CWDg3RnprOS1NRXhwakI3SldLLXVqTlJQMmRINkt4cEZDOGQ0OTNvSEw1V0E?oc=5",
      "source": "اليوم السابع",
@@ -566,12 +567,6 @@
    ]
   }
  ],
- "failed": [
-  {
-   "section": "economy",
-   "feed": "www.bing.com",
-   "error": "no items"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
