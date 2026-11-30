@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:44:38.874Z",
+ "updated": "2026-11-30T01:54:39.048Z",
  "minute": [
   "أصدر مجلس الوزراء المصري 14 قراراً جديداً تمس المواطنين، بالتوازي مع تراجع سعر الدولار رسمياً أمام الجنيه في البنوك وطرح البنك المركزي أذون خزانة بقيمة 900 مليون دولار.",
   "على الصعيد الإقليمي والدولي، أعلنت إسرائيل الموافقة على نشر قوة استقرار دولية في غزة، بينما أكد التحالف تدمير أهداف للحوثيين مع استمرار التأكيد على الحل السياسي لإنهاء حرب اليمن.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 8,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-11-30T01:44:38.874Z"
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-11-30T01:54:39.048Z"
  },
  "markets": [
   {
@@ -27,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5692,
-   "change": 1.46,
-   "asOf": "2026-11-30T01:35:48.000Z",
+   "value": 5685,
+   "change": 1.34,
+   "asOf": "2026-11-30T01:45:34.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6498,
-   "change": 1.46,
-   "asOf": "2026-11-30T01:35:48.000Z",
+   "value": 6491,
+   "change": 1.34,
+   "asOf": "2026-11-30T01:45:34.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3707,
-   "change": 1.85,
-   "asOf": "2026-11-30T01:35:48.000Z",
+   "value": 3703,
+   "change": 1.73,
+   "asOf": "2026-11-30T01:45:34.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -65,16 +65,16 @@
    "unit": "$",
    "value": 1.0912,
    "change": -0.55,
-   "asOf": "2026-11-30T01:45:04.000Z",
+   "asOf": "2026-11-30T01:55:04.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 90.81,
-   "change": -4.85,
-   "asOf": "2026-11-30T01:35:37.000Z",
+   "value": 90.9,
+   "change": -4.76,
+   "asOf": "2026-11-30T01:45:14.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59783,
-   "change": 0.78,
-   "asOf": "2026-11-30T01:45:45.000Z",
+   "value": 59968,
+   "change": 1.09,
+   "asOf": "2026-11-30T01:55:42.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -356,7 +356,7 @@
    "title": "العالم",
    "items": [
     {
-     "title": "رئيس الوزراء الإسباني سانشيز يقر بالهزيمة في الانتخابات",
+     "title": "إسبانيا: الحزب الشعبي المحافظ وحزب فوكس يحققان أغلبية في الانتخابات العامة المبكرة، وسانشيز يقر بالهزيمة",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPUHFCaTdXUGJOajdneTFOTkQtb0J3RVBVb0R3ODVTallMVWNFN0prME85SEh2S2FxT1B5bkRxTENNaVZBNjlGMEFJejdLWXc5YktOVFBvbFBGd3diZEHSAWNBVV95cUxOWVZhZ0dZTUl3VG5JMGtCWi1kUUhEN05lTGV4dFVFNEYxOVh4U0RvZlRpWUNUaE80MmpJNElJamxyenhTdzhOTzA2ekZrX3BtdEdtZFd6SnJqVW4zaXRyYlIwLUU?oc=5",
      "source": "BBC",
      "time": "2026-11-30T00:54:52.000Z",
@@ -422,6 +422,13 @@
      "seen": "2026-11-29T23:14:38.650Z"
     },
     {
+     "title": "رئيس الأرجنتين يسخر من عدم دعوته لحفل تنصيب نظيره البرازيلي",
+     "url": "https://www.aljazeera.net/news/2026/11/30/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d8%a3%d8%b1%d8%ac%d9%86%d8%aa%d9%8a%d9%86-%d9%8a%d8%b3%d8%ae%d8%b1-%d9%85%d9%86-%d8%b9%d8%af%d9%85-%d8%af%d8%b9%d9%88%d8%aa%d9%87-%d9%84%d8%ad%d9%81%d9%84?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-11-29T22:34:07.000Z",
+     "seen": "2026-11-30T01:54:39.048Z"
+    },
+    {
      "title": "التحالف يعترض صواريخ ومسيرة أطلقها الحوثيون، ويشترط موافقتهم على خطة سلام أممية لوقف الحرب",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GbU82Zk9DVmdmZFNXcjZiLVdSUXp0VXduQTNmNTFxYnhQd0JVOXRBVTgxbDhsM1FXRUJqdDRiYlRtZW1WZnNQUllINklXaEJ2dUw4VTYzTkN1T0VlTlHSAWNBVV95cUxNbzRYVXJSM2Y0S29CaUNLOXdndEkwbGpBTDI2aHdqMnk3NVFXY3NCWGhyeUUwUURCLTl0UTRBejFoUVBkSnQ4ZUNxNHROZ1hlUWV2MVVzNVdtcW9MUnpNUjNOX1E?oc=5",
      "source": "BBC",
@@ -448,13 +455,6 @@
      "source": "CNN بالعربية",
      "time": "2026-11-29T21:39:31.000Z",
      "seen": "2026-11-29T21:54:21.097Z"
-    },
-    {
-     "title": "إسرائيل توقع اتفاق نشر قوة الاستقرار فى غزة.. وملادينوف يرحب بالخطوة",
-     "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNQURVUFc3UU5VWTdmWDVsOHd0QTZkQWN0UzJzXzM1UWlzVlNlWmNPVnVpNFFQd1NLSXRncVY5SzBEbkxLLV90aVl0MVEwdWNqcGJNdmhQWkc4ckRWVV9uSy1KVHA3QzNFa1I1V181bkl2amtrXzV2NWZkMkQ3a2pMSG9DWnRXUE9WazI5RFlzcU9FQzFBMkZyRTJFeERzZlJ0cjlzU09HcjhxZ1RpeWxZbWhRcWlhUV8xWWh4TFltdG10Q0VtTEg4cVBEM3p2SXk4VzFET210X0RPZTN6M0VjODVEakhkVmRNU2dDTGQ0WTlyVVBvWEZEdXVSZkQyQlhycTFUeU1saXVCNnUySGFna05lMzJMVFBDX2wxWTNvYWFXeGg4TmM5UXlIeERUQ1ZVRHVveUZTd280NjdzYjNDMXJpc0pfRWUwMnd4ZTBfRV82aWxTckQxb3M1RkdlQVpUTDlTQXJCMHA4TF9UYy1nb21ZLUJXcUpPN2dvTFlsZ2ozQlN3Ykc5cG1ScFc3cTdYNlFXOC1zTS1PUkZScWJSSklLdS04ZGEtSEIyODFvc2R6MGZqMzNvTk4yRFdmcGhkNWpyZjAtYjN1ZGVjMGFpVG1ieDhwenJqZk80SEJIdmJveTA4ZXA0bUFLdEs4SXfSAeoDQVVfeXFMT1pfYzMySDk2VWpyZEh5OXNPdUUzblRubEJBX1REWVV4ZFJoMHl6SURWenJRR1p6MnR2c0tDQUVLZS1uUzRYQ2dIQmZtWm1NVlZWN0RsRlhteTNxSGxRYVdCUDlOR3hTOXUybnNzUlFxaVc1aVZyTlZEeXI1czM1YWpLZzZUX0MxTVNhYzNEMWVHS1pSaVFwMk40cTVkLVFIaUJNVE5FVkM5am5fUENUSEtGdDJIQzU0WWVmZGZsaUlfU1FGOGJvb1RIRTFZS2pDdGdqZ1hScGZ6OGloc2pYbnZYT09sUnBPNHJ3OFBwQXBsNDZ2UHp3SXlNNVM5Uzg1TDBONmxaaG5TZm1oYm5fMFVnLVFBbHEyZ18tUVo1SklKRkxvRFdWYnZySWtObE5MVnNlQ1Jqb0VDOC0zY21mdUhTN01vT2x2RVZjRUtyVEJQRWgxTzlUM0FPMVR1Q1RCTmx6UTdxSW5Rb25LLTJsb2QtZU11cTdkeWRjcFlEOVNmVW9qOVNDN01SX3luRmZGVjNYYlRma1FER3gtRFFod1hWOVJlZmRJVzlnWjg3bUtXY0VaaGNGbXVPT1E5QURQWDFnSEZrVm0zZ0NGdElrRVFkRll1VDV4c3NHR2R2dzhVSnRHYkZRSmJLUQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-11-29T21:27:00.000Z",
-     "seen": "2026-11-30T00:04:38.575Z"
     }
    ]
   },
