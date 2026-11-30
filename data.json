@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:47:29.799Z",
+ "updated": "2026-11-30T12:57:30.264Z",
  "minute": [
   "شهدت الأسواق المصرية تراجعاً في سعر الدولار أمام الجنيه بالتزامن مع إعلان بدء صرف المعاشات بالزيادة.",
   "تتابع الحكومة المصرية تنفيذ مشروعات زراعية واستثمارية جديدة لتعزيز الصادرات والحد من فاقد المياه.",
@@ -9,34 +9,36 @@
   "at": "2026-11-30T12:37:29.846Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-11-30T12:57:30.264Z"
  },
  "markets": [
   {
    "id": "usdegp",
    "name": "الدولار / جنيه",
    "unit": "ج.م",
-   "value": 54.38,
-   "change": -0.75,
-   "asOf": "2026-11-30T12:42:17.000Z",
+   "value": 54.37,
+   "change": -0.77,
+   "asOf": "2026-11-30T12:59:28.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5627,
-   "change": 0.3,
-   "asOf": "2026-11-30T12:37:27.000Z",
+   "value": 5625,
+   "change": 0.28,
+   "asOf": "2026-11-30T12:49:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6424,
-   "change": 0.3,
-   "asOf": "2026-11-30T12:37:27.000Z",
+   "value": 6423,
+   "change": 0.28,
+   "asOf": "2026-11-30T12:49:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -44,8 +46,8 @@
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
    "value": 3678,
-   "change": 1.06,
-   "asOf": "2026-11-30T12:37:27.000Z",
+   "change": 1.05,
+   "asOf": "2026-11-30T12:49:30.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -61,18 +63,18 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0909,
-   "change": -0.58,
-   "asOf": "2026-11-30T12:47:04.000Z",
+   "value": 1.0904,
+   "change": -0.62,
+   "asOf": "2026-11-30T12:58:59.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 88.94,
-   "change": -6.81,
-   "asOf": "2026-11-30T12:37:10.000Z",
+   "value": 88.88,
+   "change": -6.87,
+   "asOf": "2026-11-30T12:49:05.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59373,
-   "change": -0.98,
-   "asOf": "2026-11-30T12:47:26.000Z",
+   "value": 59533,
+   "change": -0.71,
+   "asOf": "2026-11-30T12:59:34.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,25 +139,46 @@
    "title": "مصر",
    "items": [
     {
-     "title": "محمد رمضان يساند أحمد فلوكس في أزمته الصحية: ألف سلامة يا حبيبي",
-     "url": "https://www.elbalad.news/7200074",
+     "title": "قوة الاستقرار الدولية تستعد لدخول غزة مطلع يناير المقبل",
+     "url": "https://www.elbalad.news/7200078",
      "source": "صدى البلد",
-     "time": "2026-11-30T12:46:08.000Z",
-     "seen": "2026-11-30T12:47:29.799Z"
+     "time": "2026-11-30T12:53:51.000Z",
+     "seen": "2026-11-30T12:57:30.264Z"
     },
     {
-     "title": "بتكلفة 465 ألف جنيه.. رصف الشوارع بالإنترلوك بالقنايات",
-     "url": "https://www.elbalad.news/7200073",
-     "source": "صدى البلد",
-     "time": "2026-11-30T12:45:35.000Z",
-     "seen": "2026-11-30T12:47:29.799Z"
+     "title": "وزير النقل يفتتح المؤتمر الدولى «الهندسة من أجل النقل المستدام» بالقاهرة",
+     "url": "https://www.youm7.com/story/2026/11/30/وزير-النقل-يفتتح-المؤتمر-الدولى-«الهندسة-من-أجل-النقل-المستدام»/7638060",
+     "source": "اليوم السابع",
+     "time": "2026-11-30T12:53:00.000Z",
+     "seen": "2026-11-30T12:57:30.264Z"
     },
     {
-     "title": "استخراج قسيمة زواج كمبيوتر.. الرسوم والأوراق المطلوبة",
-     "url": "https://www.elbalad.news/7200013",
+     "title": "القبض على أدمن صفحة لتسهيل الأعمال المنافية للأداب بالجيزة",
+     "url": "https://www.elbalad.news/7200079",
      "source": "صدى البلد",
-     "time": "2026-11-30T12:45:00.000Z",
-     "seen": "2026-11-30T12:47:29.799Z"
+     "time": "2026-11-30T12:52:27.000Z",
+     "seen": "2026-11-30T12:57:30.264Z"
+    },
+    {
+     "title": "منتدى الطفل بالشرقية يشارك بورش تفاعلية وجلسات عصف ذهني لتحديث الإطار الاستراتيجي للطفولة والأمومة",
+     "url": "https://www.elbalad.news/7200085",
+     "source": "صدى البلد",
+     "time": "2026-11-30T12:52:06.000Z",
+     "seen": "2026-11-30T12:57:30.264Z"
+    },
+    {
+     "title": "وزارة التعليم تناقش ضوابط استمرار المعلمين البالغين سن المعاش في عملهم",
+     "url": "https://www.youm7.com/story/2026/11/30/وزارة-التعليم-تناقش-ضوابط-استمرار-المعلمين-البالغين-سن-المعاش-في/7638030",
+     "source": "اليوم السابع",
+     "time": "2026-11-30T12:50:00.000Z",
+     "seen": "2026-11-30T12:57:30.264Z"
+    },
+    {
+     "title": "نيابة عن «مدبولي».. وزير النقل يشهد افتتاح المؤتمر الدولي «الهندسة من أجل النقل المستدام»",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZdC1DVVdVVmVpZ1FKT0hBTTY4QWpEajZTb1JiLXJaQXpkQXkzd0xqNG52cmRjbHV6R1Y4OGRfeXlvYjZLdTQ1Z0swbW5Sam02eTItbXVyRk1aVUVhc3pv?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-11-30T12:50:00.000Z",
+     "seen": "2026-11-30T12:57:30.264Z"
     },
     {
      "title": "المستشارة أمل عمار تبرز توسع الدولة في خدمات الحضانات ورعاية المسنين",
@@ -163,21 +186,6 @@
      "source": "اليوم السابع",
      "time": "2026-11-30T12:40:00.000Z",
      "seen": "2026-11-30T12:47:29.799Z"
-    },
-    {
-     "title": "صرف معاشات ديسمبر 2026 بالزيادة غدا.. اعرف المنافذ المتاحة",
-     "url": "https://www.youm7.com/story/2026/11/30/صرف-معاشات-ديسمبر-2026-بالزيادة-غدا-اعرف-المنافذ-المتاحة/7638013",
-     "source": "اليوم السابع",
-     "time": "2026-11-30T12:34:00.000Z",
-     "seen": "2026-11-30T12:37:29.846Z",
-     "impact": "يتيح لأصحاب المعاشات في مصر التخطيط للحصول على المستحقات المالية بالزيادة من المنافذ المتاحة."
-    },
-    {
-     "title": "الكنيسة الأسقفية: شراكة ممتدة مع كنائس القدس تثمر خدمة للمجتمع المصري",
-     "url": "https://www.youm7.com/story/2026/11/30/الكنيسة-الأسقفية-شراكة-ممتدة-مع-كنائس-القدس-تثمر-خدمة-للمجتمع/7637993",
-     "source": "اليوم السابع",
-     "time": "2026-11-30T12:31:00.000Z",
-     "seen": "2026-11-30T12:37:29.846Z"
     },
     {
      "title": "مدبولي يترأس اجتماعًا استثنائيًا للحكومة لمناقشة إجراءات الحد من حوادث الطرق",
@@ -201,18 +209,18 @@
      "seen": "2026-11-30T11:27:29.889Z"
     },
     {
-     "title": "تبرع جديد من تركي آل الشيخ لضحايا دائري الوراق.. والحكومة تعيد الحسابات",
+     "title": "تبرع من تركي آل الشيخ لضحايا دائري الوراق.. والحكومة تعيد الحسابات",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tY0lhQnVVeEVvaVRkTloyWUNRVnRONk1GRzNicXBzcVFiaWxBWlFob2psSS15anI5cmRENTFBdnRFYXFlU1Z4Vlk3QWVPSG1DQmI3OXNXVVVqTGV4cktj?oc=5",
      "source": "المصري اليوم",
      "time": "2026-11-30T11:01:00.000Z",
      "seen": "2026-11-30T12:37:29.846Z"
     },
     {
-     "title": "إحالة ندى الكامل للجنايات في قضية كوكايين مدينة نصر",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1a2lsVHpxT3ZEQlFCN2tVb2tVQWZaMGd0UUFwSHcydTZ6alU1bVFQR0xEYzRGTDREVFV4OFNIRzBOVzRGaE5KMU5TcWtvTFpKbzd5cHJPWGRNZVFzbktB?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-11-30T10:26:00.000Z",
-     "seen": "2026-11-30T12:17:30.178Z"
+     "title": "جثث في شقة البرنسيسة.. كشف لغز وفاة أسرة بالكامل في الإسكندرية",
+     "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQWTMzVThhY2prZEpiTjctMFd0eFVEZ1J2Q1RUWGZ2M0J4UzFyRTV2dG5KanR5TW5FbENSS2NBZ1NObks1YW9qeTV4cXdjQ09iR25yRW9pVGZMNUpVZWVldEZfT2xITVBWZ1k4a1RVajc0REhyQWVfMURMSy1FeXE4eG16LUpJeF9ZZjI0d28wME9fc09hRkJLUnlXMUd3LUVRQVRYbDBMb0lkQmIwUEw0OWVUVHd0M0tQYldBQWZodmNkXy05WmJHeGdzUTNzVXZQa21tMXRMZW9SM2ZTMmUxWkNGT0VRMWF4RlV2ZFlRdmE0RnRlY3FETzYxUlg0QURNNmpqNllyWGdYOWkxOUpjRWhSSEEtWWYyempJYmM3NTVTWVBlTnpYOUNJd3BPRS1naS1RNVRlUEdCM2JTMHFDOHBKbTlaZ2lnVHhzcXRyM2VucmVSdm1tM0VIcXJlYVZnSFpYRmswcUpuWGtwNXRVRThYOWoyd1B4bmEzRm05dF9PTzl2ZFQ1RGtBbDA3a0pVQl9OZDdtQTZHWDZTeTg1S0NpN3ozZmVPZkl0eVRXWUM4UmxzOGdtNEU5RmdRd0t3LTE3bGcxNmF1cGIwbWJIR0hycERBY29IaVBQNHJfUm1RLWtzRmtKR1Y5a1oxTXJPamdsU1FpOWU5QmZlOG9RRVlycmFOR0pxRmFUTUZkQ3YxbGZ6blp30gGcBEFVX3lxTE4xUlJVRjRnckxuNmlaa1hKMlZDZWYzaTJrVjBKX0JYTmdsTlMzMVFzemdtQUpCeDNtdzhTNmdvakJvNGdReUl6TWJJWlA0Q2o1UnJPLVFabUZPakxzT0QzS2plZlNoWjhPR1lPZ0Z6Rmd1Qk5WVFZDeU5VOExzUHFYaUhDQjFteHR2eWwybTRrRmtQa2ZSdEpQbkRBQkNUR1ZLTWV5dDJ2ajl5NklaazZqUEVHZDB4MmkzS1NxMXJiSmJqOGRzN014dWtzRTV0NVdZMzdLc2pVNXowQm9ZeXNoSUtYbTQ5NlFVbXhGSDFSVkFjeDc1N1VuU3pJSWpPcUlscXczcllEUy12aFR5RG9FaE5xWXB3OXJHSFliMDI4RkZZMTI5QTRnTUcyX2NYUzlIb1hsbHotR3BsUFZOUFBpeFNuU042NVBEM3BlTlJIS2owb1p2cmxORnNvMUpvZ0NPMWFzR1VuLTgzdnF0el92LWp4eXo4TXdXNUx4X2dXUEdsLUphZGREVVc0cXhibTEweHd4akZuU05zZnVKUUExMnhYR1NQRXFLdHZmOWhyT1F2QXQ2dFlCdVZIRnIzaTZucGtYVk9VM3JnX1I3YlVjM1Q4TEgtbXJOYzVMMU51OGVGRVFoTDBRcFNkWlUtM1p0SHN3S1I5dEgwaVhabjdrSTlUWW4xcWpJdmlxaG9YMVpNNE8zX0ZFWEZKaw?oc=5",
+     "source": "Masrawy",
+     "time": "2026-11-30T10:44:07.000Z",
+     "seen": "2026-11-30T12:57:30.264Z"
     },
     {
      "title": "رئيس مجلس النواب يلتقي مدبولي اليوم لمتابعة تداعيات حريق دائري الوراق",
@@ -227,13 +235,6 @@
      "source": "Masrawy",
      "time": "2026-11-30T09:08:14.000Z",
      "seen": "2026-11-30T10:37:29.996Z"
-    },
-    {
-     "title": "أب يطلب حذف ابنه من ضحايا الوراق يثير لغطاً.. والصحة تحسمه",
-     "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxOUXVrWlhNU3k1RGgtb1UtLUxCWEdqYUhHc3BkcV9XTWluXzIwSS1BUk9icDNfTkF2Q2FxcWhVN25rRWZpSmdFSGRDVjluZ3VwdFZ6NWxjYUFwRG5lRUYzaWtkLWEtZGl3UVYzRG9OZFRNb01qT1VtSWhfNk5ZM0ZFeWZESUFhdkVCalVuckJVclI2QXczcjdZLV9kM0RoLUptUUtWNEg3eERkektkb0sxUFZ4WGx0XzlaWjNORlBPb2w2N2NpWG9zYkU5cGxscXRQcktadGVDNUZQaVh0dEd6MThkbXFmQW56cDc2djFkLXZaSDJtWExfdURoZWNZeGpGczJpMHJTVk12WFhhNHNlSmp5YTJVeU9Fd1J5Z1VTRWdGOFFVNHZMLTg0NTl6Qk1xOU1kQnl1VjBpUTZQUFFRc0lEU085a0EzQWxaZ0hHTjloaVd3NE9zX1ZxcDZER2lYUnZjYUNRTjNFRjhmMUYzWXkzVk4wRFA5MmJUcjBaVDd2cHFpS2Z6ZTdISm0xZU9Sc01XZWdCWWtFSjJ2UWFiNURySld2dWFBLUdON091RGtEaTNabW9Ya3NNTlAxQmFia2o5OHpEckx1bjAwREV1b056X1lPaXlHX1R1V1J30gHjA0FVX3lxTE5kMjZVMGZKTmN4d2c1X3RjeTBiWEpYaVgxYjBxR1Q2NDlRc0ZpQUw5WEwyQ3BDWUkwcm4yaWJVSkdtY3NpVU1pck4tbTEwSXE2cW9ybW1kZDZQSF8weVRuRm4wT2laWG8xWFJkQUd0WlhtN19zSnRrNWxCNnZiOTRGNTB6WWRIZnJKTElvaVN2RGVUMDVOTHNMcTR6V3dIeUZ4dW9ZbHJneDltU2dNZ2d5WDBXSXpxdnp2UF9SX0FvRm5Mc01uaVY1VkNWeVhWSTdoSXdTcmlRbVhMV1E5NHFwN0FRa1Y2ZWU4aHp4YXVUVDJkX1h5b1YyMU1Jd0d4MFliWEVoeklOT1hXUkdPbUMtODZRQXJfM3VUZnhnWk04cG5JZmdEaVZERjRjSTdrWUJFNUNhNkEzdkgtMS1jQjQ0MTJGX2hYclZYQVphaDhaRVctSDN5U3VaamVFcS1VelZhY3oyekZnS2hESzRLRFJ4SFNxblEtTTBkZTJCLUFLYWthei02bjY5b2Q4LWhQUzZuV2ZSNHpVR0RXbk1GQm1RSl9BN0NmaVpCdDFxdU01aXVxeGstc1RURGZZZDVSYWlmejdEMFh1dEFmVjJNcWNITWxudjlwOVhZZERvaTcyY1RGdw?oc=5",
-     "source": "العربية",
-     "time": "2026-11-30T07:56:00.000Z",
-     "seen": "2026-11-30T10:07:30.041Z"
     }
    ]
   },
@@ -256,6 +257,13 @@
      "seen": "2026-11-30T07:04:52.919Z"
     },
     {
+     "title": "تراجع سعر صرف الدولار في البنوك المصرية (آخر تحديث)",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmOGhTT0RkcGdFM1hHdmN0WGFONUhhcUJWclE2TWFLM1BlNlNPTlc3Q181ZXZkUkM2dzBXRXJlMVBPbGw2V0M0?oc=5",
+     "source": "فيتو",
+     "time": "2026-11-30T12:27:00.000Z",
+     "seen": "2026-11-30T12:57:30.264Z"
+    },
+    {
      "title": "تراجع سعر الدولار أمام الجنيه 14 قرشا في البنوك اليوم الاثنين",
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBhSWVwRlNocGQ4U0p4NktqWXpvQXNBUVhXQjZIYVMyQU0wT214RHNkbHcwODI4OUVoT09ObjcwOGI3eFMtYXc?oc=5",
      "source": "القاهرة 24",
@@ -269,6 +277,13 @@
      "time": "2026-11-30T12:03:00.000Z",
      "seen": "2026-11-30T12:17:30.178Z",
      "impact": "يؤثر انخفاض سعر الدولار أمام الجنيه على تكلفة الواردات وتقييم المعاملات المالية للمستثمرين في مصر."
+    },
+    {
+     "title": "تراجع سعر الدينار الكويتي في البنك المركزي خلال تعاملات اليوم",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE96WGpSampSQ1phOUxKN0ZVTy1zLU9SbGVtVEdPdTFPTVF4Rno5TGVNVm5WZ0ZaQ0FrdV8tMzMyai1WdHZaZVZV?oc=5",
+     "source": "فيتو",
+     "time": "2026-11-30T11:57:00.000Z",
+     "seen": "2026-11-30T12:57:30.264Z"
     },
     {
      "title": "وزير الاستثمار: إعداد دراسات تفصيلية لاحتياجات الأسواق لتعزيز الصادرات المصرية",
@@ -332,21 +347,6 @@
      "time": "2026-11-30T10:22:34.000Z",
      "seen": "2026-11-30T10:47:30.223Z",
      "impact": "يهم العمالة بالخارج وذويهم في مصر لمتابعة قيمة التحويلات بالدينار الكويتي بالجنيه المصري."
-    },
-    {
-     "title": "سعر الريال السعودي والعملات العربية اليوم الاثنين 30 نوفمبر 2026.. تحركات جديدة أمام الجنيه بمنتصف التعاملات",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OMEZwNEFQYlRNOGZlaXJrckRkWkQ5cDFkRUxvX2EwRkx0Wld3Y2ExNHF4YWJHTzMzSXhKNjltbHk2TjE5aFJoejc4NmZTakQxWVJxYmRBTFdXR0JPTmRv?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-11-30T10:17:00.000Z",
-     "seen": "2026-11-30T10:27:30.321Z",
-     "impact": "يمس الراغبين في السفر وتدبير النفقات، ويوضح للمتعاملين تغيرات أسعار العملات العربية أمام الجنيه."
-    },
-    {
-     "title": "سعر اليورو اليوم الإثنين 30 نوفمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVYi1zNHMzVVphelFNMDYwdk9wZE5yLXdHUDRlVGJ6SzJ2bEJyQ1JBQzlXS1FLcnRSd2VCRDRXRGJqRkVTTURDTlJ1TVphbTFhbzZYNktR?oc=5",
-     "source": "بوابة الأهرام",
-     "time": "2026-11-30T10:15:00.000Z",
-     "seen": "2026-11-30T10:37:29.996Z"
     }
    ]
   },
@@ -354,6 +354,13 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "ترامب يدعو إسرائيل إلى عدم مهاجمة إيران قبل تشكيل الحكومة الجديدة",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261130-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AD%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-11-30T12:49:33.000Z",
+     "seen": "2026-11-30T12:57:30.264Z"
+    },
     {
      "title": "بنما: ظاهرة \"النينيو\" تقلص أعداد الأسماك وتزيد خسائر الصيادين",
      "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%B1%D9%8A%D8%A8%D9%88%D8%B1%D8%AA%D8%A7%D8%AC/20261130-%D8%A8%D9%86%D9%85%D8%A7-%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D9%8A%D9%86%D9%8A%D9%88-%D8%AA%D9%82%D9%84%D8%B5-%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83-%D9%88%D8%AA%D8%B2%D9%8A%D8%AF-%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D8%AF%D9%8A%D9%86",
@@ -416,13 +423,6 @@
      "source": "CNN بالعربية",
      "time": "2026-11-30T11:30:21.000Z",
      "seen": "2026-11-30T11:37:29.763Z"
-    },
-    {
-     "title": "مشاركة قياسية في انتخابات إسبانيا التشريعية تجاوزت 79 في المئة.. ما السبب؟",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261130-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%D9%8A%D8%A9-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D8%AA-79-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%A6%D8%A9-%D9%85%D8%A7-%D8%A7%D9%84%D8%B3%D8%A8%D8%A8",
-     "source": "فرانس 24",
-     "time": "2026-11-30T11:23:42.000Z",
-     "seen": "2026-11-30T11:27:29.889Z"
     },
     {
      "title": "\"فجر اليمن\".. ضربات متلاحقة تضيق الخناق على الحوثيين",
