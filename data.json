@@ -1,17 +1,16 @@
 {
- "updated": "2026-11-30T08:24:53.206Z",
+ "updated": "2026-11-30T08:34:53.244Z",
  "minute": [
-  "طرح البنك المركزي المصري أذون خزانة دولارية بقيمة 900 مليون دولار مع متابعة أسعار الصرف في البنوك.",
-  "تنطلق في مصر غداً المرحلة الـ 28 من مبادرة كلنا واحد لتوفير سلع بأسعار مخفضة، إلى جانب التنويه عن كثافات مرورية بالشارع.",
-  "سجلت الأسهم العالمية صعوداً مع تعافي تداولات قطاع الذكاء الاصطناعي بالتوازي مع تطورات سياسية وأمنية متفرقة."
+  "ارتفعت أرباح البنك المركزي المصري لتصل إلى 27.75 مليار جنيه بنهاية يونيو الماضي، بالتزامن مع طرحه أذون خزانة دولارية بقيمة 900 مليون دولار.",
+  "استقر سعر صرف الدولار مقابل الجنيه المصري في البنوك خلال بداية تعاملات اليوم الإثنين.",
+  "أعلنت الجامعات الأهلية تحديد 8 فصول دراسية على الأقل للتخرج بقطاع الهندسة، بينما أطلقت وزارة النقل الدورة الرابعة من مبادرة توعية السائقين مجاناً.",
+  "ارتفعت أسعار النفط عالمياً رغم اتجاهها لتسجيل أول خسارة شهرية منذ يونيو، في حين واصلت الأسهم العالمية صعودها مع تعافي تداولات الذكاء الاصطناعي."
  ],
  "ai": {
-  "at": "2026-11-30T08:04:52.782Z",
+  "at": "2026-11-30T08:34:53.244Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 6,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-11-30T08:24:53.206Z"
+  "impacts": 8
  },
  "markets": [
   {
@@ -20,61 +19,61 @@
    "unit": "ج.م",
    "value": 54.52,
    "change": -0.49,
-   "asOf": "2026-11-30T08:24:57.000Z",
+   "asOf": "2026-11-30T08:35:33.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5647,
-   "change": 0.67,
-   "asOf": "2026-11-30T08:15:10.000Z",
+   "value": 5641,
+   "change": 0.55,
+   "asOf": "2026-11-30T08:25:46.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6448,
-   "change": 0.67,
-   "asOf": "2026-11-30T08:15:10.000Z",
+   "value": 6440,
+   "change": 0.55,
+   "asOf": "2026-11-30T08:25:46.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3682,
-   "change": 1.17,
-   "asOf": "2026-11-30T08:15:10.000Z",
+   "value": 3678,
+   "change": 1.05,
+   "asOf": "2026-11-30T08:25:46.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "egx30",
    "name": "البورصة المصرية EGX30",
    "unit": "نقطة",
-   "value": 50919,
-   "change": 0.34,
-   "asOf": "2026-11-30T08:10:17.000Z",
+   "value": 51205,
+   "change": 0.9,
+   "asOf": "2026-11-30T08:20:44.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0923,
-   "change": -0.45,
-   "asOf": "2026-11-30T08:25:03.000Z",
+   "value": 1.0925,
+   "change": -0.43,
+   "asOf": "2026-11-30T08:35:03.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 91.42,
-   "change": -4.21,
-   "asOf": "2026-11-30T08:15:10.000Z",
+   "value": 91.57,
+   "change": -4.05,
+   "asOf": "2026-11-30T08:25:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -90,9 +89,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59414,
-   "change": -0.91,
-   "asOf": "2026-11-30T08:25:13.000Z",
+   "value": 59491,
+   "change": -0.78,
+   "asOf": "2026-11-30T08:35:40.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -139,47 +138,49 @@
    "title": "مصر",
    "items": [
     {
-     "title": "الدولار يقترب من أعلى مستوى في 20 شهرًا بدعم من صعود أسهم الذكاء الاصطناعي وتوقعات تشديد السياسة النقدية",
-     "url": "https://www.elbalad.news/7199709",
+     "title": "ارتفاع أرباح البنك المركزي لـ27..75 مليار جنيه بنهاية يونيو الماضي",
+     "url": "https://www.elbalad.news/7199706",
      "source": "صدى البلد",
-     "time": "2026-11-30T08:23:29.000Z",
-     "seen": "2026-11-30T08:24:53.206Z"
+     "time": "2026-11-30T08:32:58.000Z",
+     "seen": "2026-11-30T08:34:53.244Z",
+     "impact": "يعكس نمو أرباح البنك المركزي استقرار الوضع المالي للمؤسسة النقدية الأولى، مما يعزز الثقة في القطاع المصرفي المصري."
     },
     {
-     "title": "شهادات معتمدة وفرص تعيين بالشركات التابعة.. تفاصيل الدورة الرابعة لتدريب سائقي النقل الثقيل والحافلات مجانا",
-     "url": "https://www.elbalad.news/7199705",
+     "title": "هل يجب بر الأم ذات الخلق السيئ؟.. الإفتاء توضح حكم الشرع",
+     "url": "https://www.elbalad.news/7199712",
      "source": "صدى البلد",
-     "time": "2026-11-30T08:22:02.000Z",
-     "seen": "2026-11-30T08:24:53.206Z"
+     "time": "2026-11-30T08:32:57.000Z",
+     "seen": "2026-11-30T08:34:53.244Z"
     },
     {
-     "title": "\"لوفيجارو\": مصرع 22 شخصا وإصابة 14 آخرين إثر سقوط حافلة ركاب في واد بوسط ميانمار",
-     "url": "https://www.elbalad.news/7199704",
+     "title": "رئيس مدينة الغردقة يسلّم 6 عقود تنازلات لأصحابها.. وتسريع إجراءات تسوية أوضاع المواطنين",
+     "url": "https://www.elbalad.news/7199715",
      "source": "صدى البلد",
-     "time": "2026-11-30T08:21:07.000Z",
-     "seen": "2026-11-30T08:24:53.206Z"
+     "time": "2026-11-30T08:32:34.000Z",
+     "seen": "2026-11-30T08:34:53.244Z"
     },
     {
-     "title": "البيئة: تدريب العاملين بالجمارك والرقابة بميناءى الإسكندرية والدخيلة",
-     "url": "https://www.youm7.com/story/2026/11/30/البيئة-تدريب-العاملين-بالجمارك-والرقابة-بميناءى-الإسكندرية-والدخيلة/7637406",
+     "title": "النقل تطلق الدورة الرابعة من مبادرة \"سائق واعٍ.. لطريق آمن\" مجانا",
+     "url": "https://www.youm7.com/story/2026/11/30/النقل-تطلق-الدورة-الرابعة-من-مبادرة-سائق-واعٍ-لطريق-آمن/7637447",
      "source": "اليوم السابع",
-     "time": "2026-11-30T08:02:00.000Z",
-     "seen": "2026-11-30T08:04:52.782Z"
+     "time": "2026-11-30T08:30:00.000Z",
+     "seen": "2026-11-30T08:34:53.244Z",
+     "impact": "تتيح المبادرة للمواطنين والسائقين في مصر فرصة الحصول على تدريب مجاني لرفع كفاءة السلامة على الطرق."
     },
     {
-     "title": "النشرة المرورية.. كثافات مرورية بالقاهرة والجيزة وغلق شارع الهرم لأعمال المترو",
-     "url": "https://www.youm7.com/story/2026/11/30/النشرة-المرورية-كثافات-مرورية-بالقاهرة-والجيزة-وغلق-شارع-الهرم-لأعمال/7637410",
+     "title": "الجامعات الأهلية: 8 فصول دراسية في 4 سنوات حد أدنى للتخرج بالهندسة",
+     "url": "https://www.youm7.com/story/2026/11/30/الجامعات-الأهلية-8-فصول-دراسية-في-4-سنوات-حد-أدنى/7637456",
      "source": "اليوم السابع",
-     "time": "2026-11-30T08:00:00.000Z",
-     "seen": "2026-11-30T08:04:52.782Z",
-     "impact": "تساعد السائقين والمواطنين في القاهرة والجيزة على تخطيط مساراتهم اليومية وتجنب غلق شارع الهرم."
+     "time": "2026-11-30T08:26:00.000Z",
+     "seen": "2026-11-30T08:34:53.244Z",
+     "impact": "يساعد تحديد الحد الأدنى لسنوات الدراسة الطلاب وأولياء الأمور في التخطيط الزمني والتكلفة المالية للتخرج من كليات الهندسة الأهلية."
     },
     {
-     "title": "موعد فتح باب تسجيل استمارة التقدم لامتحانات الثانوية العامة 2027",
-     "url": "https://www.youm7.com/story/2026/11/30/موعد-فتح-باب-تسجيل-استمارة-التقدم-لامتحانات-الثانوية-العامة-2027/7637408",
+     "title": "الأكاديمية الوطنية لمكافحة الفساد تختتم برنامج الأمن السيبرانى",
+     "url": "https://www.youm7.com/story/2026/11/30/الأكاديمية-الوطنية-لمكافحة-الفساد-تختتم-برنامج-الأمن-السيبرانى/7637459",
      "source": "اليوم السابع",
-     "time": "2026-11-30T07:59:00.000Z",
-     "seen": "2026-11-30T08:04:52.782Z"
+     "time": "2026-11-30T08:26:00.000Z",
+     "seen": "2026-11-30T08:34:53.244Z"
     },
     {
      "title": "رسميًا تبدأ في يوم خميس.. إجازة 3 أيام متواصلة للطلاب والموظفين في القطاعين العام والخاص",
@@ -225,18 +226,18 @@
      "seen": "2026-11-29T22:24:21.260Z"
     },
     {
+     "title": "كارثة الوراق وشماتة «أولاد العم»",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWWIwa21XdDFoRVBmdDlXQkZBbzd0NFlrYjdDSzI2SWFuRXBtYmlsNndVb3liR2JzUHloRkMyUVdlZzJ3UmEzdlBQMlVIckxlV2NQTE9XWTJPYWFTZkZkbzJ1V2Y0RDk4MTNrQ3pFMGNIQ2p6eDRVenFIenRJR1pfOGNXRTFScHduSVZVTGQ0T0EtenhUNzFoSzBKSGpFRHNQRTVXN1VNWVNyQk0?oc=5",
+     "source": "بوابة الشروق",
+     "time": "2026-11-29T18:58:01.000Z",
+     "seen": "2026-11-30T08:34:53.244Z"
+    },
+    {
      "title": "مدبولي يعقد اجتماعا لاستعراض مسودة مشروع قانون تنظيم وإتاحة البيانات وتداول المعلومات",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkRFdG55NGZDdnEtVF80NnRuSm43aGI3TmwzdkxXTWdKYmFSTGUwTWhEek5EMjZMV2tPdF9rbkZYS25ubGRQRnZSbXZJOUJlTC04WVFVS3FISjVOWmVvX3FKQnlFM2FwcEIzcVBpZmhEaGV5cllCRHc5UE5lWGwzdDNUWktyWW5pWmptd1MwNmIzRmZsUWdLMVQ0MDE1dw?oc=5",
      "source": "بوابة الشروق",
      "time": "2026-11-29T18:14:17.000Z",
      "seen": "2026-11-29T18:54:21.019Z"
-    },
-    {
-     "title": "من حق المواطن أن يعرف.. مدبولي يناقش إتاحة البيانات من مصادرها الرسمية",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pazViMXQ2M09nM3FSaEJCYkJGd1BWLXlyWlR2dlZPRzNkQUY2dl9PcHdjcVE2eGl4QU1RQVJxeDF2U3gxUUJB?oc=5",
-     "source": "فيتو",
-     "time": "2026-11-29T17:51:00.000Z",
-     "seen": "2026-11-29T18:24:20.702Z"
     }
    ]
   },
@@ -245,25 +246,43 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "استقرار سعر الدولار مقابل الجنيه فى بداية تعاملات اليوم الإثنين",
+     "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxORmJPclZTNnIyQ3doZFFGZUQtWTJ0Yk44NDRkOTY3bGw2aVFPdkhOYkI0bl9DQlF5dF91ZWNlSTA3TEdfMWpGQmJRbkpZU01tOWo1M3FsdkY3WlJqSHcxMEVjeGRSTGlodWd1NjkxWGd2ZlVzQXpfY0hWUzJLbDhZbnExclV0SWNJQWpEazNTaS05dXRDckhoLU5WMEZSd2lncXBqclBwYmdvaUh2NHRfOGsxV216OFR0UnFLOUVHdHBrc001YW1EX2JZZHYzUXRJMjBSLXBkYWVicUtTT3R2bXhFT21td2VrcEtNLU80OGk2QzVIdTB5SkNwUWIxMUUyd2NYZlVacmpNRzRxa0VNd1pCUGpZd1RFRUU5RWg3SGpYMTFaZHgyblpUS3ljZmxEYThjRWw3azRvWnZPUmxJS0JfTXNXTS1QV0VnY2RFd0g5eFdvVmhiTjFuMDFpS1IyX1EzdV9HYkY2UWt2Q3hUeXBtd2htbGRpVy1PM1d3R0tlbWxpbGtaa29YUm5ScjFlaUYzalF4REE4Q2ZxbnQ3Nlp3NXlxc3QtUVFaUFNPcDBIdU5YcFloZURnS0p3Mm51Qkt0am80UElWSWtJeFRXSHBqcXU5bXB6VU1ma0RuNjZIblRNQ0lqVjY3Yk9LdmQwWm9ScHdDeTE5SnU0RjV0V3lMeGZxcUZLRjRvWW5OOFNsRGVZeE1V0gGSBEFVX3lxTE4zRDlvUklHZFlxRHQ3M0ZnRy1zOW00a0lNNlBraGpVQ0N4dTZTSXhqQmh4bjRTRG9rUVBQdTd4X0Z0dGVheVdrcjJMSURMWm1vU1E2VGNRbG1vcWNWek1KZzE0eU8xblNhUzVoem1YeU9DblhOcGk2SXM3NWo5TGcyOFVNY0R1aHZBR1FHOVdid2dNbVZZTWJERzFJSG9icXRhNjR6YVlfRGEwVkp6TDVrYXE1UHVSek0wSTNmaXRmV0VvdEFmdkFnMXhKLTFieVhUbEp6Vk0xUzF6R0E0aWk0ZWgzTm1Lc1JxVFdmVFRWZURZZnJ4M1c1WkZwLTI2VmNWd2Vka29oLUJicWpXaE5wMjBlSy1XZ0pVcUQ1TndOaTd5Q2oxbzJyNXQtNG00eVdhRmljUHlqNllHX3RPZFZSc0U3a1ZIS1ZrWHhtOWtaVjEyWWxUcVdHTXBjUVlET0V0V1NjUmNzRkIwT3lQUzg3UjI4OVpsT2t2dEUzYjVKcVBQdnZWZTVIZ1ZmSFlaUGdRVjNUYUpkTHNDVjVVbU9fRnZZY3NhSEtTZTJGUGdkXzdBQ0NiclQ4bG90ejNjRGpUS2hIY0FmU19UR3dwSExTUWhvQ0tnM2RnU050UGlhX1BpRDl4cEVnbnFrdFhvM2JlYXNGQWtNYlliaUswUnlBdzIxNWVuMHY1OTJMbEk2dGVB?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-11-30T08:21:00.000Z",
+     "seen": "2026-11-30T08:34:53.244Z",
+     "impact": "يوفر استقرار سعر الدولار حالة من التنبؤ والاستقرار في أسعار السلع وتكاليف الاستيراد للمستثمرين والأفراد."
+    },
+    {
+     "title": "سعر صرف الدولار في البنوك المصرية (آخر تحديث)",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE40X21NbmV5Tmtpak1veXU3dzZ6VVZMQV9tSzlhaDVaQVNyZ2pteFFQanFPbjViMFkyTHlSRHVlS21mNmlnQW1B?oc=5",
+     "source": "فيتو",
+     "time": "2026-11-30T08:20:00.000Z",
+     "seen": "2026-11-30T08:34:53.244Z"
+    },
+    {
      "title": "اليوم.. البنك المركزي يبيع أذون خزانة دولارية بـ900 مليون دولار",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Ic1dhUVd0NFc0cXMtTkRHRy02Skpic3ppNk8zalNFWkhHRDRQNmcwXzVZTnJRODRqTFNzQ1AzVWJDLUNsU0pN?oc=5",
      "source": "صدى البلد",
      "time": "2026-11-30T08:03:00.000Z",
-     "seen": "2026-11-30T08:04:52.782Z"
+     "seen": "2026-11-30T08:04:52.782Z",
+     "impact": "يقدم طرح أذون الخزانة الدولارية فرصة استثمارية للمؤسسات والأفراد الراغبين في الاستثمار بأدوات الدين بالعملة الأجنبية."
     },
     {
      "title": "وزير الطيران المدني يستعرض خطة تطوير القطاع والسيناريوهات المستقبلية",
      "url": "https://alborsaanews.com/2026/11/30/2010026",
      "source": "البورصة",
      "time": "2026-11-30T07:59:32.000Z",
-     "seen": "2026-11-30T08:14:52.615Z"
+     "seen": "2026-11-30T08:14:52.615Z",
+     "impact": "تساعد خطة تطوير الطيران المدني المستثمرين في قطاعي السياحة والخدمات اللوجستية على فهم توجهات الفرص المستقبلية."
     },
     {
      "title": "ارتفاع أسعار النفط لكنها تتجه لتسجيل أول خسارة شهرية منذ يونيو",
      "url": "https://alborsaanews.com/2026/11/30/2010025",
      "source": "البورصة",
      "time": "2026-11-30T07:58:43.000Z",
-     "seen": "2026-11-30T08:14:52.615Z"
+     "seen": "2026-11-30T08:14:52.615Z",
+     "impact": "تؤثر تغيرات أسعار النفط على تكاليف الاستيراد وأسعار الطاقة والمحروقات محلية التأثير على ميزانية الأفراد والشركات."
     },
     {
      "title": "\"حماس\" تطالب بـ\"وقف إطلاق نار حقيقي\" بعد موافقة إسرائيل على نشر قوة استقرار دولية في غزة",
@@ -329,21 +348,6 @@
      "source": "المصري اليوم",
      "time": "2026-11-30T06:08:00.000Z",
      "seen": "2026-11-30T06:14:52.754Z"
-    },
-    {
-     "title": "تعرف على سعر الدولار مقابل الجنيه قبل بدء جلسة التداول",
-     "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxNcHZfdlpLOTRiYldEYWdfWDBuSlY2NkZKLW1aLWJmUnA5c1BaaDhXeWhNRXcxd0otdUxPZEUzMHJqNzlNQzVFcFF5MC1vMFZsQ21naXQ3Z3pIRjd5VF9JSlZXVmo5RWN0Q3lYRFNNYWRTOXI5U1lwYkhQSWlqOUF5S2pTcDJaS2EzU2VNWllJYTdiY2ZNeEV1UzUtdEZOQ0dzQW9jVjZXSWNQYUljTGM1WUlncEszN19FVEU0MUdyNk1BTktoeWJvb21kYnYwY212Rk9rMUVhUlNFYjdFY0lUVGtVRFVPdzNwYUdod3lBVlc1RXRCYjdrb2xPaXlXMGh0LUt0MXdNWnlHZ3BFWHMteHQyd1NSRWJkbGU3ZVh6aDktemlPNC02QzlkZXExQk0xNDlnQzhONElEQWNoQzhQYVhEQm54NlVEUWZ4NmEyWjdlYllCeFdQMEVFYXp4OUY2M3hsdFhPSVBVZjgxdUhrSWxYTlBwcUFYY1pYb1ExOXBfVUdOV3kwUjBaN1o1RjRicHlJLWM2clVvYkFlQTBpRWw5RkwzdkNmbDZWTDE5RFBjSzhpMEZBNmYxcm5CSy1RTnVSU05IbUtyQdIBygNBVV95cUxNcHZfdlpLOTRiYldEYWdfWDBuSlY2NkZKLW1aLWJmUnA5c1BaaDhXeWhNRXcxd0otdUxPZEUzMHJqNzlNQzVFcFF5MC1vMFZsQ21naXQ3Z3pIRjd5VF9JSlZXVmo5RWN0Q3lYRFNNYWRTOXI5U1lwYkhQSWlqOUF5S2pTcDJaS2EzU2VNWllJYTdiY2ZNeEV1UzUtdEZOQ0dzQW9jVjZXSWNQYUljTGM1WUlncEszN19FVEU0MUdyNk1BTktoeWJvb21kYnYwY212Rk9rMUVhUlNFYjdFY0lUVGtVRFVPdzNwYUdod3lBVlc1RXRCYjdrb2xPaXlXMGh0LUt0MXdNWnlHZ3BFWHMteHQyd1NSRWJkbGU3ZVh6aDktemlPNC02QzlkZXExQk0xNDlnQzhONElEQWNoQzhQYVhEQm54NlVEUWZ4NmEyWjdlYllCeFdQMEVFYXp4OUY2M3hsdFhPSVBVZjgxdUhrSWxYTlBwcUFYY1pYb1ExOXBfVUdOV3kwUjBaN1o1RjRicHlJLWM2clVvYkFlQTBpRWw5RkwzdkNmbDZWTDE5RFBjSzhpMEZBNmYxcm5CSy1RTnVSU05IbUtyQQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-11-30T06:02:03.000Z",
-     "seen": "2026-11-30T07:34:53.003Z"
-    },
-    {
-     "title": "سعر الدولار اليوم في البنوك المصرية.. استقرار ملحوظ أمام الجنيه",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhdkliV08zQlhDMHdBdU1oUHJPbE52YUdyVHpic3NzcUl3dE5hX2Z4ZXpYQkVieEZ1YjRPZXNjYzBGRllNUGtOQkRNQ2Y1TmY4MTdXZXVCNzFBNmV3Zllv?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-11-30T05:41:00.000Z",
-     "seen": "2026-11-30T05:44:52.966Z",
-     "impact": "يعزز استقرار سعر الدولار بالبنوك قدرة المتعاملين والمستوردين على التخطيط المالي وتحديد التكاليف."
     }
    ]
   },
@@ -422,6 +426,20 @@
      "seen": "2026-11-30T06:44:53.051Z"
     },
     {
+     "title": "كيم يونغ أون في الصين.. موجهاً رسالة إلى ترامب عبر شي",
+     "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPQUNMRjJLM1ZURjBJSzVZRF9JQXVZSjczVGpfRWV0MmptNlBhNkJob21iVnl0c2hWR3puT2tHSV82U1FUZW10MFhXRnhuTXNwMzFfOFM4VTBTOTJWSDRERXlYeHJ4X3IwOUJ1b2J6bzNvSzVjYTkwM0Z1SkRIZkJoWXB2OEllaWhLeVFzTEFJcUl6OXI1QW85ZE1RN0VaU0Z5cFNjZHUtTi04bV9RT0hEMmR3b0JrSFNYSktkbkRsUllkVjdnTmNaTDlCN2lGRDBIdTNuUkN0UTZWUjhKdjhjRlRKeE5MLWdiV3lhbkVpMDUwbFVyOVEwUW12WV9DWW52TzlpaVR1clR2SHI4dlY5eGRMOGVjNFM4X2hIcnNZQnJNM2c4TWRET25yVm8xWktOZXRKWkMwUHJyR0tKd0ZiUk0yTmpwZWFUMGUzdHllbjU3UGNPRDJPdXRIa1lFUHYyM3B0dHpXRFZtRmpxUjV4dDE1WFdOVThzaXdoajJjYVBOQWduTDF3MTRXUjhCaF9YeDNqbEROMzl6MEt6QW1ZVUtBNUt5bThpNmVjXzNPd9IBtANBVV95cUxPVm81NXlUMENKeE5wU1oxQnB1bFZfMm9tSVRFWE1YaTlEOV92T0JRRUlCU1hVZlVOYzF1SlVJZXE2OTh5d0k2dl9WaXR4dGVTS3pWaTZHNzFTU0phVXRrQ1Vta2pWVFdjWGs5NjI5T3FpcmxoYjBqV0ZNOHVQLXZ3Mzhfcmt4a3czWkwxcHU3TnhISVN3VmZJOTV4bElwOFh4QUpUcllBS0o4eDBvbVVHSjJZRmhSNXB5SDlIYnJUTVRJbVpFM0RCdkVqV2VxMTBwdEJKMlB2OG5ZUzdrRW4yekg3NlFHTVFiOVU4Y3lnTnltY3lKSTBPb2FpOElOSlRyREpvS1czS1ZOOENJMTZTc0tteE1lRk0tNzQtWjVWZGRHZzVvMGdCY3JoQ0lvUF81U1AxeXdQa2lkVkt0V3RIdGhQUU5KTE1lcVlTaTQ5d1NLanh5c1gxcGNManFUeTEzNXlQY3dzeUprVTFPS3JUOFYzTEVGY00xcHdwWWgxLUNhT3RUR1hFS0N6ZlV5S0Z2cS1wbF9zQzBxNEc5WTh5SFpBRHNyWlluZXVCMjY1b2MxNDRW?oc=5",
+     "source": "العربية",
+     "time": "2026-11-30T05:42:00.000Z",
+     "seen": "2026-11-30T08:34:53.244Z"
+    },
+    {
+     "title": "ساعات أخيرة للعبور.. إستونيا تغلق حدودها مع روسيا لمدة 6 أشهر",
+     "url": "https://www.aljazeera.net/news/2026/11/30/%d8%a5%d8%b3%d8%aa%d9%88%d9%86%d9%8a%d8%a7-%d8%aa%d8%ba%d9%84%d9%82-%d8%ad%d8%af%d9%88%d8%af%d9%87%d8%a7-%d9%85%d8%b9-%d8%b1%d9%88%d8%b3%d9%8a%d8%a7-6-%d8%a3%d8%b4%d9%87%d8%b1-%d9%88%d8%b3%d8%b7?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-11-30T05:21:11.000Z",
+     "seen": "2026-11-30T08:34:53.244Z"
+    },
+    {
      "title": "مسؤول سابق بخارجية أمريكا: تغيير الحكومة في إسرائيل قد يحدث \"في أي لحظة\"",
      "url": "https://arabic.cnn.com/middle-east/video/2026/11/30/v206192-israel-netanyahu-eisenkot-meeting-power-sharing-joel-rubin-intv-nrtf",
      "source": "CNN بالعربية",
@@ -429,25 +447,11 @@
      "seen": "2026-11-30T05:24:52.309Z"
     },
     {
-     "title": "فعاليات ومسيرات شعبية في مدن مغربية دعما لفلسطين وتنديدا بالحصار",
-     "url": "https://www.aljazeera.net/video/2026/11/30/%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa-%d9%88%d9%85%d8%b3%d9%8a%d8%b1%d8%a7%d8%aa-%d8%b4%d8%b9%d8%a8%d9%8a%d8%a9-%d9%81%d9%8a-%d9%85%d8%af%d9%86-%d9%85%d8%ba%d8%b1%d8%a8%d9%8a%d8%a9?traffic_source=rss",
+     "title": "شركات يابانية تعتزم رفع أسعار آلاف السلع الغذائية في 2027",
+     "url": "https://www.aljazeera.net/ebusiness/2026/11/30/%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%8a%d8%a7%d8%a8%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d8%b9%d8%aa%d8%b2%d9%85-%d8%b1%d9%81%d8%b9-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a2%d9%84%d8%a7%d9%81?traffic_source=rss",
      "source": "الجزيرة",
-     "time": "2026-11-30T05:05:33.000Z",
-     "seen": "2026-11-30T08:14:52.615Z"
-    },
-    {
-     "title": "كيف يشعل الذهب أوبئة قاتلة حول العالم؟",
-     "url": "https://www.aljazeera.net/politics/2026/11/30/%d9%83%d9%8a%d9%81-%d9%8a%d8%b4%d8%b9%d9%84-%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d8%a3%d9%88%d8%a8%d8%a6%d8%a9-%d9%82%d8%a7%d8%aa%d9%84%d8%a9-%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-11-30T04:51:46.000Z",
-     "seen": "2026-11-30T08:04:52.782Z"
-    },
-    {
-     "title": "احتجاجات تنديدا بالظروف المعيشية واستهداف المعارضين في تونس",
-     "url": "https://www.aljazeera.net/video/2026/11/30/%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d8%a7%d8%aa-%d8%aa%d9%86%d8%af%d9%8a%d8%af%d8%a7-%d8%a8%d8%a7%d9%84%d8%b8%d8%b1%d9%88%d9%81-%d8%a7%d9%84%d9%85%d8%b9%d9%8a%d8%b4%d9%8a%d8%a9?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-11-30T04:39:00.000Z",
-     "seen": "2026-11-30T08:04:52.782Z"
+     "time": "2026-11-30T05:08:30.000Z",
+     "seen": "2026-11-30T08:34:53.244Z"
     }
    ]
   },
@@ -468,7 +472,7 @@
      "source": "الشرق بلومبرغ",
      "time": "2026-11-30T04:44:22.000Z",
      "seen": "2026-11-30T05:54:52.669Z",
-     "impact": "تفيد المستثمرين المتابعين للأسواق العالمية في فهم اتجاهات وأداء قطاع التكنولوجيا والذكاء الاصطناعي."
+     "impact": "يفيد صعود الأسهم العالمية وتداول الذكاء الاصطناعي المستثمرين المصريين المهتمين بالتداول في الأسواق المالية الدولية."
     },
     {
      "title": "إسبانيا: الحزب الشعبي المحافظ وحزب فوكس يحققان أغلبية في الانتخابات العامة المبكرة، وسانشيز يقر بالهزيمة",
