@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:20:06.150Z",
+ "updated": "2026-11-30T23:30:05.724Z",
  "minute": [
   "يناقش مجلس النواب المصري حادث دائري الوراق بحضور أربعة وزراء، بالتوازي مع جهود تعزيز توافر الأدوية وتنظيم ملتقيات توظيف للشباب.",
   "تابع المتعاملون تحركات سعر الدولار مقابل الجنيه في البنوك، بينما أعلن البنك المركزي زيادة مساهماته في الشركات إلى 10.2 مليار جنيه بنهاية يونيو.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 1,
   "impacts": 8,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-11-30T23:20:06.150Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-11-30T23:30:05.724Z"
  },
  "markets": [
   {
@@ -27,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5593,
-   "change": -0.3,
-   "asOf": "2026-11-30T23:10:00.000Z",
+   "value": 5592,
+   "change": -0.31,
+   "asOf": "2026-11-30T23:20:20.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6386,
-   "change": -0.3,
-   "asOf": "2026-11-30T23:10:00.000Z",
+   "value": 6385,
+   "change": -0.31,
+   "asOf": "2026-11-30T23:20:20.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3660,
-   "change": 0.55,
-   "asOf": "2026-11-30T23:10:00.000Z",
+   "value": 3659,
+   "change": 0.53,
+   "asOf": "2026-11-30T23:20:20.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -63,18 +63,18 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0887,
-   "change": -0.78,
-   "asOf": "2026-11-30T23:20:04.000Z",
+   "value": 1.0889,
+   "change": -0.76,
+   "asOf": "2026-11-30T23:30:04.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 88.03,
-   "change": -7.76,
-   "asOf": "2026-11-30T21:59:30.000Z",
+   "value": 88,
+   "change": -7.8,
+   "asOf": "2026-11-30T23:18:56.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59652,
-   "change": -0.51,
-   "asOf": "2026-11-30T23:20:04.000Z",
+   "value": 59529,
+   "change": -0.72,
+   "asOf": "2026-11-30T23:30:16.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -202,6 +202,20 @@
      "seen": "2026-11-30T22:10:05.380Z"
     },
     {
+     "title": "ترجيحات بغرق سفينة روسية قبالة سواحل مصر.. وحديث عن \"هجوم\"",
+     "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxORGNMVExiV0RfSDZHZVE1Mkk4TlM3YklJQWw1V21WcjRIaF9IQjFBcE5pdlUwV0lLamFURDFBUXlGeFBRUE90YTJNcVdjWjlUN3dabG5iVkxhM0pjU21BUllCVjQyek5pRXQ5YnBrWWtqR2FZYUhUQmVxT1ZBUENKNFRMOEl5TTgxWXVreEthWnk2dC1WRzZiYUpENnJCVnlkSTVCeDN3anNXaGgyT2FGXzBRRl9vaS1jdkZCaElZeWxKZ0pZR3ZzNERxT1FkRDkzazQ3MTkzdkhjWXJLakdzUEw2RXVKTXB0R0J2TlJTZGIxenRSaVR5c1ExT1NJbVd5OHlfMWpCbkdFTTBKdFVzZFp2Ukp4b2NCZ3BYazdyUm1XSmJ5eGtUUldmTG5WLVQ3bTJuelpSeEdPZHo4c2hJeVJrYUsxSW5QRVpacmJHWWhrODJuVXRjMGdhbUg0Ny1oUzdaZW5Oc3VCQTVzeE11N3dwbVZvc25QRXJhZHFzdmR6X2lUQ25FWDQ0TlB3QUNLMVY1SXJPcFJfZE9FSGR4TXVCY2pJY3FTRXp5cmVyYjVYTVNRdm1HY1B30gG_A0FVX3lxTE54SjNZQjVPQVVaS05OUG9kNXVOcV9meGhTNjZ2WlpzX0VfNGdKV20zdGlSMlZEcjNHZ1BKa25IZEdCZjFsMGx5VWlfQW1zT3ZaRWUzZHFHSE5OLTdrWHAxWTNiTzhFU01QWkd0MGctZzlVUHBnZXhvV3VuS3V5Y3loZTVDazRXODZ4QVFxczk3dTkyUjctSEFBb2FHMjdidjB2YzZZVFBBWkRNWjNqYXBNN0kwUTVRVnRTd09TTnMtc3I1SmZvNmZHODRud215NXp6dTlrWXJtaFNLeFVPWWVaajVfV1k5LURmcFpMQWpDaWxOVmNFaHpua3poUGVmMjU4T3JnWWd5Tjk1TFFoRy1GdDlvMWZmYWhlanNOb0RRTjdkcXhsXzB3MGdlbDJCQ1JIdVZjdWdHVXBOVWtwU25wWVdUQWx1MDNzRlFELTA4UzlmLWY3R3NhdnVQWEVIbE5yc3Y1UWkzVEF6SnRUQmM0NDlwb1pmNlBUajRULWdfRExQdmoxdC1YeHp0cDZkMFFIbHk3Um9CeHBZM0xudG1CM1hsU3dJT3ZqOHUtRzlFU01MTkFjX2JCVEd2WnNPOA?oc=5",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-11-30T21:35:32.000Z",
+     "seen": "2026-11-30T23:30:05.724Z"
+    },
+    {
+     "title": "مصدر أمني يكشف تفاصيل القبض على الفنان محمود حجازي بأكتوبر",
+     "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPTGJsU2V1YnBUVFpNYVhlMllEYWdOSlF3UjFZTVpST2tKZlk0cVEzX0Vud3ZLUFdqN214SVYtVVFEQW0wSWhGOXlxR2VUVjgwTVZ6VWpLV19KSUlhc0NZRU9JNmY0ejJkNks1NThPZ3pWcVNSeV83dThLY1BwRmFMNzd1dkE3ZjJrWFFrbWpnNlEzSFlYR3hidnhDNU9hclVqcEpwc3hDdFVEVFlXemwwSDRvZENnNlpCbXk1cGk0QUd3VmhQMURpR3lSVnR2Nmswenp6WFNrNEdmaUVuTFZfdmNYVmo0N0RKRXBVdkRicFE3aEFWc25RaXBiLU1NQ1RkMm5CTncwaXlrVi1qaTJhYzZTZl9JMVU3SDJNU0g1QmJhdm1ybXZnZnAxdGZmZVpKaFhqRE9yUERIRlBrVnp4Nm0zY3o2UmRKMHhBSVl3aGNsdDhPU0hmZlhvTDJySGNXM0ZOTU9kTy15amZlRzVVYmZhSXZpbDFkN3dUcWpnWjJkVHBGWjBVWFBhbnB1Z3pzYVJTdU1STTk0eE05R0VteXNBQXRONHYyZ1RjU3BoWFROVU9UZGFMek1PcUJvcDBETG5hNE4yMXZnXzYwSC0wQlB0QXBDODk3WVl0Ykt1Q2tpMHhydG4yaUhIWElNZ2JQUF9Pam9tMmktcmFuM3d2QU9ON3JablBocnfSAY8EQVVfeXFMTnBseVZBeXhjanl1dVhXWWtTQzV0WjhsSmpyTGN4RUVEYW4wYlUxMDZVd25kZlpBVDB6dUV6Y2tPQW9BdGp1MHcwalpIRFhHZnVhVHhKRDdhU21lNWxvcGN1T2JpazN5QXRzX0FlV2ZjQlIyTnREQmtHZ0xGQlE2enRUVjhoZWFCOS1rUXU2OGRxekkycl9ZeDhkeWhpcjdzT0NqYl9nOVAwOEw1cnVCWTNZdnI1ZV9lNmpGNU82S01GWjRBTmk3WUZ5MXdDRUk4ZkJYemJCTFlpd3NHbTNuZUtDaUZmamVHdU5fS3M3ZVJiT25vMHZkRUF3YW1VdXFjemRhYUNRWHVPU1ZNUXV3TEdVazJWdkdsRzhKYjd1eFZ4b3cwd2FYYUctVFdyZGRZR1J4aUVoQVNIOFp2dmZtLXJwTHVYSi04eVlfQWZuRUtFSGYyWnN3b2hSQzlRWEVNNm1HTjdqVmY4Y0JHMEdLazdwQUxJbGtEWnRYWER2UW5kbjY4SUltcFRobV9KSlYteUZEVVRjaTFPaG5fNm1iZmJPMDU0VGE0aUZ1aDVqem80dTlRaFVQanlxdXNDdWwtRkp0RDFiMkVSQU1aLUJZOFJLU01XcXh4dVJGS1dKVmMtX3Nsd2YydHNEd2pRZ1BuQUFXMV9ValpucmstRXE4ZHlpSnIzcHltNHlxVVJqZE0?oc=5",
+     "source": "Masrawy",
+     "time": "2026-11-30T20:25:08.000Z",
+     "seen": "2026-11-30T23:30:05.724Z"
+    },
+    {
      "title": "«متحدث الوزراء» يكشف هدف زيارة «مدبولي» لرئيس مجلس النواب",
      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNLTYycHFSUUFyLVFmdUxseERVYk1wem9sbDhoOUp0TThYZEp5V0h6RnJyRVo3R0NaVE9SYUZnUGJZTVZoOFpCaWY5SElYbFB0Wl9sMlFkWG5Gb2k5Z2dqb1NyWDI4T256bFpZMi1fZHBrbTZ0LTJ2eEhGNDlJb0hidHRxRE13bS1zTlBTTGpvZFdVZU5fMDNiZHBBUnI5dW5EUWdxdUU2WUFGbG1tRUZYQkYydXpfajlJelU2MDRiMnVmNkVFS2NrWDB6ZkdtZFJ1SDQ5RWV3LVpyVUV4MTB0VlBCZVZrMlFLMndHa0RwVEVnRWlLRVg3TnU5V29OSEdteWQtLUZIVC1HTXRZS2RrOVFYMDBld0NPaUpQZGVaSG9aTFJnVDkxQWVQV1YzMnNEUG40M29BUG9ZRGxNc2tiQkktczdhRzYzdThRLWdZbWhaR0tVSlc1R3R4aG5iVldRVGFkWGdwTW9YQk5UX2FJag?oc=5",
      "source": "بوابة أخبار اليوم الإلكترونية",
@@ -221,20 +235,6 @@
      "source": "Masrawy",
      "time": "2026-11-30T18:41:00.000Z",
      "seen": "2026-11-30T21:20:05.332Z"
-    },
-    {
-     "title": "\"التضامن\" تغلق باب تلقي تبرعات حادث دائري الوراق وتعلن الحصر النهائي خلال ساعات",
-     "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxPaEhDT21CUU5QbUZPcGx3WTg4MXFjMWZKVGtpVE5wVFh1WFFoUm1IY3VLVzdsTC1vN1FpUVY3MHVNcHg1bzhydEJBTTE2TWtXUS1ZZTcyLUtEdHhIUlhyNVlVTFZqYmhVSUh6SnlkYlNoT0pNTU95dENqTGpJTjBLelNYczVCNkpUZGJHSjlnNnQ5M3lUdGVlSFotSnY5aklId1BWS1Ryc3BLc1JzankwRzFrZVEyMFF6N01MdlZEcENwOTIwX0pla2VHWnhJZXpYRlJpbVhjSVVuaE5vMm40MFVfTGsycktLVHF5N0FuUGJ6RW9DV09TZDFJeHFCQjM3VU9FVWFEWGFHU2FTaTB2djJtdzhNWlJ6SVktY2ZIX3FISE5SaTYzeURXWjhQN1Nsc1NVbXlQTTNBNEtOWjM2N25ES19ZWEZobFNRZ3NsRE03d0RyRVZwV0dPM3N4TFg1Uk55ZmtZTm9GX2ZRRFl3WVVNalJOcmd2UWtXUFBneHJFZ2ZkT011d25qb0ZjT2Vhb3paaDJ0QjduV2hOQVdtNkF4cF9icnlZaGJEY2ZRZjJJNHhlWC1jeHJ1UWkxMjgxYzlQSG1jTkdwNThZNVB1YTdkS3JubVF5SzBvZXFGbC1oSFhPQ0gyX3g5Rml3N1VhWXNTbnEyalV3Z2s5cHJBdml2eTBIaUY2dmpqR1JkQ3pyTXBZclRKa3l4bnVPVzl3T3RpWk56QWktU05TM0o5bGJJaFBDcXZMUm5IclRxN2ZHbUpiYWpESzVYUi1pSm1TbHFHcENhTUdLMk5KRkpka0pqTnpiSWlBMk1SN216UjlhSGJQYnQzbEdsSGFId1lFZy10M2NfUWRSTEVTNmFz0gGUBUFVX3lxTE0tUGV3Zkg5bUh3UjFBbks0ZmJzVWJaWmpKV3VBR1N4Z3VBR2hET2dOSzZhclRQUmw0NHBvbmdPNUpaY0Nmb0g4UXhub2dPM1N4cWQ0Q2swTFlXR2xBMDVQVm1aZUt1TGpoSkF2M05ra0pwU2tSbFRWN0cwOE5qeFJuVHpIdGMtdmNEM0dZUGVGX3IyUGYzYUdpZm1wNExhLWdHaUlXZkZXcVZxZWNlakh2UmJ0ZHItYm5KUGIyc0l2NU1QQnViWHM1N1l3MkRveU5CNjlKeU9kOFIwQS1oWEFqVjY2dkNmdVdFem45UzBnanZoOFBUM01YMk4wdDQ4djRxbDVkRnUweDVsdjJQSjA1VUNuSE1fTUI2VnlYV00zTUprajV1UnhnemtZTmQ1Rm1QZGgzSU9OVVVyUlRvYmw3RGotcm1QQ1lTT3hiaW9NZWhFTWxwbm9vdl9ONUdDS3hNYS0wWFI5blpGc0xvRWhVdGdORzRoUFdURldvQkc1SkZIbFRPSkxZbFV0S3ppMlcxWE5sVmlUdUtpMUVfcXg4czBGTzhmTUhIamR6eHI2Rmk2azY2ZkNLcXFPcGhlUGl0RTR5cjhEaUJQUGNFQ0JVd01YTXMyYXlvd1RVbXhKc0hUajBaZGt6RG5ieUd3Z1ZFeGhWc2NnYWpXNnhfSkwtU2VfdTVMUzNrbFRLVU1oTU1tZG1jbXpHZEV4X3c2OFFMT1QxeGMwczJOdDdtS09NRjEtbEtNdDJadmZ6Yjd6OE9SaERxREFHQk1xU2JFNDN5ckJqUDd6UUFwWHk0VGVTdDJ2XzYzZndPaDk5aThSRUpaNHlvZHBTa0d4NnFMUXM0cUlWNnVId1ZYTmM4MmJtOHE0Yg?oc=5",
-     "source": "Masrawy",
-     "time": "2026-11-30T16:46:17.000Z",
-     "seen": "2026-11-30T23:00:05.631Z"
-    },
-    {
-     "title": "رئيس الوزراء يتابع مستجدات الموقف التنفيذي لمشروع تنمية «رأس الحكمة» بالساحل الشمالي الغربي",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnYTBEa1ZHV2dJT2piaVdPM1czMWhhcWMzYXB5Tkt1Szc4ZDduTnJqWm1qMVMtSFR2blBEMFVjbVpDMVhDOG9Ockd0dmR0WWFIMzVFMlplMnktemp5Vmww?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-11-30T15:16:00.000Z",
-     "seen": "2026-11-30T15:48:46.899Z"
     }
    ]
   },
@@ -424,6 +424,13 @@
      "seen": "2026-11-30T20:18:46.409Z"
     },
     {
+     "title": "إسبانيا.. ترحيل المهاجرين يتصدر مطالب اليمين المتطرف",
+     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOaWlxUEY1LTBOT2xSN2N2UlZaOTQ1TTR2SEFWQUQ4RFVaaWhxU19nOUwxbWZkemZaM1lBWENfODB6OXMtcFhMTC1qOXJ4S3ZUc1F1X1Y0clhuZzJoZUxOVVZEeERHSkQyY2kwdWw4YkttenNFaDgxblgxS2dadHVKcm8zS2JUeTN1Zlg3Nl9ILUM0b1FRd3JpT0NDZTNtNkhOdjJHVkNNWUlpMl94T3RjeWJPbFA5VF9rTklTN1I2Um94NmJBXzhWSmNjQnR0YUxjU2hEbnN1ZWEycHZ4U2Jac1BSamtMS0FhLS1Cc1Z0Uzl6UjlyUTZETGxDVTdHV3UwaFFrNVFfNmZSZWs0THp5T2FGZDEwT0V1RklZd1l6WGh2NFduZF9xeFcyOGtOWUQxQWVKRTVYaUxrTDlvS0dkWlFWUGV0eGkzaDktTF95ajllRFJuQ0JhRnp4a3NwVDl6UTVqWnpQeDdGeTFrUEdFUHBEMUtEN3ZGdWRiQWdOaGpsQTN1emVfbFZuRFRtS2M0eXl6Qldvdm5EZ3dsLUpLd0s2dGxFdVc3b2tmSTVxUGJmc0xmTW52d1RUNFNLdmvSAcQDQVVfeXFMUHNIOEVBVUlnZ1dSTG9URHMzZWZKenBzRElPMXltNUJSTVJCbE5iYnpTNWVUOWxtN1AxWUZZY0x0VW5tZXBHZXYtLThlWGd6WnM1cWNOU3VhUDFGQmx5eUIwME9aNDRIQW5jUVJUWEx6OVNCcEpsV2M5VzhkNmlnakhnUF9CNndwSDBrR1V0Slc4VllLbndEWGFvRkVDUUs2YTJRWnhVOGFDNGNjS2E2Zk5vbVhEMWN3Z1dkT3dKQ1hQVDJhUzRQeU1BUkxNS3JJbGs4NGR3RHdYOHZNUHFhcGdOS2Q1QVRZWWtYUFhDUmxGSVVTSjhsQWNRcFRQdGNnb0VXSFNJdWQxYllvem5jRlJRNGNuMEx3RW9POXRRcGZDQTdMRGhTT2lOVEpGN3JIMWpsc3UtVXZ1X0x1ZlI1QTA3eXZkN3RCNGJxNDRGNkpvZlFCZHEzalduYk9FUHk1ekhDWkxVbURVenF6MEJkZlNtYmo0b1NmbzdWZURwdF93bmwzcy02MHJIVmpCTDFVVFFFMFhNWW14S1hrRkQ1ckEyd0Z4ZWdYa19sRDh2UExtVGVyRVlQRm9uQTFRYjJtM1VSYUc?oc=5",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-11-30T19:44:54.000Z",
+     "seen": "2026-11-30T23:30:05.724Z"
+    },
+    {
      "title": "\"فجر اليمن\".. ضربات متلاحقة تضيق الخناق على الحوثيين",
      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQamtnY0pMQ3lveEtyMzhEMlNxc3hLMndPd3MxZUNjMm41Nnl3SGhndDI0TGJyTFYxNG1qNGEwY2xTYXBMLUFTM2kzWXFlckpRaGszaHFKNUY0UmVzTEx3UGctZzh4dEhpUC1pcDBjY1M2Zy1MdHFUZlZuZ3dwaFl5dm8tUGVhTUhqQ2VFTjgwb2hka0ZqV0VLOWxXVzZGSWRnWkZ6NTQxdE10WGJ1T2ZYdnlrazJyTWt4RWV6WnZxMGswRlltcVFGcGhrRHpockxwbDVxRnZESVdWWjlpbmo4NThGX296WFI1MnczTnlxZ2ZPeWprQjZNMk8tRmh2VElFMjRGM3JqTkVNZUFzQjE3ZHhmcERPTEd5a1pseFpUcUtraVlLUFI5YTZXcmxyZDJrbnZsMnZBLUoxdWI4TVZHYnc2d3BhUnhlSU1ZejJEQm5PS2Zsel9tMDBTNElJZDA5Mnc2LWd0dFA0ZnQ5aWc0dldNelgxRGVVbmFnY2p3VVhINDQ0Y1dXTktzQW1CWUQ4bjNLSjIyZWVPM3M1M2N3RFJTVDF4WGVjaXdEbkxsd3RIei1remt1UF9aUQ?oc=5",
      "source": "العربية",
@@ -436,13 +443,6 @@
      "source": "CNN بالعربية",
      "time": "2026-11-30T19:17:35.000Z",
      "seen": "2026-11-30T19:18:46.902Z"
-    },
-    {
-     "title": "غزة.. اتفاق يمهد للانتشار ونتنياهو يطالب بنزع سلاح حماس",
-     "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQRUhGOS1EaDVaRWIzS2w3a19sQ1F6eWtxZ1ljcGVMdk42SDVwMm5BM2hpOW5oQXRRWUgxaW5ObGUwT0M5YUZrUGtkRE1yV1NOaUNyalE4X1ByN1VNM1VlRllxRVVVcGplMjdfMEY4czRMNmZsMkVQLXhYMGQyS3RMQXVlaGI2bE4yN25hUG1GcFRkdll6MEJ0ZldIeGJQOE85ZlZvUDhtODFGaC1Hd3JxcHBNd1BqMUNZSEJGZlhGQ3Z4dDdXOVZma1lDVGN2YTN2d2xOM29qaXlJVGZpUmxMQmxNLUs2a0I0WDVRZS1TZUJWdGhYVFpkT25keVJVMDl5cDhmRTg1QlR0Z1ZrNVV5aXNMa2xaNWVLc1ZqSGdRYnZJNHR6TVRmWE9IZlN2QUVxX3pOclRHc2swcnpaQzMxdFNmMTRqcjFqMVAtMTVsalV4Sy1peVhQOUhBNzE1TEd2eGZLUzFoMnhFOEJqNEszYXA3Z1pmODM4Uzl6N01fb09ZSVZGbG9ZUHlFMGtyS3ZaLXNCUlZyOElzaUJ0Q1Y1RHQ5aXlfS2VyXzZGVm9GU1pFMzdfY3ZxWkdFcm5RTEg2Y2xpSWtvNjVNSFZvdGlMUjhn0gHXA0FVX3lxTE1ET3BTLUo2VVRZeHRwNi12dWxpMWdQQXpENGZjbmN4SkhtT181NnlSZlJBTUgzVGNHaGs0ZEpnOUtqV3NqS0loT1g3NXA2QURkN2xuTmRaVU00djlNdkN4NVJ3QjZ4NDVTNS1Ka0w5YWc0bUJQa0Z4QVAzOGEzMWpQbmk2THk0MkNHdGFfLS1zeWZCbWRlS3h1SmZ0TDVCdVFGZUNPTlVKeVRvNHFpZE9GWjg1UEY3WlJPVXNwSXJQQm82MDNPU2RLbnhzLUJ4eG1fWVUyb2czZlBxTFdFT0gtRTRhS2FSWHZ1M2JBbzhGWk05a3B4NmoxWVFsSUpGZ085UVFfbWU3RjBzRkhzN3JtTGE0bGtRV3hFeHAwQllBa1ZaVXJodGJ6cEM1dUF0RTJuZ1FVMk5VV0REX3hjeFRXV2VoTkJwVzFVaDMzOTJxMndhejh1bUdoS21OMlR5dU1sNUVKVjRnUEY4MllnOXZoV0FmVmRHemlJM0swMHUwQjRRODNlcE9LX0xNQUQ4WVp0ZU1IS1JUSE14WEE5MnF5bE11UWpUY0F3NVhZckZjbnRhVms3eHhqcTlhRXJTQjhsNWVnbXJ2T2JWM3dTSTAwcU9WbEJROA?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-11-30T19:13:31.000Z",
-     "seen": "2026-11-30T23:20:06.150Z"
     }
    ]
   },
