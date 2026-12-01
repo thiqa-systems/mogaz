@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:41:26.480Z",
+ "updated": "2026-12-01T16:51:26.828Z",
  "minute": [
   "تراجع سعر صرف الدولار أمام الجنيه المصري في البنوك بالتزامن مع انخفاض سعر الفضة بقيمة 15 جنيهاً.",
   "أظهرت بيانات الخريطة السكانية في مصر تصدر الفئة العمرية من 10 إلى 14 عاماً بنسبة 11.2%.",
@@ -11,45 +11,45 @@
   "model": "gemini-3.8-flash",
   "key": 1,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-01T16:41:26.480Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-01T16:51:26.828Z"
  },
  "markets": [
   {
    "id": "usdegp",
    "name": "الدولار / جنيه",
    "unit": "ج.م",
-   "value": 53.89,
-   "change": 1.01,
-   "asOf": "2026-12-01T14:42:56.000Z",
-   "source": "Yahoo Finance"
+   "value": 54.41,
+   "change": null,
+   "asOf": "2026-12-01T00:02:31.000Z",
+   "source": "ExchangeRate-API"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5497,
-   "change": -0.09,
-   "asOf": "2026-12-01T16:31:27.000Z",
+   "value": 5526,
+   "change": null,
+   "asOf": "2026-12-01T16:51:13Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6276,
-   "change": -0.09,
-   "asOf": "2026-12-01T16:31:27.000Z",
+   "value": 6309,
+   "change": null,
+   "asOf": "2026-12-01T16:51:13Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3626,
-   "change": -1.09,
-   "asOf": "2026-12-01T16:31:27.000Z",
-   "source": "Yahoo Finance"
+   "value": 3610,
+   "change": null,
+   "asOf": "2026-12-01T16:51:13Z",
+   "source": "gold-api.com"
   },
   {
    "id": "egx30",
@@ -58,7 +58,8 @@
    "value": 51440,
    "change": 0.56,
    "asOf": "2026-12-01T12:25:09.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "eurusd",
@@ -67,7 +68,8 @@
    "value": 1.0866,
    "change": -0.62,
    "asOf": "2026-12-01T16:41:02.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "brent",
@@ -76,7 +78,8 @@
    "value": 92.3,
    "change": -3.51,
    "asOf": "2026-12-01T16:31:28.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "sp500",
@@ -85,16 +88,17 @@
    "value": 7396,
    "change": 0.69,
    "asOf": "2026-12-01T16:41:29.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 60653,
-   "change": 1.88,
-   "asOf": "2026-12-01T16:41:28.000Z",
-   "source": "Yahoo Finance"
+   "value": 60729,
+   "change": 3.4,
+   "asOf": "2026-12-01T16:51:35.424Z",
+   "source": "CoinGecko"
   }
  ],
  "indicators": [
@@ -140,31 +144,31 @@
    "title": "مصر",
    "items": [
     {
-     "title": "منتخب مصر للناشئين يتعادل مع كولومبيا في دور الـ32 بكأس العالم تحت 17 عاما",
-     "url": "https://www.elbalad.news/7201831",
+     "title": "مسؤول في بورصة لندن يدعو الحكومة للتدخل لإنقاذ مؤشر \"فوتسي 100\"",
+     "url": "https://www.elbalad.news/7201845",
      "source": "صدى البلد",
-     "time": "2026-12-01T16:39:55.000Z",
-     "seen": "2026-12-01T16:41:26.480Z"
+     "time": "2026-12-01T16:51:01.000Z",
+     "seen": "2026-12-01T16:51:26.828Z"
     },
     {
-     "title": "مكتبة الإسكندرية تطلق «إعلان الإسكندرية» لتأسيس المجموعة العربية لرصد الأرض بمشاركة 11 دولة",
-     "url": "https://www.elbalad.news/7201833",
+     "title": "وزير السياحة والآثار: مصر تواصل جهودها لاسترداد آثارها التي خرجت بطرق غير مشروعة",
+     "url": "https://www.elbalad.news/7201846",
      "source": "صدى البلد",
-     "time": "2026-12-01T16:38:28.000Z",
-     "seen": "2026-12-01T16:41:26.480Z"
+     "time": "2026-12-01T16:50:41.000Z",
+     "seen": "2026-12-01T16:51:26.828Z"
+    },
+    {
+     "title": "ترامب يعلن موافقة تركيا على التخلي عن منظومات «إس-400» الروسية تمهيداً لتسوية الخلاف مع واشنطن",
+     "url": "https://www.elbalad.news/7201844",
+     "source": "صدى البلد",
+     "time": "2026-12-01T16:48:59.000Z",
+     "seen": "2026-12-01T16:51:26.828Z"
     },
     {
      "title": "مفتي الجمهورية يتوجه إلى ماليزيا للمشاركة في مؤتمر مجمع الفقه الإسلامي",
      "url": "https://www.youm7.com/story/2026/12/1/مفتي-الجمهورية-يتوجه-إلى-ماليزيا-للمشاركة-في-مؤتمر-مجمع-الفقه/7639710",
      "source": "اليوم السابع",
      "time": "2026-12-01T16:38:00.000Z",
-     "seen": "2026-12-01T16:41:26.480Z"
-    },
-    {
-     "title": "محافظ الغربية يكرّم فريق «الأئمة النجباء» بمديرية أوقاف الغربية لحصوله على المركز الأول في الموسم الثالث من دوري الأئمة النجباء",
-     "url": "https://www.elbalad.news/7201820",
-     "source": "صدى البلد",
-     "time": "2026-12-01T16:37:57.000Z",
      "seen": "2026-12-01T16:41:26.480Z"
     },
     {
@@ -259,6 +263,13 @@
      "seen": "2026-12-01T16:31:26.351Z"
     },
     {
+     "title": "أعرف سعر الدولار بكام مقابل الجنيه اليوم الثلاثاء فى البنوك",
+     "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPNDNnWE9rWVNFTmdhT0llS3FWQ05mcUtoYkRrUm1oMUQ4X25qTUQ4Y0cycUVYTVExX2dYWWo0dndrRVhmWUJMazFpQmhiUEttUGJCbmduVEtCZFFvaXNFYnpFYURsZTRTWHFPQThFUzZiVDZvWEF6elVWMnBSRVlSaUN3WGFVR0k1d2JmeE1GUlBYenNkbHBOeGd0NERnRTRYMU16b25EaHd3WGdGQ2FmazRndGR5Nk9OZlJxMXFPLWJJTTNET3BqZHVFVUhETGFkNDl0Z1lfSHEyai1EN3JpVEU5UE1VZE96MGU0N3BhZElKSmpDR2xRWmFNS3YwcG1OT2RXcGk0SzFnSEc0MkNYUGx6NlEyZ1JNdjhtQXpFclczMFlPOTM0V3JzXzI3SXNOME0yTWV1THJUTF9SUTk4bmo2SUthQ3RYWWR2T0JKb1BJZmZpLTZDS2lfYjJIT1V0dEUwVDdJY19CNDJsN2FNN1RSd01ISGtpSWpGRHgxOUlwNUk0X3JGaG1pVGw3Z3ZnQ2g0UVNmbGFhZlpyNWRIcU5VWFFHeFdhZkU2WGxQcWd0dHZPMnN5d0tGTTBLUXQ5Q09IZm1uaVZtREFCNk1vSDd0ZlM2LTZ4ajZIYWwwVE03OTVraVlQUFpEZ1JpT215VzFJQWh30gHwA0FVX3lxTE9wR2V3TG9BVXJJSHg0ekJNQmdxT0wzTnhkZklEaFNsVmJ6ZUR5N01tR1BWOGtOR3ZWNmFmaV9DYWtWY2tiZ251d2JrQ1BkRlFrMXAza0NMcDU5c3R4MHFObFl2VHpKTVd4YUw0RW0ybUlqSXQxM1pkbFFwdWlCelBlMGZsaVZma0FSREI5YjQyd3pVdzdieWhaMzNpU015R2VSTENzVkxmS05ORkFIRUdHcW1KLWtyTmY5VWVnU0RWMGMtTGFxRklxeUh3UDF2THozUEw4SWs2aENUWUhYQUJVMURDNTF1dy1WNTYyajZ5eGk0RENWNDZGeGU2REROU0J5S3hDUXZEX2plWkk2eUxvYl9GQ0Z1Nkd3YmJjQnZBY0kxVzBTYy1LZjJaaDdESFUyVW9ST1BELW1qeWR1TmU4ZHhQMzRVQnlESnRKN05vSFRwdFE5TGJMRGdDRUxWUm5yOFJBTU5LMnRnV0xOMG1RLWZNSTF6OVh2VlNlOE1JS3lvVXY1THBiNUNhRVAyb2YxbDhiUkpKa2VsLXZaNHhwNGVNbFFDakF3a25qeXN3RHJrNmFManJPZFlGRjFBNHlheUdHVzY0NU9Dbko1WklCQnVuOHpQUF9QTTJaekViQ29oRHlERk1xVnBRRlZOcWg?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-01T16:23:00.000Z",
+     "seen": "2026-12-01T16:51:26.828Z"
+    },
+    {
      "title": "الحكومة تخطط لنقل شركات قطاع الأعمال بين «مستقبل مصر» و«الصندوق السيادى»",
      "url": "https://alborsaanews.com/2026/12/01/2010651",
      "source": "البورصة",
@@ -334,14 +345,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-01T13:00:00.000Z",
      "seen": "2026-12-01T14:51:26.636Z"
-    },
-    {
-     "title": "الفضة تفقد 15 جنيهًا في مصر.. وتراجع الدولار يعزز الخسائر",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UMlRlMG1xLUlxRWVtc1BWOHk2dE9SU0VjeWVvd09zQVBZRVB2UFB4ak9xRXZlQ21aT1hqVHpBWWNpMVR0X0dUYjNBSFpfal9qcVdBOEJ2dklSV25vdE84?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-01T12:37:00.000Z",
-     "seen": "2026-12-01T12:51:00.856Z",
-     "impact": "يؤثر مباشرة على الأفراد والمستثمرين المتعاملين في سوق المعادن الثمينة والراغبين في تقييم قيمة مدخراتهم."
     }
    ]
   },
@@ -349,6 +352,27 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "عكيد كابايل.. بطل العالم الألماني للملاكمة في الوزن الثقيل ذو جذور كردية",
+     "url": "https://www.dw.com/ar/عكيد-كابايل-بطل-العالم-الألماني-للملاكمة-في-الوزن-الثقيل-ذو-جذور-كردية/a-80106055?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-01T16:42:00.000Z",
+     "seen": "2026-12-01T16:51:26.828Z"
+    },
+    {
+     "title": "لبنان.. إحالة قضية متفجرات حزب الله الى المجلس العدلي",
+     "url": "https://www.skynewsarabia.com/middle-east/1908429-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D9%82%D8%B6%D9%8A%D8%A9-%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B9%D8%AF%D9%84%D9%8A",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-01T16:41:46.000Z",
+     "seen": "2026-12-01T16:51:26.828Z"
+    },
+    {
+     "title": "لبنان يوافق على تسليم مستشار النظام السوري السابق بسام الحسن إلى فرنسا على خلفية هجمات 2013 الكيماوية في غوطة دمشق",
+     "url": "https://www.dw.com/ar/لبنان-يوافق-على-تسليم-مستشار-النظام-السوري-السابق-بسام-الحسن-إلى-فرنسا-على-خلفية-هجمات-2013-الكيماوية-في-غوطة-دمشق/a-80109261?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-01T16:41:00.000Z",
+     "seen": "2026-12-01T16:51:26.828Z"
+    },
     {
      "title": "وسط التوتر بين واشنطن وطهران.. شاهد ما رصدته CNN في بندر عباس",
      "url": "https://arabic.cnn.com/middle-east/video/2026/12/01/v206312-fred-pleitgen-bandar-abbas-strait-of-hormuz-intldsk",
@@ -406,13 +430,6 @@
      "seen": "2026-12-01T15:41:26.866Z"
     },
     {
-     "title": "ترامب يدعم جهود العراق لحصر السلاح بيد الدولة",
-     "url": "https://www.skynewsarabia.com/middle-east/1908416-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B9%D9%85-%D8%AC%D9%87%D9%88%D8%AF-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%84%D8%AD%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-01T15:26:43.000Z",
-     "seen": "2026-12-01T15:31:26.650Z"
-    },
-    {
      "title": "إسرائيل: تراجع أوراق نتنياهو السياسية مع تقدم مفاوضات آيزنكوت لتشكيل الحكومة",
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261201-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D9%88%D8%B1%D8%A7%D9%82-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D9%85%D8%B9-%D8%AA%D9%82%D8%AF%D9%85-%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9",
      "source": "فرانس 24",
@@ -432,20 +449,6 @@
      "source": "DW عربية",
      "time": "2026-12-01T14:15:00.000Z",
      "seen": "2026-12-01T14:31:26.221Z"
-    },
-    {
-     "title": "مقتل 60 من القوات الحكومية اليمنية وإصابة 150 آخرين بهجوم صاروخي حوثي قرب الحدود اليمنية-السعودية",
-     "url": "https://www.bbc.com/arabic/articles/c3j4r1pqw8j4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-01T13:47:20.000Z",
-     "seen": "2026-11-30T23:00:05.631Z"
-    },
-    {
-     "title": "مستوطنون إسرائيليون يُضرمون النار في كنيستين قرب رام الله",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wRlBsRER2blY5UmNoa0c1UEJlaEg1VlptSmkwN2ZKZmdHYzg3d0loQ0EyS0xieS0weEotVWdrcFpQUlA1MTJhZHNVdWRhcktBaTgwZnJ1cGY4M1ZqN3fSAWNBVV95cUxOMUZYU1A2WG1ZV1hGVjFoUmpjcFh4ZWpDc05HNlZnaUlTOTVCUG1zVXU5YWRmOVNlZmhWdDJhYWZYOU5XLU9nR0RPeUFlcnVRVm9PSVNKWHBxUDJUUkdlTTgtZzg?oc=5",
-     "source": "BBC",
-     "time": "2026-12-01T13:42:35.000Z",
-     "seen": "2026-12-01T14:41:26.804Z"
     }
    ]
   },
@@ -453,6 +456,13 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "مقتل 60 من القوات الحكومية اليمنية وإصابة 150 آخرين بهجوم صاروخي حوثي قرب الحدود اليمنية-السعودية",
+     "url": "https://www.bbc.com/arabic/articles/c3j4r1pqw8j4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-01T13:47:20.000Z",
+     "seen": "2026-11-30T23:00:05.631Z"
+    },
     {
      "title": "بسام الحسن: ماذا نعرف عن اللواء السوري السابق الذي ستسلمه السلطات اللبنانية لفرنسا؟",
      "url": "https://www.bbc.com/arabic/articles/cw8dvrdlr4d1o?at_medium=RSS&at_campaign=rss",
@@ -498,13 +508,6 @@
      "time": "2026-12-01T11:57:11.000Z",
      "seen": "2026-12-01T12:01:00.606Z",
      "impact": "يساعد في رصد التوترات الإقليمية المحيطة التي قد تنعكس على استقرار الأسواق والتجارة الإقليمية."
-    },
-    {
-     "title": "هل أصبحت الهجرة ملفاً حاسماً في الانتخابات الأوروبية؟",
-     "url": "https://www.bbc.com/arabic/articles/cm0rkp4y4ldwo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-01T11:52:52.000Z",
-     "seen": "2026-12-01T12:01:00.606Z"
     },
     {
      "title": "بصورة واحدة للوجه.. الذكاء الاصطناعي يقدر خطر الوفاة",
@@ -562,5 +565,10 @@
   }
  ],
  "failed": [],
- "marketErrors": []
+ "marketErrors": [
+  "brent: HTTP 429",
+  "eurusd: HTTP 429",
+  "sp500: HTTP 429",
+  "egx30: HTTP 429"
+ ]
 }
