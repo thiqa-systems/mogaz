@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:10:05.659Z",
+ "updated": "2026-12-01T00:20:06.062Z",
  "minute": [
   "شهدت الأسواق المالية استقرارًا في سعر صرف الدولار أمام الجنيه المصري وثباتًا في أسعار الذهب عالميًا.",
   "يستهدف قطاع الملابس الجاهزة جذب استثمارات صينية بقيمة 450 مليون دولار بحلول عام 2027.",
@@ -10,44 +10,46 @@
   "at": "2026-12-01T00:00:05.598Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-01T00:20:06.062Z"
  },
  "markets": [
   {
    "id": "usdegp",
    "name": "الدولار / جنيه",
    "unit": "ج.م",
-   "value": 54.41,
-   "change": null,
-   "asOf": "2026-12-01T00:02:31.000Z",
-   "source": "ExchangeRate-API"
+   "value": 54.33,
+   "change": -0.84,
+   "asOf": "2026-11-30T23:11:52.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5571,
-   "change": null,
-   "asOf": "2026-12-01T00:10:01Z",
+   "value": 5553,
+   "change": -1.01,
+   "asOf": "2026-12-01T00:10:41.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6361,
-   "change": null,
-   "asOf": "2026-12-01T00:10:01Z",
+   "value": 6340,
+   "change": -1.01,
+   "asOf": "2026-12-01T00:10:41.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3640,
-   "change": null,
-   "asOf": "2026-12-01T00:10:01Z",
-   "source": "gold-api.com"
+   "value": 3633,
+   "change": -0.17,
+   "asOf": "2026-12-01T00:10:41.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "egx30",
@@ -56,18 +58,16 @@
    "value": 51152,
    "change": 0.8,
    "asOf": "2026-11-30T12:25:13.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "source": "Yahoo Finance"
   },
   {
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0886,
-   "change": -0.78,
-   "asOf": "2026-12-01T00:00:04.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "value": 1.0889,
+   "change": -0.4,
+   "asOf": "2026-12-01T00:20:00.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "brent",
@@ -76,8 +76,7 @@
    "value": 88,
    "change": -7.8,
    "asOf": "2026-11-30T23:18:56.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
@@ -86,17 +85,16 @@
    "value": 7345,
    "change": 0.65,
    "asOf": "2026-11-30T21:41:30.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59432,
-   "change": -0.95,
-   "asOf": "2026-12-01T00:10:08.373Z",
-   "source": "CoinGecko"
+   "value": 59385,
+   "change": -0.96,
+   "asOf": "2026-12-01T00:20:40.000Z",
+   "source": "Yahoo Finance"
   }
  ],
  "indicators": [
@@ -142,17 +140,24 @@
    "title": "مصر",
    "items": [
     {
+     "title": "مريم الجندي: غنيت أمام الرئيس السيسي .. والكمان علمني أشوف الدنيا بقلبي",
+     "url": "https://www.elbalad.news/7200872",
+     "source": "صدى البلد",
+     "time": "2026-12-01T00:18:55.000Z",
+     "seen": "2026-12-01T00:20:06.062Z"
+    },
+    {
+     "title": "لجنة التعليم تناقش طلب الإحاطة بشأن تخفيف مناهج الهوية لطلاب الشهادات الدولية",
+     "url": "https://www.elbalad.news/7200859",
+     "source": "صدى البلد",
+     "time": "2026-12-01T00:11:08.000Z",
+     "seen": "2026-12-01T00:20:06.062Z"
+    },
+    {
      "title": "وزير الخزانة الأمريكي: انهيار بنك إيراني خاضع للعقوبات في بريطانيا",
      "url": "https://www.elbalad.news/7200905",
      "source": "صدى البلد",
      "time": "2026-12-01T00:07:30.000Z",
-     "seen": "2026-12-01T00:10:05.659Z"
-    },
-    {
-     "title": "حسام غالي يشيد بالزمالك رغم الأزمات.. ويوجه رسالة إلى لاعبيه",
-     "url": "https://www.elbalad.news/7200895",
-     "source": "صدى البلد",
-     "time": "2026-12-01T00:06:26.000Z",
      "seen": "2026-12-01T00:10:05.659Z"
     },
     {
@@ -173,13 +178,6 @@
      "title": "الأوقاف تطلق 11 قافلة «رحمة ومواساة» بالمستشفيات ودور الرعاية خلال ديسمبر",
      "url": "https://www.youm7.com/story/2026/12/1/الأوقاف-تطلق-11-قافلة-«رحمة-ومواساة»-بالمستشفيات-ودور-الرعاية-خلال/7637854",
      "source": "اليوم السابع",
-     "time": "2026-12-01T00:00:00.000Z",
-     "seen": "2026-12-01T00:10:05.659Z"
-    },
-    {
-     "title": "دعاء الرزق قبل أذان الفجر.. اغتنم مفاتيح الفرج وتيسير الأمور في الثلث الأخير من الليل",
-     "url": "https://www.elbalad.news/7200867",
-     "source": "صدى البلد",
      "time": "2026-12-01T00:00:00.000Z",
      "seen": "2026-12-01T00:10:05.659Z"
     },
@@ -375,7 +373,7 @@
      "seen": "2026-12-01T00:00:05.598Z"
     },
     {
-     "title": "مصدر يكشف لـCNN ما دار في اجتماع ترامب مع أعضاء \"مجلس السلام\" في غزة",
+     "title": "مصدر يكشف لـCNN ما دار في اجتماع ترامب مع أعضاء \"مجلس السلام\" بغزة",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/01/trump-to-meet-with-board-of-peace-on-monday",
      "source": "CNN بالعربية",
      "time": "2026-11-30T23:47:54.000Z",
@@ -528,7 +526,7 @@
      "title": "هل يحقق الذكاء الاصطناعي اختراقا في الفيزياء؟ علماء يجيبون",
      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNNHFwdVpuOXg5cTM2TnFCMFY2TE4ybm9MSURSa1BEQkZNTnRtQlB6bEpHQ2lCSWtndW1NQ1pfNmhoTFVTUTJRa0JYVHhLOWJuMTd6SEJrTktQZ1A2YjZIdjQ3ckV1TXpTUmlGSUFsbjJ5LW81NElDdUp5NURTb0gzeTFicGtjSk9WSVVXeHJOY3JwdC1Xc0NTeFk0X0x0aUx1cXBybm52dHc0dEFZOC1nY3hva0NIMVE1M2UtdVJGdDF6cTRDWEpJUmtmdEdrZWFZc21tZkZ0RG56OVJfRG04WVpKLU1fenJhLUtBdno3dlI5cnVZOFdic1hNQWRFQi1IYlJIRU9kajJVdy1XOGJzX0xfVXVVSTkwX3VIX3VnRGUteGhaZ0psZUdFb1B4RGNOMkJ0MHpxYzVycVQyWTlxeUt2SEtfWjN6RHZXeU9yb2FxbWIyRGswVE5IeWM2UDRqbFYwYVFmN2hGRG5VQmhSVHNtNWRqdmFzWkdfU0NzRVA2NFZKa2RXN0VpSmtIZTdjU0FXRVhyN0lsdFlDMEZVbDBlTHl6b0pTVVFrQWxqelhGN0prcWRDX01lSlo3bHFhc0R5RjJzZUx6LWVsTlHSAdMDQVVfeXFMTTN4SVRYdEdRaXRzQ2tWcnY1aUVySUlZS21sVy1ZVmFZWk9wZ04wRWhQelhLamNmM0V4cFFpYnBoWEd5aFZzVjdPeGlYUldkeTlrZGprODgzVTloS2d5dl90UDk1T1E2UE9CUk5pbUVlNDgzV1pJaXBfS05taTRkb1V1UDFNa2VaOGFRT1lvTmpzOGQyY2k4cUE0VmZET0tqLXlMbktPWlI3b3ByTjFfWXpCTFNPNmVzbUpIdmxkNklCZm9NLXZ5NFFFQW1VSE9EUm9hcGtsZVN3ZDhMM2h6NFZpZW9qaU56dlM5dXJsa1JtcVB1SmlKZlZ3T181andzRjJyZGEtdlFnZ2hvMUR6MTVNeEFFOWRHVHd2ZWduVkZkM3p6cWVmdVViQUg3Q2FXOTliNHEyYkoxOENVc0FIek9DNDYtZWxhSWF5ZHJ6STQ2V0dHbTBRMmp6NEhuY1NQUlVSaGtWeWJQMUlQLWw2ZmQ0eV8xaVRpN21TOW12ampWbVNSZFdNdXR0SkxuVXFUdXMzNEtUdUY2MlZVUXRMV0NfWklNTzVrTXk1UXh5eDFac1JWVXdYTnRuQUZaWHluZ3hjdTFwalFBZzdtWDhMTEM0a0U?oc=5",
      "source": "سكاي نيوز عربية",
-     "time": "2026-11-30T17:28:12.000Z",
+     "time": "2026-11-30T17:13:32.000Z",
      "seen": "2026-11-30T21:30:06.010Z"
     },
     {
@@ -563,10 +561,5 @@
   }
  ],
  "failed": [],
- "marketErrors": [
-  "brent: HTTP 429",
-  "egx30: HTTP 429",
-  "sp500: HTTP 429",
-  "eurusd: HTTP 429"
- ]
+ "marketErrors": []
 }
