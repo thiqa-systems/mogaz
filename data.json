@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:41:26.866Z",
+ "updated": "2026-12-01T15:51:26.390Z",
  "minute": [
   "تراجع سعر صرف الدولار أمام الجنيه المصري في البنوك بالتزامن مع انخفاض سعر الفضة بقيمة 15 جنيهاً.",
   "أظهرت بيانات الخريطة السكانية في مصر تصدر الفئة العمرية من 10 إلى 14 عاماً بنسبة 11.2%.",
@@ -12,44 +12,44 @@
   "key": 1,
   "impacts": 10,
   "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-01T15:41:26.866Z"
+  "errorAt": "2026-12-01T15:51:26.390Z"
  },
  "markets": [
   {
    "id": "usdegp",
    "name": "الدولار / جنيه",
    "unit": "ج.م",
-   "value": 53.89,
-   "change": 1.01,
-   "asOf": "2026-12-01T14:42:56.000Z",
-   "source": "Yahoo Finance"
+   "value": 54.41,
+   "change": null,
+   "asOf": "2026-12-01T00:02:31.000Z",
+   "source": "ExchangeRate-API"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5519,
-   "change": 0.32,
-   "asOf": "2026-12-01T15:31:26.000Z",
+   "value": 5526,
+   "change": null,
+   "asOf": "2026-12-01T15:51:13Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6302,
-   "change": 0.32,
-   "asOf": "2026-12-01T15:31:26.000Z",
+   "value": 6309,
+   "change": null,
+   "asOf": "2026-12-01T15:51:13Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3641,
-   "change": -0.68,
-   "asOf": "2026-12-01T15:31:26.000Z",
-   "source": "Yahoo Finance"
+   "value": 3610,
+   "change": null,
+   "asOf": "2026-12-01T15:51:13Z",
+   "source": "gold-api.com"
   },
   {
    "id": "egx30",
@@ -58,7 +58,8 @@
    "value": 51440,
    "change": 0.56,
    "asOf": "2026-12-01T12:25:09.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "eurusd",
@@ -67,7 +68,8 @@
    "value": 1.0874,
    "change": -0.54,
    "asOf": "2026-12-01T15:41:01.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "brent",
@@ -76,25 +78,26 @@
    "value": 91.74,
    "change": -4.1,
    "asOf": "2026-12-01T15:31:22.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "sp500",
    "name": "S&P 500",
    "unit": "نقطة",
-   "value": 7386,
-   "change": 0.56,
-   "asOf": "2026-12-01T15:41:28.000Z",
+   "value": 7392,
+   "change": 0.64,
+   "asOf": "2026-12-01T15:51:25.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 60719,
-   "change": 1.99,
-   "asOf": "2026-12-01T15:41:24.000Z",
-   "source": "Yahoo Finance"
+   "value": 60844,
+   "change": 3.31,
+   "asOf": "2026-12-01T15:51:30.068Z",
+   "source": "CoinGecko"
   }
  ],
  "indicators": [
@@ -140,31 +143,31 @@
    "title": "مصر",
    "items": [
     {
-     "title": "مصر تدين إحراق مستوطنين إسرائيليين كنيستين بالضفة الغربية وتحذر من تصاعد الاعتداءات",
-     "url": "https://www.elbalad.news/7201750",
+     "title": "بنك الاستثمار الأوروبي: 70% من شركات غرب البلقان ترى في الانضمام للاتحاد الأوروبي فرصة للنمو",
+     "url": "https://www.elbalad.news/7201768",
      "source": "صدى البلد",
-     "time": "2026-12-01T15:38:32.000Z",
-     "seen": "2026-12-01T15:41:26.866Z"
+     "time": "2026-12-01T15:50:19.000Z",
+     "seen": "2026-12-01T15:51:26.390Z"
+    },
+    {
+     "title": "القومي لحقوق الإنسان والكنيسة الأرثوذكسية يبحثان ترسيخ المواطنة ومواجهة التعصب",
+     "url": "https://www.elbalad.news/7201767",
+     "source": "صدى البلد",
+     "time": "2026-12-01T15:50:01.000Z",
+     "seen": "2026-12-01T15:51:26.390Z"
+    },
+    {
+     "title": "الشباب والرياضة بالوادي الجديد تستعد لإطلاق مبادرة «لأهلنا» بقرية الثورة",
+     "url": "https://www.elbalad.news/7201759",
+     "source": "صدى البلد",
+     "time": "2026-12-01T15:48:39.000Z",
+     "seen": "2026-12-01T15:51:26.390Z"
     },
     {
      "title": "مصر تدين تصاعد عنف المستوطنين الإسرائيليين والاعتداءات على دور العبادة",
      "url": "https://www.youm7.com/story/2026/12/1/مصر-تدين-تصاعد-عنف-المستوطنين-الإسرائيليين-والاعتداءات-على-دور-العبادة/7639649",
      "source": "اليوم السابع",
      "time": "2026-12-01T15:38:00.000Z",
-     "seen": "2026-12-01T15:41:26.866Z"
-    },
-    {
-     "title": "قطاع التصنيع الكندي يعود للنمو بشكل طفيف في نوفمبر",
-     "url": "https://www.elbalad.news/7201742",
-     "source": "صدى البلد",
-     "time": "2026-12-01T15:35:43.000Z",
-     "seen": "2026-12-01T15:41:26.866Z"
-    },
-    {
-     "title": "نيويورك تايمز: نتنياهو يتحرك لتهيئة الجيش والموساد لضرب إيران رغم اعتراض ترامب",
-     "url": "https://www.elbalad.news/7201749",
-     "source": "صدى البلد",
-     "time": "2026-12-01T15:34:24.000Z",
      "seen": "2026-12-01T15:41:26.866Z"
     },
     {
@@ -196,11 +199,11 @@
      "seen": "2026-12-01T13:01:00.579Z"
     },
     {
-     "title": "نائب: المواطنون يتحولون إلى رماد على الطرق ورئيس الحكومة غائب",
-     "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxPVGY5a3AwTjYtWU96ZVEweVZyTjhDR05RTFJackhZV3hQZDF1T0tBR1l4Nmp5d0d1SEp2VGp1NmYxMzhNS1ZvZ3JiMlhPcjFhVG00S29QeXJUQXRfRzB5Ylhvb2pmWnEwN1Rfbi1iSWpMTGhrMGYxWmp0WFVDQUxWc0gyY1lTUXRDaUFBcDNwY0lWS3FCVXNIc0kzY2swUDBRUlVYYko2cmZRSXVFRjJIWFJPR3c0dWNwR2Y1VFExRW1pUkE2QnZNYzVRMm8wckd2NV90RmZTRFFWeExCaHNsa3RiNUJ2MlFIOV9STDVfTVhWYndILUNiRnZoVmt0TkJ6SzVETmFkdUtUMThxNWxjRFNhbk1LQk5xMVBURWdLcXlJR0J2NThTRU8tcEdCMzAwQU1ZellPcGhsZUtSYnBHY0dnLXFwdjB6dmJ6ZEF6RFpNb0xVcmE5bl9sNURndEl1YmxnXy1UbWdtOXo5OVJkVHVKdWtSbk1zMzVqM3J2cVk3MV82VWd2Uy1sM3BURklpenJMeThHVVprenB4ZTdNZ29Ic1EtU1ZWWWY5d2dRbU1Bai1pc1ZVaEZSUXBoVDh6bjYwWEFwZmlmdWJxTEh4Q3BGNU5TdjFvYnhjSTljRWxlQl9aQnJ6OWlMYUVINVJIT2lXby1qRkJFRW9MRVZTQUZHLTdYNkFHd1p2ZTRrNTB0V1Z5bnR6Y9IBngRBVV95cUxOQWhXRGtkdUtmVEtCTnBwSUt3M3UyV0xLTjFvLUU0MVNXYi1nbG5laHQ0QnNxT2RJTnBKVDJJOTY3V1VES3pRcWliYTh3cnR2Z280QkpRRHlSVGdoRHdYeEdLUXg2VFNLMEtWNnVqdk4xWDBrUGF3MjFuc3pJeEtKa0xuUlpKSnFfZmdmb0xIWVdETHFUS0J2STFLZnp0eHZoeDZpWE1YUW0tNVgyNEtkTnhVZjVGX0dyZnhXOWZ3OW1uemt5SUlQZTlTQ2t1a1ZFOWZORVRaZjN3S3FCRjBVd2Q2MHRyQ05raWpZYjA0U3JsY0ZsX0lOZzlNcmY3ZEZEVXY2VWkwSTNHM0dfWTlUYUlURVI5T3hJNlBPT1AwN0VZQWVZWWx4aDIyOWdVUFZzaE5DandZUl92cmRVN2Y4ZDF3a1k3YlcwRHBSaHNSUE1rQ3QyWTBxM0JWWTJpMW1qRXh3RC1TQ2NITHZPTUdzdTNmSldKVXkxZWtBNUJEOXFKdWY0VmRHck80VkhINXRUZkJ4SjVSNGpLNE9pRWE3RnB2TUpIeWN5SnBaQkI3Yk5sMlhSYTdJUzNQVjN5M3JjQ1FDcXNuMFpYejdPMU4yZVdibHFyLTFhTG82b0M3bWVfd3RDakF2Vmw1SUhXT3prdURJbG9VWklxMkVhMzVod2FmVFhaVURRMF90NV9BWFRrZlVDbXZJWmZINWRWdw?oc=5",
+     "title": "كامل الوزير: سبب حادث الوراق سيارة ملاكي كانت بسرعة 110 كم وتتنقل بين الحارات",
+     "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxONzg3QjdJZEpqR2NtakZkc3pDeU1NRDRHZnRjRndSMU5YVWE4THNnT1dRZ0dkT2E3dUh0UU5XNmxHSGQ2WE40bncxU3hlVVZCQU0wZHJmMzFic1FyMnNmOHo0QUlvNEdpZktwYmpnLWRkZ2E3ZTFQdTYwdjQtU18zZ3VZWl9vNlpiSFg3bXpvdlJ2VkNJNDRiM19GSi1qTWZMeHZ5Q2tWWnMtYkRZd29pN0ljenFlU193TXNCanpaX1hzV0VOTGVUQlJzUlFoTm1GQTJ2MGlpUHl4bXZJeGdOVUpjZXVaeU5Uc3VEU0NqSE56YnpPWC1xamptcFROeVpSN2lnQnpPUmhZYjJqVVloT1RBLW92V0hnYUlhVDFNOEJ2VmJnZ3VJajdnM0Q0bFVwRzI3a0podjIyU1lJUUxHY0toblJDTTRUTjZhRk42c2NuTElTRE92RVpFMUdYbndIaDNtQWxjM3J0MTlYVGlyeUk0RDAxMDRpci1DWnh6a0h3SU5zX2lfUWVZc190MElUdjU5LWpBTEZmNHhvNlh0TUNnb2lGTzA0VE91WVA3bE5zQkNMYW9iU1RpMUZpVjIwQ1YtZkhTUklrUXV4OU0wTHljTV9PcVIzQkxzenA5ZVRkYTZwazY4T3Z3dDhOZUZlZUtRWENncEVXRjV0X0d0blQ5ME44Z3FmZjctbm9mOGthT0VMa25WYmo3Y0NQLW5pNExsbGpCZHg2SERIenZJbENEUDBXRGhhNnFYS0Z0MFVzeFR1UUU0WkphYWhKUzY3ekpXN1hwZ3BvQ0UwdGFRdk5WVFR6Q2ZnWWw40gHwBEFVX3lxTFBCUTZPeG9ZeU1zN0drS3kyQThWYVFJcWRVY2liOVNBaWJHZ0loU29XZXpaekJuUmxRRlR4a1Y3ODlDcVRWMURpLS05N1ZWYWVoa1VuY2hWdUE0SDFtdlFWYmFpQU1KSzVvWHgtMzBDdFoycnFic2l6b2o2aktYNnlCcEhDS1JRbjdBSTdtMkQ5OGVxbkdPeERFRG83RTdpZXBuZ1J0YjZnenJhd3pWWjRkNU1qbFJvaWF0Rm9HLUpCVExYcUQ5LV9mWUd4NlJycVl1cUNRNkxINnhfQi03TGdfVGxNeVg0b2tOVGtFSS1vMjFqUzdVZnBBeFk5YXlNbUI0dTQ3eDhWRVVYU3I0TGpRRTJhVnJmT1NfV08tam9oa1E0elNTWnVZdlZJMzhNaU1kSlJzcnZvMDI2bXl1U3lERWpQWE05NWtvbHZIWTFsU0JJNVVJV2hzU0tYdnFCaUpGbFRFNXk0R2g2Mzh2aThIcXVMSzNHRUNsMnVydmM5VmdyNm0wTTJqSDFkRGFid3ZmV0FFVmVveGZKZTh6MC1mTERlT2tSbEk3QjhOSTV3WjVKeDhsRG5JRWdGckpORzhGXzR5NmhrLW9JeVNVV1MwaFNnVkc2MjcySUtQMEI5T1hhcUJKR1dwbUZTTjVDd2tDdldtaTVTX2VaTkJldFpGZk5UQnFiWEhuLWhrQkJDb2NNSTUtRW1FWkVKZXlDWUctVExaV1FhYkZRVEo1SHZKbzNrMlRwQkJJa1I5MlJWNjUycHRPVWRVeVhka3o5bDBwcnVHaTU1bENxYmtMZGVQN2hIbnk4N1J6SU5aaXlBQQ?oc=5",
      "source": "Masrawy",
-     "time": "2026-12-01T12:16:00.000Z",
-     "seen": "2026-12-01T12:51:00.856Z"
+     "time": "2026-12-01T12:34:00.000Z",
+     "seen": "2026-12-01T15:51:26.390Z"
     },
     {
      "title": "رئيس الوزراء يترأس اجتماع الحكومة غدًا.. ويشهد توقيع عقود شراكة لاستثمار أصول الدولة",
@@ -351,6 +354,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "لوس أنجلوس تتأهب لفيضانات \"تهدد الأرواح\"",
+     "url": "https://www.skynewsarabia.com/middle-east/1908421-%D9%84%D9%88%D8%B3-%D8%A3%D9%86%D8%AC%D9%84%D9%88%D8%B3-%D8%AA%D8%AA%D8%A3%D9%87%D8%A8-%D9%84%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D8%AA%D9%87%D8%AF%D8%AF-%D8%A7%D9%84%D8%A3%D8%B1%D9%88%D8%A7%D8%AD",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-01T15:44:50.000Z",
+     "seen": "2026-12-01T15:51:26.390Z"
+    },
+    {
      "title": "ما مصير الاتهامات الأممية لإسرائيل بارتكاب \"جرائم حرب محتملة\" في لبنان؟",
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261201-%D9%85%D8%A7-%D9%85%D8%B5%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%85%D9%8A%D8%A9-%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A8%D8%A7%D8%B1%D8%AA%D9%83%D8%A7%D8%A8-%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%AD%D8%B1%D8%A8-%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A9-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
      "source": "فرانس 24",
@@ -391,13 +401,6 @@
      "source": "CNN بالعربية",
      "time": "2026-12-01T15:00:57.000Z",
      "seen": "2026-12-01T15:01:26.566Z"
-    },
-    {
-     "title": "آيزنكوت يستكمل تشكيل حكومته.. وعقبة أخيرة أمام رحيل نتنياهو",
-     "url": "https://www.skynewsarabia.com/middle-east/1908410-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B3%D8%AA%D9%83%D9%85%D9%84-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%AA%D9%87-%D9%88%D8%B9%D9%82%D8%A8%D8%A9-%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%B1%D8%AD%D9%8A%D9%84-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-01T14:41:22.000Z",
-     "seen": "2026-12-01T14:51:26.636Z"
     },
     {
      "title": "أطباء وهميون على السوشيال ميديا: كيف تُسوَّق منتجات مريبة باسم الطب؟",
@@ -563,5 +566,9 @@
   }
  ],
  "failed": [],
- "marketErrors": []
+ "marketErrors": [
+  "brent: HTTP 429",
+  "egx30: HTTP 429",
+  "eurusd: HTTP 429"
+ ]
 }
