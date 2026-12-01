@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:01:27.135Z",
+ "updated": "2026-12-01T13:11:27.159Z",
  "minute": [
   "تراجع سعر صرف الدولار أمام الجنيه المصري في البنوك بالتزامن مع انخفاض سعر الفضة بقيمة 15 جنيهاً.",
   "أظهرت بيانات الخريطة السكانية في مصر تصدر الفئة العمرية من 10 إلى 14 عاماً بنسبة 11.2%.",
@@ -10,43 +10,45 @@
   "at": "2026-12-01T12:51:00.856Z",
   "model": "gemini-3.8-flash",
   "key": 1,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-01T13:11:27.159Z"
  },
  "markets": [
   {
    "id": "usdegp",
    "name": "الدولار / جنيه",
    "unit": "ج.م",
-   "value": 53.9,
-   "change": 1.03,
-   "asOf": "2026-12-01T13:01:14.000Z",
+   "value": 53.95,
+   "change": 1.13,
+   "asOf": "2026-12-01T13:11:25.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5602,
-   "change": 1.83,
-   "asOf": "2026-12-01T12:51:24.000Z",
+   "value": 5607,
+   "change": 1.91,
+   "asOf": "2026-12-01T13:02:28.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6396,
-   "change": 1.83,
-   "asOf": "2026-12-01T12:51:24.000Z",
+   "value": 6402,
+   "change": 1.91,
+   "asOf": "2026-12-01T13:02:28.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3695,
-   "change": 0.79,
-   "asOf": "2026-12-01T12:51:24.000Z",
+   "value": 3694,
+   "change": 0.78,
+   "asOf": "2026-12-01T13:02:28.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -62,18 +64,18 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0912,
-   "change": -0.19,
-   "asOf": "2026-12-01T13:01:02.000Z",
+   "value": 1.091,
+   "change": -0.21,
+   "asOf": "2026-12-01T13:12:02.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 90.05,
-   "change": -5.86,
-   "asOf": "2026-12-01T12:50:37.000Z",
+   "value": 90.32,
+   "change": -5.58,
+   "asOf": "2026-12-01T13:02:21.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -89,9 +91,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 61126,
-   "change": 2.67,
-   "asOf": "2026-12-01T13:01:26.000Z",
+   "value": 61100,
+   "change": 2.63,
+   "asOf": "2026-12-01T13:12:28.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -138,11 +140,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "موعد طرح محمد رمضان أغنيته الجديدة \"عيني عينك\" مع حودة على “يوتيوب”",
-     "url": "https://www.elbalad.news/7201470",
+     "title": "وزيرة التضامن أمام النواب: الرئيس وجه منذ اللحظة الأولى لحادث الوراق بألا يُترك بيت مكلوم وحده",
+     "url": "https://www.elbalad.news/7201486",
      "source": "صدى البلد",
-     "time": "2026-12-01T13:00:47.000Z",
-     "seen": "2026-12-01T13:01:00.579Z"
+     "time": "2026-12-01T13:11:04.000Z",
+     "seen": "2026-12-01T13:11:27.159Z"
+    },
+    {
+     "title": "عرضا حياة المواطنين للخطر.. القبض على شخصين استعرضا بالدراجات النارية في الدقهلية",
+     "url": "https://www.elbalad.news/7201474",
+     "source": "صدى البلد",
+     "time": "2026-12-01T13:09:54.000Z",
+     "seen": "2026-12-01T13:11:27.159Z"
+    },
+    {
+     "title": "إغلاق ميناء الصيد البحري ببرج البرلس لليوم الثاني على التوالي",
+     "url": "https://www.elbalad.news/7201493",
+     "source": "صدى البلد",
+     "time": "2026-12-01T13:09:28.000Z",
+     "seen": "2026-12-01T13:11:27.159Z"
+    },
+    {
+     "title": "محطة السخنة.. نقطة انطلاق الخط الأول للقطار الكهربائي السريع",
+     "url": "https://www.youm7.com/story/2026/12/1/محطة-السخنة-نقطة-انطلاق-الخط-الأول-للقطار-الكهربائي-السريع/7639304",
+     "source": "اليوم السابع",
+     "time": "2026-12-01T13:04:00.000Z",
+     "seen": "2026-12-01T13:11:27.159Z"
+    },
+    {
+     "title": "النيابة العامة تفتح باب التقدم للندب للعمل بها بوظائف تخصصية وكتابية وفنية",
+     "url": "https://www.youm7.com/story/2026/12/1/النيابة-العامة-تفتح-باب-التقدم-للندب-للعمل-بها-بوظائف-تخصصية/7639404",
+     "source": "اليوم السابع",
+     "time": "2026-12-01T13:01:00.000Z",
+     "seen": "2026-12-01T13:11:27.159Z"
     },
     {
      "title": "عمرو الحداد: بناء الوعي معركة لا تقل أهمية عن معارك التنمية",
@@ -152,32 +182,11 @@
      "seen": "2026-12-01T13:01:00.579Z"
     },
     {
-     "title": "أسعار البنزين والسولار اليوم",
-     "url": "https://www.elbalad.news/7201433",
-     "source": "صدى البلد",
-     "time": "2026-12-01T13:00:00.000Z",
-     "seen": "2026-12-01T13:01:00.579Z"
-    },
-    {
-     "title": "إيفونا: هدفي في الزمالك لا يزال حاضرًا في أحاديث جمهور الأهلي.. وأجواء القمة لا تُنسى",
-     "url": "https://www.elbalad.news/7201149",
-     "source": "صدى البلد",
-     "time": "2026-12-01T13:00:00.000Z",
-     "seen": "2026-12-01T13:01:00.579Z"
-    },
-    {
-     "title": "التضامن تبدأ تسليم سيارات جديدة لمتضررى حادث دائرى الوراق.. صور",
-     "url": "https://www.youm7.com/story/2026/12/1/التضامن-تبدأ-تسليم-سيارات-جديدة-لمتضررى-حادث-دائرى-الوراق-صور/7639400",
-     "source": "اليوم السابع",
-     "time": "2026-12-01T12:58:00.000Z",
-     "seen": "2026-12-01T13:01:00.579Z"
-    },
-    {
-     "title": "أمين سر دينية الشيوخ: العلم أكبر من العلماء.. والإسلام والعلوم متفقان",
-     "url": "https://www.youm7.com/story/2026/12/1/أمين-سر-دينية-الشيوخ-العلم-أكبر-من-العلماء-والإسلام-والعلوم/7639344",
-     "source": "اليوم السابع",
-     "time": "2026-12-01T12:58:00.000Z",
-     "seen": "2026-12-01T13:01:00.579Z"
+     "title": "منطقة حرة على 142 فدانًا.. السويس تطرح مشروعات لتعزيز الاستثمار الصناعي | مصراوي",
+     "url": "https://news.google.com/rss/articles/CBMijARBVV95cUxNSF8xVWlLY0ptYkg0S1ZIc2JVZ0loaVhZdElqX2ZXSGdvQWppQTNTY3hQcF91RVlDa3ZncWhKdGkySlNXc2w2NXJmWTh6RHo3RFJjalRKQWNBV1pFTDd0eHY0OEp0a05JTUFWYjVwVWk5ZmJzWFN1R1FZdFJMcENvSlJVOHk4OTFSekxxajdpRkR2U1ZrMC1hV1RyVGZEcVdnenhNekJzYlpiWF8yOUh1ekRTUEhZd1Ntb1RCMmpBRHhxMV91dy1BSlhwLXF2elFGR0NNdTJ0NGdUOElGc1RYbFNZdGQwRGpZUERYeUNLRUZNaXdtbkRuSG92TC1UeXZTeVJIQ0hSdEZpUXhNQkF0THAzYlFvSU41ZUFhUzBJaWc4a2U4NDhHd0ZPd2N5V2ZucGE5ZEMyaWVZWjF3bHVCREQ2RTNzM1NUc3J5RjBPbXZBcnhSZUxYYmR4YzdTVHhPNlpWM3I1bWJfZmVRblFHRjRTbEhiMHVSMi0wU2szQTdKamZjejRvdmlYbV9iZ2VUVnRkVWRIaEk0Yi0tb0pYUnE1WnlNTVFZTlhfMTdaYWl3RnMzOGFZUHpRYnJ6dzhoMU51TUJKUmpSLUlOSmJabDVpODJQZE1nNFdHaWxLSnlCbV94eXRtbDVSMTJkNFV2d2VLbWxraW4yNTBJakZhN0t6akJWam43dWdjQQ?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-01T12:40:00.000Z",
+     "seen": "2026-12-01T13:11:27.159Z"
     },
     {
      "title": "مدبولي يتابع 43 مشروعًا تنمويًا وخدميًا مستهدفًا بالسويس خلال 2026/2027",
@@ -228,13 +237,6 @@
      "source": "فيتو",
      "time": "2026-12-01T11:35:00.000Z",
      "seen": "2026-12-01T11:41:00.868Z"
-    },
-    {
-     "title": "محمد عبد العليم داود يطالب بسحب الثقة من حكومة مدبولي: كفى تحميلًا للقضاء والقدر مسؤولية الكوارث",
-     "url": "https://news.google.com/rss/articles/CBMiggZBVV95cUxQcVE3Z2hQLXd1MXVjcHM4T05YOGYyVkJFc0hnc0JDQnVqZmU4N3pWUVR6YkZXaGpSV0d4Y3Y0ZmdhemNla19PV1laWjZHS044cFVSTlh3M2sxaGd5SXJzQks1ZUU1emZzUmhTNXdaaERJSi1NQ2Etd3dKUkxMVERfcF81TVVMSldody1fT2Q2UzJYVkxiVDJ5OFl5M2Y3ZE1nckZVcEh6MXpXR0ZfQVdLejlITHkwUUx0bTlSc21rTHdsbExlUDFreVdhRG1oXzVTRERmbkI0YTJNWHUwRDlENkpzUno4YlJjeXBFTlFzcHlycVVabHlJYkhBNFN2OHpQWmNNbktIeWZ6MzlmVkpiQkxVX0hQQWZYWHFHVEFKaE91VmEyRXBwY09BdktWQVNURVR4NGJ2R2Y0YjI2WV9JLUdfSGlrOXRMczB6bmRZNFlsMDdtVG56eW9Sa1ZTT1NKOGF0eHVZN0NKNmt5QkExMEVmTlk1RXJjZjdLY3RkX1BtTUc3RXl0eUxaam5YdDRTZU1wQy1YendDeGZlXzB2clN2SzlxaDNFNEFka1ktQTRlcGk1NlZIWEdVeEFSSGxHdkt2M2dZWmp6OHhzM3A5enNySlhNejdRajRzYlR6cEN3UXVCTWJYTG5yODV6eHhsQ1NGYXlCMHVWcHhJNGtNOXhGX3dLS2d0cUpZbDNFcmMyVGR2TUVoSE1PeWNKTG5UOUVxLTRGNGY3TERBMzQ1OGZ4NXdPUEstUHZra3duQ1F4UXY4Q0VVVjhndGhKV1FfcEx4VHFOZ2JaVGM3dzJtVjhyQ1IzaVlsVlBJTDFwNFhWb0NQbTlTeUZvX01DTFpSd3B5b2g1OXJVTlExamllRDRyWS1YNUh0bGNWcERtQlliUC0wQzdIWU91V1MtMC1rd0h6TmF0WUFnbTFYWGs0NllobkRheVhJZlE4emFTWEdKU1NPM2xfVkc2endaT2pPR1U0cTgyekhNblE4YXU3SmNEd2JTRDRiV2tDWFRhY2t2QdIBhwZBVV95cUxNcFdDdDhyN3NZU0tKYXAwQ1E0Nl84OW5FZmRta0Q5QlR0bzNqbHN2WkZBcW5tNkFKOFdPeU5zbXhwZW1NOXJpSDlBWGdtd0g4b0ZvZGZxYkJpZUoyWnhGX1pPVDlfVDFjdkVlZmdaYjZreGhQUDBhWHBmTURkQy1fYWNwSUV3cWl0VWpxcmk2b0tjVE93WlhBWE9ubENFemRBOEk1eHdNemFKZVZTdk12Z1BuV1JKRGJ2WWpVS21CVDF2dzlHWTZtV3pEcDkwd1d0S3NmZjV0eldTLVV1NjdDNW8yVUFERzZxVHJmZTVBY0NMNkdjazdLSEJoRFFjVFpyeGl5TkxyN19ZenVPUFUyTUlVTTNZbjF3YVc0d18tQVBmWVdGYnFmaDJybnNUWkJOU19QUGtGZ0JoUVBFWHlvQVJSN0lFVm40amo5QjY4MmVDcURrWTA2Z1IxTDl0SEF1M0tCQnBiS0NOMUcwbE9XZkE2QVlQWUJPaU1mOWpTWEZzRkJHTTV1enRKMVJHTVZ5QjZoVGo5bnFXcTZmWGwxVl9ic1RMY2xTVlk0SVN2c1ZKeWotRnF1RTlXLU5OajBVaUtZNEFDMW8wSmxrTzNQTjdQY3RvcDZJSG4wZENDS0ItanM3RzVsRlhRaFV5SFc1eFNXQUd4Uk14aGs0WkxBNXl5VUxPQU1HV2pWdGh4Q2dVMXZnbDdycVBPbW0weUNxYkx0NjIzQWpOak93S29TdE5BX2daQTBGN1o2Tnk1UXhmUGVxZmtBcEUxcUN2d3daWEt0eWJfM0VGZVdKSnphNS1YMVFoRVpxRlNpUENyLTBFRV9kRkJnaVYxMUs3NW56UldfZDMwZVpRVmFhNHBEaTFkS1dGaGNtdVVfYnY5aW1qejZxYTRHWnVjLUptQlFCUkMwSDJtY28taGFDaEtTN1h1aENfbEM1V3JRSGlXN2lnZmFUSkx6U3RfdWhPSEhwMWJnVU81NjFlREpfZURqVWQ2MTVsWk1CazViVU1PM3dWZE9id29Z?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-01T11:34:44.000Z",
-     "seen": "2026-12-01T12:01:00.606Z"
     }
    ]
   },
@@ -242,6 +244,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "بسام الحسن: ماذا نعرف عن اللواء السوري السابق الذي ستسلمه السلطات اللبنانية لفرنسا؟",
+     "url": "https://www.bbc.com/arabic/articles/cw8dvrdlr4d1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-01T13:07:15.000Z",
+     "seen": "2026-12-01T10:21:00.957Z"
+    },
     {
      "title": "الفضة تفقد 15 جنيهًا في مصر.. وتراجع الدولار يعزز الخسائر",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UMlRlMG1xLUlxRWVtc1BWOHk2dE9SU0VjeWVvd09zQVBZRVB2UFB4ak9xRXZlQ21aT1hqVHpBWWNpMVR0X0dUYjNBSFpfal9qcVdBOEJ2dklSV25vdE84?oc=5",
@@ -295,13 +304,6 @@
      "seen": "2026-12-01T13:01:27.135Z"
     },
     {
-     "title": "مستوطنون إسرائيليون يُضرمون النار في كنيستين قرب رام الله",
-     "url": "https://www.bbc.com/arabic/articles/cw1l0ql2z229o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-01T11:48:23.000Z",
-     "seen": "2026-12-01T10:01:00.626Z"
-    },
-    {
      "title": "تشتري ولا تبيع بنك القاهرة؟.. مستهدف 7.9 جنيه وأرباح مرشحة لـ39.3 مليار",
      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOdWlNd2NsNllLa1lKZVpIQlJMdDdaeG5RUzFCWEhfUmEwQTByYW1fWEsyQUhJNnN3MjRSUUFsUUJFTTNMNlZGY3lpeDJFbkpuQmR6MFItaDFwdmRXRy1ob2s4eFlLbS1LdUxWZUdxaTlBdUE2YUJQbDQzdUltcWQtb0FFS3hEakdvWWE3R0lqZ3c1OFhrNkR0djhzbkc3MjFjRXJlbVZqLUpaamdsNmlwTWtXTjd3dU9oeTctc3pzUHI4bGU1XzdqZzJVeXYwb3ZWbkJaOVJpb1BvQzY3ZVJJc0ZXa3B4VVNRYnJxeGVBZ1hqN0hXLTgyRDJ0bkl2VjJ4U3kxT0JFUDhRMFRXRHlDYXNtYjJ5Wld0YW42aVcza0ptenZtcXJiaXJPNEYtbjJ5QTc5cHJkemExVnctNGo1SVltSk94S2hFbXluSk9JQjZzcHc0NDk1M0xVWGRJVXdnS1VzWEMyWDdNYmJMQ2dObG80UjNoNkNIZVFObFJYRVNQd2Vfc180QkIwTnBEeHVDNEFFekM1ckrSAZMDQVVfeXFMUGxTYXo0MUtXUlhsQlNxR1hRbHBRYVU0Mmk3QkNFcWJpXzBDRV9mSnF1S3VkU3RBd2dFWm1RaXFsSXNRSGhkQTFncm52dnNQZzlieGlveUIzYmRlcHVzSkVXUzhObEc2eWNCbDE5TFBXZG80SGVEbC1mZWJRSHY5bERvdVQtd1c5eGVNWjFqQ0JXbXZBTy1RRjRBM1dLMklNZndEWUFNSE15RGhxQTlFMFV5cUZkeEYzRGl6MmxEbUhKQ3lMc3YtbjZ4SmZVVmMxS0dKOTVvYXBUNXNsNXFzUElBMmd6Q1B5clc0VDFjS0JqbW9hdHJzdV9SdlE1eXV4VXRqdXljbVB6NWF5MHlMZUpFRDA4S3Jjb3FJY05Wdm1DNU9FU2JlUVZ1dFVESHQxdXVteDhBRk93ell1bk5XZlh6dEpvMGhXb2hONGgyNTQzUzVobFFPUjZBb3ZBazZrMUJodHl3bFRYZDZqdjJ0TTNNR3ctS3dwMWc2UkttVHdsQUxsYU1WaFB0alVmZF9vMFF6aw?oc=5",
      "source": "اليوم السابع",
@@ -352,6 +354,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "إسرائيل: آيزنكوت يعلن التوصل إلى اتفاق مع بينيت ولابيد للانضمام إلى ائتلافه الحكومي",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261201-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D8%A6%D8%AA%D9%84%D8%A7%D9%81%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%A7%D8%A8%D9%8A%D8%AF-%D8%A8%D9%8A%D9%86%D9%8A%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
+     "source": "فرانس 24",
+     "time": "2026-12-01T12:53:50.000Z",
+     "seen": "2026-12-01T13:01:00.579Z"
+    },
+    {
      "title": "مستوطنون إسرائيليون يهاجمون كنيستين بالضفة الغربية.. وتعليق أمريكي قوي",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/01/israeli-settlers-target-palestinian-churches-in-west-bank-christian-villages",
      "source": "CNN بالعربية",
@@ -388,11 +397,11 @@
      "seen": "2026-12-01T13:01:00.579Z"
     },
     {
-     "title": "رئيس \"إنفيديا\" يمثل أمام الكونغرس بعد عودته لمنصبه رغم ضلوعه في فضيحة مدوية",
-     "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261201-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A5%D9%86%D9%81%D9%8A%D8%AF%D9%8A%D8%A7-%D9%8A%D9%85%D8%AB%D9%84-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D8%A8%D8%B9%D8%AF-%D8%B9%D9%88%D8%AF%D8%AA%D9%87-%D9%84%D9%85%D9%86%D8%B5%D8%A8%D9%87-%D8%B1%D8%BA%D9%85-%D8%B6%D9%84%D9%88%D8%B9%D9%87-%D9%81%D9%8A-%D9%81%D8%B6%D9%8A%D8%AD%D8%A9-%D9%85%D8%AF%D9%88%D9%8A%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-12-01T11:53:30.000Z",
-     "seen": "2026-12-01T12:01:00.606Z"
+     "title": "مستوطنون إسرائيليون يُضرمون النار في كنيستين قرب رام الله",
+     "url": "https://www.bbc.com/arabic/articles/cw1l0ql2z229o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-01T11:48:23.000Z",
+     "seen": "2026-12-01T10:01:00.626Z"
     },
     {
      "title": "في رسالة واضحة لترامب .. ماكرون يحذر من مغبة التدخل في الانتخابات الرئاسية الفرنسية",
@@ -443,13 +452,6 @@
      "source": "CNN بالعربية",
      "time": "2026-12-01T10:47:56.000Z",
      "seen": "2026-12-01T10:51:00.848Z"
-    },
-    {
-     "title": "مصر تدعو إيران لاستئناف المفاوضات بمرونة لخفض التصعيد",
-     "url": "https://www.skynewsarabia.com/middle-east/1908356-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%84%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D8%A8%D9%85%D8%B1%D9%88%D9%86%D8%A9-%D9%84%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-01T10:41:26.000Z",
-     "seen": "2026-12-01T10:51:00.848Z"
     }
    ]
   },
@@ -495,13 +497,6 @@
      "time": "2026-12-01T10:46:50.000Z",
      "seen": "2026-12-01T10:51:00.848Z",
      "impact": "يهم قطاع الصحافة وصناع المحتوى في مصر لمعرفة آفاق استفادة المحتوى الرقمي العربي من تقنيات الذكاء الاصطناعي."
-    },
-    {
-     "title": "بسام الحسن: ماذا نعرف عن اللواء السوري السابق الذي أوقفته السلطات اللبنانية؟",
-     "url": "https://www.bbc.com/arabic/articles/cw8dvrdlr4d1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-01T10:12:56.000Z",
-     "seen": "2026-12-01T10:21:00.957Z"
     },
     {
      "title": "شركات الاتصالات لا تتيح التجديد المبكر لباقة الـ100 جيجا.. وتنظيم الاتصالات يرد",
@@ -560,16 +555,17 @@
      "source": "BBC عربي",
      "time": "2026-12-01T07:51:49.000Z",
      "seen": "2026-12-01T08:01:00.979Z"
+    },
+    {
+     "title": "مسيرات \"داعش\" في نيجيريا.. من الاستطلاع إلى التصنيع",
+     "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOalVWRm02cFVUcW9yTUxDYUZHUnpJV19namhkdUFjUTR5NUNuOXEyazVoZ09udG5nMzhodmF2T21ITnhHWmp5M1M4S29ZVV9IbGdrbjlQa1lsRmlIVGF5cWgxRnVPTGx0MmlOcXo2QWRzcjBxZUc2eWo5amdQektBRzBHdEk2MTZnVU1UeFlPY2NubHlZMldRa0tuZVFCOWtra19vMlFYMl9XcnQ5SjQ0dVdxdjhneDJneDVET3h1YmpsbUJtQlpxcUZ0dXc3Z3o1alRQOGwySTNjQmVaUFZYdUh0c2t4NXRDV2laR1FRYUY1YlpMaVJQZFZtYUdXVGJIQnRzNWNZN1BudDBXUGpjU2ZzY3k5Vl8ydy0tNW4zTTUwQ29DNWQ5bGtWR3RhTHJfbEhMYzRKOWgtT2djZG5oSXJtV2JwZkY4dm5mb0dSUXlLZGhOMWE2dXhyaUVfME9zc0FUTNIB6gJBVV95cUxPWWdlcnJZdlBRYVdYYVM3RUhIQVRKdS1od3B1QUVRZE53bUg5V19uaDlwOTZ3ZUpZZjJXMEJ3bG1nRjZIQW5IczBsUFZIZGd4dXVGWHRmdC1JVmNqTERoQnBjWnhsM3lqZUVtei1SM1NlejJLWjkzUkdzNHVSZS1jQkN3RlRJcVRpVzR1NFh6YWtlc2ZXV09FUmdmbGhqV09HUng0ZkhZY1hDUFYzVmRrcG1hT1gxejFtZll4SVFHblhiNkZJOUQ1QzY1MXVVM3N3UWNLdXBvNllycERPYUpWdEtCTVlWcW5takNrQ0MtUFJPdVlfTUNWLUUwbkJ0VENJRkRCakkzMTdUM3NTVG5vYzFyY3dVM3pmamlHNmpseGxUbFFZdkpxb1ZwMFFtZExHZlBDY3E4WTVaeUJkcWpJMVQ5eWFER29Dd3hZaHVUVVF1bWlxNFVRTGRGdTRyMGNJS0lvSHVYTjhmQQ?oc=5",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-01T06:44:14.000Z",
+     "seen": "2026-12-01T13:11:27.159Z"
     }
    ]
   }
  ],
- "failed": [
-  {
-   "section": "economy",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
