@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:51:26.828Z",
+ "updated": "2026-12-01T17:01:26.983Z",
  "minute": [
   "تراجع سعر صرف الدولار أمام الجنيه المصري في البنوك بالتزامن مع انخفاض سعر الفضة بقيمة 15 جنيهاً.",
   "أظهرت بيانات الخريطة السكانية في مصر تصدر الفئة العمرية من 10 إلى 14 عاماً بنسبة 11.2%.",
@@ -11,45 +11,45 @@
   "model": "gemini-3.8-flash",
   "key": 1,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-01T16:51:26.828Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-01T17:01:26.983Z"
  },
  "markets": [
   {
    "id": "usdegp",
    "name": "الدولار / جنيه",
    "unit": "ج.م",
-   "value": 54.41,
-   "change": null,
-   "asOf": "2026-12-01T00:02:31.000Z",
-   "source": "ExchangeRate-API"
+   "value": 53.89,
+   "change": 1.01,
+   "asOf": "2026-12-01T14:42:56.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5526,
-   "change": null,
-   "asOf": "2026-12-01T16:51:13Z",
+   "value": 5507,
+   "change": 0.1,
+   "asOf": "2026-12-01T16:51:27.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6309,
-   "change": null,
-   "asOf": "2026-12-01T16:51:13Z",
+   "value": 6288,
+   "change": 0.1,
+   "asOf": "2026-12-01T16:51:27.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3610,
-   "change": null,
-   "asOf": "2026-12-01T16:51:13Z",
-   "source": "gold-api.com"
+   "value": 3633,
+   "change": -0.9,
+   "asOf": "2026-12-01T16:51:27.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "egx30",
@@ -58,47 +58,43 @@
    "value": 51440,
    "change": 0.56,
    "asOf": "2026-12-01T12:25:09.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "source": "Yahoo Finance"
   },
   {
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0866,
-   "change": -0.62,
-   "asOf": "2026-12-01T16:41:02.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "value": 1.0861,
+   "change": -0.66,
+   "asOf": "2026-12-01T17:01:03.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 92.3,
-   "change": -3.51,
-   "asOf": "2026-12-01T16:31:28.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "value": 92.22,
+   "change": -3.6,
+   "asOf": "2026-12-01T16:51:20.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
    "name": "S&P 500",
    "unit": "نقطة",
    "value": 7396,
-   "change": 0.69,
-   "asOf": "2026-12-01T16:41:29.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "change": 0.7,
+   "asOf": "2026-12-01T17:01:29.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 60729,
-   "change": 3.4,
-   "asOf": "2026-12-01T16:51:35.424Z",
-   "source": "CoinGecko"
+   "value": 60618,
+   "change": 1.82,
+   "asOf": "2026-12-01T17:01:23.000Z",
+   "source": "Yahoo Finance"
   }
  ],
  "indicators": [
@@ -144,25 +140,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "مسؤول في بورصة لندن يدعو الحكومة للتدخل لإنقاذ مؤشر \"فوتسي 100\"",
-     "url": "https://www.elbalad.news/7201845",
-     "source": "صدى البلد",
-     "time": "2026-12-01T16:51:01.000Z",
-     "seen": "2026-12-01T16:51:26.828Z"
+     "title": "أمطار غزيرة ونشاط رياح.. الأرصاد توجه تحذيرا عاجلا لهذه المحافظات",
+     "url": "https://www.youm7.com/story/2026/12/1/أمطار-غزيرة-ونشاط-رياح-الأرصاد-توجه-تحذيرا-عاجلا-لهذه-المحافظات/7638763",
+     "source": "اليوم السابع",
+     "time": "2026-12-01T17:00:00.000Z",
+     "seen": "2026-12-01T17:01:26.983Z"
     },
     {
-     "title": "وزير السياحة والآثار: مصر تواصل جهودها لاسترداد آثارها التي خرجت بطرق غير مشروعة",
-     "url": "https://www.elbalad.news/7201846",
+     "title": "الفرق بين .. جيلي اي اكس 2 أو بى واى دى دولفن 2027",
+     "url": "https://www.elbalad.news/7201796",
      "source": "صدى البلد",
-     "time": "2026-12-01T16:50:41.000Z",
-     "seen": "2026-12-01T16:51:26.828Z"
+     "time": "2026-12-01T17:00:00.000Z",
+     "seen": "2026-12-01T17:01:26.983Z"
     },
     {
-     "title": "ترامب يعلن موافقة تركيا على التخلي عن منظومات «إس-400» الروسية تمهيداً لتسوية الخلاف مع واشنطن",
-     "url": "https://www.elbalad.news/7201844",
+     "title": "إليسا تخطف الأنظار بفستان بنفسجي.. إطلالة ملكية تجمع بين الجرأة والفخامة",
+     "url": "https://www.elbalad.news/7201189",
      "source": "صدى البلد",
-     "time": "2026-12-01T16:48:59.000Z",
-     "seen": "2026-12-01T16:51:26.828Z"
+     "time": "2026-12-01T17:00:00.000Z",
+     "seen": "2026-12-01T17:01:26.983Z"
+    },
+    {
+     "title": "بعد إعلان تخليها عن المنظومة الروسية.. ترامب يعلن موافقته على منح تركيا مقاتلات إف-35",
+     "url": "https://www.elbalad.news/7201853",
+     "source": "صدى البلد",
+     "time": "2026-12-01T16:58:30.000Z",
+     "seen": "2026-12-01T17:01:26.983Z"
+    },
+    {
+     "title": "توافق مصري تونسي.. وتحركات دبلوماسية مكثفة لخفض التصعيد.. أبرز عناوين اليوم السابع غدا",
+     "url": "https://www.youm7.com/story/2026/12/1/توافق-مصري-تونسي-وتحركات-دبلوماسية-مكثفة-لخفض-التصعيد-أبرز-عناوين/7639748",
+     "source": "اليوم السابع",
+     "time": "2026-12-01T16:57:00.000Z",
+     "seen": "2026-12-01T17:01:26.983Z"
     },
     {
      "title": "مفتي الجمهورية يتوجه إلى ماليزيا للمشاركة في مؤتمر مجمع الفقه الإسلامي",
@@ -170,20 +180,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-01T16:38:00.000Z",
      "seen": "2026-12-01T16:41:26.480Z"
-    },
-    {
-     "title": "تفاصيل التقديم للندب للعمل فى النيابة العامة (إنفوجراف)",
-     "url": "https://www.youm7.com/story/2026/12/1/تفاصيل-التقديم-للندب-للعمل-فى-النيابة-العامة-إنفوجراف/7639714",
-     "source": "اليوم السابع",
-     "time": "2026-12-01T16:32:00.000Z",
-     "seen": "2026-12-01T16:41:26.480Z"
-    },
-    {
-     "title": "عدم استقرار .. اضطراب بالملاحة وسرعة الرياح 70 كم وارتفاع الأمواج 4 أمتار",
-     "url": "https://www.youm7.com/story/2026/12/1/عدم-استقرار-اضطراب-بالملاحة-وسرعة-الرياح-70-كم-وارتفاع-الأمواج/7638745",
-     "source": "اليوم السابع",
-     "time": "2026-12-01T16:13:00.000Z",
-     "seen": "2026-12-01T16:21:26.314Z"
     },
     {
      "title": "رئيس الوزراء يستعرض الموقف التنفيذي للمشروعات التنموية والسياحية بمحافظة البحر الأحمر",
@@ -381,6 +377,13 @@
      "seen": "2026-12-01T16:41:26.480Z"
     },
     {
+     "title": "الرياضة أم الطعام الصحي... أيهما يطيل العمر أكثر؟",
+     "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQXzFaVnFkaGVydkFmVjQzNlFsMHZQWE5STVh6RTRJdEZVZHJQdEg4NEI2aTM0YVk2Yk5sMUMtMGc4dnVCa3RIX09LTHQtUEFIcDV1OHhKSGE5emtVVEV5Tk1Ua3NwMmdZZDVGTmFwVzNDSVllY1JGNXhaYWdjM1VkbllaOTFLZ3ViaWxjZ21leFFOa0cyMldvUjFXeVpFRnQzWDF0TGlHdVBFQ1NlQXFhYlRnRzZGbnhxaEJPVXFJd0FPUURlSjZqbmM1blVod01mcjd6TXQ0eFZ2LThickZDaTJ3ejNmQk9YY2I4ZzhIckVXeGc1WFZiYlIyNXlSai01dXdxY3RMS0t1OTNjc0FEZGh2SEtFUVVsbl9oNzAwdUt0aUprSlR5WHAxVFBoX3VsckNwbU5oNTFkRllqdjNBb0pRclgtWk1PbEN6LUlock5fcU1PN2pWMmpwa3o0dWJPei1TdDdiSFY3cXRFRGIxN0o2QUt0MEVscEdJU2REeVdwSHNHcXVVZFFnSTBtcmllRU1PU0lnRHVHcV9UM2VQam9ydw?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-01T16:23:53.000Z",
+     "seen": "2026-12-01T17:01:26.983Z"
+    },
+    {
      "title": "فيديو منسوب لـ\"فشل الحوثيين في إطلاق صاروخ باليستي\".. ما حقيقته؟",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/01/old-video-circulating-claims-houthis-ballistic-missile-failed-launch",
      "source": "CNN بالعربية",
@@ -442,13 +445,6 @@
      "source": "BBC عربي",
      "time": "2026-12-01T14:30:38.000Z",
      "seen": "2026-12-01T14:41:26.804Z"
-    },
-    {
-     "title": "أطباء وهميون على السوشيال ميديا: كيف تُسوَّق منتجات مريبة باسم الطب؟",
-     "url": "https://www.dw.com/ar/أطباء-وهميون-على-السوشيال-ميديا-كيف-تُسوَّق-منتجات-مريبة-باسم-الطب؟/a-80107793?maca=ara-rss-ar-all-1125-rdf",
-     "source": "DW عربية",
-     "time": "2026-12-01T14:15:00.000Z",
-     "seen": "2026-12-01T14:31:26.221Z"
     }
    ]
   },
@@ -565,10 +561,5 @@
   }
  ],
  "failed": [],
- "marketErrors": [
-  "brent: HTTP 429",
-  "eurusd: HTTP 429",
-  "sp500: HTTP 429",
-  "egx30: HTTP 429"
- ]
+ "marketErrors": []
 }
