@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:00:06.129Z",
+ "updated": "2026-12-01T02:00:29.746Z",
  "minute": [
   "شهدت الأسواق المالية استقرارًا في سعر صرف الدولار أمام الجنيه المصري وثباتًا في أسعار الذهب عالميًا.",
   "يستهدف قطاع الملابس الجاهزة جذب استثمارات صينية بقيمة 450 مليون دولار بحلول عام 2027.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 1,
   "impacts": 8,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-01T02:00:06.129Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-01T02:00:29.746Z"
  },
  "markets": [
   {
@@ -28,27 +28,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5537,
-   "change": 1.37,
-   "asOf": "2026-12-01T01:50:12.000Z",
+   "value": 5541,
+   "change": 0.71,
+   "asOf": "2026-12-01T01:52:09.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6322,
-   "change": 1.37,
-   "asOf": "2026-12-01T01:50:12.000Z",
+   "value": 6326,
+   "change": 0.71,
+   "asOf": "2026-12-01T01:52:09.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3623,
-   "change": -0.46,
-   "asOf": "2026-12-01T01:50:12.000Z",
+   "value": 3625,
+   "change": -1.1,
+   "asOf": "2026-12-01T01:52:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -64,9 +64,9 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0893,
-   "change": -0.37,
-   "asOf": "2026-12-01T02:00:02.000Z",
+   "value": 1.0894,
+   "change": -0.36,
+   "asOf": "2026-12-01T02:02:02.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -91,9 +91,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59310,
-   "change": -1.08,
-   "asOf": "2026-12-01T02:00:09.000Z",
+   "value": 59282,
+   "change": -1.13,
+   "asOf": "2026-12-01T02:02:04.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -140,6 +140,20 @@
    "title": "مصر",
    "items": [
     {
+     "title": "من الأديرة إلى الأوقاف والمجلس الاستشارى.. 9 جهات يرأسها البابا",
+     "url": "https://www.youm7.com/story/2026/12/1/من-الأديرة-إلى-الأوقاف-والمجلس-الاستشارى-9-جهات-يرأسها-البابا/7638121",
+     "source": "اليوم السابع",
+     "time": "2026-12-01T02:00:00.000Z",
+     "seen": "2026-12-01T02:00:29.746Z"
+    },
+    {
+     "title": "وزير الزراعة: دعم 30% على الميكنة الزراعية والآلات والمعدات للمزارعين",
+     "url": "https://www.youm7.com/story/2026/12/1/وزير-الزراعة-دعم-30-على-الميكنة-الزراعية-والآلات-والمعدات-للمزارعين/7638041",
+     "source": "اليوم السابع",
+     "time": "2026-12-01T02:00:00.000Z",
+     "seen": "2026-12-01T02:00:29.746Z"
+    },
+    {
      "title": "أحمد عبد الباسط يكشف حقيقة حصول عموتة على شرط جزائي راتب 6 أشهر من الأهلي",
      "url": "https://www.elbalad.news/7200912",
      "source": "صدى البلد",
@@ -182,24 +196,17 @@
      "seen": "2026-12-01T01:10:06.064Z"
     },
     {
-     "title": "مقتل 6 أشخاص في ضربة أمريكية استهدفت زورق مخدرات بالكاريبي",
-     "url": "https://www.youm7.com/story/2026/12/1/مقتل-6-أشخاص-في-ضربة-أمريكية-استهدفت-زورق-مخدرات-بالكاريبي/7638661",
-     "source": "اليوم السابع",
-     "time": "2026-12-01T00:57:00.000Z",
-     "seen": "2026-12-01T01:10:06.064Z"
+     "title": "«متحدث الوزراء» يكشف هدف زيارة «مدبولي» لرئيس مجلس النواب",
+     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNLTYycHFSUUFyLVFmdUxseERVYk1wem9sbDhoOUp0TThYZEp5V0h6RnJyRVo3R0NaVE9SYUZnUGJZTVZoOFpCaWY5SElYbFB0Wl9sMlFkWG5Gb2k5Z2dqb1NyWDI4T256bFpZMi1fZHBrbTZ0LTJ2eEhGNDlJb0hidHRxRE13bS1zTlBTTGpvZFdVZU5fMDNiZHBBUnI5dW5EUWdxdUU2WUFGbG1tRUZYQkYydXpfajlJelU2MDRiMnVmNkVFS2NrWDB6ZkdtZFJ1SDQ5RWV3LVpyVUV4MTB0VlBCZVZrMlFLMndHa0RwVEVnRWlLRVg3TnU5V29OSEdteWQtLUZIVC1HTXRZS2RrOVFYMDBld0NPaUpQZGVaSG9aTFJnVDkxQWVQV1YzMnNEUG40M29BUG9ZRGxNc2tiQkktczdhRzYzdThRLWdZbWhaR0tVSlc1R3R4aG5iVldRVGFkWGdwTW9YQk5UX2FJag?oc=5",
+     "source": "بوابة أخبار اليوم الإلكترونية",
+     "time": "2026-12-01T00:33:45.000Z",
+     "seen": "2026-11-30T20:08:46.353Z"
     },
     {
      "title": "مدبولي: الرئيس السيسي وجه بإطلاعه أولًا بأول على إجراءات التعامل مع حادث الطريق دائري الوراق",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE93Y2ZjeWp2TFBXSURpU2tENnI5NGoyWC1LemRteFdaOG1aaHRFdWllbWhIamxTSS1VOHJUckQ2WEdfaFZC?oc=5",
      "source": "جريدة الدستور",
      "time": "2026-12-01T00:06:17.000Z",
-     "seen": "2026-12-01T00:10:05.659Z"
-    },
-    {
-     "title": "فرص عمل حتى سن الـ50.. 1410 وظيفة في أمن ونقل الأموال بالمحافظات",
-     "url": "https://www.youm7.com/story/2026/12/1/فرص-عمل-حتى-سن-الـ50-1410-وظيفة-في-أمن-ونقل/7638098",
-     "source": "اليوم السابع",
-     "time": "2026-12-01T00:00:00.000Z",
      "seen": "2026-12-01T00:10:05.659Z"
     },
     {
@@ -215,13 +222,6 @@
      "source": "Masrawy",
      "time": "2026-11-30T20:25:08.000Z",
      "seen": "2026-11-30T23:30:05.724Z"
-    },
-    {
-     "title": "«متحدث الوزراء» يكشف هدف زيارة «مدبولي» لرئيس مجلس النواب",
-     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNLTYycHFSUUFyLVFmdUxseERVYk1wem9sbDhoOUp0TThYZEp5V0h6RnJyRVo3R0NaVE9SYUZnUGJZTVZoOFpCaWY5SElYbFB0Wl9sMlFkWG5Gb2k5Z2dqb1NyWDI4T256bFpZMi1fZHBrbTZ0LTJ2eEhGNDlJb0hidHRxRE13bS1zTlBTTGpvZFdVZU5fMDNiZHBBUnI5dW5EUWdxdUU2WUFGbG1tRUZYQkYydXpfajlJelU2MDRiMnVmNkVFS2NrWDB6ZkdtZFJ1SDQ5RWV3LVpyVUV4MTB0VlBCZVZrMlFLMndHa0RwVEVnRWlLRVg3TnU5V29OSEdteWQtLUZIVC1HTXRZS2RrOVFYMDBld0NPaUpQZGVaSG9aTFJnVDkxQWVQV1YzMnNEUG40M29BUG9ZRGxNc2tiQkktczdhRzYzdThRLWdZbWhaR0tVSlc1R3R4aG5iVldRVGFkWGdwTW9YQk5UX2FJag?oc=5",
-     "source": "بوابة أخبار اليوم الإلكترونية",
-     "time": "2026-11-30T19:58:16.000Z",
-     "seen": "2026-11-30T20:08:46.353Z"
     },
     {
      "title": "هدى الإتربي: أطالب بمعاملتي كإنسانة كاملة الكرامة لا كجسد مستباح للتعليقات",
@@ -259,10 +259,10 @@
     },
     {
      "title": "سعر الدولار على مدار الساعة.. 54.37 جنيه شراء الأخضر فى البنك الأهلى المصرى",
-     "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNLWNJa2s0NldpWVdrZ2ZzTFZSbDBadW1mUFppQmZTWW1oR2RpZ2libDVkWmRESzZ1QlZncTFyT3JOMmZsazM2R054bWtUWks1Qkx3RU9udnUxVHZpbzMwTHZIMWFVLXFMLS15c1padEdyTGdtbFhrZXFVMVdxS1JmSV80NFZBcl92c3BYM24xNE9sNXB5ZHZ0WkxPYWVjWUpocU9yY1Juano1X3NQWjdCVTZRWmxCNEhMUEdSLTl5TUVISTNUYUZJMXNoYkh0aVdUckNzNElDeEs4cW9vYU54MFlPVTFidjdNNEx0U05SZG1pOGIzWXEyNExGd1N6dG1ZV3VhVXBPZzNta0RDVUtNaDE2MXpCSmRoZndMOUg5cjJmc1RFWUJMTW1pMUtUZC1ILXJITzVUdXJQdFdEaFR5NDlXOUhDVjNhTkd1NFZvZXVxZTNZOGVieDNtcUpZdzdWUk1Kcy15cXFwalhDTV9RT1RwdGVUclB6OUl4SUo3Q05JX25ORkdiZ1FMV1dfLWFyR2Jr0gGOA0FVX3lxTE9qdlNMOUlKWmFHRDFCWEhndXp1aklNMkIyYUF0Z0Jkb2JyN1d1UXRBc2E1SlFVa1dSS0hLWWlMRzFUT2toblZTSk1zWXJXRFNuWUtQTVFJMTc0ZmQ2WVVOWTBDSXlfeVFjYVZfd3NDWW1qLUpqZEdKMEJ1Z2o4UGFxUnliZ0NqbUsxeVotaTVjY0x6VUtKejdTM2I5NW1qMi1adVJldlItWDItbzhUUlByMDhKT1J2TWMzUm1OXzVTZUJYYkVkRVN5UHFUT1dWalNRWkVsd1NtaHkzMzZaMkZNWkRwVXpMYll6YVhoQ2NPM29lSDg3ZDZ1V0hRdDR3VkFHV0trRWpINFN1NFEtVDJhSFhuQkVvU0ZMNFRsWi1FYWtqRy1UNFRDMldISzRaRVZwZzItcHBKLTJkT1o3OXlOLURNX0ZIVmtxRTFjT0lZTmlIY1hQT0xHZ1dLanI0Ym5BT3pNMEhTWklnSTYteVVaOHdTVFlabDRHN18xTFQ1N1E2c3NqVmlkWmo3ZGdB?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPanZTTDlJSlphR0QxQlhIZ3V6dWpJTTJCMmFBdGdCZG9icjdXdVF0QXNhNUpRVWtXUktIS1lpTEcxVE9raG5WU0pNc1lyV0RTbllLUE1RSTE3NGZkNllVTlkwQ0l5X3lRY2FWX3dzQ1ltai1KamRHSjBCdWdqOFBhcVJ5YmdDam1LMXlaLWk1Y2NMelVLSno3UzNiOTVtajItWnVSZXZSLVgyLW84VFJQcjA4Sk9Sdk1jM1JtTl81U2VCWGJFZEVTeVBxVE9XVmpTUVpFbHdTbWh5MzM2WjJGTVpEcFV6TGJZemFYaENjTzNvZUg4N2Q2dVdIUXQ0d1ZBR1dLa0VqSDRTdTRRLVQyYUhYbkJFb1NGTDRUbFotRWFrakctVDRUQzJXSEs0WkVWcGcyLXBwSi0yZE9aNzl5Ti1ETV9GSFZrcUUxY09JWU5pSGNYUE9MR2dXS2pyNGJuQU96TTBIU1pJZ0k2LXlVWjh3U1RZWmw0RzdfMUxUNTdRNnNzalZpZFpqN2RnQdIBjgNBVV95cUxPanZTTDlJSlphR0QxQlhIZ3V6dWpJTTJCMmFBdGdCZG9icjdXdVF0QXNhNUpRVWtXUktIS1lpTEcxVE9raG5WU0pNc1lyV0RTbllLUE1RSTE3NGZkNllVTlkwQ0l5X3lRY2FWX3dzQ1ltai1KamRHSjBCdWdqOFBhcVJ5YmdDam1LMXlaLWk1Y2NMelVLSno3UzNiOTVtajItWnVSZXZSLVgyLW84VFJQcjA4Sk9Sdk1jM1JtTl81U2VCWGJFZEVTeVBxVE9XVmpTUVpFbHdTbWh5MzM2WjJGTVpEcFV6TGJZemFYaENjTzNvZUg4N2Q2dVdIUXQ0d1ZBR1dLa0VqSDRTdTRRLVQyYUhYbkJFb1NGTDRUbFotRWFrakctVDRUQzJXSEs0WkVWcGcyLXBwSi0yZE9aNzl5Ti1ETV9GSFZrcUUxY09JWU5pSGNYUE9MR2dXS2pyNGJuQU96TTBIU1pJZ0k2LXlVWjh3U1RZWmw0RzdfMUxUNTdRNnNzalZpZFpqN2RnQQ?oc=5",
      "source": "اليوم السابع",
-     "time": "2026-12-01T00:00:00.000Z",
-     "seen": "2026-12-01T00:10:05.659Z"
+     "time": "2026-12-01T00:01:24.000Z",
+     "seen": "2026-12-01T02:00:29.746Z"
     },
     {
      "title": "«سى آى للتمويل العقاري» تخطط لإصدار سندات توريق بقيمة مليار جنيه يناير المقبل",
