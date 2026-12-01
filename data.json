@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:20:06.062Z",
+ "updated": "2026-12-01T00:30:05.509Z",
  "minute": [
   "شهدت الأسواق المالية استقرارًا في سعر صرف الدولار أمام الجنيه المصري وثباتًا في أسعار الذهب عالميًا.",
   "يستهدف قطاع الملابس الجاهزة جذب استثمارات صينية بقيمة 450 مليون دولار بحلول عام 2027.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 1,
   "impacts": 8,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-01T00:20:06.062Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-01T00:30:05.509Z"
  },
  "markets": [
   {
@@ -28,27 +28,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5553,
-   "change": -1.01,
-   "asOf": "2026-12-01T00:10:41.000Z",
+   "value": 5558,
+   "change": -0.93,
+   "asOf": "2026-12-01T00:20:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6340,
-   "change": -1.01,
-   "asOf": "2026-12-01T00:10:41.000Z",
+   "value": 6345,
+   "change": -0.93,
+   "asOf": "2026-12-01T00:20:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3633,
-   "change": -0.17,
-   "asOf": "2026-12-01T00:10:41.000Z",
+   "value": 3636,
+   "change": -0.09,
+   "asOf": "2026-12-01T00:20:03.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -64,9 +64,9 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0889,
-   "change": -0.4,
-   "asOf": "2026-12-01T00:20:00.000Z",
+   "value": 1.0886,
+   "change": -0.43,
+   "asOf": "2026-12-01T00:30:00.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -91,9 +91,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59385,
-   "change": -0.96,
-   "asOf": "2026-12-01T00:20:40.000Z",
+   "value": 59227,
+   "change": -1.22,
+   "asOf": "2026-12-01T00:30:07.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -140,25 +140,32 @@
    "title": "مصر",
    "items": [
     {
+     "title": "القبض على طرفي مشاجرة بالأسلحة البيضاء بالقليوبية.. وهذه عقوبتهم بالقانون",
+     "url": "https://www.elbalad.news/7198978",
+     "source": "صدى البلد",
+     "time": "2026-12-01T00:25:00.000Z",
+     "seen": "2026-12-01T00:30:05.509Z"
+    },
+    {
+     "title": "نجوم الزمالك القدامى يرفضون إجراءات شركة الكرة.. ويحذرون: لا للتفريط في تاريخ النادي",
+     "url": "https://www.elbalad.news/7200901",
+     "source": "صدى البلد",
+     "time": "2026-12-01T00:21:04.000Z",
+     "seen": "2026-12-01T00:30:05.509Z"
+    },
+    {
+     "title": "مدبولي: فداحة ضحايا حوادث الطرق الأخيرة تفرض التحرك للحد منها",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9NNGdYamktWml0aksxNTFFSWJLb0N5am5KQ05KUU5raW5YM3dLSFpCTldsRWstV3Z3Sm5zbUNWODNSMjFD?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-01T00:20:28.000Z",
+     "seen": "2026-11-30T23:00:05.631Z"
+    },
+    {
      "title": "مريم الجندي: غنيت أمام الرئيس السيسي .. والكمان علمني أشوف الدنيا بقلبي",
      "url": "https://www.elbalad.news/7200872",
      "source": "صدى البلد",
      "time": "2026-12-01T00:18:55.000Z",
      "seen": "2026-12-01T00:20:06.062Z"
-    },
-    {
-     "title": "لجنة التعليم تناقش طلب الإحاطة بشأن تخفيف مناهج الهوية لطلاب الشهادات الدولية",
-     "url": "https://www.elbalad.news/7200859",
-     "source": "صدى البلد",
-     "time": "2026-12-01T00:11:08.000Z",
-     "seen": "2026-12-01T00:20:06.062Z"
-    },
-    {
-     "title": "وزير الخزانة الأمريكي: انهيار بنك إيراني خاضع للعقوبات في بريطانيا",
-     "url": "https://www.elbalad.news/7200905",
-     "source": "صدى البلد",
-     "time": "2026-12-01T00:07:30.000Z",
-     "seen": "2026-12-01T00:10:05.659Z"
     },
     {
      "title": "مدبولي: الرئيس السيسي وجه بإطلاعه أولًا بأول على إجراءات التعامل مع حادث الطريق دائري الوراق",
@@ -194,13 +201,6 @@
      "source": "اليوم السابع",
      "time": "2026-11-30T23:00:00.000Z",
      "seen": "2026-11-30T23:10:05.227Z"
-    },
-    {
-     "title": "مدبولي: فداحة ضحايا حوادث الطرق الأخيرة تفرض التحرك للحد منها",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9NNGdYamktWml0aksxNTFFSWJLb0N5am5KQ05KUU5raW5YM3dLSFpCTldsRWstV3Z3Sm5zbUNWODNSMjFD?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-11-30T22:50:28.000Z",
-     "seen": "2026-11-30T23:00:05.631Z"
     },
     {
      "title": "ترجيحات بغرق سفينة روسية قبالة سواحل مصر.. وحديث عن \"هجوم\"",
@@ -244,6 +244,13 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "«الدولية» لتصنيع أنظمة مكافحة الحرائق تستثمر مليار جنيه فى مصنع بـ”العبور”",
+     "url": "https://alborsaanews.com/2026/12/01/2010260",
+     "source": "البورصة",
+     "time": "2026-12-01T00:02:19.000Z",
+     "seen": "2026-12-01T00:30:05.509Z"
+    },
+    {
      "title": "سعر الدولار على مدار الساعة.. 54.37 جنيه شراء الأخضر فى البنك الأهلى المصرى",
      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNLWNJa2s0NldpWVdrZ2ZzTFZSbDBadW1mUFppQmZTWW1oR2RpZ2libDVkWmRESzZ1QlZncTFyT3JOMmZsazM2R054bWtUWks1Qkx3RU9udnUxVHZpbzMwTHZIMWFVLXFMLS15c1padEdyTGdtbFhrZXFVMVdxS1JmSV80NFZBcl92c3BYM24xNE9sNXB5ZHZ0WkxPYWVjWUpocU9yY1Juano1X3NQWjdCVTZRWmxCNEhMUEdSLTl5TUVISTNUYUZJMXNoYkh0aVdUckNzNElDeEs4cW9vYU54MFlPVTFidjdNNEx0U05SZG1pOGIzWXEyNExGd1N6dG1ZV3VhVXBPZzNta0RDVUtNaDE2MXpCSmRoZndMOUg5cjJmc1RFWUJMTW1pMUtUZC1ILXJITzVUdXJQdFdEaFR5NDlXOUhDVjNhTkd1NFZvZXVxZTNZOGVieDNtcUpZdzdWUk1Kcy15cXFwalhDTV9RT1RwdGVUclB6OUl4SUo3Q05JX25ORkdiZ1FMV1dfLWFyR2Jr0gGOA0FVX3lxTE9qdlNMOUlKWmFHRDFCWEhndXp1aklNMkIyYUF0Z0Jkb2JyN1d1UXRBc2E1SlFVa1dSS0hLWWlMRzFUT2toblZTSk1zWXJXRFNuWUtQTVFJMTc0ZmQ2WVVOWTBDSXlfeVFjYVZfd3NDWW1qLUpqZEdKMEJ1Z2o4UGFxUnliZ0NqbUsxeVotaTVjY0x6VUtKejdTM2I5NW1qMi1adVJldlItWDItbzhUUlByMDhKT1J2TWMzUm1OXzVTZUJYYkVkRVN5UHFUT1dWalNRWkVsd1NtaHkzMzZaMkZNWkRwVXpMYll6YVhoQ2NPM29lSDg3ZDZ1V0hRdDR3VkFHV0trRWpINFN1NFEtVDJhSFhuQkVvU0ZMNFRsWi1FYWtqRy1UNFRDMldISzRaRVZwZzItcHBKLTJkT1o3OXlOLURNX0ZIVmtxRTFjT0lZTmlIY1hQT0xHZ1dLanI0Ym5BT3pNMEhTWklnSTYteVVaOHdTVFlabDRHN18xTFQ1N1E2c3NqVmlkWmo3ZGdB?oc=5",
      "source": "اليوم السابع",
@@ -251,12 +258,18 @@
      "seen": "2026-12-01T00:10:05.659Z"
     },
     {
-     "title": "«الملابس الجاهزة» تستهدف جذب 450 مليون دولار استثمارات صينية خلال 2027",
-     "url": "https://alborsaanews.com/2026/12/01/2010310",
+     "title": "«سى آى للتمويل العقاري» تخطط لإصدار سندات توريق بقيمة مليار جنيه يناير المقبل",
+     "url": "https://alborsaanews.com/2026/12/01/2010263",
      "source": "البورصة",
-     "time": "2026-11-30T23:03:37.000Z",
-     "seen": "2026-11-30T23:20:06.150Z",
-     "impact": "يهم المستثمرين في مصر لكونه يشير إلى فرص نمو وتوسع في قطاع النسيج عبر استثمارات أجنبية مستهدفة."
+     "time": "2026-11-30T23:55:42.000Z",
+     "seen": "2026-12-01T00:30:05.509Z"
+    },
+    {
+     "title": "«التوفيق للتأجير التمويلي» تستهدف ضخ 9 مليارات جنيه تمويلات بنهاية العام",
+     "url": "https://alborsaanews.com/2026/12/01/2010272",
+     "source": "البورصة",
+     "time": "2026-11-30T23:50:29.000Z",
+     "seen": "2026-12-01T00:30:05.509Z"
     },
     {
      "title": "حذاري من شراء الذهب إلا بعد تحقق هدا الشرط..توقعات الذهب",
@@ -290,25 +303,11 @@
      "impact": "يسهم في مساعدة المواطنين والمستثمرين على متابعة التحديثات اللحظية لأسعار الصرف بالبنوك لإدارة التعاملات المالية."
     },
     {
-     "title": "محيي الدين: مصر مؤهلة لتكون مركزًا إقليميًا للطاقة المتجددة والخدمات التكنولوجية",
-     "url": "https://alborsaanews.com/2026/11/30/2010334",
-     "source": "البورصة",
-     "time": "2026-11-30T21:10:59.000Z",
-     "seen": "2026-11-30T22:20:05.231Z"
-    },
-    {
      "title": "مصر تبيع أذون خزانة دولارية بـ926 مليون دولار",
      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOUXgwNEd4eVJEZllxSHNKVURKbGtCeVRXOHpoYVQ2Q1RRMnJYVUV2U3dybHdnYkNUTF8zcjV5OXdENXdpTUEtTXZfUFVXOWNYM0Z4Zl9qOTQ0OGlTcW8yMnVUSkVrWGk1M2RKOVFuVHVZY0JhQTRTWXVHWG1Tek1yYVpCS283YndLOWJYSVVfMWNFcjR3MzlHT01CT0Q4SE02a0JvcERILVZyTTdhaHBhYWdKdUlCUDNzUkFWS0lNblY3NzFqaDREaC1WVnVUclZ1b2hIZDViZ2lTZ3owcm9fWmtyb1BfcUdJRU9ITzNmVHJ5MVpZN3pMUVFqNnNJTmNsSl9WVWtpZnhKdzI0d0JUNlhYOTBIa2NvQ3VCdUI0M3QxZXZ1Z2VySjBNcFNTazlKN2FlZ2tWN1ZVbnlZNnZYQ09LRkFpZU55clZfd0xVZ0d0cURYME1VdDI3WFFWUTVYelFRYUVOamdWLXZvNXNia1hiR0xWQU9VSTR0dElrOUxxNlR6U2plb20tREk2VEZ3a3R4MEFaX0F2LVE2RlQ4U1RJcElZWDQ?oc=5",
      "source": "الشرق الأوسط",
      "time": "2026-11-30T20:15:42.000Z",
      "seen": "2026-11-30T18:18:46.903Z"
-    },
-    {
-     "title": "كيف تستدرج روسيا عمال جنوب شرق آسيا للقتال في أوكرانيا؟",
-     "url": "https://alborsaanews.com/2026/11/30/2010267",
-     "source": "البورصة",
-     "time": "2026-11-30T20:05:42.000Z",
-     "seen": "2026-11-30T21:20:05.332Z"
     },
     {
      "title": "سعر الدولار تحت سقف الـ55 جنيها فى البنوك اليوم الإثنين",
@@ -418,7 +417,7 @@
      "title": "الرياضة أم الطعام الصحي... أيهما يطيل العمر أكثر؟",
      "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQXzFaVnFkaGVydkFmVjQzNlFsMHZQWE5STVh6RTRJdEZVZHJQdEg4NEI2aTM0YVk2Yk5sMUMtMGc4dnVCa3RIX09LTHQtUEFIcDV1OHhKSGE5emtVVEV5Tk1Ua3NwMmdZZDVGTmFwVzNDSVllY1JGNXhaYWdjM1VkbllaOTFLZ3ViaWxjZ21leFFOa0cyMldvUjFXeVpFRnQzWDF0TGlHdVBFQ1NlQXFhYlRnRzZGbnhxaEJPVXFJd0FPUURlSjZqbmM1blVod01mcjd6TXQ0eFZ2LThickZDaTJ3ejNmQk9YY2I4ZzhIckVXeGc1WFZiYlIyNXlSai01dXdxY3RMS0t1OTNjc0FEZGh2SEtFUVVsbl9oNzAwdUt0aUprSlR5WHAxVFBoX3VsckNwbU5oNTFkRllqdjNBb0pRclgtWk1PbEN6LUlock5fcU1PN2pWMmpwa3o0dWJPei1TdDdiSFY3cXRFRGIxN0o2QUt0MEVscEdJU2REeVdwSHNHcXVVZFFnSTBtcmllRU1PU0lnRHVHcV9UM2VQam9ydw?oc=5",
      "source": "الشرق الأوسط",
-     "time": "2026-11-30T21:27:33.000Z",
+     "time": "2026-11-30T21:27:18.000Z",
      "seen": "2026-11-30T21:30:06.010Z"
     },
     {
