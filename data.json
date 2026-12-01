@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:41:00.868Z",
+ "updated": "2026-12-01T11:51:00.574Z",
  "minute": [
   "استقر سعر صرف الدولار مقابل الجنيه في البنوك المصرية، بينما سجل سعر صرف اليورو تراجعاً في بداية التعاملات.",
   "تستعد شركة إيركايرو لتسيير رحلات جوية مباشرة إلى سوريا، بالتزامن مع تنفيذ مشروع متكامل لمعالجة المخلفات الصلبة في مطروح.",
@@ -10,53 +10,53 @@
   "model": "gemini-3.8-flash",
   "key": 1,
   "impacts": 7,
-  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-01T11:41:00.868Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-01T11:51:00.574Z"
  },
  "markets": [
   {
    "id": "usdegp",
    "name": "الدولار / جنيه",
    "unit": "ج.م",
-   "value": 53.98,
-   "change": 1.18,
-   "asOf": "2026-12-01T11:42:15.000Z",
+   "value": 54,
+   "change": 1.22,
+   "asOf": "2026-12-01T11:52:36.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5607,
-   "change": 1.91,
-   "asOf": "2026-12-01T11:32:13.000Z",
+   "value": 5614,
+   "change": 2.04,
+   "asOf": "2026-12-01T11:43:00.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6402,
-   "change": 1.91,
-   "asOf": "2026-12-01T11:32:13.000Z",
+   "value": 6410,
+   "change": 2.04,
+   "asOf": "2026-12-01T11:43:00.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3692,
-   "change": 0.72,
-   "asOf": "2026-12-01T11:32:13.000Z",
+   "value": 3696,
+   "change": 0.81,
+   "asOf": "2026-12-01T11:43:00.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "egx30",
    "name": "البورصة المصرية EGX30",
    "unit": "نقطة",
-   "value": 51483,
-   "change": 0.65,
-   "asOf": "2026-12-01T11:27:17.000Z",
+   "value": 51469,
+   "change": 0.62,
+   "asOf": "2026-12-01T11:37:57.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -65,16 +65,16 @@
    "unit": "$",
    "value": 1.0922,
    "change": -0.1,
-   "asOf": "2026-12-01T11:42:00.000Z",
+   "asOf": "2026-12-01T11:53:00.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 89.25,
-   "change": -6.7,
-   "asOf": "2026-12-01T11:32:04.000Z",
+   "value": 89.38,
+   "change": -6.56,
+   "asOf": "2026-12-01T11:42:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 61234,
-   "change": 2.85,
-   "asOf": "2026-12-01T11:42:17.000Z",
+   "value": 61144,
+   "change": 2.7,
+   "asOf": "2026-12-01T11:52:59.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -139,39 +139,60 @@
    "title": "مصر",
    "items": [
     {
-     "title": "السعيد عمارة يطالب التضامن بتقرير عن ضحايا الوراق والمصابين والمتضررين",
-     "url": "https://www.elbalad.news/7201372",
-     "source": "صدى البلد",
-     "time": "2026-12-01T11:40:52.000Z",
-     "seen": "2026-12-01T11:41:00.868Z"
+     "title": "بعد غياب مدبولي عن جلسة النواب لمناقشة حادث الوراق.. أحمد بلال البرلسي: أين رئيس الوزراء من مصاب 100 مليون مصري؟",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ3lxRUZodEQ2Vy00aVpjZnF2SkFITTViRXA4UnM5LU02MDgzTGJSUUpBZEZPLV85NHJNVUtxR2dINHRILUoySzZsZ1hBMlZ2ZGIyVm15ZGtlTGwwOEh1djlhb3dOa0FXdEVPZDRIdk1RbHdPdlJ0Q3pLS1JQOWVwak1oS2FYUVc3dEVtd216Ti1MYXI3SV96Z3ozc3poQ2VWVEI1UmswRQ?oc=5",
+     "source": "بوابة الشروق",
+     "time": "2026-12-01T11:48:55.000Z",
+     "seen": "2026-12-01T11:51:00.574Z"
     },
     {
-     "title": "اتحاد الغرف السياحية يبحث إطلاق مبادرة للحد من حوادث الطرق اعتمادا على المركز الأحدث بالمنطقة",
-     "url": "https://www.elbalad.news/7201367",
+     "title": "طارق الملا: الهيئة العامة للبترول تراجع مواصفات شاحنات نقل الوقود وتوقف غير المطابق منها",
+     "url": "https://www.elbalad.news/7201378",
      "source": "صدى البلد",
-     "time": "2026-12-01T11:40:27.000Z",
-     "seen": "2026-12-01T11:41:00.868Z"
+     "time": "2026-12-01T11:48:09.000Z",
+     "seen": "2026-12-01T11:51:00.574Z"
     },
     {
-     "title": "روان العربي تُقصي المصنفة الأولى عالمياً وتبلغ ربع نهائي بطولة هونغ كونغ المفتوحة للإسكواش 2026",
-     "url": "https://www.elbalad.news/7201370",
-     "source": "صدى البلد",
-     "time": "2026-12-01T11:40:07.000Z",
-     "seen": "2026-12-01T11:41:00.868Z"
-    },
-    {
-     "title": "الصحة العالمية: انخفاض إصابات الإيدز بنسبة 42% والوفيات 57% منذ 2010",
-     "url": "https://www.youm7.com/story/2026/12/1/الصحة-العالمية-انخفاض-إصابات-الإيدز-بنسبة-42-والوفيات-57-منذ/7639200",
+     "title": "طالبة مصرية تفوز بمسابقة دولية في اليابان بمشروع للكشف المبكر عن الأنيميا",
+     "url": "https://www.youm7.com/story/2026/12/1/طالبة-مصرية-تفوز-بمسابقة-دولية-في-اليابان-بمشروع-للكشف-المبكر/7639255",
      "source": "اليوم السابع",
-     "time": "2026-12-01T11:36:00.000Z",
-     "seen": "2026-12-01T11:41:00.868Z"
+     "time": "2026-12-01T11:48:00.000Z",
+     "seen": "2026-12-01T11:51:00.574Z"
     },
     {
-     "title": "\"رئيس شئون المديريات\" يتفقد الجمعيات الزراعية بالغربية لمتابعة صرف الأسمدة",
-     "url": "https://www.youm7.com/story/2026/12/1/رئيس-شئون-المديريات-يتفقد-الجمعيات-الزراعية-بالغربية-لمتابعة-صرف-الأسمدة/7639169",
+     "title": "نائب مطالبًا برحيل الحكومة: الشعب فقد الثقة في مدبولي ورجاله",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBueGZ0SkdJTWVIeHBUVHNwUGdRUjV1RnpwaG93V2tXeEFhcDhGbUhiLXg3VTlya093U1JTd0U2QngxcXBEcElF?oc=5",
+     "source": "فيتو",
+     "time": "2026-12-01T11:48:00.000Z",
+     "seen": "2026-12-01T11:51:00.574Z"
+    },
+    {
+     "title": "وزير المالية يعلن مفاجآت للممولين الملتزمين",
+     "url": "https://www.elbalad.news/7201380",
+     "source": "صدى البلد",
+     "time": "2026-12-01T11:47:08.000Z",
+     "seen": "2026-12-01T11:51:00.574Z"
+    },
+    {
+     "title": "بيطري جامعة القاهرة تنظم ندوة دولية لمواجهة مقاومة مضادات الميكروبات",
+     "url": "https://www.youm7.com/story/2026/12/1/بيطري-جامعة-القاهرة-تنظم-ندوة-دولية-لمواجهة-مقاومة-مضادات-الميكروبات/7639190",
      "source": "اليوم السابع",
-     "time": "2026-12-01T11:35:00.000Z",
-     "seen": "2026-12-01T11:41:00.868Z"
+     "time": "2026-12-01T11:47:00.000Z",
+     "seen": "2026-12-01T11:51:00.574Z"
+    },
+    {
+     "title": "وزير الاستثمار: خفض متوسط مدة تأسيس الشركات إلكترونيا من 31 يوما إلى يوم ونصف أو يومين",
+     "url": "https://www.elbalad.news/7201379",
+     "source": "صدى البلد",
+     "time": "2026-12-01T11:46:02.000Z",
+     "seen": "2026-12-01T11:51:00.574Z"
+    },
+    {
+     "title": "وزير الخارجية يستقبل وفد مجلس العلاقات العربية والدولية لبحث أزمات المنطقة",
+     "url": "https://www.youm7.com/story/2026/12/1/وزير-الخارجية-يستقبل-وفد-مجلس-العلاقات-العربية-والدولية-لبحث-أزمات/7639231",
+     "source": "اليوم السابع",
+     "time": "2026-12-01T11:42:00.000Z",
+     "seen": "2026-12-01T11:51:00.574Z"
     },
     {
      "title": "نائب: المواطنون يتحولون إلى تراب على الطريق ومدبولي مشغول بزراعة 100 مليون شجرة!",
@@ -181,17 +202,17 @@
      "seen": "2026-12-01T11:41:00.868Z"
     },
     {
+     "title": "محمد عبد العليم داود يطالب بسحب الثقة من حكومة مدبولي: كفى تحميلًا للقضاء والقدر مسؤولية الكوارث",
+     "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNQ0xuR1YtQnRhcUZrWXUzT0YtNEFsaVdrTGFRS1JMTnRkM3JLaDVXVmxkZ0FtTVJubWZPZG5PV2tBT0o4YW1Ob0czLVgxLXhqZ01hcWZDUzlFbWlYbkJCTDRGb3ctN0hFbTFwMS0wVU81bHlUNHE1UmJQa3dLUG0xdHVvTTljakRPbGtQRTJRVTMyanFGR1FXM0FScWljVG9sSHptUldiTHpOd2RmSlgwZWVvTXY1ZloyeTA3WmloMzdpTUVyU0hnNlZnTExKdnhOempQeTFNTjViQnh5aHhEVkg5dHhNYjJ3T01TMTVTb1B3UG04OWJZc05GRkxXNVpZekZIdHdsMTJJMTFBME5nYlU0VUxYRkNMaUI2d21qYmpuMGtLaEtfbnlBTUt5YWtzeFBiRExKU0hpbnZZZ0RGQ2EtN1VRLWFCX0FvXy1WblpBMVg2X05RVUd0dzc1MzJlcjlHODJRX1pPZnVScl9Iaks5ZDQyS1ItUkdtSnVSR1RmUFd2cUFJYlZfUXI4eDYwb2ZtR0VKaDBVdUxJZ3M4aE9HT0M4MkdNSEhWaVlLY2tBNENiekNGMW5sQUJvV25hcW1yYUFXVFNtV2YxYklnOFZENUR6LWFRV0RHenJrY2d0U054TUY5bER0NEUwS2pkdlhaa19KZHNJYW5NUWpJRVp6ZF9CTVBNS2Z3UGFEOTlSUm9YaFpYVUlWSDU1OXc1THcxcGZWSWRNaHNmVlFiQWdTZFZlemZzZGV5NE5ld0hzUnI3TTBqc2dNd3Vlbk1wNjNRVjdqaVdsa0Q2dHfSAYcGQVVfeXFMTXBXQ3Q4cjdzWVNLSmFwMENRNDZfODluRWZkbWtEOUJUdG8zamxzdlpGQXFubTZBSjhXT3lOc214cGVtTTlyaUg5QVhnbXdIOG9Gb2RmcWJCaWVKMlp4Rl9aT1Q5X1QxY3ZFZWZnWmI2a3hoUFAwYVhwZk1EZEMtX2FjcElFd3FpdFVqcXJpNm9LY1RPd1pYQVhPbmxDRXpkQThJNXh3TXphSmVWU3ZNdmdQbldSSkRidllqVUttQlQxdnc5R1k2bVd6RHA5MHdXdEtzZmY1dHpXUy1VdTY3QzVvMlVBREc2cVRyZmU1QWNDTDZHY2s3S0hCaERRY1RacnhpeU5McjdfWXp1T1BVMk1JVU0zWW4xd2FXNHdfLUFQZllXRmJxZmgycm5zVFpCTlNfUFBrRmdCaFFQRVh5b0FSUjdJRVZuNGpqOUI2ODJlQ3FEa1kwNmdSMUw5dEhBdTNLQkJwYktDTjFHMGxPV2ZBNkFZUFlCT2lNZjlqU1hGc0ZCR001dXp0SjFSR01WeUI2aFRqOW5xV3E2ZlhsMVZfYnNUTGNsU1ZZNElTdnNWSnlqLUZxdUU5Vy1OTmowVWlLWTRBQzFvMEpsa08zUE43UGN0b3A2SUhuMGRDQ0tCLWpzN0c1bEZYUWhVeUhXNXhTV0FHeFJNeGhrNFpMQTV5eVVMT0FNR1dqVnRoeENnVTF2Z2w3cnFQT21tMHlDcWJMdDYyM0FqTmpPd0tvU3ROQV9nWkEwRjdaNk55NVF4ZlBlcWZrQXBFMXFDdnd3WlhLdHliXzNFRmVXSkp6YTUtWDFRaEVacUZTaVBDci0wRUVfZEZCZ2lWMTFLNzVuelJXX2QzMGVaUVZhYTRwRGkxZEtXRmhjbXVVX2J2OWltano2cWE0R1p1Yy1KbUJRQlJDMEgybWNvLWhhQ2hLUzdYdWhDX2xDNVdyUUhpVzdpZ2ZhVEpMelN0X3VoT0hIcDFiZ1VPNTYxZURKX2VEalVkNjE1bFpNQms1YlVNTzN3VmRPYndvWQ?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-01T11:34:44.000Z",
+     "seen": "2026-12-01T11:51:00.574Z"
+    },
+    {
      "title": "حادث الوراق.. النائب محمد عبدالعليم داود يطالب بسحب الثقة من حكومة مدبولي",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3dIZEgtZEx3OUhPUndaOFd5MC1Ebl9TUWdhTUJHenI2eWNUb3lHeW95YWU3aVk0clNqdkVDdTdmRUZmamI1bFpKTHZGNmRVTV9IUUgwQi1JNGxscExPRGpTOE8zUTFuaXlUNVZaNlpMNFd3UVQzTWdVOFhvVl8xSEEwbkVlSnI0aVVyUDJ5RnJGaFFFQW52MGpTLWY3NU5mTU43YXlRNA?oc=5",
      "source": "بوابة الشروق",
      "time": "2026-12-01T11:33:15.000Z",
-     "seen": "2026-12-01T11:41:00.868Z"
-    },
-    {
-     "title": "6224 فرصة عمل للشباب من الجنسين وذوى الهمم برواتب مجزية فى 19 محافظة",
-     "url": "https://www.youm7.com/story/2026/12/1/6224-فرصة-عمل-للشباب-من-الجنسين-وذوى-الهمم-برواتب-مجزية/7639180",
-     "source": "اليوم السابع",
-     "time": "2026-12-01T11:30:00.000Z",
      "seen": "2026-12-01T11:41:00.868Z"
     },
     {
@@ -209,32 +230,11 @@
      "seen": "2026-12-01T11:41:00.868Z"
     },
     {
-     "title": "مدبولي: توجيهات رئاسية بتحويل أي مساحة غير مستغلة إلى مسطحات خضراء بما يدعم البيئة الحضرية للمدن",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWjhIVDJYdjBDY3ZhcUxJM3gteGZ4bWNXSFRYSGhzZzZpelY5WmkxcFM0bUpqV2pnR2FZQmt6WmZaQ24zaWdSeXN0N3dXVGJaT05NWURuTWt2bkJXNElLRHQ4TWw4dk1ocnRfLVRIcnZXbWZzMjNUeFlLbURPLTAtcmxRemhhN0tManlfRFZrU002VTNWMVl0UVBrekVlUlRQU2l4Y0FNNA?oc=5",
-     "source": "بوابة الشروق",
-     "time": "2026-12-01T11:06:59.000Z",
-     "seen": "2026-12-01T11:11:00.636Z"
-    },
-    {
      "title": "رئيس الوزراء يعقد اجتماعاً لمتابعة خطط تطوير صناعة السُكر وتعزيز قدراتها",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Eek9oYnB0cjdJclNZby1ETE9SQjF4UDdoeUV3a3BvUWwzWHBxQmlOWEtWNzRzTTRHTGZVamlKZjVNSHFpblhva1JoZGo1cXNNdnBCc044OTZPeldqelFB?oc=5",
      "source": "المصري اليوم",
      "time": "2026-12-01T11:05:00.000Z",
      "seen": "2026-12-01T11:31:00.579Z"
-    },
-    {
-     "title": "محافظ القاهرة: حظر قطع الأشجار أو التقليم الجائر لها مع إحالة المخالفين إلى النيابة العامة",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16OF8tRUVDcnAxZU9SVGhMUGFld0h4LWEzRnVKRnA2X1otUnpTbE9FRWdKaUdQdXIwTXNWNTNIN3dLQlAweEdXNEpNc1JpVWZ3ajEya0NjUXd0VW1EMUow?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-01T10:39:00.000Z",
-     "seen": "2026-12-01T10:51:00.848Z"
-    },
-    {
-     "title": "رئيس الوزراء يبحث آليات تحقيق الاكتفاء الذاتي من السكر واستقرار الأسواق بحضور وزيري الزراعة والري",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2TjEyNndjRVVqU3pDUXJQZFBiZFZ2aE9nbjZob0JuemotVzF0ZG94X0JvVnlSQkNHZmFqSWpic05KWXBFWkxYY3NvM1Z4RjZDTFcwQzdGYW5EQTJy?oc=5",
-     "source": "الوطن",
-     "time": "2026-12-01T10:36:43.000Z",
-     "seen": "2026-12-01T11:01:01.379Z"
     }
    ]
   },
@@ -242,6 +242,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "مستوطنون إسرائيليون يُضرمون النار في كنيستين قرب رام الله",
+     "url": "https://www.bbc.com/arabic/articles/cw1l0ql2z229o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-01T11:48:23.000Z",
+     "seen": "2026-12-01T10:01:00.626Z"
+    },
     {
      "title": "تشتري ولا تبيع بنك القاهرة؟.. مستهدف 7.9 جنيه وأرباح مرشحة لـ39.3 مليار",
      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOdWlNd2NsNllLa1lKZVpIQlJMdDdaeG5RUzFCWEhfUmEwQTByYW1fWEsyQUhJNnN3MjRSUUFsUUJFTTNMNlZGY3lpeDJFbkpuQmR6MFItaDFwdmRXRy1ob2s4eFlLbS1LdUxWZUdxaTlBdUE2YUJQbDQzdUltcWQtb0FFS3hEakdvWWE3R0lqZ3c1OFhrNkR0djhzbkc3MjFjRXJlbVZqLUpaamdsNmlwTWtXTjd3dU9oeTctc3pzUHI4bGU1XzdqZzJVeXYwb3ZWbkJaOVJpb1BvQzY3ZVJJc0ZXa3B4VVNRYnJxeGVBZ1hqN0hXLTgyRDJ0bkl2VjJ4U3kxT0JFUDhRMFRXRHlDYXNtYjJ5Wld0YW42aVcza0ptenZtcXJiaXJPNEYtbjJ5QTc5cHJkemExVnctNGo1SVltSk94S2hFbXluSk9JQjZzcHc0NDk1M0xVWGRJVXdnS1VzWEMyWDdNYmJMQ2dObG80UjNoNkNIZVFObFJYRVNQd2Vfc180QkIwTnBEeHVDNEFFekM1ckrSAZMDQVVfeXFMUGxTYXo0MUtXUlhsQlNxR1hRbHBRYVU0Mmk3QkNFcWJpXzBDRV9mSnF1S3VkU3RBd2dFWm1RaXFsSXNRSGhkQTFncm52dnNQZzlieGlveUIzYmRlcHVzSkVXUzhObEc2eWNCbDE5TFBXZG80SGVEbC1mZWJRSHY5bERvdVQtd1c5eGVNWjFqQ0JXbXZBTy1RRjRBM1dLMklNZndEWUFNSE15RGhxQTlFMFV5cUZkeEYzRGl6MmxEbUhKQ3lMc3YtbjZ4SmZVVmMxS0dKOTVvYXBUNXNsNXFzUElBMmd6Q1B5clc0VDFjS0JqbW9hdHJzdV9SdlE1eXV4VXRqdXljbVB6NWF5MHlMZUpFRDA4S3Jjb3FJY05Wdm1DNU9FU2JlUVZ1dFVESHQxdXVteDhBRk93ell1bk5XZlh6dEpvMGhXb2hONGgyNTQzUzVobFFPUjZBb3ZBazZrMUJodHl3bFRYZDZqdjJ0TTNNR3ctS3dwMWc2UkttVHdsQUxsYU1WaFB0alVmZF9vMFF6aw?oc=5",
@@ -304,13 +311,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-01T10:19:00.000Z",
      "seen": "2026-12-01T10:31:00.558Z"
-    },
-    {
-     "title": "بسام الحسن: ماذا نعرف عن اللواء السوري السابق الذي أوقفته السلطات اللبنانية؟",
-     "url": "https://www.bbc.com/arabic/articles/cw8dvrdlr4d1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-01T10:12:56.000Z",
-     "seen": "2026-12-01T10:21:00.957Z"
     },
     {
      "title": "“مدينة مصر” تشتري 1.3 مليون سهم خزينة",
@@ -410,18 +410,18 @@
      "seen": "2026-12-01T10:51:00.848Z"
     },
     {
+     "title": "بسام الحسن: ماذا نعرف عن اللواء السوري السابق الذي أوقفته السلطات اللبنانية؟",
+     "url": "https://www.bbc.com/arabic/articles/cw8dvrdlr4d1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-01T10:12:56.000Z",
+     "seen": "2026-12-01T10:21:00.957Z"
+    },
+    {
      "title": "430 مليون جنيه.. جدل حول توزيع تبرعات حادث الوراق",
      "url": "https://www.skynewsarabia.com/middle-east/1908345-430-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87-%D8%AC%D8%AF%D9%84-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D8%AA%D8%A8%D8%B1%D8%B9%D8%A7%D8%AA-%D8%AD%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D9%82",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-01T10:11:35.000Z",
      "seen": "2026-12-01T10:21:00.957Z"
-    },
-    {
-     "title": "مستوطنون يضرمون النار في كنيستين قرب رام الله",
-     "url": "https://www.bbc.com/arabic/articles/cw1l0ql2z229o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-01T09:56:27.000Z",
-     "seen": "2026-12-01T10:01:00.626Z"
     },
     {
      "title": "نزهة ليلية انتهت بمأساة.. فرس نهر يقتل سائحة روسية أمام زوجها في جنوب أفريقيا",
@@ -431,18 +431,18 @@
      "seen": "2026-12-01T11:41:00.868Z"
     },
     {
-     "title": "بأرقام صادمة .. تقرير أممي يكشف عن تقهقر عالمي في التنمية البشرية",
-     "url": "https://www.dw.com/ar/بأرقام-صادمة-تقرير-أممي-يكشف-عن-تقهقر-عالمي-في-التنمية-البشرية/a-80103158?maca=ara-rss-ar-all-1125-rdf",
-     "source": "DW عربية",
-     "time": "2026-12-01T08:27:00.000Z",
-     "seen": "2026-12-01T08:41:00.525Z"
+     "title": "ناد إنجليزي يفسخ عقد لاعب انتقد مدربيه على مواقع التواصل",
+     "url": "https://www.aljazeera.net/sport/2026/12/1/%d8%a7%d8%b3%d8%aa%d8%a8%d8%b9%d8%a7%d8%af-%d9%84%d8%a7%d8%b9%d8%a8-%d9%85%d9%88%d8%a7%d9%82%d8%b9-%d8%a7%d9%84%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a5%d9%86%d8%ac%d9%84%d8%aa%d8%b1%d8%a7?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-01T08:32:44.000Z",
+     "seen": "2026-12-01T11:51:00.574Z"
     },
     {
-     "title": "كيم جونغ أون في بكين للقاء نظيره الصيني قبل قمة ترامب وشي",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NWXpScVU5RUxzZXJKdUhPZGFVbEd6X0hvUENEZ3dnZldsZlBiLWtJM1dPbEhraHkwVWhnNzBSWktUbHJZTWw1aTBXanRQb2dUN194Y3ZnSXhzSlFHWWfSAWNBVV95cUxNcnBUQVYwbk9tT1I5U3JSb0FzNllKQzZoRHBsRFJEQkhGVl9wekxMbnpST2dGX0xfQlMzVHJYcXphMTczd3FZWlJ4OXRGbW52UVNKd0hBM0VKUzdwWk4xanY4TWs?oc=5",
-     "source": "BBC",
-     "time": "2026-12-01T08:25:39.000Z",
-     "seen": "2026-12-01T08:51:00.746Z"
+     "title": "سوريا.. المؤبد لمتهم والحبس سنتين لعسكريين من وزارة الدفاع في أحداث السويداء",
+     "url": "https://www.aljazeera.net/news/2026/12/1/%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d9%85%d8%a4%d8%a8%d8%af-%d9%84%d9%85%d8%aa%d9%87%d9%85-%d9%88%d8%a7%d9%84%d8%ad%d8%a8%d8%b3-%d8%b3%d9%86%d8%aa%d9%8a%d9%86?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-01T08:27:41.000Z",
+     "seen": "2026-12-01T11:51:00.574Z"
     }
    ]
   },
@@ -456,6 +456,13 @@
      "source": "البوابة العربية للأخبار التقنية",
      "time": "2026-12-01T10:46:50.000Z",
      "seen": "2026-12-01T10:51:00.848Z"
+    },
+    {
+     "title": "\"وي\" تحجب التجديد المبكر لباقة الـ100 جيجا.. وتنظيم الاتصالات: شروطهم ونظامهم",
+     "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxNNUMtamxRQzZYY3pKdGxoc0llRHBrUXVJSjg1TVdseXdSMkxYRjlIazliWU8ySmZEX3I4SEtuYW9NT2YwbE83M3FRWTU5b0tZX09oN3BrbWtnV3VOclp2MWNNOTlQRkstUE5xQVMxSFk0d1EtZUVkQjRUWlZVN1V0YVJjWmVnT0NGVl90MVJHbVBSREZuYnpVVUd4aG9QWDh5eTJYNll6WGc1RmJPWW02Q2NsRFBSbHVGYlYtTEQtUTBjaUE1Q2pfNlczZVYteVRvNWMyVWF0OVp1bFRGRW9kTzcwdmU5TjdTS1RYaGQzMHdvTUprc0RKSV95RVloeW8zNWdDR1BXLUZhN25aSFZyYVB1b0VCV1UyY2JrQm4wXzM2ZUltcE5XdllRUmpPbjdjNllxSmtTdmtJRWUxY056Tjd6MFNuYmhOWkZ2RkZxcEpsSGhmemhlaGlmUm9KamNnZFBuaHYtN0pkazU1ZXpwUjdXalJJNnFrYTVhWWstMVhMcTJ1QWhxb3JTOFAyOXV0UEluQTZmRTBkb3U5cHFfWXc2dlMzb1NEdXFSOVp4RTFleHFPTzVOYlJUcjBDWXdRM1lvUDJpQ1dsYkM0azdiTWRXdGc2emhMTDFsU05pdVJKSEVQa0NUUTlpZ0VrZ3RGTXFWZEpSRERJQlMxbmpORnVHNEplVGd2OXdVLUNLbzg1Z9IBlwRBVV95cUxNbDJkMWZ5UUwtOHl0OHQycTF4NkNSd1BGZmVHS2Z4RGR1dWZXRHVmeWZ1YmhIYkZIbklTYzMwSGQ5aFp6OXpDYjBDTjRZZF9lcnd5MVJjMlc4YUZucXJqd3JaNV9VTjM1QVFWbTlubDJ0ZmZoRVZDc0dWdDk4Y0V0UVhPRmFQY2FBWnJHUUJGVVMyb0pfWDdOeWp4MzRMMXM3OEZ1djgwNkl2Z2Y3R0lCNlBtSmdjS2k4aVVZNmFKdnRjdTZBb25KYUhBWktWbHE5NzhlVGhhaFB4a3RsV2s1bUVCQWFZUG8tem8tQzNueEZzekFJR1RXaURyQzV6c3htUW9mTHpVTDZ5b1BTUkZJbzNsVTUzNE5Hbzd5aVdFbXRqc3JidDZjRTAxZ1pmUEtHdmVXS0tzM3VTX29ubjFUbmZFd2poTS1TdVo1ZVpSTHZJUG9ON0hUWDB3UlMxSzhIRTEyR3ZpZzZfQVZtMXpoWkZJQUhiaExJdGYzRTBFMnc0YlBHZ2poeUFpbDFfMDF6aTZrS2tJam5KWWpDbXRJQlBiamRqNDdhZndYSm9GNngtb1dLdU9CNFY5Nk9FZXAzSUs4cE9FUUxNT0Z1UUF4bk5Ud2VoZjk1OXU2bV9LajU1ZUN4MmZGMmJRd1FmYlNXeHgzQm94b2VWcFB1bThpcFEtODNMUmJocEVZVUI2eEdhQVlJWEpN?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-01T10:10:00.000Z",
+     "seen": "2026-12-01T11:51:00.574Z"
     },
     {
      "title": "تقرير: اختيار النموذج المناسب لا يكفي وحده لبناء استراتيجية مناسبة للذكاء الاصطناعي",
@@ -542,13 +549,6 @@
      "source": "العربية",
      "time": "2026-12-01T05:40:00.000Z",
      "seen": "2026-12-01T09:51:01.279Z"
-    },
-    {
-     "title": "قبل أيام على التنفيذ.. تأجيل إعدام نضال حسن المدان بقتل جنود أمريكيين",
-     "url": "https://www.bbc.com/arabic/articles/cmqx53n4wx8go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-01T05:36:10.000Z",
-     "seen": "2026-12-01T05:40:29.524Z"
     }
    ]
   }
