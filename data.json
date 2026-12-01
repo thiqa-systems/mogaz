@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:31:26.429Z",
+ "updated": "2026-12-01T18:31:53.285Z",
  "minute": [
   "تراجع سعر صرف الدولار أمام الجنيه المصري في البنوك بالتزامن مع انخفاض سعر الفضة بقيمة 15 جنيهاً.",
   "أظهرت بيانات الخريطة السكانية في مصر تصدر الفئة العمرية من 10 إلى 14 عاماً بنسبة 11.2%.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.8-flash",
   "key": 1,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-01T18:31:26.429Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-01T18:31:53.285Z"
  },
  "markets": [
   {
@@ -28,27 +28,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5495,
-   "change": -0.12,
-   "asOf": "2026-12-01T18:21:25.000Z",
+   "value": 5494,
+   "change": -0.13,
+   "asOf": "2026-12-01T18:22:49.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6274,
-   "change": -0.12,
-   "asOf": "2026-12-01T18:21:25.000Z",
+   "value": 6273,
+   "change": -0.13,
+   "asOf": "2026-12-01T18:22:49.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3625,
-   "change": -1.12,
-   "asOf": "2026-12-01T18:21:25.000Z",
+   "value": 3624,
+   "change": -1.13,
+   "asOf": "2026-12-01T18:22:49.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -66,16 +66,16 @@
    "unit": "$",
    "value": 1.0865,
    "change": -0.62,
-   "asOf": "2026-12-01T18:31:00.000Z",
+   "asOf": "2026-12-01T18:32:00.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 91.86,
-   "change": -3.97,
-   "asOf": "2026-12-01T18:21:23.000Z",
+   "value": 91.84,
+   "change": -3.99,
+   "asOf": "2026-12-01T18:21:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -83,17 +83,17 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "value": 7399,
-   "change": 0.73,
-   "asOf": "2026-12-01T18:31:29.000Z",
+   "change": 0.74,
+   "asOf": "2026-12-01T18:32:46.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 60443,
-   "change": 1.52,
-   "asOf": "2026-12-01T18:31:23.000Z",
+   "value": 60485,
+   "change": 1.6,
+   "asOf": "2026-12-01T18:32:53.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -553,12 +553,6 @@
    ]
   }
  ],
- "failed": [
-  {
-   "section": "egypt",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
