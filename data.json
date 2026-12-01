@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:21:53.702Z",
+ "updated": "2026-12-01T20:31:54.190Z",
  "minute": [
   "تراجع سعر صرف الدولار أمام الجنيه المصري في البنوك بالتزامن مع انخفاض سعر الفضة بقيمة 15 جنيهاً.",
   "أظهرت بيانات الخريطة السكانية في مصر تصدر الفئة العمرية من 10 إلى 14 عاماً بنسبة 11.2%.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.8-flash",
   "key": 1,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-01T20:21:53.702Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-01T20:31:54.190Z"
  },
  "markets": [
   {
@@ -28,27 +28,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5524,
-   "change": 0.4,
-   "asOf": "2026-12-01T20:11:51.000Z",
+   "value": 5517,
+   "change": 0.27,
+   "asOf": "2026-12-01T20:21:55.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6306,
-   "change": 0.4,
-   "asOf": "2026-12-01T20:11:51.000Z",
+   "value": 6299,
+   "change": 0.27,
+   "asOf": "2026-12-01T20:21:55.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3644,
-   "change": -0.61,
-   "asOf": "2026-12-01T20:11:51.000Z",
+   "value": 3639,
+   "change": -0.73,
+   "asOf": "2026-12-01T20:21:55.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -64,36 +64,36 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0866,
-   "change": -0.62,
-   "asOf": "2026-12-01T20:21:02.000Z",
+   "value": 1.0867,
+   "change": -0.61,
+   "asOf": "2026-12-01T20:31:02.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 91.97,
-   "change": -3.86,
-   "asOf": "2026-12-01T20:11:07.000Z",
+   "value": 91.98,
+   "change": -3.85,
+   "asOf": "2026-12-01T20:19:55.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
    "name": "S&P 500",
    "unit": "نقطة",
-   "value": 7407,
-   "change": 0.85,
-   "asOf": "2026-12-01T20:21:56.000Z",
+   "value": 7411,
+   "change": 0.9,
+   "asOf": "2026-12-01T20:31:57.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 60499,
-   "change": 1.62,
-   "asOf": "2026-12-01T20:21:52.000Z",
+   "value": 60517,
+   "change": 1.65,
+   "asOf": "2026-12-01T20:31:48.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -140,25 +140,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "مقتل أكثر من 40 شخصا وفقدان المئات في هجوم مسلح على قرى شمال نيجيريا",
-     "url": "https://www.elbalad.news/7202095",
+     "title": "نيمار: مستعد أكون في قائمة البرازيل بالمونديال حتى لو مش هلعب أي مباراة",
+     "url": "https://www.elbalad.news/7202030",
      "source": "صدى البلد",
-     "time": "2026-12-01T20:20:45.000Z",
-     "seen": "2026-12-01T20:21:53.702Z"
+     "time": "2026-12-01T20:30:00.000Z",
+     "seen": "2026-12-01T20:31:54.190Z"
     },
     {
-     "title": "285 مليون جنيه لتطهير الترع.. سحر عتمان تفتح ملف استمرار التلوث وإهدار الإنفاق",
-     "url": "https://www.elbalad.news/7202091",
+     "title": "انقلاب جوي خلال ساعات.. حالة الطقس لمدة 5 أيام",
+     "url": "https://www.elbalad.news/7201945",
      "source": "صدى البلد",
-     "time": "2026-12-01T20:18:15.000Z",
-     "seen": "2026-12-01T20:21:53.702Z"
+     "time": "2026-12-01T20:30:00.000Z",
+     "seen": "2026-12-01T20:31:54.190Z"
     },
     {
-     "title": "مصر تترقب أمطارا متفاوتة الشدة.. وهذه خريطة سقوطها",
-     "url": "https://www.elbalad.news/7202092",
+     "title": "عروض الإثنين الإلكتروني تصل منتجات أبل بخصومات تصل 53% على سماعات وآيباد",
+     "url": "https://www.elbalad.news/7201913",
      "source": "صدى البلد",
-     "time": "2026-12-01T20:14:45.000Z",
-     "seen": "2026-12-01T20:21:53.702Z"
+     "time": "2026-12-01T20:30:00.000Z",
+     "seen": "2026-12-01T20:31:54.190Z"
+    },
+    {
+     "title": "12 وفاة بالحصبة فى الولايات المتحدة خلال 2026 وتسجيل 6 آلاف إصابة",
+     "url": "https://www.youm7.com/story/2026/12/1/12-وفاة-بالحصبة-فى-الولايات-المتحدة-خلال-2026-وتسجيل-6/7639949",
+     "source": "اليوم السابع",
+     "time": "2026-12-01T20:26:00.000Z",
+     "seen": "2026-12-01T20:31:54.190Z"
     },
     {
      "title": "مركز المناخ يحذر من دخول مفاجئ للشتاء: انخفاض الحرارة يستلزم استعدادا زراعيا مبكرا",
@@ -172,13 +179,6 @@
      "url": "https://www.youm7.com/story/2026/12/1/الكاتب-الصحفى-عبدالفتاح-عبدالمنعم-رئيس-تحرير-اليوم-السابع-يشارك-فى/7639929",
      "source": "اليوم السابع",
      "time": "2026-12-01T19:59:00.000Z",
-     "seen": "2026-12-01T20:01:53.425Z"
-    },
-    {
-     "title": "الشهر العقاري يضيف 20 منفذ توثيق داخل 4 بنوك.. تعرف على أماكن التوسع الجديد",
-     "url": "https://www.youm7.com/story/2026/12/1/الشهر-العقاري-يضيف-20-منفذ-توثيق-داخل-4-بنوك-تعرف/7639921",
-     "source": "اليوم السابع",
-     "time": "2026-12-01T19:52:00.000Z",
      "seen": "2026-12-01T20:01:53.425Z"
     },
     {
@@ -203,18 +203,18 @@
      "seen": "2026-12-01T17:21:26.687Z"
     },
     {
-     "title": "مدبولي يتابع مشروعات السويس.. 43 مشروعًا جديدًا وخطط للتوسع الصناعي والاستثماري",
-     "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNVlhUa3VzNE5hZHFJUVhKU3ZpaTE3MS1UT1NkV0ZCTGFmMy16Vy1UUVJ3b3lfN1Nvb2VKcDdqQVZNbmZaWnpaRDhyRnEyNlVud1hIcUFOSzEzRERGRWk3Qk9VWk01ZVdlTDR0QldEMEZPSnVnOHdkV2ZuUExoME9YSFU1QlQ3NTRVNGQtRC1YQmpnbkhNRGZRUnQ0MHFsWlh2RkpIbGZIbEhSZEZfR2REbnZaSXZfSzVQdjZ3ZENKZHpabmpOTFUxWHlBanUzNkJhUmszS1RfeER6MWlYRDFTOE5ZcF9KSE5yN19rNjVWT2Jpa0RyVkJieUZnX1ZSdThwdDZEZU1KbjhzVDY5OXNwQkplS1lHSjB0akVuT1BvUzg4ZlUxSVhBa3kybEJoYnJpeVFnU1pIQ1BmV042cG9yazJJQ3BEVXJTQ0JpeTlDYTdhNzA1X00wdU96WXNpb1NQRTl1TE82Mk1mZw?oc=5",
-     "source": "بوابة أخبار اليوم الإلكترونية",
-     "time": "2026-12-01T16:48:24.000Z",
-     "seen": "2026-12-01T20:21:53.702Z"
-    },
-    {
      "title": "مدبولي يتابع مشروعات التنمية والسياحة بالبحر الأحمر.. وإحياء تاريخي شامل لمدينة القصير وتطوير ممشى الغردقة",
      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPSGRFSWJ0bzlGY3Q0TkJVMmgwMG1YbEx5c3hXb0dsb0RDTy1vc1pMaEVsYjdfaG0wbFFZazB4NGh1NGlrWGZsN3doRy1hR1hMa25nbzd1WVk2M00xQWFHa2p2c2tTYkd0ZFBpdHFZV2k3NUZFM3ZMSlo0TTJKbnd6SWR2aWN0U3d0YXNQMjliaF9NcUxhVDNTal9aWWRBMDNSY180amphbE5xM3NjTWdQRm16ZGk3MGp2TGF4a3Y2TjN4X3R2RUU5cVFoc3ZfNW9LODRoQ2hlRGFiMDhBd19NMkNjSGFNd0pEXzBDU3ExbnJZT04yNEJ4UkdMWDVSWmRRbERUUVdVMHdQS3d1Rm1WVUJnZUdpR29rU29HNGJNcnhfMWVGRGdtblo3dUNJelVJRkJRZ282QkNzd3B0TGxmZ2w5SGNEUzBNNmxvczE2Q0RmdUJCNUROYm5mZ2M0OUZCU1JXaDFfaWdIT05xYTJnOTF1NUk2SG9lTUpDWExGTEtFb0RpbHc?oc=5",
      "source": "بوابة أخبار اليوم الإلكترونية",
      "time": "2026-12-01T16:43:43.000Z",
      "seen": "2026-12-01T17:41:26.644Z"
+    },
+    {
+     "title": "مدبولي يتابع مشروعات السويس.. 43 مشروعًا جديدًا وخطط للتوسع الصناعي والاستثماري",
+     "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNVlhUa3VzNE5hZHFJUVhKU3ZpaTE3MS1UT1NkV0ZCTGFmMy16Vy1UUVJ3b3lfN1Nvb2VKcDdqQVZNbmZaWnpaRDhyRnEyNlVud1hIcUFOSzEzRERGRWk3Qk9VWk01ZVdlTDR0QldEMEZPSnVnOHdkV2ZuUExoME9YSFU1QlQ3NTRVNGQtRC1YQmpnbkhNRGZRUnQ0MHFsWlh2RkpIbGZIbEhSZEZfR2REbnZaSXZfSzVQdjZ3ZENKZHpabmpOTFUxWHlBanUzNkJhUmszS1RfeER6MWlYRDFTOE5ZcF9KSE5yN19rNjVWT2Jpa0RyVkJieUZnX1ZSdThwdDZEZU1KbjhzVDY5OXNwQkplS1lHSjB0akVuT1BvUzg4ZlUxSVhBa3kybEJoYnJpeVFnU1pIQ1BmV042cG9yazJJQ3BEVXJTQ0JpeTlDYTdhNzA1X00wdU96WXNpb1NQRTl1TE82Mk1mZw?oc=5",
+     "source": "بوابة أخبار اليوم الإلكترونية",
+     "time": "2026-12-01T16:43:42.000Z",
+     "seen": "2026-12-01T20:21:53.702Z"
     },
     {
      "title": "رئيس الوزراء يوجه بتسريع تنفيذ مشروعات إحياء القصير وتحويلها إلى وجهة سياحية عالمية",
@@ -244,11 +244,25 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "مسئول فى بورصة لندن يدعو الحكومة للتدخل لإنقاذ مؤشر “فوتسى 100”",
+     "url": "https://alborsaanews.com/2026/12/01/2010695",
+     "source": "البورصة",
+     "time": "2026-12-01T20:13:06.000Z",
+     "seen": "2026-12-01T20:31:54.190Z"
+    },
+    {
      "title": "53.97 جنيه سعر الدولار فى البنك الأهلى المصرى اليوم الثلاثاء",
      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPTEFFSWpEN0Vjd1JGbm53Z1Zmd0FudktjU25RYmJVdFE1QWJSenJ3aUdRWmJwemxmWHlPT0sxU1JJaTJGQ2xqcjFSNFc4M3oyR2RkY0Q1UHRveUNNMjZ0VWVxdllGYTdMR05mbXlXMldmT1NIYk40RWlFVUIwUGhjTmZ0c2FaVmc3bE5taVJ1aWtmUERteXlvdHZTOXVaTGd4UzcxUGlMa0R4cHNCT0k2Wkl5NWhZR3ZWemE1Mmxhcnlla0pnenA5QXU3dGRmRzh4M1dReFFtbnZaUUpBa1cyeFA0ai1oUUw2WUwtWmNBbWNQN0h3aWpvd213bTlzbGZUZ21Lei05ZmpBcVlyUUNzQjBzQzFuRW1WVjI0ZHRsR3RwN25QaHJfd1kwZnVLWWxPYjJGaldKNHZtUzlORWF0WEFKdUhYdk1RMVhBbDRqY2tfNld4Um1iSm81YWs3VmR6YlJuaGJ0d0U4VXhFVTZFb3E4Ul9OaFdZbVMyZEJucXhPV0dXNmxQTEU5VFg2cllTWndlcjJtNTlBZDDSAZYDQVVfeXFMTV9wV0pYcEp6RHVSOGdkRlAzYWZGZ29nXzNOeFNQWHZwc3d5TWtmMndiaFdHUFJkOWdXMjBURmdJa1QtcGlDVW5QX21Uc3lXWGtVNk9aejctejRPckdTRFdPbldBV25kRDR4Z0laanRiNmlsZThnYlhVTVJwN2hPYmV5T0pNUVRxWE50Vy0xRjNyRWppNnE2R0h0MTg1SmdLOFZHclAwRVFzU0QwellmQmw1dHdaX0JOaEZhUkpROXhDcWJwNkxkdThnbnUzcEI3d19zeklXV0FWeHlqWHpadHJVRlpxZlczdmNMSm9vSWZzUVBfVEdTd0RlQ0p5V3ZXYlVJeWdDeXdRVFBjVFBFZFNvbkVoZXFhMWcwR1EtSDY2LS1YZEVzWVFvZFBTT3otNGFnek1SVmJ6clRjSm1KWTBITmZYSDdkbmY5ZUN3cGpxMlc5d3hSbUZmQ1gzUTZpR09wUEhnZ2hkZ2xXcTI5NjV6cFA1MldVQ1RJeFN6QnhISUZ4OGYxYW9ENWlSWnVSU25BMS1lZw?oc=5",
      "source": "اليوم السابع",
-     "time": "2026-12-01T20:03:14.000Z",
+     "time": "2026-12-01T20:00:00.000Z",
      "seen": "2026-12-01T20:11:53.492Z"
+    },
+    {
+     "title": "شركات السكر تتعاقد على 430 ألف فدان بنجر بالموسم الجديد",
+     "url": "https://alborsaanews.com/2026/12/01/2010603",
+     "source": "البورصة",
+     "time": "2026-12-01T19:33:24.000Z",
+     "seen": "2026-12-01T20:31:54.190Z"
     },
     {
      "title": "«المركزى» و«العدل» يوقعان بروتوكول لإضافة 20 منفذًا للتوثيق داخل 4 بنوك",
@@ -279,13 +293,6 @@
      "seen": "2026-12-01T19:01:53.589Z"
     },
     {
-     "title": "مبادرة الـ15% تعيد توجيه التمويل الصناعى لدعم دورة التشغيل",
-     "url": "https://alborsaanews.com/2026/12/01/2010633",
-     "source": "البورصة",
-     "time": "2026-12-01T18:41:26.000Z",
-     "seen": "2026-12-01T19:41:54.048Z"
-    },
-    {
      "title": "مقتل 60 من القوات الحكومية اليمنية وإصابة 150 آخرين بهجوم صاروخي حوثي قرب الحدود اليمنية-السعودية",
      "url": "https://www.bbc.com/arabic/articles/c3j4r1pqw8j4o?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -312,13 +319,6 @@
      "source": "فيتو",
      "time": "2026-12-01T18:05:00.000Z",
      "seen": "2026-12-01T18:11:26.676Z"
-    },
-    {
-     "title": "البورصة تترقب اختبار مقاومة 53 ألف نقطة",
-     "url": "https://alborsaanews.com/2026/12/01/2010629",
-     "source": "البورصة",
-     "time": "2026-12-01T18:02:03.000Z",
-     "seen": "2026-12-01T18:41:53.345Z"
     },
     {
      "title": "تعرف على سعر الدولار مقابل الجنيه فى البنك المركزى المصرى اليوم الثلاثاء",
@@ -348,11 +348,32 @@
    "title": "العالم",
    "items": [
     {
+     "title": "حملة استنكار واسعة بعد إضرام مستوطنين النار في كنيستين بالضفة الغربية",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261201-%D8%AD%D9%85%D9%84%D8%A9-%D8%A7%D8%B3%D8%AA%D9%86%D9%83%D8%A7%D8%B1-%D9%88%D8%A7%D8%B3%D8%B9%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A5%D8%B6%D8%B1%D8%A7%D9%85-%D9%85%D8%B3%D8%AA%D9%88%D8%B7%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%81%D9%8A-%D9%83%D9%86%D9%8A%D8%B3%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%B6%D9%81%D8%A9-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-01T20:24:50.000Z",
+     "seen": "2026-12-01T20:31:54.190Z"
+    },
+    {
      "title": "شاهد آثار إعتداء مستوطنين على كنيستين فلسطينيتين في الضفة الغربية",
      "url": "https://arabic.cnn.com/middle-east/video/2026/12/02/v206328-christian-churches-vandalized-by-israeli-settlers-in-west-bank",
      "source": "CNN بالعربية",
      "time": "2026-12-01T20:13:11.000Z",
      "seen": "2026-12-01T20:21:53.702Z"
+    },
+    {
+     "title": "إستونيا: ما دلالات إغلاق الحدود مع روسيا؟",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261201-%D8%A5%D8%B3%D8%AA%D9%88%D9%86%D9%8A%D8%A7-%D9%85%D8%A7-%D8%AF%D9%84%D8%A7%D9%84%D8%A7%D8%AA-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D9%85%D8%B9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
+     "source": "فرانس 24",
+     "time": "2026-12-01T20:05:22.000Z",
+     "seen": "2026-12-01T20:31:54.190Z"
+    },
+    {
+     "title": "صحافة يونانية: هل تبيع أنقرة صواريخ إس-400 الروسية للسعودية للحصول على ال اف35 الأمريكية",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261201-%D8%B5%D8%AD%D8%A7%D9%81%D8%A9-%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%B3%D8%B9%D9%89-%D9%84%D8%A8%D9%8A%D8%B9-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D8%B3-400-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D9%84%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%AD%D8%B5%D9%88%D9%84-%D8%B9%D9%84%D9%89-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A7%D8%AA-%D8%A7%D9%8135-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-01T19:40:56.000Z",
+     "seen": "2026-12-01T20:31:54.190Z"
     },
     {
      "title": "تزامنًا مع احتجاجات حزب الله.. الجيش اللبناني يعلن مصرع أحد جنوده دهسًا",
@@ -369,25 +390,18 @@
      "seen": "2026-12-01T19:11:53.404Z"
     },
     {
+     "title": "تقلبات جوية عنيفة تضرب هذه المناطق.. وتحذيرات عاجلة من عواصف وأمطار غزيرة",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rMFpHdXM3QjJyOWtkWGh5bDdnSzYtNXdndW5CMjV4bXBFd0M1VDJMa1hldGhXYjc3YjZxR0EtR2tCVGxIeVlkQTF4MmpVUHpxYXFQRzF4dkw4Tk56ZEp3?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-01T19:04:00.000Z",
+     "seen": "2026-12-01T20:31:54.190Z"
+    },
+    {
      "title": "بيروت.. وفاة عسكري دهسا وسط احتجاجات أنصار حزب الله",
      "url": "https://www.skynewsarabia.com/middle-east/1908440-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%88%D9%81%D8%A7%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%AF%D9%87%D8%B3%D8%A7-%D9%88%D8%B3%D8%B7-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-01T19:03:05.000Z",
      "seen": "2026-12-01T19:11:53.404Z"
-    },
-    {
-     "title": "المغرب يستعد لنشر قوات في غزة... ما دوافع الرباط وما أبرز التحديات التي قد تواجهها؟",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D9%8A%D8%A9/20261201-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%86%D8%B4%D8%B1-%D9%82%D9%88%D8%A7%D8%AA-%D8%BA%D8%B2%D8%A9-%D8%AF%D9%88%D8%A7%D9%81%D8%B9-%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7-%D8%AD%D9%85%D8%A7%D8%B3-%D8%A3%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%8A-%D9%82%D8%AF-%D8%AA%D9%88%D8%A7%D8%AC%D9%87%D9%87%D8%A7",
-     "source": "فرانس 24",
-     "time": "2026-12-01T18:44:54.000Z",
-     "seen": "2026-12-01T18:51:53.635Z"
-    },
-    {
-     "title": "حكيمي، غاي، دياز، الصيباري أم ماني: لمن ستذهب الكرة الذهبية الأفريقية 2026؟",
-     "url": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261201-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D8%BA%D8%A7%D9%8A-%D8%AF%D9%8A%D8%A7%D8%B2-%D8%A7%D9%84%D8%B5%D9%8A%D8%A8%D8%A7%D8%B1%D9%8A-%D8%A3%D9%85-%D9%85%D8%A7%D9%86%D9%8A-%D9%84%D9%85%D9%86-%D8%B3%D8%AA%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9-2026",
-     "source": "فرانس 24",
-     "time": "2026-12-01T18:29:41.000Z",
-     "seen": "2026-12-01T18:31:26.429Z"
     },
     {
      "title": "الإمارات تدين بشدة اعتداءات المستوطنين على كنيستين في الضفة",
@@ -430,20 +444,6 @@
      "source": "الشرق الأوسط",
      "time": "2026-12-01T17:28:17.000Z",
      "seen": "2026-12-01T18:31:26.429Z"
-    },
-    {
-     "title": "ترامب يكشف موقف آيزنكوت من الحرب مع إيران | CNN Arabic | CNN",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZHQxbjZScEVGUVo2a2FSalhUdGFjZm5sNDNXa1dpbzMwYldGczlJLUQ2N0hMZjNqZ05YQzBRVlRSUm00N2k5T2d3LWpCQjlrd2Y5cExENFNBY19SQ1JudS1jY1NuVU4xNld4RGJjVXZlYnZ5OG56VERGa09hX3Z4S3dRYlRQMVhMVnJ1N1VFaFlZS0lpMGxmMzlzZFNDdHhlODE5VGg3anNiZ1FWX29pV0E3aWc1aHF1TzVr?oc=5",
-     "source": "CNN Arabic",
-     "time": "2026-12-01T17:15:07.000Z",
-     "seen": "2026-12-01T20:21:53.702Z"
-    },
-    {
-     "title": "إيران أم العراق؟ لماذا ترفض الميلشيات الخضوع لحكومة بغداد؟",
-     "url": "https://www.aljazeera.net/video/opposite-direction/2026/12/1/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%a3%d9%85-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%b1%d9%81%d8%b6-%d8%a7%d9%84%d9%85%d9%8a%d9%84%d8%b4%d9%8a%d8%a7%d8%aa?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-01T17:08:59.000Z",
-     "seen": "2026-12-01T20:21:53.702Z"
     }
    ]
   },
