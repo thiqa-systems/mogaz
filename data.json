@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:30:29.722Z",
+ "updated": "2026-12-01T02:40:30.120Z",
  "minute": [
   "شهدت الأسواق المالية استقرارًا في سعر صرف الدولار أمام الجنيه المصري وثباتًا في أسعار الذهب عالميًا.",
   "يستهدف قطاع الملابس الجاهزة جذب استثمارات صينية بقيمة 450 مليون دولار بحلول عام 2027.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 1,
   "impacts": 8,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-01T02:30:29.722Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-01T02:40:30.120Z"
  },
  "markets": [
   {
@@ -21,34 +21,34 @@
    "unit": "ج.م",
    "value": 54.33,
    "change": 1.84,
-   "asOf": "2026-12-01T02:27:01.000Z",
+   "asOf": "2026-12-01T02:38:22.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5546,
-   "change": 0.8,
-   "asOf": "2026-12-01T02:20:39.000Z",
+   "value": 5542,
+   "change": 0.73,
+   "asOf": "2026-12-01T02:30:44.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6332,
-   "change": 0.8,
-   "asOf": "2026-12-01T02:20:39.000Z",
+   "value": 6327,
+   "change": 0.73,
+   "asOf": "2026-12-01T02:30:44.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3629,
-   "change": -1.02,
-   "asOf": "2026-12-01T02:20:39.000Z",
+   "value": 3626,
+   "change": -1.09,
+   "asOf": "2026-12-01T02:30:44.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -66,16 +66,16 @@
    "unit": "$",
    "value": 1.0896,
    "change": -0.34,
-   "asOf": "2026-12-01T02:30:03.000Z",
+   "asOf": "2026-12-01T02:40:03.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 88.51,
-   "change": -7.47,
-   "asOf": "2026-12-01T02:18:11.000Z",
+   "value": 88.46,
+   "change": -7.53,
+   "asOf": "2026-12-01T02:30:18.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -91,9 +91,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 60270,
-   "change": 0.52,
-   "asOf": "2026-12-01T02:30:36.000Z",
+   "value": 60322,
+   "change": 0.6,
+   "asOf": "2026-12-01T02:40:44.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -140,6 +140,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "هاني سعيد: أميل للدوري أكتر من أفريقيا.. ولسنا بحاجة لفتوح أو ياسر إبراهيم",
+     "url": "https://www.elbalad.news/7200929",
+     "source": "صدى البلد",
+     "time": "2026-12-01T02:37:49.000Z",
+     "seen": "2026-12-01T02:40:30.120Z"
+    },
+    {
      "title": "ناقد رياضي: سامي قمصان خاض مباراة أول أغسطس دون توقيع عقد مع الأهلي",
      "url": "https://www.elbalad.news/7200916",
      "source": "صدى البلد",
@@ -152,13 +159,6 @@
      "source": "صدى البلد",
      "time": "2026-12-01T02:30:00.000Z",
      "seen": "2026-12-01T02:30:29.722Z"
-    },
-    {
-     "title": "وليد صلاح عبداللطيف: أزمات الأهلي والزمالك تمنح بيراميدز فرصة ذهبية لحصد الدوري",
-     "url": "https://www.elbalad.news/7200930",
-     "source": "صدى البلد",
-     "time": "2026-12-01T02:15:01.000Z",
-     "seen": "2026-12-01T02:20:30.154Z"
     },
     {
      "title": "قطار تالجو.. مواعيد الرحلات على خطوط السكة الحديد",
@@ -308,6 +308,13 @@
      "seen": "2026-11-30T23:00:05.631Z"
     },
     {
+     "title": "سعر الذهب عيار 14 اليوم الثلاثاء 1 ديسمبر يصل إلى 3936 جنيهًا",
+     "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQelQwa0owWHlYS3dHMGh6TDNLajNmUVdpMlBIc2plSWNzY2NFWTFlN3Q2b1l4RnhiOU5relgydlg5VVdZMEFoY3FwelVmMHFIeFE5SXBCaUFhdkYtVlZvMGxrYVZSdzlVRDZZWjVNLUs2cmVIM2UyZmM2bXRHSDlxZXlxNzNiWVBkdDZhdmxSNFQ1NTBILWVYdjFtaGU3YXo1VlZISHdUVVVNRFd1Y3ZjY3AwNXhNX05SZ0l3YTd2SmRCVE9GWWNrZWFvZTFVR184QmF6WnZGbXh0cVZVS1ZnVkFpRDNScU1FYUlvLVhpM1JUN1o1SS1GR2sxbFBZMjBnY2RYeG9BUVpHWWhuRXd1T29kV1pnb2cwemFvZVB2aW5KWFhUdnBldXQwTXlOV0tKUVhsSXMwY3RhNlZYTWVZVTZCNWFsb3R3T2R1R2I0LUFOR0hTNE0tcDI2Q0IwSE5HUncyd2liMzAxdXhCWjQ2TFNBTDlkODlKMTlaeFhsY25KRjY3OERrMDlDQmZtOFI1MGfSAYwDQVVfeXFMTlExN3duZzlhMWFEQkM5SFVVdktzQ1AxT0F5dklsZFRwR2hxc1BuV005QWhOeTVCRS1jR3p3STFsVFhOM3poQWx3QVZPS0NYVE5tdjh2UG1GdmNDQ2treXY0NjdYU0F3eFMtNkJpVHZlcURxQ0ZMMlFCMzVpOER2SXJKNTRaR3M5bTFxSEQtSlJhd2hSX3ZEcld2eWRHaUtPcm43OG91NzhTWWlWOGpIaXFxbzhWRjlZTUxjMFVFX0I5U2Y2cnBqS0dGN185RTJPY0hFRlRKc2I1eEQ3cHd3V2xIaXFua3lnZ3pueWVqLUJrUmo3LWRwcF94dHZzQWpSYlJWTVFOMHZyNXdXNEVSZ3dUTXdDcnAxRnhZcWRFWU94YmRvNVl2NW50MzVPRmNUbzR2eFdwbzZPVEJfSHVUYzROWmxtSUs4NW5BcUhCLUN0eUp0TGpKaGo3dE1Kdmk1LW5OckFEcjMtWTYybmxrTTBQRXBxOVE2QmlEdy1aXy1jN19rcmdLYU1oTGto?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-11-30T22:00:00.000Z",
+     "seen": "2026-12-01T02:40:30.120Z"
+    },
+    {
      "title": "سعر صرف الدولار في البنوك المصرية (آخر تحديث)",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBQMTZhQ3cyNE9XcHN5cUNibVVfUkZ4VHRhc1dXajcwT1NOeFZuV0tzZ1RxY0NfMFdsdjZlaFNMUlY4eXB4SjJ3?oc=5",
      "source": "فيتو",
@@ -321,13 +328,6 @@
      "source": "الشرق الأوسط",
      "time": "2026-11-30T20:15:42.000Z",
      "seen": "2026-11-30T18:18:46.903Z"
-    },
-    {
-     "title": "سعر الدولار تحت سقف الـ55 جنيها فى البنوك اليوم الإثنين",
-     "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxOellEanExTUdLaWxjb1BRNUZWVXBNMnhBTTBzbU9uSFNoNXNhX3Z0VDBmVnh4UnNtaXpQblJOTG9uV2I5ckVqY19rakJ5UWRsR0ZuMW8yZ3l3LUplSDJ4UmZqTWNjTTZ6bTB0eXhDMEYzTU1uQ21ETGZIYzlxQ3Y0ZmRDRGdqZFhKUEhleDU4T1NXY3lVWnZhcHFMbHlHbjVaTGdtajNfaTc4MmNlY2ExTHd5WkFFa0trSE9CSmxOV012YkVyS0JIWXBjVFotc0UtZ01fN3BZaE1IbG9lczlBTUtKUzBHeEFCMV9ob3gzenhKVU8teWhicXdTWjRnbDNzUjZMbU5vQUhEcVFkTDdCYVVLdDVrRk16UlJFQkhUQ0tBUXVfN3VqQnpveENRdUJwY08xM0h2U000eGRHYTZEQTc1a2txUVJVMExiZ21SRW9EWEFRUkxiTHJrZGwxN2NvdG85ZWNmWFd3Qk04aEZzZWVkc3pqaUcyLUprdGNFTjdIM1pBQVVZOGZTNVdHek5KeGVkQ3ZDeXhELXJXdW04bHJBeldoNzhxemRHZm1vYTF2T0dxSXNIOXJvSHRwTElsN25radIBxANBVV95cUxOellEanExTUdLaWxjb1BRNUZWVXBNMnhBTTBzbU9uSFNoNXNhX3Z0VDBmVnh4UnNtaXpQblJOTG9uV2I5ckVqY19rakJ5UWRsR0ZuMW8yZ3l3LUplSDJ4UmZqTWNjTTZ6bTB0eXhDMEYzTU1uQ21ETGZIYzlxQ3Y0ZmRDRGdqZFhKUEhleDU4T1NXY3lVWnZhcHFMbHlHbjVaTGdtajNfaTc4MmNlY2ExTHd5WkFFa0trSE9CSmxOV012YkVyS0JIWXBjVFotc0UtZ01fN3BZaE1IbG9lczlBTUtKUzBHeEFCMV9ob3gzenhKVU8teWhicXdTWjRnbDNzUjZMbU5vQUhEcVFkTDdCYVVLdDVrRk16UlJFQkhUQ0tBUXVfN3VqQnpveENRdUJwY08xM0h2U000eGRHYTZEQTc1a2txUVJVMExiZ21SRW9EWEFRUkxiTHJrZGwxN2NvdG85ZWNmWFd3Qk04aEZzZWVkc3pqaUcyLUprdGNFTjdIM1pBQVVZOGZTNVdHek5KeGVkQ3ZDeXhELXJXdW04bHJBeldoNzhxemRHZm1vYTF2T0dxSXNIOXJvSHRwTElsN25raQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-11-30T20:03:11.000Z",
-     "seen": "2026-12-01T02:30:29.722Z"
     },
     {
      "title": "محكمة فرنسية ترفض استئناف ساركوزي في قضية تمويل حملته الانتخابية من ليبيا",
