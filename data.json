@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:41:00.664Z",
+ "updated": "2026-12-01T07:51:00.515Z",
  "minute": [
   "صدّق الرئيس المصري على قانون حماية المنافسة ومنع الممارسات الاحتكارية، بينما تبدأ مصر تنفيذ اتفاق النفط العراقي بتسلم مليوني برميل.",
   "سجل سعر الدولار في البنوك المصرية تراجعاً بقيمة 22 قرشاً، في حين ألغت المصرية للاتصالات خاصية التجديد المبكر لباقة الإنترنت الأرضي 100 جيجابايت.",
@@ -9,43 +9,45 @@
   "at": "2026-12-01T07:30:29.441Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-01T07:51:00.515Z"
  },
  "markets": [
   {
    "id": "usdegp",
    "name": "الدولار / جنيه",
    "unit": "ج.م",
-   "value": 54.35,
-   "change": 1.88,
-   "asOf": "2026-12-01T07:39:14.000Z",
+   "value": 54.37,
+   "change": 1.91,
+   "asOf": "2026-12-01T07:51:20.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5605,
-   "change": 1.87,
-   "asOf": "2026-12-01T07:30:58.000Z",
+   "value": 5619,
+   "change": 2.13,
+   "asOf": "2026-12-01T07:41:18.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6399,
-   "change": 1.87,
-   "asOf": "2026-12-01T07:30:58.000Z",
+   "value": 6415,
+   "change": 2.13,
+   "asOf": "2026-12-01T07:41:18.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3666,
-   "change": -0.01,
-   "asOf": "2026-12-01T07:30:58.000Z",
+   "value": 3674,
+   "change": 0.21,
+   "asOf": "2026-12-01T07:41:18.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -61,18 +63,18 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0906,
-   "change": -0.25,
-   "asOf": "2026-12-01T07:41:00.000Z",
+   "value": 1.0909,
+   "change": -0.22,
+   "asOf": "2026-12-01T07:51:00.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 89.68,
-   "change": -6.25,
-   "asOf": "2026-12-01T07:30:06.000Z",
+   "value": 89.41,
+   "change": -6.53,
+   "asOf": "2026-12-01T07:40:13.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 60598,
-   "change": 1.78,
-   "asOf": "2026-12-01T07:40:56.000Z",
+   "value": 60572,
+   "change": 1.74,
+   "asOf": "2026-12-01T07:51:22.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,48 +139,46 @@
    "title": "مصر",
    "items": [
     {
-     "title": "أحمد مجاهد يرد على منتقدي اتحاد الكرة: بيستخدموا اسمي للهجوم على هاني أبو ريدة",
-     "url": "https://www.elbalad.news/7201034",
+     "title": "سعر الخضروات والفاكهة.. الطماطم بـ15 جنيها والبطاطس تسجل 27 جنيها",
+     "url": "https://www.elbalad.news/7201062",
      "source": "صدى البلد",
-     "time": "2026-12-01T07:40:01.000Z",
-     "seen": "2026-12-01T07:41:00.664Z"
+     "time": "2026-12-01T07:48:52.000Z",
+     "seen": "2026-12-01T07:51:00.515Z"
     },
     {
-     "title": "بعد رباعية الكونفدرالية.. ميدو يكشف ما تغير في الأهلي مع سامي قمصان",
-     "url": "https://www.elbalad.news/7201049",
+     "title": "يستشيرونني.. أحمد مجاهد يفجر مفاجأة بشأن مسؤولي الكرة والظهور الإعلامي",
+     "url": "https://www.elbalad.news/7201058",
      "source": "صدى البلد",
-     "time": "2026-12-01T07:38:05.000Z",
-     "seen": "2026-12-01T07:41:00.664Z"
+     "time": "2026-12-01T07:47:36.000Z",
+     "seen": "2026-12-01T07:51:00.515Z"
     },
     {
-     "title": "الصين تطلق صاروخًا من البحر يحمل أقمارًا صناعية إلى الفضاء بنجاح",
-     "url": "https://www.elbalad.news/7201050",
+     "title": "رابط وخطوات تسجيل استمارة الثانوية العامة 2027",
+     "url": "https://www.youm7.com/story/2026/12/1/رابط-وخطوات-تسجيل-استمارة-الثانوية-العامة-2027/7638731",
+     "source": "اليوم السابع",
+     "time": "2026-12-01T07:46:00.000Z",
+     "seen": "2026-12-01T07:51:00.515Z"
+    },
+    {
+     "title": "وزير العمل يلتقى نظيره السعودى: تطوير مستمر لمنظومة التدريب والفحص المهنى",
+     "url": "https://www.youm7.com/story/2026/12/1/وزير-العمل-يلتقى-نظيره-السعودى-تطوير-مستمر-لمنظومة-التدريب-والفحص/7638729",
+     "source": "اليوم السابع",
+     "time": "2026-12-01T07:46:00.000Z",
+     "seen": "2026-12-01T07:51:00.515Z"
+    },
+    {
+     "title": "الزمالك يستعد لإعلان ميزانيته خلال ساعات.. خسائر بالملايين في ملف كرة القدم",
+     "url": "https://www.elbalad.news/7201061",
      "source": "صدى البلد",
-     "time": "2026-12-01T07:36:52.000Z",
-     "seen": "2026-12-01T07:41:00.664Z"
+     "time": "2026-12-01T07:45:46.000Z",
+     "seen": "2026-12-01T07:51:00.515Z"
     },
     {
-     "title": "اليوم العالمي للإيدز.. 610 ألف شخص مصاب بالإيدز بإقليم شرق المتوسط",
-     "url": "https://www.youm7.com/story/2026/12/1/اليوم-العالمي-للإيدز-610-ألف-شخص-مصاب-بالإيدز-بإقليم-شرق/7638716",
+     "title": "جامعة القاهرة تشارك فى المؤتمر العام لاتحاد الجامعات العربية بالشارقة",
+     "url": "https://www.youm7.com/story/2026/12/1/جامعة-القاهرة-تشارك-فى-المؤتمر-العام-لاتحاد-الجامعات-العربية-بالشارقة/7638726",
      "source": "اليوم السابع",
-     "time": "2026-12-01T07:31:00.000Z",
-     "seen": "2026-12-01T07:41:00.664Z"
-    },
-    {
-     "title": "فخامة الرئيس السيسى يصدّق على إصدار قانون حماية المنافسة ومنع الممارسات الاحتكارية",
-     "url": "https://www.youm7.com/story/2026/12/1/فخامة-الرئيس-السيسى-يصدّق-على-إصدار-قانون-حماية-المنافسة-ومنع/7638714",
-     "source": "اليوم السابع",
-     "time": "2026-12-01T07:29:00.000Z",
-     "seen": "2026-12-01T07:30:29.441Z",
-     "impact": "يمس المستثمرين والشركات في مصر من خلال تنظيم قواعد المنافسة وتجنب الممارسات الاحتكارية في السوق."
-    },
-    {
-     "title": "مصر وتنزانيا تبحثان تعزيز التعاون حول نهر النيل.. مشروع جوليوس نيريرى نموذجا",
-     "url": "https://www.youm7.com/story/2026/12/1/مصر-وتنزانيا-تبحثان-تعزيز-التعاون-حول-نهر-النيل-مشروع-جوليوس/7638709",
-     "source": "اليوم السابع",
-     "time": "2026-12-01T07:26:00.000Z",
-     "seen": "2026-12-01T07:30:29.441Z",
-     "impact": "يهم المهتمين بالأمن المائي والاقتصادي في مصر لمتابعة تطورات التعاون في حوض النيل ومشروع سد جوليوس نيريري."
+     "time": "2026-12-01T07:45:00.000Z",
+     "seen": "2026-12-01T07:51:00.515Z"
     },
     {
      "title": "وزير الصحة لـ\"إكسترا نيوز\": معظم حالات الوفاة بحريق الدائري كانوا من المتطوعين للمساعدة",
@@ -243,11 +243,25 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "سعر الدولار اليوم الثلاثاء 1 ديسمبر 2026.. تراجع جديد أمام الجنيه",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uaVBkS2F5eVRaRGVHX2RCSkhUM1daSG9NMmNJYl9jeFlpUjRBUnowNkFQRFVxc3FOQnR6dGdvNk9lVlpnNVNMTDlFSmRuaHgwWmstUXVWWWwydVpK?oc=5",
+     "source": "الوطن",
+     "time": "2026-12-01T07:31:19.000Z",
+     "seen": "2026-12-01T07:51:00.515Z"
+    },
+    {
      "title": "مقتل 60 من القوات الحكومية اليمنية وإصابة 150 آخرين بهجوم صاروخي حوثي قرب الحدود اليمنية-السعودية",
      "url": "https://www.bbc.com/arabic/articles/c3j4r1pqw8j4o?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
      "time": "2026-12-01T07:29:51.000Z",
      "seen": "2026-11-30T23:00:05.631Z"
+    },
+    {
+     "title": "سعر الدولار أمام الجنيه اليوم الثلاثاء في البنوك بعد التراجع الأخير",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPc3hFY1I2eWZzUWpOcldfeThmS3lNNUpQVmprajJSMnA4NzVmMUlyRU95UzFid1ZRX0hONnV6MUt5NnZlN3NrdjE0Y0kxMTdETXBsOV92YjhYQUNCUWxOdTdKQnJjN0xZY0tkQkRVdzhnWGszdVoxSkpUNWZQMERVMTFvMjZ1bUVGal9FRllqNWxDajJyZzh6MnhmaHJLdFBvQ042R3VBZXJKRmN2WTRISlNQVmtQNlduUmNsdUNEbEcyV3lRMkhrQUI2TkxWR05NZVd2UU43TGdZZTltUmtQYW43TDVwMXZ5VEE1WFB2d3F0dnpNRE9NaXFpaHkxVmctV2VPY1cxLU1qbmJxRlhrcmYzZlFraHhIZmRLNTNlQXpjYXhzeVpINC1WemU0dml1VnhWalpHZ2hYN1JENGc?oc=5",
+     "source": "قناة صدى البلد",
+     "time": "2026-12-01T07:19:11.000Z",
+     "seen": "2026-12-01T07:51:00.515Z"
     },
     {
      "title": "نزل 22 قرشا.. سعر الدولار في البنوك الآن",
@@ -329,20 +343,6 @@
      "source": "البورصة",
      "time": "2026-12-01T00:02:19.000Z",
      "seen": "2026-12-01T00:30:05.509Z"
-    },
-    {
-     "title": "سعر الدولار على مدار الساعة.. 54.37 جنيه شراء الأخضر فى البنك الأهلى المصرى",
-     "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPanZTTDlJSlphR0QxQlhIZ3V6dWpJTTJCMmFBdGdCZG9icjdXdVF0QXNhNUpRVWtXUktIS1lpTEcxVE9raG5WU0pNc1lyV0RTbllLUE1RSTE3NGZkNllVTlkwQ0l5X3lRY2FWX3dzQ1ltai1KamRHSjBCdWdqOFBhcVJ5YmdDam1LMXlaLWk1Y2NMelVLSno3UzNiOTVtajItWnVSZXZSLVgyLW84VFJQcjA4Sk9Sdk1jM1JtTl81U2VCWGJFZEVTeVBxVE9XVmpTUVpFbHdTbWh5MzM2WjJGTVpEcFV6TGJZemFYaENjTzNvZUg4N2Q2dVdIUXQ0d1ZBR1dLa0VqSDRTdTRRLVQyYUhYbkJFb1NGTDRUbFotRWFrakctVDRUQzJXSEs0WkVWcGcyLXBwSi0yZE9aNzl5Ti1ETV9GSFZrcUUxY09JWU5pSGNYUE9MR2dXS2pyNGJuQU96TTBIU1pJZ0k2LXlVWjh3U1RZWmw0RzdfMUxUNTdRNnNzalZpZFpqN2RnQdIBjgNBVV95cUxPanZTTDlJSlphR0QxQlhIZ3V6dWpJTTJCMmFBdGdCZG9icjdXdVF0QXNhNUpRVWtXUktIS1lpTEcxVE9raG5WU0pNc1lyV0RTbllLUE1RSTE3NGZkNllVTlkwQ0l5X3lRY2FWX3dzQ1ltai1KamRHSjBCdWdqOFBhcVJ5YmdDam1LMXlaLWk1Y2NMelVLSno3UzNiOTVtajItWnVSZXZSLVgyLW84VFJQcjA4Sk9Sdk1jM1JtTl81U2VCWGJFZEVTeVBxVE9XVmpTUVpFbHdTbWh5MzM2WjJGTVpEcFV6TGJZemFYaENjTzNvZUg4N2Q2dVdIUXQ0d1ZBR1dLa0VqSDRTdTRRLVQyYUhYbkJFb1NGTDRUbFotRWFrakctVDRUQzJXSEs0WkVWcGcyLXBwSi0yZE9aNzl5Ti1ETV9GSFZrcUUxY09JWU5pSGNYUE9MR2dXS2pyNGJuQU96TTBIU1pJZ0k2LXlVWjh3U1RZWmw0RzdfMUxUNTdRNnNzalZpZFpqN2RnQQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-01T00:01:24.000Z",
-     "seen": "2026-12-01T02:00:29.746Z"
-    },
-    {
-     "title": "«سى آى للتمويل العقاري» تخطط لإصدار سندات توريق بقيمة مليار جنيه يناير المقبل",
-     "url": "https://alborsaanews.com/2026/12/01/2010263",
-     "source": "البورصة",
-     "time": "2026-11-30T23:55:42.000Z",
-     "seen": "2026-12-01T00:30:05.509Z"
     }
    ]
   },
@@ -350,6 +350,13 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "مصر.. انقلاب شاحنة محملة بأسطوانات غاز يغلق طريقا بالمنيا",
+     "url": "https://www.skynewsarabia.com/middle-east/1908279-%D9%85%D8%B5%D8%B1-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D8%B4%D8%A7%D8%AD%D9%86%D8%A9-%D9%85%D8%AD%D9%85%D9%84%D8%A9-%D8%A8%D8%A3%D8%B3%D8%B7%D9%88%D8%A7%D9%86%D8%A7%D8%AA-%D8%BA%D8%A7%D8%B2-%D9%8A%D8%BA%D9%84%D9%82-%D8%B7%D8%B1%D9%8A%D9%82%D8%A7-%D8%A8%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%A7",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-01T07:43:23.000Z",
+     "seen": "2026-12-01T07:51:00.515Z"
+    },
     {
      "title": "نفط العراق وسلاح الفصائل.. قرارات الزيدي تربك طهران",
      "url": "https://www.skynewsarabia.com/middle-east/1908271-%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%AA%D8%B1%D8%A8%D9%83-%D8%B7%D9%87%D8%B1%D8%A7%D9%86",
@@ -391,13 +398,6 @@
      "source": "CNN بالعربية",
      "time": "2026-12-01T06:58:35.000Z",
      "seen": "2026-12-01T07:10:30.267Z"
-    },
-    {
-     "title": "خلاف على صلاحيات قوة غزة يعقّد تنفيذ خطة ترامب",
-     "url": "https://www.skynewsarabia.com/middle-east/1908251-%D8%AE%D9%84%D8%A7%D9%81-%D8%B5%D9%84%D8%A7%D8%AD%D9%8A%D8%A7%D8%AA-%D9%82%D9%88%D8%A9-%D8%BA%D8%B2%D8%A9-%D9%8A%D8%B9%D9%82%D8%AF-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%AE%D8%B7%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-01T06:40:51.000Z",
-     "seen": "2026-12-01T06:50:30.099Z"
     },
     {
      "title": "\"فجر اليمن\".. ضربات متلاحقة تضيق الخناق على الحوثيين",
@@ -509,7 +509,7 @@
      "title": "كندا ترصد هجوما سيبرانيا بالذكاء الاصطناعي",
      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNU2RDQmNRcV9ScmtwRFE2Q1JQdnRHM0N0SzZlMmpNdzZ2dDRWWWJtTFFwWVg2bVNKUlBVRjJnUFg2a3AxRzA3U0dTUmF6YTZpM0JOR25mZ3VaQkdKOUo5SXg5ajV1UWpaclRYLUJfSG8tRWZNUTZJRmVwcHdfRERjTVlMcVM4VjNUMzI3Uk9HcmFWWjRVSnEwNEVRSFlhNURuMDdySGdDMVdyaXZsZG1NcVJmaDRxMVMtTk9QeUlUUE1Fa3MwaWJsS0xUYjZ3NWlxSEt3NmlJeUlmZ3lPeU4yZWx3dEF1aW5ENU1rYkJsTmE0Ri1lMlZJV3dLWWFJSVcyeGs4T3Z4N2RvU2hUaWY2RXFwNG1LeU5mSWJpWmZfR1dOTngxdXo1a0hnZFZSV3NycGZTT3ZnVThJYzZnRGlUY0xSdms0SW5sV2hKWWx0bUNXUmNyaUk4anYxODdRTWFiNWc2ZW9GZ19BN2dlam5rNG8wdzZVaXQ5cWZWQmFFcVUxdGVOdUHSAYsDQVVfeXFMTmJ4STh2eHlJekFldUkwbXVHT2RlMndDZTMtSWtXTlc0RldlQ0lYVUo0UmVPSF9mUFpOZF9nZ3g0T2dZUTh3VXdFWTNHcHpvNWQ5NTNqekx5NE9pbGcwSlJWRjdZQUl5d2FqZm54dzFFaW9UV0RQNXNUWmxFUTFhZGFtR1FrcDVrSDBSRHhIZkNXbWNlZzJtazBjYy1la1hPa1NNOG04SmFxYnNyNXJ5TllCTUotS2wwNjB4VjYzVDY5TFhNZG9oNHdQM3RRZmlRY1NndE1NbzJRTnJXNnpwNG5hUWZtUUdqYzFaNDJ5eDdMM01FTG5wUnZ6a2FoUkYxUVJ0Q2FyYUczaEVZeDNyRERkdUIxZ1IzYjlnUno0cFdYby1aTHI4eTU4ZEE0R3dPX0h5cVI5alpJZW1pdzlkZmZ3Y2dGZDBFSTNBZE9hekVuT1hmU0lDQURpR2ljQmhzalVWNkw1RjB5TjJJckxVS3RJX3BwOW81VTRDZ0pzaGd2Vk5PeG1Da3BweFU?oc=5",
      "source": "سكاي نيوز عربية",
-     "time": "2026-12-01T03:59:20.000Z",
+     "time": "2026-12-01T03:46:06.000Z",
      "seen": "2026-12-01T06:20:29.396Z"
     },
     {
