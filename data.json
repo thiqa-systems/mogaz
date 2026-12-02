@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:34:43.924Z",
+ "updated": "2026-12-02T18:44:43.848Z",
  "minute": [
   "تتوقع الأرصاد الجوية في مصر انخفاضاً في درجات الحرارة وسقوط أمطار متفاوتة على عدة محافظات، مع صدور تحذيرات عاجلة حول طقس الساعات المقبلة.",
   "استقر سعر صرف الدولار مقابل الجنيه المصري في البنك المركزي بختام التعاملات وسط هدوء في سوق الصرف، بينما أعلنت شركة فوري الشراكة مع سبيكة لتسهيل الاستثمار الرقمي في الذهب والفضة.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-02T18:34:43.924Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-02T18:44:43.848Z"
  },
  "markets": [
   {
@@ -27,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5568,
-   "change": 0.37,
-   "asOf": "2026-12-02T18:24:40.000Z",
+   "value": 5572,
+   "change": 0.45,
+   "asOf": "2026-12-02T18:34:44.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6357,
-   "change": 0.37,
-   "asOf": "2026-12-02T18:24:40.000Z",
+   "value": 6362,
+   "change": 0.45,
+   "asOf": "2026-12-02T18:34:44.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3679,
-   "change": 1.4,
-   "asOf": "2026-12-02T18:24:40.000Z",
+   "value": 3682,
+   "change": 1.48,
+   "asOf": "2026-12-02T18:34:44.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -63,36 +63,36 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0846,
-   "change": -0.34,
-   "asOf": "2026-12-02T18:34:30.000Z",
+   "value": 1.0844,
+   "change": -0.36,
+   "asOf": "2026-12-02T18:44:30.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 92.37,
-   "change": -2.55,
-   "asOf": "2026-12-02T18:23:52.000Z",
+   "value": 92.43,
+   "change": -2.49,
+   "asOf": "2026-12-02T18:33:16.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
    "name": "S&P 500",
    "unit": "نقطة",
-   "value": 7412,
-   "change": 0.1,
-   "asOf": "2026-12-02T18:34:47.000Z",
+   "value": 7414,
+   "change": 0.13,
+   "asOf": "2026-12-02T18:44:47.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59323,
-   "change": -0.5,
-   "asOf": "2026-12-02T18:34:46.000Z",
+   "value": 59422,
+   "change": -0.34,
+   "asOf": "2026-12-02T18:44:43.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -139,25 +139,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "مورينيو يعلن تشكيل ريال مدريد أمام ريال سوسيداد في الدوري الإسباني",
-     "url": "https://www.elbalad.news/7203217",
+     "title": "الإسكان: عطل لمدة ساعة في محطة رفع رئيسية في القاهرة الجديدة وراء تجمعات الأمطار",
+     "url": "https://www.elbalad.news/7203212",
      "source": "صدى البلد",
-     "time": "2026-12-02T18:33:27.000Z",
-     "seen": "2026-12-02T18:34:43.924Z"
+     "time": "2026-12-02T18:44:21.000Z",
+     "seen": "2026-12-02T18:44:43.848Z"
     },
     {
-     "title": "وزيرة التنمية المحلية والبيئة تبحث مع محافظ البحر الأحمر مستجدات منظومة المخلفات وتطوير وإدارة المحميات الطبيعية",
-     "url": "https://www.elbalad.news/7203228",
+     "title": "استنشاق هذا الزيت يقوي الذاكرة وتناوله يحمى الكبد والقلب",
+     "url": "https://www.elbalad.news/7203224",
      "source": "صدى البلد",
-     "time": "2026-12-02T18:33:04.000Z",
-     "seen": "2026-12-02T18:34:43.924Z"
+     "time": "2026-12-02T18:40:18.000Z",
+     "seen": "2026-12-02T18:44:43.848Z"
     },
     {
-     "title": "القبض على المتهمين بمحاولة التعدي على شخص بسلاح أبيض بالإسماعيلية",
-     "url": "https://www.elbalad.news/7203235",
+     "title": "الخريطة الزمنية الكاملة.. تعرف على موعد إجازة نصف العام بالجامعات الحكومية والخاصة والأهلية 2026/2027",
+     "url": "https://www.elbalad.news/7203218",
      "source": "صدى البلد",
-     "time": "2026-12-02T18:31:34.000Z",
-     "seen": "2026-12-02T18:34:43.924Z"
+     "time": "2026-12-02T18:39:30.000Z",
+     "seen": "2026-12-02T18:44:43.848Z"
+    },
+    {
+     "title": "اللجنة المصرية تطلق مبادرات لاستعادة مظاهر الحياة فى غزة.. فيديو",
+     "url": "https://www.youm7.com/story/2026/12/2/اللجنة-المصرية-تطلق-مبادرات-لاستعادة-مظاهر-الحياة-فى-غزة-فيديو/7641153",
+     "source": "اليوم السابع",
+     "time": "2026-12-02T18:39:00.000Z",
+     "seen": "2026-12-02T18:44:43.848Z"
     },
     {
      "title": "هيئة الدواء تتيح 3 خدمات للإبلاغ عن حقن التخسيس المغشوشة وغير المرخصة",
@@ -172,13 +179,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-02T18:28:00.000Z",
      "seen": "2026-12-02T18:34:43.924Z"
-    },
-    {
-     "title": "محافظة القاهرة تؤكد انتظام الدراسة غدًا بجميع المدارس وتنفى شائعات التعطيل",
-     "url": "https://www.youm7.com/story/2026/12/2/محافظة-القاهرة-تؤكد-انتظام-الدراسة-غدًا-بجميع-المدارس-وتنفى-شائعات/7641139",
-     "source": "اليوم السابع",
-     "time": "2026-12-02T18:13:00.000Z",
-     "seen": "2026-12-02T18:14:44.480Z"
     },
     {
      "title": "رئيس الوزراء يصدر قرارًا جديدًا يبدأ تطبيقه غدًا.. تفاصيل مهمة بشأن التعويضات",
@@ -266,10 +266,10 @@
     },
     {
      "title": "عودة تدفقات الأموال الساخنة إلى مصر والدولار يتراجع",
-     "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPbGo0MzBvOHYycC1oVzdRM0FYVXhuVTd3ZzRXMUVyUkYySThKZUt0WGJRSTZnXzZmdE5jYmk2ZlcxbDlKMlQwYk52eDhVb2VPUXdWd1dfMTA2Rnd6aU92WThJd3VZM194N0VKYjFyUWpkaUdSbTJQcFJDd3FWaUJEWnJZcl9hWGUtdnFjdkJrSGlhYVhpMGV5VTF3RVN4LTF5Z2p6bHF2N0RtcUROUVJkYkh5NjdvS0MteWRIMU12N2syYU5ZSTRLLVM0ZXpRUHJMOHhBLW1yTzdzS0RHaTVEdmJsNmhRbm5zZ2F2cjBwUTB4ZXZKSnd4VFdRYktrLXl3ZENNaUFjdTlzNVl2UmRkbV9aNmhVM29wVUN4NGdJd2pyeThJZEdfNzFhX3pOSGZMUno0MlhSSGZ2cURxM1lmUTVaaWhCV01FTnA4b2poOHA3RG1aWGtxbjY1QmN3NVNJVDhjT2tqN0tGMU5xekdlLVZYVm9ob1lrQ1YxZUVTOFZmcXNTVVVVSnNFSWZMcGUzRm11THNlaUpuVk0zekVBZHdsMzFtVTd6SFpVRVlsRlhZUlJwcHpsYk9fWXFySU5ZQkhjU3d6anJNR25saHZYX2NB0gHXA0FVX3lxTE5HT3g3dFVhd2ZYemtHRk55djFoQm9JN0Vnb2N4RkNydDBlaU9LRngzM0xRS3lGVE9fZlp2VzZDNE9VMzJQZVd5cWpLTm1PZmxXT05pbEVyLU9lTXgtLXVoVFZrZklONWM4eGV3aXZ0bGcwbEhjak4tOWczOW5uZTU4SUVmSGEzOTBHT1pHbXdPQThzc3RuMGpYazZfWG9iTmlaUncwZlVLLVBUdDNhclJNZFNlYVFxdWlLdjgzN0dUanktWUh3SHRwTmdPRTNJR0VUNHFLZVM2Z3lKRERsNkF4ajFONi1YR0R2S0VGZDB1bGZYajQtUnJScjVNQ29Gdkt4MW1jSzBILUpJTG91TkVTNlM5Q1BIdFl3ME40WTJza0FvVlJ4TmhTRXRtcHhiczlaRXFYNUVQYXhxTUdYS2RQQU9KUmpzWktHc2hqc0lBU2dMNXRjODVfenNkWHVVTEc2RzlWdHpYRFNvclluNTAxakhRWk53ZFRCVDRDTHRQR216YWVVMFpRcGNJR25RMWpHRkVKR1ZXY2oxaWxBUHd2a2dabGVwb3pzQ085NWRtZ1R5T1c5Zkc0OFRSbVVUSHNuMjliY2FOb19LSXRfd1VzUHpoYjlUVQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxOR094N3RVYXdmWHprR0ZOeXYxaEJvSTdFZ29jeEZDcnQwZWlPS0Z4MzNMUUt5RlRPX2Zadlc2QzRPVTMyUGVXeXFqS05tT2ZsV09OaWxFci1PZU14LS11aFRWa2ZJTjVjOHhld2l2dGxnMGxIY2pOLTlnMzlubmU1OElFZkhhMzkwR09aR213T0E4c3N0bjBqWGs2X1hvYk5pWlJ3MGZVSy1QVHQzYXJSTWRTZWFRcXVpS3Y4MzdHVGp5LVlId0h0cE5nT0UzSUdFVDRxS2VTNmd5SkREbDZBeGoxTjYtWEdEdktFRmQwdWxmWGo0LVJyUnI1TUNvRnZLeDFtY0swSC1KSUxvdU5FUzZTOUNQSHRZdzBONFkyc2tBb1ZSeE5oU0V0bXB4YnM5WkVxWDVFUGF4cU1HWEtkUEFPSlJqc1pLR3NoanNJQVNnTDV0Yzg1X3pzZFh1VUxHNkc5VnR6WERTb3JZbjUwMWpIUVpOd2RUQlQ0Q0x0UEdtemFlVTBaUXBjSUduUTFqR0ZFSkdWV2NqMWlsQVB3dmtnWmxlcG96c0NPOTVkbWdUeU9XOWZHNDhUUm1VVEhzbjI5YmNhTm9fS0l0X3dVc1B6aGI5VFXSAdcDQVVfeXFMTkdPeDd0VWF3Zlh6a0dGTnl2MWhCb0k3RWdvY3hGQ3J0MGVpT0tGeDMzTFFLeUZUT19mWnZXNkM0T1UzMlBlV3lxaktObU9mbFdPTmlsRXItT2VNeC0tdWhUVmtmSU41Yzh4ZXdpdnRsZzBsSGNqTi05ZzM5bm5lNThJRWZIYTM5MEdPWkdtd09BOHNzdG4walhrNl9Yb2JOaVpSdzBmVUstUFR0M2FyUk1kU2VhUXF1aUt2ODM3R1RqeS1ZSHdIdHBOZ09FM0lHRVQ0cUtlUzZneUpERGw2QXhqMU42LVhHRHZLRUZkMHVsZlhqNC1SclJyNU1Db0Z2S3gxbWNLMEgtSklMb3VORVM2UzlDUEh0WXcwTjRZMnNrQW9WUnhOaFNFdG1weGJzOVpFcVg1RVBheHFNR1hLZFBBT0pSanNaS0dzaGpzSUFTZ0w1dGM4NV96c2RYdVVMRzZHOVZ0elhEU29yWW41MDFqSFFaTndkVEJUNENMdFBHbXphZVUwWlFwY0lHblExakdGRUpHVldjajFpbEFQd3ZrZ1psZXBvenNDTzk1ZG1nVHlPVzlmRzQ4VFJtVVRIc24yOWJjYU5vX0tJdF93VXNQemhiOVRV?oc=5",
      "source": "العربية",
      "time": "2026-12-02T16:55:00.000Z",
-     "seen": "2026-12-02T17:14:43.384Z"
+     "seen": "2026-12-02T18:44:43.848Z"
     },
     {
      "title": "تراجع سعر صرف الدولار في البنوك المصرية (آخر تحديث)",
@@ -280,10 +280,10 @@
     },
     {
      "title": "الذهب يخسر 6.4% خلال نوفمبر.. هل يستمر التراجع في ديسمبر؟",
-     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQTGxvOUpVeEZRMmVHTGhsMmJLc1lidGFudHk1bk1rSDFyZ29SV2lsWTZhUWRVNk45ZmtGb3hwN0ZweEZwbkN6TXhCQ1hOZmIwWDlEaG03LXBTNmp1OVV4d3ByeThkcnp3TE0wWXByaDVvZGxMOXFUYjVaNFo0R3F5V1hYUGU0NWR2aTB5ZVowSzMyczd3VDIzdTJQcHdPMG0tTmhxSlZpQU8wOUI1bEl1eGNIRUFwbmlaNjdJdmt1cW1WOE44QWNnZzV4ZkV6NzRpOUFNZ0pvc2JFc2ttZ0c3Z241TWtaUks1OXJxVE5wZ1NGZ2szeS14SHJqb2djWm5jc0FxS1AwX3lyMUtwSkpqQ1I0dXl1NHA1MFltRFgtLWI2SlNUUDN5Mlo5MWppTWtnbGhpQ2NYVkVlbnRZVmd5MG1TOFRHbTlTNTNWbS16LWFGMkNkZlFoLUI4VEhZTlNjU09BeGE4Y0RFVzZjdHRzRU13NkpBdGxfbFlNYnhQQjbSAfsCQVVfeXFMTmdWNEpmeWVIOXotLTdENGVBVU9tYTNKS0xFWjFZMjJlaEY5cmJHcUdocGJCQ290UHZDMndlUUNPVHZGc3J6VnBMV2JRU3ZOUDVWMWdsQ3VObmlMOFB3WklXTWotRTR0RWtSRXFlV0VDZWRway0tb01CR1pfdHQwcW53QUc2bDFIeXQxTTdmQlRkVXVsc3ZvRVF3Ymc1Q1U2X0xmXy1zanotWWlhVGZjdk8xSHVkN0luY0lpUy0yVFp6MHlMU2FRcDk3WV96a3l2QTdsNWVIRU1UeU1QX0VXT0hZVGktMHFLVllEWHhyTTNyZERTZXdhc3JhTUVHbWkwSlVlVDZ3TldrTUphaHBVT29xTFhFNnYwQmRYMnlBZjNqZy0zdVIzWV83VnVRendxOFdvUm0wNFhWdkl1UEhqTlhQUVFOSVEzdjRoam1IQ2dLbFktdWxpcGpTYkRwc1IwQjJGMlJvTFZJOG1UUnJDcUtuQ0JEMGE5T2dNMA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQTGxvOUpVeEZRMmVHTGhsMmJLc1lidGFudHk1bk1rSDFyZ29SV2lsWTZhUWRVNk45ZmtGb3hwN0ZweEZwbkN6TXhCQ1hOZmIwWDlEaG03LXBTNmp1OVV4d3ByeThkcnp3TE0wWXByaDVvZGxMOXFUYjVaNFo0R3F5V1hYUGU0NWR2aTB5ZVowSzMyczd3VDIzdTJQcHdPMG0tTmhxSlZpQU8wOUI1bEl1eGNIRUFwbmlaNjdJdmt1cW1WOE44QWNnZzV4ZkV6NzRpOUFNZ0pvc2JFc2ttZ0c3Z241TWtaUks1OXJxVE5wZ1NGZ2szeS14SHJqb2djWm5jc0FxS1AwX3lyMUtwSkpqQ1I0dXl1NHA1MFltRFgtLWI2SlNUUDN5Mlo5MWppTWtnbGhpQ2NYVkVlbnRZVmd5MG1TOFRHbTlTNTNWbS16LWFGMkNkZlFoLUI4VEhZTlNjU09BeGE4Y0RFVzZjdHRzRU13NkpBdGxfbFlNYnhQQjY?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-02T16:46:00.000Z",
-     "seen": "2026-12-02T18:34:43.924Z"
+     "seen": "2026-12-02T18:44:43.848Z"
     },
     {
      "title": "آخر تطورات سعر الجنيه السوداني مقابل الدولار في بنك الخرطوم المركزي",
@@ -298,6 +298,13 @@
      "source": "البورصة",
      "time": "2026-12-02T16:38:09.000Z",
      "seen": "2026-12-02T18:04:43.785Z"
+    },
+    {
+     "title": "وارن بافيت: أين ستذهب مليارات رجل الأعمال الأمريكي الراحل؟",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxVUZVZENjU3d0MEV6YlBlQmwyU0hjZDl3cXRmZGxIeFBaUVNRWkI0UEtKWS1ONEFBUkJnaW5jdW5XNDNVdlpzeEhUcWpab0VIZkF6N1RHalUxWnk2ZmfSAWNBVV95cUxNMHhvX2s3cUJEZlo1bWJ5TkpZM2dERktUeFB3WTItX1lxVlpkMk5Na0NxdzlDTGU2c2pHSW9CcFhXenpONFB1TUNUb3gwcnhOc0gzamdSUjFNRHBLLWFUeUE4aEE?oc=5",
+     "source": "BBC",
+     "time": "2026-12-02T16:36:47.000Z",
+     "seen": "2026-12-02T18:44:43.848Z"
     },
     {
      "title": "أين ستذهب مليارات وارن بافيت؟",
@@ -335,13 +342,6 @@
      "source": "البورصة",
      "time": "2026-12-02T15:21:38.000Z",
      "seen": "2026-12-02T17:04:43.425Z"
-    },
-    {
-     "title": "مصر تبيع أذون خزانة دولارية بـ926 مليون دولار",
-     "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOUXgwNEd4eVJEZllxSHNKVURKbGtCeVRXOHpoYVQ2Q1RRMnJYVUV2U3dybHdnYkNUTF8zcjV5OXdENXdpTUEtTXZfUFVXOWNYM0Z4Zl9qOTQ0OGlTcW8yMnVUSkVrWGk1M2RKOVFuVHVZY0JhQTRTWXVHWG1Tek1yYVpCS283YndLOWJYSVVfMWNFcjR3MzlHT01CT0Q4SE02a0JvcERILVZyTTdhaHBhYWdKdUlCUDNzUkFWS0lNblY3NzFqaDREaC1WVnVUclZ1b2hIZDViZ2lTZ3owcm9fWmtyb1BfcUdJRU9ITzNmVHJ5MVpZN3pMUVFqNnNJTmNsSl9WVWtpZnhKdzI0d0JUNlhYOTBIa2NvQ3VCdUI0M3QxZXZ1Z2VySjBNcFNTazlKN2FlZ2tWN1ZVbnlZNnZYQ09LRkFpZU55clZfd0xVZ0d0cURYME1VdDI3WFFWUTVYelFRYUVOamdWLXZvNXNia1hiR0xWQU9VSTR0dElrOUxxNlR6U2plb20tREk2VEZ3a3R4MEFaX0F2LVE2RlQ4U1RJcElZWDQ?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-02T15:02:54.000Z",
-     "seen": "2026-12-02T18:14:44.480Z"
     }
    ]
   },
@@ -349,6 +349,27 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "فرانس 24 تتوج بجائزة أندريه فيوليس عن ريبورتاج \"الاغتصاب سلاح الأسد في السجون السورية\"",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261202-%D9%81%D8%B1%D8%A7%D9%86%D8%B3-24-%D9%81%D9%88%D8%B2-%D8%A3%D9%88%D9%84-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A3%D9%86%D8%AF%D8%B1%D9%8A%D9%87-%D9%81%D9%8A%D9%88%D9%84%D9%8A%D8%B3-%D9%81%D8%A6%D8%A9-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-02T18:42:54.000Z",
+     "seen": "2026-12-02T18:44:43.848Z"
+    },
+    {
+     "title": "ما رهانات الشراكة العسكرية الإسرائيلية المغربية؟",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261202-%D9%85%D8%A7-%D8%B1%D9%87%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-02T18:29:34.000Z",
+     "seen": "2026-12-02T18:44:43.848Z"
+    },
+    {
+     "title": "فرنسا: ما أسرار الصعود المفاجئ للمرشح اليميني ليسنار وهل يعود ماكرون؟",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261202-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%85%D8%A7-%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%AC%D8%A6-%D9%84%D9%84%D9%85%D8%B1%D8%B4%D8%AD-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86%D9%8A-%D9%84%D9%8A%D8%B3%D9%86%D8%A7%D8%B1-%D9%88%D9%87%D9%84-%D9%8A%D8%B9%D9%88%D8%AF-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86",
+     "source": "فرانس 24",
+     "time": "2026-12-02T18:26:00.000Z",
+     "seen": "2026-12-02T18:44:43.848Z"
+    },
     {
      "title": "فيديو.. احتجاجات لمناصري حزب الله والجيش يغلق طرقا في بيروت",
      "url": "https://www.skynewsarabia.com/middle-east/1908680-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%84%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%8A%D8%BA%D9%84%D9%82-%D8%B7%D8%B1%D9%82%D8%A7-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
@@ -371,20 +392,6 @@
      "seen": "2026-12-02T18:04:43.785Z"
     },
     {
-     "title": "حرية الصحافة في فرنسا: مخاوف بشأن العمل الصحفي وسرية المصادر",
-     "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%B5%D8%AD%D8%A7%D9%81%D8%A9/20261202-%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A7%D9%81%D8%A9-%D9%81%D9%8A-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%B5%D8%AD%D9%81%D9%8A-%D9%88%D8%B3%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%AF%D8%B1",
-     "source": "فرانس 24",
-     "time": "2026-12-02T17:24:11.000Z",
-     "seen": "2026-12-02T17:24:43.795Z"
-    },
-    {
-     "title": "مباشر: بينهم حكيمي، دياز، والصيباري...نجوم القارة السمراء يتنافسون على الكرة الذهبية الأفريقية 2026",
-     "url": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261202-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D8%AF%D9%8A%D8%A7%D8%B2-%D8%A7%D9%84%D8%B5%D9%8A%D8%A8%D8%A7%D8%B1%D9%8A-%D9%86%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9-2026",
-     "source": "فرانس 24",
-     "time": "2026-12-02T17:22:42.000Z",
-     "seen": "2026-12-02T17:24:43.795Z"
-    },
-    {
      "title": "الجيش الليبي يعلن نتائج التحقيقات الأولية في \"هجوم بنغازي\"",
      "url": "https://www.skynewsarabia.com/middle-east/1908652-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%A7%D9%84%D8%AA%D8%AD%D9%82%D9%8A%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%8A%D8%A9-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D9%86%D8%BA%D8%A7%D8%B2%D9%8A",
      "source": "سكاي نيوز عربية",
@@ -392,18 +399,18 @@
      "seen": "2026-12-02T17:14:43.384Z"
     },
     {
+     "title": "لماذا يعارض «حزب الله» إحالة ملف متفجراته إلى «المجلس العدلي»؟",
+     "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxQaVJIRFBEcFIzVmJhd2wtUTlYVWZqaTBnNzBOVHBTaVRhMkpWR21aX1BLSmx6WmJaQ1liRVpScGd6ckVCcmdiMUZ3SmMzbjNnTVg0dGp3RS0yVDl5d3JRb3paQTJYeHdBRVpjcXJqbi1Tb2Jkay16UDIyRkM2c1dIa2VvQk5OTVNqVjNEYkZsZ2hwSXc4elUtQVoxNXlNbHJBaHRtRkc3emh3MElsUS1US08xdkpScmNKQnhsRjFWRE5qRGtoYmpuQXBMM3J4NXo5VGhrVDJLUkszNXJqNU1hRjJCWlF5ekQ5WVV0R1NHTGdCU3dPWWdzcnlGMmFLV19WVXBwbnMxMS1RelNsRDB4QkFya0pCZGpBYWxZNk1zMGhtOGJWblAzWHlja0xDVE5zal9FaUpOYklVQTRJSnNhWk9Ccnh5elpUS2tqMjU5c2MtcV9hakZidkJNaHRfYzNsVTlCVk1hQ3Rpa3h1TURpRlJSZWVabV9BQk9KeTZXeHU4czlxQlRrYVVndUhWeHdyMFdqVlpZTDQyb3J4NFZfVzJJcVZkRmk1cWdQMkZ0dmxESVNPZkdkR3JlSXdLMnIzbDhLN1hGSWNJLUplUC1ETURnQkpBelRCNXNPOFV3QmFQcHpEWFlmcnRJaVBUYlI1dF9RNXM4NGlDSlZwSnFUb1lUWVlFRVBCYWZKVHl1YXVYYndGMHViTHk4QlFvaUFpemdiQ3N0dWg3VlRsWExFWDFVeFNZR2FZM3RzRmFpRUJLaFlGU0VUTVpGR2wwQmRVb3YzSDBzMmExRXdGR2gwYkFHQ0lRTFRjRHlDNGxMVDdTUy12cHJScTBGRmdiSzQtTm85Z1duWjEtZTRQNkdSTHBxeVBYb0hYM0E?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-02T17:07:03.000Z",
+     "seen": "2026-12-02T18:44:43.848Z"
+    },
+    {
      "title": "\"لغة قوية غير معتادة\".. البابا يدين هجوم مستوطنين إسرائيليين ضد كنائس في الضفة الغربية",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/02/pope-leo-condemns-attacks-on-palestinian-churches-in-west-bank-as-racist",
      "source": "CNN بالعربية",
      "time": "2026-12-02T17:05:30.000Z",
      "seen": "2026-12-02T17:14:43.384Z"
-    },
-    {
-     "title": "الإمارات/ السودان: أبوظبي تنسحب من المجموعة الرباعية لإنهاء الحرب",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261202-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%AA%D9%86%D8%B3%D8%AD%D8%A8-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A9-%D9%84%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
-     "source": "فرانس 24",
-     "time": "2026-12-02T17:03:38.000Z",
-     "seen": "2026-12-02T17:24:43.795Z"
     },
     {
      "title": "الجيش الليبي يعلن نتائج التحقيق الأولية في هجوم قاعدة بنغازي البحرية",
@@ -439,13 +446,6 @@
      "source": "BBC",
      "time": "2026-12-02T16:06:53.000Z",
      "seen": "2026-12-02T17:14:43.384Z"
-    },
-    {
-     "title": "تحقيق أميركي: مسيرة إيرانية قتلت 6 جنود في الكويت بعد تفاديها أنظمة الدفاع",
-     "url": "https://news.google.com/rss/articles/CBMiuAVBVV95cUxNNGh0NFA0U203WlluT1lHb2w1ZDItcldYSEtMcFNDaDlURDZhUG84M3l0WkhuRjFHbXpaa2dVdTdnT2NnS1kwbDBkdG9lM1kxRjBkbVFOMm1rUFFQdWJQd01MTmFzeDdOcDJtQTAwdUk4NHZWRXIxMGFTVzFnQnhRZm5GTEJMY1ROWlNPVW9IU2RDTHA3RUhCdkpscnZsb1MzWklYRGNpWHJNUDN5YThyLWVTWVA5aU44UnlzWkVWQUt1TkctOTdiNTR1R2l6RE1HSmpCMElfR2NES2ZCZzZuMWo3ajZoOThPM1VVN1piOUcyMmRWZ2ZyODhSUVVXWUFacWJET3dNdHROVXhQaXQ2dnBzdjV5b21SRjJ6RUtJZDlXNVJMYUtCU2M1MnVPWHpBWmcyYjZFQmRzbjZJT3YzU1g2TWRWQ0ZSNVVEUkxsLUE5emtVQUlrUzRYRmVEMV9ra2lZeDRGNjRBc2xfM3QzdUF5ZGtYSmY5YWRSa29uTVdhUDEyX3A0amE3UVc2RFFGRjRGRGUtT1JiekdfY1JtOUNOYWFPLWxvQncySG1GZ2dETDNBeVJ2SlFRUTRDVXE1ZEQ3cHpzamFVMnN2VGVwdkRDNGFkdzFDTk9NcUh6MFJYSUdoQURjcmVxVkxFVjBwYk5xd0YzbWZiOVJTbXh5RTdXNzJYTkIwTmcydTZQY3BUcGU1T2tETkVRSWNhRURubDRpQ1VfQUxSSXQxUnlPZXBVQmw5N0xwdGJkUWMyMGNRVGdVLTJ5MjhhUlBaNkJnSkhMRHF2dDBQN3dvUXNwbkdYVWF3NVI2ZjN2X2FZQzg2RU0yLS1XeUV0VXF0bWZBS1kyWUx3UGlTYzVOYlMzMGZaTC00cDNIRHZCN3A2UVM3a3VKQk9fRm5nbDhicV9zcmUwN19pQ28?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-02T15:39:37.000Z",
-     "seen": "2026-12-02T14:04:13.227Z"
     }
    ]
   },
@@ -507,6 +507,13 @@
      "seen": "2026-12-02T10:02:34.765Z"
     },
     {
+     "title": "خبير عسكري: حلول إيران لتعطيل هرمز تتراجع أمام التكنولوجيا الأمريكية",
+     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOZTUyb3JhaDRDd2xZeHRvQmp4bHVQczVWSHFHYV9VX0loWUdDV3dlWDJMRDBzUnJ1c0syNzVZbVUtTEdTeTFRQWpUVEJMNkpKYzNWYW1BdURBRDk5MFFnMDM2bHJDcEFlMTZoNHpjVjJ6WXFpUjB6VjF4UEYyZzVnaFVSZFRaZTd4NUpERDc5U1hrRF8xUngxV0Jtak43UWxYUWk0ZkgyME9acUxybW05UDdTQll5enJCSzl4RGROc0pOWTVNVm1vcDJydjlJaE81bjNtVWd2UVZuZHVoaExqdjE1cVZPanNjYUI0eUpWY1NucDlJWlJheHkzYnRGaVd2OWN1SnR4WDl5Znl3RWVKUnJwTTZCSlRycXg4bVN6eDRDbXpWelZqR1RCbzYyRmhTbjZDV0RKQzhrZw?oc=5",
+     "source": "الجزيرة نت",
+     "time": "2026-12-02T14:47:50.000Z",
+     "seen": "2026-12-02T18:44:43.848Z"
+    },
+    {
      "title": "ماسك: حرب نووية أو ذكاء اصطناعي منفلت قد يدمران البشرية",
      "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQalZfTERFS0E3QkhUZ3gxeG14REdlT2s2dXpsOHdYSnlrVGZtVGhuWkhncC1RMzkybzJ3QmIxMlROUEtYZzRnSU8zWjZKUUJHZVFrVktUdGc0ZUFMVzRmMU5ZWmNxYXJQeV9INnNEVVdXdmhqQWtkNE0tS2hGaklEbGVvSlhFb1RMUTR6N25MZ1ZaVURDcjhXMHpoTmFTNUFCSTQ3MUhfVDhLWFRoOXpETjYweVd6T1lyYVppNWNiX1NPS09ycTEzTnFMWGp4ZGtwNnZoZkJjd000TFV6NTdEcjVmNENhNzZTY1JtRlBEcnZnZE9vQ1ZNT0xqaUxGLXZOV0FLelhaU3VxM1ZhSUNOU1hOaTZwSWtKTGxUanVIQkhlejY4b041TTFNSWVyWDdvTWYyNVB5d1FIeW5lLUJLLTJyUnhtc25lZEJqNXkyWDZVd2ZhTDdVNjdmSXdPanduanlzU0xzWE9wbWJJQVBsWnZQTTEzY0pFczhXMXhScndCXzhZb2lQSllkVEhsRF9hWWtaVkFwN2hQeDUzNjlMQ3psNW1CWTBaU0M3SUl4eExkNWV6MnVMRFl6TGhQeDlCR19scy05U29aOURrUmN0dDQ0VdIB2ANBVV95cUxQQ2doRlZLNnRnM1RYOVN3R1kxNlRvSDVlMGpITXNQWUp3ZjQ1WmNSLUtwNFdTdkFySzRXallJZWZXQ19CeTNDSDNFcGdFUXRtRUhfS1h4Q0xKOG5fSDFFWkthS3NEWGVyb2lLR0hPdy1MaHlHckh0RHZxR3lQN0dDQ2V5UDNfLW1QRFk3VDI0SFFTUm9NS20tSl93dU42SnBzMVFuWTRLbnh1ekFYTm8zQlVIZ3pBaHBnT0ZUMWlfX0VMRzJQeFNIUUdzWjFTNFpocWVTNDJzeGlwQll6eFhHVVlsRlV4QnhrMThjNnZrajFlNHBKVHc5Wi1FbUlZZnZiZ0k3aW5aTVl5UXJXbnVOeDN1aF9DMU5Rc2JaOTY2Umt6MmNzWEJULVJ1cmRaMjk1TERlLUFQbHMySjVQV0Z0bDlJQV9uM3BQTnAtclozN2tBTldzYzN5SnRaLTNqUTlEY0c4MEJuNnlmM0xlQzl3NHV1Ni10QWdyZk45ZDBSaExLZWx2WEFETGNpT2FFNFlTYll2VjhIQnVPTl9rcWNRdUZsLVBfS2JKZkV2QzFxa0tISDRVX1liaWVMY0IwRk9Vbjc2Y3pmUzFIUk1PU0VnTk5nSTNHSDdi?oc=5",
      "source": "العربية",
@@ -547,13 +554,6 @@
      "source": "العربية",
      "time": "2026-12-02T13:28:00.000Z",
      "seen": "2026-12-02T18:14:44.480Z"
-    },
-    {
-     "title": "\"جماعة أنصار الله\" تقول إن السعودية استهدفت بعدة غارات صنعاء ومدناً خاضعة لسيطرة الحوثيين",
-     "url": "https://www.bbc.com/arabic/articles/cwvg2r1e39mlo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-02T13:23:27.000Z",
-     "seen": "2026-12-02T12:34:12.572Z"
     }
    ]
   }
