@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:04:44.284Z",
+ "updated": "2026-12-02T22:05:03.344Z",
  "minute": [
   "تتوقع الأرصاد الجوية في مصر انخفاضاً في درجات الحرارة وسقوط أمطار متفاوتة على عدة محافظات، مع صدور تحذيرات عاجلة حول طقس الساعات المقبلة.",
   "استقر سعر صرف الدولار مقابل الجنيه المصري في البنك المركزي بختام التعاملات وسط هدوء في سوق الصرف، بينما أعلنت شركة فوري الشراكة مع سبيكة لتسهيل الاستثمار الرقمي في الذهب والفضة.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-02T22:04:44.284Z"
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-02T22:05:03.344Z"
  },
  "markets": [
   {
@@ -28,17 +28,17 @@
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
    "value": 5580,
-   "change": 0.6,
-   "asOf": "2026-12-02T21:54:38.000Z",
+   "change": 0.59,
+   "asOf": "2026-12-02T21:55:04.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6371,
-   "change": 0.6,
-   "asOf": "2026-12-02T21:54:38.000Z",
+   "value": 6370,
+   "change": 0.59,
+   "asOf": "2026-12-02T21:55:04.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -46,8 +46,8 @@
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
    "value": 3687,
-   "change": 1.63,
-   "asOf": "2026-12-02T21:54:38.000Z",
+   "change": 1.62,
+   "asOf": "2026-12-02T21:55:04.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59265,
-   "change": -0.6,
-   "asOf": "2026-12-02T22:04:41.000Z",
+   "value": 59247,
+   "change": -0.63,
+   "asOf": "2026-12-02T22:05:06.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -243,11 +243,32 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "جوناثان ليفين يكتب: هل تصمد حكمة “وارن بافيت ” الاستثمارية فى عصر المضاربات؟",
+     "url": "https://alborsaanews.com/2026/12/02/2010972",
+     "source": "البورصة",
+     "time": "2026-12-02T21:07:00.000Z",
+     "seen": "2026-12-02T22:05:03.344Z"
+    },
+    {
+     "title": "التصعيد الإيرانى يهدد استمرار تدفق نفط الشرق الأوسط",
+     "url": "https://alborsaanews.com/2026/12/02/2010970",
+     "source": "البورصة",
+     "time": "2026-12-02T21:01:09.000Z",
+     "seen": "2026-12-02T22:05:03.344Z"
+    },
+    {
      "title": "سعر الدولار أمام الجنيه في 22 بنكا",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOOHdCOWtnOFhiMk8tRmttREFNd1VyVk5pSFFYNmJQdDd4ODVIYmotZ2NsNXRST3BoVl9HclhzeVBjaDJtSHZj?oc=5",
      "source": "صدى البلد",
      "time": "2026-12-02T21:00:00.000Z",
      "seen": "2026-12-02T21:54:44.263Z"
+    },
+    {
+     "title": "«الدواء أونلاين».. سوق بلا ضوابط وخصومات خارج حسابات التسعير",
+     "url": "https://alborsaanews.com/2026/12/02/2010873",
+     "source": "البورصة",
+     "time": "2026-12-02T20:45:06.000Z",
+     "seen": "2026-12-02T22:05:03.344Z"
     },
     {
      "title": "أعرف سعر الدولار مقابل الجنيه بكام فى البنك المصرى الخليجى",
@@ -264,20 +285,6 @@
      "seen": "2026-12-02T20:24:44.580Z"
     },
     {
-     "title": "أوروبا تستنزف مخزونات الغاز بأسرع وتيرة فى 10 سنوات وسط مخاطر شتوية",
-     "url": "https://alborsaanews.com/2026/12/02/2010974",
-     "source": "البورصة",
-     "time": "2026-12-02T19:38:51.000Z",
-     "seen": "2026-12-02T21:14:44.095Z"
-    },
-    {
-     "title": "350 مليون جنيه صافى عائدات مستهدفة لنادى الصيد سنوياً",
-     "url": "https://alborsaanews.com/2026/12/02/2010881",
-     "source": "البورصة",
-     "time": "2026-12-02T19:15:52.000Z",
-     "seen": "2026-12-02T20:14:44.528Z"
-    },
-    {
      "title": "البورصة على موعد مع جلسة هادئة بآخر جلسات الأسبوع",
      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOYktWampNQ0ZhNjRvblJGbS16OTV5N05FVW9HWHJOajJFbE5zeWNzcmVsYU9NU1VKaU1abXc2OUJMVDBaV3N1TEdKZjNwNnppdnFTNlpVVEtXdm54RE9mV0VRSGZhZzU0dk1XTG9DZ2h5bHJFUGpFVGFNTXBLdEhtei1lWXZfY2JpTF9yTGI4NXVEejRpWUVDdFVUTjIwak5fNTVfLV9YcGlyeDZSVC1PYWNVRlpWblNMV05vQ2Zlalk4MU92N2pBcUdtLVlPb3YwZTVwWXhBTW9CMXVoT3JVVjBHQjI1RTBLVDNwbnhMQU0wcHNRTW55QmZVemxDUGdjRTluSy05aktHdUtseW52czZqWUR1MTdzYkRzRC00aHF4NlUyX3FGclNxSWJkc09HUEo0Ykx3?oc=5",
      "source": "جريدة المال",
@@ -290,13 +297,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-02T18:00:00.000Z",
      "seen": "2026-12-02T20:44:44.371Z"
-    },
-    {
-     "title": "وزير العمل: كفاءة العامل المصري تفتح آفاقًا جديدة في الأسواق الدولية",
-     "url": "https://alborsaanews.com/2026/12/02/2010992",
-     "source": "البورصة",
-     "time": "2026-12-02T17:54:09.000Z",
-     "seen": "2026-12-02T19:14:44.540Z"
     },
     {
      "title": "وفاة «عرّاف أوماها» الملياردير الأميركي وارن بافيت عن 96 عاماً",
@@ -438,11 +438,11 @@
      "seen": "2026-12-02T19:14:44.540Z"
     },
     {
-     "title": "100 يوم على \"المنبوذ الاقتصادي\".. هل نجح في خنق الاقتصاد الإيراني؟",
-     "url": "https://www.aljazeera.net/ebusiness/2026/12/3/100-%d9%8a%d9%88%d9%85-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%85%d9%86%d8%a8%d9%88%d8%b0-%d8%a7%d9%84%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a-%d9%87%d9%84-%d9%86%d8%ac%d8%ad-%d9%81%d9%8a?traffic_source=rss",
+     "title": "النفط يواصل صعوده مع تزايد الهجمات على السفن في هرمز",
+     "url": "https://www.aljazeera.net/ebusiness/2026/12/3/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%8a%d9%88%d8%a7%d8%b5%d9%84-%d8%b5%d8%b9%d9%88%d8%af%d9%87-%d9%85%d8%b9-%d8%aa%d8%b2%d8%a7%d9%8a%d8%af-%d8%a7%d9%84%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%b9%d9%84%d9%89?traffic_source=rss",
      "source": "الجزيرة",
-     "time": "2026-12-02T18:11:16.000Z",
-     "seen": "2026-12-02T21:44:44.082Z"
+     "time": "2026-12-02T18:40:57.000Z",
+     "seen": "2026-12-02T22:05:03.344Z"
     }
    ]
   },
