@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:32:35.225Z",
+ "updated": "2026-12-02T07:42:35.005Z",
  "minute": [
   "حذرت هيئة الأرصاد الجوية في مصر من حالة عدم استقرار وسحب رعدية، بالتزامن مع استقرار سعر صرف الدولار قرب 54 جنيهاً بعد تراجعه الأخير.",
   "شهدت الساحة الإقليمية مباحثات خليجية لتعزيز الأمن والاستقرار وسط توترات متصاعدة وتصريحات عسكرية تخص إيران واليمن.",
@@ -9,43 +9,45 @@
   "at": "2026-12-02T07:22:35.169Z",
   "model": "gemini-3.8-flash",
   "key": 1,
-  "impacts": 9
+  "impacts": 9,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-02T07:42:35.005Z"
  },
  "markets": [
   {
    "id": "usdegp",
    "name": "الدولار / جنيه",
    "unit": "ج.م",
-   "value": 53.97,
-   "change": -0.7,
-   "asOf": "2026-12-02T07:31:58.000Z",
+   "value": 53.9,
+   "change": -0.83,
+   "asOf": "2026-12-02T07:42:28.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5518,
-   "change": -0.51,
-   "asOf": "2026-12-02T07:22:32.000Z",
+   "value": 5508,
+   "change": -0.7,
+   "asOf": "2026-12-02T07:33:27.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6300,
-   "change": -0.51,
-   "asOf": "2026-12-02T07:22:32.000Z",
+   "value": 6289,
+   "change": -0.7,
+   "asOf": "2026-12-02T07:33:27.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3635,
-   "change": 0.19,
-   "asOf": "2026-12-02T07:22:32.000Z",
+   "value": 3633,
+   "change": 0.13,
+   "asOf": "2026-12-02T07:33:27.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -61,18 +63,18 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0873,
-   "change": -0.09,
-   "asOf": "2026-12-02T07:32:31.000Z",
+   "value": 1.0868,
+   "change": -0.14,
+   "asOf": "2026-12-02T07:42:31.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 92.92,
-   "change": -1.97,
-   "asOf": "2026-12-02T07:22:01.000Z",
+   "value": 93.03,
+   "change": -1.86,
+   "asOf": "2026-12-02T07:33:21.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59722,
-   "change": 0.17,
-   "asOf": "2026-12-02T07:32:33.000Z",
+   "value": 59887,
+   "change": 0.45,
+   "asOf": "2026-12-02T07:43:26.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,18 +139,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "رئيس مياه المنوفية: شفط تجمعات الأمطار بمختلف أنحاء المحافظة",
-     "url": "https://www.elbalad.news/7202363",
+     "title": "مفاجأة بـ عيار 21.. أسعار الذهب في مصر اليوم الأربعاء 2 ديسمبر",
+     "url": "https://www.elbalad.news/7202385",
      "source": "صدى البلد",
-     "time": "2026-12-02T07:31:35.000Z",
-     "seen": "2026-12-02T07:32:35.225Z"
+     "time": "2026-12-02T07:41:35.000Z",
+     "seen": "2026-12-02T07:42:35.005Z"
     },
     {
-     "title": "الولايات المتحدة والهند تتصدران أسواق النفط الفنزويلي.. وتراجع حاد لشحنات أوروبا",
-     "url": "https://www.elbalad.news/7202415",
+     "title": "برشلونة في اختبار صعب أمام أتلتيكو مدريد.. صراع الصدارة يشعل قمة الليجا",
+     "url": "https://www.elbalad.news/7202422",
      "source": "صدى البلد",
-     "time": "2026-12-02T07:31:22.000Z",
-     "seen": "2026-12-02T07:32:35.225Z"
+     "time": "2026-12-02T07:40:17.000Z",
+     "seen": "2026-12-02T07:42:35.005Z"
+    },
+    {
+     "title": "بريطانيا تفرض 17 عقوبة جديدة على روسيا تستهدف شبكات تكنولوجية ومالية",
+     "url": "https://www.elbalad.news/7202421",
+     "source": "صدى البلد",
+     "time": "2026-12-02T07:39:53.000Z",
+     "seen": "2026-12-02T07:42:35.005Z"
+    },
+    {
+     "title": "إنشاء 3 فروع جديدة للشهر العقارى بمجمعات الخدمات الحكومية فى أسيوط والجيزة وسوهاج",
+     "url": "https://www.youm7.com/story/2026/12/2/إنشاء-3-فروع-جديدة-للشهر-العقارى-بمجمعات-الخدمات-الحكومية-فى/7640088",
+     "source": "اليوم السابع",
+     "time": "2026-12-02T07:38:00.000Z",
+     "seen": "2026-12-02T07:42:35.005Z"
     },
     {
      "title": "هيئة الإسعاف تحذر قائدي المركبات من الأمطار وتؤكد رفع درجة الاستعداد",
@@ -162,20 +178,6 @@
      "url": "https://www.youm7.com/story/2026/12/2/مصر-تحصد-جائزة-التميز-السكاني-للمنطقة-العربية-2026/7640084",
      "source": "اليوم السابع",
      "time": "2026-12-02T07:30:00.000Z",
-     "seen": "2026-12-02T07:32:35.225Z"
-    },
-    {
-     "title": "ركز شوية.. صالح جمعة يحذر مروان عطية من تراجع مستواه ويطالب الأهلي بصفقة جديدة",
-     "url": "https://www.elbalad.news/7202387",
-     "source": "صدى البلد",
-     "time": "2026-12-02T07:30:00.000Z",
-     "seen": "2026-12-02T07:32:35.225Z"
-    },
-    {
-     "title": "وزيرة البيئة تتابع مع محافظ جنوب سيناء المشروعات التنموية",
-     "url": "https://www.youm7.com/story/2026/12/2/وزيرة-البيئة-تتابع-مع-محافظ-جنوب-سيناء-المشروعات-التنموية/7640080",
-     "source": "اليوم السابع",
-     "time": "2026-12-02T07:27:00.000Z",
      "seen": "2026-12-02T07:32:35.225Z"
     },
     {
@@ -349,6 +351,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "بعد كارثة الوراق.. تحرك مصري للحد من حوادث الطرق",
+     "url": "https://www.skynewsarabia.com/middle-east/1908496-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D9%82-%D8%AA%D8%AD%D8%B1%D9%83-%D9%85%D8%B5%D8%B1%D9%8A-%D9%84%D9%84%D8%AD%D8%AF-%D8%AD%D9%88%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D8%B7%D8%B1%D9%82",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-02T07:36:14.000Z",
+     "seen": "2026-12-02T07:42:35.005Z"
+    },
+    {
      "title": "قبل ذكرى التحرير.. تفكيك خلية إرهابية بريف دمشق",
      "url": "https://www.skynewsarabia.com/middle-east/1908487-%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%AA%D9%81%D9%83%D9%8A%D9%83-%D8%AE%D9%84%D9%8A%D8%A9-%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A%D8%A9-%D8%A8%D8%B1%D9%8A%D9%81-%D8%AF%D9%85%D8%B4%D9%82",
      "source": "سكاي نيوز عربية",
@@ -387,13 +396,6 @@
      "seen": "2026-12-02T06:32:34.502Z"
     },
     {
-     "title": "قيادي مرتبط بـ\"داعش\" يقاتل في صفوف الجيش السوداني",
-     "url": "https://www.skynewsarabia.com/middle-east/1908477-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A-%D9%85%D8%B1%D8%AA%D8%A8%D8%B7-%D8%A8-%D8%AF%D8%A7%D8%B9%D8%B4-%D9%8A%D9%82%D8%A7%D8%AA%D9%84-%D8%B5%D9%81%D9%88%D9%81-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-02T06:15:06.000Z",
-     "seen": "2026-12-02T06:22:35.225Z"
-    },
-    {
      "title": "لماذا يعتبر اليمين الشعبوي تجربة الحياة والحدس هما المعرفة الحقيقية الوحيدة؟",
      "url": "https://www.dw.com/ar/لماذا-يعتبر-اليمين-الشعبوي-تجربة-الحياة-والحدس-هما-المعرفة-الحقيقية-الوحيدة؟/a-80105561?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
@@ -422,10 +424,17 @@
      "seen": "2026-12-02T04:52:10.034Z"
     },
     {
+     "title": "سوريا.. الحبس عامين لمدانَين بقتل متطوع مستشفى السويداء.. ووالدته لـCNN: حكم باطل وهزلي",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY3BDV1F4YW55YjJpYXllWFQ5RmlzYXZOUnVvRTBBZDN1NkpPVHJKbi1VLXlQMndmVDVpdEdNeFRZWTlocEZJYlFJdkIzMmxMLXpneXcwbjd6Yl9tSHZ1ajBEeUZ3UmpjRlRHLVpRM2JYbXFEMnd5aTU0cUo2Z1RyVk9Za0tpUjgwVnFqclIyeDlKcFN0OVBmMmtjNU5SdHBLVDJKaENOQnZLWGNBaEhnXzZ4b2RBRVhCbFRTSXhn?oc=5",
+     "source": "CNN Arabic",
+     "time": "2026-12-02T05:33:55.000Z",
+     "seen": "2026-12-02T07:42:35.005Z"
+    },
+    {
      "title": "الإنجاب القسري والعبودية بالوراثة: جزيرة نائية لا تزال فيها \"العبودية\" قائمة",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiQl9kR3NjVlhtblNaaV9Bb1JiSVFGa1FhZ2s5RVprZjJ0QzJnWmJPTkNoZG5UT0tDb0VOTE5Ua0pYc0tCdlFaUTh6X3E4Z3VkZ2NLZkZ4MmpWRUIyaHfSAWNBVV95cUxQamNkU2gtVndXVWU1LVVMYWFNdm9JTmZVU0ExYS1FbXVxc2Fsai1SeDU0alB0cVJPXzRPVE56N01kSEtrWmw5YzRvUTh2NGhmSlpFNHZ1bVRVdTVibWxESDM1TVk?oc=5",
      "source": "BBC",
-     "time": "2026-12-02T05:26:15.000Z",
+     "time": "2026-12-02T05:30:24.000Z",
      "seen": "2026-12-02T06:52:35.005Z"
     },
     {
@@ -436,18 +445,11 @@
      "seen": "2026-12-02T06:32:34.502Z"
     },
     {
-     "title": "النفط يرتفع مع تصاعد المخاوف من هجمات مضيق هرمز",
-     "url": "https://www.aljazeera.net/ebusiness/2026/12/2/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%8a%d8%b1%d8%aa%d9%81%d8%b9-%d9%85%d8%b9-%d8%aa%d8%b5%d8%a7%d8%b9%d8%af-%d8%a7%d9%84%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d9%85%d9%86-%d9%87%d8%ac%d9%85%d8%a7%d8%aa?traffic_source=rss",
+     "title": "\"سياسيون يغذون الكراهية\".. تضامن واسع وتبرعات تتجاوز 660 ألف دولار بعد حرق مسجدين بتكساس",
+     "url": "https://www.aljazeera.net/news/2026/12/2/%d8%b3%d9%8a%d8%a7%d8%b3%d9%8a%d9%88%d9%86-%d9%8a%d8%ba%d8%b0%d9%88%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d8%a7%d9%87%d9%8a%d8%a9-%d8%aa%d8%b6%d8%a7%d9%85%d9%86-%d9%88%d8%a7%d8%b3%d8%b9?traffic_source=rss",
      "source": "الجزيرة",
-     "time": "2026-12-02T04:01:25.000Z",
-     "seen": "2026-12-02T07:12:34.628Z"
-    },
-    {
-     "title": "هل يستعد الأردن لدخول سوق اليورانيوم العالمي؟",
-     "url": "https://www.aljazeera.net/politics/2026/12/2/%d9%87%d9%84-%d9%8a%d8%b3%d8%aa%d8%b9%d8%af-%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d9%84%d8%af%d8%ae%d9%88%d9%84-%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d9%8a%d9%88%d8%b1%d8%a7%d9%86%d9%8a%d9%88%d9%85?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-02T04:00:16.000Z",
-     "seen": "2026-12-02T07:32:35.225Z"
+     "time": "2026-12-02T04:33:40.000Z",
+     "seen": "2026-12-02T07:42:35.005Z"
     }
    ]
   },
@@ -455,6 +457,13 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "قل «لا» للذكاء الاصطناعي... 3 مرات",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONTBtZTJWelk5Ukx4Yk9Iay1MX3RXRF9yWVlsR1B2VGVFeGdBdDZTRHdnd1Vqa0l1UjhPTGRZOUE1WS1rWWROYXVpeWIzRU96OWZDdmpTOEM5c0U1Mk85OTh6Z1VpQmRlWjlFbGZTc3RRUUlON0ZBTG9YYi1oOXQ0UUhENWVwREZ2dm5EWDdid3VEYURXZ0RJdmhraFhqWFZRZWl6bWFMTVc3SUhZUXNRNmNVOC0xaEdRa3NUTW1CN1VuamloZVhqSkJBNkQ0aHN1aVJkUllfNXBxdk9NUkEtYzQtR0pOVnlKZklmZWxjdVM2cDMzVDVLell4YTJfY3RPUnQtaDRvRzdTS25fQ0dSVlVxQ3k5SHBYdWd2ckxldlc5dw?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-02T07:29:37.000Z",
+     "seen": "2026-12-01T22:41:55.063Z"
+    },
     {
      "title": "عنف تجار المخدرات يتزايد.. تفخيخ للسيارات وهجوم على الأمن",
      "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxPVnZLTmxsN2lEdTc5WDNCbXB2cW9wajRCSUtHbFVTR1VtandPYnFrM05nN3JTbWxUdnlMaXhwcTdPWFZYdFJ0dkZHVGJuejRodFBscWFOaUYwTWsycWg2enF3YVAwczhsemJYNUNaTmp1bzFsUWxicUd5aWFhNkFUQ2VkckptODRrdk9lcGoxaHpTUW5FV29YQjlKR3ZFNVR5VFREM2otRmE3YkEtRTNyUVhGcmtFZ0Q0MG5rX1dsOXZHSEpfWVpIYlpDaGtqUHBkM2xXZEpsZTktRTd3QjNVSWtHaGJqakM3VkhER3VhaEVuRldKVDZyYm5qUG05N1VrcE1QeERYVjdKaDY2OWdFUGJUWjltMmFfSXJXRkZuVzNnaGxSbm05cGlfUFgyYzFYNHJGcDY5dGlLZHVFV0hGYzY5ZWhNV1hzZ0wtVTBaOFh0ZktxQ0VXVWVMb0ZvM3laWExESlMxOG9BZkU0dG1FZWpPajkyN0VtNXZPQVV0b21TQ3o2SC0tUHVqRF90bFFLRlY5SUdoLTluUnNULVlZNGxKY3otUGxUb3YzT1RUYVQ2VXNiWTVXZDFsRk1vOVNU0gHGA0FVX3lxTFB6dzdKSGRTbFJ5TTdSaS1oZWhnZXlRZ21BY1dLOEtFbm1iZUxLeGpSbF90dEpzVV9pT0RsS2c2N2g1OVR6cmhBbmVxUWNyMi14dmRWRDRZaGdkZ2R5d2RTUTQ2U2o0Y1RsVHlveVhaYXI1d1RVRFgyOUdGQWpYd1ZJelg2bHE4NG9URzg3Ti1qck0zaGNPbm93bUo4aDdnbkpDcGU0S0JJLV9Wb0tidlRhUElFcHlrY1h3a3AtQzBLWkJuOWdRNzYwNHVxLWExNU1hS0JjUXNkdDJqM0dLZnlXdTRpNW9xOUkxOXE4X1B4NURKUWxCclJuY0U2ZTZvY0ZBaV9wVFZOYnB4UzZaQXpuYng2aVpuVFRlTmVEcnpBSzl6S3pOVG9JR0ZPSkZncldPQVozYjlZVl9PeGMzS1BCelVuY0pFcWVPd2JGaHJzdS1jTTJBUXNkZzhPUUd2dHJ3cnZQMlA5eUtha19nczlZZ2V1clQtRE1GMFdfTE5BVHEwOWEwSEMzd214b3I3bllOZFIzQlZwR2xTTjRqSXEwdzYydmFRTnlSZ0ItSjdDTUV6TjhUSFludXcydmo4UVZwX2pWVVE?oc=5",
@@ -550,13 +559,6 @@
      "source": "الجزيرة نت",
      "time": "2026-12-01T14:17:49.000Z",
      "seen": "2026-12-01T17:31:26.298Z"
-    },
-    {
-     "title": "قل «لا» للذكاء الاصطناعي... 3 مرات",
-     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONTBtZTJWelk5Ukx4Yk9Iay1MX3RXRF9yWVlsR1B2VGVFeGdBdDZTRHdnd1Vqa0l1UjhPTGRZOUE1WS1rWWROYXVpeWIzRU96OWZDdmpTOEM5c0U1Mk85OTh6Z1VpQmRlWjlFbGZTc3RRUUlON0ZBTG9YYi1oOXQ0UUhENWVwREZ2dm5EWDdid3VEYURXZ0RJdmhraFhqWFZRZWl6bWFMTVc3SUhZUXNRNmNVOC0xaEdRa3NUTW1CN1VuamloZVhqSkJBNkQ0aHN1aVJkUllfNXBxdk9NUkEtYzQtR0pOVnlKZklmZWxjdVM2cDMzVDVLell4YTJfY3RPUnQtaDRvRzdTS25fQ0dSVlVxQ3k5SHBYdWd2ckxldlc5dw?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-01T14:10:50.000Z",
-     "seen": "2026-12-01T22:41:55.063Z"
     }
    ]
   }
