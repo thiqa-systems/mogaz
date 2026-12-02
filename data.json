@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:44:43.848Z",
+ "updated": "2026-12-02T18:54:44.364Z",
  "minute": [
   "تتوقع الأرصاد الجوية في مصر انخفاضاً في درجات الحرارة وسقوط أمطار متفاوتة على عدة محافظات، مع صدور تحذيرات عاجلة حول طقس الساعات المقبلة.",
   "استقر سعر صرف الدولار مقابل الجنيه المصري في البنك المركزي بختام التعاملات وسط هدوء في سوق الصرف، بينما أعلنت شركة فوري الشراكة مع سبيكة لتسهيل الاستثمار الرقمي في الذهب والفضة.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-02T18:44:43.848Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-02T18:54:44.364Z"
  },
  "markets": [
   {
@@ -27,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5572,
-   "change": 0.45,
-   "asOf": "2026-12-02T18:34:44.000Z",
+   "value": 5567,
+   "change": 0.37,
+   "asOf": "2026-12-02T18:45:32.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6362,
-   "change": 0.45,
-   "asOf": "2026-12-02T18:34:44.000Z",
+   "value": 6356,
+   "change": 0.37,
+   "asOf": "2026-12-02T18:45:32.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3682,
-   "change": 1.48,
-   "asOf": "2026-12-02T18:34:44.000Z",
+   "value": 3679,
+   "change": 1.4,
+   "asOf": "2026-12-02T18:45:32.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -63,36 +63,36 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0844,
-   "change": -0.36,
-   "asOf": "2026-12-02T18:44:30.000Z",
+   "value": 1.0839,
+   "change": -0.4,
+   "asOf": "2026-12-02T18:55:31.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 92.43,
-   "change": -2.49,
-   "asOf": "2026-12-02T18:33:16.000Z",
+   "value": 92.65,
+   "change": -2.26,
+   "asOf": "2026-12-02T18:45:25.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
    "name": "S&P 500",
    "unit": "نقطة",
-   "value": 7414,
-   "change": 0.13,
-   "asOf": "2026-12-02T18:44:47.000Z",
+   "value": 7413,
+   "change": 0.12,
+   "asOf": "2026-12-02T18:55:33.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59422,
+   "value": 59420,
    "change": -0.34,
-   "asOf": "2026-12-02T18:44:43.000Z",
+   "asOf": "2026-12-02T18:55:31.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -139,25 +139,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "الإسكان: عطل لمدة ساعة في محطة رفع رئيسية في القاهرة الجديدة وراء تجمعات الأمطار",
-     "url": "https://www.elbalad.news/7203212",
+     "title": "واشنطن تدعو أمام مجلس الأمن إلى تشديد العقوبات على الحوثيين وتدين استمرار حصار تعز",
+     "url": "https://www.elbalad.news/7203261",
      "source": "صدى البلد",
-     "time": "2026-12-02T18:44:21.000Z",
-     "seen": "2026-12-02T18:44:43.848Z"
+     "time": "2026-12-02T18:53:07.000Z",
+     "seen": "2026-12-02T18:54:44.364Z"
     },
     {
-     "title": "استنشاق هذا الزيت يقوي الذاكرة وتناوله يحمى الكبد والقلب",
-     "url": "https://www.elbalad.news/7203224",
+     "title": "برلماني: تحركات الحكومة لدعم الاستثمار وتسريع المشروعات تعزز قوة الاقتصاد الوطني",
+     "url": "https://www.elbalad.news/7203248",
      "source": "صدى البلد",
-     "time": "2026-12-02T18:40:18.000Z",
-     "seen": "2026-12-02T18:44:43.848Z"
+     "time": "2026-12-02T18:52:27.000Z",
+     "seen": "2026-12-02T18:54:44.364Z"
     },
     {
-     "title": "الخريطة الزمنية الكاملة.. تعرف على موعد إجازة نصف العام بالجامعات الحكومية والخاصة والأهلية 2026/2027",
-     "url": "https://www.elbalad.news/7203218",
+     "title": "بعد موجة الأمطار.. 5 نصائح مهمة لحماية سيارتك من التلف حال تعرضها للغرق",
+     "url": "https://www.elbalad.news/7203255",
      "source": "صدى البلد",
-     "time": "2026-12-02T18:39:30.000Z",
-     "seen": "2026-12-02T18:44:43.848Z"
+     "time": "2026-12-02T18:52:25.000Z",
+     "seen": "2026-12-02T18:54:44.364Z"
+    },
+    {
+     "title": "اللجنة المصرية تفعل خطة الطوارئ في غزة وتدفع بمعدات لمواجهة الطقس السيئ",
+     "url": "https://www.youm7.com/story/2026/12/2/اللجنة-المصرية-تفعل-خطة-الطوارئ-في-غزة-وتدفع-بمعدات-لمواجهة/7641159",
+     "source": "اليوم السابع",
+     "time": "2026-12-02T18:51:00.000Z",
+     "seen": "2026-12-02T18:54:44.364Z"
     },
     {
      "title": "اللجنة المصرية تطلق مبادرات لاستعادة مظاهر الحياة فى غزة.. فيديو",
@@ -171,13 +178,6 @@
      "url": "https://www.youm7.com/story/2026/12/2/هيئة-الدواء-تتيح-3-خدمات-للإبلاغ-عن-حقن-التخسيس-المغشوشة/7641149",
      "source": "اليوم السابع",
      "time": "2026-12-02T18:31:00.000Z",
-     "seen": "2026-12-02T18:34:43.924Z"
-    },
-    {
-     "title": "اللجنة المصرية في غزة: فرق الطوارئ المصرية تنقذ العائلات من الغرق يوميا",
-     "url": "https://www.youm7.com/story/2026/12/2/اللجنة-المصرية-في-غزة-فرق-الطوارئ-المصرية-تنقذ-العائلات-من/7641146",
-     "source": "اليوم السابع",
-     "time": "2026-12-02T18:28:00.000Z",
      "seen": "2026-12-02T18:34:43.924Z"
     },
     {
@@ -280,10 +280,10 @@
     },
     {
      "title": "الذهب يخسر 6.4% خلال نوفمبر.. هل يستمر التراجع في ديسمبر؟",
-     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQTGxvOUpVeEZRMmVHTGhsMmJLc1lidGFudHk1bk1rSDFyZ29SV2lsWTZhUWRVNk45ZmtGb3hwN0ZweEZwbkN6TXhCQ1hOZmIwWDlEaG03LXBTNmp1OVV4d3ByeThkcnp3TE0wWXByaDVvZGxMOXFUYjVaNFo0R3F5V1hYUGU0NWR2aTB5ZVowSzMyczd3VDIzdTJQcHdPMG0tTmhxSlZpQU8wOUI1bEl1eGNIRUFwbmlaNjdJdmt1cW1WOE44QWNnZzV4ZkV6NzRpOUFNZ0pvc2JFc2ttZ0c3Z241TWtaUks1OXJxVE5wZ1NGZ2szeS14SHJqb2djWm5jc0FxS1AwX3lyMUtwSkpqQ1I0dXl1NHA1MFltRFgtLWI2SlNUUDN5Mlo5MWppTWtnbGhpQ2NYVkVlbnRZVmd5MG1TOFRHbTlTNTNWbS16LWFGMkNkZlFoLUI4VEhZTlNjU09BeGE4Y0RFVzZjdHRzRU13NkpBdGxfbFlNYnhQQjY?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQTGxvOUpVeEZRMmVHTGhsMmJLc1lidGFudHk1bk1rSDFyZ29SV2lsWTZhUWRVNk45ZmtGb3hwN0ZweEZwbkN6TXhCQ1hOZmIwWDlEaG03LXBTNmp1OVV4d3ByeThkcnp3TE0wWXByaDVvZGxMOXFUYjVaNFo0R3F5V1hYUGU0NWR2aTB5ZVowSzMyczd3VDIzdTJQcHdPMG0tTmhxSlZpQU8wOUI1bEl1eGNIRUFwbmlaNjdJdmt1cW1WOE44QWNnZzV4ZkV6NzRpOUFNZ0pvc2JFc2ttZ0c3Z241TWtaUks1OXJxVE5wZ1NGZ2szeS14SHJqb2djWm5jc0FxS1AwX3lyMUtwSkpqQ1I0dXl1NHA1MFltRFgtLWI2SlNUUDN5Mlo5MWppTWtnbGhpQ2NYVkVlbnRZVmd5MG1TOFRHbTlTNTNWbS16LWFGMkNkZlFoLUI4VEhZTlNjU09BeGE4Y0RFVzZjdHRzRU13NkpBdGxfbFlNYnhQQjbSAfsCQVVfeXFMTmdWNEpmeWVIOXotLTdENGVBVU9tYTNKS0xFWjFZMjJlaEY5cmJHcUdocGJCQ290UHZDMndlUUNPVHZGc3J6VnBMV2JRU3ZOUDVWMWdsQ3VObmlMOFB3WklXTWotRTR0RWtSRXFlV0VDZWRway0tb01CR1pfdHQwcW53QUc2bDFIeXQxTTdmQlRkVXVsc3ZvRVF3Ymc1Q1U2X0xmXy1zanotWWlhVGZjdk8xSHVkN0luY0lpUy0yVFp6MHlMU2FRcDk3WV96a3l2QTdsNWVIRU1UeU1QX0VXT0hZVGktMHFLVllEWHhyTTNyZERTZXdhc3JhTUVHbWkwSlVlVDZ3TldrTUphaHBVT29xTFhFNnYwQmRYMnlBZjNqZy0zdVIzWV83VnVRendxOFdvUm0wNFhWdkl1UEhqTlhQUVFOSVEzdjRoam1IQ2dLbFktdWxpcGpTYkRwc1IwQjJGMlJvTFZJOG1UUnJDcUtuQ0JEMGE5T2dNMA?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-02T16:46:00.000Z",
-     "seen": "2026-12-02T18:44:43.848Z"
+     "seen": "2026-12-02T18:54:44.364Z"
     },
     {
      "title": "آخر تطورات سعر الجنيه السوداني مقابل الدولار في بنك الخرطوم المركزي",
@@ -393,10 +393,10 @@
     },
     {
      "title": "الجيش الليبي يعلن نتائج التحقيقات الأولية في \"هجوم بنغازي\"",
-     "url": "https://www.skynewsarabia.com/middle-east/1908652-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%A7%D9%84%D8%AA%D8%AD%D9%82%D9%8A%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%8A%D8%A9-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D9%86%D8%BA%D8%A7%D8%B2%D9%8A",
+     "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxOaGJTaVFvd3ItSlNwWEN4Zkg2QjNNMU9lZlpTWnI1VGpmTHJJZTJITmZRRWVIMEZBeHBWaGs1ajhKb2lUSmRMQkVkXzd5Mm5sTnlBM1c1el9WSTVEX3NuZ1JnQm1CcmxYX3FvRU5qR3JPMmVndUFzQ3VLWWVhZlY4ZmRYSXdTVHJKekxXOHhSZkw4eUxfUXRuNlJvcUExaWZOVzBhRVNLQ2lQbGwxb2E2OVZ3d0szQWJRbHdweUxPSTMtcEJNMm4wVHRVSDNyTmE2NjN5enV0SE44c1kxc1pOYi10TTBPMkhtbXEwVE5wc1RaUzd0UlpMU0l2cFFodUY2NmVGUFNIY2VCQ1RxV3FpOXdLZXI4WjRLakYxVVFIbi1MS2ZCQkoydVVCeTdzUmd0UXBNYm85R2R1TkRtOFhyRUhsXzZLaTRJazdnVHZpYi1oMUpUQmtRSTFKX194MFZ1d01NNVhzVGd3LTFjRzAzUDJLV3hUcnBvWWUxR0k0Y05CNjVHd3ZhUXNWU29Yb21DcEEzczVsOHNIbk50NTc1SjBiUUxGekkyVDltOHVkblNCWktZYmZ1TVRkYzB6UWZ4NHZwcVZXSmNRV3BHYmVfTkw2T0lGdW9F0gHeA0FVX3lxTE5ZUGVxODB3MEI0VEliUDI2RFJKVnZYaTZFRVpQTDB5Mi1Xb1ljNzJCazY2WnNhUjZJRW1za1VmQTBmSUQ3VHRzU25HV1J1QlBVZThXQzVVYUc2ME5qY29vdDBvVkxnVDJDVkxOLWJmeW1TOG9nclNGVjFheVJ0ck5tZTJKMDJxTVR3U0xIdkVlNVJLc3oyWTF4UlFLOEtOcHBDbmRoeml1T29oWTJHSF9KVnhjRnJCZTNiNWxFVm0tNkpTR1BZX0EwbFpELVpRcmEzOFRnaDFHR2ZwSTVvVVAtWkYtaTJkTnhxTXhSdVA3Y3JtSUtSQ3dKOWJFOVFkSGZNazctX3lvbkxBZ3R3UVl4S1BQM19rT09IQ3FtRWw0ekUyeXl3a3hxVWNSZ1Y1R1lGVUR2UDdhX1JqOUx1Q09zeXpLVHlKdTVyYU5UNFRyeWFhREhMSkctWkxXc3RfT3lOUV9FaTkyX21JQzFDbmFLNWpjMk52SWpINEV4eTF1bUwwUHF0NHZNVnVXQ3JHZnRJQVdmdmZIOVlyUXpFajlJeUFNakZoQ2tCejR6amN2SHpITWJGOTVSRXQ5YWxiNkc5cl9DN3FiTC00MDlZRnNZcGxFelV4YzBUWEM4cHc?oc=5",
      "source": "سكاي نيوز عربية",
-     "time": "2026-12-02T17:09:57.000Z",
-     "seen": "2026-12-02T17:14:43.384Z"
+     "time": "2026-12-02T17:11:25.000Z",
+     "seen": "2026-12-02T18:54:44.364Z"
     },
     {
      "title": "لماذا يعارض «حزب الله» إحالة ملف متفجراته إلى «المجلس العدلي»؟",
