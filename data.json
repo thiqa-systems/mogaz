@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:44:12.648Z",
+ "updated": "2026-12-02T13:54:12.317Z",
  "minute": [
   "وافق مجلس الوزراء المصري على زيادة 200 جنيه لسعر توريد أردب القمح المحلي، بينما انخفض سعر الدولار لما دون 54 جنيهاً في البنوك.",
   "تسببت موجة البرد والأمطار في تقرير تأجيل الامتحانات بمحافظة الغربية حتى الاثنين القادم.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 7,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-02T13:44:12.648Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-02T13:54:12.317Z"
  },
  "markets": [
   {
@@ -27,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5614,
-   "change": 1.21,
-   "asOf": "2026-12-02T13:35:14.000Z",
+   "value": 5640,
+   "change": 1.69,
+   "asOf": "2026-12-02T13:44:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6410,
-   "change": 1.21,
-   "asOf": "2026-12-02T13:35:14.000Z",
+   "value": 6440,
+   "change": 1.69,
+   "asOf": "2026-12-02T13:44:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3685,
-   "change": 1.57,
-   "asOf": "2026-12-02T13:35:14.000Z",
+   "value": 3702,
+   "change": 2.05,
+   "asOf": "2026-12-02T13:44:30.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -63,18 +63,18 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0862,
-   "change": -0.19,
-   "asOf": "2026-12-02T13:44:34.000Z",
+   "value": 1.0858,
+   "change": -0.23,
+   "asOf": "2026-12-02T13:53:34.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 92.86,
-   "change": -2.04,
-   "asOf": "2026-12-02T13:34:21.000Z",
+   "value": 92.7,
+   "change": -2.2,
+   "asOf": "2026-12-02T13:44:30.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59816,
-   "change": 0.33,
-   "asOf": "2026-12-02T13:45:10.000Z",
+   "value": 59771,
+   "change": 0.25,
+   "asOf": "2026-12-02T13:54:27.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -139,48 +139,53 @@
    "title": "مصر",
    "items": [
     {
-     "title": "بشأن استغلال المعابد الأثرية في الحفلات الخاصة.. نائب يطلب مناقشة عامة لسياسة الحكومة",
-     "url": "https://www.elbalad.news/7202901",
-     "source": "صدى البلد",
-     "time": "2026-12-02T13:42:42.000Z",
-     "seen": "2026-12-02T13:44:12.648Z"
-    },
-    {
-     "title": "إصابة طفل بصعق كهربائي إثر ملامسته جدارًا مبتلًا بمياه الأمطار في المنوفية",
-     "url": "https://www.elbalad.news/7202851",
-     "source": "صدى البلد",
-     "time": "2026-12-02T13:42:37.000Z",
-     "seen": "2026-12-02T13:44:12.648Z"
-    },
-    {
-     "title": "محافظ المنيا يوجه برفع درجة الاستعداد لمواجهة التغيرات الجوية ويحذر قائدي المركبات",
-     "url": "https://www.elbalad.news/7202805",
-     "source": "صدى البلد",
-     "time": "2026-12-02T13:42:12.000Z",
-     "seen": "2026-12-02T13:44:12.648Z"
-    },
-    {
-     "title": "البنك الدولى: مصر تعزز مكانتها مركزا عالميا لصناعة التعهيد والخدمات الرقمية",
-     "url": "https://www.youm7.com/story/2026/12/2/البنك-الدولى-مصر-تعزز-مكانتها-مركزا-عالميا-لصناعة-التعهيد-والخدمات/7640808",
+     "title": "وزير الخارجية: تحركات مصر بمجلس حقوق الإنسان تعزز الدفاع عن الأولويات العربية",
+     "url": "https://www.youm7.com/story/2026/12/2/وزير-الخارجية-تحركات-مصر-بمجلس-حقوق-الإنسان-تعزز-الدفاع-عن/7640855",
      "source": "اليوم السابع",
-     "time": "2026-12-02T13:28:00.000Z",
-     "seen": "2026-12-02T13:34:12.486Z"
+     "time": "2026-12-02T13:53:00.000Z",
+     "seen": "2026-12-02T13:54:12.317Z"
     },
     {
-     "title": "من الجامعة للمواطن.. فحص فني للمنتجات والسيارات يضمن حقك في الإصلاح أو الاستبدال أو استرداد القيمة",
-     "url": "https://www.youm7.com/story/2026/12/2/من-الجامعة-للمواطن-فحص-فني-للمنتجات-والسيارات-يضمن-حقك-في/7640793",
-     "source": "اليوم السابع",
-     "time": "2026-12-02T13:16:00.000Z",
-     "seen": "2026-12-02T13:24:12.904Z",
-     "impact": "يوفر الفحص الفني للمنتجات والسيارات حماية قانونية وفنية لحقوق المستهلكين في مصر عند الشراء أو الاستبدال."
+     "title": "الشرطة الباكستانية تعتقل 10 نساء ضمن 24 مشتبها بهم في ترويج المخدرات بروالبندي",
+     "url": "https://www.elbalad.news/7202914",
+     "source": "صدى البلد",
+     "time": "2026-12-02T13:52:21.000Z",
+     "seen": "2026-12-02T13:54:12.317Z"
     },
     {
-     "title": "تأجيل الامتحانات بمحافظة الغربية غدا الخميس للاثنين القادم بسبب الطقس",
-     "url": "https://www.youm7.com/story/2026/12/2/تأجيل-الامتحانات-بمحافظة-الغربية-غدا-الخميس-للاثنين-القادم-بسبب-الطقس/7640795",
+     "title": "الأعلى للآثار يفتتح المؤتمر السنوي للمتاحف بالإسكندرية",
+     "url": "https://www.elbalad.news/7202915",
+     "source": "صدى البلد",
+     "time": "2026-12-02T13:51:37.000Z",
+     "seen": "2026-12-02T13:54:12.317Z"
+    },
+    {
+     "title": "قيادي فلسطينى لـ«اليوم السابع»: مصر حائط الصد أمام مخططات تهجير الفلسطينيين",
+     "url": "https://www.youm7.com/story/2026/12/2/قيادي-فلسطينى-لـ«اليوم-السابع»-مصر-حائط-الصد-أمام-مخططات-تهجير/7640694",
      "source": "اليوم السابع",
-     "time": "2026-12-02T13:15:00.000Z",
-     "seen": "2026-12-02T13:24:12.904Z",
-     "impact": "يؤثر تأجيل الامتحانات بمحافظة الغربية مباشرة على الجدول الدراسي والترتيبات العائلية للطلاب وأسرهم."
+     "time": "2026-12-02T13:50:00.000Z",
+     "seen": "2026-12-02T13:54:12.317Z"
+    },
+    {
+     "title": "بمساعدة روسية.. إيران تقترب من امتلاك صواريخ عابرة للقارات تهدد أمريكا وأوروبا",
+     "url": "https://www.elbalad.news/7202913",
+     "source": "صدى البلد",
+     "time": "2026-12-02T13:49:37.000Z",
+     "seen": "2026-12-02T13:54:12.317Z"
+    },
+    {
+     "title": "إخوان كاذبون.. انسحاب على الورق وحلم العودة لا يموت",
+     "url": "https://www.youm7.com/story/2026/12/2/إخوان-كاذبون-انسحاب-على-الورق-وحلم-العودة-لا-يموت/7640805",
+     "source": "اليوم السابع",
+     "time": "2026-12-02T13:46:00.000Z",
+     "seen": "2026-12-02T13:54:12.317Z"
+    },
+    {
+     "title": "مدبولي يشهد توقيع عقود شراكة بين صندوق مصر السيادي والقطاع الخاص لاستثما أصول مملوكة للدولة",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCQ0lfNDlEaFF1S2s4ZFhQWDVYZ3RROHpDLWduZ0RGVk01Zzd2UTQ5LXJ6dFY2T3FBSGVQb2tVbVVudTlVTkxQZVRmdFA4NHh5ZGlYR0JJRktYMzRj?oc=5",
+     "source": "الوطن",
+     "time": "2026-12-02T13:38:39.000Z",
+     "seen": "2026-12-02T13:54:12.317Z"
     },
     {
      "title": "«الأولى في محاربة الفقر».. تقرير للأمم المتحدة: مصر الأخيرة في التنمية البشرية بالشرق الأوسط",
@@ -230,13 +235,6 @@
      "source": "الوطن",
      "time": "2026-12-02T11:52:38.000Z",
      "seen": "2026-12-02T12:24:12.953Z"
-    },
-    {
-     "title": "«إعلامي مجلس الوزراء» يستعرض قصة نجاح أحد النماذج الشبابية المهمة في مجال دور الرعاية",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MUl9KRWtodHBnOGFVVXFqYktpYVg3blBGZmhlUFVySXdHTVcwSjItR29nZVl2ZWxxWjgxQURnd2tUcWFiNDRHRWZTTXRESUo0VW91NFVhSDh0VTBMaGhv?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-02T11:40:00.000Z",
-     "seen": "2026-12-02T12:34:12.572Z"
     }
    ]
   },
@@ -252,11 +250,39 @@
      "seen": "2026-12-02T12:34:12.572Z"
     },
     {
+     "title": "سعر الدولار مقابل الجنيه المصري في البنوك اليوم الأربعاء 2 ديسمبر 2026.. قفزة في QNB وتراجع بالأهلي ومصر",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aRVNibFFzbWVJaXNlU0N3cnc0MloyR042aUtlMnVERGtCcms0dlc5eEV4b25qVDR5aHl5eFFEUTl3M0hkVXc?oc=5",
+     "source": "القاهرة 24",
+     "time": "2026-12-02T13:22:06.000Z",
+     "seen": "2026-12-02T13:54:12.317Z"
+    },
+    {
      "title": "سعر الدولار اليوم في البنوك المصرية.. تحديث أسعار الشراء والبيع",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8tMEZ4amVQeC13UTJoekxXNWpoamFXenk4UUFiT3JOQU9QTFpUaWlGZTVOTlBRcGdMQnk1dUkyV2Ita0JH?oc=5",
      "source": "جريدة الدستور",
      "time": "2026-12-02T13:15:59.000Z",
      "seen": "2026-12-02T13:34:12.486Z"
+    },
+    {
+     "title": "الرقابة المالية توافق على توفيق أوضاع 3 شركات استعدادًا لتفعيل “الشورت سيلينج”",
+     "url": "https://alborsaanews.com/2026/12/02/2010886",
+     "source": "البورصة",
+     "time": "2026-12-02T13:12:28.000Z",
+     "seen": "2026-12-02T13:54:12.317Z"
+    },
+    {
+     "title": "كينيا تبدأ إنتاج النفط بعد انتظار دام 15 عامًا",
+     "url": "https://alborsaanews.com/2026/12/02/2010880",
+     "source": "البورصة",
+     "time": "2026-12-02T13:05:56.000Z",
+     "seen": "2026-12-02T13:54:12.317Z"
+    },
+    {
+     "title": "الحكومة ترفع سعر توريد أردب القمح المحلي إلى 2850 جنيهًا",
+     "url": "https://alborsaanews.com/2026/12/02/2010883",
+     "source": "البورصة",
+     "time": "2026-12-02T13:05:27.000Z",
+     "seen": "2026-12-02T13:54:12.317Z"
     },
     {
      "title": "سعر الدولار يهبط لما دون الـ54 جنيها فى البنوك اليوم الأربعاء",
@@ -281,14 +307,6 @@
      "seen": "2026-12-02T12:04:12.874Z"
     },
     {
-     "title": "شركات المقاولات المصرية تنفذ 51144 وحدة بمبادرة “سكن كل المصريين”",
-     "url": "https://alborsaanews.com/2026/12/02/2010856",
-     "source": "البورصة",
-     "time": "2026-12-02T12:18:42.000Z",
-     "seen": "2026-12-02T12:54:12.356Z",
-     "impact": "يعكس تنفيذ 51144 وحدة سكنية استمرار نمو حركة الأعمال والتكليفات المتاحة لشركات المقاولات المصرية."
-    },
-    {
      "title": "سعر الدولار اليوم الأربعاء 2 ديسمبر 2026 في البنوك",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xNm1TTzdXem5pRmFNaG94M213WC0yb0Y3eGhQNldtbXVKZlpkcF9CRk9YQlA4dlpUWlp5eEU3aF9jTFp4R1E0UVA2dUFCYmF5TnlBLUJB?oc=5",
      "source": "بوابة الأهرام",
@@ -301,20 +319,6 @@
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xR3hfcHhLYXpycExyeXgxbXVWX1hweE12Qk41eUdOMGhCUXF5VkV4cWxrcHlvWmRTWWZ1WThZOXVOVGotNm0zemNKZC1hMmpWYUtKQ0R3?oc=5",
      "source": "بوابة الأهرام",
      "time": "2026-12-02T12:16:00.000Z",
-     "seen": "2026-12-02T12:54:12.356Z"
-    },
-    {
-     "title": "الحكومة تستعرض ملامح برنامج التحول الاقتصادي 2027-2030 تمهيدًا لإطلاقه",
-     "url": "https://alborsaanews.com/2026/12/02/2010853",
-     "source": "البورصة",
-     "time": "2026-12-02T12:11:39.000Z",
-     "seen": "2026-12-02T12:54:12.356Z"
-    },
-    {
-     "title": "أوروبا تستنزف مخزونات الغاز بأسرع وتيرة منذ عقد",
-     "url": "https://alborsaanews.com/2026/12/02/2010850",
-     "source": "البورصة",
-     "time": "2026-12-02T12:04:58.000Z",
      "seen": "2026-12-02T12:54:12.356Z"
     },
     {
@@ -337,13 +341,6 @@
      "source": "صدى البلد",
      "time": "2026-12-02T11:22:00.000Z",
      "seen": "2026-12-02T11:24:13.041Z"
-    },
-    {
-     "title": "ارتفاع سعر الدولار مقابل الجنيه خلال منتصف تعاملات اليوم",
-     "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNajlHTTluQ1ptcGpzN1JnUXNveUcwUlM2MF9RVWFsWGpUQUlwbVh3QXdJakdGM1c0dHZhUkFqVFREOFFrclBiUkR1eG5SM3UyVnNDMmFBbFhRV0NyRWktQlFUQU1IZjJIdWYwN0ZnRm5td1NQMWVNSXowVlFZLW9lcnNBYk1XbHFEektVQVhXZEpJd21mbEloaWg0RmxDMGFTYmhKYXhPLXVRT2hJcUZ3RU1nVzI4M25HQW5rM3Y0aWR6bXlkV1MwOEZsRWZ1ZUFNS3ZTbWRlalBqOG83WjVualNHejJwU09nNjVYR3BfX0J2QkZMOXc3Sm90dHJSdmhUWDZiSm9RV1R4cjRrYkpPQTZ1a1hFWjROd2l5bWRiSWJaYTA4TG1DRENHRVFtZ3Z6M1JGZTZTR2poOW1aRkxPeTMyWmpUUFpvRkNoRkM2LWdhV3h5RWR6U3o5ZHNJVkR3aVdoYnVWZ19MSmpBQVUwalNMYUFWNzJXVkotZ0k2MlctdU9XbnR5ZXUwc3JsS3A3Sll1MTVndzVmb0dUdHpCenJfTkdSVXpNQkU0ODByeG1hckdhUGRvcThCQVpGUTJUbkdOWldpRTBVQzh5MUNDVDNDQll0YlpDN3hjdG12Y9IB3wNBVV95cUxNajlHTTluQ1ptcGpzN1JnUXNveUcwUlM2MF9RVWFsWGpUQUlwbVh3QXdJakdGM1c0dHZhUkFqVFREOFFrclBiUkR1eG5SM3UyVnNDMmFBbFhRV0NyRWktQlFUQU1IZjJIdWYwN0ZnRm5td1NQMWVNSXowVlFZLW9lcnNBYk1XbHFEektVQVhXZEpJd21mbEloaWg0RmxDMGFTYmhKYXhPLXVRT2hJcUZ3RU1nVzI4M25HQW5rM3Y0aWR6bXlkV1MwOEZsRWZ1ZUFNS3ZTbWRlalBqOG83WjVualNHejJwU09nNjVYR3BfX0J2QkZMOXc3Sm90dHJSdmhUWDZiSm9RV1R4cjRrYkpPQTZ1a1hFWjROd2l5bWRiSWJaYTA4TG1DRENHRVFtZ3Z6M1JGZTZTR2poOW1aRkxPeTMyWmpUUFpvRkNoRkM2LWdhV3h5RWR6U3o5ZHNJVkR3aVdoYnVWZ19MSmpBQVUwalNMYUFWNzJXVkotZ0k2MlctdU9XbnR5ZXUwc3JsS3A3Sll1MTVndzVmb0dUdHpCenJfTkdSVXpNQkU0ODByeG1hckdhUGRvcThCQVpGUTJUbkdOWldpRTBVQzh5MUNDVDNDQll0YlpDN3hjdG12Yw?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-02T10:19:04.000Z",
-     "seen": "2026-12-02T11:14:12.552Z"
     }
    ]
   },
@@ -351,6 +348,20 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "البابا يندد بهجمات المستوطنين الإسرائيليين \"العنصرية\" على الكنائس في الضفة الغربية",
+     "url": "https://www.dw.com/ar/البابا-يندد-بهجمات-المستوطنين-الإسرائيليين-العنصرية-على-الكنائس-في-الضفة-الغربية/a-80118210?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-02T13:46:00.000Z",
+     "seen": "2026-12-02T13:54:12.317Z"
+    },
+    {
+     "title": "ضربة أمنية واسعة.. عملية \"بيكونيا\" السرية تضرب معاقل نظام \"الحوالة\"",
+     "url": "https://www.dw.com/ar/ضربة-أمنية-واسعة-عملية-بيكونيا-السرية-تضرب-معاقل-نظام-الحوالة/a-80116471?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-02T13:41:00.000Z",
+     "seen": "2026-12-02T13:54:12.317Z"
+    },
     {
      "title": "\"أولويات الحل ومساراته\".. أنور قرقاش يعلق بعد قرار الإمارات الانسحاب من \"رباعية\" السودان",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/02/anwar-gargash-comments-after-the-uae-decision-to-withdraw-from-the-sudan-quartet",
@@ -434,20 +445,6 @@
      "source": "الجزيرة",
      "time": "2026-12-02T10:27:58.000Z",
      "seen": "2026-12-02T13:44:12.648Z"
-    },
-    {
-     "title": "مسارات بديلة لتصدير النفط ومشتقاته.. إيران تتحايل على الحصار الأميركي",
-     "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxPTDJ1cmRZQVBwOVIzQ2FHeXBZQW1hekxyZF94UVBBSmN1N2t5YTdrSDBfajJMWnNmc09ZWThTT0w0aF9VQk05N0lHaFplelMyR1A0cmRPcFYxMlVXbjNkMDFlVmlJbHV2UGJhdUM3ZE96UkdaUzNlLXJEUlVfWXJ5eXM2MVh1LXJzME96b1FOM2MzMmxBUFlUaEJjSFlYRGk0ZVdWZ1ZjV1RGNDIwVGhHcVVrMVBUXzduSzdQV0cwTFhYaEdyS3ZHdWdvRjN5TGhIVXFWZTdBLTM0UlJKTTFVbERwcXhlWnFRRWxFTWp3c2wyWDRaTU1jVUpzZFlGOHN3S2Z3ZFJZTUpESzl0VnZGS2taRmxIZDc1UGlXbW5QZmk3Z0xWbVRZTHpseVlFUGxycnJOanEteVpUVWZFZ1huTThfQi1FeG1KcWJMOVMzN2FpZ0tLWXp6bWdWQnphMnRaSlV1SWxWdGpqOTdnV0pMZGpjbTR6WDhOdTRrcFhVNEdBaW1CaHRFWEY4N0dMQVBQaXdNYWNKUVN1N0k2OTRQaDNTck1sLUxiNXRmdFQxZ0Nud1ZhV3VMbndRQlNybVBpUVZ6NXZmeE04aDJpMzF6T2ZRbE5jZ2lHVjFiMHo3Y3hIczBfOTNjNzNrck9FMmMyamM0N0pkUVQ5UE9hOFRnTHQ3MEJuZFdrLTc0OFpnUlplWjRXQzc5WU9iTzlEM0NOUzhGM3Z5UWRrSjV3Nl9Law?oc=5",
-     "source": "العربية",
-     "time": "2026-12-02T10:25:00.000Z",
-     "seen": "2026-12-02T12:44:12.990Z"
-    },
-    {
-     "title": "منتدى الدوحة 2026.. شباب 108 دول يبحثون مستقبل الثقة بالتعاون الدولي",
-     "url": "https://www.aljazeera.net/politics/2026/12/2/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a7%d9%84%d8%af%d9%88%d8%ad%d8%a9-2026-%d8%b4%d8%a8%d8%a7%d8%a8-108-%d8%af%d9%88%d9%84-%d9%8a%d8%a8%d8%ad%d8%ab%d9%88%d9%86-%d9%85%d8%b3%d8%aa%d9%82%d8%a8%d9%84?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-02T10:12:25.000Z",
-     "seen": "2026-12-02T13:44:12.648Z"
     }
    ]
   },
@@ -455,6 +452,13 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "قل «لا» للذكاء الاصطناعي... 3 مرات",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONTBtZTJWelk5Ukx4Yk9Iay1MX3RXRF9yWVlsR1B2VGVFeGdBdDZTRHdnd1Vqa0l1UjhPTGRZOUE1WS1rWWROYXVpeWIzRU96OWZDdmpTOEM5c0U1Mk85OTh6Z1VpQmRlWjlFbGZTc3RRUUlON0ZBTG9YYi1oOXQ0UUhENWVwREZ2dm5EWDdid3VEYURXZ0RJdmhraFhqWFZRZWl6bWFMTVc3SUhZUXNRNmNVOC0xaEdRa3NUTW1CN1VuamloZVhqSkJBNkQ0aHN1aVJkUllfNXBxdk9NUkEtYzQtR0pOVnlKZklmZWxjdVM2cDMzVDVLell4YTJfY3RPUnQtaDRvRzdTS25fQ0dSVlVxQ3k5SHBYdWd2ckxldlc5dw?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-02T11:30:55.000Z",
+     "seen": "2026-12-01T22:41:55.063Z"
+    },
     {
      "title": "روسيا وأوكرانيا.. قتلى في هجمات متبادلة بمئات المسيرات",
      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxORjVLNFc0RFFoN0t0XzNnSU9oSC01dDdWRWRPYTMtSWI3S3NmLU1HMFU4YTROWHA5U1JSRi1NeVRLU2VDcTUtWEdyMmVweTNiMzJaaEozYTB1MzhYRUFLLWxZYW1QTXA0RC1MVEV2VTRyampqa2xCR2VqV0VxWk9ldUN5dVVrNWR2cWRuNXpaRjhmVnUzUHhRV2hvT3dBWU0xdklFQ2xaY0lsaE05akUzb2lZRXMwUlpXYkdVODVYM2xYblFka2JObFlXR0ZBWHpLSkpDb1pJNTJ3WkhsZUtGbmhTRkNRTGRRMjhhX3NuTnhrWVNPeV9QRXBER2phOWZ0UW1jTmdFRkhqS2UzX0dUbG5TbTczbXdmUFRad00xU3FTRVRmeGZrU205NFhzQlVFdWJlVFB3Nzlqa3lmcENfU0NteGVQU1hqQlp5Q3V0S0VWU0dMUTF2UGRiSmU2UGpPTlhTMGJWTmZmczgxNUxFdW1Ed3ZyclJHdVNvMlpLelZsQUtqQWR6eEZGa2paZXg0MVRlUHUybGZxV25QN0JSdEVxaEVyVDFyendNSGlJMklHbzJhdjZj0gG8A0FVX3lxTE0wSXZYNlZmc0RzckloTGV0RE05YjJCRkpLU1lSU3JSOVlaRVFIa0dJUkdyN0FvV3RwQUppMFBVTlFDMTh3OUxpU1RrQlVFdmZEZkFRMGFPYm5uT3hRTzJWemh4RDdBcmQzUXppZUhIZ1QyYTU5WWJMUVM0ZFd4a09kM2VPUlVNWXBjLXdjekozRjJsWWNzaDJHYW5GdzNfVVVIaXBxcWN4WldyY2ZQU1h4Rk9RZFNkSjhPQ0ZwQXhiMmZZdVBwSDRfZ2RmVmNlZVo4VFhSVUpZa2FITGRUaGdCVENFSkdQbk1oYno5YUFldDhib0paaWtqR1dXZ2p0d19pWHhjUmxic3lfYVdLRENMSms3MFlCLTFQR2dQb1FaUnd3WHZldlFvY0JhTHJsSmRtS3N0UmdfODVNdnRycXJReEtRYUZjUUtBOVNGNzdpT3RjcnUtemhaSXVtaER2ZU1ha0dIdnpwQTBJYk4tTkRvaHRPRjVXeEx4VjQ4Xzh5WFAwaHp6WXNRMENKZTIyWW85MDByRmJlSFBsdlpiMlBOSlVyQ2VLbGRtN0FCVDBMaEtuOGJDQnpYSGtoQw?oc=5",
@@ -469,13 +473,6 @@
      "time": "2026-12-02T10:42:00.000Z",
      "seen": "2026-12-02T12:14:13.129Z",
      "impact": "يوضح تقليص التوسع العقاري والاتجاه لمراكز البيانات إعادة توجيه للفرص الاستثمارية والنمو في القطاع التكنولوجي بمصر."
-    },
-    {
-     "title": "قل «لا» للذكاء الاصطناعي... 3 مرات",
-     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONTBtZTJWelk5Ukx4Yk9Iay1MX3RXRF9yWVlsR1B2VGVFeGdBdDZTRHdnd1Vqa0l1UjhPTGRZOUE1WS1rWWROYXVpeWIzRU96OWZDdmpTOEM5c0U1Mk85OTh6Z1VpQmRlWjlFbGZTc3RRUUlON0ZBTG9YYi1oOXQ0UUhENWVwREZ2dm5EWDdid3VEYURXZ0RJdmhraFhqWFZRZWl6bWFMTVc3SUhZUXNRNmNVOC0xaEdRa3NUTW1CN1VuamloZVhqSkJBNkQ0aHN1aVJkUllfNXBxdk9NUkEtYzQtR0pOVnlKZklmZWxjdVM2cDMzVDVLell4YTJfY3RPUnQtaDRvRzdTS25fQ0dSVlVxQ3k5SHBYdWd2ckxldlc5dw?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-02T10:18:41.000Z",
-     "seen": "2026-12-01T22:41:55.063Z"
     },
     {
      "title": "دون رادار.. NVIDIA تحول شبكات المحمول إلى أدوات لرصد الحركة",
