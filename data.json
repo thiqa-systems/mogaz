@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:34:13.228Z",
+ "updated": "2026-12-02T16:34:43.451Z",
  "minute": [
   "تراجع سعر صرف الدولار أمام الجنيه في جميع البنوك المصرية، بالتزامن مع توقيع مذكرة لتطوير المقر السابق لوزارة التجارة والصناعة.",
   "أعلنت هيئة الدواء اعتماد دولة بوتسوانا لمصر كمرجع تنظيمي لتسجيل المستحضرات الطبية، في حين حذرت هيئة الأرصاد من سقوط أمطار على السواحل.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 7,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-02T16:34:13.228Z"
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-02T16:34:43.451Z"
  },
  "markets": [
   {
@@ -28,27 +28,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5562,
-   "change": 0.27,
-   "asOf": "2026-12-02T16:24:28.000Z",
+   "value": 5563,
+   "change": 0.29,
+   "asOf": "2026-12-02T16:25:11.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6350,
-   "change": 0.27,
-   "asOf": "2026-12-02T16:24:28.000Z",
+   "value": 6351,
+   "change": 0.29,
+   "asOf": "2026-12-02T16:25:11.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3669,
-   "change": 1.15,
-   "asOf": "2026-12-02T16:24:28.000Z",
+   "value": 3670,
+   "change": 1.17,
+   "asOf": "2026-12-02T16:25:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -66,16 +66,16 @@
    "unit": "$",
    "value": 1.085,
    "change": -0.3,
-   "asOf": "2026-12-02T16:33:33.000Z",
+   "asOf": "2026-12-02T16:34:33.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 92.73,
-   "change": -2.17,
-   "asOf": "2026-12-02T16:24:27.000Z",
+   "value": 92.64,
+   "change": -2.27,
+   "asOf": "2026-12-02T16:25:13.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -84,16 +84,16 @@
    "unit": "نقطة",
    "value": 7404,
    "change": 0,
-   "asOf": "2026-12-02T16:34:23.000Z",
+   "asOf": "2026-12-02T16:35:13.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59552,
-   "change": -0.12,
-   "asOf": "2026-12-02T16:34:25.000Z",
+   "value": 59561,
+   "change": -0.1,
+   "asOf": "2026-12-02T16:35:12.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -556,6 +556,17 @@
    ]
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "egypt",
+   "feed": "اليوم السابع",
+   "error": "fetch failed"
+  },
+  {
+   "section": "egypt",
+   "feed": "اليوم السابع",
+   "error": "The operation was aborted due to timeout"
+  }
+ ],
  "marketErrors": []
 }
