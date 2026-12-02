@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:22:09.698Z",
+ "updated": "2026-12-02T03:32:09.921Z",
  "minute": [
   "تضمنت الأخبار استقرار سعر صرف الدولار أمام الجنيه المصري في البنوك المحلية.",
   "شهدت الساحة الدولية إعلان وفاة الملياردير والمستثمر الأمريكي وارن بافيت، وتوسع شراكات ونماذج الذكاء الاصطناعي عالمياً.",
@@ -9,7 +9,9 @@
   "at": "2026-12-02T03:12:09.778Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-02T03:32:09.921Z"
  },
  "markets": [
   {
@@ -18,34 +20,34 @@
    "unit": "ج.م",
    "value": 53.89,
    "change": -0.85,
-   "asOf": "2026-12-02T03:15:47.000Z",
+   "asOf": "2026-12-02T03:26:25.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5460,
-   "change": -1.57,
-   "asOf": "2026-12-02T03:12:06.000Z",
+   "value": 5455,
+   "change": -1.65,
+   "asOf": "2026-12-02T03:22:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6234,
-   "change": -1.57,
-   "asOf": "2026-12-02T03:12:06.000Z",
+   "value": 6229,
+   "change": -1.65,
+   "asOf": "2026-12-02T03:22:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3602,
-   "change": -0.72,
-   "asOf": "2026-12-02T03:12:06.000Z",
+   "value": 3599,
+   "change": -0.8,
+   "asOf": "2026-12-02T03:22:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -63,16 +65,16 @@
    "unit": "$",
    "value": 1.0855,
    "change": -0.26,
-   "asOf": "2026-12-02T03:21:31.000Z",
+   "asOf": "2026-12-02T03:31:32.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 92.37,
-   "change": -2.55,
-   "asOf": "2026-12-02T03:09:44.000Z",
+   "value": 92.28,
+   "change": -2.65,
+   "asOf": "2026-12-02T03:20:51.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59674,
-   "change": 0.23,
-   "asOf": "2026-12-02T03:22:07.000Z",
+   "value": 59542,
+   "change": 0.01,
+   "asOf": "2026-12-02T03:32:09.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,6 +139,20 @@
    "title": "مصر",
    "items": [
     {
+     "title": "طريق الكباش الفرعونى يسحر قلوب السائحين من مختلف دول العالم.. صور",
+     "url": "https://www.youm7.com/story/2026/12/2/طريق-الكباش-الفرعونى-يسحر-قلوب-السائحين-من-مختلف-دول-العالم/7639193",
+     "source": "اليوم السابع",
+     "time": "2026-12-02T03:30:00.000Z",
+     "seen": "2026-12-02T03:32:09.921Z"
+    },
+    {
+     "title": "«شبانة» يكشف أسماء مُدربين ارتبطوا بتدريب الأهلي.. ومونتيلا وستانكوفيتش ضمن المُرشحين",
+     "url": "https://www.elbalad.news/7202260",
+     "source": "صدى البلد",
+     "time": "2026-12-02T03:30:00.000Z",
+     "seen": "2026-12-02T03:32:09.921Z"
+    },
+    {
      "title": "أمطار تضرب الغربية .. ورفع حالة الطوارئ لمُواجهة سوء الأحوال الجوية",
      "url": "https://www.elbalad.news/7202308",
      "source": "صدى البلد",
@@ -148,13 +164,6 @@
      "url": "https://www.elbalad.news/7202268",
      "source": "صدى البلد",
      "time": "2026-12-02T03:15:00.000Z",
-     "seen": "2026-12-02T03:22:09.698Z"
-    },
-    {
-     "title": "وصفوه بالساذج.. جينسن هوانج يُغادر الكابيتول بعد جلسة استجواب مُغلقة استمرت أكثر من 11 ساعة",
-     "url": "https://www.elbalad.news/7202307",
-     "source": "صدى البلد",
-     "time": "2026-12-02T03:14:20.000Z",
      "seen": "2026-12-02T03:22:09.698Z"
     },
     {
@@ -172,13 +181,6 @@
      "time": "2026-12-02T03:00:00.000Z",
      "seen": "2026-12-02T03:02:09.555Z",
      "impact": "يسهل ربط مدينة 6 أكتوبر بالمنطقة الصناعية حركة العمالة والأنشطة الاستثمارية والتجارية."
-    },
-    {
-     "title": "مواعيد القطارات على خط أسوان - القاهرة والعكس اليوم الأربعاء 2/ 12/ 2026",
-     "url": "https://www.youm7.com/story/2026/12/2/مواعيد-القطارات-على-خط-أسوان-القاهرة-والعكس-اليوم-الأربعاء-2/7639367",
-     "source": "اليوم السابع",
-     "time": "2026-12-02T02:00:00.000Z",
-     "seen": "2026-12-02T02:02:09.697Z"
     },
     {
      "title": "أنباء عن غرق سفينة شحن روسية قبالة مصر",
@@ -213,7 +215,7 @@
      "title": "كيف يفاقم الذكاء الاصطناعي غلاء الهواتف في مصر؟",
      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOa1FwbzAwVnQ3NHllYlBWZElyZnlubjhXLVNnYWY0MHJEeF9BbG40VlBwaEdiQ0ZLczZkTzRwUk10UkwwMTBXdFFQLUl3bGlEN0NoaXEzTHpval9TaTI4dmlxb3hUWTFvaEdPUzVBbmxyRTQ1TVBOWGU2NnRJSXdJM3AtTld0TnVVUDRkREcwcmZSRjVFUV9yVnNRYUJLdEZOMEVfcTdrLThsODUwLTNtbjZQU2RGbFB3YjRKam5hSkJHbFY5ZXZKRWRDQldHT182Z1pjeEY1N1hJdVc1Y0I3WDV1WXFFN19mTGpNdk5WRmJnWUtXZHFremtMNzJUMzltYkxsZU92MExocjFKeVN5dkZQYS02T3Rkb0kwN0IzQ2xFQzh1TmdnQ2I2Y1BMcHRYc2I0UVotNUtYdFdUVTZNRk5YaGstTXEtSGoxODBvZUN0alQxUkNtaEY5QW9TeXRncVJDWEwxdlJYSTVEZlhyWTJEaHLSAfoCQVVfeXFMUGFWd3hyVkJNOU9HcF9xeG42eElseldKNXo1Sk9WYmRJc3ZvX1BINUFocE1DWkZZc001aWNOTjJ4bzRGRksyNnV5dDE5bUxndnoyUUtoMDVobGhDMzVTem1ZTVBOZGxjc21raThDejFPQXVpeVc1cWFWUUJ2MXpHWWhzSXZ0bEhtZTF6bUczSC1UU2E1ZVFDOFlRR3RqNmxXb215dTh6Qk1xNjdSNTVOTWhtSGZVRWU4NGwzYXRZdzVlYWdHVFJTZDRVaEtWS2FGREZBNk9sczNnYTZmdEpGbnl2cmJHN3hmTmRiQ2ZwQ0xwRUxxLVZ3cFg4SjAtbC1JV09hdlJHVjNISTRGZzFPb0g5UHh2ek5vY2I4X1RwTkN2NGpfelVoa0FXazdWVWZkcDlZWTk2ZTB0U2ZwVXFfV2F0b0FVME10Nmc2LUs5UFA2a2ttQmxsQm5ZQ2ZSLWtBTnNQMGtDVDhPSXp4SWIzWE8wQjYxWWIwM21B?oc=5",
      "source": "سكاي نيوز عربية",
-     "time": "2026-12-01T19:26:01.000Z",
+     "time": "2026-12-01T19:28:48.000Z",
      "seen": "2026-12-01T21:21:54.510Z",
      "impact": "يهم المستهلكين والمستثمرين في مصر لفهم العوامل التقنية المؤدية لارتفاع أسعار الهواتف الذكية."
     },
