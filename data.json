@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:52:34.710Z",
+ "updated": "2026-12-02T11:02:34.878Z",
  "minute": [
   "شهدت مصر متابعة تنفيذ مشروعات مياه الشرب واستعراض خطط استخدام التقنيات الحديثة لتطهير الترع والمصارف.",
   "سجلت البنوك المصرية تحديثات في أسعار صرف العملات الأجنبية بما فيها اليورو والدولار والريال السعودي.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 1,
   "impacts": 9,
-  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-02T10:52:34.710Z"
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-02T11:02:34.878Z"
  },
  "markets": [
   {
@@ -30,7 +30,7 @@
    "unit": "ج.م/جرام",
    "value": 5569,
    "change": 0.4,
-   "asOf": "2026-12-02T10:43:31.000Z",
+   "asOf": "2026-12-02T10:53:52.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -39,7 +39,7 @@
    "unit": "ج.م/جرام",
    "value": 6358,
    "change": 0.4,
-   "asOf": "2026-12-02T10:43:31.000Z",
+   "asOf": "2026-12-02T10:53:52.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -48,34 +48,34 @@
    "unit": "$/أونصة",
    "value": 3655,
    "change": 0.76,
-   "asOf": "2026-12-02T10:43:31.000Z",
+   "asOf": "2026-12-02T10:53:52.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "egx30",
    "name": "البورصة المصرية EGX30",
    "unit": "نقطة",
-   "value": 51459,
-   "change": 0.04,
-   "asOf": "2026-12-02T10:38:31.000Z",
+   "value": 51407,
+   "change": -0.06,
+   "asOf": "2026-12-02T10:48:55.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.086,
-   "change": -0.21,
-   "asOf": "2026-12-02T10:53:30.000Z",
+   "value": 1.0859,
+   "change": -0.22,
+   "asOf": "2026-12-02T11:03:30.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 96.21,
-   "change": 1.5,
-   "asOf": "2026-12-02T10:43:18.000Z",
+   "value": 96.41,
+   "change": 1.71,
+   "asOf": "2026-12-02T10:53:51.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -91,9 +91,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59525,
-   "change": -0.16,
-   "asOf": "2026-12-02T10:53:29.000Z",
+   "value": 59659,
+   "change": 0.06,
+   "asOf": "2026-12-02T11:03:56.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -140,46 +140,53 @@
    "title": "مصر",
    "items": [
     {
-     "title": "آن الرفاعي تثير الجدل بقرار حاسم بشأن طليقها كريم محمود عبد العزيز",
-     "url": "https://www.elbalad.news/7202681",
-     "source": "صدى البلد",
-     "time": "2026-12-02T10:51:29.000Z",
-     "seen": "2026-12-02T10:52:34.710Z"
-    },
-    {
-     "title": "نيمار: كنت مستعدًا للتواجد مع البرازيل دون لعب أي مباراة والتتويج بكأس العالم",
-     "url": "https://www.elbalad.news/7202389",
-     "source": "صدى البلد",
-     "time": "2026-12-02T10:50:00.000Z",
-     "seen": "2026-12-02T10:52:34.710Z"
-    },
-    {
-     "title": "كلها اجتهادات.. شوبير: لم يصل أي عرض رسمي للاستثمار في النادي الإسماعيلي",
-     "url": "https://www.elbalad.news/7202683",
-     "source": "صدى البلد",
-     "time": "2026-12-02T10:49:41.000Z",
-     "seen": "2026-12-02T10:52:34.710Z"
-    },
-    {
-     "title": "\"بحوث الصحراء\" يناقش آليات مكافحة انجراف التربة واستعادة الإنتاجية الزراعية",
-     "url": "https://www.youm7.com/story/2026/12/2/بحوث-الصحراء-يناقش-آليات-مكافحة-انجراف-التربة-واستعادة-الإنتاجية-الزراعية/7640434",
+     "title": "مدبولى يكلف بالالتزم بتنفيذ توصيات اجتماع الوزراء بشأن إجراءات الحد من حوادث الطرق",
+     "url": "https://www.youm7.com/story/2026/12/2/مدبولى-يكلف-بالالتزم-بتنفيذ-توصيات-اجتماع-الوزراء-بشأن-إجراءات-الحد/7640498",
      "source": "اليوم السابع",
-     "time": "2026-12-02T10:41:00.000Z",
-     "seen": "2026-12-02T10:42:34.957Z"
+     "time": "2026-12-02T11:01:00.000Z",
+     "seen": "2026-12-02T11:02:34.878Z"
     },
     {
-     "title": "سهير عزيز: نقل احتياجات الفئات الأكثر تضررا بتغيرات المناخ للمجتمع الدولى",
-     "url": "https://www.youm7.com/story/2026/12/2/سهير-عزيز-نقل-احتياجات-الفئات-الأكثر-تضررا-بتغيرات-المناخ-للمجتمع/7640409",
-     "source": "اليوم السابع",
-     "time": "2026-12-02T10:37:00.000Z",
-     "seen": "2026-12-02T10:42:34.957Z"
+     "title": "رئيس مياه الغربية يطمئن على الحالة الصحية لأحد العاملين بعد إصابته في حادث سير",
+     "url": "https://www.elbalad.news/7202682",
+     "source": "صدى البلد",
+     "time": "2026-12-02T11:01:00.000Z",
+     "seen": "2026-12-02T11:02:34.878Z"
     },
     {
-     "title": "محافظة الجيزة: استمرار انتشار شفاطات المياه وفرق العمل بالشوارع",
-     "url": "https://www.youm7.com/story/2026/12/2/محافظة-الجيزة-استمرار-انتشار-شفاطات-المياه-وفرق-العمل-بالشوارع/7640425",
+     "title": "طلب إحاطة لدراسة تخصيص حارة مرورية منفصلة لسيارات النقل الثقيل على الطريق الدائري",
+     "url": "https://www.elbalad.news/7202592",
+     "source": "صدى البلد",
+     "time": "2026-12-02T11:00:00.000Z",
+     "seen": "2026-12-02T11:02:34.878Z"
+    },
+    {
+     "title": "هل تعاني من رائحة منزل كريهة رغم التنظيف اليومي؟ أليك الأسباب",
+     "url": "https://www.elbalad.news/7202538",
+     "source": "صدى البلد",
+     "time": "2026-12-02T11:00:00.000Z",
+     "seen": "2026-12-02T11:02:34.878Z"
+    },
+    {
+     "title": "بعد سقوط الأمطار.. التنمية المحلية: رفع درجة الاستعداد وتواجد ميدانى للقيادات",
+     "url": "https://www.youm7.com/story/2026/12/2/بعد-سقوط-الأمطار-التنمية-المحلية-رفع-درجة-الاستعداد-وتواجد-ميدانى/7640452",
      "source": "اليوم السابع",
-     "time": "2026-12-02T10:36:00.000Z",
-     "seen": "2026-12-02T10:42:34.957Z"
+     "time": "2026-12-02T10:58:00.000Z",
+     "seen": "2026-12-02T11:02:34.878Z"
+    },
+    {
+     "title": "بدء الاجتماع الأسبوعي للحكومة برئاسة مصطفى مدبولي بمقر مجلس الوزراء بالعاصمة",
+     "url": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxOZXZVMnBYNjN4M2VEdTRBTjhLS1BhTjhXRWRxYmVwNzVhU2xZZExfVTZvODQzMXlSN3NfV0pYR2NCckhLUTI1Q180aEdNYXFNY19TMUFaZjBlbGhEUWF6NXptOWw5Rk41Q1BfUy1fTVB5WHFHci1hYkFXa05LcG5vT2hJQ2tOV3hBbnR2UEY2YXNSMXdISUtJX2YyMEFOZlNZQVhkLUVtTjlDMlFpVFRmRlhpdlRoRGw0U01uTlYtRTJjWTR4RDg2Mjk1QlpEZDFjSUdhdXVfYTlOSWlqOTlqRmh0bUxVZVI5SC00UVR5ZF9RcHIyTnI4NmlydVg4eXJnWGdCaUkwUkYwVi1RNTdLTlNTbUpuNmhwYUVtd1dNNmFwOWRkR2l4czdpVHM4WTZ1S0JFbnJSc0ZONW1mWUNFNmZnSGVtcC1pWkd1SHNiandTOEc3TFpxRHRnVXlHY05QUHpnc1cyenByb2VrZVRqMVJ0Mk1oeUpqbTBESGc2VlVxblNkN2hObnRmVHZITG9kRGllS3VOWll4OHlvNFphRXlyaUFEUHNSOWFZaEM0Wkl2cG1PNjNOWVdNYmxtMjU2WFMyTnV4ZWdqeFg4YkRLUGhYVFpLTmJZOUdrUGdxdVd2a1VxYkc4bXJSLWFkNHpycHcwWmRNcVQ4Snk0VWpZWkpsTnNBRHdRT3VhQ0tmS3JqZFZDeWQzdWx4LVljUTJTM0lVUnczMW9vTzRvR0lER0tjQmd1MFFhSFZjYTVIY0N5VlJFc0pTQ045ZkxfQmRMeHZrRWh2NXBmSjhwbi1sRlQzUDhBRjk1QXhDYXJTM0IzN2ZMYm9rMjJ3?oc=5",
+     "source": "الهيئة الوطنية للإعلام",
+     "time": "2026-12-02T10:58:00.000Z",
+     "seen": "2026-12-02T11:02:34.878Z"
+    },
+    {
+     "title": "تحرك ميداني لشفط مياه الأمطار من شوارع وميادين العجوزة.. صور",
+     "url": "https://www.youm7.com/story/2026/12/2/تحرك-ميداني-لشفط-مياه-الأمطار-من-شوارع-وميادين-العجوزة-صور/7640472",
+     "source": "اليوم السابع",
+     "time": "2026-12-02T10:56:00.000Z",
+     "seen": "2026-12-02T11:02:34.878Z"
     },
     {
      "title": "بدء اجتماع مجلس الوزراء برئاسة «مدبولي» لمتابعة عدد من الملفات",
@@ -229,13 +236,6 @@
      "source": "العربية",
      "time": "2026-12-02T07:03:00.000Z",
      "seen": "2026-12-02T10:52:34.710Z"
-    },
-    {
-     "title": "«زى كل سنة بيوتنا بتغرق».. سكان القاهرة الجديدة يشكون غرق الفيلات والجراجات وشلل المرور بسبب الأمطار(فيديو)",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYejBIUm5VbUFyenhkRXlOVUtMNHMwdzFzVEdtWXUxeHVpVFV1WlFnRlVLS05mN1JEeDZsa2hyWnp6TFlqUlUxcERKaGc4UU5vVFhFcnpOOFotaTVBUUJR?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-02T07:00:00.000Z",
-     "seen": "2026-12-02T08:42:34.452Z"
     }
    ]
   },
@@ -351,6 +351,34 @@
    "title": "العالم",
    "items": [
     {
+     "title": "إسرائيل على أعتاب تغيير سياسي.. نتنياهو يحشد الشارع وآيزنكوت يقترب من السلطة",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261202-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%B9%D9%84%D9%89-%D8%A3%D8%B9%D8%AA%D8%A7%D8%A8-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AD%D8%B4%D8%AF-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D8%B9-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%82%D8%AA%D8%B1%D8%A8-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-02T10:58:04.000Z",
+     "seen": "2026-12-02T11:02:34.878Z"
+    },
+    {
+     "title": "مقتل أكثر من مئة مهاجر كانوا على متن قارب قبالة سواحل موريتانيا",
+     "url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261202-%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D8%A9-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9-%D9%85%D9%82%D8%AA%D9%84-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D9%85%D8%A6%D8%A9-%D8%B4%D8%AE%D8%B5-%D9%83%D8%A7%D9%86%D9%88%D8%A7-%D8%B9%D9%84%D9%89-%D9%85%D8%AA%D9%86-%D9%82%D8%A7%D8%B1%D8%A8-%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D9%8A%D9%86-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%B3%D9%88%D8%A7%D8%AD%D9%84-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7",
+     "source": "فرانس 24",
+     "time": "2026-12-02T10:54:34.000Z",
+     "seen": "2026-12-02T11:02:34.878Z"
+    },
+    {
+     "title": "الناتو أمام اختبار الالتزام الأمريكي.. أوكرانيا وأمن أوروبا على طاولة بروكسل",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261202-%D8%A7%D9%84%D9%86%D8%A7%D8%AA%D9%88-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D8%A3%D9%85%D9%86-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%B9%D9%84%D9%89-%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%A8%D8%B1%D9%88%D9%83%D8%B3%D9%84",
+     "source": "فرانس 24",
+     "time": "2026-12-02T10:49:35.000Z",
+     "seen": "2026-12-02T11:02:34.878Z"
+    },
+    {
+     "title": "لماذا يعارض «حزب الله» إحالة ملف متفجراته إلى «المجلس العدلي»؟",
+     "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxQaVJIRFBEcFIzVmJhd2wtUTlYVWZqaTBnNzBOVHBTaVRhMkpWR21aX1BLSmx6WmJaQ1liRVpScGd6ckVCcmdiMUZ3SmMzbjNnTVg0dGp3RS0yVDl5d3JRb3paQTJYeHdBRVpjcXJqbi1Tb2Jkay16UDIyRkM2c1dIa2VvQk5OTVNqVjNEYkZsZ2hwSXc4elUtQVoxNXlNbHJBaHRtRkc3emh3MElsUS1US08xdkpScmNKQnhsRjFWRE5qRGtoYmpuQXBMM3J4NXo5VGhrVDJLUkszNXJqNU1hRjJCWlF5ekQ5WVV0R1NHTGdCU3dPWWdzcnlGMmFLV19WVXBwbnMxMS1RelNsRDB4QkFya0pCZGpBYWxZNk1zMGhtOGJWblAzWHlja0xDVE5zal9FaUpOYklVQTRJSnNhWk9Ccnh5elpUS2tqMjU5c2MtcV9hakZidkJNaHRfYzNsVTlCVk1hQ3Rpa3h1TURpRlJSZWVabV9BQk9KeTZXeHU4czlxQlRrYVVndUhWeHdyMFdqVlpZTDQyb3J4NFZfVzJJcVZkRmk1cWdQMkZ0dmxESVNPZkdkR3JlSXdLMnIzbDhLN1hGSWNJLUplUC1ETURnQkpBelRCNXNPOFV3QmFQcHpEWFlmcnRJaVBUYlI1dF9RNXM4NGlDSlZwSnFUb1lUWVlFRVBCYWZKVHl1YXVYYndGMHViTHk4QlFvaUFpemdiQ3N0dWg3VlRsWExFWDFVeFNZR2FZM3RzRmFpRUJLaFlGU0VUTVpGR2wwQmRVb3YzSDBzMmExRXdGR2gwYkFHQ0lRTFRjRHlDNGxMVDdTUy12cHJScTBGRmdiSzQtTm85Z1duWjEtZTRQNkdSTHBxeVBYb0hYM0E?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-02T10:29:11.000Z",
+     "seen": "2026-12-02T11:02:34.878Z"
+    },
+    {
      "title": "\"لا وزارات ولا ائتلاف\".. زعيم أكبر تحالف عربي سياسي بإسرائيل يعرض \"شبكة أمان\" لإزاحة نتنياهو",
      "url": "https://arabic.cnn.com/middle-east/video/2026/12/02/v206364-youssef-jabareen-on-supporting-an-eisenkott-led-government-netanyahu",
      "source": "CNN بالعربية",
@@ -358,31 +386,17 @@
      "seen": "2026-12-02T10:22:35.131Z"
     },
     {
-     "title": "صحيفة يونانية: تركيا قد تنقل منظومة إس-400 للسعودية.. هل تحل الرياض عقدة \"إف-35\" بين أنقرة وواشنطن؟",
-     "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%B5%D8%AF%D9%89-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82/20261202-%D8%B5%D8%AD%D9%8A%D9%81%D8%A9-%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%82%D8%AF-%D8%AA%D9%86%D9%82%D9%84-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D8%B3-400-%D9%84%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%87%D9%84-%D8%AA%D8%AD%D9%84-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%B9%D9%82%D8%AF%D8%A9-%D8%A5%D9%81-35-%D8%A8%D9%8A%D9%86-%D8%A3%D9%86%D9%82%D8%B1%D8%A9-%D9%88%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86",
-     "source": "فرانس 24",
-     "time": "2026-12-02T10:10:13.000Z",
-     "seen": "2026-12-02T10:22:35.131Z"
-    },
-    {
-     "title": "البرتغال.. موجة عملاقة تختبر راكبة أمواج تشيلية",
-     "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D9%88%D9%8A%D8%A8/20261202-%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D8%BA%D8%A7%D9%84-%D9%85%D9%88%D8%AC%D8%A9-%D8%B9%D9%85%D9%84%D8%A7%D9%82%D8%A9-%D8%AA%D8%AE%D8%AA%D8%A8%D8%B1-%D8%B1%D8%A7%D9%83%D8%A8%D8%A9-%D8%A3%D9%85%D9%88%D8%A7%D8%AC-%D8%AA%D8%B4%D9%8A%D9%84%D9%8A%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-12-02T10:00:00.000Z",
-     "seen": "2026-12-02T10:02:34.765Z"
+     "title": "الإمارات تنسحب \"فوراً\" من المجموعة الرباعية المعنية بإنهاء الحرب في السودان",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rbkkwSzVZSWtVazNwdEItRGlMOGlzRm5WV3VialkzZGh6eTRiR3dBVG5ZbFJ6X2tDVXdpbE1jTFR3NWFTbVkzWTlmeUdKRnZRNGkza3V6a29QTDAwS0HSAWNBVV95cUxNdG1sb0tsQ09sazlrRFlBUWVBTFg2ZTB3MGd4RGV2QzBUUC1nQXJlSkpmWTU1TUdqSGw4R0NMYXprOEpIUzdNbjBBRU04SDV0dW1hY0tEcDZ3WldhMW9SQmxWTVU?oc=5",
+     "source": "BBC",
+     "time": "2026-12-02T09:59:56.000Z",
+     "seen": "2026-12-02T11:02:34.878Z"
     },
     {
      "title": "كردستان العراق: اتفقنا مع بغداد على الحوار وتطبيق الدستور",
      "url": "https://www.skynewsarabia.com/middle-east/1908539-%D9%83%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D8%AA%D9%81%D9%82%D9%86%D8%A7-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B1-%D9%88%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-02T09:48:54.000Z",
-     "seen": "2026-12-02T10:02:34.765Z"
-    },
-    {
-     "title": "عاصفة استثنائية تضرب كاليفورنيا.. فيضانات وأوامر بالإخلاء الإجباري وتحذيرات من مخاطر مميتة",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261202-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D8%AA%D8%B6%D8%B1%D8%A8-%D9%83%D8%A7%D9%84%D9%8A%D9%81%D9%88%D8%B1%D9%86%D9%8A%D8%A7-%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D8%A3%D9%88%D8%A7%D9%85%D8%B1-%D8%A8%D8%A7%D9%84%D8%A5%D8%AE%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%A5%D8%AC%D8%A8%D8%A7%D8%B1%D9%8A-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%85%D9%86-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D9%85%D9%85%D9%8A%D8%AA%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-12-02T09:43:10.000Z",
      "seen": "2026-12-02T10:02:34.765Z"
     },
     {
@@ -398,6 +412,13 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-02T09:19:46.000Z",
      "seen": "2026-12-02T09:22:34.460Z"
+    },
+    {
+     "title": "واشنطن تؤكد نجاح ضغطها الاقتصادي... وإيران تصعّد في «هرمز» (تغطية حية)",
+     "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxQUUxJZjRzRm5HdWFudEhzb1lvYjFqVl9uWUdNbUVIQ0hUTjhwUzFIZVRxb2xRWUlZQzZKN1dvZFJHbTdCUkF3SXlJWWR6Y1dwU0N2UGlvVURYdDQ2NUFydTh3eGxLOW0tekNJSzg4aTVuUWxLS1Vvc21fNllvZ0JNbjNYYUdGNzk2RmExOVRjTVRvaHBya2NISFM1UWlnSDZjdzY1QXJEQTd2OGJIOWdKVkw1Y3RNZWtqeGVBX3dOTGZVYVV6UHZxVTRWaGp4a1pTelRkM0R6eTFhWWxOaklRYWtWSHIxQkZyS1pJSGdDbmk2d21XVVBVdXl0NFR1dU9pN1Zyak5DMmQ1SWZqek5LVzUxVjgtTjF2OUJ5M1pEYUhTbnhoMkxYdFRFeG1mQXpaVU1tMzBBWUNibl9MMFMwWWxmVEpzMjh6UDNaWEZFQkNkbkM0cjVaMWZaQmMyNk1vbkYxUmVzT0dESktjbUphSkExZXpSd281NzJLVFY4TzRQWVU1MDEwMGM5ZFhSZnh0Yk4yTkZtQmZfVUJrSVhKOU1ReGMzdGhIQkJvWlJiTWl5YTEtRGxVeERtTklBcDB3SzJ4MzZJT0dVaDBQSWU1b2FiZmJjSVdCWnFFQ2JRZUI0SWJzS1hSTzQ0cmg3aEVwQklsd3ZVc3R3MWV6SlU4RndSQ1VlX1BmVV9tSVhJX0VFTk8wTWxObVBsNmcxRHVTc3F3TGpNeFpKLUp4SG1FQnpzSG13T2dGenRzdzdzcUZYOGNfQ0R2QS1iOFlFbnlk?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-02T09:05:22.000Z",
+     "seen": "2026-12-02T11:02:34.878Z"
     },
     {
      "title": "غرق سفينة محملة بشحنة ذرة روسية قبالة ميناء إيراني وفقدان 15 من طاقمها",
@@ -427,27 +448,6 @@
      "time": "2026-12-02T08:27:20.000Z",
      "seen": "2026-12-02T08:32:35.331Z",
      "impact": "ينبه الأفراد وشركات الأعمال لإمكانية تأثر خدمات الإنترنت في حال حدوث اضطرابات في خطوط الاتصال العابرة للحدود."
-    },
-    {
-     "title": "بأثر فوري.. الإمارات تنسحب من المجموعة الرباعية بشأن السودان | CNN Arabic | CNN",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR3JMWXh2dUJoMFFheDZ6X09QODhkRVp6U3FUSnIxYVM3Y1AtZm1EaGNrZWhkYThQWnBaMWdFQ2lmNXVHb1U2R1YyM240VG1OY0hfT0pmREZmUGEza1l5MUdfZjdjRVZyQzBaVWQwT3JwTjJLbTNUVkd6WlpUQmZVTU9ManNTVnRMS2F0TlF6V2lGMFMwa0E?oc=5",
-     "source": "CNN Arabic",
-     "time": "2026-12-02T08:24:58.000Z",
-     "seen": "2026-12-02T10:42:34.957Z"
-    },
-    {
-     "title": "ملف متفجرات ضهر البيدر أمام المجلس العدلي: حزب الله يحذّر ومقتل جندي خلال احتجاجات",
-     "url": "https://www.bbc.com/arabic/articles/c6evr8d9l17yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-02T07:59:33.000Z",
-     "seen": "2026-12-01T22:11:54.638Z"
-    },
-    {
-     "title": "سجادة فارسية عليها وجهه.. ما تعليق ترامب على هدية رئيس أذربيجان؟",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWV0U0ZoRG5KSERXUGRHa2V3LXBFVnZldHJ2X3RnT3lKUnE2Qm55UUJ0aEVEd2tLYVRpbDBwVFNTRnpob0JBei1KTnJPVEtOcHExRXZtYzRzNk5HdTlkMzRDVnRvbWdWXzNNMFpXa016VUpPMFg2QnJoYXhaaFpZdFNZRThsNl8wT2g2SG5yc1JHVy1zWjd6aktxS2EtWUJaTjh2enFIRTZmUQ?oc=5",
-     "source": "CNN Arabic",
-     "time": "2026-12-02T07:55:21.000Z",
-     "seen": "2026-12-02T09:22:34.460Z"
     }
    ]
   },
@@ -508,6 +508,13 @@
      "seen": "2026-12-02T09:22:34.460Z"
     },
     {
+     "title": "ملف متفجرات ضهر البيدر أمام المجلس العدلي: حزب الله يحذّر ومقتل جندي خلال احتجاجات",
+     "url": "https://www.bbc.com/arabic/articles/c6evr8d9l17yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-02T07:59:33.000Z",
+     "seen": "2026-12-01T22:11:54.638Z"
+    },
+    {
      "title": "جينسن هوانغ ينفي الإفصاح عن أي معلومات حساسة أو سرية لأليس هوانغ التي يٌعتقد أنها جاسوسة صينية",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIaW1XUWpFbDUyQ1FlYXBGOU1pa2ZucEdoNVh5Uk51Nnk5bFc2eWpfdDhFWTJUdFk0OXRXUGJwYVFCd0w4VnFjb2pGd3FTdG1TM3dMcnJFUXY1RjFkeWfSAWNBVV95cUxORjJmYlg2aEpfeU5TVFpQMTR4MW54eUlMa29GdXNLdnhKV3otUkpsX1I2c2dTaHBmdHk3RUxzS3hzWjZiMGY2NTFLbXBfMl93RmNDYm04S0Nic3QyMjNQUnd0U3M?oc=5",
      "source": "BBC",
@@ -548,23 +555,10 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-02T03:31:42.000Z",
      "seen": "2026-12-02T06:02:34.582Z"
-    },
-    {
-     "title": "زوجان بريطانيان محتجزان في إيران يضربان مجدداً عن الطعام",
-     "url": "https://www.bbc.com/arabic/articles/c9zr5k8nxvjdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-02T02:08:22.000Z",
-     "seen": "2026-12-02T02:12:10.088Z"
     }
    ]
   }
  ],
- "failed": [
-  {
-   "section": "egypt",
-   "feed": "اليوم السابع",
-   "error": "fetch failed"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
