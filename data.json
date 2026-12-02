@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:54:44.364Z",
+ "updated": "2026-12-02T19:04:44.367Z",
  "minute": [
   "تتوقع الأرصاد الجوية في مصر انخفاضاً في درجات الحرارة وسقوط أمطار متفاوتة على عدة محافظات، مع صدور تحذيرات عاجلة حول طقس الساعات المقبلة.",
   "استقر سعر صرف الدولار مقابل الجنيه المصري في البنك المركزي بختام التعاملات وسط هدوء في سوق الصرف، بينما أعلنت شركة فوري الشراكة مع سبيكة لتسهيل الاستثمار الرقمي في الذهب والفضة.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 10,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-02T18:54:44.364Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-02T19:04:44.367Z"
  },
  "markets": [
   {
@@ -27,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5567,
-   "change": 0.37,
-   "asOf": "2026-12-02T18:45:32.000Z",
+   "value": 5571,
+   "change": 0.44,
+   "asOf": "2026-12-02T18:54:39.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6356,
-   "change": 0.37,
-   "asOf": "2026-12-02T18:45:32.000Z",
+   "value": 6361,
+   "change": 0.44,
+   "asOf": "2026-12-02T18:54:39.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3679,
-   "change": 1.4,
-   "asOf": "2026-12-02T18:45:32.000Z",
+   "value": 3681,
+   "change": 1.47,
+   "asOf": "2026-12-02T18:54:39.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -63,18 +63,18 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0839,
-   "change": -0.4,
-   "asOf": "2026-12-02T18:55:31.000Z",
+   "value": 1.0838,
+   "change": -0.41,
+   "asOf": "2026-12-02T19:04:31.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 92.65,
-   "change": -2.26,
-   "asOf": "2026-12-02T18:45:25.000Z",
+   "value": 92.62,
+   "change": -2.29,
+   "asOf": "2026-12-02T18:54:26.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -83,16 +83,16 @@
    "unit": "نقطة",
    "value": 7413,
    "change": 0.12,
-   "asOf": "2026-12-02T18:55:33.000Z",
+   "asOf": "2026-12-02T19:04:46.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59420,
-   "change": -0.34,
-   "asOf": "2026-12-02T18:55:31.000Z",
+   "value": 59447,
+   "change": -0.29,
+   "asOf": "2026-12-02T19:04:43.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -139,46 +139,53 @@
    "title": "مصر",
    "items": [
     {
-     "title": "واشنطن تدعو أمام مجلس الأمن إلى تشديد العقوبات على الحوثيين وتدين استمرار حصار تعز",
-     "url": "https://www.elbalad.news/7203261",
+     "title": "هل يجوز حرمان الأب من رؤية أبنائه بعد الطلاق؟.. أمين الفتوى يحذر",
+     "url": "https://www.elbalad.news/7203269",
      "source": "صدى البلد",
-     "time": "2026-12-02T18:53:07.000Z",
-     "seen": "2026-12-02T18:54:44.364Z"
+     "time": "2026-12-02T19:03:50.000Z",
+     "seen": "2026-12-02T19:04:44.367Z"
     },
     {
-     "title": "برلماني: تحركات الحكومة لدعم الاستثمار وتسريع المشروعات تعزز قوة الاقتصاد الوطني",
-     "url": "https://www.elbalad.news/7203248",
+     "title": "ملكش علاقة بأي حارة غير حارتك .. أحمد موسى يوجّه تحذيرًا شديدًا لسائقي النقل: «المخالفة هتكون كبيرة»",
+     "url": "https://www.elbalad.news/7203265",
      "source": "صدى البلد",
-     "time": "2026-12-02T18:52:27.000Z",
-     "seen": "2026-12-02T18:54:44.364Z"
+     "time": "2026-12-02T19:03:31.000Z",
+     "seen": "2026-12-02T19:04:44.367Z"
     },
     {
-     "title": "بعد موجة الأمطار.. 5 نصائح مهمة لحماية سيارتك من التلف حال تعرضها للغرق",
-     "url": "https://www.elbalad.news/7203255",
+     "title": "الأرصاد: أمطار متفاوتة الشدة ونشاط للرياح واضطراب الملاحة بالمتوسط غدا.. والعظمى بالقاهرة 20",
+     "url": "https://www.elbalad.news/7203253",
      "source": "صدى البلد",
-     "time": "2026-12-02T18:52:25.000Z",
-     "seen": "2026-12-02T18:54:44.364Z"
+     "time": "2026-12-02T19:02:54.000Z",
+     "seen": "2026-12-02T19:04:44.367Z"
     },
     {
-     "title": "اللجنة المصرية تفعل خطة الطوارئ في غزة وتدفع بمعدات لمواجهة الطقس السيئ",
-     "url": "https://www.youm7.com/story/2026/12/2/اللجنة-المصرية-تفعل-خطة-الطوارئ-في-غزة-وتدفع-بمعدات-لمواجهة/7641159",
+     "title": "وزيرة الإسكان تتابع إجراءات التعامل مع تداعيات الأمطار بالقاهرة الجديدة",
+     "url": "https://www.youm7.com/story/2026/12/2/وزيرة-الإسكان-تتابع-إجراءات-التعامل-مع-تداعيات-الأمطار-بالقاهرة-الجديدة/7641169",
      "source": "اليوم السابع",
-     "time": "2026-12-02T18:51:00.000Z",
-     "seen": "2026-12-02T18:54:44.364Z"
+     "time": "2026-12-02T19:02:00.000Z",
+     "seen": "2026-12-02T19:04:44.367Z"
     },
     {
-     "title": "اللجنة المصرية تطلق مبادرات لاستعادة مظاهر الحياة فى غزة.. فيديو",
-     "url": "https://www.youm7.com/story/2026/12/2/اللجنة-المصرية-تطلق-مبادرات-لاستعادة-مظاهر-الحياة-فى-غزة-فيديو/7641153",
+     "title": "من المساعدات لإدارة الكوارث.. ماذا تكشف غرفة الطوارئ التابعة للجنة المصرية بغزة؟",
+     "url": "https://www.youm7.com/story/2026/12/2/من-المساعدات-لإدارة-الكوارث-ماذا-تكشف-غرفة-الطوارئ-التابعة-للجنة/7640615",
      "source": "اليوم السابع",
-     "time": "2026-12-02T18:39:00.000Z",
-     "seen": "2026-12-02T18:44:43.848Z"
+     "time": "2026-12-02T19:00:00.000Z",
+     "seen": "2026-12-02T19:04:44.367Z"
     },
     {
-     "title": "هيئة الدواء تتيح 3 خدمات للإبلاغ عن حقن التخسيس المغشوشة وغير المرخصة",
-     "url": "https://www.youm7.com/story/2026/12/2/هيئة-الدواء-تتيح-3-خدمات-للإبلاغ-عن-حقن-التخسيس-المغشوشة/7641149",
+     "title": "اللجنة المصرية تواصل جهودها لإغاثة أهالي غزة.. تدخلات طارئة لمواجهة الشتاء ودعم النازحين",
+     "url": "https://www.youm7.com/story/2026/12/2/اللجنة-المصرية-تواصل-جهودها-لإغاثة-أهالي-غزة-تدخلات-طارئة-لمواجهة/7641168",
      "source": "اليوم السابع",
-     "time": "2026-12-02T18:31:00.000Z",
-     "seen": "2026-12-02T18:34:43.924Z"
+     "time": "2026-12-02T18:57:00.000Z",
+     "seen": "2026-12-02T19:04:44.367Z"
+    },
+    {
+     "title": "تعطيل الدراسة غداً وتأجيل الامتحانات.. قرارات عاجلة في 5 محافظات حتى الآن",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiTTNIcnhlQWtWX2huRzNETmhaUEdlT0ZNRmNGc2pOamZTWTREcDB1Vy1ZNGRrVnYyTXRXcUhkR3EyNHF3N2c4NWY1YkxGSmF0cUlvaWF1OGFyZXBmMmtj?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-02T17:51:00.000Z",
+     "seen": "2026-12-02T19:04:44.367Z"
     },
     {
      "title": "رئيس الوزراء يصدر قرارًا جديدًا يبدأ تطبيقه غدًا.. تفاصيل مهمة بشأن التعويضات",
@@ -207,13 +214,6 @@
      "source": "Masrawy",
      "time": "2026-12-02T15:59:00.000Z",
      "seen": "2026-12-02T18:14:44.480Z"
-    },
-    {
-     "title": "تعطيل الدراسة غدًا الخميس وتأجيل امتحانات نوفمبر.. قرارات رسمية بـ3 محافظات",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90RFNSQlR3SC1NQ3pIOV9QNjczVFZWZ3lmSmwwZGUzcXN4M1M3WDd2SkJyUEtkUkVxQV9UU2E2bFN5M2s3bWIzMF9tejhqaEJ2WE1PQkE1OFY0RHEyYUhF?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-02T15:40:00.000Z",
-     "seen": "2026-12-02T16:44:43.496Z"
     },
     {
      "title": "زيارة مدبولي لرئيس النواب",
@@ -350,6 +350,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "أزمة مياه الأمطار في التجمع.. لماذا تكرر كل عام؟",
+     "url": "https://www.skynewsarabia.com/middle-east/1908674-%D8%A3%D8%B2%D9%85%D8%A9-%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D9%83%D8%B1%D8%B1-%D8%B9%D8%A7%D9%85",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-02T18:56:42.000Z",
+     "seen": "2026-12-02T19:04:44.367Z"
+    },
+    {
+     "title": "خطة ألمانية لتشديد قواعد ترحيل المشردين من دول الاتحاد الأوروبي",
+     "url": "https://www.dw.com/ar/خطة-ألمانية-لتشديد-قواعد-ترحيل-المشردين-من-دول-الاتحاد-الأوروبي/a-80121928?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-02T18:45:00.000Z",
+     "seen": "2026-12-02T19:04:44.367Z"
+    },
+    {
      "title": "فرانس 24 تتوج بجائزة أندريه فيوليس عن ريبورتاج \"الاغتصاب سلاح الأسد في السجون السورية\"",
      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261202-%D9%81%D8%B1%D8%A7%D9%86%D8%B3-24-%D9%81%D9%88%D8%B2-%D8%A3%D9%88%D9%84-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A3%D9%86%D8%AF%D8%B1%D9%8A%D9%87-%D9%81%D9%8A%D9%88%D9%84%D9%8A%D8%B3-%D9%81%D8%A6%D8%A9-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9",
      "source": "فرانس 24",
@@ -392,13 +406,6 @@
      "seen": "2026-12-02T18:04:43.785Z"
     },
     {
-     "title": "الجيش الليبي يعلن نتائج التحقيقات الأولية في \"هجوم بنغازي\"",
-     "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxOaGJTaVFvd3ItSlNwWEN4Zkg2QjNNMU9lZlpTWnI1VGpmTHJJZTJITmZRRWVIMEZBeHBWaGs1ajhKb2lUSmRMQkVkXzd5Mm5sTnlBM1c1el9WSTVEX3NuZ1JnQm1CcmxYX3FvRU5qR3JPMmVndUFzQ3VLWWVhZlY4ZmRYSXdTVHJKekxXOHhSZkw4eUxfUXRuNlJvcUExaWZOVzBhRVNLQ2lQbGwxb2E2OVZ3d0szQWJRbHdweUxPSTMtcEJNMm4wVHRVSDNyTmE2NjN5enV0SE44c1kxc1pOYi10TTBPMkhtbXEwVE5wc1RaUzd0UlpMU0l2cFFodUY2NmVGUFNIY2VCQ1RxV3FpOXdLZXI4WjRLakYxVVFIbi1MS2ZCQkoydVVCeTdzUmd0UXBNYm85R2R1TkRtOFhyRUhsXzZLaTRJazdnVHZpYi1oMUpUQmtRSTFKX194MFZ1d01NNVhzVGd3LTFjRzAzUDJLV3hUcnBvWWUxR0k0Y05CNjVHd3ZhUXNWU29Yb21DcEEzczVsOHNIbk50NTc1SjBiUUxGekkyVDltOHVkblNCWktZYmZ1TVRkYzB6UWZ4NHZwcVZXSmNRV3BHYmVfTkw2T0lGdW9F0gHeA0FVX3lxTE5ZUGVxODB3MEI0VEliUDI2RFJKVnZYaTZFRVpQTDB5Mi1Xb1ljNzJCazY2WnNhUjZJRW1za1VmQTBmSUQ3VHRzU25HV1J1QlBVZThXQzVVYUc2ME5qY29vdDBvVkxnVDJDVkxOLWJmeW1TOG9nclNGVjFheVJ0ck5tZTJKMDJxTVR3U0xIdkVlNVJLc3oyWTF4UlFLOEtOcHBDbmRoeml1T29oWTJHSF9KVnhjRnJCZTNiNWxFVm0tNkpTR1BZX0EwbFpELVpRcmEzOFRnaDFHR2ZwSTVvVVAtWkYtaTJkTnhxTXhSdVA3Y3JtSUtSQ3dKOWJFOVFkSGZNazctX3lvbkxBZ3R3UVl4S1BQM19rT09IQ3FtRWw0ekUyeXl3a3hxVWNSZ1Y1R1lGVUR2UDdhX1JqOUx1Q09zeXpLVHlKdTVyYU5UNFRyeWFhREhMSkctWkxXc3RfT3lOUV9FaTkyX21JQzFDbmFLNWpjMk52SWpINEV4eTF1bUwwUHF0NHZNVnVXQ3JHZnRJQVdmdmZIOVlyUXpFajlJeUFNakZoQ2tCejR6amN2SHpITWJGOTVSRXQ5YWxiNkc5cl9DN3FiTC00MDlZRnNZcGxFelV4YzBUWEM4cHc?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-02T17:11:25.000Z",
-     "seen": "2026-12-02T18:54:44.364Z"
-    },
-    {
      "title": "لماذا يعارض «حزب الله» إحالة ملف متفجراته إلى «المجلس العدلي»؟",
      "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxQaVJIRFBEcFIzVmJhd2wtUTlYVWZqaTBnNzBOVHBTaVRhMkpWR21aX1BLSmx6WmJaQ1liRVpScGd6ckVCcmdiMUZ3SmMzbjNnTVg0dGp3RS0yVDl5d3JRb3paQTJYeHdBRVpjcXJqbi1Tb2Jkay16UDIyRkM2c1dIa2VvQk5OTVNqVjNEYkZsZ2hwSXc4elUtQVoxNXlNbHJBaHRtRkc3emh3MElsUS1US08xdkpScmNKQnhsRjFWRE5qRGtoYmpuQXBMM3J4NXo5VGhrVDJLUkszNXJqNU1hRjJCWlF5ekQ5WVV0R1NHTGdCU3dPWWdzcnlGMmFLV19WVXBwbnMxMS1RelNsRDB4QkFya0pCZGpBYWxZNk1zMGhtOGJWblAzWHlja0xDVE5zal9FaUpOYklVQTRJSnNhWk9Ccnh5elpUS2tqMjU5c2MtcV9hakZidkJNaHRfYzNsVTlCVk1hQ3Rpa3h1TURpRlJSZWVabV9BQk9KeTZXeHU4czlxQlRrYVVndUhWeHdyMFdqVlpZTDQyb3J4NFZfVzJJcVZkRmk1cWdQMkZ0dmxESVNPZkdkR3JlSXdLMnIzbDhLN1hGSWNJLUplUC1ETURnQkpBelRCNXNPOFV3QmFQcHpEWFlmcnRJaVBUYlI1dF9RNXM4NGlDSlZwSnFUb1lUWVlFRVBCYWZKVHl1YXVYYndGMHViTHk4QlFvaUFpemdiQ3N0dWg3VlRsWExFWDFVeFNZR2FZM3RzRmFpRUJLaFlGU0VUTVpGR2wwQmRVb3YzSDBzMmExRXdGR2gwYkFHQ0lRTFRjRHlDNGxMVDdTUy12cHJScTBGRmdiSzQtTm85Z1duWjEtZTRQNkdSTHBxeVBYb0hYM0E?oc=5",
      "source": "الشرق الأوسط",
@@ -425,13 +432,6 @@
      "source": "DW عربية",
      "time": "2026-12-02T16:45:00.000Z",
      "seen": "2026-12-02T17:14:43.384Z"
-    },
-    {
-     "title": "فاديفول: تضرر السفارة الألمانية في كييف بهجوم بمسيرة روسية",
-     "url": "https://www.dw.com/ar/فاديفول-تضرر-السفارة-الألمانية-في-كييف-بهجوم-بمسيرة-روسية/a-80121836?maca=ara-rss-ar-all-1125-rdf",
-     "source": "DW عربية",
-     "time": "2026-12-02T16:45:00.000Z",
-     "seen": "2026-12-02T17:04:43.425Z"
     },
     {
      "title": "\"جماعة أنصار الله\" تقول إن السعودية استهدفت بعدة غارات صنعاء ومدناً خاضعة لسيطرة الحوثيين",
