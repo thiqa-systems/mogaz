@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:04:12.839Z",
+ "updated": "2026-12-02T15:14:12.848Z",
  "minute": [
   "تراجع سعر صرف الدولار أمام الجنيه في جميع البنوك المصرية، بالتزامن مع توقيع مذكرة لتطوير المقر السابق لوزارة التجارة والصناعة.",
   "أعلنت هيئة الدواء اعتماد دولة بوتسوانا لمصر كمرجع تنظيمي لتسجيل المستحضرات الطبية، في حين حذرت هيئة الأرصاد من سقوط أمطار على السواحل.",
@@ -10,7 +10,9 @@
   "at": "2026-12-02T14:54:12.612Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 7
+  "impacts": 7,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-02T15:14:12.848Z"
  },
  "markets": [
   {
@@ -26,27 +28,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5585,
-   "change": 0.69,
-   "asOf": "2026-12-02T14:54:12.000Z",
+   "value": 5577,
+   "change": 0.55,
+   "asOf": "2026-12-02T15:04:13.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6377,
-   "change": 0.69,
-   "asOf": "2026-12-02T14:54:12.000Z",
+   "value": 6368,
+   "change": 0.55,
+   "asOf": "2026-12-02T15:04:13.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3685,
-   "change": 1.58,
-   "asOf": "2026-12-02T14:54:12.000Z",
+   "value": 3680,
+   "change": 1.43,
+   "asOf": "2026-12-02T15:04:13.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -62,36 +64,36 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.086,
-   "change": -0.21,
-   "asOf": "2026-12-02T15:03:30.000Z",
+   "value": 1.0861,
+   "change": -0.2,
+   "asOf": "2026-12-02T15:13:31.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 93.35,
-   "change": -1.52,
-   "asOf": "2026-12-02T14:54:10.000Z",
+   "value": 93.44,
+   "change": -1.42,
+   "asOf": "2026-12-02T15:03:58.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
    "name": "S&P 500",
    "unit": "نقطة",
-   "value": 7416,
-   "change": 0.16,
-   "asOf": "2026-12-02T15:04:15.000Z",
+   "value": 7411,
+   "change": 0.09,
+   "asOf": "2026-12-02T15:14:05.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59420,
-   "change": -0.34,
-   "asOf": "2026-12-02T15:04:14.000Z",
+   "value": 59270,
+   "change": -0.59,
+   "asOf": "2026-12-02T15:14:11.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -138,25 +140,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "وزير الطيران: شركات القطاع تبرعت بـ30 مليون جنيه لدعم متضرري حادث الوراق",
-     "url": "https://www.elbalad.news/7203003",
+     "title": "إعادة تأهيل سلم شارع 10 بالوراق وترميم الشوارع المحيطة بموقع حادث الدائري",
+     "url": "https://www.elbalad.news/7203016",
      "source": "صدى البلد",
-     "time": "2026-12-02T15:03:53.000Z",
-     "seen": "2026-12-02T15:04:12.839Z"
+     "time": "2026-12-02T15:13:31.000Z",
+     "seen": "2026-12-02T15:14:12.848Z"
     },
     {
-     "title": "ننشر.. أسماء 9 مصابين في تصادم ميكروباص ودراجة نارية بطريق الكوامل في سوهاج",
-     "url": "https://www.elbalad.news/7203001",
+     "title": "موسكو تفجر مفاجأة بشأن كوريا الشمالية وتنفي استهداف مقر السفير البريطاني في كييف",
+     "url": "https://www.elbalad.news/7202991",
      "source": "صدى البلد",
-     "time": "2026-12-02T15:02:15.000Z",
-     "seen": "2026-12-02T15:04:12.839Z"
+     "time": "2026-12-02T15:09:20.000Z",
+     "seen": "2026-12-02T15:14:12.848Z"
     },
     {
-     "title": "مستشفى الطوارئ الجامعي بسوهاج يستقبل ٩ مصابين في حادث تصادم",
-     "url": "https://www.elbalad.news/7202990",
+     "title": "فرنسا تحرم الأهلي من مدرب برتغالي.. روي بورجيس يفضل مواصلة مشواره في أوروبا | خاص",
+     "url": "https://www.elbalad.news/7203004",
      "source": "صدى البلد",
-     "time": "2026-12-02T15:01:36.000Z",
-     "seen": "2026-12-02T15:04:12.839Z"
+     "time": "2026-12-02T15:07:56.000Z",
+     "seen": "2026-12-02T15:14:12.848Z"
+    },
+    {
+     "title": "قطع المياه 6 ساعات عن مناطق بميت عقبة فى الجيزة لتنفيذ أعمال إحلال وتجديد",
+     "url": "https://www.youm7.com/story/2026/12/2/قطع-المياه-6-ساعات-عن-مناطق-بميت-عقبة-فى-الجيزة/7640923",
+     "source": "اليوم السابع",
+     "time": "2026-12-02T15:03:00.000Z",
+     "seen": "2026-12-02T15:14:12.848Z"
     },
     {
      "title": "الطقس غدا.. أمطار متفاوتة الشدة على بعض المناطق والصغرى بالقاهرة 12 درجة",
@@ -173,11 +182,11 @@
      "seen": "2026-12-02T15:04:12.839Z"
     },
     {
-     "title": "مرور الجيزة يشن حملات مكبرة لرصد المخالفات المرورية المتنوعة.. صور",
-     "url": "https://www.youm7.com/story/2026/12/2/مرور-الجيزة-يشن-حملات-مكبرة-لرصد-المخالفات-المرورية-المتنوعة-صور/7640920",
-     "source": "اليوم السابع",
-     "time": "2026-12-02T15:00:00.000Z",
-     "seen": "2026-12-02T15:04:12.839Z"
+     "title": "مدبولي: الحكومة مستمرة في تنفيذ استراتيجية متكاملة لتعظيم العائد من أصولها غير المستغلة",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvUVBud1NTMTVFRDZHLW5YdFNQWU5fRlEtYWxQV0Jld25JaXdoN3pTTjZfek12LUVhd1p0VkliUkJGRXBoNUZVUEJmdUN4QkpZTU1GX25FN2FNNlRk?oc=5",
+     "source": "الوطن",
+     "time": "2026-12-02T14:50:50.000Z",
+     "seen": "2026-12-02T15:14:12.848Z"
     },
     {
      "title": "مدبولي يشهد توقيع مذكرة الشروط والأحكام الملزمة لتطوير المقر السابق لوزارة التجارة والصناعة",
@@ -228,13 +237,6 @@
      "source": "Masrawy",
      "time": "2026-12-02T13:58:00.000Z",
      "seen": "2026-12-02T14:04:13.227Z"
-    },
-    {
-     "title": "مدبولي يشهد توقيع عقود شراكة بين «مصر السيادي» والقطاع الخاص لاستثمار أصول مملوكة للدولة",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QQms3aXluRHJURThWeW43WGFueHhfNnp4anVYU1dmTXpQU1BnOXVHOXJLQzVOR0U4MXRmTVJLLTdlVGZkb2xvMTZBSWhiajB5Q21HZnhMLTRHdHNN?oc=5",
-     "source": "الوطن",
-     "time": "2026-12-02T13:46:52.000Z",
-     "seen": "2026-12-02T14:04:13.227Z"
     }
    ]
   },
@@ -242,6 +244,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "وفاة «عرّاف أوماها» الملياردير الأميركي وارن بافيت عن 96 عاماً",
+     "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxQZndvVkUzUzhBdzhUTnpCSnpLc2VYOUpwRWVyOC1MSnZwd0ozbnhkLU1hMHhSOE5JbGJVQi1CUURvRkxZWURpZWFQcnVUa3hrazhTYV9uSjZpN3lFdTRYVGI5eWx4a083cnp4Sk4zUEVqUmtUVVhaeF8wU2stMzhkS0puVjhkM0hBeXV1RVh2YVJWZ0FsQ0dpbE9TTG5nWjBZYnVjV01seEZ0SldDbUE5OVdFakVDMTlYR2FMbUJhTUtwdlltdDU2ZGRGcVlYLWIwTWVzLXNmVklHODJoWXU5NUx0Vk5vVTJ4QXZtWHNtZ1FzRjJfeXpqcEJmRjRVMXMtbjFBQ1pjdS1RZUpjQng1NmtHUzhNM3BCTklHVkJSMXhiTmN2LTY5d0tXM21pTXFJd3ZfaTJMOTVzeDZQazlRaWZLZndqRmhxdTN0TnRRbGlZZ3Q2YXV2UkV2Yzk1OWsyVmdMNjlpSm9jZl8yYy1IdmdPV3VPWW9xdHIzLWtlNDBFY1UycHFUMTdNaWpBZEI5VFFQbFdjVXoxcEZYUTdMUnIwTDZJZnhZNVhWUTFKVVFHS29XdDFydm14dkJOOTJ1cU51amtsQXVxTnZVeDhZMFBrTzFRaVE2Sl90NXl6alNCd29OaEx0RXhmTFMyWGNTeWdYZUF1NUFrUmkteGx1NjQ0Tlg5blFXd3hHSTRhTk84OFp5NHdyTFlvbzMwSzNlNTZ5NWVTSllHZFlnM3lIZUYzLWZzM0NBem1qcHh0Yll4S1JaR0dJZVkzZFFRZVRGR1pmWC11SGRkR1BXSkwta2FQOXBpN1RrdVZBd3ZNVTJFLXBkbHRWaVdJQjJYVDlMT2R1aVpldmpyUHU2amVF?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-02T15:00:00.000Z",
+     "seen": "2026-12-02T12:04:12.874Z"
+    },
     {
      "title": "الإمارات تنسحب \"فوراً\" من المجموعة الرباعية المعنية بإنهاء الحرب في السودان",
      "url": "https://www.bbc.com/arabic/articles/ck8685v3jl89o?at_medium=RSS&at_campaign=rss",
@@ -271,13 +280,6 @@
      "source": "BBC عربي",
      "time": "2026-12-02T14:13:11.000Z",
      "seen": "2026-12-02T14:24:12.470Z"
-    },
-    {
-     "title": "وفاة «عرّاف أوماها» الملياردير الأميركي وارن بافيت عن 96 عاماً",
-     "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxQZndvVkUzUzhBdzhUTnpCSnpLc2VYOUpwRWVyOC1MSnZwd0ozbnhkLU1hMHhSOE5JbGJVQi1CUURvRkxZWURpZWFQcnVUa3hrazhTYV9uSjZpN3lFdTRYVGI5eWx4a083cnp4Sk4zUEVqUmtUVVhaeF8wU2stMzhkS0puVjhkM0hBeXV1RVh2YVJWZ0FsQ0dpbE9TTG5nWjBZYnVjV01seEZ0SldDbUE5OVdFakVDMTlYR2FMbUJhTUtwdlltdDU2ZGRGcVlYLWIwTWVzLXNmVklHODJoWXU5NUx0Vk5vVTJ4QXZtWHNtZ1FzRjJfeXpqcEJmRjRVMXMtbjFBQ1pjdS1RZUpjQng1NmtHUzhNM3BCTklHVkJSMXhiTmN2LTY5d0tXM21pTXFJd3ZfaTJMOTVzeDZQazlRaWZLZndqRmhxdTN0TnRRbGlZZ3Q2YXV2UkV2Yzk1OWsyVmdMNjlpSm9jZl8yYy1IdmdPV3VPWW9xdHIzLWtlNDBFY1UycHFUMTdNaWpBZEI5VFFQbFdjVXoxcEZYUTdMUnIwTDZJZnhZNVhWUTFKVVFHS29XdDFydm14dkJOOTJ1cU51amtsQXVxTnZVeDhZMFBrTzFRaVE2Sl90NXl6alNCd29OaEx0RXhmTFMyWGNTeWdYZUF1NUFrUmkteGx1NjQ0Tlg5blFXd3hHSTRhTk84OFp5NHdyTFlvbzMwSzNlNTZ5NWVTSllHZFlnM3lIZUYzLWZzM0NBem1qcHh0Yll4S1JaR0dJZVkzZFFRZVRGR1pmWC11SGRkR1BXSkwta2FQOXBpN1RrdVZBd3ZNVTJFLXBkbHRWaVdJQjJYVDlMT2R1aVpldmpyUHU2amVF?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-02T14:09:53.000Z",
-     "seen": "2026-12-02T12:04:12.874Z"
     },
     {
      "title": "سعر الدولار ينهى تعاملات اليوم على تراجع فى كافة البنوك",
@@ -350,6 +352,13 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "فيديو متداول لـ\"حملة كبرى لإعادة مهاجرين من سبتة إلى المغرب\".. ما حقيقته؟",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/02/old-circulating-video-major-operation-underway-migrants-ceuta-morocco",
+     "source": "CNN بالعربية",
+     "time": "2026-12-02T15:06:16.000Z",
+     "seen": "2026-12-02T15:14:12.848Z"
+    },
     {
      "title": "\"بأثر فوري\"...الإمارات تنسحب من المجموعة الرباعية بشأن إنهاء الصراع في السودان",
      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261202-%D8%A8%D8%A3%D8%AB%D8%B1-%D9%81%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D9%86%D8%B3%D8%AD%D8%A8-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%B5%D8%B1%D8%A7%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86",
@@ -435,18 +444,11 @@
      "seen": "2026-12-02T12:44:12.990Z"
     },
     {
-     "title": "“أقرب من أي وقت مضى“.. آيزنكوت يعلن تقدمًا نحو تشكيل حكومة قد تطيح بنتنياهو",
-     "url": "https://arabic.cnn.com/middle-east/video/2026/12/02/v206369-eisenkot-touts-coalition-progress-that-could-oust-netanyahu",
-     "source": "CNN بالعربية",
-     "time": "2026-12-02T12:35:39.000Z",
-     "seen": "2026-12-02T12:44:12.990Z"
-    },
-    {
-     "title": "الخزانة الأمريكية: إجراءاتنا لعزل اقتصاد إيران تحقق نتائجها",
-     "url": "https://www.aljazeera.net/ebusiness/2026/12/2/%d8%a7%d9%84%d8%ae%d8%b2%d8%a7%d9%86%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa%d9%86%d8%a7-%d9%84%d8%b9%d8%b2%d9%84?traffic_source=rss",
+     "title": "أكثر من قرن على خرائط الماء والحدود.. \"جذور\" الحرب الإسرائيلية على لبنان",
+     "url": "https://www.aljazeera.net/video/%d8%ac%d8%b0%d9%88%d8%b1/2026/12/2/%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-%d9%82%d8%b1%d9%86-%d8%b9%d9%84%d9%89-%d8%ae%d8%b1%d8%a7%d8%a6%d8%b7-%d8%a7%d9%84%d9%85%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af?traffic_source=rss",
      "source": "الجزيرة",
-     "time": "2026-12-02T11:40:05.000Z",
-     "seen": "2026-12-02T14:54:12.612Z"
+     "time": "2026-12-02T12:06:43.000Z",
+     "seen": "2026-12-02T15:14:12.848Z"
     }
    ]
   },
@@ -481,6 +483,13 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-02T14:00:05.000Z",
      "seen": "2026-12-02T14:54:12.612Z"
+    },
+    {
+     "title": "قيود واشنطن على إنفيديا تدفع عمالقة التكنولوجيا بالصين للرقائق المحلية",
+     "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxOWEZyakNkM3VTUjMwaEhMc0w0dnRwNkZEQVlsMmdRblU4QTZnSXduMVptNklBQUdqN2VwelNmMUxIcWxYTTdJQmU0cU9QUTFLc2dza2FQN2RIXzBsbm5xV25EM0tDQ0gwMDNaZG5veWY3eVU2SVdnR2FjRGg1VVptRF81Sko2OFM1WkUxWWlwd3VnWm5aY0JVWkw0NlhFX3FJVzNJLVZQNzJVekVmUjZqR2oxalJteXVvN0ZHSlNybGEwaS12Yy1TY19ieG1CY1dSZUFWVmVFRy02V1B6RUhqMDZpTGZUdEFoaWJnQzJwa1pNbnozdWkwSXZoUXhMbTZyN3dqSk9QcXVpNWozeFZCUUZqX3NscmdaNlpScWUydUdWTDJhMUtLYlpxMmI3Zl9uYktxTlMwX2VlMmhHUjZSY3BLaUNNV3FVMF9rUEhZNkJpSGMyaWJNNGNFWUE1OUFEaUtKYU5aVTZvdmhqTTZUWlF1ZG41LWdpMW1Wem92RDdjMVhnR0trNWhNZzZvNzQtMGE5MjRVeXF3aHJ5UUtjczhBcXJDazkya3FtSkdtSDFSVUotbFRiMWl4UXY3QjZmVlhNdDU3Z0RjTE1zNWNBaWo2aGU3MldRV2JEZ3hySjZod01HTkdzYnZGOTVIRmItV0Z0eGJrV3RuZw?oc=5",
+     "source": "الشرق للأخبار",
+     "time": "2026-12-02T13:54:16.000Z",
+     "seen": "2026-12-02T15:14:12.848Z"
     },
     {
      "title": "قل «لا» للذكاء الاصطناعي... 3 مرات",
@@ -548,13 +557,6 @@
      "time": "2026-12-02T09:10:38.000Z",
      "seen": "2026-12-02T09:12:34.533Z",
      "impact": "إتاحة نماذج الذكاء الاصطناعي لكود مفتوح المصدر تهم المطورين وشركات البرمجيات في مصر لبناء تطبيقات جديدة."
-    },
-    {
-     "title": "NVIDIA وسبيس إكس تطلقان نظاماً لتشغيل نماذج الذكاء الاصطناعي بالفضاء",
-     "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxOUW9nTDUxYXhQZTFqUllxZ2RzQTFqLXA1b0RNbXFPbFFVbWJhd3dFRFVTWmVfc1Z3eW1TT3EtNEVIYWsyUnZwMHJ1cVpUcnByY3lxY3N2c2d6Wmhzdy1qSGp0MkgwQkIxVzBMNDdpUUphNHFfOXVIdEo1SGRmZVJMRUpkUXRlN0hvb1RjR0xOWml6aFE2WHJ1MWppSTJDMkUwV0dtSXl3UFhPM2QyVndXWWVKb0VKcGZILU5CbGNiT3UxY1dVN002eU4tNk9TMEw2WFlmUGdfbDNoRjNNX2hvVF9jV1hWeGo3UUxFOXVXUno0RGVqdWZfbWM2UnMwUHY5azFxUVJ5MmR0Ym43b3gwMmxXVTRjU2tkQXlhanV0MHRCa2pVa0dqSlpINWRYdVJGUVpfVlk0ZVhqZFUtZGlwUDRDTGNJMUJGVXBqWU9SUFV6Y1U4RVdDZHlzUHJUaFhtbl9kWXo4VlZHQTRObE1hODRCbjk4RTItMFExd0s1X0xoR2VhWEZWaEctMmpZbV9lbVFXOXppaFhGWkJpQWgtZXVqTE00NW9hNUpaWjJCWGdhQ3F1OXFtdXJibmtfeGNpVWxTQzF0R3hid00?oc=5",
-     "source": "الشرق للأخبار",
-     "time": "2026-12-02T09:01:57.000Z",
-     "seen": "2026-12-02T10:02:34.765Z"
     }
    ]
   }
