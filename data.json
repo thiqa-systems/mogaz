@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:35:04.511Z",
+ "updated": "2026-12-03T03:35:20.308Z",
  "minute": [
   "تتوقع الأرصاد الجوية في مصر انخفاضاً في درجات الحرارة وسقوط أمطار متفاوتة على عدة محافظات، مع صدور تحذيرات عاجلة حول طقس الساعات المقبلة.",
   "استقر سعر صرف الدولار مقابل الجنيه المصري في البنك المركزي بختام التعاملات وسط هدوء في سوق الصرف، بينما أعلنت شركة فوري الشراكة مع سبيكة لتسهيل الاستثمار الرقمي في الذهب والفضة.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-03T03:35:04.511Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-03T03:35:20.308Z"
  },
  "markets": [
   {
@@ -27,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5584,
-   "change": 0.05,
-   "asOf": "2026-12-03T03:25:04.000Z",
+   "value": 5586,
+   "change": 0.09,
+   "asOf": "2026-12-03T03:25:32.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6375,
-   "change": 0.05,
-   "asOf": "2026-12-03T03:25:04.000Z",
+   "value": 6378,
+   "change": 0.09,
+   "asOf": "2026-12-03T03:25:32.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3690,
-   "change": 0.27,
-   "asOf": "2026-12-03T03:25:04.000Z",
+   "value": 3691,
+   "change": 0.31,
+   "asOf": "2026-12-03T03:25:32.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -65,7 +65,7 @@
    "unit": "$",
    "value": 1.0824,
    "change": -0.32,
-   "asOf": "2026-12-03T03:34:31.000Z",
+   "asOf": "2026-12-03T03:35:31.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59260,
-   "change": -0.61,
-   "asOf": "2026-12-03T03:35:02.000Z",
+   "value": 59253,
+   "change": -0.62,
+   "asOf": "2026-12-03T03:35:29.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -554,6 +554,12 @@
    ]
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "egypt",
+   "feed": "www.bing.com",
+   "error": "no items"
+  }
+ ],
  "marketErrors": []
 }
