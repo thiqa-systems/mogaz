@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:35:20.308Z",
+ "updated": "2026-12-03T03:45:20.567Z",
  "minute": [
   "تتوقع الأرصاد الجوية في مصر انخفاضاً في درجات الحرارة وسقوط أمطار متفاوتة على عدة محافظات، مع صدور تحذيرات عاجلة حول طقس الساعات المقبلة.",
   "استقر سعر صرف الدولار مقابل الجنيه المصري في البنك المركزي بختام التعاملات وسط هدوء في سوق الصرف، بينما أعلنت شركة فوري الشراكة مع سبيكة لتسهيل الاستثمار الرقمي في الذهب والفضة.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-03T03:35:20.308Z"
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-03T03:45:20.567Z"
  },
  "markets": [
   {
@@ -27,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5586,
-   "change": 0.09,
-   "asOf": "2026-12-03T03:25:32.000Z",
+   "value": 5594,
+   "change": 0.24,
+   "asOf": "2026-12-03T03:35:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6378,
-   "change": 0.09,
-   "asOf": "2026-12-03T03:25:32.000Z",
+   "value": 6387,
+   "change": 0.24,
+   "asOf": "2026-12-03T03:35:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3691,
-   "change": 0.31,
-   "asOf": "2026-12-03T03:25:32.000Z",
+   "value": 3696,
+   "change": 0.45,
+   "asOf": "2026-12-03T03:35:30.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -63,18 +63,18 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0824,
-   "change": -0.32,
-   "asOf": "2026-12-03T03:35:31.000Z",
+   "value": 1.0823,
+   "change": -0.33,
+   "asOf": "2026-12-03T03:45:31.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 92.47,
-   "change": -3,
-   "asOf": "2026-12-03T03:16:48.000Z",
+   "value": 92.59,
+   "change": -2.87,
+   "asOf": "2026-12-03T03:34:40.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59253,
-   "change": -0.62,
-   "asOf": "2026-12-03T03:35:29.000Z",
+   "value": 59299,
+   "change": -0.54,
+   "asOf": "2026-12-03T03:45:30.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -223,18 +223,18 @@
      "seen": "2026-12-02T21:44:44.082Z"
     },
     {
+     "title": "مصر: رفع الحد الأدنى للأجور",
+     "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPcnFmekN0dDJnM2pwVzRvSURScEQxNzAwa1pxSHJqbzZMWG1TUG9pVFRMTklWLU13QmN5OVBHWTFjZTh6ODd4UU5mWENiV1BPcWo4MkVtUk1zRGJTQklqUFBGbThJb2N3cm1xR1I0TGl4N0w1S1FsSDhya1hydlc1R09nWU9Zakg1Yzg1Y1NBQlZJZ1ZJWDhPVzBteGYxZDZMQlNJVjNaQ1FVZlUwMU5sZWtSRksteG9ycGtLOWY1TWQ2YUFLRnVQMkFpaDFiRF9lWGoyYmxFU0lEajcySjVaX2ZPNDRWc2I0bURjcl9HWF9IV29yUVdPOTRRZUFWMFJ1ekRqc3Zvam9DeUtmME5FVzNaZ2dEZmFEeWxvdDNMcGpMejhHckhqSnE2aWJ0THJ6MXZfWXlIYi1HYnkybThvTFY4MEl0Z3FDNm80UEY2N0l5ZXowVjB2TFZDSEoyLWdnTDY0U0FoLWRXQld6dkoyMnlRMjFtRGI4THAxc2xDeFQyZUNTZzhVNDZjWVFFZHVnc2JuM3ltdW1hdDJONkl6dXozcG9lYXJqVjlkZUF5NEhXdWc?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-02T18:48:54.000Z",
+     "seen": "2026-12-03T03:45:20.567Z"
+    },
+    {
      "title": "أزمة مياه الأمطار في التجمع.. لماذا تكرر كل عام؟",
      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOSmJObVExdE04NDRldUZjSHdnaEJmczItdUFUY2w1RlBXeEdlWjFJdkxpaHJ2bFViU3RsN1I1c3ZLMENQS2VZYVk3Und6N091VXJXV2Zna1JLZGYtWFFEcllmLS1weVc3OTJtaWN2WEV3dEt2UEV4WnNQSmgySWpOSFRqbkNwQTUtX2JEV1dJVlo4bTFTeFJWR0ZDT1dYMWppV3JlRkxnMkhDS19sVzNONnY4SS03bWNSMzMyLWswMW1ITHZOLWVWTzRhQ3lhSTlZQndTOGN4N1pITDY1RDRvS2FiYW5RTWZwUWR3YVpwTW4xcDhMNVVMRXgxbktRUVFUejIwblNkTEpUYy10aUtpRUtYeHRqa21hZ1BMZ3RTU2FWVk8zYnV0M2gzMjNLMTlJLXZqZ2NpZGlUVHFmckJzOVlTM1JtY2FNZ1hCUWhJNHV2T3BjdFZHUFVzdWc3OFFjUjNGM05PMTlNQlRmdzhF0gH0AkFVX3lxTE80XzVXcmhpcjlDT00xdjFkdEpLYWRaUzhNMHF5ZlZIbEJ4Rk5ZR2xWbmdCSGEtN2pBczZoRnVrMHcxQlpNWkJtVUc4SXFuRzBXaEY1cmFzcTJOMjdJY2FKRlA3Zkc2UllhVjktVUViWC1DT0htMWNhcmg5Uk9zWE1TcExMaGlBRVJCbGtrbnk5Mm5oN05pSE44MmZQVDU0QWx3eDFQZWh1RDBPVU15bVBPdnZqQVVTc1I3LWU2SFZWQWU4ZE03ZGhiMXBrSXZqbnk1akQtbUFzc2pNZ08xdG1OYWxVUFk1UnBzZ2lFVkpvbU1jT0hYMUdlNWhpdms1enF6QVlIbjRfZ1FSeTVZWUtYOWZ1cjhQWTI2eTdoWTNXYUtxUWVIRlJnUkxzWFIwN3A3ZHNieVBKOFU5cEZRR2VEN1BjNGl4blIwZ1A2T3dmQk83b09YNnJkQ1Y5aUNJam84U3RVTnJsSU9sMnQ1VVpYMy1vRQ?oc=5",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-02T18:29:18.000Z",
      "seen": "2026-12-02T20:44:44.371Z"
-    },
-    {
-     "title": "هل تُعطل الدراسة غدًا بالقاهرة؟.. رد حاسم من المحافظة",
-     "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxObjNpY2lMWEtwc3JiNFE0Z3l5NXFwajhtU0FkemJ4MzVZV0RoT2FjUDFCTEd5MEQ0ZVE0TFVreHFVVjc4M3ZzSVM3VnlBOWlFRjBxdzVIaDhIeGxwU1gwc3QycnAwNWhwSWM2YW1QSlhnYldrMnhTX0ROTHhnSWtNTlE1amNYa2k2QTR6NVpkZ1ZYd1hyZHpPTXNZWlFEcFhmWUVrdG05OVQ1aFFtM3RWalpaX29HWTFFRDIzRk5hc1JLSnBSblR6SWdRY2Q1N21mWXF0Q0VOWVBLb19QMHU1T1J0ek1CS2tvZ05qdGlreDRyTFMtV0dRcFNVY0ZSM3RrMXJUaExfVmJoVV9hQ2NoT2xfUXhXSVNVNkZCRXZJR1F1UXpRUllOajhqekd0SkVPZUg5Z0lpWTFkQ2taZFRkdnpjYXJJaVB5djc4ODhDUkQ2b09EQXdGUWwyT2ZveWpVRk9POV90ZU1UeEFoXzFKQ3M3eklCdW4tN0cwbGE4SHR5VDk5VHFxazhnRmJPREhTRmtWaGlaX2lNTlpCNGhnN2Q3TVFEYXlRUlN2WUtGd1ROVk1qaUJNUW5GUWVBd0lFaHfSAccDQVVfeXFMTkUwcXpreWlDZEt2QnhSeVJ6Q0EzNlRaQ0xxZ01nWjJaTE14ckFUQlNCRmtMUXJTdWVFdGVBTU9yQTVXck81Nnh3eVJ1ZGFKbGRWZnRVMzYtMWg2eEtVMlE1SFBsNjBDNFNUd3FrZW9SNWN2TUxKOXBGQ2toY190Ykg4UzBtLXNNRGVZM3Vzc0NDeEVaSGNhXzQyZ0pMVnhZY24tQ05ZWk9GYldTZWwxVjdhMlowd1c1cTVseThUN25fMm9jWVdMam5sVzFDU2tYY1lqVXdXVWYzYlA4VWEzZGZXTjJaUEVWN0wzNGpfdEkwV1VHaWVtRk8wd1dhcjVGV3EwcXdoWi1YWVpRTDlsX3Zzb0FOTDA0bjVnQVh3SUM4ZkNyYXVzZEZQdDFQU2RSQ3BIZjFFWkZMdmZ0dGRVa0MtY21Vc1pUR1EtQ1pOZmJ4ZTFUR3ZTSzRiWTdkTGczemN4TjdLWlFFcUV4MUdXOUJYY1Nnb2FGUXhBcVZxSVhmaWxzaE04MDdyVkdHTDNualpKVm9JWjVJakUtRjFvRDI2YjBqMENKdThOWEU0dW1rdWtXMWJrcDRYT0hqMFI5QlhPNXh1ZWM?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-02T17:54:00.000Z",
-     "seen": "2026-12-02T19:24:44.652Z"
     }
    ]
   },
@@ -554,12 +554,6 @@
    ]
   }
  ],
- "failed": [
-  {
-   "section": "egypt",
-   "feed": "www.bing.com",
-   "error": "no items"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
