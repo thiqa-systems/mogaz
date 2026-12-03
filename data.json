@@ -1,54 +1,52 @@
 {
- "updated": "2026-12-03T13:38:17.400Z",
+ "updated": "2026-12-03T13:48:17.515Z",
  "minute": [
-  "تتابع البنوك في مصر مستويات سعر صرف الدولار مقابل الجنيه في ظل تطبيق ضوابط قانون المالية العامة الموحد للرقابة الإدارية.",
-  "وجهت الحكومة المصرية بتنفيذ إجراءات للحد من حوادث الطرق تزامناً مع متابعة ملفات السلامة العامة.",
-  "تشهد الساحة الإقليمية توترات عسكرية في شبه الجزيرة العربية ومتابعة لاحتجاجات وتطورات سياسية وقضائية في لبنان والسودان.",
-  "على الصعيد الدولي، تتصاعد التحديات في قطاعات التكنولوجيا والتعدين عالمياً وسط تحذيرات أممية من أزمات إنسانية في القرن الأفريقي."
+  "تتابع الحكومة المصرية ملفات رد الأعباء التصديرية والجمارك والمناطق الحرة، بالتزامن مع تراجع سعر صرف الدولار دون مستوى 54 جنيهاً.",
+  "أعلنت وزارة التربية والتعليم شروط إعارات المدرسين الخارجية لعام 2028 ومشروعاً لدعم الطلاب ذوي الإعاقة بالمرحلة الابتدائية.",
+  "تأهل 3 لاعبين مصريين إلى نصف نهائي بطولة هونج كونج المفتوحة للاسكواش.",
+  "تشهد الأسواق العالمية تقلبات شملت صعود الذهب وهبوط الأسهم والبيتكوين، وسط دعوات تكنولوجية لتحديث تشفير الإنترنت ومواجهة مخاطر الذكاء الاصطناعي."
  ],
  "ai": {
-  "at": "2026-12-03T03:55:20.417Z",
-  "model": "gemini-3.8-flash",
+  "at": "2026-12-03T13:48:17.515Z",
+  "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 9,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-03T13:38:17.400Z"
+  "impacts": 8
  },
  "markets": [
   {
    "id": "usdegp",
    "name": "الدولار / جنيه",
    "unit": "ج.م",
-   "value": 53.93,
-   "change": 0.02,
-   "asOf": "2026-12-03T12:53:36.000Z",
+   "value": 53.94,
+   "change": 0.04,
+   "asOf": "2026-12-03T13:38:23.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5751,
-   "change": 3.05,
-   "asOf": "2026-12-03T13:28:20.000Z",
+   "value": 5754,
+   "change": 3.1,
+   "asOf": "2026-12-03T13:38:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6566,
-   "change": 3.05,
-   "asOf": "2026-12-03T13:28:20.000Z",
+   "value": 6570,
+   "change": 3.1,
+   "asOf": "2026-12-03T13:38:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3791,
-   "change": 3.03,
-   "asOf": "2026-12-03T13:28:20.000Z",
+   "value": 3792,
+   "change": 3.06,
+   "asOf": "2026-12-03T13:38:29.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -64,18 +62,18 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0823,
-   "change": -0.33,
-   "asOf": "2026-12-03T13:37:33.000Z",
+   "value": 1.0818,
+   "change": -0.37,
+   "asOf": "2026-12-03T13:47:34.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 90.65,
-   "change": -4.91,
-   "asOf": "2026-12-03T13:28:20.000Z",
+   "value": 90.67,
+   "change": -4.89,
+   "asOf": "2026-12-03T13:37:32.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -91,9 +89,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 51673,
-   "change": -12.22,
-   "asOf": "2026-12-03T13:38:18.000Z",
+   "value": 52532,
+   "change": -10.76,
+   "asOf": "2026-12-03T13:48:25.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -140,25 +138,41 @@
    "title": "مصر",
    "items": [
     {
-     "title": "اليوم العالمي لذوي الهمم.. فعاليات صحية وتوعوية وترفيهية لأبناء المحافظة بشاطئ «قادرون» بدمياط الجديدة",
-     "url": "https://www.elbalad.news/7203986",
+     "title": "3 لاعبين مصريين يتاهلون لنصف نهائي بطولة هونج كونج المفتوحة للاسكواش",
+     "url": "https://www.elbalad.news/7203997",
      "source": "صدى البلد",
-     "time": "2026-12-03T13:37:19.000Z",
-     "seen": "2026-12-03T13:38:17.400Z"
+     "time": "2026-12-03T13:47:55.000Z",
+     "seen": "2026-12-03T13:48:17.515Z"
     },
     {
-     "title": "البورصة المصرية: بدء التداول على أسهم شركة مصر لتأمينات الحياة",
-     "url": "https://www.elbalad.news/7203983",
+     "title": "استخدامات السماق في المطبخ.. سر النكهة الحامضة ووصفات مذهلة تضيف مذاقا مختلفا لأطباقك",
+     "url": "https://www.elbalad.news/7203995",
      "source": "صدى البلد",
-     "time": "2026-12-03T13:33:58.000Z",
-     "seen": "2026-12-03T13:38:17.400Z"
+     "time": "2026-12-03T13:47:09.000Z",
+     "seen": "2026-12-03T13:48:17.515Z"
     },
     {
-     "title": "في اليوم العالمي للأشخاص ذوي الإعاقة.. 1.3 مليون مستفيد من «كرامة» خلال 2026",
-     "url": "https://www.elbalad.news/7203985",
+     "title": "لدعم الطلاب ذوي الإعاقة.. كتب للتقييمات ومشروع لتطويع مناهج المرحلة الابتدائية",
+     "url": "https://www.elbalad.news/7203998",
      "source": "صدى البلد",
-     "time": "2026-12-03T13:32:28.000Z",
-     "seen": "2026-12-03T13:38:17.400Z"
+     "time": "2026-12-03T13:47:06.000Z",
+     "seen": "2026-12-03T13:48:17.515Z"
+    },
+    {
+     "title": "الشروط والأوراق المطلوبة للتقدم لإعارات المدرسين الخارجية 2028",
+     "url": "https://www.youm7.com/story/2026/12/3/الشروط-والأوراق-المطلوبة-للتقدم-لإعارات-المدرسين-الخارجية-2028/7641839",
+     "source": "اليوم السابع",
+     "time": "2026-12-03T13:46:00.000Z",
+     "seen": "2026-12-03T13:48:17.515Z",
+     "impact": "يهم المدرسين في مصر الراغبين في العمل بالخارج لمعرفة الشروط والأوراق المطلوبة للتقدم لإعارات 2028."
+    },
+    {
+     "title": "رد الأعباء التصديرية والجمارك والمناطق الحرة.. تفاصيل اجتماع مدبولي مع وزيري المالية والاستثمار",
+     "url": "https://news.google.com/rss/articles/CBMijAZBVV95cUxPeXJMSlRjV0drWGJWN2cwUnozUjFwcXdBUTFkUnBUYWtoeVU5dTJTVWhmOHNVN042Z2lLM1ZrN1RVVTNNb0N4ZjJmYUhkMml0RkdVR3BlSkFnNUdzYXZfcFJERUlzRzdKTkw5ejh4TmFOQmpINFlKQlc4c0hkMWwwRlR4X2c0SmJnLU8wNWxsS0o3TlliZTlRcF9HM0lOTEV6Unp5VS1RdnFtTEZzVWJLOFlvVTVvSXFRMWxsS2ZwVV9YNDBsZXI1aEVldXNjdUFXUWVSUWNDM0NQaDlpaloxLWZJLVYtbFZrQjVVcnA4NFBkczRXMk53WmNDZUhKZHBleklhYndISzVWZVB0Q0lNc2IyanYwZ0xFYzlscjJCOGRfOUtvbHpuV2ZFcWRqeE9RaE5NWE1mVHRzY05tc1VOUjh5Yi1CNU5jU205ckRwNElra2VZOTZlRm96eF9YellWNUdtTU90b3JsVkRLSFdJdk5jaktGb2NuQTZjOVRDbjY2N1JRY2R3TzUwY2VPVXpEVnVXS2dBT2R3ZTZVd2NvYkMyMnR5azZRX01hLWZ6T1ZCNy1lVHp3LXQxRDQtaXUtU3cxWl82M2MxVVVZX3l3dEh1NnNfV21TbjkzbXRjNjJGZDI3X0ZiemlIcnVDc0YyMVRBa1lWYXJPZ2lEY1ZpRjJmS3daUXZoREJkaFdfN213R2lCTFhjMUd0ODN4M25IN0t3TmlvcW5CS0NXczJBb2tZVXl2eU1ydnY5djNTMUxHbF9ONVpoT1pOdmhHZXg1WEpxdjd3aE5MZ3E3SnJZOThFS3NQNG5uaWZOOEJnd1cxRFItSGt2elBpV09uSVZOT0hVdlF0ZkNuZG5IalF5dTh3WW1qNGg0c3M3TDRwenB1U2dFbjVRVTI5TktDSHZpMTF4eV8ydDhtWExMcnprUlZnX2l0RWZSNTA2NDBPa2tJU1A3aWtvNHNtUWtkd3VfLXBPN0Vic2RqbTNpT3hBTHhfSG4taG1EbWpWakdFNEVaQmo3aVlSWVJtdVjSAZIGQVVfeXFMUDlNSEJDMjkyUm9vWEh1YjNLTVNBV2tlT2xjQkV1ZEZPblpBOFUtd1JjQ2JCUF9Ub2h2OVh2T3JOZG5URW83Ty10U1VJSGJadDRCUGJmcDFCNU9kWnlzZnFaMkEtdURza1N6R2RXc2N6RkE5ZjNuR3ZUb2FIWHd6NXQzb3hUZDhQc3p0TUNrOEY0UktVRlg2dmFnV3FHRmljSU5XY2xoTXROR0M1RmdFakxwblhXSHdQM2dvQ2FHT19PZU5KSFptOWNWZ2dUcDFtOHU2Vy03elBPUDdwb3VMMkxnS0FIekJMMklSdndkMDZzRmg1VzJXSDJReG1scHdzcDdVTmJkYmF6WmN1TExONk9sNDFydkozWFNMTUh3T2tPSS1BdDNNd0k5WGNBSFdocEFDTS13S0tSRzZlRG41QmozWFlNS2dmSWpaU2tyam40SU1lZzN5S0Z4LUNUMDV1Vk1hOU5VZnhoTHQ5RG1kcERObHZyVFdPZkxmS3dUYW1lWUptZ28wUEh4ejZWbU4tenBKZjVFUUhxRTZpTGpCbUpraDVRbl9hTFhhWWtyanRjdl90TlN2ejQ1SVhmZlV2bnFWZGZtYUtRb083NTV1VUp3YWhBTzlTNUx0NXN1YVlWVFVYME1nYnNxaU1oOV9hWlJYRDdpbkpPR21RcG1fSnJoa05yeU1scHIyQmtLbEc5NFVtZ1BGczcya1lHN0txd21ST0RyNGxJXzlDbUNJMkJjckJCVlNmRUhna19rd0ItckJpb0hjbVRSdU1zcUNyVTR0S1FPdThmLThtbngyYVZlVTVsQ1RkUEpxVmFrNE1FOVphV0t3VG9aNmtwakZDeGw3Skhrc1JJNk9ORVRDaEp3LXpnZkxFc3V3TU1WQzlNeFgtSjROZ05zem1TY1NoQU1NLUdYTWFLejRBU2RYNXVQWjBBUGJ5dUc4SzY4aFFiMEJhQTVQS3l2SUVrRkVwV1R1OVV6dU5LeWdpLV8xWXczT1FyNHBmTmZ2QS1WSm50RVlaUnNiNkxjSjB2ZFZnN0t3?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-03T13:29:00.000Z",
+     "seen": "2026-12-03T13:48:17.515Z",
+     "impact": "يهم المستثمرين والمصدرين في مصر لمتابعة التسهيلات والمستجدات الخاصة برد الأعباء التصديرية والجمارك والمناطق الحرة."
     },
     {
      "title": "وزير الري: التراخيص الإلكترونية أداة جديدة لحوكمة التعامل مع المجاري المائية",
@@ -173,13 +187,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-03T13:23:00.000Z",
      "seen": "2026-12-03T13:28:18.182Z"
-    },
-    {
-     "title": "وزير الخارجية يشهد توقيع اتفاقية الشريحة الـ4 من البرنامج المصري الإيطالي لمبادلة الديون",
-     "url": "https://www.youm7.com/story/2026/12/3/وزير-الخارجية-يشهد-توقيع-اتفاقية-الشريحة-الـ4-من-البرنامج-المصري/7641945",
-     "source": "اليوم السابع",
-     "time": "2026-12-03T13:05:00.000Z",
-     "seen": "2026-12-03T13:08:17.517Z"
     },
     {
      "title": "رئيس الوزراء يتابع مستجدات العمل بعدد من الملفات المشتركة بين «المالية» و«الاستثمار»",
@@ -229,13 +236,6 @@
      "source": "جريدة الدستور",
      "time": "2026-12-03T10:52:37.000Z",
      "seen": "2026-12-03T10:58:17.894Z"
-    },
-    {
-     "title": "مدبولي يوجه بإعداد التصور النهائي لتفعيل الوقفين التعليمي والصحي تمهيدًا للعرض على الرئيس",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1iQ3NLdG93NE5kQXNHSEIxN0tyYUxDYTJ4TEhOSExxZDhBdjR3YVdVeElOTFBkeTVMT3lpNEhLdERXTFZkM0E?oc=5",
-     "source": "القاهرة 24",
-     "time": "2026-12-03T10:45:45.000Z",
-     "seen": "2026-12-03T10:48:17.931Z"
     }
    ]
   },
@@ -243,6 +243,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "وارن بافيت ترك مليارات الدولارات، فمن المستفيد من ثروته؟",
+     "url": "https://www.bbc.com/arabic/watch/cwdd1gy72jrlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-03T13:39:53.000Z",
+     "seen": "2026-12-03T13:48:17.515Z"
+    },
     {
      "title": "مقتل وإصابة ضباط سوريين في المملكة العربية السعودية إثر \"خطأ عرضي\"",
      "url": "https://www.bbc.com/arabic/articles/c30rk4qp954lo?at_medium=RSS&at_campaign=rss",
@@ -255,21 +262,24 @@
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sMnM3REZQWFljLTdaV1dobTRhYnBJZ0txMURCa0wtNUlGaFFwOGpGVTRhRzJHemxkMzZpUUJXdjVveWRoTVJFaUVoeXctTk1fcGxheFk0cjB6X2tyVW5aZ3RyX0ZkZE9Sc1E?oc=5",
      "source": "Investing.com",
      "time": "2026-12-03T12:38:00.000Z",
-     "seen": "2026-12-03T13:08:17.517Z"
+     "seen": "2026-12-03T13:08:17.517Z",
+     "impact": "يهم المستثمرين والأفراد في مصر لمتابعة أسباب الارتفاع القوي للذهب وانخفاض أسواق الأسهم والتشفير."
     },
     {
      "title": "لماذا تراجع الدولار دون 54 جنيها؟ خبيران يكشفان الأسباب",
      "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPWElDZmc2N0pXaEpETW95NXhzZkd2QlB0bWhzenVleDU5THRmTXNTeDBqOGJyNTdYeWJ0NHRqUWliYzYyOFRZaXBkQ2EyNDVHci1hZERDNGVCc3RTbDVKSnZIdzFKSGNCVUJqNGRpbWlNU05DZEk1aGNUNktld2hVSXI1TTZ5Y2IxV0tHMkU4cGFCMnpEZENJYkRUSHkxZHZtOWRTVWRTd21pbVJYY3QyOG5QYldIUURnTHpIOGVrcFU0TWwtd0VfYkY3VmZtR1dNX2hTTmphbUVPNEtoTGxFWXdoUV9tV2F4aEtEeWs3RUhFYWRiT21vVjBjNFIwd2xGZDdIS0pfc2VTTzV2VS1xb1Z2VVdHalhwYXp5THJLUnFLaWFueUQwUFV3c2tMd21QOERZdnVnVGVnT3J0Ukw4WE5tbjA2T2R5U2NmUEFQT1k2S2JkemlNUk5GOFN3MWgxYXVPcHdTSlFCSG1yTkJqQ3JjTDRKbUlscU94RVdjMnRmMFNvSElNX1VBR3VXYmNNRWpmMVJJSld6YS1taDVCaEdidkEyZHhwSWQwRWhfNUJkb21aSGNMUlhsbk9OVXM0a2prZlptN3d0WUVTVGNUSkdxb05mMDFzMVczYy1mVWpzS2M10gHqA0FVX3lxTE9vcVA2Vms1ZEFBdFNpVDIzZUxnTDdyTWhpdmNoTnh5NHZZR25jYlhmZXZ4OHlPSkY5WVRGNFRnODJKNWhjeTliWFBrQjNxQnRsQklEbnREZnZCSjRta3FGWmJwdmZPVW9qUzExRjEtMkZ1cVdObTJBT0RON3FiTmdhRk5VMzgtdkhoS203Zk1FYkU3S1ZKMkpHaHNoQTdySDFvekhWY3FKTTFKSEx2dmhka2l1ZDVtNjVqdEkwcGRIbS1Na3RhXzlDN0RGMGhhd1RvXzlJSTFNZy1MVW0wNEFCdzdFYXA3dHpwSVRibVZEVmNReFE5cGZUWWdBU0tGWEhtVlNTbldlQnEyVURtd2ttNkVKSjhGbEo0U3Z5cGxsdF9xWXlKNFpPWGY3WUs5WUNCVFU1aDRZN2o4cDBnTkhpX3VHVWtFQnRiX2w4Z3pvN3hvM04wVWN3bXBrUnFYaXBQaUE5WUMzMDZ6N2gtMEtsS180TGZCblNhVGNxVnZKcXRhZmhUUnYxMkc1ZVVURWw4QXpyM0wzOXZmZy1ZZlE3NWRVWjUxd00xSk1VOUxyTElYMTR4TkV1WjlVWk5ZZUFzYmtrV0U0dlNTdHA2Um4ycnpLSXlpQmZFMFcxMy1Sa3VJT2N3TWVYQWc?oc=5",
      "source": "Masrawy",
      "time": "2026-12-03T12:25:00.000Z",
-     "seen": "2026-12-03T12:48:17.811Z"
+     "seen": "2026-12-03T12:48:17.811Z",
+     "impact": "يهم المتعاملين والمستثمرين في مصر لفهم أسباب تراجع سعر الدولار دون مستوى 54 جنيهاً وتأثيره على السوق."
     },
     {
      "title": "تشريع أمريكي جديد يمهد لتسريع مشروعات الطاقة المتجددة",
      "url": "https://alborsaanews.com/2026/12/03/2011131",
      "source": "البورصة",
      "time": "2026-12-03T12:20:28.000Z",
-     "seen": "2026-12-03T13:38:17.400Z"
+     "seen": "2026-12-03T13:38:17.400Z",
+     "impact": "يهم المهتمين بقطاع الطاقة في مصر لمتابعة التشريعات العالمية الجديدة والتوجّه لنشر مشروعات الطاقة المتجددة."
     },
     {
      "title": "البنوك المركزية في الاقتصادات المتقدمة والناشئة تواصل التشديد النقدي خلال الربع الثالث",
@@ -314,13 +324,6 @@
      "seen": "2026-12-03T13:38:17.400Z"
     },
     {
-     "title": "هل يتمكن آيزنكوت من تشكيل حكومة إسرائيلية دون العرب؟ - مقال في الغارديان",
-     "url": "https://www.bbc.com/arabic/articles/ckvg2rl7qqp4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-03T11:37:37.000Z",
-     "seen": "2026-12-03T11:48:18.336Z"
-    },
-    {
      "title": "الدولار يعود للارتفاع ويتخطى الـ 54 جنيهًا في 9 بنوك.. وهذا أعلى سعر له اليوم",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1uR1VPaThCR050UG5OWHRPeGxJTkFVVURMcm5lckh3ZWt2QjEta083Q0h2NThnc01NeW15YllmdDNhTGVYMkRN?oc=5",
      "source": "صدى البلد",
@@ -355,6 +358,13 @@
      "seen": "2026-12-03T13:38:17.400Z"
     },
     {
+     "title": "\"فجر اليمن\".. جبهات مشتعلة وضربات تشل قدرات الحوثيين",
+     "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQcC1ZMHkxcjBnc3ZkT3Q4TE41aFBJRVhUTjFkdmR0VHhSMWd2MzV2QTNWOTJTdXljR2xtSWRsSzF2Rk5JLThVNlF0Y0tyR2VFQ3MyeTF5cks5d0Y2ejlwUG52VVpJeTVsbDBaMWlRUUhZdXR0ZUJydkw4bDNyYkR4S3RjejIwUWQ2RXNDN3ZTaXBtak5TRV9GZ0dKQ0ZCUU1sSlZtQmhoYmZ3ak1mOTVDUW9seWVUZVlUalZleGZlRW5pc2J3eFdzQjl4Z0lwN3VZSmxSZ3ZzTmR2V0E0dmpKc0kxUVo1SEU2anM1VzJFRnpOT19XMy1DT2llOVh3ZGpaS2hTRUJnQy1yazMzLVhlSTBBR0J6aUlBazBCeHpXRThlbTAxRW1wSjE3anhjQjEwTEhoWi02Tm4tZVZJNzhCeDZGN2MyT25wZFlNalQzVG5tb19MdjdGYWhEMlJQVUE1dU5RRHlwSklwSHkteUJJYkVDTmdweEJDSHVsVlozaGo5NkdlcEFWdHllUEZiQ3FFWEk2SU40dnlwNEJqbDV3T3dWTjBTa0FYVXhlaTZtMjNLSTdlcjJScjkzbw?oc=5",
+     "source": "العربية",
+     "time": "2026-12-03T13:22:00.000Z",
+     "seen": "2026-12-03T13:08:17.517Z"
+    },
+    {
      "title": "كوريا الجنوبية: إحياء الموتى بالذكاء الاصطناعي.. تكنولوجيا تثير الجدل!",
      "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%81%D9%8A-%D8%B9%D9%85%D9%82-%D8%A7%D9%84%D8%AD%D8%AF%D8%AB/20261203-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%A5%D8%AD%D9%8A%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%88%D8%AA%D9%89-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%84",
      "source": "فرانس 24",
@@ -366,7 +376,8 @@
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/03/sawiris-comments-establish-anti-corruption-committee",
      "source": "CNN بالعربية",
      "time": "2026-12-03T12:56:49.000Z",
-     "seen": "2026-12-03T12:58:18.019Z"
+     "seen": "2026-12-03T12:58:18.019Z",
+     "impact": "يهم المستثمرين والأفراد في مصر لمتابعة الآراء حول قرار إنشاء لجنة الوقاية من الفساد وأثرها على البيئة الرقابية."
     },
     {
      "title": "تقرير سري: مخاوف من تنامي نفوذ المافيا التركية في ألمانيا",
@@ -397,13 +408,6 @@
      "seen": "2026-12-03T12:18:17.679Z"
     },
     {
-     "title": "\"فجر اليمن\".. جبهات مشتعلة وضربات تشل قدرات الحوثيين",
-     "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQcC1ZMHkxcjBnc3ZkT3Q4TE41aFBJRVhUTjFkdmR0VHhSMWd2MzV2QTNWOTJTdXljR2xtSWRsSzF2Rk5JLThVNlF0Y0tyR2VFQ3MyeTF5cks5d0Y2ejlwUG52VVpJeTVsbDBaMWlRUUhZdXR0ZUJydkw4bDNyYkR4S3RjejIwUWQ2RXNDN3ZTaXBtak5TRV9GZ0dKQ0ZCUU1sSlZtQmhoYmZ3ak1mOTVDUW9seWVUZVlUalZleGZlRW5pc2J3eFdzQjl4Z0lwN3VZSmxSZ3ZzTmR2V0E0dmpKc0kxUVo1SEU2anM1VzJFRnpOT19XMy1DT2llOVh3ZGpaS2hTRUJnQy1yazMzLVhlSTBBR0J6aUlBazBCeHpXRThlbTAxRW1wSjE3anhjQjEwTEhoWi02Tm4tZVZJNzhCeDZGN2MyT25wZFlNalQzVG5tb19MdjdGYWhEMlJQVUE1dU5RRHlwSklwSHkteUJJYkVDTmdweEJDSHVsVlozaGo5NkdlcEFWdHllUEZiQ3FFWEk2SU40dnlwNEJqbDV3T3dWTjBTa0FYVXhlaTZtMjNLSTdlcjJScjkzbw?oc=5",
-     "source": "العربية",
-     "time": "2026-12-03T12:21:00.000Z",
-     "seen": "2026-12-03T13:08:17.517Z"
-    },
-    {
      "title": "بعد 20 عاما.. الجيش العراقي ينهي انتشاره في بغداد",
      "url": "https://www.skynewsarabia.com/middle-east/1908807-20-%D8%B9%D8%A7%D9%85%D8%A7-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D9%8A%D9%86%D9%87%D9%8A-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1%D9%87-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
      "source": "سكاي نيوز عربية",
@@ -432,18 +436,18 @@
      "seen": "2026-12-03T13:18:17.636Z"
     },
     {
+     "title": "هل يتمكن آيزنكوت من تشكيل حكومة إسرائيلية دون العرب؟ - مقال في الغارديان",
+     "url": "https://www.bbc.com/arabic/articles/ckvg2rl7qqp4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-03T11:37:37.000Z",
+     "seen": "2026-12-03T11:48:18.336Z"
+    },
+    {
      "title": "السعودية تصدر جنيها من الذهب البنفسجي النادر احتفاء بـ 3 قرون على تأسيسها",
      "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNeDZBNTZMWmc5c0VsYVU3bEtTd1huaTFrTFdlZXNEOFIyX1BCSVJzUzNJeU51WWVqMk5UdFRSUkp3cjA5bzZyRFg2bjZtblJVTXBMcWhvR2FCMkhrdG9EMGpublczdENKRGh0T0d3Y3BLc0FUOW1qUXdWeDlJLUlrdWkwOElkZkd0NHRJYWxyXzl1Y2JUOERfVUpPMXNVQTNOblAxVENHSEFYSXR4M09LZDNTLXBveEhlUWUwQlo4a1JpY2tjZEJvWm0zZTBWc3gzMXg5OE02TjJrbjNYVTNBazhCV0l0V3FqcllSYTFySDNBb0h5Ui13RmN1c2cwN3lfaHAxNDRaSDkteFBSblRmb04yaEFwV3BwNFpxVzBlWHV4MElzMVl3dktZN2tEUWNRQ2NrWGxTTkw0a0ZPR3pWTkVETldpTk5Ra09QdW9hR2NlM0Etb3MweDRaM2w5RUlTSWlkdC1CT0FJSUpmVGtIdEZ0Sjlzc3BHWWFhcmJVd2Y2NEFQeUdTR1dLN0R2MDVCLXk5T1hsbzFFbzlWMlNkSDJzbHhkREd4cFQ5S28wZklZRkJhbW1NZ1VpSmhkaG9wYzFFMFVCYUg0UHRrOUowUTZFQzZwTk3SAdIDQVVfeXFMUEtPT2xPYmllU19neWpvLTdaZU05dS1hWkZ0bXNTU0o4UF9ZcG01MWhUdjdXbjVmVndsSGFGV1Z1dkI5WUFobVg1MGs4LW1kWTBHR2wzR3lxZFlIa1phREVGMm1uVnhVUFFRSEt2Z3dUX0JvWUttSGVScHppbGRSVGlQMFQxZEo5Q1h6THF5ZjU2dTY0WEpHY3oxV0JscDRicS1DYnhnSENTemxhTUlYUy12Q2VoMHNSWjlPbXlYZzFoN1ZRNjdITFBydk1YbmJKcEduU3VGSjRIbzk0Qm1DUHVLMGVoWnhEb19xRHNDVmJ1VzJLRV9YTXg2YzViMU8wV00tcGwxMm10VnZ0aW9wRWNFTjEzZ3BwMUFWNmJVV3J6bXU5X1JwQWk1ejlOUjlXQ21JMTBaOXhLRDAyTVF5ODUzbEI4RUN0WlUzWkIxSEk4RDc5S01Ia0VjNXRmS0NGYkJkZ1hqNEY3RzJaMXBXckRzb3B1Sm1yV0dBOXU1eTA3UVRXOG9fXy1FOWN1VzF4ejgzcUEwTWd4UEx6c2FaSVJiOFVBNTRQRUFORW13TURGVkdJaThhLTNaOGZnX1BVbnBmLTdUMUx3bmQzOHFJX2xpQQ?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-03T11:26:00.000Z",
      "seen": "2026-12-03T12:38:17.857Z"
-    },
-    {
-     "title": "الإعاقة لم توقف نجاحه.. تونسي يبتكر منصة لدمج ذوي الإعاقة في سوق العمل",
-     "url": "https://www.dw.com/ar/الإعاقة-لم-توقف-نجاحه-تونسي-يبتكر-منصة-لدمج-ذوي-الإعاقة-في-سوق-العمل/a-80121970?maca=ara-rss-ar-all-1125-rdf",
-     "source": "DW عربية",
-     "time": "2026-12-03T11:22:00.000Z",
-     "seen": "2026-12-03T11:48:18.336Z"
     }
    ]
   },
@@ -451,6 +455,13 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "قل «لا» للذكاء الاصطناعي... 3 مرات",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONTBtZTJWelk5Ukx4Yk9Iay1MX3RXRF9yWVlsR1B2VGVFeGdBdDZTRHdnd1Vqa0l1UjhPTGRZOUE1WS1rWWROYXVpeWIzRU96OWZDdmpTOEM5c0U1Mk85OTh6Z1VpQmRlWjlFbGZTc3RRUUlON0ZBTG9YYi1oOXQ0UUhENWVwREZ2dm5EWDdid3VEYURXZ0RJdmhraFhqWFZRZWl6bWFMTVc3SUhZUXNRNmNVOC0xaEdRa3NUTW1CN1VuamloZVhqSkJBNkQ0aHN1aVJkUllfNXBxdk9NUkEtYzQtR0pOVnlKZklmZWxjdVM2cDMzVDVLell4YTJfY3RPUnQtaDRvRzdTS25fQ0dSVlVxQ3k5SHBYdWd2ckxldlc5dw?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-03T12:39:22.000Z",
+     "seen": "2026-12-03T04:55:20.757Z"
+    },
     {
      "title": "كلود يقدم برهانًا لحل مسألة رياضية استعصت على العلماء لعقود",
      "url": "https://aitnews.com/2026/12/03/%d9%83%d9%84%d9%88%d8%af-%d8%a8%d8%b1%d9%87%d8%a7%d9%86-%d9%85%d8%b3%d8%a3%d9%84%d8%a9-%d9%87%d9%8a%d9%84%d8%a8%d8%b1%d8%aa/",
@@ -463,14 +474,16 @@
      "url": "https://aitnews.com/2026/12/03/%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%83%d9%85%d9%8a/",
      "source": "البوابة العربية للأخبار التقنية",
      "time": "2026-12-03T11:27:01.000Z",
-     "seen": "2026-12-03T11:28:17.974Z"
+     "seen": "2026-12-03T11:28:17.974Z",
+     "impact": "يهم مستخدمي التكنولوجيا والأفراد في مصر للاطلاع على التحذيرات المتعلقة بمخاطر الذكاء الاصطناعي وضرورة تحديث تشفير الإنترنت."
     },
     {
      "title": "عاجل: البيتكوين تسقط إلى 54 ألف دولار..خسائر 10% فهل باع مؤسس البيتكوين محفظته؟",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Tdl9IeU1IVWl3MDY2alJtaDBQUWRFTWdvZ1J4UExkTWRFZTJWX3NkTm5nVFY3aVVmVUxmdUtTbDd1MmhKWUZmX0JLY3VIWmJCVVJXVGlFNGdoM0JRRGkxdFRYNWlrTWE3SEd0Wk1VZGZWaDQ?oc=5",
      "source": "Investing.com",
      "time": "2026-12-03T10:46:00.000Z",
-     "seen": "2026-12-03T12:18:17.679Z"
+     "seen": "2026-12-03T12:18:17.679Z",
+     "impact": "يهم المهتمين بالعملات الرقمية في مصر لمتابعة تراجع سعر البيتكوين إلى 54 ألف دولار وتقييم تقلبات السوق."
     },
     {
      "title": "عمالقة التكنولوجيا بأميركا يدعون لمواجهة قدرات الذكاء الاصطناعي",
@@ -478,13 +491,6 @@
      "source": "الشرق للأخبار",
      "time": "2026-12-03T10:39:05.000Z",
      "seen": "2026-12-03T12:18:17.679Z"
-    },
-    {
-     "title": "قل «لا» للذكاء الاصطناعي... 3 مرات",
-     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONTBtZTJWelk5Ukx4Yk9Iay1MX3RXRF9yWVlsR1B2VGVFeGdBdDZTRHdnd1Vqa0l1UjhPTGRZOUE1WS1rWWROYXVpeWIzRU96OWZDdmpTOEM5c0U1Mk85OTh6Z1VpQmRlWjlFbGZTc3RRUUlON0ZBTG9YYi1oOXQ0UUhENWVwREZ2dm5EWDdid3VEYURXZ0RJdmhraFhqWFZRZWl6bWFMTVc3SUhZUXNRNmNVOC0xaEdRa3NUTW1CN1VuamloZVhqSkJBNkQ0aHN1aVJkUllfNXBxdk9NUkEtYzQtR0pOVnlKZklmZWxjdVM2cDMzVDVLell4YTJfY3RPUnQtaDRvRzdTS25fQ0dSVlVxQ3k5SHBYdWd2ckxldlc5dw?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-03T09:40:56.000Z",
-     "seen": "2026-12-03T04:55:20.757Z"
     },
     {
      "title": "بشكل مفاجئ.. غوغل تتراجع عن سياسة مثيرة للجدل في تدريب الذكاء الاصطناعي",
