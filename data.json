@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:48:55.850Z",
+ "updated": "2026-12-03T21:58:55.666Z",
  "minute": [
   "نشرت الجريدة الرسمية في مصر لائحة جديدة لمواجهة الاحتكار والتلاعب بالأسعار، بالتوازي مع متابعة مستويات أسعار صرف الدولار في البنوك المصرية.",
   "على الصعيد الإقليمي والدولي، أعلن الحوثيون تنفيذ عمليات داخل السعودية، بينما رد المصرف المركزي الإماراتي على إجراءات أمريكية تخص فروع بنك باكستاني.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 6,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-03T21:48:55.850Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-03T21:58:55.666Z"
  },
  "markets": [
   {
@@ -27,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5687,
-   "change": 1.91,
-   "asOf": "2026-12-03T21:38:52.000Z",
+   "value": 5683,
+   "change": 1.84,
+   "asOf": "2026-12-03T21:48:48.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6493,
-   "change": 1.91,
-   "asOf": "2026-12-03T21:38:52.000Z",
+   "value": 6489,
+   "change": 1.84,
+   "asOf": "2026-12-03T21:48:48.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3760,
-   "change": 2.19,
-   "asOf": "2026-12-03T21:38:52.000Z",
+   "value": 3757,
+   "change": 2.11,
+   "asOf": "2026-12-03T21:48:48.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -65,16 +65,16 @@
    "unit": "$",
    "value": 1.082,
    "change": -0.35,
-   "asOf": "2026-12-03T21:48:34.000Z",
+   "asOf": "2026-12-03T21:58:29.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 90.09,
-   "change": -5.5,
-   "asOf": "2026-12-03T21:32:21.000Z",
+   "value": 90.16,
+   "change": -5.42,
+   "asOf": "2026-12-03T21:48:35.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 53669,
-   "change": -8.83,
-   "asOf": "2026-12-03T21:48:55.000Z",
+   "value": 53683,
+   "change": -8.81,
+   "asOf": "2026-12-03T21:58:56.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -181,13 +181,6 @@
      "seen": "2026-12-03T20:38:56.036Z"
     },
     {
-     "title": "نور محروس.. \"جدل\" في مصر حول تلاوة المرأة للقرآن بـ\"دولة التلاوة\"",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHpDS3R3SEV1MXhzOWVZSGZSXzljZmFuaGlSbFNIQWpJbmdRN0Rta0M2cXRWTUp2VTFYTUpMeFhSeFdqRnZqSnlhSlRrZnBOMXZ3akd0eGl3Mkc3QkpvVFFWdzRobElDTG1Pa09La0Zka3p5MDV2dHlLcEduUlBhaEVYaHhDaHRlaXpXa2NxQlZjRXBXS1dCdjk5OU5FRUZheUpJSVRqcUNHalBBWV9MaDZjNlpWYlBNaXRRRE9n?oc=5",
-     "source": "CNN Arabic",
-     "time": "2026-12-03T19:36:28.000Z",
-     "seen": "2026-12-03T21:48:55.850Z"
-    },
-    {
      "title": "الجريدة الرسمية تنشر لائحة جديدة لمواجهة الاحتكار والتلاعب بالأسعار",
      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOZm5ZUzMyeWJpeVEwVmNxbW5TM1I3STJDcjlteTNyb1UtUHFoTWxheTM5UHZGYnhlYUhGMWJWNlhOTFNuUFluY0dYMGxQN1lZREdnX2Q5aEJmeXE1V0dxTTB1WVg5VHRQTHJRUzk0aC1PUWF3NFZLTkwtRjcwQnFVeVRiWUpIemdFczMwTXdkeWpHbUptZGpBdzBuUkNQb3VXSzBxRlJZejFHZktPTHU4Q2lhc2dFMXZVVElJWnlYd2tCRmZWN3QyRUlDbEZvOUZzYWw3VnhMX3pTdUtOTDZFbEhucndLYk8wcGxjZ2RwUmY0akYwaVRiQmpPUVR5MDNacHlRb2NwcmFYNkZhdTRBWHg5VHdFT0pidmhEOEJFSVZCZlRrX0xmbEF2MU84LUVBRjFJQ252M2J2U1Y3RjN0SkwzelNyV3BHUXhLME52dUhCblMyaGNkVEZfaWtnQ1ZrTF9MZHhOaDNWYnM0bnluMWRhY0dXRl9tU2pzT0N4WGlsY3Z6SVdjbHRNZC10RElwaU80NUhyMElmd0hHaG5ZYmJfc2cxQQ?oc=5",
      "source": "جريدة المال",
@@ -229,6 +222,13 @@
      "source": "بوابة أخبار اليوم الإلكترونية",
      "time": "2026-12-03T16:40:34.000Z",
      "seen": "2026-12-03T19:18:37.310Z"
+    },
+    {
+     "title": "مصر.. الأعلى للإعلام يحفظ شكوى التمريض ضد \"عنبر الموت\"",
+     "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPQTRtYjk5dnFkcWpwc0hWR1pnVU41dXFGWTJNbTNFRzBRcENGaU53OVZCVFRVaXFzYkg5Vk1vc21YQWQ4X09ZaFJ6WUF4VzlETExlcC1ETC1sOWRoengxdVZFWHR2TUwtSzJKZGlkZldJVTd4YUQwRkM0d1dUaGtSXy1GY3hfS3lUR1lPYnJFcDB2U0hFMXZiNkNDT0xUSE5fd3RfQUJWWEVyOGpCTkNCUWRSb3VZbFlpdmRUTkZHeXpoU0liandmX0VHUjR4eWdHVTg4UzVTcW9BYmpsMjREcWZSVkNnaFYzUWtGRk8weHk5Y3JZdmJ2Ukg2VzZDa0RlbTdoMlFiZkM5dzdHWWtRaDlDQWhLS1dPNzdIa3hkSzBNMTdKQTdVTGlMU3dIUHNGVS0yRTRVa0tFT2hyeUZTZGtVdWROTW5UQU1KZHpmcTE0Qk9ZMXpFcUZlWkhOaE9YTEFLMnczVFhXbkxTd202NFNvOFk2X0xJOU5DaGh2eDB3d3JUQ2VTazRfMDBFZEh1TDlXa0U2cWpBMVl6QVRGdXo2bE1ZalBhMTZQTm42T3pYWUUzbWpZ0gG8A0FVX3lxTE9WR2cxY0FUbDJnU1ZTTlh0MDh6RHNvVmJpMC1OSW9uamVXdDF0SERPdk45Y0lWOFloYmZhdEQzT0NJMHpiS1BnYUpiVERVb1VSY09kajlZdDBOVldoU0c2WkxuTi1qWEd1aXFiMldpd2VscW1DMzZTZVdxTVlkd0NXazZoS2QtZURteE52Nm1uNHZub0Fqd1BvLTBwcF83ZmNZejIwVmFOSEhDUjJvY2pVVTJVdS1uTkhyWGRwb05NYzdMdmxvTVEwV041VkRvbnlFelpVUUdxVGNpTHZFamRvSTF3RGlseEZjVFpFRDdPcGhHUFIxNHZ1Mnh1ZEJ1TTRMN3Y1RTFKQzFPbnEyekRGT2xqSXNjNk0xVlpqb2RoZFVnWUJzWng4UmZubjhVS1ZXdkhWU1djMVpfVFMxRFFzUzlqTGdnQXdHZmFRU05FekRuYXpZVkxnQmh2bEV5N2kzUm1rQk8yRXlWY2x0UnFQY2E1cDZlRW1rNGtLVEtxZ0dFQ25zTDNXQkJtRlhDZGxFX2JZNF9yZXE1VllmcEJhX00yT1U5YzhLd203azRqbE9SYjJnV1BzU09zTg?oc=5",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-03T16:35:26.000Z",
+     "seen": "2026-12-03T21:58:55.666Z"
     },
     {
      "title": "نهاية صاحب فيديو \"أنا الحكومة\" داخل المترو والمتهم يعرتف بالسبب",
@@ -407,6 +407,13 @@
      "seen": "2026-12-03T21:48:55.850Z"
     },
     {
+     "title": "بعد تضرر سفارتها بكييف.. ألمانيا ترسل صواريخ لأوكرانيا",
+     "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPbGsta3JTWGFJcndfVGl1UWdnRjZiLTB2SmYxbTNLUkkteFo3XzRkNWtUVnFiRXZWT2RhR2M3RkVRV3dmYWkyUkpNRzVndTNoZV94ZlkwMXNscl9VbFFqNHIzb1NQM29ZTE9tVGx0cDRvd3JQdFpoNDlQWHFiU1paZUtqUVFTUTBVWmhJVkpZMWZmR2xuVzZmWHBILXc4SU9vSU1MaWJOZ25NREhOQndUaUpfbzBJVmtoUy0wOG5jdWpuNjVwTUxlMERoa0N3ZWFfWnZFdFhSRnBJNC14ZTY3MGdPeldXRkRLRXY3LWpQUWJzNXFGTmpfRm1jSzhDUXd0MUNMcWh6aGdCLWRvMnptUjNFdDNfdWFJbXBJQmc3cENkLTFwQXM0S2hMYkVYc3VaclQtdUpCN0tQMFBYX1hGTENmdnVZdTZ3SlZrODNyeTRraDVlSVdpa2VTUjdra1BiSkw3cDctZU9PbGktMjMyZElnYXVTaHQ5ak5xMjNoaHY1ek9qMndFVEpFSzR2SmF4eG9iUE9xbkJkRXhhTHlBTUtNWHBVRVNHNlc2S0UtY9IBtANBVV95cUxNdEhobU1nRW1NMUUteEg3d2NyNDdsNFNCWGt6a2lJU0taeURybmV3ZGxXN0xLOHE5VzJNRl93YTRYT253OEZvMjBTWUhBTFhMUnNyM01ZUjdGVGpDU0diUGtUanJ2ajJtNjNEOHczb3RBY0hiX1NlVllZcGhJckI1end5OWhpTkFqbk42WmNtMHptWjhDTG5RdzhxWDlCT253TkxvM242MHJfOV9QSll4WjJ4M3dxaXFhejNaSWw3c0NIR3VQbFBWUVQwVzBhdi12RXNEZk9nV1pzU3FoLWhlVF9vdjZyZ19GUC14ZmljdE9FUDlIbzBlcTc1WGtRX09qWU5Gc3pQbG0xU0VjTmpFeDVZdGc2SExwaEtuTU5XY0Y3MzFibzY2UzNqeng4R3BnQml4b2tWVi1sQVNCSnJJT1Y3SUtxYl96cHA3RFBwTGM4aE9HQnE1Q1pBRm1hUTlKVWQ3TlB4ZkgwVGRKa3pLVFpUcmEzVHhlTHFjWDFCWVJQSjY1cG1vN0dXOE9QZ0lPSzdwN1prczhTNXQ3QmtQYkQ2N3U0TFNCZ3l5eHRaM2pkeHBR?oc=5",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-03T20:03:09.000Z",
+     "seen": "2026-12-03T21:58:55.666Z"
+    },
+    {
      "title": "بين المال والاستقبال.. كيف يوزع الاتحاد الأوروبي أعباء الهجرة في 2027؟",
      "url": "https://www.dw.com/ar/بين-المال-والاستقبال-كيف-يوزع-الاتحاد-الأوروبي-أعباء-الهجرة-في-2027؟/a-80135999?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
@@ -440,13 +447,6 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-03T18:39:44.000Z",
      "seen": "2026-12-03T18:48:37.524Z"
-    },
-    {
-     "title": "\"فجر اليمن\".. جبهات مشتعلة وضربات تشل قدرات الحوثيين",
-     "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQcC1ZMHkxcjBnc3ZkT3Q4TE41aFBJRVhUTjFkdmR0VHhSMWd2MzV2QTNWOTJTdXljR2xtSWRsSzF2Rk5JLThVNlF0Y0tyR2VFQ3MyeTF5cks5d0Y2ejlwUG52VVpJeTVsbDBaMWlRUUhZdXR0ZUJydkw4bDNyYkR4S3RjejIwUWQ2RXNDN3ZTaXBtak5TRV9GZ0dKQ0ZCUU1sSlZtQmhoYmZ3ak1mOTVDUW9seWVUZVlUalZleGZlRW5pc2J3eFdzQjl4Z0lwN3VZSmxSZ3ZzTmR2V0E0dmpKc0kxUVo1SEU2anM1VzJFRnpOT19XMy1DT2llOVh3ZGpaS2hTRUJnQy1yazMzLVhlSTBBR0J6aUlBazBCeHpXRThlbTAxRW1wSjE3anhjQjEwTEhoWi02Tm4tZVZJNzhCeDZGN2MyT25wZFlNalQzVG5tb19MdjdGYWhEMlJQVUE1dU5RRHlwSklwSHkteUJJYkVDTmdweEJDSHVsVlozaGo5NkdlcEFWdHllUEZiQ3FFWEk2SU40dnlwNEJqbDV3T3dWTjBTa0FYVXhlaTZtMjNLSTdlcjJScjkzbw?oc=5",
-     "source": "العربية",
-     "time": "2026-12-03T18:13:00.000Z",
-     "seen": "2026-12-03T19:08:37.486Z"
     }
    ]
   },
@@ -454,6 +454,13 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "«أكثر من 50% من استثماراتي في الذهب».. نجيب ساويرس يكشف أسرار رهانه الاستثماري ويحذر من البيتكوين",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUbWdEOXVoTW03a1A4WFJiOXdLOEdyX0gyTEpTekxpZWRzUWE0ZHFydXhsbWxfaUQ0anoxUmZpY3JHRFc2ZWh2c2JSdzJzVmNyTVpJTTdENzEyNzUtX3ZF?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-03T18:53:00.000Z",
+     "seen": "2026-12-03T21:58:55.666Z"
+    },
     {
      "title": "هوانغ يرجّح تهريب حواسيب برقائق إنفيديا إلى الصين ويدافع عن التزام الشركة بالقانون",
      "url": "https://aitnews.com/2026/12/03/%d8%a7%d8%b3%d8%aa%d8%ac%d9%88%d8%a7%d8%a8-%d9%87%d9%88%d8%a7%d9%86%d8%ba-%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d8%a7%d9%84%d8%b5%d9%8a%d9%86/",
@@ -547,26 +554,13 @@
      "source": "البوابة العربية للأخبار التقنية",
      "time": "2026-12-03T11:40:42.000Z",
      "seen": "2026-12-03T11:48:18.336Z"
-    },
-    {
-     "title": "عمالقة التقنية يدعون إلى تحديث عاجل لتشفير الإنترنت بعد تحذير من مخاطر الذكاء الاصطناعي",
-     "url": "https://aitnews.com/2026/12/03/%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%83%d9%85%d9%8a/",
-     "source": "البوابة العربية للأخبار التقنية",
-     "time": "2026-12-03T11:27:01.000Z",
-     "seen": "2026-12-03T11:28:17.974Z",
-     "impact": "يهم مستخدمي التكنولوجيا والأفراد في مصر للاطلاع على التحذيرات المتعلقة بمخاطر الذكاء الاصطناعي وضرورة تحديث تشفير الإنترنت."
     }
    ]
   }
  ],
  "failed": [
   {
-   "section": "economy",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "tech",
+   "section": "egypt",
    "feed": "www.bing.com",
    "error": "no items"
   }
