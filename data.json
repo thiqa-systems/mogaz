@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:05:20.554Z",
+ "updated": "2026-12-03T04:15:20.319Z",
  "minute": [
   "تتابع البنوك في مصر مستويات سعر صرف الدولار مقابل الجنيه في ظل تطبيق ضوابط قانون المالية العامة الموحد للرقابة الإدارية.",
   "وجهت الحكومة المصرية بتنفيذ إجراءات للحد من حوادث الطرق تزامناً مع متابعة ملفات السلامة العامة.",
@@ -10,43 +10,45 @@
   "at": "2026-12-03T03:55:20.417Z",
   "model": "gemini-3.8-flash",
   "key": 1,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-03T04:15:20.319Z"
  },
  "markets": [
   {
    "id": "usdegp",
    "name": "الدولار / جنيه",
    "unit": "ج.م",
-   "value": 53.87,
-   "change": -0.09,
-   "asOf": "2026-12-03T04:01:59.000Z",
+   "value": 53.8,
+   "change": -0.22,
+   "asOf": "2026-12-03T04:13:33.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5606,
-   "change": 0.46,
-   "asOf": "2026-12-03T03:55:15.000Z",
+   "value": 5584,
+   "change": 0.05,
+   "asOf": "2026-12-03T04:05:18.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6401,
-   "change": 0.46,
-   "asOf": "2026-12-03T03:55:15.000Z",
+   "value": 6375,
+   "change": 0.05,
+   "asOf": "2026-12-03T04:05:18.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3700,
-   "change": 0.54,
-   "asOf": "2026-12-03T03:55:15.000Z",
+   "value": 3689,
+   "change": 0.26,
+   "asOf": "2026-12-03T04:05:18.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -62,9 +64,9 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0823,
-   "change": -0.33,
-   "asOf": "2026-12-03T04:04:31.000Z",
+   "value": 1.0821,
+   "change": -0.35,
+   "asOf": "2026-12-03T04:14:32.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -82,16 +84,16 @@
    "unit": "نقطة",
    "value": 7401,
    "change": -0.04,
-   "asOf": "2026-12-02T21:29:45.000Z",
+   "asOf": "2026-12-02T21:00:00.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59351,
-   "change": -0.45,
-   "asOf": "2026-12-03T04:05:18.000Z",
+   "value": 59232,
+   "change": -0.65,
+   "asOf": "2026-12-03T04:15:21.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -138,6 +140,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "مليار دولار رغم الحصار.. الشحنات الإيرانية تفاجئ واشنطن من طرق غير متوقعة",
+     "url": "https://www.elbalad.news/7203546",
+     "source": "صدى البلد",
+     "time": "2026-12-03T04:05:06.000Z",
+     "seen": "2026-12-03T04:15:20.319Z"
+    },
+    {
      "title": "أمير هشام: لاعبو الزمالك لديهم حالة استياء بسبب مستحقاتهم ويرفضون صرف نسب ضئيلة من عقودهم",
      "url": "https://www.elbalad.news/7203432",
      "source": "صدى البلد",
@@ -168,13 +177,6 @@
     {
      "title": "مواعيد مباريات اليوم الخميس 3 ديسمبر 2026 والقنوات الناقلة",
      "url": "https://www.elbalad.news/7203532",
-     "source": "صدى البلد",
-     "time": "2026-12-03T04:00:00.000Z",
-     "seen": "2026-12-03T04:05:20.554Z"
-    },
-    {
-     "title": "فوائد السحلب في الشتاء.. مشروب دافئ يمنح الجسم الطاقة وعناصر غذائية مهمة",
-     "url": "https://www.elbalad.news/7203403",
      "source": "صدى البلد",
      "time": "2026-12-03T04:00:00.000Z",
      "seen": "2026-12-03T04:05:20.554Z"
@@ -259,10 +261,10 @@
     },
     {
      "title": "تعرف على سعر الدولار مقابل الجنيه اليوم الخميس",
-     "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNMUdUeFhrT3pzYWlsUXd2emNySWJEbDdhdXJFbC1JV3g3anpJam5ZM1o4S1RiVDFNRUs4S1BXY3libkhHN2d3b2tZc3dxNmJybU9YajNnVzRfMVFsWllaRWhjeDhLUy1jdVFmNEc2NnFmYTFvaWFYTF9ub1JqTXduUkp3SEV0Q3Q2U21DUHVtUUlrTF9DbVNzS2FNNmp3elRXWmtoUldFZVBoUmh6bnpzZm5sWHlIaWsxeld2THVZSDdJQldDSTdZejk3c3ZSRTRLQzZsSzh5TXNidERGaDR5SHpKT00xRlRFTl96UkdLRGNqdVktdXVqWTg3dEYwLVpIU05DaVFGUDllTzFnLXR3T3ZIcENBa2RKcXVOb2xUeS1fQmJITHd0blR3Vk1xNGYzeXJlN0k5UjlnV0pQSUxJY21RZjdCZHJnQlBNZGx6aUFQdG9ZVmJxdTRkOGR4ZFE5dEEzMTE2UEZTOHBoSlMtUWktaWc3VVJUbTRaVFdyZVVuS21Cd1k4WF90ZkhaZ0dxVUNoUnFtR3hNWEXSAZYDQVVfeXFMT3I0QlVueVR0WXpxVVpVc29yajY3ZGFkUzRSUldIczVzLWdKWUNoT0JWaUFCeEZuSlJmVjhqZGhiWWlVa2s5N2xZTlBMWVB0Nzl6aUNMRVU2UDJGU3hfdmR2YzV1bXlNV2lZcEl0X2JsRzhhSGJfcXdJdW84UlEzNVZITWlkeXZOQVR1ZkVRYUdHaTRieWIybUFLcVpMWm1TQTRTQ1RCRmUyX3RkTHUweGpUOVNwVmxZV2JNeldWcFRLank2Q2xMUWY5UUhpWW5RR2dLNmZHTEN6NUV4Qi03M0tlVk9UNzllXzFMbENya212SllMdHFNLWRFbURqWFU4N01sbmRFRVZGem1TTXA5UmNhZUV1MFFGUTZtQTltVk9KWGJVdXcyTnZTUUJRLWViTnpCYXZaX2JSS1BRNjFBSGc1MWhlMlgxRVNpdXJ4YU9XSUE4dUJYbnYxQUY3V1NjTUh0MWJKMjZnQVYxb24xTng2T2ZYYmY3RnpBY1pPRzRnaEd6ZkZjSzFXY1Fza3lGUDNjQ0hVZw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPcjRCVW55VHRZenFVWlVzb3JqNjdkYWRTNFJSV0hzNXMtZ0pZQ2hPQlZpQUJ4Rm5KUmZWOGpkaGJZaVVrazk3bFlOUExZUHQ3OXppQ0xFVTZQMkZTeF92ZHZjNXVteU1XaVlwSXRfYmxHOGFIYl9xd0l1bzhSUTM1VkhNaWR5dk5BVHVmRVFhR0dpNGJ5YjJtQUtxWkxabVNBNFNDVEJGZTJfdGRMdTB4alQ5U3BWbFlXYk16V1ZwVEtqeTZDbExRZjlRSGlZblFHZ0s2ZkdMQ3o1RXhCLTczS2VWT1Q3OWVfMUxsQ3JrbXZKWUx0cU0tZEVtRGpYVTg3TWxuZEVFVkZ6bVNNcDlSY2FlRXUwUUZRNm1BOW1WT0pYYlV1dzJOdlNRQlEtZWJOekJhdlpfYlJLUFE2MUFIZzUxaGUyWDFFU2l1cnhhT1dJQTh1QlhudjFBRjdXU2NNSHQxYkoyNmdBVjFvbjFOeDZPZlhiZjdGekFjWk9HNGdoR3pmRmNLMVdjUXNreUZQM2NDSFVn0gGWA0FVX3lxTE9yNEJVbnlUdFl6cVVaVXNvcmo2N2RhZFM0UlJXSHM1cy1nSllDaE9CVmlBQnhGbkpSZlY4amRoYllpVWtrOTdsWU5QTFlQdDc5emlDTEVVNlAyRlN4X3ZkdmM1dW15TVdpWXBJdF9ibEc4YUhiX3F3SXVvOFJRMzVWSE1pZHl2TkFUdWZFUWFHR2k0YnliMm1BS3FaTFptU0E0U0NUQkZlMl90ZEx1MHhqVDlTcFZsWVdiTXpXVnBUS2p5NkNsTFFmOVFIaVluUUdnSzZmR0xDejVFeEItNzNLZVZPVDc5ZV8xTGxDcmttdkpZTHRxTS1kRW1EalhVODdNbG5kRUVWRnptU01wOVJjYWVFdTBRRlE2bUE5bVZPSlhiVXV3Mk52U1FCUS1lYk56QmF2Wl9iUktQUTYxQUhnNTFoZTJYMUVTaXVyeGFPV0lBOHVCWG52MUFGN1dTY01IdDFiSjI2Z0FWMW9uMU54Nk9mWGJmN0Z6QWNaT0c0Z2hHemZGY0sxV2NRc2t5RlAzY0NIVWc?oc=5",
      "source": "اليوم السابع",
-     "time": "2026-12-03T02:00:00.000Z",
-     "seen": "2026-12-03T02:15:05.053Z"
+     "time": "2026-12-03T02:04:14.000Z",
+     "seen": "2026-12-03T04:15:20.319Z"
     },
     {
      "title": "الكونغرس الأمريكي يقر مشروع قانون لإلزام إدارة ترامب بنشر مزيد من ملفات إبستين",
@@ -350,12 +352,18 @@
    "title": "العالم",
    "items": [
     {
+     "title": "متفجرات \"ضهر البيدر\".. هل تغيّر معادلة السلاح في لبنان؟",
+     "url": "https://www.skynewsarabia.com/middle-east/1908685-%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA-%D8%B6%D9%87%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%AF%D8%B1-%D8%AA%D8%BA%D9%8A%D8%B1-%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-03T04:05:59.000Z",
+     "seen": "2026-12-03T04:15:20.319Z"
+    },
+    {
      "title": "غوتيريس يحذر من تفاقم خطر المجاعة في القرن الأفريقي ويدعو إلى تحرك عاجل",
-     "url": "https://www.france24.com/ar/%D9%85%D8%AC%D8%AA%D9%85%D8%B9/20261203-%D8%A7%D9%84%D8%A7%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B3-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D9%86-%D8%A7%D9%84%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84",
+     "url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261203-%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B3-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%AE%D8%B7%D8%B1-%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D8%B9%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B1%D9%86-%D8%A7%D9%84%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%88%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%AA%D8%AD%D8%B1%D9%83-%D8%B9%D8%A7%D8%AC%D9%84",
      "source": "فرانس 24",
      "time": "2026-12-03T03:12:54.000Z",
-     "seen": "2026-12-03T03:15:04.957Z",
-     "impact": "ترتبط مخاطر الأزمات الإنسانية في منطقة القرن الأفريقي بتحديات حركة التجارة والاستقرار في جوار مصر الإقليمي."
+     "seen": "2026-12-03T04:15:20.319Z"
     },
     {
      "title": "الدوري الإسباني: لامين يامال يقود برشلونة للفوز على أتلتيكو وريال مدريد يستعيد توازنه برباعية",
@@ -381,10 +389,10 @@
     },
     {
      "title": "السعودية.. الإعلان عن حصيلة المصابين بسبب سقوط الشظايا",
-     "url": "https://www.skynewsarabia.com/middle-east/1908695-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D9%84%D8%B4%D8%B8%D8%A7%D9%8A%D8%A7",
+     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQdHB2WjZpTGFUNkEzaVJoc1RBNVJ1Mllwb2RhMnN5MndKLVAxU19zOGxKN2RIY3ZjVmJMNEFJNS0tN0t5c1dqbGRfT2NOQVUtLTJBYzRvaG1WWHF0a1dvY0xwRXpIdnpyV3dhSkRXdjQ4ZHk4OWNPY19RR1RhMnQxczBIVHducC1BZmcxR00xS3F1Z3VaQzVlbXAxTzlMOWJWa1F1WXgtN3U0ZGVnT2V5TkxUOEJyRXJ6MWNYMlVqRl9jcDV6dGtyT3lIak1NeFVaWmZSNWhVaXpIeDlKVzI2c0kzMVl3cEM4VkVvWWNaSzRuYnlvb3Z2VzhqMktOR254UjNWbkZERnZxejU2amFCc1lKMXhlbjhGTWlXZ0VqYm5QbTRNWUgxZGtXbnNyWVdMMHhnN0V3TGFEeW5ZOUJuSlpPcGVNaEFEbWRlQlc1WkNVWXZpM3lrcUsxSTJ4RVNLcWhCQ1NrUUdzT3pGc25JdWlwOXdZY2JrWjBDU3FzLVk1Yms2ZGtySFdWN2F0X1Zodkw2c21RRUJXbFlid21LX09mbnUyVkxsY3hiYVdyQjA3a09hUFEwWEhKYVNHTnPSAcQDQVVfeXFMTXB2WUR4YXA5aU9IRThvV3BTVHVfcFBNaEhHcVFCdUlfejF6SHRhejFaVEFkNDIzNWJUMkJSZlE5dDNEcFpXYnRUM0NzTVRYTkpfeUNHNUlhUHNpeTdoSmJHSlV1ckFqWHBZTmY5UEc3bHprdDhsYTAyQVRGYlRYUnRHbHhRY2xTVDE5RUxZaHNOREsyYnR4SVFINGVCSjRQU3c2X1JYSTVZbkNubVdrWnE5QVg4Yl9QdjByWi1sUEJJNHBManI3TmtFYS1rMjBKQXdTQjNjS1hvNHR4X0l4elZSQXJESHdnREpDck1FZE9QVXBYdXhnMXlOTmwtX29xVzBOdDQxYlVUX3VvVFlKV0pxMkNKeHFYMEZOc09Dd2owVkUzMUd2el9KZVhpR3N2M3pzUW96bENBdUdYeWdQNEpPOEpXazVEb1BIWlo1SU5fY09rY3RkSjNyc1ZDRVpyaW1vWHBQaG40REwxMFMtZjI3UVVlMVp1eTVVMkJHRmlValMxbEM0NTVKMkRzMW5qR0xzaHE1S2ZtY0R4SzdDX2dUa1hNaDlEWWxYSVB2endkMmQ2b3VaNEFSSmdYd29WV1k3QkQ?oc=5",
      "source": "سكاي نيوز عربية",
-     "time": "2026-12-03T01:59:28.000Z",
-     "seen": "2026-12-03T02:25:05.110Z"
+     "time": "2026-12-03T02:02:20.000Z",
+     "seen": "2026-12-03T04:15:20.319Z"
     },
     {
      "title": "السعودية.. الإعلان عن حصيلة المصابين في سقوط الشظايا",
@@ -392,13 +400,6 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-03T01:59:28.000Z",
      "seen": "2026-12-03T02:05:04.728Z"
-    },
-    {
-     "title": "ترامب يوافق على تقديم مساعدات عسكرية أميركية لسوريا",
-     "url": "https://www.skynewsarabia.com/middle-east/1908694-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-03T01:47:12.000Z",
-     "seen": "2026-12-03T01:55:04.985Z"
     },
     {
      "title": "ما رد الجيش الأمريكي على اتهامه بـ\"التقصير\" في منع مقتل جنود جراء هجوم إيراني على الكويت؟",
@@ -478,6 +479,13 @@
      "impact": "تنعكس قيود التجارة العالمية على الرقائق الإلكترونية على أسعار وتوافر المعدات التكنولوجية للشركات والمستهلكين."
     },
     {
+     "title": "دعم خليجي للبنان في بسط سلطة الدولة على كامل أراضيه",
+     "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxPZ21SX2d3bEdBY21zX0tLd2dISVJ1NTRJSWZ2ajdUQzhRZ055YlZNLV9qOUZHbEI2N2J6LTZWYi1aNEg0STM0M0o1OXlLVi0wUUlnV1pLUGRnQU5fSHBNa1RaZmJjOUt4bDFybWNuR2JocExGWVg5NXRlaVpyMFVLUU1HR2pwTmZObXJTM09BNG1nQUU4cDB3ZXZQODlfUEN1WmRUYTR5X2FocllRRnluRjk5cDFqekdLLWlaYlo4TE5rYkg0cFUxdmtYWW9nUEQ0VWdXQXk3alVqSUpuTmJhZzNSZ0FJSmc0N1FnYTVVSlNuNURCdVZ1VjdrRVZENEIwc0VOaDA2dUY0QXkwT2hwdmpXdE5hRFdQalBCSmVYUHlyQlRpZDNsb3VfRlJiYTEwaGg3aDEtbk5OZW5Vdk9QbnJJbVpxaFgxb2Q2ckVpcENCUEd3QmFRMmQzOVU5bERhX1ljN2h3RXYzaGpMbWZLeWkzZEtxUG95enVRckRZUF9CLTNlWUpNME15Z2szbXVCWW54bmdfMGUtU3l0dURMdm5HbGN2SjNDbllXUlQ5RHpUTkFHcTI5c2pGQWJVWVZmLUVVa3ViQnRwNHp6Ym1wdlJpc09XWlJvaTBqRTZJZEF5NmVQdXdJUjAwUnJCa3pHTUE2NFhyY2t6VFJOX3E5RmVYNVdsa0NMWmJDdzVGb0s5eFlaSWkzczZqOHJUdU5rSXppV0lBeUtVbHJSWW5mbQ?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-02T20:45:08.000Z",
+     "seen": "2026-12-03T04:15:20.319Z"
+    },
+    {
      "title": "تبخر 500 مليار دولار خلال 4 أشهر.. لماذا انهارت أسهم شركات التعدين؟",
      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOQlVTeHppdjlsNG1ScnVkWjItOHljdDZpc01DUkhvaHJtLTNVcFgyRjJROUVjdC1qZ2M0Sy1jcjRBaG1IeWFPbHNMUjVmQWhUT1EtZ0Ntd2IxUUtUU3M2ZXNfQjRoeW92Si1XT3V5WkVMdEQ4aVJQOF81Q3B1aHpPM295aklRMjVod0IwbVNlSG1CY21hX3VmQ19mOEo1OHdvYVp6MGUtUDdlVTFJQWNLTkw1LVdLbE1CMVVzTlJaRENZWHlRM1Q4LXNXbnVDbzJib0pqTFBQTWhSa3AxRVp3MnZqWXh4Y1V4LWs0MGhWSTI5TExNYW5tdjdBVVFlc0t0d3F2LVZpek9TSkFIZ094WGJhTXdMOWQxMXpEbFBER2xCYTg4VEpkRTllWlhLX3VhcjExUl9aeEFGXzlKV0lxVA?oc=5",
      "source": "الجزيرة نت",
@@ -550,13 +558,6 @@
      "source": "العربية",
      "time": "2026-12-02T14:52:00.000Z",
      "seen": "2026-12-02T22:55:04.981Z"
-    },
-    {
-     "title": "البنتاغون: الصين اختبرت سلاحاً جديداً في الفضاء",
-     "url": "https://www.bbc.com/arabic/articles/cmp3v42rzn39o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-02T14:13:11.000Z",
-     "seen": "2026-12-03T03:35:04.511Z"
     }
    ]
   }
