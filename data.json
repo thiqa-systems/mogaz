@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:38:36.457Z",
+ "updated": "2026-12-03T16:48:37.041Z",
  "minute": [
   "أعلن الأعمال المصري السوري عن فتح آفاق واسعة أمام الشركات الاستثمارية، بالتوازي مع استهداف شركات في مصر تنفيذ خطط نمو طويلة الأجل واستقطاب علامات عالمية.",
   "شهدت الأسواق العالمية اقتراب الجنيه الإسترليني من أدنى مستوى في 20 شهراً أمام الدولار، بالتزامن مع تحركات في أسعار الذهب والأسهم وسوق التشفير.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 7,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-03T16:38:36.457Z"
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-03T16:48:37.041Z"
  },
  "markets": [
   {
@@ -27,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5709,
-   "change": 2.3,
-   "asOf": "2026-12-03T16:30:22.000Z",
+   "value": 5700,
+   "change": 2.12,
+   "asOf": "2026-12-03T16:39:41.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6518,
-   "change": 2.3,
-   "asOf": "2026-12-03T16:30:22.000Z",
+   "value": 6507,
+   "change": 2.12,
+   "asOf": "2026-12-03T16:39:41.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3774,
-   "change": 2.58,
-   "asOf": "2026-12-03T16:30:22.000Z",
+   "value": 3768,
+   "change": 2.4,
+   "asOf": "2026-12-03T16:39:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -63,36 +63,36 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0818,
-   "change": -0.37,
-   "asOf": "2026-12-03T16:39:33.000Z",
+   "value": 1.082,
+   "change": -0.35,
+   "asOf": "2026-12-03T16:49:33.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 91.14,
-   "change": -4.4,
-   "asOf": "2026-12-03T16:30:14.000Z",
+   "value": 91.13,
+   "change": -4.41,
+   "asOf": "2026-12-03T16:38:57.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
    "name": "S&P 500",
    "unit": "نقطة",
-   "value": 7404,
-   "change": 0.04,
-   "asOf": "2026-12-03T16:40:22.000Z",
+   "value": 7410,
+   "change": 0.12,
+   "asOf": "2026-12-03T16:49:43.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 54365,
-   "change": -7.65,
-   "asOf": "2026-12-03T16:40:21.000Z",
+   "value": 54130,
+   "change": -8.05,
+   "asOf": "2026-12-03T16:49:38.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -139,18 +139,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "مندوب فلسطين بالجامعة العربية يبحث مع السفير الروسي بالقاهرة تحضيرات الاجتماع الوزاري العربي الروسي",
-     "url": "https://www.elbalad.news/7204182",
+     "title": "بنك ناصر يصرف التعويضات لضحايا ومصابي حادث «دائري الوراق».. ويفتح فرع القاهرة الجمعة والسبت لتيسير الإجراءات",
+     "url": "https://www.elbalad.news/7204184",
      "source": "صدى البلد",
-     "time": "2026-12-03T16:37:47.000Z",
-     "seen": "2026-12-03T16:38:36.457Z"
+     "time": "2026-12-03T16:48:06.000Z",
+     "seen": "2026-12-03T16:48:37.041Z"
     },
     {
-     "title": "الاتحاد الأفريقي والكومنولث يبحثان تعزيز التجارة والاستثمار والتعاون في الذكاء الاصطناعي والأمن",
-     "url": "https://www.elbalad.news/7204181",
+     "title": "وزيرة التضامن توجه باستمرار عمل لجنة متضرري \"حادث دائري الوراق\" يومي الجمعة والسبت",
+     "url": "https://www.elbalad.news/7204188",
      "source": "صدى البلد",
-     "time": "2026-12-03T16:37:14.000Z",
-     "seen": "2026-12-03T16:38:36.457Z"
+     "time": "2026-12-03T16:46:24.000Z",
+     "seen": "2026-12-03T16:48:37.041Z"
+    },
+    {
+     "title": "عدلي القيعي يكشف موقف محمود الخطيب من إدارة ملف كرة القدم",
+     "url": "https://www.elbalad.news/7204190",
+     "source": "صدى البلد",
+     "time": "2026-12-03T16:46:08.000Z",
+     "seen": "2026-12-03T16:48:37.041Z"
+    },
+    {
+     "title": "غزة تستغيث.. اللجنة المصرية تكثف تحركاتها لإغاثة المتضررين من المنخفض الجوي",
+     "url": "https://www.youm7.com/story/2026/12/3/غزة-تستغيث-اللجنة-المصرية-تكثف-تحركاتها-لإغاثة-المتضررين-من-المنخفض/7642196",
+     "source": "اليوم السابع",
+     "time": "2026-12-03T16:46:00.000Z",
+     "seen": "2026-12-03T16:48:37.041Z"
+    },
+    {
+     "title": "بالتعاون مع «الشباب والرياضة».. صناع الخير تنفذ أنشطة مبادرة «تمكين» ببني سويف والشرقية",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBjNG5wQkE0RUpsV29zSnc0Y1RVZEdUakZhQWx2eWNBSUhVN2VTNk8xT29VWFE0WklxNDNHcVFxTlNtZ0NF?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-03T16:43:19.000Z",
+     "seen": "2026-12-03T16:48:37.041Z"
     },
     {
      "title": "بنك ناصر يصرف تعويضات لضحايا ومصابي حادث الوراق",
@@ -160,24 +181,10 @@
      "seen": "2026-12-03T16:38:36.457Z"
     },
     {
-     "title": "اللجنة المصرية في غزة تواصل حالة الاستنفار الميداني لمعالجة تداعيات المنخفض الجوي",
-     "url": "https://www.elbalad.news/7204180",
-     "source": "صدى البلد",
-     "time": "2026-12-03T16:36:18.000Z",
-     "seen": "2026-12-03T16:38:36.457Z"
-    },
-    {
      "title": "وزيرة التضامن توجه باستمرار عمل لجنة متضررى حادث الوراق يومى الجمعة والسبت",
      "url": "https://www.youm7.com/story/2026/12/3/وزيرة-التضامن-توجه-باستمرار-عمل-لجنة-متضررى-حادث-الوراق-يومى/7642187",
      "source": "اليوم السابع",
      "time": "2026-12-03T16:34:00.000Z",
-     "seen": "2026-12-03T16:38:36.457Z"
-    },
-    {
-     "title": "معهد ناصر ضمن أفضل 5 منشآت صحية بالجمهورية فى علاج الجلطات القلبية الحادة",
-     "url": "https://www.youm7.com/story/2026/12/3/معهد-ناصر-ضمن-أفضل-5-منشآت-صحية-بالجمهورية-فى-علاج/7642184",
-     "source": "اليوم السابع",
-     "time": "2026-12-03T16:32:00.000Z",
      "seen": "2026-12-03T16:38:36.457Z"
     },
     {
@@ -229,13 +236,6 @@
      "time": "2026-12-03T13:29:00.000Z",
      "seen": "2026-12-03T13:48:17.515Z",
      "impact": "يهم المستثمرين والمصدرين في مصر لمتابعة التسهيلات والمستجدات الخاصة برد الأعباء التصديرية والجمارك والمناطق الحرة."
-    },
-    {
-     "title": "بسبب تداعيات أمطار القاهرة الجديدة.. وزيرة الإسكان تستبعد نائب رئيس الجهاز وتحيله للتحقيق",
-     "url": "https://news.google.com/rss/articles/CBMi4wVBVV95cUxOMWRrcERNNFZpZllUa0prZW9aNTB5bHpVTDdUeEx2UWJVdjd6NkF6bVJWb0RRdkxRX05XVjFOMVJUOTltd0hSMHNHSlBBYUpiRWpCSGJrMUtMTW9JeE1IRVdLTjJ1QXlWQms4STFFZjdEZG56RGhXZ0VqU0NQVVZhMU84amZPd3l2U0wwYWRmbHdNRWFyaVJydVNYVXlIbnpaOE1ZdEcxN2h3bVZRbTFXVld5YXU5eUxtQVhmQV96Tk9SZlpaODRkRTJ4T1RVZnIwb3R2MExldkRYZDRsUUxCcjZiT0NTU2Y1UFRWMmJieGgyX2tmWDZmSnNUeHN6ak11dTd1bnJld2xxZVZtNUZDY2R5aUVMQjNrVkNfd0IxNkNQc1RMWk1CUEJJajVBRWFVSjN5Rk83cGswNnRYRnBZOWZRaldNRmZuMEhIcE5QeDUxV0pUemZvNTlSSENPamJZeS1RZDIyYmhUbkM2NEtoRnZEWlJnRThtLTJ5UmZhaE9SUjRBVjYyR29aN3lLbnlsT2lmTzZLLTNaTGtpak03S2E2SnFZN3dLNEJiZHl5ZVBlWjhOeFA4QjNQbjF4T0NFRGxvV25vc2t0QnYtN2Y4QnN2VmM1UlA0NXhRNld3WVZTMGhYZGZKbHMyTWdTYW9RR21INVpYSHl0bVlDcFNZN1RndFU0b21DWmsxZl9peUZ4a01kU0tXTlR2dnpFTXhfSFQ1ZVZpcHVrMzB3eTBFMldXUEcteFB0MmFjWHBTYTFUdXdKWXJMTVNVc2tjcExCanZOdjE3QkVPSHJFeVp4OG5YNHl6d1hORlp0RkQ2N2hLbVNvdnpLOVRhczBCS0xtYkk2WEd5RTJNbFlmSjZPVFI0cFVwTDlEZ19rTDRMdThRXzRwcmswVlFjRnU0YV8wNW5iUDJDOTFCRThCT0YyeFJWNEZQX0pKVWhLbl9Pc0VyTk5EU1JGLWhaMnp6c3J6bDJZ0gHoBUFVX3lxTE1Ocmp3YmNjNkl4WWJiVjhCdUpiRXpSUFdTSnFfM3RfQWgzaHJ1dDFWOEwwXy1nU1hnZlhiTWNoYXI2b0M4c2ROTXRndFlUNjgyUkU0Q1dndk9vMzNrY1loQ3BvUVNWMHJVbEFBaUhRUFVyTnVYVVpsRWxBRGJ3elRLMGUxQUM2UWJZOHVKVXE5Z19TRW1VeVRhX0F5MVlYMDE1aE5CaHVhZk9tLTRUdnR4eDc0UXo1ZVU2UWQ4TTF1UzIwU0d1c015YzRVNkVBdU1lT2JqbjZheTVlVUdXTjVqLTV4eGpyQ3dpOXlXSEM0bVdtQ3JzMmZKSWt1WV9oOENMcUFSQUhybThoMGNXcEVPdlhPTWVfZWpSLWcwYlFHaEZXdVFqV0FwbDAzS3d5NmpPRE1IT0F1ellqOGVLV1RrWEhZc0xpc0g5cVNPQnNoaTZWdGxiNmJIUWZTNHBkZmpoMmtjSlRZSUh3eHgwYzdNcGVIend2aEVzamdhV19PN3lzcEUtN29xQ0o3YlEwLVhJSVRaMWJrdkRfc3pDYkMtWnJfRUpVMEd2NFQxNVl2UlVJOGFHaFR0X29EQlhGTXJ1MF9jRWpaZ0p5ajBhNjZiQXFqNi0tSXhRZ2NoaTc3aGtUZWRQclV6OVlIMmNBUnY0SnlHa3Z4RVZienFsckRWQkJOeFl6UGJYMHJ3QU15dERhT0dydUFVWk1uempQcFp4aFpnT01yNElLUF8zbGg1TjBUWWgzaWNmbTlINDIzTnc2T092cHljTEVaeFBxNWYwQm1OZ3RKZ0lWUGFWY290YXlwWGVIVDdId0hwQzRwS1NPYUtLbzlBLS1pNXgzTTktSkdfbWYxRnRVR1ZaUTF1TGhKaDJUblMxMkt0c2QwRDlUczRsNnl6WnFKdXB2eE15bnhxVWFpUjVYRjFVMTV2eXJIeHFJbFNvMTNRb0dVdlhPUXo5OGdxbFpMS2c4ZFowLWhlekg2Uw?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-03T12:27:00.000Z",
-     "seen": "2026-12-03T16:28:36.606Z"
     }
    ]
   },
@@ -351,6 +351,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "فرنسا: التحقيق مع بسام الحسن المستشار السابق لبشار الأسد بتهم التواطؤ بجرائم حرب وجرائم ضد الإنسانية",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261203-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%A7%D9%84%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D8%A8%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D8%AF-%D8%A8%D8%B3%D8%A7%D9%85-%D8%A7%D9%84%D8%AD%D8%B3%D9%86-%D8%AA%D9%87%D9%85-%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%AD%D8%B1%D8%A8-%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-03T16:43:18.000Z",
+     "seen": "2026-12-03T16:48:37.041Z"
+    },
+    {
+     "title": "قفزة عالمية في عددهم.. ألمانيا موطن أكبر عدد من المليارديرات في أوروبا",
+     "url": "https://www.dw.com/ar/قفزة-عالمية-في-عددهم-ألمانيا-موطن-أكبر-عدد-من-المليارديرات-في-أوروبا/a-80134290?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-03T16:38:00.000Z",
+     "seen": "2026-12-03T16:48:37.041Z"
+    },
+    {
      "title": "الجزائر تنجح في إدراج فن الزليج في التراث غير المادي لليونسكو",
      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D9%8A%D8%A9/20261203-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D9%86%D8%AC%D8%AD-%D9%81%D9%8A-%D8%A5%D8%AF%D8%B1%D8%A7%D8%AC-%D9%81%D9%86-%D8%A7%D9%84%D8%B2%D9%84%D9%8A%D8%AC-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D9%8A-%D9%84%D9%84%D9%8A%D9%88%D9%86%D8%B3%D9%83%D9%88",
      "source": "فرانس 24",
@@ -370,13 +384,6 @@
      "source": "CNN بالعربية",
      "time": "2026-12-03T16:31:35.000Z",
      "seen": "2026-12-03T16:38:36.457Z"
-    },
-    {
-     "title": "وفاة الجراج الفرنسي ومصمم القلب الاصطناعي آلان كاربنتييه",
-     "url": "https://www.france24.com/ar/%D9%85%D8%AC%D8%AA%D9%85%D8%B9/20261203-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%AC-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A-%D9%88%D9%85%D8%B5%D9%85%D9%85-%D8%A7%D9%84%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A2%D9%84%D8%A7%D9%86-%D9%83%D8%A7%D8%B1%D8%A8%D9%86%D8%AA%D9%8A%D9%8A%D9%87",
-     "source": "فرانس 24",
-     "time": "2026-12-03T16:23:22.000Z",
-     "seen": "2026-12-03T16:28:36.606Z"
     },
     {
      "title": "عون ينتقد تحركات حزب الله.. والحزب يجدد دعوات الاحتجاج",
@@ -440,13 +447,6 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-03T13:52:56.000Z",
      "seen": "2026-12-03T16:28:36.606Z"
-    },
-    {
-     "title": "بعد أزمة أمطار القاهرة الجديدة.. وزيرة مصرية تعلن استبعاد مسؤول وإحالة الأمر إلى التحقيق",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/03/egypt-official-removed-post-following-new-cairo-rain",
-     "source": "CNN بالعربية",
-     "time": "2026-12-03T13:49:29.000Z",
-     "seen": "2026-12-03T13:58:18.226Z"
     }
    ]
   },
@@ -550,11 +550,11 @@
      "seen": "2026-12-03T12:08:18.054Z"
     },
     {
-     "title": "\"غوغل\" تطلق Gemini 4 Live.. محادثات أسرع وترجمة فورية بأكثر من 70 لغة",
-     "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNWG0yM3l4UmNVa3JDcnFJMTVxOGRrdHB3cF9xWGI3VkNva0FnM3I5eGdFLVl2SUFqZmR2TVRUSU5SUmZiMkNkeXFzR3pUWEJrYU5icnFiTWhpc2FzRk1LWGRRcWd6R3FJRWQ2cEVleEUxUzc0WmtmMmdsR1lmcHNROEhSb0xRaW0yZWc3VW4wZU80SDVGS1Y5WnZnQlVnVV9SWnQ0QWVCdUtIeWhRM3ZKT3dxd2NHX1NjaldIZlBWa1huQkJaUlFfUGp2WXhkekFoa3Q1OENUMmZ1ZWcxNmp2UDIxM0lpYWNBU0p5QlU0S1FtOTFOWmZoRGdRZ3N4RGZkdGZKbGlXWFhqZEdQMk5fREhjV0gyN1M2T1ZWR1RpanN0LW1jYV9aRGhTandzTWVHMTVyYjEyWmNJRDBmVU1QUUtfaG1FTlFTOERqSzRSbFFGZnhMSERvZFBIdkxZWnd2dWh4VE9SeGZaMU55MGY0aUo4dTdPWFVndURsSV93QW9Eb3RaX3hwd1JpRTk4TTd5UlVfalktX0MybldWUWtuOXJGbnJ0d3NHdFVGVndRUG9xT0E5dDFpZkc2Um91Q0FVcXfSAccDQVVfeXFMT2hiTFk0T0sxbVFFSDhEMVRWd1BWQ29mZW9qUTZtWnBhdXloZ1M2NFd3b19rSXBRLW1rVlRhQUhTbEhxQXcwM3lES2JhdUhJMDF3RWxEMVI0UzZKZlJTNEFVcGY1bVRabnJZM1NkNG9heHY5RGR5U0hZcTVxNWMzZmUyOGRnTjBGY3lhc1N2QzdfSDlBSEhpWUFIZzFGVlpkSUY5VE1kQWdLSkw2b0xfU3pFeXJGY2JXWTJWVTdCZkVXMHNXRGJDclNTa0JkYzNNeDZMSnJhOVI2MC1PNlRLRTBYZFNIeHlFeXpRclZWQWFRZ2FHV21zbGhHY3JpQ3lhNWZNTll1a2lXakNrWHptTVBLNFdMZUlkX3IxZEI1VU04MGstZE0zWl8yT0VwS2dGaWdtTGJpSFpEVG1XZjM4eHlmSVh5Z0YzZkkwY1JnZ2RFUmdnZUFLTVlJVm5ZSDhHY19CX244bDE1dFFEUUl6V09WcUhWY0RMSTU4QVlLMDJOQ2JOaGpQZUdBalB6RGp4QmFxTEd2SWdBa1ZSZk1qcjRhUGtXZENxdDdkQ05hYzdKYk91UTBxZ3o1RVdxWFJ5aGJHc0V5NmM?oc=5",
-     "source": "العربية",
-     "time": "2026-12-03T08:04:00.000Z",
-     "seen": "2026-12-03T13:28:18.182Z"
+     "title": "أخطار الذكاء الاصطناعي تصل إلى أنظمة التشفير والعملات الرقمية",
+     "url": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5348697-%D8%A3%D8%AE%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%AA%D8%B5%D9%84-%D8%A5%D9%84%D9%89-%D8%A3%D9%86%D8%B8%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%B4%D9%81%D9%8A%D8%B1-%D9%88%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-03T08:16:00.000Z",
+     "seen": "2026-12-03T16:48:37.041Z"
     }
    ]
   }
