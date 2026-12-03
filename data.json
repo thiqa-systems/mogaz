@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:35:04.772Z",
+ "updated": "2026-12-03T01:45:04.711Z",
  "minute": [
   "تتوقع الأرصاد الجوية في مصر انخفاضاً في درجات الحرارة وسقوط أمطار متفاوتة على عدة محافظات، مع صدور تحذيرات عاجلة حول طقس الساعات المقبلة.",
   "استقر سعر صرف الدولار مقابل الجنيه المصري في البنك المركزي بختام التعاملات وسط هدوء في سوق الصرف، بينما أعلنت شركة فوري الشراكة مع سبيكة لتسهيل الاستثمار الرقمي في الذهب والفضة.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-03T01:35:04.772Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-03T01:45:04.711Z"
  },
  "markets": [
   {
@@ -20,7 +20,7 @@
    "unit": "ج.م",
    "value": 53.8,
    "change": -0.22,
-   "asOf": "2026-12-03T01:31:50.000Z",
+   "asOf": "2026-12-03T01:43:29.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -29,16 +29,16 @@
    "unit": "ج.م/جرام",
    "value": 5554,
    "change": 0.94,
-   "asOf": "2026-12-03T01:25:06.000Z",
+   "asOf": "2026-12-03T01:36:05.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6342,
+   "value": 6341,
    "change": 0.94,
-   "asOf": "2026-12-03T01:25:06.000Z",
+   "asOf": "2026-12-03T01:36:05.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -47,7 +47,7 @@
    "unit": "$/أونصة",
    "value": 3670,
    "change": 1.16,
-   "asOf": "2026-12-03T01:25:06.000Z",
+   "asOf": "2026-12-03T01:36:05.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -63,18 +63,18 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0833,
-   "change": -0.23,
-   "asOf": "2026-12-03T01:34:33.000Z",
+   "value": 1.0832,
+   "change": -0.24,
+   "asOf": "2026-12-03T01:45:33.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 92.73,
-   "change": -2.17,
-   "asOf": "2026-12-03T01:24:54.000Z",
+   "value": 92.88,
+   "change": -2.01,
+   "asOf": "2026-12-03T01:35:05.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 59316,
-   "change": -0.51,
-   "asOf": "2026-12-03T01:35:05.000Z",
+   "value": 59503,
+   "change": -0.2,
+   "asOf": "2026-12-03T01:46:02.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -139,6 +139,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "قلق داخل المنتخب الأولمبي بسبب غياب اللاعبين عن المشاركة في الدوري",
+     "url": "https://www.elbalad.news/7203515",
+     "source": "صدى البلد",
+     "time": "2026-12-03T01:37:00.000Z",
+     "seen": "2026-12-03T01:45:04.711Z"
+    },
+    {
      "title": "الأزهر يوضح ضوابط امتحانات الطلاب المرضى والمكفوفين",
      "url": "https://www.youm7.com/story/2026/12/3/الأزهر-يوضح-ضوابط-امتحانات-الطلاب-المرضى-والمكفوفين/7640275",
      "source": "اليوم السابع",
@@ -170,13 +177,6 @@
      "title": "أبطالنا السكر.. مبادرة رئاسية لتخفيف معاناة الأطفال المصابين بالسكرى",
      "url": "https://www.youm7.com/story/2026/12/3/أبطالنا-السكر-مبادرة-رئاسية-لتخفيف-معاناة-الأطفال-المصابين-بالسكرى/7639127",
      "source": "اليوم السابع",
-     "time": "2026-12-03T01:00:00.000Z",
-     "seen": "2026-12-03T01:05:05.189Z"
-    },
-    {
-     "title": "نقيب الزراعيين: 3 مليارات جنيه قيمة المبيدات المستخدمة سنويًا في مصر",
-     "url": "https://www.elbalad.news/7203466",
-     "source": "صدى البلد",
      "time": "2026-12-03T01:00:00.000Z",
      "seen": "2026-12-03T01:05:05.189Z"
     },
@@ -403,6 +403,13 @@
      "seen": "2026-12-02T22:55:04.981Z"
     },
     {
+     "title": "احتجاجات لأنصار حزب الله لليلة الثانية في بيروت وسط تصاعد التوتر مع الحكومة اللبنانية",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yZ094UVdxbXRhSFVRSmoyem43UE8zcHdydGRiWmJ1elE3ODBCT0N6TVZYMXl3R25Ec01vU1ZzcVdxOWlfQk1CdzBsbjFFeW0xX2NsOXN3TUZXOUF5THfSAWNBVV95cUxNNldNNEl0WjJHOWFyRngzb2ZVWlNkMzZ5RjhPWGNBM3N6Zi1iNmJESGhsc090dDJnWE9VeUlFdGlHMzRucjNrUllGT3pQOURRRzJFNnZPWVRpbERKaEtlVWxiZ0k?oc=5",
+     "source": "BBC",
+     "time": "2026-12-02T22:41:52.000Z",
+     "seen": "2026-12-03T01:45:04.711Z"
+    },
+    {
      "title": "ليلة ثانية من الاحتجاجات في بيروت على خلفية ملف متفجرات حزب الله",
      "url": "https://www.bbc.com/arabic/articles/cmkgdk88qq1zo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -436,13 +443,6 @@
      "source": "DW عربية",
      "time": "2026-12-02T22:04:00.000Z",
      "seen": "2026-12-02T22:15:03.879Z"
-    },
-    {
-     "title": "مطالبات بالكشف عن وثائق إبستين تضع ترمب في مأزق جديد",
-     "url": "https://www.aljazeera.net/news/2026/12/3/%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d9%84%d9%83%d8%b4%d9%81-%d8%a7%d9%84%d9%85%d8%b2%d9%8a%d8%af-%d9%85%d9%86-%d9%88%d8%ab%d8%a7%d8%a6%d9%82?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-02T21:50:58.000Z",
-     "seen": "2026-12-03T01:15:04.643Z"
     }
    ]
   },
@@ -470,13 +470,6 @@
      "source": "الجزيرة نت",
      "time": "2026-12-02T19:48:59.000Z",
      "seen": "2026-12-02T21:24:44.098Z"
-    },
-    {
-     "title": "قل «لا» للذكاء الاصطناعي... 3 مرات",
-     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONTBtZTJWelk5Ukx4Yk9Iay1MX3RXRF9yWVlsR1B2VGVFeGdBdDZTRHdnd1Vqa0l1UjhPTGRZOUE1WS1rWWROYXVpeWIzRU96OWZDdmpTOEM5c0U1Mk85OTh6Z1VpQmRlWjlFbGZTc3RRUUlON0ZBTG9YYi1oOXQ0UUhENWVwREZ2dm5EWDdid3VEYURXZ0RJdmhraFhqWFZRZWl6bWFMTVc3SUhZUXNRNmNVOC0xaEdRa3NUTW1CN1VuamloZVhqSkJBNkQ0aHN1aVJkUllfNXBxdk9NUkEtYzQtR0pOVnlKZklmZWxjdVM2cDMzVDVLell4YTJfY3RPUnQtaDRvRzdTS25fQ0dSVlVxQ3k5SHBYdWd2ckxldlc5dw?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-02T18:39:26.000Z",
-     "seen": "2026-12-01T22:41:55.063Z"
     },
     {
      "title": "السعودية: الحوثي يتباهى بقصف المدنيين.. ويجب ألا يفلت من الحساب",
@@ -550,6 +543,13 @@
      "source": "العربية",
      "time": "2026-12-02T14:38:00.000Z",
      "seen": "2026-12-02T18:24:43.876Z"
+    },
+    {
+     "title": "تقرير: روسيا تساعد إيران على تطوير صواريخ عابرة للقارات",
+     "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPRURnNG9jMWV3MDlITUhLMjUwTVdaSFYyZURNS3pLblBLOHlqMXpyakN6eDljVmM5M3VMV3VQUTBxdGQwLVhSWDBhN2tqVmphZkZwbzZ2T2tBYjZfcnZzX0IwSndSUHpSdzdRYmhhM09ENUUwR0UyWE5Gb0ppUXNwdGhXZ1BMZGRjLUFTMUd2MjRncU1HMjN4RUZfbFZCTDVfZ0poWVVPS1RPRk43RzB1ZVJWMFZSc3RVSkotSG9oLXhUQzJySjA2ZU1mR2dFMTFUQXlieTVKN2NWZXNfTktXWFpnby1ScW5NVU5BZDNCSzJtekNZdGZxWjNCNFMwM3BqSThtX1RqU3QzZTZrWGNZQUd1UlROYnN3VlVSOXJWZW1XRXlGRlNxS1V2Vk0xX2d2Q0kyNVlvWjQyUURXcTllVkRTcWVOejgybVNoVWRSelVSWWlzNXlUenBCbE00Rnlrb3gteTdScDRBOXFrRGlSZm9SYXpaV0hBMWlPRkNBSWRLbWlVQW94VnB2ZTNrMjU1ejdrWVl3clVjNlVlbWZkU1ItV3hudlNlRmp1enBldENQczQzSWV2aNIBvgNBVV95cUxOYTQyWTJJN0t4ZjExWldQQ05DRE9qWGVPcGhFWWlOa01zNTVzeGRka0xPRzBKUS11NV9OaHY1RUlYUE5QXzRrdk80cGctZERnTVR0YjdkXzc1cFAzb1pYNWE0RE12T2g5LUJBSmhtQkx4ZlRnYXNkME5nR3NFTDFQZzQxZ3J5ZmtYS2hNZ0ZTWmNZMTI1TzcwcnNYSW1ldWdzeDFaRzhuYlFsb0FXb3BISTBlMWpSRGltUHJqWmVMZEZqdlFrM2FjRjJIWjBKUHltS09hcHdhaEVZVXBseGZZUklYNXJmMy1qdU5YN2JocWR2dTdCOXFTaHBOblRTZnpLMHJMWnJBLVFiVlZMcDRJX3BSQWhTUHJCUnoySDBfY1JrRU9GelplUUtWTDA5eFFteTVpSTlJRnhmdE9hdDZXLURhaTVfUnNreU9YQ1NraXZSb2NlaGh1ZGo0Q2JqRWZ2d2dDVTAybmJ5V2lsZW5DaTRVOTR4M3Z0TDJNdVU5eXlwekstVzNnTzhVQ2hoZm1xS1ZsNzVDSnpFd0dhSkVJQ05sRjllUzV3cDctTVBRdzRVRXBFeHMtTHdoZFRIZw?oc=5",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-02T14:28:33.000Z",
+     "seen": "2026-12-03T01:45:04.711Z"
     }
    ]
   }
