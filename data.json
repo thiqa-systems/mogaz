@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:48:55.332Z",
+ "updated": "2026-12-03T23:58:55.566Z",
  "minute": [
   "نشرت الجريدة الرسمية في مصر لائحة جديدة لمواجهة الاحتكار والتلاعب بالأسعار، بالتوازي مع متابعة مستويات أسعار صرف الدولار في البنوك المصرية.",
   "على الصعيد الإقليمي والدولي، أعلن الحوثيون تنفيذ عمليات داخل السعودية، بينما رد المصرف المركزي الإماراتي على إجراءات أمريكية تخص فروع بنك باكستاني.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 6,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-03T23:48:55.332Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-03T23:58:55.566Z"
  },
  "markets": [
   {
@@ -27,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5675,
-   "change": 1.68,
-   "asOf": "2026-12-03T23:38:50.000Z",
+   "value": 5682,
+   "change": 1.8,
+   "asOf": "2026-12-03T23:48:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6479,
-   "change": 1.68,
-   "asOf": "2026-12-03T23:38:50.000Z",
+   "value": 6487,
+   "change": 1.8,
+   "asOf": "2026-12-03T23:48:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3752,
-   "change": 1.96,
-   "asOf": "2026-12-03T23:38:50.000Z",
+   "value": 3756,
+   "change": 2.08,
+   "asOf": "2026-12-03T23:48:58.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -63,9 +63,9 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0817,
-   "change": -0.38,
-   "asOf": "2026-12-03T23:48:31.000Z",
+   "value": 1.0815,
+   "change": -0.4,
+   "asOf": "2026-12-03T23:58:31.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 52945,
-   "change": -10.06,
-   "asOf": "2026-12-03T23:48:50.000Z",
+   "value": 52918,
+   "change": -10.11,
+   "asOf": "2026-12-03T23:58:56.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -139,6 +139,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "إطلاق إنذار الخطر في السليل.. وبيان عاجل من الدفاع المدني السعودي",
+     "url": "https://www.elbalad.news/7204591",
+     "source": "صدى البلد",
+     "time": "2026-12-03T23:54:50.000Z",
+     "seen": "2026-12-03T23:58:55.566Z"
+    },
+    {
      "title": "\"فوكس\" يضع 3 شروط للمشاركة في الحكومة الإسبانية.. الهجرة على رأسها",
      "url": "https://www.elbalad.news/7204597",
      "source": "صدى البلد",
@@ -150,13 +157,6 @@
      "url": "https://www.elbalad.news/7204590",
      "source": "صدى البلد",
      "time": "2026-12-03T23:40:59.000Z",
-     "seen": "2026-12-03T23:48:55.332Z"
-    },
-    {
-     "title": "هبوط تاريخي.. بوتافوجو يودع الدوري البرازيلي بعد عامين من المجد القاري والمحلي",
-     "url": "https://www.elbalad.news/7204592",
-     "source": "صدى البلد",
-     "time": "2026-12-03T23:40:13.000Z",
      "seen": "2026-12-03T23:48:55.332Z"
     },
     {
@@ -231,11 +231,11 @@
      "seen": "2026-12-03T18:48:37.524Z"
     },
     {
-     "title": "مدبولي: الأزمات العالمية تتيح فرصًا واعدة لزيادة الصادرات المصرية",
-     "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxOcFgzMGl3UENRd0xZaHZjTFhWMEJPYlhWU0V3YlE0Rjd2elZobVV2NGhKMVduc1VSYzNnUUhfWmpIRGVpdHZGeHBuWVdIekRaQlJGVkFjQlRHQXhVeDZyemh3and1U1lfX2g1NUVnRDJRQlFfU1JpT2dYRTZuVmY0VDJVbFRMU091UmUydDVUMmtiaUEycDJ1djhqVWxZWFo1MjExaFVDNXA2c1VzRFBNM2lwWWFDQ3VuMG81RjcxaUZHLTFkZG5md19DSkJ6R1pXM3dlZXQ3eFdzY094cDZVR1ZIN3YweUYtbHo3NmFTdUJCSXBtWHJWQ1dJWmRlaVdIY3pLMEVsVmwzajZfRUIxZUhaUzN2VElrTDVUMUgzNEZDMTA5d2hQeWpsVTNqQzBDbFFzX0dlYk5meFVrYi1SVERacWZaSlNMVnRmMnBHYzRWVGFLZFQzV3VsdjN2WkhZbVU1RW11VUxTUEtOWWVndVRhVWVtYnhPS21jRm1sSjh6eHNwQ2dZZ3JaWjZRdEp3d1FXdVZkOW5uMnRKMlNYcWxEbGI3QXBfeGt4RHo1dFVxZjFlem82eWVMQmFWc21TVFc4ZGxmN05PRlF6akNmSVZGamVqSmE3V2lvd1JGMEpLQmdKaGVncjBacDRld2lnWTF2ZjdmSGtRbDVCekpxcTFOWjVSMmVMeHhyU0hCMTdrVlZRLUkzM1hhd1RtVm5pU1V3Tm9HT3VFenVPVV81MXExVHhvb29j0gG-BEFVX3lxTE53WEZ4N2xaWlZIcGQ3aDZUeDN1dTQzWmpXWXo0QWxVamo4alRZcFc4UlBCeXl3bktBZ29sSk1jR19jOWRYOHJQWnA5RGhiWi1vQ0tnRk5xcks3NFJvQ3JHb1o2SWZwUnpkTk0tbm1pOVZITlN5SndrVVAxWWxHelp2dzJxTEEwYi12SURaYXFXcHYyRk9tU1dra3pGeks0c0s3SU81b3Zzb0hkaGwweGJpZ0x4eTRNVHR6Q3NjZTR5SGFpalZZc21uUEpqRGZfdlo0VHh5d3VISUplNUVDX1lKSmU1aHdLdFg5SHNVbDh6WlB6VHpldGhQdVJuUFhlekVBZURPZ0FsRUd0ODBpdTlvOG00ek94VWRKaHA1R3ZQRkVkQ0lUTFlPZFZXR1Q4YTRRYUI1QmtKZnFvVElidE5rSGVtNElDa3ZzcFZPQjJvVkoyN3pNS1pvc2NyT2ZIZmNLdEgtUmxqR3VZQ2RyQjVPSkhmTzdmUlkyYkZ3TDdoWHdCWXdua3FrOEs1UEl6ZW91eHZQTFdJR0l6R3htbVpLMEpoMVEyT0FVMGUxY3BjTm9xSW45b1Y3TWtRSloyRHdUQno0YU44ZWF2RlVxSmx2dHRIcW1mRjdGRFpvaFBEUGp1OGpDZlNNQXJCcE11N1pxYTUweE5TWlJCdmlKUHU3UHZhbWJtUnYtU016SVN5TDJaSmlYdnl4T0RNTVh3WXVIUHVHTzZQa3VrUnpCN0V6SXcwVkt2LU9jOWNTU3c?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-03T17:33:00.000Z",
-     "seen": "2026-12-03T17:38:36.840Z"
+     "title": "10 كيلو طين في الشيكارة الواحدة.. استياء بين تجار القليوبية من «تراب البطاطس» و«التموين» تتوعد المخالفين",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TMUZrUmF4LWk3bDNic1VpVHlZWlRrMkZMR0RTT3R0aWp2Rkp3bzYyS0VzU2R0bjFwcGF3bDZjUXdORzFTX0Rrck9McU1QQ3hjTVlCVVg1TE5UbFBzSE5N?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-03T18:38:00.000Z",
+     "seen": "2026-12-03T23:58:55.566Z"
     }
    ]
   },
@@ -555,17 +555,6 @@
    ]
   }
  ],
- "failed": [
-  {
-   "section": "egypt",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "tech",
-   "feed": "www.bing.com",
-   "error": "no items"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
