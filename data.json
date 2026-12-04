@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:01:49.523Z",
+ "updated": "2026-12-04T20:11:49.981Z",
  "minute": [
   "تتنوع الأخبار بين قرارات محلية مرتبطة بالطقس والتموين، وتطورات اقتصادية وتكنولوجية عالمية.",
   "تقرر تعطيل الدراسة في محافظة كفر الشيخ لسوء الأحوال الجوية، بالتوازي مع نشر مقارنات حول أسعار الذهب وصرف الدولار.",
@@ -9,7 +9,9 @@
   "at": "2026-12-04T19:51:49.723Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 6
+  "impacts": 6,
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-04T20:11:49.981Z"
  },
  "markets": [
   {
@@ -25,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5769,
-   "change": 1.12,
-   "asOf": "2026-12-04T19:51:48.000Z",
+   "value": 5775,
+   "change": 1.21,
+   "asOf": "2026-12-04T20:02:23.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6587,
-   "change": 1.12,
-   "asOf": "2026-12-04T19:51:48.000Z",
+   "value": 6593,
+   "change": 1.21,
+   "asOf": "2026-12-04T20:02:23.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3807,
-   "change": 0.95,
-   "asOf": "2026-12-04T19:51:48.000Z",
+   "value": 3810,
+   "change": 1.05,
+   "asOf": "2026-12-04T20:02:23.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -61,36 +63,36 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0833,
-   "change": -0.1,
-   "asOf": "2026-12-04T20:01:34.000Z",
+   "value": 1.0832,
+   "change": -0.11,
+   "asOf": "2026-12-04T20:11:34.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 91.62,
-   "change": -1.42,
-   "asOf": "2026-12-04T19:51:08.000Z",
+   "value": 91.48,
+   "change": -1.57,
+   "asOf": "2026-12-04T20:02:06.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
    "name": "S&P 500",
    "unit": "نقطة",
-   "value": 7291,
-   "change": -1.55,
-   "asOf": "2026-12-04T20:01:53.000Z",
+   "value": 7292,
+   "change": -1.54,
+   "asOf": "2026-12-04T20:12:23.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 48681,
-   "change": -7.73,
-   "asOf": "2026-12-04T20:01:50.000Z",
+   "value": 48433,
+   "change": -8.2,
+   "asOf": "2026-12-04T20:12:18.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,6 +139,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "لجنة دولة التلاوة تشيد بتألق إبراهيم الكحلاوي: تلاوتك تُدرّس",
+     "url": "https://www.elbalad.news/7205389",
+     "source": "صدى البلد",
+     "time": "2026-12-04T20:08:20.000Z",
+     "seen": "2026-12-04T20:11:49.981Z"
+    },
+    {
      "title": "وفاة 23 مهاجرا أفريقيا إثر غرق قارب قبالة السواحل التونسية",
      "url": "https://www.elbalad.news/7205385",
      "source": "صدى البلد",
@@ -148,13 +157,6 @@
      "url": "https://www.elbalad.news/7205387",
      "source": "صدى البلد",
      "time": "2026-12-04T20:00:37.000Z",
-     "seen": "2026-12-04T20:01:49.523Z"
-    },
-    {
-     "title": "طريقة عمل بودينج البطاطا الحلوة.. حلوى شهية بمكونات بسيطة",
-     "url": "https://www.elbalad.news/7205344",
-     "source": "صدى البلد",
-     "time": "2026-12-04T20:00:00.000Z",
      "seen": "2026-12-04T20:01:49.523Z"
     },
     {
@@ -244,6 +246,13 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "سعر الدولار بين المركزي والبنوك الخاصة.. تفاصيل مستويات الشراء والبيع",
+     "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxOYUFBQUgwQXRlallsREpDcnlpOXExSFFzbmtVTjZnbE5IUkZfVmNiSjNVTkJXelh0SFlGZGF2ZGx2YTBVSHhOSVM4WmZYNGlOckJ4b0tLS0gyeC13Z25DLW1MaFRZWlZWOGZfWm1BM2ktYkY2X21Hd3lBb2Q3bGhMd2xEQnE1dmswZWhrV3pkU3M2d3Rkc0lvVlZRUTUyT2E5QUZJYXd5YTVlYXo2eWdXTjNsZG96bjV4RVhrUmRwa01tVHFEb3VyT2xMaUFYUVc5aGVlUzI3ZC1qMU9QXzdxU3AzSmV1VjFSanQwY2cyZWZlR1I0Z0FzOTRjTV9MSUR0NzBRMmRjUnQzaE5TV2lJblk5cGhNQm84S3ZrektHMXZiUXV2YWxUUmp3ZGxTYnZMei1fX3h2bE5iel9QS3Q3dzBGSWR2N3lRRE1rSTJkbUhNSldJclRtM2R5WldhaWZFQzRqcHkwLUp6Z2pGZ0FNdEpOQ3VrZnNrZG5uYm5XVTlOX2NJYzlpR1BjcUljV0FmT2UwZlZCX2lzRU1iM2thVjJ6dTJLbDFDV1JBTEpZaTYxM0R2ek1RU3hKU084enJxaWVYT3gwVGY0ZHB2SWdWenVralFDUTA4d1Utb2VGTkR4TkFnblU2ZFU4WlVabGtjQVdoWHBSWldrU2IxRml4cFJxMXBRVFNvUHBibXVBT1Z5RHVQMll3SnhpZFgxZDZub1JJeVhyWmxHTVAxUEk3RDFYLVFMd9IBsARBVV95cUxOMU52ckxFQWIzVEZSbVlUZEJOMjBPNlMzTGFtTFpQWEEyNzVHTXVJTWpkNHhQb0l2S0VjT2VvQzUwZTNIX1Ntb3ZhYTJkeTc3aTd0VGJQS1U2bEdsU1dncGJkcXlCZDVUTlZhUEJ6S2NUVVFFV0d3elM5cV8wa1E4aElMUWlHVktNSlZLdUpCZUJQOGhlS2lTTFNGX3QyUjdPRG0tVG9pemU5cXdYQzkxcHRKQkV6S2dIOG9NemdUQWdQcE0zcGU0WkZTNXlhbVhaWHV3Zk0zVklzeVZkV3JCbTIzVGtjOG45YWN2eWVUcUY2ampGYWpRN3E1WVNmY3NadWxHTXc1MzJyeWNMS1RmckxOcUhqTTBKbHk3THYtdU1IZm5WR3hPcTVsMFBQanEtbko3b2dOQ2o4NXQ0cGg0eVV0dVlRcmpnMTM0RXNzVmw5eXcxcExtZnluSm5iRlptUlJ5RnJHTF9xN3kxVUw5d1hnLUo3aHZ2VjAtalF1UWljcEJTZjRxRWExb0R6dkpnUnlfdkVsamJOS291Tm9wSUs4R3NCZUNwdUVrQWRYZkdtMXNiQzFpaFZiYTNhVDI5VVVLS2QwQW9wU044RFlrVDVVQU9LT0FFM0swNHVPaDVLb0pjRmxVbEI2YmxodzdHNUpBaUxleFZVTDl4Q0UwUnBYWFBSSnFxUmdfRXRjc1gwUG9zcDR4Z3M5YWR6N1dKVWNnaFQ1UnRxLWlVUkN2Vw?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-04T20:00:00.000Z",
+     "seen": "2026-12-04T20:11:49.981Z"
+    },
+    {
      "title": "الدولار يمتص صدمة الوظائف الأمريكية ويقلّص خسائره.. والأسواق تحسم رفع الفائدة!",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxQnhKNWE3OFRaUXBDUHlGdFNHVVFIOS1WN3JtOXNsZGl5aDRMaFNOVFNfY1N0blpBdU9CVWxncTUxZjdpYjlLLUgzQk5OQ2xGb01hY0I1UXlqRWZnLUVhOU9paGNBQkk?oc=5",
      "source": "Investing.com",
@@ -281,19 +290,10 @@
     },
     {
      "title": "أين تشتري الدولار بأقل سعر؟ الإسكندرية يسجل 53.87 جنيه للبيع",
-     "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQdkRua3kzb3p5UW9kWWZvNV90cGE4NlVjWW4tNnJzMjN4TGNfbXR4U3I4YXFDUXZmR2RHNFMxTUx0aUZIMU0tczF3bEc1ZGdncHZUZEZtUUpJR0hqcVFGM3JaNWNwNXJUNlI3M1hmY2p2UXA3M19FYUQ2YkNYbFFvd2d4b05zekNScjBoM0RHdG81LTJLWFhDQ0Q5MFAzVjU0NS1WOTBsOFl1eTRqQ0lfNmwtalZScTZqTWpKQzhXUzR6RnFhMWItcjAwZUhNNzdFckQzY0pEWTExdll2Y3hxN3I1ZU5HOVpqa2l2OWw0clpTNjM2NXlzQ2J2NGRxRjJTYUF1enBiYUcybVVXWXFtMjd2VXRFZDVUR0JJeGhkZ0I5Rkw3WXBHVkd1TGN2VXZja2NHeVFTb0xydkUwZTlDRDlDMDFCc21BZ1ptUlRzMFNaclBPeTBCSk15a3Uya2pHbVZNM1R6SFNweFNlU2VNenBzdGsycUVYd3pYLUpRaXJ0MDRiWFoyVjB0V0tOaGRxdC1HRlNHTF9HRzlvX2xuSjMwU3l1Y3VLTFRn0gGmA0FVX3lxTE9uOWZiUThqMlpiYW1xT2xyTkRTNFZhalZkZC1KT09UeEtET0dyLUFlem1tWmtHaktBRDVmZm9uT0g1MEdKc0I4QW9hWWt2WGFLcndIcjJyWXhCeWdoOGwxSE95YzhWWEY4dkpnb044RGlybjVwTFhGMzFwY0gwUWtXSDlIbEVZeUdvYUlndWVqMDBqZkk4WnJaMF82X0licGt5Y2dvNmVoUGJ0a09aaVpqMVpmaG9hNVROeWZRdWdOUDlTdU12bFRKX2JyaWdjMkljbXY0NlBIOHFVbG1xeWU3MjNfcWc1Wk9CWVdScUtTQUJ3SHdTbWczbXV5dE51Sjg1ckdpeXB6YThIOGxMb1BIdWstTkFkOUg5WkIxamZDMnkzaDhOX3pxemU5eGdjOEpzYkFjTmdYX041SHQzakVtVUZPdjY3b2x3VWI2bTZpc3Raam5rYW4yc0xWZnA4NmNoMFh5cmEwY3BzVXlfMDNXRFBBRmQxLUlaSnRnOWpsLXhUQmZNajRoSHhtYmp1OXdNaDhDeEl6cXJ3WjRDdW9zTmhGMGhB?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPbjlmYlE4ajJaYmFtcU9sck5EUzRWYWpWZGQtSk9PVHhLRE9Hci1BZXptbVprR2pLQUQ1ZmZvbk9INTBHSnNCOEFvYVlrdlhhS3J3SHIycll4QnlnaDhsMUhPeWM4VlhGOHZKZ29OOERpcm41cExYRjMxcGNIMFFrV0g5SGxFWXlHb2FJZ3VlajAwamZJOFpyWjBfNl9JYnBreWNnbzZlaFBidGtPWmlaajFaZmhvYTVUTnlmUXVnTlA5U3VNdmxUSl9icmlnYzJJY212NDZQSDhxVWxtcXllNzIzX3FnNVpPQllXUnFLU0FCd0h3U21nM211eXROdUo4NXJHaXlwemE4SDhsTG9QSHVrLU5BZDlIOVpCMWpmQzJ5M2g4Tl96cXplOXhnYzhKc2JBY05nWF9ONUh0M2pFbVVGT3Y2N29sd1ViNm02aXN0Wmpua2FuMnNMVmZwODZjaDBYeXJhMGNwc1V5XzAzV0RQQUZkMS1JWkp0ZzlqbC14VEJmTWo0aEh4bWJqdTl3TWg4Q3hJenFyd1o0Q3Vvc05oRjBoQdIBpgNBVV95cUxPbjlmYlE4ajJaYmFtcU9sck5EUzRWYWpWZGQtSk9PVHhLRE9Hci1BZXptbVprR2pLQUQ1ZmZvbk9INTBHSnNCOEFvYVlrdlhhS3J3SHIycll4QnlnaDhsMUhPeWM4VlhGOHZKZ29OOERpcm41cExYRjMxcGNIMFFrV0g5SGxFWXlHb2FJZ3VlajAwamZJOFpyWjBfNl9JYnBreWNnbzZlaFBidGtPWmlaajFaZmhvYTVUTnlmUXVnTlA5U3VNdmxUSl9icmlnYzJJY212NDZQSDhxVWxtcXllNzIzX3FnNVpPQllXUnFLU0FCd0h3U21nM211eXROdUo4NXJHaXlwemE4SDhsTG9QSHVrLU5BZDlIOVpCMWpmQzJ5M2g4Tl96cXplOXhnYzhKc2JBY05nWF9ONUh0M2pFbVVGT3Y2N29sd1ViNm02aXN0Wmpua2FuMnNMVmZwODZjaDBYeXJhMGNwc1V5XzAzV0RQQUZkMS1JWkp0ZzlqbC14VEJmTWo0aEh4bWJqdTl3TWg4Q3hJenFyd1o0Q3Vvc05oRjBoQQ?oc=5",
      "source": "اليوم السابع",
-     "time": "2026-12-04T18:00:00.000Z",
-     "seen": "2026-12-04T18:21:49.439Z",
-     "impact": "يمس المستثمرين والمواطنين المهتمين بأسعار الصرف لمعرفة أقل أسعار شراء الدولار في البنوك."
-    },
-    {
-     "title": "خبير: وصول معدل النمو الاقتصادى لـ5% يعكس قدرة الدولة على الصمود أمام الأزمات",
-     "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQaVZrVTJ2MXZIeDFRWS1DcE53YkRjRG5GQTNtbUxlYnJUZW9BR0xxT3FRdjMtV09YYmM3eS03cXE5TEFPbkg0N3c2dDcyaUhUbV9heGo2dXZudU5VTVU2Qmp4UGN4WmU2NC0zRVJlZ25QRDdidTAxSkZudldxVVRlbi1BUmFUMlUyU082dEoxUmx0UXNCM0NzSDJIMlJ3UU5MTl9ZMlZ5clRSTENHOHY4NnRvMUUtMW5NV2NJVnhGb0RUMHo0T1hHcUlkT3FSMF9oLVZHLU1DXzU0Z1JXUUtoTVlSbE9xSUhnS0t1TDlNYkh5ampJaU45QVF5LUJuS3NKSFhEdFdvRTJSXzdlQWRGSkNYNm5ESUgtRFZBRHdCWmc2ZjUxTTJSSkh2UG5wTTlJakdpU1g0d0JlWVg1bm53RkhiZWdVeFJ2WEIwMVdaRGRwZjBpNnVJYmRMTFpaaXdGZWdnbG9fX0dtdU82LWNLcGhQaDc2YnV5cnZGdGJ2MWtNWk8yX1dVWlBFLW9hb2NIc2pUaHhRdEE1cU9LTXJIdWlkSGxoeHRRRWVJMFRra3YxZVhObVprSmcyd2RxLS1qTFBuU3o4UFNIZXlFVC1j0gHKA0FVX3lxTE1tZlVJVmlaTl9HRGlXNkhDaFJrR3Y2VENVVVl4bGhtZWdRYmRPODl6SDdqeUFMNVA2RTcwMmw1cHhuUVEtRkFMMjBmVVB1NlJjOFV6NnJVQVhlT2treUFadnVZZDdWUjVNMVNCWVdhNEVHRy03eGxEV2JMUURBNEw0S01PeXJFb01ZcGRaV1Y3cU4xR0g5bnBIemNQckVUREhoejljamdFMkdvdl9uMldqWTdjWUpVaGpFNkpnTkpoVHVvNzRSOHlVVlJ6WlFScE5nWnBUb01vQXFyR21VdlcyTjM2cnNKMG53U1J3eUFDM2dpaWtrOXU1dktHdVN4SHBqcmJheEtRVEtJSjZhcFgybGVPeTROQ3k4UmRNQ1Y1eHF3VHdrLXdPWW1ZUnF2QTdtdFJiTmhBSWc1bjBDU0plbmdjb1lEbU51Z0ltSEI3TzBOYmF3SktLeHVyckI2bmhOZ0RFSDFWT0tWdTNFZ0xaNnhyVExHLXpsMGhjTnFrQi1PR3phUm1CUUVaaFFVZ0hQcmFMNVZPbWpSaHJ2UlpRdTFUWDNWRzV4RUdjWUUtQkx1RmVuNUk1Q0Y4bFRkcW96YkhXMXhSSzVR?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-04T18:00:00.000Z",
-     "seen": "2026-12-04T18:11:15.206Z",
-     "impact": "يهم المستثمرين للتعرف على المؤشرات الاقتصادية العامة ومدى تعافي بيئة الأعمال."
+     "time": "2026-12-04T18:06:17.000Z",
+     "seen": "2026-12-04T20:11:49.981Z"
     },
     {
      "title": "مصرف أبو ظبي الإسلامي يسجل أقل تراجع في سعر الدولار خلال أسبوع.. 75 قرشًا",
@@ -352,6 +352,13 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "بعد عقد من الجيرة.. عائلة عراقية تصبح السند الأقرب لزوجين ألمانيين",
+     "url": "https://www.dw.com/ar/بعد-عقد-من-الجيرة-عائلة-عراقية-تصبح-السند-الأقرب-لزوجين-ألمانيين/a-80146492?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-04T20:05:00.000Z",
+     "seen": "2026-12-04T20:11:49.981Z"
+    },
     {
      "title": "العراق: عشرات الآلاف من أنصار الصدر يحتشدون في بغداد دعما لمساعي حصر السلاح ومكافحة الفساد",
      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261204-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D9%81-%D9%85%D9%86-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D8%AF%D8%B1-%D9%8A%D8%AD%D8%AA%D8%B4%D8%AF%D9%88%D9%86-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AF%D8%B9%D9%85%D8%A7-%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D9%8A-%D8%AD%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D9%88%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF",
@@ -436,13 +443,6 @@
      "source": "العربية",
      "time": "2026-12-04T16:51:00.000Z",
      "seen": "2026-12-04T18:21:49.439Z"
-    },
-    {
-     "title": "أنوار الـ\"حانوكا\" في برلين.. أكبر شمعدان أوروبي أمام بوابة براندنبورغ",
-     "url": "https://www.dw.com/ar/أنوار-الـ-حانوكا-في-برلين-أكبر-شمعدان-أوروبي-أمام-بوابة-براندنبورغ/a-80144919?maca=ara-rss-ar-all-1125-rdf",
-     "source": "DW عربية",
-     "time": "2026-12-04T16:48:00.000Z",
-     "seen": "2026-12-04T17:01:15.115Z"
     },
     {
      "title": "سوريا.. قتلى في \"حادثة التسلل\" وإصابة مروحية إسرائيلية",
@@ -564,32 +564,6 @@
    ]
   }
  ],
- "failed": [
-  {
-   "section": "economy",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "economy",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
-  },
-  {
-   "section": "world",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
-  },
-  {
-   "section": "tech",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "tech",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
