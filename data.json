@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:01:50.069Z",
+ "updated": "2026-12-04T23:11:50.208Z",
  "minute": [
   "تناولت الأخبار متابعة لأسعار صرف الدولار والذهب والتغيرات في الأسواق المالية المحلية والإقليمية.",
   "على الصعيد المحلي، شهدت مصر صدور تعليمات حظر صيد زريعة الأسماك بدون تصريح وتسليم مركبات جديدة لمتضرري الوراق.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 1,
   "impacts": 6,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-04T23:01:50.069Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-04T23:11:50.208Z"
  },
  "markets": [
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 45901,
-   "change": -13,
-   "asOf": "2026-12-04T23:02:03.000Z",
+   "value": 44220,
+   "change": -16.19,
+   "asOf": "2026-12-04T23:11:51.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -160,6 +160,13 @@
      "seen": "2026-12-04T23:01:50.069Z"
     },
     {
+     "title": "برلمانية: القاموس الإشاري الرسمي يعزز حق ذوي الإعاقة السمعية في التواصل",
+     "url": "https://www.elbalad.news/7205499",
+     "source": "صدى البلد",
+     "time": "2026-12-04T23:00:00.000Z",
+     "seen": "2026-12-04T23:11:50.208Z"
+    },
+    {
      "title": "الوادي الجديد: خطة شاملة لتطوير مستشفى الفرافرة وسد عجز التخصصات الطبية",
      "url": "https://www.elbalad.news/7205497",
      "source": "صدى البلد",
@@ -167,11 +174,12 @@
      "seen": "2026-12-04T23:01:50.069Z"
     },
     {
-     "title": "حكم طلاق الزوجة وتعمد إخفاء الخبر عنها.. دار الإفتاء تجيب",
-     "url": "https://www.elbalad.news/7205455",
-     "source": "صدى البلد",
-     "time": "2026-12-04T23:00:00.000Z",
-     "seen": "2026-12-04T23:01:50.069Z"
+     "title": "رئيس الوزراء: تطوير الإعلام على أسس الكفاءة والتميز والريادة أولوية",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBseW1JaGdEaS1BX21rUFhla2dUWnl1OUhiOFhBcElEeDBEX0swc1NZNTc0WER6RU9sRS1INGYxX0RSSE1E?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-04T22:56:44.000Z",
+     "seen": "2026-12-03T22:58:55.528Z",
+     "impact": "يهم العاملين والمهتمين بقطاع الإعلام لمعرفة التوجهات الحكومية في تطوير وسائل الإعلام."
     },
     {
      "title": "أخبار 24 ساعة.. تسليم 13 مركبة جديدة لمتضررى الوراق تنفيذا للتوجيهات الرئاسية",
@@ -180,14 +188,6 @@
      "time": "2026-12-04T22:00:00.000Z",
      "seen": "2026-12-04T22:01:49.714Z",
      "impact": "يهُم المستفيدين من متضرري الوراق لمتابعة تسليم المركبات الجديدة واستلام حقوقهم تنفيذاً للتوجيهات الرئاسية."
-    },
-    {
-     "title": "رئيس الوزراء: تطوير الإعلام على أسس الكفاءة والتميز والريادة أولوية",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBseW1JaGdEaS1BX21rUFhla2dUWnl1OUhiOFhBcElEeDBEX0swc1NZNTc0WER6RU9sRS1INGYxX0RSSE1E?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-04T21:26:44.000Z",
-     "seen": "2026-12-03T22:58:55.528Z",
-     "impact": "يهم العاملين والمهتمين بقطاع الإعلام لمعرفة التوجهات الحكومية في تطوير وسائل الإعلام."
     },
     {
      "title": "عمرو أديب: لم يحدث استجواب حقيقي في مجلس النواب منذ عهد مبارك",
@@ -245,11 +245,25 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "سعر الدولار اليوم السبت 5 ديسمبر 2026.. تعرف على أسعار العملة الأمريكية في البنوك المصرية",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAtQ1VaOWhaMzVRaTRPMzhqQ2xBOU9KdHUtSlNRaVEwV0prUzNIcVQ3RnJOdXFBMk5XbERJN1YyLXdyaGFi?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-04T23:08:31.000Z",
+     "seen": "2026-12-04T23:11:50.208Z"
+    },
+    {
      "title": "سعر أعلى دولار في البنوك الآن",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9zZHJuZVNSczlNdk1RbHktZUs0VzNSNHZvd0VuSjQ3SDNCQjZHQjFENlBrOEJteWVFM3c2UjdadTVwQWhEdmdz?oc=5",
      "source": "صدى البلد",
      "time": "2026-12-04T23:00:00.000Z",
      "seen": "2026-12-04T23:01:50.069Z"
+    },
+    {
+     "title": "سعر الذهب اليوم في مصر السبت 5 ديسمبر 2026.. استقرار عيار 21 بعد هبوط 45 جنيها",
+     "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxOdl9faGR3aGpMY1BiTlJxeVlxeGxmUnBlNVhrelJMZzJvQlFxOVpfWk5DQTlrT3dTU05ONXozMGQzSTVJak9KYkhCSVI4bkMtc1lTUkRNbWpQU29rYzVtT2RhcGxNallEWkt4ZVp5YzV3emxTcUZKcjhmTU4waFhVXzBVNWpnN1JWOHNNc1hxeTk1NTZFQUF0V0w0M2g3Z3JQN3Nzbll6dFFjMU1IUkc4WnBPaUQ1WjBxUUI5T0FBQTY2SnpUYS1iWGZzR3p0TldEbWtGRDNxM1ZJREl5QVFpcUlCejM4T3lKLURveElFYUhRYUFVZ004UzBLZTVJREdEXzRMdldkWW56U3R6T3JTYXZEOEZKZ2ZqVWxoZ25ucjMtUm01VEo5YWgxbTJmTVBKNVQyZ3pwMzV4eU5RbElFblNROXhZbWpfbGVMSXhwT00yeUFoY1pOTWgzZ0tsUDNpdnI5NVp2U2FQUTktSnBJRnRSSGtCZVVKeHlYRERrcFFkamtkTlpnR3N0VDDSAYcDQVVfeXFMUFZJd01ybDI0Y2NJbUdNYXFrVnAtMWpOSC1GUFFPU29hRmJPQXhhWlRZRDY2Rk95a3RvOXhZRnVYNHI4Q2dOcHhGcDJQSzNiNXVFRFhMdUhTZ3lNZkRWOElJOVhyUlVCSC0zbDhRMEpnclVsWDQxdVlYUEtTNkk2TEFQYndHQ18wQThvSWdPX3VNWUFYdnhvcG5ndWt6SzVGRG90ZnNPVWt5WnFwSFByWXF1XzdpUmRibnRKY3dKaTRMaDg3ZDh1X2FESGRvdUxibHJfMi1xR0RGZ1djN0N4amhDMUxtcUkwYXBkeV9tZ1V3MkFnV2RGWXZoaWNCdzE2WVlpanN1NV9ackZ3dlhEOFNXQ3Jkd3YxYjBCTW9uMHRjejRQekxqNVJHeklfay1sVW5VNkZ0M3VRZ215N29XWWs2X1Q1c2FweV9OTVoySWVCUXF5eThBVFJXZC1PVTdKM1JNLXhCRkNCVS1MazA3WXg2bnBSY05Md3pfRkN1ajRqUDVpemNIZw?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-04T23:00:00.000Z",
+     "seen": "2026-12-04T23:11:50.208Z"
     },
     {
      "title": "سعر الدولار السبت 5 ديسمبر.. تعرف على أسعار العملة الأمريكية في البنوك",
@@ -289,13 +303,6 @@
      "time": "2026-12-04T20:44:06.000Z",
      "seen": "2026-12-04T21:01:49.931Z",
      "impact": "يهم قطاع التكنولوجيا والشركات الناشئة لمتابعة مبادرات تعزيز التنافسية في السوق."
-    },
-    {
-     "title": "سعر الدولار بين المركزي والبنوك الخاصة.. تفاصيل مستويات الشراء والبيع",
-     "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxOMU52ckxFQWIzVEZSbVlUZEJOMjBPNlMzTGFtTFpQWEEyNzVHTXVJTWpkNHhQb0l2S0VjT2VvQzUwZTNIX1Ntb3ZhYTJkeTc3aTd0VGJQS1U2bEdsU1dncGJkcXlCZDVUTlZhUEJ6S2NUVVFFV0d3elM5cV8wa1E4aElMUWlHVktNSlZLdUpCZUJQOGhlS2lTTFNGX3QyUjdPRG0tVG9pemU5cXdYQzkxcHRKQkV6S2dIOG9NemdUQWdQcE0zcGU0WkZTNXlhbVhaWHV3Zk0zVklzeVZkV3JCbTIzVGtjOG45YWN2eWVUcUY2ampGYWpRN3E1WVNmY3NadWxHTXc1MzJyeWNMS1RmckxOcUhqTTBKbHk3THYtdU1IZm5WR3hPcTVsMFBQanEtbko3b2dOQ2o4NXQ0cGg0eVV0dVlRcmpnMTM0RXNzVmw5eXcxcExtZnluSm5iRlptUlJ5RnJHTF9xN3kxVUw5d1hnLUo3aHZ2VjAtalF1UWljcEJTZjRxRWExb0R6dkpnUnlfdkVsamJOS291Tm9wSUs4R3NCZUNwdUVrQWRYZkdtMXNiQzFpaFZiYTNhVDI5VVVLS2QwQW9wU044RFlrVDVVQU9LT0FFM0swNHVPaDVLb0pjRmxVbEI2YmxodzdHNUpBaUxleFZVTDl4Q0UwUnBYWFBSSnFxUmdfRXRjc1gwUG9zcDR4Z3M5YWR6N1dKVWNnaFQ1UnRxLWlVUkN2V9IBsARBVV95cUxOMU52ckxFQWIzVEZSbVlUZEJOMjBPNlMzTGFtTFpQWEEyNzVHTXVJTWpkNHhQb0l2S0VjT2VvQzUwZTNIX1Ntb3ZhYTJkeTc3aTd0VGJQS1U2bEdsU1dncGJkcXlCZDVUTlZhUEJ6S2NUVVFFV0d3elM5cV8wa1E4aElMUWlHVktNSlZLdUpCZUJQOGhlS2lTTFNGX3QyUjdPRG0tVG9pemU5cXdYQzkxcHRKQkV6S2dIOG9NemdUQWdQcE0zcGU0WkZTNXlhbVhaWHV3Zk0zVklzeVZkV3JCbTIzVGtjOG45YWN2eWVUcUY2ampGYWpRN3E1WVNmY3NadWxHTXc1MzJyeWNMS1RmckxOcUhqTTBKbHk3THYtdU1IZm5WR3hPcTVsMFBQanEtbko3b2dOQ2o4NXQ0cGg0eVV0dVlRcmpnMTM0RXNzVmw5eXcxcExtZnluSm5iRlptUlJ5RnJHTF9xN3kxVUw5d1hnLUo3aHZ2VjAtalF1UWljcEJTZjRxRWExb0R6dkpnUnlfdkVsamJOS291Tm9wSUs4R3NCZUNwdUVrQWRYZkdtMXNiQzFpaFZiYTNhVDI5VVVLS2QwQW9wU044RFlrVDVVQU9LT0FFM0swNHVPaDVLb0pjRmxVbEI2YmxodzdHNUpBaUxleFZVTDl4Q0UwUnBYWFBSSnFxUmdfRXRjc1gwUG9zcDR4Z3M5YWR6N1dKVWNnaFQ1UnRxLWlVUkN2Vw?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-04T20:02:16.000Z",
-     "seen": "2026-12-04T22:01:49.714Z"
     },
     {
      "title": "البترول: إطلاق تقييم ربع سنوي للعاملين لاكتشاف الكفاءات وإعداد القيادات",
@@ -340,14 +347,6 @@
      "source": "BBC عربي",
      "time": "2026-12-04T18:22:32.000Z",
      "seen": "2026-12-04T18:31:49.746Z"
-    },
-    {
-     "title": "مصرف أبو ظبي الإسلامي يسجل أقل تراجع في سعر الدولار خلال أسبوع.. 75 قرشًا",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBwNUNXQWhTMk5fMEpOSk5HWFozTFFPWjdMeEUtdmxEaFBVcjNrb0F1NmFTQ0ZqeHRYc0Z4Xzg2bUF1S1F3?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-04T17:53:37.000Z",
-     "seen": "2026-12-04T18:01:14.752Z",
-     "impact": "يهم المستثمرين والمتعاملين في الأسواق المالية لمتابعة أحدث التغيرات في سعر صرف الدولار داخل البنوك."
     }
    ]
   },
@@ -427,6 +426,13 @@
      "seen": "2026-12-04T20:41:49.998Z"
     },
     {
+     "title": "المحكمة العليا الأميركية تجيز تنفيذ حكم الإعدام بحق نضال حسن",
+     "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOWTdKdkRFdmUyVnNXRk1xRzhNcDVYUjhiOUxzaUpnVDMxcS1rb3N3ZGM2ZW9sWUxHdmoyNzhJTTFuUGlzeDU3Q09FWjlEbTc4TEhrd2tMSjlQMGZ6M2ZUWkt4Mmw2YlFNaVNvemdUSi1vMlVUZTdNTjNqbGgtSTBvbnRLQnI3MnRHMGFjZkFsOUNEWDVsV0psUlMxWC0ycG5maXBEZ253NlVadEFJZndsV21rRW50dS1xWnEtZkRTakRSVk5FMU1nenpEVEd2RkZYYVZsVnBjV29ZLUdFOGotWVZpTzB4WkFIRGV4V2E0dmkyY2NHNUdBWlM0NWpLSUwxS2UyM1FOdjdHLUxLR295X3dTd2VrUURoRl9vbzRtelVBUTV5NFJPeU1VeHZraWFLQ0dJSkZMQXk3UDZVaXVLSGU1UGN5WkNTWmhxV2twTnpldUxjTWJYNmk3ZHhTRGN3VDRkOHRDMGI2QU93YzVobXBkTy1NUHd3UkdXUkFrUjVvSWJES2U2NWZkbjhWVFo2ZTdtRDljVWh0NWktRjRpXzlSZ01jWXBHelkwd2UwZjEzbFllSC1tXzg3cF96TExvMUxvRG5wTXRLLWxxbUYwejg4OExfQ2ctdkdFVWFCQVlnYUtLYUozaEFXZkVqdHFRVy13NHZwZ3hrWi0td3FEcjU4a3V0TkVLMWxvRTRBVnF3UmdyVWViaWFzX1c4WU9CMUVKaEJn0gGrBEFVX3lxTE9kYmVRMVV6SnFfbHVySnNIUFNiNi1KRm5Pamkzb1pkV1B1NUxMdnc1alV2WnpEcnBoaWVrY1hfRmdTS1g1NkZKcXMxZmJIQVlRTmlMdGFOVU9LUmkyMUw0TU5Wd21NeGdJX1VMQTVwMFhscFVOUk9PaXBTMmpWQms2bDNlSXBZb3hJaWFrc1YxSHNnV3pjWmtVT3JJUWd0bTJWV2FsaG9xMy1iRDRpaTV4cW54LUoyYUxRRTREcWlTaGZNNXBScUt3QUxWRWRpTlV0WXJEVU50YTRwc3B0bnVEMzNQRHBRWEY1bC1jMkRxN051TFNxTmlfUXB6bk9WM3NGeGUwckVRLS1WczlnNUJPLWJsZ185d21MX0NNX3lKdjNURmFlSG92a253VS1VUmE4eXJ4ZlV1YXlXbUNFdW1wUDg1RWphZGtjWFM1X1lGOEdYaUt1cldWanEzcHdMSzM0TVNfRkt2NTBLdmRrVkNiX3R3Nk9rTlUtOW1vcVJkZHVFUlRjR0g5RkZDU0VaalEtamgwVTBZMHU2UEVDWjJMVFJRSmtvZmFHWkVFYnQ5V3BxbC03dHdYdVNzUFBJMi11bU0wOFlab2FnV0FsME82VjBmQlNJbFdMODBBWXZ5b3lITUVTTmhybUdTdk9LTkRvVEdQLUZFcDFvOEpJZ3BSbnZMVTVwVGpWckloWkZiVnNuYU1mOUszc1BDdGxKdXFNdDZQR0ZSYXUtYw?oc=5",
+     "source": "العربية",
+     "time": "2026-12-04T20:16:00.000Z",
+     "seen": "2026-12-04T23:11:50.208Z"
+    },
+    {
      "title": "القمة التركية الأفريقية في طرابلس.. جدل الموعد يكشف عمق الانقسام الليبي",
      "url": "https://www.aljazeera.net/video/2026/12/5/%d8%a7%d9%84%d9%82%d9%85%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d9%83%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a9-%d9%81%d9%8a-%d8%b7%d8%b1%d8%a7%d8%a8%d9%84%d8%b3-%d8%ac%d8%af%d9%84?traffic_source=rss",
      "source": "الجزيرة",
@@ -446,13 +452,6 @@
      "source": "الجزيرة",
      "time": "2026-12-04T19:34:30.000Z",
      "seen": "2026-12-04T22:51:49.756Z"
-    },
-    {
-     "title": "فرنسا تصعد ضد روسيا بسبب \"تلفيق محادثة\" بين ماكرون وبرنهام",
-     "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxPdVNjRWRpU3MxckNYb2FHWDJleTV0WFRXdXpSLXpaemNETkJ2R3hNY2hQUGRZQ0o5cVZPZFV5Y05pNlE5M0l4TU9BWm85b0pjRE1aRXlCYTVGRDE2Tm1MSlZDV2prRFNodmJIRFhZSU9sUlNObjVDWG1HMlowUnRrN3Q2dVVSaVhISkJPaHdCSTdWZS01SG5qWGJjQ0RPUWRYQ3RZM29weUJ3RE1zMi1vazVsWU1oRGJTUWVuRE9TTmlKcDlKakNNSU9wcFliQV91SkxjSGVTcVJFLTZidG03NHhMbTRFMjlRSGFaclhyREZFRVYwTG42dDJ4ajNhcU5BUk1IUEdRSGN4SHgwc0wwaVNxZnppanJ4d05TS21kRVlCSURIMFNYRUN3OUs0TGxCMFlHeEtEN2x1TmREZWUxY2FNSnpZempMZS03cEVUdndkQlBCYXZnenExcE50NXdob19fMzdzTWFjWUgycFBNT1lXVG45dzQ0WnJydWh4WThlZS1mMFJYY0NTZy1MVTh6Y2pHZlRJVlJ1aS15SUJKYVZoR2ltdExkNkt1UnhyTDVkMXNJcmFyWktoTE5RYVFLOHfSAccDQVVfeXFMTWdIMHJZT3hSTGVQM3Y5YTNRVVpiYV84ampVak9WUnBDVGF5TjBDM01ySk5YNnNLVjFaZkNFelZ2dU1uekViOHhDRGd1T3Zmel8tdjRwSlhYYWo2RU1vMzJ3YkZPN01rMnZjRjU5VUxpeWxkMTVYdndjc3VSRU1uZ2Z3dndKSVhFdjY1NmI4SUVqYWlwc3h3YV8tU1JsRG1wWVFLOUNIV3RCdS1RYndoSF9rTjRqb2RUclppMFFLcnpRU3NJRjFHbkd2NXhXV1d1empmdExrQ0NUQWc5M2hVN3Rld291U0hxandodzNyNjM0d0xWRUxBWHRQaGhVenZhWGhvY1BaWWRDdzhEXzNOTHlqRmhDbUNVLUFxX3JBNDdRUmNtMDVCc3M4QkszeTI1aVNLelY0SmgzZjBGOUVKMy02dWxacjVjZk50ZUtYNXNoVEVzWHRNYml1ZXRnVFJqMmlpbUR5dXBaTkZESUFqOU9TVHZKSThQdDczU1lMaUc1X1htNGpOTUJ5dE1DVlNOMnMzMkJEQnZNbkRFTGJldWhSVGoxcXJkNGY5TE1IN3hLUWRTZm1vWFZaUU5wSy0ta2NCMjlna1E?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-04T19:32:21.000Z",
-     "seen": "2026-12-04T22:01:49.714Z"
     }
    ]
   },
@@ -461,7 +460,7 @@
    "title": "تكنولوجيا",
    "items": [
     {
-     "title": "اعتصامات لمؤيدي حزب الله في لبنان مع تصاعد المواجهة بين الحزب والحكومة",
+     "title": "مواجهات بين مناصري حزب الله وقوات الأمن في بيروت وقيادي في الحزب يهدد بـ\"قطع يد\" من يتعرض لسلاحه",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kSF9zUlNTNmZGRXN5aGdWcVhEbW1HSGtza3h6THNTX0p5azlWX2NWc01sMmhYUlMzQnQwaTRYMkhiYzFHalFRZFhUSFZ0Zi1zNkM5TENEcEN1ZEllRVHSAWNBVV95cUxOZnMwcG1OelJlTWJ4ak9jdFRBTVFOaC1aNlkxZHNZdlNDNVcwd1VpaEFUNDh1UTRNek5Zb0djb3Qtbk9ZUEhJOHBCME1nWVF6ZUpPbDAzbUYtbC1PSVJKZzJLT3c?oc=5",
      "source": "BBC",
      "time": "2026-12-04T21:36:59.000Z",
@@ -571,18 +570,13 @@
  "failed": [
   {
    "section": "egypt",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
-  },
-  {
-   "section": "world",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
+   "feed": "www.bing.com",
+   "error": "no items"
   },
   {
    "section": "tech",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
+   "feed": "www.bing.com",
+   "error": "no items"
   }
  ],
  "marketErrors": []
