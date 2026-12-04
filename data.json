@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:39:42.365Z",
+ "updated": "2026-12-04T07:49:42.482Z",
  "minute": [
   "تتابعت الأخبار الاقتصادية في مصر حول متابعة أسعار صرف الدولار أمام الجنيه وتوزيع المحافظ الاستثمارية.",
   "شهدت الساحة الإقليمية والدولية تطورات أمنية وسياسية تحذر من تصاعد الصراعات وتأثيراتها.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 1,
   "impacts": 8,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-04T07:39:42.365Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-04T07:49:42.482Z"
  },
  "markets": [
   {
@@ -28,27 +28,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5551,
-   "change": -2.7,
-   "asOf": "2026-12-04T07:30:06.000Z",
+   "value": 5549,
+   "change": -2.74,
+   "asOf": "2026-12-04T07:39:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6338,
-   "change": -2.7,
-   "asOf": "2026-12-04T07:30:06.000Z",
+   "value": 6336,
+   "change": -2.74,
+   "asOf": "2026-12-04T07:39:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3664,
-   "change": -2.83,
-   "asOf": "2026-12-04T07:30:06.000Z",
+   "value": 3663,
+   "change": -2.86,
+   "asOf": "2026-12-04T07:39:47.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -64,18 +64,18 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0812,
-   "change": -0.3,
-   "asOf": "2026-12-04T07:39:31.000Z",
+   "value": 1.0807,
+   "change": -0.34,
+   "asOf": "2026-12-04T07:49:31.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 89.56,
-   "change": -3.64,
-   "asOf": "2026-12-04T07:30:10.000Z",
+   "value": 89.45,
+   "change": -3.76,
+   "asOf": "2026-12-04T07:39:17.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -91,9 +91,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 51274,
-   "change": -2.82,
-   "asOf": "2026-12-04T07:40:08.000Z",
+   "value": 50811,
+   "change": -3.7,
+   "asOf": "2026-12-04T07:49:46.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -140,25 +140,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "فريق طبي بمستشفى الولادة بأسيوط ينجح في استخراج لولب رحمي مفقود ملتصق بالأمعاء",
-     "url": "https://www.elbalad.news/7204693",
+     "title": "عقد الاجتماع الثامن للحوار الأمريكي الأوروبي حول الصين في بروكسل",
+     "url": "https://www.elbalad.news/7204722",
      "source": "صدى البلد",
-     "time": "2026-12-04T07:38:13.000Z",
-     "seen": "2026-12-04T07:39:42.365Z"
+     "time": "2026-12-04T07:48:30.000Z",
+     "seen": "2026-12-04T07:49:42.482Z"
     },
     {
-     "title": "بيروت تشتعل لـ الليلة الثالثة.. مواجهات بين أنصار حزب الله والجيش اللبناني بسبب ملف المتفجرات",
-     "url": "https://www.elbalad.news/7204699",
+     "title": "ألمانيا تعتزم تزويد أوكرانيا بأنظمة دفاع جوي إضافية",
+     "url": "https://www.elbalad.news/7204715",
      "source": "صدى البلد",
-     "time": "2026-12-04T07:34:39.000Z",
-     "seen": "2026-12-04T07:39:42.365Z"
+     "time": "2026-12-04T07:47:58.000Z",
+     "seen": "2026-12-04T07:49:42.482Z"
     },
     {
-     "title": "أمطار علي الإسكندرية مع استمرار حركة الملاحة بالميناء",
-     "url": "https://www.elbalad.news/7204702",
+     "title": "إسرائيل تغرق تحت ضربات العاصفة.. سيول وفيضانات وأمطار تتجاوز 100 ملم",
+     "url": "https://www.elbalad.news/7204717",
      "source": "صدى البلد",
-     "time": "2026-12-04T07:34:00.000Z",
-     "seen": "2026-12-04T07:39:42.365Z"
+     "time": "2026-12-04T07:44:58.000Z",
+     "seen": "2026-12-04T07:49:42.482Z"
+    },
+    {
+     "title": "وزارة التضامن تفتتح معرض \"ديارنا للأثاث\"بالمنيا وبنك ناصر يقدم التسهيلات",
+     "url": "https://www.youm7.com/story/2026/12/4/وزارة-التضامن-تفتتح-معرض-ديارنا-للأثاث-بالمنيا-وبنك-ناصر-يقدم/7642465",
+     "source": "اليوم السابع",
+     "time": "2026-12-04T07:44:00.000Z",
+     "seen": "2026-12-04T07:49:42.482Z"
     },
     {
      "title": "وزير الخارجية يلتقي نظيره العماني في مسقط لبحث تعزيز العلاقات الثنائية",
@@ -170,13 +177,6 @@
     {
      "title": "الأوقاف تفتتح 20 مسجدا اليوم الجمعة بـ11 محافظة",
      "url": "https://www.youm7.com/story/2026/12/4/الأوقاف-تفتتح-20-مسجدا-اليوم-الجمعة-بـ11-محافظة/7642150",
-     "source": "اليوم السابع",
-     "time": "2026-12-04T07:00:00.000Z",
-     "seen": "2026-12-04T07:09:23.740Z"
-    },
-    {
-     "title": "دعوة قبل 30 يوما.. جدول زمنى لانعقاد المجمع المقدس فى اللائحة الجديدة للكنيسة",
-     "url": "https://www.youm7.com/story/2026/12/4/دعوة-قبل-30-يوما-جدول-زمنى-لانعقاد-المجمع-المقدس-فى/7638125",
      "source": "اليوم السابع",
      "time": "2026-12-04T07:00:00.000Z",
      "seen": "2026-12-04T07:09:23.740Z"
@@ -336,12 +336,11 @@
      "seen": "2026-12-03T23:38:56.076Z"
     },
     {
-     "title": "أقل سعر دولار في البنوك الآن",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9TNmJnWElaV3JBNXZUWmN4eW9EWHVMeUhIdXg3OEYzMkQwZ0xNbXJ3OEVkY0s4ZFRfazB1RHBiV0VrWEIzSDNj?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-03T23:02:00.000Z",
-     "seen": "2026-12-03T23:08:55.361Z",
-     "impact": "تتيح للأفراد والمستثمرين في مصر مقارنة أدنى أسعار صرف الدولار المتاحة في البنوك لاتخاذ قراراتهم المالية."
+     "title": "للمرة الأولى.. رقم قياسي لعدد المليارديرات في العالم",
+     "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxPUXdUM29WdTdMZUNQX0t1Zkk4OTRHQ3U0Vkw4eEFvSzBJWlJsMjFqb2FuczhXTFJqS2NsWHc1YXRHUWdQSWx2amVxZ3hLWmtRdjlrZklRbGJVbFZCeEItN3J2cWlzQXNId2NXUmZVR2NLZWZJNzREWS1CeHZybzJIZUpxd1RIT3pSZVFhV2VpZVE3WFpQS0tieVhfYjE1VFdpY3RJcXRXYlhRbGpDb2lWNmNqaVlTX0tBZXo1SU4zLTgyWl9HRmN2aS05SWRaQi1mTlhCZmllY3JPNklYenFReFdDMHpRbWhEZy14VVhhZHVVMERROEpESG02TG05aG40V0pJbGxoejNHZE1PMVE1LWhYVzdfR002dk1ndG5qaVkzVzV6cU5EeDc3QmpzYUpjXzg3dERsZWwtWFVGbUxzNDBXRHRkcUx4eEkxeTgybmdiVzRlbzQxU0pTS01TU01JUTJ0bGs2bXJnUDh4aEhMVXFjNVI5YWJiazJIZ1R5bXZSYktTLXF0d1BpZkZrS2x5NEpwWTRVRnBtWGRmNUtHM3poQjBiZG5jSWRJOdIBsgNBVV95cUxNTlQ1cm9Xd3ZiVUg1N2VBUHg3VWFFb1h4TFJ2T1U3WFJGQkxBdFk0NzVEZFJWbjA0QkVja0RubzdCNUVNbjE5Ulp3X1RHa25Zclg2Z2lRR0g2dXNlbURBa05JZXh2R3BWVFRBX3VoRXk5Y3JLcmVkS3pkTzBlb1Z5cGNFOEEyNW9xMzZNNzVkWm5LdEZ0RUVRWXU0dlpleUNqR3BhRURpenRfVE5oNk5QTGhxUFRtUHVLWGQwQzVuOWM1SXNTb1RWSDlxSXdEaVJzRUgzT1J0ZTdtZUVFU0E0ZVdzVnJ2Zlh3WGJLbHY0UnNWSjhjMFNseF9WSXZkVzU3dDdJTVBrTF9CS25NMnc1ak5pWjdaemxBQUphLVZtbUdqTUVaNTJUcWRpWk1GZXMtUl9YeGtLVUtSaDFmLUthQUN4YnZhLWNKVjlPSmhpcEtkWFBNcUYwQ1VZdWNDZmlPbWttbnNXckYtd0w0ZXZQUnZ0T2g3elE1dlRnazFpRTZoYV9MZm5OelA3YUlTcUdjdFBkWXZDZHJUZTdTSTFJVC04aTRvTjBveXNKVmRMa0Z0UQ?oc=5",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-03T23:12:44.000Z",
+     "seen": "2026-12-04T07:49:42.482Z"
     }
    ]
   },
@@ -355,6 +354,13 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-04T07:37:42.000Z",
      "seen": "2026-12-04T07:39:42.365Z"
+    },
+    {
+     "title": "إيران.. رايات الحسين والانتقام وصور القتلى بجولة CNN بمدينة ميناب",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/04/iran-revenge-flags-minab-cnn-tour-city-exclusive",
+     "source": "CNN بالعربية",
+     "time": "2026-12-04T07:33:46.000Z",
+     "seen": "2026-12-04T07:49:42.482Z"
     },
     {
      "title": "\"صلاة موحدة\".. حشود في بغداد تلبية لدعوة الصدر",
@@ -411,13 +417,6 @@
      "source": "CNN بالعربية",
      "time": "2026-12-04T05:09:37.000Z",
      "seen": "2026-12-04T05:19:23.507Z"
-    },
-    {
-     "title": "“لن نغفر لأمريكا أبدًا“.. CNN تدخل مدرسة ميناب التي دُمرت في غارة دامية قبل أشهر",
-     "url": "https://arabic.cnn.com/middle-east/video/2026/12/04/v206465-iran-school-destroyed-memorial-pleitgen-digvid",
-     "source": "CNN بالعربية",
-     "time": "2026-12-04T05:05:54.000Z",
-     "seen": "2026-12-04T05:09:24.368Z"
     },
     {
      "title": "62 قتيلا في أعمال شغب بمنطقة بابوا الإندونيسية",
@@ -554,6 +553,12 @@
    ]
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "egypt",
+   "feed": "www.bing.com",
+   "error": "no items"
+  }
+ ],
  "marketErrors": []
 }
