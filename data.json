@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:41:14.411Z",
+ "updated": "2026-12-04T16:51:14.859Z",
  "minute": [
   "تتابع الأسواق في مصر تحركات سعر الدولار وتأثيره على الذهب وهيكل الدين الخارجي.",
   "استعرضت الحكومة المصرية استثمارات البنية الأساسية وقانون ذوي الإعاقة.",
@@ -10,7 +10,9 @@
   "at": "2026-12-04T16:31:14.686Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 6
+  "impacts": 6,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-04T16:51:14.859Z"
  },
  "markets": [
   {
@@ -26,18 +28,18 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5723,
-   "change": 0.31,
-   "asOf": "2026-12-04T16:31:20.000Z",
+   "value": 5722,
+   "change": 0.29,
+   "asOf": "2026-12-04T16:41:27.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6534,
-   "change": 0.31,
-   "asOf": "2026-12-04T16:31:20.000Z",
+   "value": 6533,
+   "change": 0.29,
+   "asOf": "2026-12-04T16:41:27.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -45,8 +47,8 @@
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
    "value": 3776,
-   "change": 0.14,
-   "asOf": "2026-12-04T16:31:20.000Z",
+   "change": 0.12,
+   "asOf": "2026-12-04T16:41:27.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -62,36 +64,36 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0839,
-   "change": -0.05,
-   "asOf": "2026-12-04T16:40:30.000Z",
+   "value": 1.0841,
+   "change": -0.03,
+   "asOf": "2026-12-04T16:51:30.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 91.31,
-   "change": -1.75,
-   "asOf": "2026-12-04T16:31:02.000Z",
+   "value": 91.5,
+   "change": -1.55,
+   "asOf": "2026-12-04T16:41:13.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
    "name": "S&P 500",
    "unit": "نقطة",
-   "value": 7332,
-   "change": -1,
-   "asOf": "2026-12-04T16:41:20.000Z",
+   "value": 7327,
+   "change": -1.07,
+   "asOf": "2026-12-04T16:51:31.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 50713,
-   "change": -3.88,
-   "asOf": "2026-12-04T16:41:15.000Z",
+   "value": 50606,
+   "change": -4.08,
+   "asOf": "2026-12-04T16:51:27.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -138,25 +140,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "قرعة كأس ملك إسبانيا.. ريال مدريد يواجه أفيلا وبرشلونة ضد سرقسطة",
-     "url": "https://www.elbalad.news/7205175",
+     "title": "الجيش الإسرائيلي يعلن إصابة مروحية تابعة له بنيران أسلحة خفيفة خلال مهمة في سوريا",
+     "url": "https://www.elbalad.news/7205093",
      "source": "صدى البلد",
-     "time": "2026-12-04T16:40:43.000Z",
-     "seen": "2026-12-04T16:41:14.411Z"
+     "time": "2026-12-04T16:50:05.000Z",
+     "seen": "2026-12-04T16:51:14.859Z"
     },
     {
-     "title": "الجيش اللبناني: إصابة 5 عسكريين وتوقيف 11 شخصًا خلال احتجاجات بيروت",
-     "url": "https://www.elbalad.news/7205173",
+     "title": "أبرزها الإستراتيجية الوطنية للإعاقة…حصاد إنجازات القومي للأشخاص ذوي الإعاقة للعام المالي 2025– 2026",
+     "url": "https://www.elbalad.news/7205181",
      "source": "صدى البلد",
-     "time": "2026-12-04T16:39:20.000Z",
-     "seen": "2026-12-04T16:41:14.411Z"
+     "time": "2026-12-04T16:48:21.000Z",
+     "seen": "2026-12-04T16:51:14.859Z"
     },
     {
-     "title": "حسام موافي يحذر من تجاهل آلام الصدر.. 5 علامات تدل على الذبحة الصدرية",
-     "url": "https://www.elbalad.news/7205174",
+     "title": "إيركايرو ومطار أثينا الدولي ينظمان فعالية لتعزيز التعاون مع شركاء صناعة السياحة والسفر",
+     "url": "https://www.youm7.com/story/2026/12/4/إيركايرو-ومطار-أثينا-الدولي-ينظمان-فعالية-لتعزيز-التعاون-مع-شركاء/7643108",
+     "source": "اليوم السابع",
+     "time": "2026-12-04T16:47:00.000Z",
+     "seen": "2026-12-04T16:51:14.859Z"
+    },
+    {
+     "title": "متابعة المشروعات التنموية وتعظيم الاستفادة من أصول الدولة.. أبرز أنشطة مدبولي خلال أسبوع",
+     "url": "https://www.elbalad.news/7205178",
      "source": "صدى البلد",
-     "time": "2026-12-04T16:37:06.000Z",
-     "seen": "2026-12-04T16:41:14.411Z"
+     "time": "2026-12-04T16:46:18.000Z",
+     "seen": "2026-12-04T16:51:14.859Z"
     },
     {
      "title": "منال عوض: تعظيم الاستفادة من استثمارات البنية الأساسية بقرى حياة كريمة",
@@ -168,17 +177,10 @@
     },
     {
      "title": "مجلس الوزراء يستعرض أبرز أنشطة الدكتور مصطفى مدبولى هذا الأسبوع.. إنفوجراف",
-     "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxOQzVob0JOR1dFZHprQWVfNnAtRXJNMThyYmJJa2doZXk1bFhCZlZoUjVPRzZqcGdsR3JrbS1SWkpOUFNrYUhQVWJVb1E5VW1WajFUV05QaG9iQkZUeXkwVkxiQWNPN1RHSEg3TFExMzFEbnlNZHdDRGdtYUczd25fNy1RYkhfUlBzdmh4b2dhWHdfQmhVT0NGNFRKblN6dS1KWklSbGJXQjRFTEJYcHhyal9GbTNzcTlXV3QxWi1qM0pzSW5DdUtWTV9uN2ZFbnZtdGZDS1ZNTlBtakM0eXh0NkNJdVpTNmJLbVA5ZXl4RVd2a0NVa0ZjdDM3dVFPOFJ6WVhwRnFQM0pFRjhxNHpIYnVPV0ZOUzg1VjA5TXpGcFp2Ml9CNThjRlNqbkFod3RLTDNKM3RGZG5idFFUOC13Q0FyOEFIZlE2TDhUd3dZNk9reFJzQmZ6THJXbmQxVThkRENLTDRoVW1tWlUweUp0VjYzMmZNLXh0ZUU1alN1TUw1aEtrYW1YOGxOOFlLTFZ1OXB1NTBlMklIekN2WFgzUnpfbTlQalNBTFhqdkQ2VHRTc21YOFJNNnM0NTRzcUVOZmxQbWpyUUFHTzBGZ1RScWpzVWdROE1oRnU5anRQRF95ZnYyb1pDMHpDcGgtUmFFRVZEeFIwWHRUem80QUdHRWw5X3ZaWVlTTnduTEk0Uk5UTHAwQmfSAZAEQVVfeXFMTjFTZGZJd1lRSGVwdXplVEJQRko0NjlMOWVXR2dNd2piVVNxSWRhZ1ZobmJ2T1NmVXhqc3M5YWd5MHZxMXZ3NWNRWWZqYmtvdHRlVXhhS3FhanFZOU16akpHTzJGdl9XRlR3cW1wUWhlelhyUmRLUF9Ibjl6WFpyTkpyTEZxM1Q3LWFFWC1yU1dMS0hkYWpLbEVnVlNsYTVqOGctM2Z2Mm5RSW1PVElsNVJybDFKS3FQVUZ5cUR3VmtTek1xakw2M3dGWV9QbjlkNUJFNThJek92UEtSR1hNZGhTYVRjaE04cldzTmpOTWhhRExyZnB2cS1tRzBjbkFKZEtvdXZLdUpYQTRhaWVfcC02RW9aVld4a1hrQmJLRGFDVkJFYU1jWlphR3BPM0FwMjJPWUVkanFnd0N1YklkWjZNOWhibGlRY05lQkVBSFhrRDltVV9rRW1reGdVZFppLXlla09hVFhta0VaMnJNNnNodFh5U0dWV3pGQVdfVjRTQ2VYdVZ5MXFrRTQ0SjFicUtqTWc0eS1CV1FlQ002ODFlNlZzLTlfWXYyRzdzM05BUU9VVktSbnllY3pQY2hKUGxWbkt2UnlTOWtWQUtERDJjbTRJZzA2ZGg5NEN1cnlBR3FkZV9hbUQxX3BueldzZ3F6SU9QZmlPZU9QMGtKbHVJVktod25KVFdBeHcweUJq?oc=5",
+     "url": "https://www.youm7.com/story/2026/12/4/مجلس-الوزراء-يستعرض-أبرز-أنشطة-الدكتور-مصطفى-مدبولى-هذا-الأسبوع/7643045",
      "source": "اليوم السابع",
      "time": "2026-12-04T15:50:00.000Z",
-     "seen": "2026-12-04T16:41:14.411Z"
-    },
-    {
-     "title": "اللواء أحمد وصفي: المشير طنطاوي أنقذ مصر من مستنقع الحرب الأهلية",
-     "url": "https://www.youm7.com/story/2026/12/4/اللواء-أحمد-وصفي-المشير-طنطاوي-أنقذ-مصر-من-مستنقع-الحرب/7643037",
-     "source": "اليوم السابع",
-     "time": "2026-12-04T15:36:00.000Z",
-     "seen": "2026-12-04T15:51:15.150Z"
+     "seen": "2026-12-04T16:51:14.859Z"
     },
     {
      "title": "رئيس الوزراء: تطوير الإعلام على أسس الكفاءة والتميز والريادة أولوية",
@@ -244,6 +246,20 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "الجيش الإسرائيلي يعلن استهداف مسلحين في الجنوب السوري قرب \"منطقة أمنية\" وكاتس يؤكد مقتل أربعة \"جهاديين\"",
+     "url": "https://www.bbc.com/arabic/articles/cmy0e5r6n657o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-04T16:43:46.000Z",
+     "seen": "2026-12-04T16:51:14.859Z"
+    },
+    {
+     "title": "بزشكيان: إيران مستعدة للحوار مع أمريكا",
+     "url": "https://www.bbc.com/arabic/articles/ckpqrypelpr9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-04T16:42:13.000Z",
+     "seen": "2026-12-04T16:51:14.859Z"
+    },
     {
      "title": "دول عربية ومؤسسات متعددة الأطراف.. تعرف على أكبر الدائنين لمصر",
      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMGtCOEtVSkViV0ZFdFNRRGxEeVpJcXVXS1FCQmtvQ1NDOG43MjJUUE5xS2FjVGhQa3JkdHM3U3F5Sk5vdmdmZl9rcnp5VEszYUY5QmZCZHpQWlRDbUhxckh4M0g0UGtSV3lweENFeGE5V25vRkdOaTNoSXdubHBCSW9DYXItZHBNVWdhbFZuU3BTMDlha2FzZThmWVBQTUhjVEpLMndxRTd0QXplNkRqYkE0OGs2YWd3RHZjZGlwYWtPdGllMDJWVVFHcHR1d1RWcG5KamF3VEhtV1kxUEJHTWxNSG4xSGVSdlhMUVNXVWo1VHRDQUxrWVJXU3FCT21xUE5STThDb2FCWVlmUlZhaDQ2TjVmYWtwU21Rc3NjMUxFWkVhRHlzdDVhclZPMnFUdmRFMmRrbFpUTmEzVTVHNTYwN1N0WlFZcE5IT2F0Rkl1YnJZdzFWZ3RxeVU5X3gxU1BwY1Vn?oc=5",
@@ -335,20 +351,6 @@
      "source": "صدى البلد",
      "time": "2026-12-04T14:52:00.000Z",
      "seen": "2026-12-04T15:01:15.306Z"
-    },
-    {
-     "title": "ارتفاع سعر جرام الذهب بالصاغة اليوم الجمعة 4 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE13Vmd2cGxvbVB2MU5sRjNEOEFYZHMtcmtPWDRGT2hWWXBYWlBVNF9TSVlKZGVvTm9xWGIzclI5aktSeW1TVmlr?oc=5",
-     "source": "فيتو",
-     "time": "2026-12-04T14:46:00.000Z",
-     "seen": "2026-12-04T15:11:14.662Z"
-    },
-    {
-     "title": "3.2 مليار دولار إيرادات قناة السويس خلال 9 أشهر بنمو 22.1%",
-     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPSVBXNDRjYU9kTDloZnZNUWxoYlNTdHM1TGJUS0hTdm9YTVFxRTlVTE1yTThDZEozcUo4OF9jS19IQkp1cjNLOUlia0dyUndTbW5EUG5aMG1aZDQ5b0dMcFQ2Z2ZWSlhnMzlYUGtTYlVMMlMwclFROWdzeHAtS3d0dV9ETHFrMTZBMFJCcGJLZjBUaXZJdlF6YjJwM3RmZ0FjZ0pIYWVFdHB0ZmlQalBYSEN4NVFlZGwwcHlqeUZoLVpqUG5OLU1WNldzQnBJN0N2VjR3R050T2tBaDNvUUJyRnY0aTUxTXhqYzQ5N0J4cmxIOGpBY0t6NDRQY0JkU25CY0x5dEQ4VlZQYTlMNjlLWmRVdXVQUFVzVjRrZU5hQTRWc25uVG82cQ?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-12-04T14:41:15.000Z",
-     "seen": "2026-12-04T15:01:15.306Z"
     }
    ]
   },
@@ -364,6 +366,13 @@
      "seen": "2026-12-04T16:41:14.411Z"
     },
     {
+     "title": "فوز أحزاب اليمين في الانتخابات الإسبانية: الحكومة المقبلة تواجه تحدي تحفيز الاستثمار وخفض الضرائب",
+     "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A/20261204-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%B5%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D9%87%D9%84-%D8%AA%D8%AA%D8%BA%D9%8A%D8%B1-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%84%D8%B9%D8%A8%D8%A9-%D9%88%D8%A7%D9%84%D8%A8%D9%8A%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%AA%D9%87%D9%88%D9%8A-%D9%88%D9%81%D9%88%D8%B1%D8%AF-%D8%AA%D9%86%D8%B3%D8%AD%D8%A8-%D9%85%D9%86-%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7",
+     "source": "فرانس 24",
+     "time": "2026-12-04T16:33:10.000Z",
+     "seen": "2026-12-04T16:51:14.859Z"
+    },
+    {
      "title": "الجيش اللبناني يوقف 13 شخصا خلال احتجاجات بيروت",
      "url": "https://www.skynewsarabia.com/middle-east/1909084-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%8A%D9%88%D9%82%D9%81-13-%D8%B4%D8%AE%D8%B5%D8%A7-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
      "source": "سكاي نيوز عربية",
@@ -371,18 +380,18 @@
      "seen": "2026-12-04T16:31:14.686Z"
     },
     {
-     "title": "الضفة الغربية: أهالي الطيبة يحتفلون بعيد الميلاد رغم اعتداءات المستوطنين على كنائسهم",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261204-%D8%A7%D9%84%D8%B6%D9%81%D8%A9-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A3%D9%87%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D8%B7%D9%8A%D8%A8%D8%A9-%D9%8A%D8%AD%D8%AA%D9%81%D9%84%D9%88%D9%86-%D8%A8%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%B1%D8%BA%D9%85-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D8%B7%D9%86%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D9%83%D9%86%D8%A7%D8%A6%D8%B3%D9%87%D9%85",
+     "title": "من المراكز التجارية إلى دار الأوبرا.. الغارات الروسية تضرب قلب كييف",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261204-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D8%A8%D8%B1%D8%A7-%D8%A7%D9%84%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%AA%D8%B6%D8%B1%D8%A8-%D9%82%D9%84%D8%A8-%D9%83%D9%8A%D9%8A%D9%81",
      "source": "فرانس 24",
-     "time": "2026-12-04T16:01:20.000Z",
-     "seen": "2026-12-04T16:21:14.931Z"
+     "time": "2026-12-04T16:20:25.000Z",
+     "seen": "2026-12-04T16:51:14.859Z"
     },
     {
-     "title": "ساعات حاسمة في إسرائيل.. هل ينجح آيزنكوت في تجاوز عقدة بينيت وتشكيل الحكومة؟",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261204-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%AD%D8%A7%D8%B3%D9%85%D8%A9-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%87%D9%84-%D9%8A%D9%86%D8%AC%D8%AD-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%81%D9%8A-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%B9%D9%82%D8%AF%D8%A9-%D8%A8%D9%8A%D9%86%D9%8A%D8%AA-%D9%88%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9",
+     "title": "روسيا: خلاف دبلوماسي حول نص مزعوم لمحادثة بين ماكرون وبورنم",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261204-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%81-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A-%D8%AD%D9%88%D9%84-%D9%86%D8%B5-%D9%85%D8%B2%D8%B9%D9%88%D9%85-%D9%84%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D8%A8%D9%8A%D9%86-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%88%D8%A8%D9%88%D8%B1%D9%86%D9%85",
      "source": "فرانس 24",
-     "time": "2026-12-04T15:52:29.000Z",
-     "seen": "2026-12-04T16:21:14.931Z"
+     "time": "2026-12-04T16:18:19.000Z",
+     "seen": "2026-12-04T16:51:14.859Z"
     },
     {
      "title": "بعد محاولة تسلل.. دمشق تتمسك بالتهدئة مع إسرائيل",
@@ -397,13 +406,6 @@
      "source": "DW عربية",
      "time": "2026-12-04T15:50:00.000Z",
      "seen": "2026-12-04T16:01:14.461Z"
-    },
-    {
-     "title": "تصاعد الخلاف بين حزب الله والحكومة.. إلى أين يتجه لبنان؟",
-     "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%B6%D9%8A%D9%81-%D8%A7%D9%84%D9%8A%D9%88%D9%85/20261204-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81-%D8%A8%D9%8A%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A5%D9%84%D9%89-%D8%A3%D9%8A%D9%86-%D9%8A%D8%AA%D8%AC%D9%87-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
-     "source": "فرانس 24",
-     "time": "2026-12-04T15:23:57.000Z",
-     "seen": "2026-12-04T15:41:14.679Z"
     },
     {
      "title": "شريف يبحث إنهاء الحرب في طهران... وبزشكيان يريد «حلّاً سلمياً» (تغطية حية)",
@@ -461,6 +463,13 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "3 نماذج في 8 أيام.. خطة جوجل لاستعادة موقعها في سباق الذكاء الاصطناعي",
+     "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxQYmVLbS1Jc0ZmdC1ROXlaZi1USzltMnBNNUtPWTgwb0dQSzlQM0p6S2dURE5PZVlKQ0pfZ3ZQTWdtajhYcWNZRkFoOFlNYVk3eXFscWVUc3FJZmpOTkh5a2ZPRzhoVXc2cmxnZDhRNkxjLUhXTnlDLWRRMTY2WUktcHFxR2NCSko0T2lpcE1VajZQckV5YjI3WXVkTjg1ZG01NV9hQ1I3SWc5QTZFZFJxSjdCM2VyOVlPRVlwalJOSGdBNnUxWkRuZGZpUlVEMG9ENjFDZHQzS0RZWnN2VWpQLU1mdXNOdEdPTERqaDVvN3NLVGM2YUplOURWM0FWa3VRSjQyWUxiVnFMYnRaSUZLN0lTMW0yS0RGNHVRTENZQk1tckJSSHlLRno4MmU2Y013d2pEd1BNZVNDME5MSklzRGlaR3A4dUtUQVRVRkEzN2l6bVR1N0NUNmZBWmFmejJteHA5M2R5bzduS3A5eUtlVmtyd0FuWkNGY1dKc0txVmU3aVZTa21wWjJtMW5vbllnRFUxQTlQaWVpZWpJMjM5U0ozZHJjcHJFWVFzc09xdVItcUV3Q3Q1U0poQjZzSE5mdGtSZVZxclN2amxpNnhLSUdnTmU3aG8?oc=5",
+     "source": "الشرق للأخبار",
+     "time": "2026-12-04T14:40:50.000Z",
+     "seen": "2026-12-04T16:51:14.859Z"
+    },
     {
      "title": "الجيش الإسرائيلي يعلن إسقاط مسيرة تابعة له جنوبي سوريا",
      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOUnlNWlhBTEw4SE9WTUpVVjhpeVk3U0ZLcHV4MXN1OWRHTVZqb3NvdUJjbkpya2N3cDN4U29kV0RwNHItbGNiemprS05BMHBmUnlkb3FQSmdLbGNfcUU0V0k0TzMySkFqS0RXQUFhS0YwR1RuSUFXMGt2RnpySkVLcjg5ZVVmMTl1WHFkZFJDbmZscjBrczM3RUY2QXpYY1lfZHZfb2JaX2ppcTk0Z1hWcDRobkNfejJyN2JTbDQyZldZOTY2RmNYMlI4NDlhclczMGZlcDVzNm5uMmdlbjhJTHd1dmYwdjRNajNNNkFxM0M3LW91eHRoVkxfT1VENkZvUXZZY1NRd1RtbGRpMVlucjZYbk5RSG1tSHR3RGJfZzFPSXVoU3ZHak1vVTRnbW05aU5KZVJlR0JhTnVuUF9JaGhEMXZPR0RVNDFYeHVwS05kT3JpSWFnSmZPaGJKWU5MelI5UjBwZFJSME9uQUtWWFF5OUFWbFF5THB4cnZGSTE0alNLNEZSbEpHLXJvN0dzcG9TalloMzVRaElvbTRnd3RqTERIanlUejZkdTgyRGx3TmJhTU11Z3pKVHZKckpqSllfUlBsQW7SAc4DQVVfeXFMT2RHRkVoeFVKNDhYSlRrb2FVUjVVWkN5cFZYUi1fbkpUXzFlUFM5amFuY0FoQ2RWZVE4Q0dES3h3dWh6NmVMVGZKdk80czN4MjZXV3laN2J6UWVNUGNZVTh4V05IWnU5T0RaUG9WdDB1Q0MxUk1vdi1EOWxuek0tZ1QydlFmZHZkaXpyT2tWaGFBc3AxaXY3WXpUbk8taWthamtmdll0U25mMjhDVHBvNHVxZWo5WVZXOHBjT2VDTnBSbVRnYnpsczR1eVBsTkJHYnBJRmhOclE3ZVhfWk1ndU1YTklkUTdrTjRkZUtTdHUyb2ZNRkVhZkx3YXNidXhtUE9mVjhNZ0gxSXFPbXR4ejZSdWRLYXg5LWFkT05OR0tvZmZjc2pJNDVXZTFLTS1MOFAyX0FGNjdnSTF3ZU92M0s4OHFFU0lvSk5EeDRGWkM4YWwzQnZZazdxZFpRMXRUaC1jSWJnVk9uV1FVcVV4T3o4UV9mWHNnc0N6QVcwMEZablYtZWZVakpoSUNSQXVfQzhnVEt4SktSbGZIU0haQ3Vva09MckNWbG5UbHRyMFd3aUNMc0dldUEtbU9NdHpEQXZwQnlmV0VCam1Zdmxn?oc=5",
@@ -556,22 +565,15 @@
      "time": "2026-12-04T07:20:54.000Z",
      "seen": "2026-12-04T07:59:42.957Z",
      "impact": "يوجه المستثمرين في مصر نحو استكشاف أسواق جديدة غير تقليدية لتنويع الاستثمارات وبناء الثروات."
-    },
-    {
-     "title": "هوانغ تخلى عن سترته الجلدية الشهيرة.. سر الرسالة الجديدة",
-     "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxQbDV6RzZhSTJXendWalhLOTJmd2pMZ04xYnlFTW5BR18zc0l2a3ZwYlgxcVVldEotX3hwS2Fkb285X0JfQ0sydlNvODQ4enZwRGw3WUFYWVNMZ1ZBVE0zR0R3YmROVFBIaWZRRWVGc092T2UxOUtqd3lsSzlHXzZUMFJ3OEFBMXF6djVFU1JScm1KeExHVDdKRHl4aUkzQl91NFNoeGtmVWhIY3llNXNDalBzS2xJTU9GTGl5d1k2TVBJQkY3bFZTTXk3TE05SUNKZGlUczZRS21LTUhZdDFGYzBtMGtLeEZiVlAtWDBFVjFTQlNMUDBNQ200dkJ3dEg3VDE5TEVhb1ZYaV9GanBlWFRZTk9rNDc5WHJjSU05UDBfMzFyeFlJNC1DMk43aElEY09Wak9IaXEtSWVDdDNzZTNMalQzWUtIZXJLdGQ3NElNaVhyTzllYkdxWEZ2dGhaeVVyWlRHN201YTRqZHhUVk5XdkVxVTVuN084eVV0Y2lMYnZ0ejhKSTBNeUM5OUE4RzJSb2Y2WW1HZlN2eVBZT1hScmlzdmhGaDh2OWFFRUdsOE5WZGZ1S3ViMlliQ3ZJaDVrVl90RUMxZDJacDFEMlphc01pQ0VmVG1iRzRRSkpPMzFZVm9vbVFsck5taWZMTi1ZN3JWR0FySlh60gGCBEFVX3lxTFBNajdYbmpGOTc2cDZWR2F6U1A3NzdjaEJLd3pxaWZMVVdxbVJTOUhzLWM4cGI4ZHhnVDNyN2VsLXBPejY1WWF4aDJVZEhpNEhDeXhRUHJieG9jRmt5MnREZmt1RDhzeFJQTVd6Y2NFUlFEaWtnXzlMamlWYlh4S3h6cGxoNUZXSnhIMnJVei15a28zblNGWmNkMVp0N3dJMHpBZ1hTRlVBZkVZWlVWbzViRGFRVGoxMUg3YW5nNGZsZUtGTTVsbjBGSjczdnJjQ21jN2tHUkJETmE1NzItMXdlLUNrdEJzbXdwMlgzT1VhSUtBaksxaW5FanZIejRPWGVhTmJqZGZKYVd4bWFucG1tSnByU1owdjkzSm14NVdMVnRxb1dhX3ZpaDR4all5ZEJ0LTVDMm5HcmRZWlNBNFUyNVJLX2FLbnJjVWZKQ1RMb0YtVU5XNy1iOTFlYjNZdXAwcjdhSnhjeW43T29FS0s3YXEwaVgyakNjTlQzT3RTVFFGR2tmSlo1cnpCWWpVTDRPS0ZFZ3RWMWxIR2dUV3JVSFdpV1FycUlidGVuWnA3U09jUnZFWUJOQmhBNVdRRkt4Rl9EZGdXVldVNVdNV3pfTWVvV1J5R0FhLWRNM0V0RC1uam1ZTUdEU1ZuUmlnM2pDLTJ1cVhKY05UcG40d3JDMVE?oc=5",
-     "source": "العربية",
-     "time": "2026-12-04T06:34:00.000Z",
-     "seen": "2026-12-04T07:19:42.620Z"
     }
    ]
   }
  ],
  "failed": [
   {
-   "section": "egypt",
-   "feed": "اليوم السابع",
-   "error": "fetch failed"
+   "section": "world",
+   "feed": "news.google.com",
+   "error": "HTTP 429"
   }
  ],
  "marketErrors": []
