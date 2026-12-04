@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:21:50.000Z",
+ "updated": "2026-12-04T22:31:49.687Z",
  "minute": [
   "تتناول الأخبار المحلية متابعة مستمرة لأسعار الذهب وحركة صرف الدولار في البنوك والصاغة، إلى جانب توقعات درجات الحرارة والطقس.",
   "تشهد الساحة الإقليمية والدولية تطورات أمنية ومواجهات في لبنان، بالتوازي مع تحركات دبلوماسية لإعادة المفاوضات بين واشنطن وطهران.",
@@ -9,7 +9,9 @@
   "at": "2026-12-04T22:11:50.182Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-04T22:31:49.687Z"
  },
  "markets": [
   {
@@ -18,7 +20,7 @@
    "unit": "ج.م",
    "value": 53.87,
    "change": 0.16,
-   "asOf": "2026-12-04T21:21:36.000Z",
+   "asOf": "2026-12-04T22:29:29.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -63,7 +65,7 @@
    "unit": "$",
    "value": 1.083,
    "change": -0.13,
-   "asOf": "2026-12-04T22:21:31.000Z",
+   "asOf": "2026-12-04T22:29:31.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 48129,
-   "change": -8.78,
-   "asOf": "2026-12-04T22:21:49.000Z",
+   "value": 48093,
+   "change": -8.85,
+   "asOf": "2026-12-04T22:31:41.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,25 +139,25 @@
    "title": "مصر",
    "items": [
     {
-     "title": "الكنيسة القبطية تهنئ محمد حمدي الملا بتوليه منصب سفير مصر لدى أمريكا",
-     "url": "https://www.elbalad.news/7205505",
+     "title": "أحمد ربيع: الزمالك لم يحسم التأهل رغم تصدر المجموعة.. ونشكر جماهير الجزائر",
+     "url": "https://www.elbalad.news/7205524",
      "source": "صدى البلد",
-     "time": "2026-12-04T22:21:11.000Z",
-     "seen": "2026-12-04T22:21:50.000Z"
+     "time": "2026-12-04T22:27:53.000Z",
+     "seen": "2026-12-04T22:31:49.687Z"
     },
     {
-     "title": "اتحاد السلة يكشف حقيقة طلب الأهلي حكامًا أجانب في نهائي دوري المرتبط",
-     "url": "https://www.elbalad.news/7205518",
+     "title": "إنذار مبكر في الرياض .. الدفاع المدني السعودي للسكان : احذروا الخطر",
+     "url": "https://www.elbalad.news/7205523",
      "source": "صدى البلد",
-     "time": "2026-12-04T22:20:01.000Z",
-     "seen": "2026-12-04T22:21:50.000Z"
+     "time": "2026-12-04T22:26:17.000Z",
+     "seen": "2026-12-04T22:31:49.687Z"
     },
     {
-     "title": "وزير الأوقاف ينعى 4 دعاة يمنيين لقوا مصرعهم في حادث خلال عودتهم من إندونيسيا",
-     "url": "https://www.elbalad.news/7205520",
+     "title": "أفضل دعاء قبل النوم بالقرآن.. 15 آية أوصى الرسول بقراءتها كل ليلة",
+     "url": "https://www.elbalad.news/7205522",
      "source": "صدى البلد",
-     "time": "2026-12-04T22:19:57.000Z",
-     "seen": "2026-12-04T22:21:50.000Z"
+     "time": "2026-12-04T22:22:14.000Z",
+     "seen": "2026-12-04T22:31:49.687Z"
     },
     {
      "title": "أخبار 24 ساعة.. تسليم 13 مركبة جديدة لمتضررى الوراق تنفيذا للتوجيهات الرئاسية",
@@ -188,6 +190,13 @@
      "time": "2026-12-04T21:26:44.000Z",
      "seen": "2026-12-03T22:58:55.528Z",
      "impact": "يهم العاملين والمهتمين بقطاع الإعلام لمعرفة التوجهات الحكومية في تطوير وسائل الإعلام."
+    },
+    {
+     "title": "عمرو أديب: لم يحدث استجواب حقيقي في مجلس النواب منذ عهد مبارك",
+     "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxObkl5OWkweGhTRUYycHI2RnZUT2NINXhTaFM2WmJLNUtsY0ExbDAybTl4blhLaGxCM0VHSmRhMm84Z3ZzR2V1SXBHQzZFUDA2OUFBb2ZYOFlzYzBQU2RrRUVYQnFNSldmR05PVXhkYS12Y2JJUDQ0bm9mbHBIdmg3US1Vd0ZzWWc3SkpsbFVuek5hanlWYnVOSlBtaWpmSmJBZllHUlItS2x4eUw2ODVOTkVGOFJNeUFPQTlkSW1nNFA3d2ItaDh2UnlWTl81RmpucEw3YjBPeGsyX3N3cWdUTjJRTU1la3Ztem81OHNYNFhRLWptVmw0eXRBS2pVZmtyLUZ5MG9CR29Yc3VuQUwxa2ltT0FZeUJwdUhPOV9mMHhwem45ckQyZnh0WG10LTI5b0R3dG5LTmt5VUtmYWI2S25xbTE2ME01bkN6ejBya3dic1dlem5wTG1XY1prX3VpYjVUTU80TURGTzk0NzdJa3FST1JlcWVGejB2MjlKZWU0ZmNVeDhfRk5IVEZhZV9oNFo0WHptSmhnWnI5Rm1RTFRCV2U5ZXloUHdhYjNyY1BITWxqa0lIMXgyU1BCTGk3UlNSU2NoNmtQT0FiUmY1UkJNOG1rZV9GeXNsLVM4WHFrQ3ZJV2tmVEdZWEVaaGE4Y284YWwtVWl1NGs0anNja1dDOWo0Z01fWXQw0gGQBEFVX3lxTE4yejR4MGlqZXFBRWNsNUtGVGVsZnA5M0hUS25lNkNvcG1YdzZaZHZCQW1XZTRTNV9nUVVaVFkzUDdLQlJLdVRTUFdqMUNRMVE3SEIzNHFaZl9rY2ZhbmtpaU05R1NZdjVRT3J3STR3THZrdWZwVTBaVmhYNnFiRWxNQW9xODloZnR1MGhhbVZJcHRyeHlWQXFzMDVHUmNQOXI2MkVSLW1CQ0lzV2lvdFB1Vm85dVVyZG1XcDB5WEZMTHY0d09NR3U2TmFOdmtab2ZPb0ZoZUZwLXAxVVAyNXN4aXdxdVFNNFB2MWRqUFdjQ0JjdVdpOWVhcXY5bkM5RTVLQVA3SnE1blhGTXl5cGZmT09KUnJsNXJqbllWdnJJSVVJd05tR05HdjR6VXNjR1hERnZHTVNUUzVjblFtc0hFUEpJb0t0UFYtOGJCcktMWDk3S0k0UUl2NEk3VV9YNGdmY3I4ajBtVUdwTUl4V2I1YnV6OUk4ZjkxcWFGVkFVX0ZGWGs4dlZobUJVTmZhNW1rcy0wNDZ4cUZwQXBnLWdZbEFKTm51Tzh6TUxpaGM2bXRlUko3ZzJrczF4NGptTjVmLVVfNTRSRDVJLVlqMm1sMFhlbV84Q3JjTHE2LS13UG1ad3Z4YWpLYWxDUWdTMUphdGJ1Skh0WW0zZHVCZXlmelFWUXd5VVFxa25HeTBzRA?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-04T21:16:00.000Z",
+     "seen": "2026-12-04T22:31:49.687Z"
     },
     {
      "title": "«استدعاء أم تطوع»... «حادث الدائري» يفجر أزمة بالبرلمان المصري",
@@ -230,13 +239,6 @@
      "source": "Masrawy",
      "time": "2026-12-04T16:25:00.000Z",
      "seen": "2026-12-04T21:11:49.466Z"
-    },
-    {
-     "title": "أحمد وصفي: طنطاوي أنقذ مصر من الحرب الأهلية.. وتهديدات الإخوان لم تربكنا",
-     "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxONGZEU1RiR2o5MkJPODRLcG5nNmRsZ1pXOWlmVUdPT2FlWm8yRmdCTzhVUXVuNlhzY2VmVFRNbWtqSm1SekRaSUdsaExPZUViOVBVTUJ3Y1NhTXQxdDROb20zV1ZEX0R3cDgyM29ITXduLTJZTkxoUmJ0MlFSal9GclNseGd4Y0dmZU5jN3JkVmtXbmdWYjE0Y1NubGNLQW5iN0xfLTM2SDhOWGNHSlVTMDA4Qzh4YkVVbDhVdmsxa2g3MmpCOUxpb3ljSGtxUmVwcnZ3YmdHOXVUOC1pX3U0TkZiN3NDWEVTTElSaWRjWE9CUGVsdVNRNW5BaTE2Y3kxOFdTMUVaT0pWT09rWXdBUmVrVm9fWWRGaTZrSkdid3RNV0lISlFRYTQ2YjdFQU9iNUd3UmNrcm1oNjRSNGt5SDJaVmthUXpWMzZQdENBWmk3S0h4MlhMemhZcC1NVFFWMktkRVRLZ25laXJJVTlYNzNhQUlzNGRBSkY2SGhmTUNFN3d3MGlNempsUmhSYkNYYUJ0cm9UYXAzUUJfRERYOVdMUjUzQ19NQm10TG45SGtNRUE2bE9HWVNaWExuTmlUVW1pYUJGVVpFZTM3bS1idDlEdkV2cHZ4ZUU1WFlqNEg4V2dDVm9KWTVaMDFtZC1oLTVlVmJhRmRhNWhraDl4Q1UydXNXWTFjcnhWRU5IcGQtZUJpTEt0MVBTT1RpcjBTQjRZTF9VUUg1cTkxakx5TGk5LXFjZVdlenBubzcxUmlCSFZCUThsNmlnVDJDOWJySERn0gHYBEFVX3lxTFB4YjRUQWo5NWRkaW1FSHFfWmJvRTRLeWhKaGZhV0xuU3pvV1ZXNGJkcFBhYVZHYklCTDZITDh6Qk5LM1pYMGFHZV8yWFVTeWVOcVVLRnY2RE5kb3ZSdTNkZ212MEhOZTc2S2IySjRQZVpMNVdhNXZ4Y1h4Z3dzNGdRYXk5ZDJLZlZxNjNyZjljQkJSSmRiWlJtZUJYOXFqX001YlNsbkRIZVdtNmVVb1lzMzB1NE4wZl9HdWFzVzl1T0xFVm1tV2VBSzFvMm91bVN3akZpdmtCSkxWVm5YUjVNeEhrQlEwZUZxZmdzVmRMdmI5d0JjQVRZc0x2OGZFaVVrenhvU0ZvczdULWYzY1FDSzB5RkdPei1FZWtMS0NHUWNYVmpYSkVwSXZJU2tWNVRiQ1dmZmthMFJPSUVmaThVcHlDdVVEMXJhaUVGd2hTYTFWandaWHR5S19KUnh0VlE2TW1ONmJ3Z1VjUkhwVmljalpHMVVIMWFrZ1NXWDJuME8wdkI1TVZLdEZCbkFjbDVWcDJRcG9qMlZmN3VXWUxKLVhIQXlHeEo0YkFlNy04Z2pkU0pUNnduUWhBQ0NWdjhJeDhLVnkwVWVtZVdtYmZURkpZSHZqTzloT3ZJZ1JHenRpOTJkNFdzTktwMndEME5kN3pWb3lKTmdTb0RxcFhFVWlqSjhMYmN1UTdzbkZROGJGQUlLT2ZlaWdRbXNuT2RicWFTZ3hkeW9BcGxfdGdhTmtnM29IRDdMVmZaOHExNGQ5T0xRckpNelBLemJCdWFzTGxMVFB3OA?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-04T16:17:00.000Z",
-     "seen": "2026-12-04T18:31:49.746Z"
     }
    ]
   },
