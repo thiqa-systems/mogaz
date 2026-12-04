@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:21:49.821Z",
+ "updated": "2026-12-04T23:31:49.617Z",
  "minute": [
   "تناولت الأخبار متابعة لأسعار صرف الدولار والذهب والتغيرات في الأسواق المالية المحلية والإقليمية.",
   "على الصعيد المحلي، شهدت مصر صدور تعليمات حظر صيد زريعة الأسماك بدون تصريح وتسليم مركبات جديدة لمتضرري الوراق.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 1,
   "impacts": 6,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-04T23:21:49.821Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-04T23:31:49.617Z"
  },
  "markets": [
   {
@@ -90,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 44746,
-   "change": -15.19,
-   "asOf": "2026-12-04T23:22:43.000Z",
+   "value": 45159,
+   "change": -14.41,
+   "asOf": "2026-12-04T23:32:47.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -139,6 +139,20 @@
    "title": "مصر",
    "items": [
     {
+     "title": "5 خطوات لتسجيل استمارة التقدم لامتحانات الثانوية العامة بشكل صحيح",
+     "url": "https://www.youm7.com/story/2026/12/5/5-خطوات-لتسجيل-استمارة-التقدم-لامتحانات-الثانوية-العامة-بشكل-صحيح/7641734",
+     "source": "اليوم السابع",
+     "time": "2026-12-04T23:30:00.000Z",
+     "seen": "2026-12-04T23:31:49.617Z"
+    },
+    {
+     "title": "تحطم f16 أمريكية بالقرب من هرمز .. وقارب مسير ينقذ الطيار من الموت",
+     "url": "https://www.elbalad.news/7205541",
+     "source": "صدى البلد",
+     "time": "2026-12-04T23:29:08.000Z",
+     "seen": "2026-12-04T23:31:49.617Z"
+    },
+    {
      "title": "رسالة عاجلة من سلطان عمان إلى الرئيس الإيراني",
      "url": "https://www.elbalad.news/7205540",
      "source": "صدى البلد",
@@ -167,27 +181,12 @@
      "seen": "2026-12-04T23:01:50.069Z"
     },
     {
-     "title": "برلمانية: القاموس الإشاري الرسمي يعزز حق ذوي الإعاقة السمعية في التواصل",
-     "url": "https://www.elbalad.news/7205499",
-     "source": "صدى البلد",
-     "time": "2026-12-04T23:00:00.000Z",
-     "seen": "2026-12-04T23:11:50.208Z"
-    },
-    {
      "title": "رئيس الوزراء: تطوير الإعلام على أسس الكفاءة والتميز والريادة أولوية",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBseW1JaGdEaS1BX21rUFhla2dUWnl1OUhiOFhBcElEeDBEX0swc1NZNTc0WER6RU9sRS1INGYxX0RSSE1E?oc=5",
      "source": "جريدة الدستور",
      "time": "2026-12-04T22:56:44.000Z",
      "seen": "2026-12-03T22:58:55.528Z",
      "impact": "يهم العاملين والمهتمين بقطاع الإعلام لمعرفة التوجهات الحكومية في تطوير وسائل الإعلام."
-    },
-    {
-     "title": "أخبار 24 ساعة.. تسليم 13 مركبة جديدة لمتضررى الوراق تنفيذا للتوجيهات الرئاسية",
-     "url": "https://www.youm7.com/story/2026/12/5/أخبار-24-ساعة-تسليم-13-مركبة-جديدة-لمتضررى-الوراق-تنفيذا/7643335",
-     "source": "اليوم السابع",
-     "time": "2026-12-04T22:00:00.000Z",
-     "seen": "2026-12-04T22:01:49.714Z",
-     "impact": "يهُم المستفيدين من متضرري الوراق لمتابعة تسليم المركبات الجديدة واستلام حقوقهم تنفيذاً للتوجيهات الرئاسية."
     },
     {
      "title": "عمرو أديب: لم يحدث استجواب حقيقي في مجلس النواب منذ عهد مبارك",
@@ -460,7 +459,7 @@
    "title": "تكنولوجيا",
    "items": [
     {
-     "title": "مواجهات بين مناصري حزب الله وقوات الأمن في بيروت وقيادي في الحزب يهدد بـ\"قطع يد\" من يتعرض لسلاحه",
+     "title": "اعتصامات لمؤيدي حزب الله في لبنان مع تصاعد المواجهة بين الحزب والحكومة",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kSF9zUlNTNmZGRXN5aGdWcVhEbW1HSGtza3h6THNTX0p5azlWX2NWc01sMmhYUlMzQnQwaTRYMkhiYzFHalFRZFhUSFZ0Zi1zNkM5TENEcEN1ZEllRVHSAWNBVV95cUxOZnMwcG1OelJlTWJ4ak9jdFRBTVFOaC1aNlkxZHNZdlNDNVcwd1VpaEFUNDh1UTRNek5Zb0djb3Qtbk9ZUEhJOHBCME1nWVF6ZUpPbDAzbUYtbC1PSVJKZzJLT3c?oc=5",
      "source": "BBC",
      "time": "2026-12-04T21:36:59.000Z",
