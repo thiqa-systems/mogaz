@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:31:50.118Z",
+ "updated": "2026-12-04T19:41:49.799Z",
  "minute": [
   "تشهد الأجواء في مصر توقعات بهطول أمطار وانخفاض في درجات الحرارة بالتوازي مع متابعة أسعار الذهب والدولار.",
   "تكشف النيابة العامة في مصر تفاصيل متعلقة بحدث اعتداء على أطفال داخل مدرسة دولية.",
@@ -10,7 +10,9 @@
   "at": "2026-12-04T19:21:49.955Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-04T19:41:49.799Z"
  },
  "markets": [
   {
@@ -26,27 +28,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5776,
-   "change": 1.24,
-   "asOf": "2026-12-04T19:21:51.000Z",
+   "value": 5765,
+   "change": 1.05,
+   "asOf": "2026-12-04T19:33:49.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6595,
-   "change": 1.24,
-   "asOf": "2026-12-04T19:21:51.000Z",
+   "value": 6582,
+   "change": 1.05,
+   "asOf": "2026-12-04T19:33:49.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3812,
-   "change": 1.08,
-   "asOf": "2026-12-04T19:21:51.000Z",
+   "value": 3804,
+   "change": 0.88,
+   "asOf": "2026-12-04T19:33:49.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -62,36 +64,36 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0832,
-   "change": -0.11,
-   "asOf": "2026-12-04T19:31:33.000Z",
+   "value": 1.0833,
+   "change": -0.1,
+   "asOf": "2026-12-04T19:43:33.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 91.67,
-   "change": -1.37,
-   "asOf": "2026-12-04T19:21:48.000Z",
+   "value": 91.55,
+   "change": -1.5,
+   "asOf": "2026-12-04T19:33:39.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
    "name": "S&P 500",
    "unit": "نقطة",
-   "value": 7309,
-   "change": -1.31,
-   "asOf": "2026-12-04T19:31:52.000Z",
+   "value": 7308,
+   "change": -1.33,
+   "asOf": "2026-12-04T19:43:49.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 49290,
-   "change": -6.58,
-   "asOf": "2026-12-04T19:31:48.000Z",
+   "value": 49063,
+   "change": -7.01,
+   "asOf": "2026-12-04T19:43:46.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -138,25 +140,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "لجنة تحكيم دولة التلاوة تشيد بأداء عبدالرحمن فرج: صوتك جميل وأحكامك سليمة",
-     "url": "https://www.elbalad.news/7205358",
+     "title": "الديوان الملكي السعودي يعلن وفاة الأميرة نوف بنت فيصل بن سعود آل عبدالرحمن آل سعود",
+     "url": "https://www.elbalad.news/7205365",
      "source": "صدى البلد",
-     "time": "2026-12-04T19:31:16.000Z",
-     "seen": "2026-12-04T19:31:50.118Z"
+     "time": "2026-12-04T19:38:40.000Z",
+     "seen": "2026-12-04T19:41:49.799Z"
     },
     {
-     "title": "سفير مصر في إيطاليا: وزير الصحة حرص على لقاء العناصر المتميزة من الجالية المصرية فى روما",
-     "url": "https://www.elbalad.news/7205359",
-     "source": "صدى البلد",
-     "time": "2026-12-04T19:31:11.000Z",
-     "seen": "2026-12-04T19:31:50.118Z"
+     "title": "محافظ كفر الشيخ يقرر تعطيل الدراسة غداً السبت.. لسوء الأحوال الجوية",
+     "url": "https://www.youm7.com/story/2026/12/4/محافظ-كفر-الشيخ-يقرر-تعطيل-الدراسة-غداً-السبت-لسوء-الأحوال/7643313",
+     "source": "اليوم السابع",
+     "time": "2026-12-04T19:36:00.000Z",
+     "seen": "2026-12-04T19:41:49.799Z"
     },
     {
-     "title": "30 دقيقة.. تعادل سلبي بين الزمالك ومولودية الجزائر بدوري أبطال إفريقيا",
-     "url": "https://www.elbalad.news/7205357",
+     "title": "السفيرة نبيلة مكرم تشارك في مؤتمر الأورمان للتنمية المستدامة بالأقصر",
+     "url": "https://www.elbalad.news/7205361",
      "source": "صدى البلد",
-     "time": "2026-12-04T19:30:06.000Z",
-     "seen": "2026-12-04T19:31:50.118Z"
+     "time": "2026-12-04T19:34:30.000Z",
+     "seen": "2026-12-04T19:41:49.799Z"
+    },
+    {
+     "title": "هل نعيش زمن علامات الساعة؟.. عالم بالأزهر يوضح الحقيقة",
+     "url": "https://www.elbalad.news/7205362",
+     "source": "صدى البلد",
+     "time": "2026-12-04T19:32:48.000Z",
+     "seen": "2026-12-04T19:41:49.799Z"
     },
     {
      "title": "المستشارة أمل عمار تلتقي زوجات أعضاء السلك الدبلوماسى المصرى بالخارج",
@@ -172,13 +181,6 @@
      "time": "2026-12-04T18:58:00.000Z",
      "seen": "2026-12-04T19:01:49.430Z",
      "impact": "يساعد الأفراد في مصر على اتخاذ الاحتياطات اللازمة وتعديل خطط التنقل اليومية مع انخفاض درجات الحرارة وسقوط الأمطار."
-    },
-    {
-     "title": "لسوء الأحوال الجوية.. الأزهر يقرر تعطيل الدراسة غدًا في الإسكندرية والبحيرة",
-     "url": "https://www.youm7.com/story/2026/12/4/لسوء-الأحوال-الجوية-الأزهر-يقرر-تعطيل-الدراسة-غدًا-في-الإسكندرية/7643264",
-     "source": "اليوم السابع",
-     "time": "2026-12-04T18:54:00.000Z",
-     "seen": "2026-12-04T19:01:49.430Z"
     },
     {
      "title": "رئيس الوزراء: تطوير الإعلام على أسس الكفاءة والتميز والريادة أولوية",
@@ -458,6 +460,13 @@
    "title": "تكنولوجيا",
    "items": [
     {
+     "title": "تحقيق يكشف صلات موزّع لرقاقات إنفيديا بجهات صينية خاضعة لقيود التصدير",
+     "url": "https://aitnews.com/2026/12/04/%d9%85%d9%88%d8%b2%d8%b9-%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d9%88%d9%82%d9%8a%d9%88%d8%af-%d8%a7%d9%84%d8%aa%d8%b5%d8%af%d9%8a%d8%b1/",
+     "source": "البوابة العربية للأخبار التقنية",
+     "time": "2026-12-04T19:39:25.000Z",
+     "seen": "2026-12-04T19:41:49.799Z"
+    },
+    {
      "title": "يوتيوب يبدأ الوصول إلى أندرويد أوتو للمشاهدة أثناء التوقف",
      "url": "https://aitnews.com/2026/12/04/%d9%8a%d9%88%d8%aa%d9%8a%d9%88%d8%a8-%d8%a3%d9%86%d8%af%d8%b1%d9%88%d9%8a%d8%af-%d8%a3%d9%88%d8%aa%d9%88-%d8%a7%d9%84%d8%aa%d9%88%d9%82%d9%81/",
      "source": "البوابة العربية للأخبار التقنية",
@@ -548,13 +557,6 @@
      "impact": "يهم المطورين والمستثمرين في القطاع التقني لمتابعة التوجهات التنظيمية القادمة للذكاء الاصطناعي وتأثيراتها المستقبلية."
     },
     {
-     "title": "رويترز: مجموعة حنظلة المرتبطة بإيران تخترق مزوّد تقنيات لسجون أمريكية",
-     "url": "https://aitnews.com/2026/12/04/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ad%d9%86%d8%b8%d9%84%d8%a9-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b3%d8%ac%d9%88%d9%86-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9/",
-     "source": "البوابة العربية للأخبار التقنية",
-     "time": "2026-12-04T12:16:03.000Z",
-     "seen": "2026-12-04T12:19:42.438Z"
-    },
-    {
      "title": "ترمب يوقّع قانوناً لتسريع الموافقات على مشاريع الطاقة والبنية التحتية",
      "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxOVlRLRHhLOVNyZ2N1UFdiMVd0ZFpoT05YeE5RWnFOTjFZMS1sZmNBUnlVVWFlakVfendIUFlCdTZjTGZhWEI0SnNWcm5ESDJPaWs5bmxiN0ZITV9DbGdTVUFESjNsV2R1Qm9yMTB4VEhBU1dUckZLSENtZm1UQUQ2SGNOZWNNMzN4SDRfOEF1Z2tyelBPX0tWR2lsdUdiZGR1X01PN0hLR1dWVXVqMG5ubFJqUXA0VjNCcF9USGo0M212eThQUmZoUnc2eFpJWDRKYWdzbUp5cFkxNjloU0lKdV9WemhOYkFIX1pKU3pBRlVfelhGQU9mRUlIX2t5dFpyYzdMSTJpN2lFRWlLM3ZnTFIxREVLbllHWWYyM1M0MFg0UWJ3eUEyZmJ0dXk2Ul9sU0FqRmFvTkFwUDVReENfLTMxck5oRXNsNEkwams4a1hZeUdsRjFEWk1Vbzl5dmlIanY1T09PbHMwdFk2WTZ1aHVWQi02dEpQSkVmQ2FCRlFxZFE4VzBrSjFxdTE0UzZyRGR6WEN5S09rel9ralkwcURVMjYwbnBjTHhlNDBHTFpYZ2g1VXpzRGMtM184Z3dKUG1pSlpkRzRYMENwNDlRVEFKMm9qaHMyZEZiVGo4SXE3UzRwLW1UTGR0NU1jcW1tb3RrN3VPWjYxNUdHLTBHV1NXeDZvd3NNN09TLXlKNUxZeXM4OTZfLURwcHo3cUlTMTlzTm9jUTVQTDJMdzFzb3h4bUpud01UMmlLdzR0TDdHZm5PSU9qWGFJdkRsLWV1RmttQnN3a3hoM05ELVFnY3VWYV8yLTBLaFp1N24wNldUc2RSamJEbTB1NzFKeTJIRmJiTlRMSVdfM3djTU0wcVdoS2hITU1ldTBoYlJDM2xidnVwM3EwTlpWRQ?oc=5",
      "source": "الشرق الأوسط",
@@ -565,17 +567,6 @@
    ]
   }
  ],
- "failed": [
-  {
-   "section": "egypt",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "tech",
-   "feed": "www.bing.com",
-   "error": "no items"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
