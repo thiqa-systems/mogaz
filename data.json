@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:58:56.071Z",
+ "updated": "2026-12-04T01:08:55.676Z",
  "minute": [
   "تتابعت الأخبار الاقتصادية في مصر حول متابعة أسعار صرف الدولار أمام الجنيه وتوزيع المحافظ الاستثمارية.",
   "شهدت الساحة الإقليمية والدولية تطورات أمنية وسياسية تحذر من تصاعد الصراعات وتأثيراتها.",
@@ -10,7 +10,9 @@
   "at": "2026-12-04T00:48:55.681Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-04T01:08:55.676Z"
  },
  "markets": [
   {
@@ -26,27 +28,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5691,
-   "change": 1.97,
-   "asOf": "2026-12-04T00:49:02.000Z",
+   "value": 5697,
+   "change": 2.08,
+   "asOf": "2026-12-04T00:58:53.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6497,
-   "change": 1.97,
-   "asOf": "2026-12-04T00:49:02.000Z",
+   "value": 6504,
+   "change": 2.08,
+   "asOf": "2026-12-04T00:58:53.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3762,
-   "change": 2.25,
-   "asOf": "2026-12-04T00:49:02.000Z",
+   "value": 3766,
+   "change": 2.36,
+   "asOf": "2026-12-04T00:58:53.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -62,9 +64,9 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.081,
-   "change": -0.31,
-   "asOf": "2026-12-04T00:58:32.000Z",
+   "value": 1.0807,
+   "change": -0.34,
+   "asOf": "2026-12-04T01:08:33.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -89,9 +91,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 52803,
-   "change": -10.3,
-   "asOf": "2026-12-04T00:59:09.000Z",
+   "value": 53412,
+   "change": -9.27,
+   "asOf": "2026-12-04T01:08:57.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -138,33 +140,46 @@
    "title": "مصر",
    "items": [
     {
-     "title": "أحمد فتحي: ضد انتقال محمد هاني إلى بيراميدز.. وكولر مشي ليه؟",
-     "url": "https://www.elbalad.news/7204605",
-     "source": "صدى البلد",
-     "time": "2026-12-04T00:46:08.000Z",
-     "seen": "2026-12-04T00:48:55.681Z"
-    },
-    {
-     "title": "استعدوا قبل فوات الأوان.. إستونيا تحذر أوروبا من ضربات روسية",
-     "url": "https://www.elbalad.news/7204606",
-     "source": "صدى البلد",
-     "time": "2026-12-04T00:45:24.000Z",
-     "seen": "2026-12-04T00:48:55.681Z"
-    },
-    {
-     "title": "جمال حمزة: أرفض سيطرة المستثمر على الزمالك.. وربيعة أفضل للأهلي من عبد المجيد",
-     "url": "https://www.elbalad.news/7204593",
-     "source": "صدى البلد",
-     "time": "2026-12-04T00:30:32.000Z",
-     "seen": "2026-12-04T00:38:56.043Z"
-    },
-    {
-     "title": "من غسل الأموال إلى جرائم الإنترنت.. اختصاصات المحاكم الاقتصادية",
-     "url": "https://www.youm7.com/story/2026/12/4/من-غسل-الأموال-إلى-جرائم-الإنترنت-اختصاصات-المحاكم-الاقتصادية/7640903",
+     "title": "طلاب كلية الإعلام بالجامعة المصرية الصينية فى زيارة ميدانية لـ«اليوم السابع»",
+     "url": "https://www.youm7.com/story/2026/12/4/طلاب-كلية-الإعلام-بالجامعة-المصرية-الصينية-فى-زيارة-ميدانية-لـ«اليوم/7642434",
      "source": "اليوم السابع",
-     "time": "2026-12-04T00:30:00.000Z",
-     "seen": "2026-12-04T00:38:56.043Z",
-     "impact": "تساعد الأفراد والمستثمرين في مصر على معرفة النطاق القضائي المختص بجرائم الإنترنت وغسل الأموال."
+     "time": "2026-12-04T01:07:00.000Z",
+     "seen": "2026-12-04T01:08:55.676Z"
+    },
+    {
+     "title": "مدحت عبدالهادي: سأصوت بالرفض في الجمعية العمومية ضد شركة الكرة بالزمالك",
+     "url": "https://www.elbalad.news/7204595",
+     "source": "صدى البلد",
+     "time": "2026-12-04T01:06:01.000Z",
+     "seen": "2026-12-04T01:08:55.676Z"
+    },
+    {
+     "title": "أهمية فيتامين A للجسم.. 5 فوائد لصحة العين والمناعة والبشرة وعلامات نقصه",
+     "url": "https://www.elbalad.news/7204570",
+     "source": "صدى البلد",
+     "time": "2026-12-04T01:04:16.000Z",
+     "seen": "2026-12-04T01:08:55.676Z"
+    },
+    {
+     "title": "التأمين الصحى يوضح حزمة خدماته الطبية للمواطنين.. تعرف عليها",
+     "url": "https://www.youm7.com/story/2026/12/4/التأمين-الصحى-يوضح-حزمة-خدماته-الطبية-للمواطنين-تعرف-عليها/7638068",
+     "source": "اليوم السابع",
+     "time": "2026-12-04T01:00:00.000Z",
+     "seen": "2026-12-04T01:08:55.676Z"
+    },
+    {
+     "title": "وزير الرى: الجيل الثانى لمنظومة المياه 2.0 يعتمد على التكنولوجيا والرقمنة",
+     "url": "https://www.youm7.com/story/2026/12/4/وزير-الرى-الجيل-الثانى-لمنظومة-المياه-2-0-يعتمد-على/7641404",
+     "source": "اليوم السابع",
+     "time": "2026-12-04T01:00:00.000Z",
+     "seen": "2026-12-04T01:08:55.676Z"
+    },
+    {
+     "title": "حكم إقامة أذانين يوم الجمعة للصلاة.. دار الإفتاء تحسم الجدل",
+     "url": "https://www.elbalad.news/7204527",
+     "source": "صدى البلد",
+     "time": "2026-12-04T01:00:00.000Z",
+     "seen": "2026-12-04T01:08:55.676Z"
     },
     {
      "title": "رئيس الوزراء: تطوير الإعلام على أسس الكفاءة والتميز والريادة أولوية",
@@ -173,20 +188,6 @@
      "time": "2026-12-04T00:26:44.000Z",
      "seen": "2026-12-03T22:58:55.528Z",
      "impact": "توضح للمواطنين والمستثمرين توجهات الدولة نحو تحسين وتطوير القطاع الإعلامي."
-    },
-    {
-     "title": "مواعيد قطارات القاهرة - الإسكندرية والعكس اليوم الجمعة 4- 12- 2026",
-     "url": "https://www.youm7.com/story/2026/12/4/مواعيد-قطارات-القاهرة-الإسكندرية-والعكس-اليوم-الجمعة-4-12-2026/7641655",
-     "source": "اليوم السابع",
-     "time": "2026-12-04T00:00:00.000Z",
-     "seen": "2026-12-04T00:08:55.745Z"
-    },
-    {
-     "title": "القومى للمرأة يواصل فعاليات حملة الـ16 يوما لمناهضة العنف ضد المرأة بالمحافظات",
-     "url": "https://www.youm7.com/story/2026/12/4/القومى-للمرأة-يواصل-فعاليات-حملة-الـ16-يوما-لمناهضة-العنف-ضد/7638904",
-     "source": "اليوم السابع",
-     "time": "2026-12-04T00:00:00.000Z",
-     "seen": "2026-12-04T00:08:55.745Z"
     },
     {
      "title": "\"مدبولي\" يتابع إنشاء صندوقين وقفيين لتمويل مشروعات التعليم والصحة في مصر",
@@ -244,6 +245,20 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "أعلى سعر دولار في البنوك الآن",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5NcS1MSVVzMHdHcFoxQ05kRFlKMVNZakZzcHMyY3JQTDNiUXlwLXR5bUtiQThwUTNEa2EwQzFsS0w3a1FUNmVR?oc=5",
+     "source": "صدى البلد",
+     "time": "2026-12-04T01:00:00.000Z",
+     "seen": "2026-12-04T01:08:55.676Z"
+    },
+    {
+     "title": "سعر الدولار اليوم الجمعة 4 ديسمبر 2026 أمام الجنيه بالبنوك المصرية",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5MS2FfY1NCY1pVTUlPOE9PUVY5eHNHSmdTVHpnVzJQNmVrT3ptSlNGZG1zSk9JRzZOdEdKSkRXeE1wbnBa?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-04T00:57:05.000Z",
+     "seen": "2026-12-04T01:08:55.676Z"
+    },
     {
      "title": "كم سعر الدولار الأمريكي أمام الجنيه في البنك المركزي المصري اليوم الجمعة 4 ديسمبر 2026",
      "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQR0x6bldTZmVJTy0tZEhsYXdkWFliUW1veTREcWpKcHVwRXhQSlRsdTZRVXZsOFZiNVV4LXMySjU1QjNIOWRTcTNac3NjQmFlaXhXZUgtR2czbC11QXNoVy1jWV9MVzB2VzhqaFV5cDdUdHNiNGdUdlZpeExVekYtLUtscmFudzFubWdrY0ZQQkdDUmUySlhjc1dLaTdpeml3c2F4NV9makhaTURpS01CSXlLUy1oQ3B3WXpnTFpDejRCNG5wbnZFQXo1Q091NkpIUkliYlFOWl9EUjRxWm44SnZSZEF6bzU0UktlM0ozZG1Od0EyX21zVHZfSU9IWC1TTVJZLVpDcERURVJCV05KWTVDaWcyYUduVGJuRFBYZXdEZk9YN25CaUpnb1RnVm1ZRzVmeEROOFdQNFloVkJ0clZ4S2Y2N3NLVFdjMkM2NS1iMDZyUEllT3p6Z2tvenBzSXZmeFFVR2lKR01jeXZpT0FTQWhnSHNzU3JtVmxTX0psdlZRX1Y4RzVKTzg4OS03SDR2VzFrYUlHQnNzTWNKM1QyNlVEcXRYeXhLbUtqWHRRN3RJWVltWTBCcGdGYzNDTGpieEpBbFlveDM4WEpJRW43U3FjcDV6OU9pM25TeEpxbHRWU1NxVDY2Q2VaV216QUxyRW1B0gHwA0FVX3lxTE5IMS1saWhKQVB5c1RNMXNTQlBxeks3a0VkaVFoQzduX2Y0NHdnb1Rpbk1hOUU3c2V4RC1Wb0Nnclhldy04NWhpMW9NRHFEeDhieGREaF9PaWlPX0RHSHFkRjRvcUFXaHZkYURSWkJRQ1A5V19GaUhWeGlfRDR4NHpsc01CT2lFWGRQZnIwWE15QVpOMndfekxYRDRsa25MT2ktTFBvcHdQa1VxS0p3VWpzbjRzYkJnMG5HTVdWV2plUXB6aHFoODNiWk9zb0tHaHRqZHA5SnJLOHJUMWxDaVJpX1o2eWlwRTUtcjczNU9mNkhmRUN0N081ZEJ4OHAtbWFaV2J2cjlLVVYyYUhyLV9TS1dvRFBNVnpzYnpRMldkRDRBRnVpbUhWOVlvUXpIMXlfd0lYZS14eFl6SXJPbXJkSXk3ZDl0S3BvQzZzRjVDbEtNd0tueC1nc0paWHgxNk8tSl9GNGhlZjE1ZXA1cU11MlA2YzFyYXJNRFNsLWs3RjEyNzZSWkF1Y0dmX240Q2FyV05neXdtRUpxdldoUGIwWnpJc2tyMGQycTRmZ20wS0d1ZlRKTW9tWnZIUTBHcmdoTDBxb2hSRXhOZkwtQ25XT29JSUtVd3lRdXZTLUdNVmgwcE1hN25QNXVhcVBFM1A?oc=5",
@@ -329,20 +344,6 @@
      "source": "العربية",
      "time": "2026-12-03T20:40:00.000Z",
      "seen": "2026-12-03T23:18:55.818Z"
-    },
-    {
-     "title": "سعر الذهب اليوم الخميس فى مصر.. وعيار 21 يسجل 5845 جنيها للجرام",
-     "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNUTdkQ2hHejFfc204NFdxdTViRUZvRWJMdElsbEZ4T29MY2pGUlJTc1FXWEs0Q3RkbmtJcmhRYkQ5YW5jcDRJSkNqcmZQSi0wbGtZZHdnalk3WHNxOVI4VGtjdGcyQmRhdnBEbEg2N3lDWVlxN284OHl6ZGpPQXFKNE8xelhaSzZ0dlY4NnF5SU5XWXgzbXFWeEd0ckZ5QVBxQjEtRV9KUnBBUTZHbU5qakNvVE12RzFjQjJFNjk1NVRtLXlUUm1wcERLWDlXTE1kOHNTdkM2U3ByM2xJdU9xbHRvWkZwb1pKSVZGaFJhdWdjMTZYRkk5Y3NzQ3dRQS1xMnhvcVdyV0o1c2RDb1N6aVJFY2c2VGtneDI1VmJxS1o4Y1lwUVFQZGdtMXJVcWlLaGtPSl83WGQ4d2ZEaUJzMjhjXzFIRVBYWDNobEpmNVRLYTB2NEl1TmdsbFJtZXFFWGVZb25RTGI4OVdTYTUwRWtUS3lQQdIB8AJBVV95cUxQMWZuN2hOLUVjZlprZmtMZWY4d3hUbGZ6a0dVcUI0Z0phaDFZbWZqWmRmRF9ydGE5UUl0STR1Yms1cE9DMG9feGcwaWE2MS01RVhYZEp4N2tYLXVuTlpBbUh3YUttQWhkS3NDeG5QMmlnX3NZRDJ3SmF6YlV6bkM2VC1uS3BmLUoxaE8zU19vd003c2V4Q2FzX0FCS1VBeUg3bE5CbHNfWXk2NEpqRjAxUm1hUUFKa25ncVdqU1ZjWDU0VHYwMUpXN3hObE13M1lRNHcxaktMX1hDa002Xzl1TDM0VWthYlVDUDQzN2VSUE92Zlkwd2plZjhxVWdlZTNyb1RMbkY2ZjlOQTJ2UVg1VFVkTXlyZmdDVmpFTlZ2dURjLUZwS0NSR3VDX1pHTzZtTURYVFpfVnRRcGtLaWduNzhHOElxN2lTVnFjdVNoYWE4TG05Zk9DMG9HUFNTanE1YVFsT3FLZmd3RmVjMFZQdA?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-03T20:00:00.000Z",
-     "seen": "2026-12-03T22:38:56.293Z"
-    },
-    {
-     "title": "مجموعة من أكبر شركات التكنولوجيا تدعو المؤسسات لتعزيز أمنها الرقمي لمواجهة تهديدات الذكاء الاصطناعي",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80c3pTSElOLVdYWlZGZzNqaVoyS3dHU2l4NlQxSnYyTllOUlhPVHdmdWtTWVdDSkxKUDFwLTlkUG5CWF9FamtPRXVQUlhnYUVnLWlSM1RoZ2tUeTA2TWfSAWNBVV95cUxQQnlLY1JNY2w2WXZDZ0xneHdIVWtMLWI3TmdoeGdjWjQ3TnR3Vk9PLW5kMVFGMmFCUk1zelE4VGRPRUNKSmpid3FSaUdiNHFRUnJFSWxtN0ZBcEdPendGVjc1d1k?oc=5",
-     "source": "BBC",
-     "time": "2026-12-03T18:54:42.000Z",
-     "seen": "2026-12-04T00:48:55.681Z"
     }
    ]
   },
@@ -422,17 +423,17 @@
      "seen": "2026-12-03T21:18:56.260Z"
     },
     {
+     "title": "واشنطن تخطط لإرسال 500 جندي دولي إلى غزة والمهام غامضة",
+     "url": "https://www.aljazeera.net/politics/2026/12/4/%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d8%ae%d8%b7%d8%b7-%d9%84%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-500-%d8%ac%d9%86%d8%af%d9%8a-%d8%af%d9%88%d9%84%d9%8a-%d9%84%d8%ba%d8%b2%d8%a9?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-03T21:04:58.000Z",
+     "seen": "2026-12-04T01:08:55.676Z"
+    },
+    {
      "title": "أين أليس هوانغ؟.. المرأة التي اختفت بعد أن أثارت عاصفة في إنفيديا",
      "url": "https://www.aljazeera.net/politics/2026/12/4/%d8%a3%d9%8a%d9%86-%d8%a3%d9%84%d9%8a%d8%b3-%d9%87%d9%88%d8%a7%d9%86%d8%ba-%d8%a7%d9%84%d9%85%d8%b1%d8%a3%d8%a9-%d8%a7%d9%84%d8%aa%d9%8a-%d8%a7%d8%ae%d8%aa%d9%81%d8%aa-%d8%a8%d8%b9%d8%af?traffic_source=rss",
      "source": "الجزيرة",
      "time": "2026-12-03T21:00:21.000Z",
-     "seen": "2026-12-04T00:38:56.043Z"
-    },
-    {
-     "title": "المغرب ومونديال 2030.. من جاهزية المدن إلى اختبار العائد",
-     "url": "https://www.aljazeera.net/politics/2026/12/4/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%88%d9%85%d9%88%d9%86%d8%af%d9%8a%d8%a7%d9%84-2030-%d9%85%d9%86-%d8%ac%d8%a7%d9%87%d8%b2%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d8%af%d9%86-%d8%a5%d9%84%d9%89?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-03T20:59:54.000Z",
      "seen": "2026-12-04T00:38:56.043Z"
     },
     {
@@ -456,6 +457,13 @@
    "title": "تكنولوجيا",
    "items": [
     {
+     "title": "جوجل تطلق MedGemma 2 لبناء وكلاء طبيين يعملون محليًا",
+     "url": "https://aitnews.com/2026/12/04/%d8%ac%d9%88%d8%ac%d9%84-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%b7%d8%a8%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%86-%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa/",
+     "source": "البوابة العربية للأخبار التقنية",
+     "time": "2026-12-04T01:00:30.000Z",
+     "seen": "2026-12-04T01:08:55.676Z"
+    },
+    {
      "title": "ميسترال تكشف نموذج Crashtral لمحاكاة حوادث السيارات بالذكاء الاصطناعي",
      "url": "https://aitnews.com/2026/12/04/%d9%85%d9%8a%d8%b3%d8%aa%d8%b1%d8%a7%d9%84-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d8%ad%d8%a7%d9%83%d8%a7%d8%a9-%d8%ad%d9%88%d8%a7%d8%af%d8%ab-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa/",
      "source": "البوابة العربية للأخبار التقنية",
@@ -470,6 +478,13 @@
      "time": "2026-12-04T00:06:00.000Z",
      "seen": "2026-12-04T00:08:55.745Z",
      "impact": "تساعد مستخدمي أجهزة ماك في مصر على تجربة أدوات ذكية جديدة لتنفيذ المهام وتسهيل الأعمال."
+    },
+    {
+     "title": "3300 ملياردير حول العالم والفضل لمشاريع الذكاء الاصطناعي",
+     "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNSFd4M2IzbGVHMW9LanZNc1gyLVhvbW1fc01rUkdkSmdWZ3V4azRldTR1Y2pOcG5NbDJFSFJWUThTdVkxcmhhNEZGODhuaWtRRThmeXZzTlhpdElrRGhiU3AyQWRkMjNXdDdzZnB6RFJMV1lvcl92R2ZYd2x0Y3VINDJDdnRUXzg2TDBiMXZJLUNNVVF1MkxUckgxWk5keEdEVGxpSTBWWTZtRElJdnNfeVEwd3ZzWldNd1lJaFJsbEQwQkhoQTRwTlViY283MGdKVE9TMmNTNmN3dG9WRFNQNjJPUnlpUkROWGFTQzNuN05DYVJreWFRQU5HU1IwVHVCZnVBaUhSVTRRTDk5MUVxVVVpc1hoOTJqcE5tY3FjMzV4OG96eVlZWF9sNTVtbkE5bXJMc0pWV0hHaUQ5U0lnVHVJWWRlaS1XZHQ5XzlFZw?oc=5",
+     "source": "الجزيرة نت",
+     "time": "2026-12-03T22:52:33.000Z",
+     "seen": "2026-12-04T01:08:55.676Z"
     },
     {
      "title": "محامي إنفيديا: \"العشيقة الصينية\" طلبت الانضمام لفريق الشركة",
@@ -508,13 +523,6 @@
      "seen": "2026-12-03T18:48:37.524Z"
     },
     {
-     "title": "هوانغ يرجّح تهريب حواسيب برقائق إنفيديا إلى الصين ويدافع عن التزام الشركة بالقانون",
-     "url": "https://aitnews.com/2026/12/03/%d8%a7%d8%b3%d8%aa%d8%ac%d9%88%d8%a7%d8%a8-%d9%87%d9%88%d8%a7%d9%86%d8%ba-%d8%b1%d9%82%d8%a7%d8%a6%d9%82-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d8%a7%d9%84%d8%b5%d9%8a%d9%86/",
-     "source": "البوابة العربية للأخبار التقنية",
-     "time": "2026-12-03T18:46:04.000Z",
-     "seen": "2026-12-03T18:48:37.524Z"
-    },
-    {
      "title": "انسحاب الإمارات من الرباعية: هل يفتح الباب أمام تفاهمات جديدة بشأن السودان؟",
      "url": "https://www.bbc.com/arabic/articles/cmr4gk24nke9o?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -549,23 +557,10 @@
      "source": "الجزيرة نت",
      "time": "2026-12-03T16:04:28.000Z",
      "seen": "2026-12-03T21:48:55.850Z"
-    },
-    {
-     "title": "رقائق إنفيديا دربت قمراً صناعياً صينياً.. اشتراه الحرس الثوري",
-     "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxObDhvY3pWS2ZCRDlsY2ltNVhoQkVNREgzTE5WZGxfV2ZaRmNoSUdfakxmNjk2eXpHNnJmSk9KYzl5VXFwc1ZEZVJKRzZac2lNbkhNMExyLXpnZTFOYm5ubFJBTlB6a2V5LTRJck5zdTBUUHZkcmlpZk1URWN2cTZWNFF4YXhhM3A2T2E0a1JaQzlkaXk2TjNYc19rQm5PczlHRkdfZm9Gb3VmWUhyUFg2Q2F3aGlxOWd2dGJXaEc0NHpnUDVGaGdrcmxGU3Q4bnktNmYxNjFYMXFzUV9GcEJqaUR3Z19PMFA5cXFReXVlWUpDU3NQRkNmNERqbWc2b3MtTWRuS0RnMTBtaDhLSG56WDE3dDA0R2xiWkc1a0JiVDJXR0pRV0h0Smh5M21SbEVJSTBOVDFXek5ZeEdQOVZIbnV1NmJMbnpEa1U1dEY0ODBpU0dxNnZrTEUtb3ZubE40cTE0OGF4QXVuUm1ZdUxZeFBEWnJzaEVHVkdyWE42ZXF6bFNzWkl3b3dST0Yzd25UWVRUWFR2MzZJUlNRVktVNlBxSmpjaGZDdDBIdDFZR2Y1bmpJWnlzMEgxS2NkUHdsclQ0X3lCMNIBzANBVV95cUxNQkhWSkV2VGUwem5TWHlkYnctdTRlcHRvWlBDUkgxaWZGVG4wQjFFSlVNMHlUV0hhbUdJeEViWkYxRE9PV1gxTnNIYm5zMTg5VVB6RTE5WHZTbnhUVVZZbU1DNHlJMGlyNnBBMTBJem54T21CNVpkdlctOENfcG5uelliTXdhb2pDY0RlWE1pMlRkUGJ3OEJ0MlBTOEphTVBQNTFZeE5QNkJLZkhxWXFKdlc3WDNtZ0tBb21SVUsyaXA5MnJRZGtMY19uR1d6YUFOeTdoRHFlQ2laTnUzUUhNdWpNZzF4S21Zb3lIX2pIdmlKWW5sUFNvaVNJckdxSi0yNWpic3d1LW8xS2t2M19mZXlJUlBoU21MX0NlS3BUVzJLUG1jVmREb3l1anVHdDhkcTdMMVpaQlR3Nm5NUmwyMlRXTExtR0hkQ1hvVW9DTkhsakJ2RW9lUkxhbVdlY205ZG81bXFYSVB4OHI1a1Brc3NYRjB5U3NnV3EtTFdFSDVfMEp1eHhuVkk1UnYtcl9zMUFoWktwTXRYa01lYnlzUzdMcXVVZ0t5R3QtMHpra2E2UGtPRElzTG5SeUo1V1BDWTM2Ry1NaC1ORUpj?oc=5",
-     "source": "العربية",
-     "time": "2026-12-03T15:31:00.000Z",
-     "seen": "2026-12-03T19:28:37.812Z"
     }
    ]
   }
  ],
- "failed": [
-  {
-   "section": "tech",
-   "feed": "www.bing.com",
-   "error": "no items"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
