@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:49:42.742Z",
+ "updated": "2026-12-04T10:59:43.188Z",
  "minute": [
   "اعتمدت وزارة الزراعة المصرية 80 مليون جنيه تمويلات جديدة للمشروع القومي للبتلو، بالتزامن مع الانتهاء من إنشاء سوق تجاري جديد في بورسعيد.",
   "وحصلت 10 مطارات مصرية والمقر الرئيسي للطيران المدني على شهادة نظام الإدارة المتكامل.",
@@ -9,7 +9,9 @@
   "at": "2026-12-04T10:39:42.688Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-04T10:59:43.188Z"
  },
  "markets": [
   {
@@ -25,27 +27,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5554,
-   "change": -2.65,
-   "asOf": "2026-12-04T10:39:44.000Z",
+   "value": 5560,
+   "change": -2.55,
+   "asOf": "2026-12-04T10:50:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6341,
-   "change": -2.65,
-   "asOf": "2026-12-04T10:39:44.000Z",
+   "value": 6348,
+   "change": -2.55,
+   "asOf": "2026-12-04T10:50:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3665,
-   "change": -2.81,
-   "asOf": "2026-12-04T10:39:44.000Z",
+   "value": 3669,
+   "change": -2.7,
+   "asOf": "2026-12-04T10:50:29.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -61,18 +63,18 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.08,
-   "change": -0.41,
-   "asOf": "2026-12-04T10:49:32.000Z",
+   "value": 1.0798,
+   "change": -0.43,
+   "asOf": "2026-12-04T11:00:32.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 90.72,
-   "change": -2.39,
-   "asOf": "2026-12-04T10:39:25.000Z",
+   "value": 90.83,
+   "change": -2.27,
+   "asOf": "2026-12-04T10:50:03.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 51317,
-   "change": -2.74,
-   "asOf": "2026-12-04T10:49:42.000Z",
+   "value": 51187,
+   "change": -2.98,
+   "asOf": "2026-12-04T10:59:45.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,11 +139,33 @@
    "title": "مصر",
    "items": [
     {
-     "title": "إصابة آدم كايد وأحمد الجفالي قبل عودة بعثة الزمالك إلى القاهرة",
-     "url": "https://www.elbalad.news/7204831",
+     "title": "رئيس الوزراء: تطوير الإعلام على أسس الكفاءة والتميز والريادة أولوية",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBseW1JaGdEaS1BX21rUFhla2dUWnl1OUhiOFhBcElEeDBEX0swc1NZNTc0WER6RU9sRS1INGYxX0RSSE1E?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-04T10:56:44.000Z",
+     "seen": "2026-12-03T22:58:55.528Z",
+     "impact": "توضح للمواطنين والمستثمرين توجهات الدولة نحو تحسين وتطوير القطاع الإعلامي."
+    },
+    {
+     "title": "عمره 100 عام.. فنان أمريكي شهير يكشف سر تمتعه بصحة جيدة",
+     "url": "https://www.elbalad.news/7204771",
      "source": "صدى البلد",
-     "time": "2026-12-04T10:48:48.000Z",
-     "seen": "2026-12-04T10:49:42.742Z"
+     "time": "2026-12-04T10:55:57.000Z",
+     "seen": "2026-12-04T10:59:43.188Z"
+    },
+    {
+     "title": "رفع 97 طن مخلفات وتكثيف أعمال التجميل والنظافة بمراكز قنا",
+     "url": "https://www.elbalad.news/7204791",
+     "source": "صدى البلد",
+     "time": "2026-12-04T10:53:18.000Z",
+     "seen": "2026-12-04T10:59:43.188Z"
+    },
+    {
+     "title": "محافظ المنوفية ضبط 83 طن مواد غذائية وأعلاف مجهولة المصدر وألف لتر سولار مدعم وتحرير 710 محاضر تموينية بنطاق المحافظة",
+     "url": "https://www.elbalad.news/7204825",
+     "source": "صدى البلد",
+     "time": "2026-12-04T10:51:50.000Z",
+     "seen": "2026-12-04T10:59:43.188Z"
     },
     {
      "title": "الأزهر والأوقاف يطلقان 3 قوافل دعوية إلى 3 محافظات",
@@ -158,33 +182,11 @@
      "seen": "2026-12-04T10:49:42.742Z"
     },
     {
-     "title": "«هل هذا لير» يمثل مصر في المسار الثاني للمهرجان العربي للمسرح بالأردن يناير المقبل",
-     "url": "https://www.elbalad.news/7204832",
-     "source": "صدى البلد",
-     "time": "2026-12-04T10:45:59.000Z",
-     "seen": "2026-12-04T10:49:42.742Z"
-    },
-    {
-     "title": "بعد انقطاع 15 عاما.. رحلات مصر للطيران تهبط لأول مرة بمطار دمشق الدولى| صور",
-     "url": "https://www.elbalad.news/7204834",
-     "source": "صدى البلد",
-     "time": "2026-12-04T10:44:37.000Z",
-     "seen": "2026-12-04T10:49:42.742Z"
-    },
-    {
      "title": "الأربعاء المقبل ميلاد هلال شهر رجب لعام 1448 هجريا والخميس أول أيامه فلكيا",
      "url": "https://www.youm7.com/story/2026/12/4/الأربعاء-المقبل-ميلاد-هلال-شهر-رجب-لعام-1448-هجريا-والخميس/7642584",
      "source": "اليوم السابع",
      "time": "2026-12-04T10:41:00.000Z",
      "seen": "2026-12-04T10:49:42.742Z"
-    },
-    {
-     "title": "رئيس الوزراء: تطوير الإعلام على أسس الكفاءة والتميز والريادة أولوية",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBseW1JaGdEaS1BX21rUFhla2dUWnl1OUhiOFhBcElEeDBEX0swc1NZNTc0WER6RU9sRS1INGYxX0RSSE1E?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-04T09:26:44.000Z",
-     "seen": "2026-12-03T22:58:55.528Z",
-     "impact": "توضح للمواطنين والمستثمرين توجهات الدولة نحو تحسين وتطوير القطاع الإعلامي."
     },
     {
      "title": "تخريب تماثيل أثرية في ميدان التحرير يصدم المصريين",
@@ -462,6 +464,13 @@
    "title": "تكنولوجيا",
    "items": [
     {
+     "title": "كيف تثق بالذكاء الاصطناعي من دون الاستسلام له؟",
+     "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQaUllS29aQWVVYmpCUjJNTnJqS2g3TXVrdUhaT1ZOVVdoSURoWldTQVR2Y3BaeTlsUVFvWlY5SUMyMVBNYXhyRDBDLVVZaDdtQUdOc0VZSklqSG1GTVJiYWhEQ3MxZVc5Y0pVcTl5SUVDV3FrVzhPc3JCRGNtcWJMSHZjSUpXbTFrQV9xaS1aeWREdzVOYlU2RUFmeHY1U1Vrd0xUY09FS1RoTmN5SWYwaXN2RWhGNUlxaHhndEs5a2k5ZTJLOW5NeXFxYnJBQlF3TzdJb2lWUndFSE03WVROcXdiM3pLVW8wcTRfOHk3MXBSSk5IelBvRkRtcUxVZW5OQlR2dTZxdlFvYTZzVFlGWWVFQ2RkbG5pR3NNcEMtbXhEc29hREFOWUFlTnNiVldTNDJKV1RhbENGbUJidURHSURjaDNjR1lvZWo4RG9oR3Yydmw2RFk5ZDNTTWhzNkFnUk9BU0NDMjkzdXN6RTZ4S28xUzhpZ2hlRDJjQUN2V3MxMWFKVlJHb29kWVpTSVJ4V3lFLThBaWVwVnA4U1NxblA5dw?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-04T08:15:25.000Z",
+     "seen": "2026-12-04T10:59:43.188Z"
+    },
+    {
      "title": "فيديو.. الصين تطور روبوتا عسكريا بشريا بقدرات متطورة",
      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNbml6RUY3dzQ5ZW1za2lXMzlIYkZFa29MQmdGZXhKTGNubEo3eGdMX2R0bVJ4UGVHTzBJb1d4STZQNnVPWnU2RHk1cFhqM2tSQmlFdV9YRnZDLWY4bzVrUXMtMUwzOEdHWENzRk85QVd1OWl6cHZkNHZESnNqYjY5c3BCcWFrbWtjWkhZVDZ3bWJQMUxsbV9OYk9XVEt6ZnhtY0ZzS1JWek5ONm02UUl4dktvaVRBYm1Ec3dxWTFKX1RBWnItVmppV01IR3VFNDVraXBJYmlLTUhjR3Zsb2NySGRqME5XaDBMR2ZJTzNkOThZdFlpUjBGM2hPNkdkaXBfWm5zSXA2UGg2X0RnbWtLS0NsbDNaRXE0bk1vVlVZdTJXb24tRWR3OHNzT0xfOFNfNjVLbHFoeHZhcGVkSHBfWmswUmpqOVVqNTdTUDlNWDlaV0J6dEVvRFlyODhheU1XQ2ZtWEN6UWFUQnFNRHBSOEg5US1pUUFyWmV3WUI3b0VhNzVNcnozdWFjWVNpRUk4b29mb3gybHhWUUc5UnQ3ODVvYjNfNVBlaFpBbm5IWEw5WlRrNEhoMVFaM0YtMWPSAcQDQVVfeXFMTzd3MmRoSlhNRjBKUkR3R05MSUpOc3RpYTRzSWdTTTBDQXpkZ2Z3dWRSUmtLMjNlUkpVajg5NE5QT3BYb2F3M2EyZzR1RHdSTk4wcTZvQVA1QVRIZjRrUW1SVl85UHZIS2I1RFl6eTVrUjZUdUgzYzAwaDB3S3QyNXQzN3BvX3lCVlhXd3NkY1cwa3FZVUY1bnQ0OUNUYmxLUms3ek5KaXktdDQ1ZWtjdmw5ak1rV1BmZENpMUMxZnY2eGVTRkdISzE3Uk53LTkxQXdTdjBoMUstbmw1cnhOYXBBUkpLUUtQNmVIazkzekhoRDR0am5OUXB5SVBaMjR3d2Y3YXROQk9pREtEdEdMMURhQTRPbW0xZERMcDZYREkxMS1pb05hQnFoMnVaR0NKZXJ5ZjZUakc5bTV1cUVDTUN6STZ1TjNKM1N1U2ZDRXBKZ2hBNXpIX1VxSnpJdHdtTVdXUVBwSE9KMmlwaWV5djU4WEtzdTB4cXdiZmoxRVB1Z3VMdnhfYXJOODk3TWFFT05xNDg1T2ZrYi1WRmptWWo1X0VJYUp5aXlSd21KNWwtYi1ta2NGRl9oUjFsdm0yR0s4a1c?oc=5",
      "source": "سكاي نيوز عربية",
@@ -555,17 +564,21 @@
      "source": "البوابة العربية للأخبار التقنية",
      "time": "2026-12-04T01:18:20.000Z",
      "seen": "2026-12-04T01:18:55.313Z"
-    },
-    {
-     "title": "أسهم اليابان تهبط بفعل مخاوف أرباح الذكاء الاصطناعي",
-     "url": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5348918-%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D9%87%D8%A8%D8%B7-%D8%A8%D9%81%D8%B9%D9%84-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-04T00:49:00.000Z",
-     "seen": "2026-12-04T08:59:42.556Z"
     }
    ]
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "egypt",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "economy",
+   "feed": "www.bing.com",
+   "error": "no items"
+  }
+ ],
  "marketErrors": []
 }
