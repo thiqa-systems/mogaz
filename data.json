@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-04T11:19:42.885Z",
+ "updated": "2026-12-04T11:29:42.920Z",
  "minute": [
-  "تناولت الأخبار المحلية في مصر استثمارات في نادي الإسماعيلي ومواصلة إزالة مخالفات البناء في محافظة أسيوط.",
-  "وعلى الصعيد الاقتصادي، جرى تسليط الضوء على أسعار صرف الدولار واليورو واعتماد تمويلات جديدة لمشروع البتلو.",
-  "ودولياً وإقليمياً، برزت ملفات شملت التوترات في جنوب لبنان والجدل المرتبط بمنفذ إثيوبيا البحري."
+  "تراجعت أسعار صرف الدولار أمام الجنيه المصري خلال أسبوع، وسط إعلان ضوابط جديدة لزيادة القيمة الإيجارية بالضريبة العقارية وضخ تمويلات جديدة لمشروع البتلو.",
+  "كثفت الأجهزة التنفيذية بمصر حملاتها التفتيشية لضبط المنشآت السياحية غير الترخيص وضبط الأغذية غير الصالحة للاستهلاك.",
+  "على الصعيد العالمي والإقليمي، تتواصل التطورات السياسية والأمنية وتصريحات إغلاق مضيق هرمز والتصعيد بقطاعات الطاقة والتقنية."
  ],
  "ai": {
-  "at": "2026-12-04T11:09:42.364Z",
-  "model": "gemini-3.8-flash",
+  "at": "2026-12-04T11:29:42.920Z",
+  "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 9
+  "impacts": 10
  },
  "markets": [
   {
@@ -25,27 +25,27 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5565,
-   "change": -2.47,
-   "asOf": "2026-12-04T11:09:42.000Z",
+   "value": 5570,
+   "change": -2.37,
+   "asOf": "2026-12-04T11:20:55.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6353,
-   "change": -2.47,
-   "asOf": "2026-12-04T11:09:42.000Z",
+   "value": 6359,
+   "change": -2.37,
+   "asOf": "2026-12-04T11:20:55.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3672,
-   "change": -2.63,
-   "asOf": "2026-12-04T11:09:42.000Z",
+   "value": 3676,
+   "change": -2.53,
+   "asOf": "2026-12-04T11:20:55.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -61,18 +61,18 @@
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
-   "value": 1.0799,
-   "change": -0.42,
-   "asOf": "2026-12-04T11:19:32.000Z",
+   "value": 1.0803,
+   "change": -0.38,
+   "asOf": "2026-12-04T11:30:33.000Z",
    "source": "Yahoo Finance"
   },
   {
    "id": "brent",
    "name": "خام برنت",
    "unit": "$/برميل",
-   "value": 90.93,
-   "change": -2.16,
-   "asOf": "2026-12-04T11:08:24.000Z",
+   "value": 91.11,
+   "change": -1.97,
+   "asOf": "2026-12-04T11:20:51.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -88,9 +88,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 51173,
-   "change": -3.01,
-   "asOf": "2026-12-04T11:19:42.000Z",
+   "value": 50940,
+   "change": -3.45,
+   "asOf": "2026-12-04T11:30:55.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,39 +137,43 @@
    "title": "مصر",
    "items": [
     {
+     "title": "محافظ الجيزة يتابع نتائج الحملة المكبرة على المنشآت التي تمارس أنشطة سياحية دون ترخيص بحي العمرانية",
+     "url": "https://www.elbalad.news/7204854",
+     "source": "صدى البلد",
+     "time": "2026-12-04T11:29:27.000Z",
+     "seen": "2026-12-04T11:29:42.920Z",
+     "impact": "يهِم أصحاب المنشآت السياحية بالجيزة لضمان توفيق أوضاعهم القانونية وتجنب المخالفات."
+    },
+    {
+     "title": "موعد مباراة طرابزون وتشوروم في الدوري التركي",
+     "url": "https://www.elbalad.news/7204858",
+     "source": "صدى البلد",
+     "time": "2026-12-04T11:28:24.000Z",
+     "seen": "2026-12-04T11:29:42.920Z"
+    },
+    {
+     "title": "الضريبة العقارية كل 5 سنوات.. القانون يحدد الحد الأقصى لزيادة القيمة الإيجارية",
+     "url": "https://www.elbalad.news/7204857",
+     "source": "صدى البلد",
+     "time": "2026-12-04T11:25:01.000Z",
+     "seen": "2026-12-04T11:29:42.920Z",
+     "impact": "يهِم ملاك العقارات والمستثمرين في مصر لمعرفة الحد الأقصى لزيادة القيمة الإيجارية والالتزامات الضريبية كل 5 سنوات."
+    },
+    {
      "title": "بتشتري عربية مستعملة؟.. إيه الفرق بين التوكيل وعقد البيع المسجل؟",
      "url": "https://www.youm7.com/story/2026/12/4/بتشتري-عربية-مستعملة-إيه-الفرق-بين-التوكيل-وعقد-البيع-المسجل/7642730",
      "source": "اليوم السابع",
      "time": "2026-12-04T11:18:00.000Z",
-     "seen": "2026-12-04T11:19:42.885Z"
+     "seen": "2026-12-04T11:19:42.885Z",
+     "impact": "يفيد الإفراد الراغبين في شراء سيارات مستعملة بمصر لمعرفة الفروق القانونية بين التوكيل وعقد البيع لحفظ حقوقهم."
     },
     {
      "title": "الزراعة: ضبط 264 طنا من اللحوم والدواجن والأسماك غير صالحة خلال نوفمبر",
      "url": "https://www.youm7.com/story/2026/12/4/الزراعة-ضبط-264-طنا-من-اللحوم-والدواجن-والأسماك-غير-صالحة/7642724",
      "source": "اليوم السابع",
      "time": "2026-12-04T11:18:00.000Z",
-     "seen": "2026-12-04T11:19:42.885Z"
-    },
-    {
-     "title": "خطة الأهلي لتدعيم الدفاع وموقف أشرف داري وياسر إبراهيم.. ما الجديد؟",
-     "url": "https://www.elbalad.news/7204687",
-     "source": "صدى البلد",
-     "time": "2026-12-04T11:15:00.000Z",
-     "seen": "2026-12-04T11:19:42.885Z"
-    },
-    {
-     "title": "الهيئة العامة للتأمين الصحي الشامل تشارك في ندوة حول فرص الاستثمار في الرعاية",
-     "url": "https://www.elbalad.news/7204848",
-     "source": "صدى البلد",
-     "time": "2026-12-04T11:12:54.000Z",
-     "seen": "2026-12-04T11:19:42.885Z"
-    },
-    {
-     "title": "انطلاق أعمال الجمعية العمومية العادية للنادي المصري",
-     "url": "https://www.elbalad.news/7204847",
-     "source": "صدى البلد",
-     "time": "2026-12-04T11:09:23.000Z",
-     "seen": "2026-12-04T11:19:42.885Z"
+     "seen": "2026-12-04T11:19:42.885Z",
+     "impact": "يهِم المستهلكين في مصر لمتابعة جهود الرقابة على سلامة وصحة اللحوم والأغذية بالأسواق."
     },
     {
      "title": "مفتي الجمهورية يشهد ختام مؤتمر مجمع الفقه الإسلامي بماليزيا",
@@ -242,11 +246,20 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "الدولار يفقد نحو جنيه أمام الجنيه خلال أسبوع.. مقارنة أسعار البنوك",
+     "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPcVJRenV4a2g3ektPWXJzbGdVY1JySFQ4cGRHM3pSYnItZ3ZidnpjdlFDRE9KUHlnS01QcGVfcjg3dE5HbVZZYlpsenVJYzJJaDlsMkEyRU5FaWZ3WDdGNVBBRExSMGg3NTRNaWlhNTRneDdXOTktUWgyeEVpZWNQeFdib2lRcjFlLWJxM0stTlZNNVpHZmw3YjBHNnc5bmtVdlZsQjZzVmpVYnJ0RnZUUGRfYXk2VEVFc0s0M0FReXpXc0RzU09hS2lSQXlBTmNKZWx4YjlkaUYwbnF1WTJNWV9VSXo3Vnp3b0E3Q1o2ZE10RGY1WVV0LWpqMldpdHpvbjBMQUlZOGFIMjhsdDNTRkF2MG15OG5vOFE1U1g1RkUxUFhFMWhvSGFaY1lqZVhIRVpYcVBGQ2tQbzlveHR6Zi14WWhpeDFUSVo3TllLY3c1VF9yZHR5cWhkbnd4NHYtcXRDaHFnUkRoSXZfOF9DdUZWSlV4LXVraHFsa2J1eHpwaWhsalRvRnZUOU9HQVR4V1BMN2tyc0szdGQ1b2V0WE9KOE1TcF9vQWM5c19KcVNsY21IZGRReEdpbXE0UVdxeE9PRUY4WnhuMGlBcTQ1cWVtaGtJeXBuSU8tWWJZVDM3aUZmOEHSAeADQVVfeXFMTm9qTVB3Y1BodWhnbjlfMUpUd0NTSTlrRjdNZkFjUFFyc2wxdEM0cEJCUFg3X2g3WEtKem1uVEMyQTRDcHMtcHVGcE80T1hqak8xN08wSXJiRk9ubU1tTEEyejViM1doekRZdXRia0hoQ0FVZHlzb0FFeE95aEYzandnSzU2a2J4OEdhLUNhTnN4U0FDd1dDQXg4dmx1TzhoZGlPeUtyNy1vNEZFQzk5blFGakRlYUhVTXRrU0NDQjltMnA0R3Y0QkVwOUF5WlpsT01vaFpFbllhYUZfZGMzZVZrWWlrbmhwNnNEc01MQU9UcWxrVmowcXpvUXgwZGZ3Uk8wOHRISF9jVjRSSkJZeHdPRmRSamg2LWhHLUZVcjZheFctSVdWTDduZVNnVGFQUjVxejRnZmpxUTNUTkVQVEk1R0xIbGVlbmJNd3lNWTduQnpuTnY4X2JUSmMwZHBKS192ckVhYUh1VzBRWVR2aHhkYVVtVU5pSUJTNVZIMDVGWTFVWmxnXzJ3RXZEcVRZWUdrRkEtZnBpdkZEMWVReDFhd2dGWmZucWdEVlF1Y3VLUURNeWRMZUhjVHFPanJyMnBJYTNjR0E2Q2tKaWNsTmpGM1NKTWxLVXBDUEhLalQ4?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-04T11:18:00.000Z",
+     "seen": "2026-12-04T11:29:42.920Z",
+     "impact": "يهِم المستوردين والمستثمرين والمواطنين بمصر لمتابعة انخفاض أسعار صرف الدولار وتأثيره على تكلفة السلع."
+    },
+    {
      "title": "إيران تؤكد أن مضيق هرمز مغلق حتى استيفاء 7 شروط",
      "url": "https://www.bbc.com/arabic/articles/ckpqrypelpr9o?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
      "time": "2026-12-04T11:13:25.000Z",
-     "seen": "2026-12-04T10:19:43.023Z"
+     "seen": "2026-12-04T10:19:43.023Z",
+     "impact": "يهِم المستثمرين لمتابعة استقرار سلاسل الإمداد حركة التجارة والطاقة عالمياً نتيجة التوترات بالمضايق البحرية."
     },
     {
      "title": "سعر الدولار اليوم الجمعة 4 ديسمبر",
@@ -254,7 +267,7 @@
      "source": "صدى البلد",
      "time": "2026-12-04T09:30:00.000Z",
      "seen": "2026-12-04T09:39:42.968Z",
-     "impact": "يؤثر سعر صرف الدولار بصورة مباشرة على تسعير السلع وحساب تكاليف الاستيراد للأفراد والشركات."
+     "impact": "يهِم الأفراد والمستثمرين في مصر لمتابعة التحديثات اليومية لسعر صرف الدولار بالبنوك."
     },
     {
      "title": "الزراعة تعتمد 80 مليون جنيه تمويلات جديدة للمشروع القومي للبتلو",
@@ -262,7 +275,7 @@
      "source": "البورصة",
      "time": "2026-12-04T09:26:08.000Z",
      "seen": "2026-12-04T10:29:43.111Z",
-     "impact": "يساعد أصحاب المشروعات الزراعية ومربي الماشية في الحصول على دعم مالي لتعزيز الثروة الحيوانية."
+     "impact": "يهِم صغار المربين والمستثمرين في القطاع الزراعي للاستفادة من التمويلات المتاحة لمشروع البتلو."
     },
     {
      "title": "سعر اليورو اليوم الجمعة 4 ديسمبر 2026 أمام الجنيه بالبنوك المصرية",
@@ -270,7 +283,7 @@
      "source": "اليوم السابع",
      "time": "2026-12-04T09:17:00.000Z",
      "seen": "2026-12-04T09:29:42.921Z",
-     "impact": "يهم المستوردين والمستثمرين المتعاملين مع منطقة اليورو لتحديد تكاليف المدفوعات والالتزامات المالية."
+     "impact": "يهِم المستوردين والتجار والمتعاملين بالعملات الأجنبية في مصر لمعرفة أسعار صرف اليورو بالبنوك."
     },
     {
      "title": "سعر صرف الدولار في البنك المركزي والبنوك المصرية (آخر تحديث)",
@@ -295,6 +308,13 @@
      "time": "2026-12-04T08:59:15.000Z",
      "seen": "2026-12-04T09:09:42.525Z",
      "impact": "يمثل سعر الدولار أمام الجنيه مؤشراً أساسياً للأفراد والمستثمرين لتحديد تكاليف السلع والعمليات التجارية اليومية."
+    },
+    {
+     "title": "أفضل 3 سيارات اقتصادية تحت المليون.. خيارات متنوعة تجمع الثمن والتجهيزات",
+     "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNckt2eEhhdEdqTEtqWE40MnlYVDczTFhFUWNHWU5wMjNtVUhiaXhIUHhIYWRkY2xSZ0pBaDRncDk2cXNvRl9GTUJVWnYtQkJRdGd6Nnk5NERRRW1xbnZHQ3Q5YWFHN2FHQXJvN1U2X0JxMUx5S0JJNDdibi1uQWRxeThhS3d3WjRiSUpYWUp3TEdVTEpEQmpGVUJiUl9YV0VMeGppbFhvSDJjd0xqWDZkVXR4TXJ6WDN3dnNqNWxJUXVJcVBBNi04TGlNN1NxNHVlNFBMYUpvaG03eDAzRmlHa1Y0YTUwYkFvVkhGa2pWYUVWVWFKampHR19TYk4yb1Vqakt6dFQ2V0M1R2VQampYM0tTakVKOVVFdHhCWjVxazVIb1Y5WkZKZ3VySDBxNEl4VEZ3R2lQeElQUE9EVWk5T3c0V09LWHF1RGx3VDF0LVZxbS1lN3gtQzQ5cUpQZURDT0pPc1Q4MXBIZWpIbUdJZFJpWFpTbUdhSjBkVkhSS0YxVjByalRLSFV0X2FwSkUyODJkXzY2dFZZRm9qVS05aFZqZGlWMmo4TVhNMFJ5TkltLUM4YmE3RWRqSEp3MzJpRHd0VnIxSFpWRlRYcGNBd3FuWk9BT0VhMFVNU2lVbTJQdzFNR21kYTRGc1VSaHfSAeoDQVVfeXFMT1JWdzJ3LTFzck50N0xRZklDY3ZDMWtYbURPeWJCQTdOT2Q2M043WHBZUGliLW85bUlMbndHbUtDU255dlJoVXZYX2U2bFNoRVdkeUJKU2lESVI4b1Q5dmZnc0szSGpZM3BUcS1pTUd5cFBPb0lqZS1VeXFjMkhXeVpvc1QyLXZHZ3ZlZENvT1hId3ZITUQzQnBSbmtvMFlhY1E0Y1U0QVlVQlVlVkJaaXlPdW1vSVlxT1N3LXRiTVhsSHhoZ3RJSHVVZzIzWnFYS2JYVXA0R3NXbW1CWGhud2c5NVVzQmVEX1ZmSmd2d2ZKN0RkdHoxMG5YdXNmbTZyU1ZiUWpUVzV6TkxwWmk5aTRQS1p5MHFkZE4xblZDYXZYVmFVVFFqTDZUMG1lNWtxd1lGcmVNUU5ZY1hVXzVBTDh6c1RkSUJGdncxNDVWMjF0T0hXOUdjYnQtLUtxU3dGVlpRZ3FXTVllb1IxSWp6dWxYOEVyM1ZUX3ZfTFh4N0E1bzNsZE41MlBQb2k2bW9rZjN3dlhXc2lndzhUeWM3R2RKYkh4T0dqWlFna3QyTzNzaUFlaGo2bzVIUVBzbjhBV2JtOUp0N01Xd0R3b09pR3RvTDlSalVKb3FkdzROS1EwZTU4MkpsenR3dw?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-04T08:30:00.000Z",
+     "seen": "2026-12-04T11:29:42.920Z"
     },
     {
      "title": "سعر الدولار أمام الجنيه اليوم الجمعة 4 ديسمبر 2026 في البنوك",
@@ -334,22 +354,6 @@
      "source": "جريدة الدستور",
      "time": "2026-12-04T07:05:03.000Z",
      "seen": "2026-12-04T08:49:43.109Z"
-    },
-    {
-     "title": "أسعار العملات اليوم الجمعة 4-12-2026 في البنك المركزي المصري",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSmtiX0tYZHBETXF1UXVETXJvbjlKYUh2YTFmMlNCay16TUM3ZXdhTUFPTjVnZzJzSllKRW1PT3VfYkZEQnVNYXZBeGdmMGlwN3I5dUhOSFh2ZWotMjYyUFg0eTd4TWhteGJoX2pKY1NERHlGQlRiSlN5ajZ3RWVXdzRybjZHWTNNOWZNejkwUW1XSFFweXl3ams0bUFBeG9WMUowNG16dlp1V1BjYllwSmhKYkFYNE9vazg2eVRQT1N4UVR1d2JqZkZUc093Z3ZJMEl0M2p0dUR5akJMV1ltdDFnTG4zZzU5VV9qQTVzZXRPN2JaQVZjc3JBTHp5S1RWR3hGXzlhb2d3RjJSYzZB?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-12-04T07:00:00.000Z",
-     "seen": "2026-12-04T07:09:23.740Z",
-     "impact": "توفر أسعار العملات في البنك المركزي مرجعاً رسمياً للمستثمرين في مصر لتسعير المعاملات المالية والمبادلات الدولية."
-    },
-    {
-     "title": "تعثر نمو إيرادات \"أوبن إيه آي\" يجدد مخاوف الأسواق ويضغط على الأسهم العالمية",
-     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRXFJWEdpLTZrRGdLelMwal9hUktBT3hVOXlqejRZZmk5cGpFWWI3dFdtX3dVUDFmYVBGOXBXTy1HajhpbUc2T3duNGRZem00R3d1cnZBUV9YVWs4dGNBNlJTUnJNdS1vb1Y4R0RfR1h6NWluOFJNeUx1TmxndDk3MHFzajJZT1piZXRjRTZGV0kxaGhqanoycXE2VFFrLTlOUGlsU1NpdkFDNVBQZ04zSVpRZTlxTEJ5ZlVtYkJLRlJaZ19DdmJWem9ERHdsTW9GdmdDZXFoOTY5VWg5NlVKaks0V2k3WUlVa0gtb2NzVnN4NnJrazNuWHNPMC1iZllFT0d0NkJKN1Z6YjVJbnF5MldWdXRsb2I2OGpHUElxbE9kS2pCTVBrQw?oc=5",
-     "source": "الشرق بلومبرغ",
-     "time": "2026-12-04T06:51:20.000Z",
-     "seen": "2026-12-04T06:39:23.796Z",
-     "impact": "يساعد المستثمرين في الأسهم والأسواق المالية بمصر على تقييم مخاطر تقلبات قطاع التكنولوجيا وتأثيره على المحافظ الدولية."
     }
    ]
   },
@@ -489,7 +493,7 @@
      "source": "الجزيرة نت",
      "time": "2026-12-04T07:20:54.000Z",
      "seen": "2026-12-04T07:59:42.957Z",
-     "impact": "يوفر للمستثمرين أفكاراً لتنويع محافظهم المالية خارج القطاعات التقليدية مثل العقارات والذكاء الاصطناعي."
+     "impact": "يهِم المستثمرين في مصر الباحثين عن فرص استثمارية وتنوع في محفظتهم المالية بعيداً عن القطاعات التقليدية."
     },
     {
      "title": "ترمب يوقّع قانوناً لتسريع الموافقات على مشاريع الطاقة والبنية التحتية",
@@ -498,6 +502,14 @@
      "time": "2026-12-04T07:02:45.000Z",
      "seen": "2026-12-04T10:09:42.513Z",
      "impact": "تؤثر تسريعات مشاريع الطاقة البنية التحتية عالمياً على أسعار الطاقة والاستثمارات المباشرة في القطاع."
+    },
+    {
+     "title": "تعثر نمو إيرادات \"أوبن إيه آي\" يجدد مخاوف الأسواق ويضغط على الأسهم العالمية",
+     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRXFJWEdpLTZrRGdLelMwal9hUktBT3hVOXlqejRZZmk5cGpFWWI3dFdtX3dVUDFmYVBGOXBXTy1HajhpbUc2T3duNGRZem00R3d1cnZBUV9YVWs4dGNBNlJTUnJNdS1vb1Y4R0RfR1h6NWluOFJNeUx1TmxndDk3MHFzajJZT1piZXRjRTZGV0kxaGhqanoycXE2VFFrLTlOUGlsU1NpdkFDNVBQZ04zSVpRZTlxTEJ5ZlVtYkJLRlJaZ19DdmJWem9ERHdsTW9GdmdDZXFoOTY5VWg5NlVKaks0V2k3WUlVa0gtb2NzVnN4NnJrazNuWHNPMC1iZllFT0d0NkJKN1Z6YjVJbnF5MldWdXRsb2I2OGpHUElxbE9kS2pCTVBrQw?oc=5",
+     "source": "الشرق بلومبرغ",
+     "time": "2026-12-04T06:51:20.000Z",
+     "seen": "2026-12-04T06:39:23.796Z",
+     "impact": "يساعد المستثمرين في الأسهم والأسواق المالية بمصر على تقييم مخاطر تقلبات قطاع التكنولوجيا وتأثيره على المحافظ الدولية."
     },
     {
      "title": "هوانغ تخلى عن سترته الجلدية الشهيرة.. سر الرسالة الجديدة",
@@ -556,13 +568,6 @@
      "source": "الشرق الأوسط",
      "time": "2026-12-04T01:52:00.000Z",
      "seen": "2026-12-04T10:19:43.023Z"
-    },
-    {
-     "title": "الصين تسعى إلى تنظيم العلاقات بين البشر والروبوتات",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Dc2JoSy1BcGFJNFdVNy02c1FJYXRwZFdFZEhlenJsOGtRYkRWZ3ZoSng1TFJxR3hrSnVoWUoyUTBzQk56TjFKcGxCd0xQcG9xcVByenlpaV9BN0hEX0HSAWNBVV95cUxQdlNEQ1VwWmxsOXJMWEdMRDVHdGRPQS1XNGU5Yk9tWEhRcUlpeTVGcDFIMVM3dWVQd0JTM0ZJUVMzR1REdnZQMWp3X0pOQ2d6eGtYTHVKZldyUnNLbnlEVnRib0E?oc=5",
-     "source": "BBC",
-     "time": "2026-12-04T01:42:08.000Z",
-     "seen": "2026-12-04T03:29:23.412Z"
     }
    ]
   }
