@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:32:18.944Z",
+ "updated": "2026-12-05T05:42:18.842Z",
  "minute": [
   "سجل سعر صرف الدولار في البنوك المصرية مستويات تراوحت بين 53.87 جنيهاً كأقل سعر و54.20 جنيهاً كأعلى سعر للبيع.",
   "تصاعدت الأحداث الأمنية في المنطقة مع سقوط مقاتلة أمريكية قرب مضيق هرمز وتصريحات متبادلة بين واشنطن وطهران، إلى جانب توترات أمنية على طريق مطار بيروت.",
@@ -10,7 +10,9 @@
   "at": "2026-12-05T05:22:18.352Z",
   "model": "gemini-3.8-flash",
   "key": 1,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-05T05:42:18.842Z"
  },
  "markets": [
   {
@@ -26,8 +28,8 @@
    "id": "gold21",
    "name": "ذهب عيار 21 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 5789,
-   "change": 1.47,
+   "value": 5733,
+   "change": 0.49,
    "asOf": "2026-12-04T21:59:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
@@ -35,8 +37,8 @@
    "id": "gold24",
    "name": "ذهب عيار 24 (تقديري)",
    "unit": "ج.م/جرام",
-   "value": 6610,
-   "change": 1.47,
+   "value": 6546,
+   "change": 0.49,
    "asOf": "2026-12-04T21:59:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
@@ -44,8 +46,8 @@
    "id": "gold",
    "name": "الذهب عالمياً",
    "unit": "$/أونصة",
-   "value": 3820,
-   "change": 1.3,
+   "value": 3783,
+   "change": 0.33,
    "asOf": "2026-12-04T21:59:58.000Z",
    "source": "Yahoo Finance"
   },
@@ -89,9 +91,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 44822,
-   "change": -15.05,
-   "asOf": "2026-12-05T05:32:18.000Z",
+   "value": 44725,
+   "change": -15.23,
+   "asOf": "2026-12-05T05:42:15.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -138,6 +140,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "من صلى الفجر بعد شروق الشمس.. 3 أعمال تكفر هذا الإثم",
+     "url": "https://www.elbalad.news/7205589",
+     "source": "صدى البلد",
+     "time": "2026-12-05T05:37:58.000Z",
+     "seen": "2026-12-05T05:42:18.842Z"
+    },
+    {
      "title": "جوجل تطلق Pillowfort لإنشاء ألعاب 2D و3D بالذكاء الاصطناعي مع Gemini 4",
      "url": "https://www.elbalad.news/7205539",
      "source": "صدى البلد",
@@ -150,13 +159,6 @@
      "source": "صدى البلد",
      "time": "2026-12-05T05:30:00.000Z",
      "seen": "2026-12-05T05:32:18.944Z"
-    },
-    {
-     "title": "ولاية أمريكية في خطر داهم.. وتوجه طلبا عاجلا للسلطات الفيدرالية",
-     "url": "https://www.elbalad.news/7205586",
-     "source": "صدى البلد",
-     "time": "2026-12-05T05:17:36.000Z",
-     "seen": "2026-12-05T05:22:18.352Z"
     },
     {
      "title": "فاضل 64 يوما.. موعد شهر رمضان 2027 وأول أيام عيد الفطر فلكيا",
@@ -197,6 +199,13 @@
      "seen": "2026-12-05T03:52:03.399Z"
     },
     {
+     "title": "بداية من الشهر المقبل.. رسميًا التموين تبدأ تطبيق الدعم النقدي بدلًا من العيني وتكشف التفاصيل الكاملة",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FcHUzUjY1MTc3T2w2eEQxbk1BaGZhaGtiXzhOQWdKS0hqdmtfX3VITjVMU2N2TVJJajRDYUltRXRoOWZlQUl3c0pmUlZwXzhuT2M5RnFBcl91dF91UjJr?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-05T02:04:00.000Z",
+     "seen": "2026-12-05T05:42:18.842Z"
+    },
+    {
      "title": "مدبولي: التقدّم نحو المستقبل يتطلب تحويل حقوق ذوي الإعاقة إلى واقع ملموس",
      "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxOeHlXekRUQjg2U1l6MXVTX0pnbG5ucWdOLWxsTUEtSUtJMnB3bjF0RDNkWXFIZDJwZUQ0alJHU000VlBTSDFSQ3BfbEFWNXJVSHpROC0yWHJtVkEyMGVKbHFsYXZPc1QyNjJ2MEJsRFh0TWZFSnItWXRwdmtLTXA0Q1pwV0xzZHROLXM4aHFKaVlmZW8tY1M0cFBLQWFHQW81aXlpUnpHNVhtU0hsQnVuNHdqY21OTTcxNU9TX3FmQktsMXotd0o2OC0zalBIZGFRNGlHUDV2cDhWbE5SZDBfcmJLM0hLVnB6YmpSeVRlbDZ5cUNGMlB5czN4VEl2RFZaYUx6RVIxVlZQSTgwR3RqWGpNWjExck5XV2VjYWY1QVhLUFdZbTgzTkhuX3ZFaGxPVWxwTmU3bE95REltaHFKQllGTU1FbVBwc3Zua2p6VVhBd2l1WUw5T1B3NFZjeFdIVS1PZlRMNkFJWHB1QjNVaEppSmRDc0QwR2tuejk0UWxLTmM1NGNUVnF4UndXRjNVYUNqMHZ0Z0p0TlItSlNycndJOE44NVh3cmlJYU1iRkR3cVZ0ZTgxLTVFU0V4MFFoczJUN2RJREVxb3NaVDJfQXAySW5XT3pOM1hubDAzanphRVNDc25YS1NNNHZSWnlNZ1JnbFFDWkh6MHFhaVpCNGxXVzJlV2NrRXdRVVIydXVCUXZvcWVVSVQ0UWlWNTdLMlh4V0VDeERvelpHZXRwOG10VnFzY1o0MnZXa1k0WFZYc3fSAVRBVV95cUxNTTh1MUVsRlNJVk1GaXV2VzBiNlFZZVE1dkdFUVl2SEdnanRMQl9UempnM2kxbGdzWEFYSTFzYnpoeExvZUVJV2hoYTdOZGpwVU9SNFo?oc=5",
      "source": "صحيفة الوطن",
@@ -230,13 +239,6 @@
      "source": "المصري اليوم",
      "time": "2026-12-04T20:10:00.000Z",
      "seen": "2026-12-05T03:52:03.399Z"
-    },
-    {
-     "title": "«استدعاء أم تطوع»... «حادث الدائري» يفجر أزمة بالبرلمان المصري",
-     "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxNbDZacTR2VDZaeFVLUFg4Z3g3N3RPd3BpOE5SMmNLZVl6ZzFsVVAydzktTWNJeHNWRE04MHBabzFVbEc5Y1BVb3YtTlBma0xacDhteTRFWXdmVkh4bWVQRE9hUkQ4bDcxdEphTmlGejRHaWc5d1FjY1BLdTJCcGl5YkxNanBkVUREMmpBMTZEVGk5M1NLNkRnS084aEljQ2tRU1FSTkY5WEdJbGhWYlplR2xWSDlKOVJiOHc4R2JKMnQ1Qkl6U215UWVqbXhFTkRkY0VaQnNLa3VSYmhjcXgyTjlKRF96bU5TSXExNm16cVVHXzRUamQ4b0ZOeEZlalVtMFQ0bWlKcDQtRGttSndwbldaa2NjU1NQOUh1SUZ6YXRHMXdMeDQxTEs2UFJyek1jNUZBSDV4ODVxZldsUnd6YjlkcjRLRFBDRHBkM1BHdHM1cFFPdGMwLTdNS0VaZmtWMzJ5UGJPS2pzcEdfTzNDMVJmVzNUNkR1TDRQejNsM1ltQjNSbXg4THRBdlpHbDBtMW5kamdFMXJQTS1sZWxqeW9GQVhBMXZUVThESUF4YzZhLURqQ1lhM2ctNU9nVEhlRHdoN21nTEd1VENWLXd5cnJIemJ1VE1nU1ExZVB1X1djeEVPTjF1VFFzLWZ6WlQ4bEZVSnNzZ1JXTGQ3a2VXQURTYWxjWmhDbTgwTEZhcHVWeHdrbVVJZlphTW0xVGN6amxoOWRaU0pJQlJGOFUtZDdwVXVfbWxtbXlRTVdXaVpPcm5lWFFraEFyNkxHVkhRMFQ2MUI5Nk5JU3ZsMS1KUnJrYXNQMTJNX3hBMTRJZWhsOFFON2hlMXozRjNiaFN4?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-04T19:09:46.000Z",
-     "seen": "2026-12-04T20:01:49.523Z"
     }
    ]
   },
@@ -378,6 +380,13 @@
      "seen": "2026-12-05T05:12:03.785Z"
     },
     {
+     "title": "تجربة غير مسبوقة.. قمر صناعي صيني يطلق قذيفة على صاروخ",
+     "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQXzJCNTRvczQzeFlKREZKYjAyaFE0Y3FWazVjVk1abHpiWUFKcTRwYmFQN3gwenBPOWNUR042dEJNU3pvalBlRWJyNGNjUVlEVTFxTzk2am1TNWFtQXowcTRjVzhKUGhJVUNuemc2UEEyWDF5Ql9QdzBXbUhIWENsWUlwVkNOUnlFRjJuRDlUeTdCYTNRUXZlcWF5a3JWdmtuZkdzX0ZkbUNNOUpJVXMtb05YbDk0azRrMzc2QS1jcFhyTzVCS294Y1UtSGcxRVNDUk9COUM1dnQ0bEVkRDBQR01ueG9NaE5Ma3VsZ0hxVHJETHpHU0tnNmtNLXBVc0puMlkxSkdoQkhpbnE2N2pSY3VhQjR3cUZRLXRxMmZqYm8ySHFnUmE5RTFkankyeEhjSGdsTmp5d3hqeF83MGNIU1hlLXZqRTRzWGw1cV9WRDBRR0o3bXJ5SEFkOTJkdkMzSml1TXdNSE54ZzVhRlh2RjFWUHVHRWxFR08tQlR2N0w1eElQNThUTtIBjgNBVV95cUxQdDFhQzU4bVVkeWd2S0k4R2ZXT1BMR2t4RHE1SE54Z2IyMVFJa2c3a1pHUGN6QmNlUFhfb19pWm1aNGZZX0xDWVlMLXo0R3lmM1ctaFZ5YkZEOFZpc3VNMTVsdGtHczMyaUliVFBpOWE1SVhSR0puRzVwdzBDMWhDM1JaQl9FbDBabHl3VmR6X2d6SXdtUmlvTHFRMGlTMGpDSEQxSWptemppV2ZaRDk3b3U1Ukpnc0dic0pGX0xua0R6N215T2ZGOEZUbWp2LW9taDhEQWFMaU85Vzl3eDkxaHdhM0pVVW9CU3c0c2xFV2dkakVoWVRqRy1hNjFIUVJjVlZQQzJ0OVd4aUJ1akNvX2JLWWR5MmdOcUl5MXpTUllzc0c4MVpuRjNzVmhJLTY1ZWdzXzFhVmVqdDVFc1h1cUpTSi1WbFZnS1lwdF9QWlBhYVhEYU9wcDZMck1wazVaNk9MWjBzeHlhdGE4THhkVFlub2d3NWpsWlhGYTlLbWlsN2NLTG5NU1A2RFpZdw?oc=5",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-05T03:44:56.000Z",
+     "seen": "2026-12-05T04:32:03.489Z"
+    },
+    {
      "title": "سقوط مقاتلة إف-16 أميركية قرب هرمز.. وإنقاذ الطيار بزورق مسيّر",
      "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxQaE5Ua0JTVDY4UHRoeG1Hemp0V2ZlZWE5LVUxaklheWpZY3phTERxYU9sSEZMSTJha3V2QkdiUXV4b1htMGt3UV9URHpHeEtYd042SzltRGxXM3RLUW45UG5URnVfc2w4UVBwQlYzb2FtWWxONHBuVzAwWE9VdTdQYjY3X2d4aFhidmQ3TXFndE1Lb3pjY1VuUE00RWc1MjBjbWJFM0g1ZEdFN2g0bTZyb3d6N0l6RDRkUG45cUttQ0NiVzdoekxFdGV3eVM5NVJNb08tVWszRlg1SHQ5ZXJpeVF4UkExQ0JFUnh6ZkZLR2kwVHpoWUhBOTBGVEpuYjlOckVsTnNtSUhJTmhiVTIzRWU0XzRjbmRicWVrMkREamVxaDlCeGp4d0tvT2FLbUFtaGNqY3k2UE1sc0IwREFQS3ZjTEVyMEpaX19zQ25QZUpNYXZKNTZoUGlNNF9KVVVtMjFTZk80NUtDQjRuMkx3cHQzOC1kd1RSN2dmVkR0YTJocGhlTEkzSmg1ekR3aU1ZWTQtLXdhbkhxNEtIajZraXEwWGZSMjR5dGgzVHEtYU5JZjcwaVB2QzV4QjhiX3NSd1F4YVM5M014bmQ3RHdHMWlSZzBvV3oxRUxkUzlsa2ZCTVVjc1ZFNGRud0RpYWlaUGNxNkMxX0NlY2xyS0FucGRKWkhTVm9NcWfSAY8EQVVfeXFMTUhqOXhScllGVGctOGdDakUwTzRFYTkxZTg3a3Rtd09RZ2RfNnVjdXVLQ3RWQTkyNDZoZjl1dFU4WHJYSGhncjZtVzY0Z1gtY0hOdnR3SW1JbVhWdFlSS2JNaC1NRW8ydkJJaHY4ckh0YU9BV01lUnVtb3ZESnBxYXJzNTNodkpELWJPWkpHQThLNWpIdzh3WmNwbTV5ZFVjWkFKLXN6dkhNajV6eGFmQjJYMEdZX0t3bGN3OXJILVJBMXF6aV9nLVJsQkVMZFRPdHZwU2Y3YXJDUHA5eVJBOW9XbjhHTzZqaHp2MVNhZi1kYmNrT3pVbzI3OEdSZEFJNEVfMnRmSFZRTDNucFVyMnBjWkV0UHQ5WGdXaFZneGtDVHVpM0t3NDExbnpISXBmUWo3dHZOM3d0eHhQVmFpWU9leHhlSkxkeVZXa3JILWhyWkM5NHJNZlRuX2dSbWwwOUdQajg3TDFxcW4wMEFHdEM0eWJYU0h1MmM3YjJfVkh3QmRrLWZhSzFCYTRTYjhEMGtXNlFpX2xENl94RUp1b0FYaEsyUmJaaVQwMTg1TWIxSVVRclJlSzJRc2gwbllrT3NqYUpjTlFPTE1nWUhCLU5EZk1FanhYTjRoQUE0dDB2bzRHUG4zcFY0UVRaNjczNlhFenZjNU9uTFJIWXRmb2k3LU9WTHA1T0Fld3BDSnM?oc=5",
      "source": "العربية",
@@ -436,13 +445,6 @@
      "seen": "2026-12-05T03:42:03.748Z"
     },
     {
-     "title": "ترامب: طيار الـ\"إف 16\" التي سقطت بخير",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPWTNXZ2N0amo1c25WWXRIcHVodWQtQ1pRSjk5YXZYcGVjMHFDSmJXS0NyU2RwblJEbzRXM3F5M0RZLW5xSldiZGtVaHljWi1WelVJb2p3TFA1Y0c2djdVNkZTdmctZ1NWM0NCYlFXNldBQzV0RDQ3aUlDdTNVem1pWmtMLW92Nm85ZUJTUU1TTjhUN3kxNmc5dXAzbjFxVzlRRlZTRjN1RHdiOTZzWmxYN25LZFh3c2U1Sk1SbVhZZGxUemNOSnIxLU1vLXNzX2ZsNUtxQUg3cXhaQzRsclVFSFdJdEtzeXhENFVyeGpoY0p1cXY3eGZWT2VldklYMGl3ak9rMEYzWERHS0tQbm1DeHNn0gGXAkFVX3lxTE9mOEtLR0NJcHh2TGRGN01SeElPNmFHQ3pyUVhGY3F2MkRsNS1mN0dScnFiX1F3V1BOYWV5QVpKOEtTaE9kLWNqS0hRdDRFeHhOUGN4QnV5Um5BTFRoQTBELWNtTjJURDhqTlZWd0pKYVVMMzBmeFZHbmFhSFF6MjVkR0JPTklMcWZ3VW5xZ3JNM2hWeERZTkQ2VkRrd1ZXdWZkV0FfNXhULTBBYWFPendpZGtzbFhYTnFacVlDdzBRRUZMcDhsRzhqb205ZXl6czl6b3RHVUVaVHRPSGUtbTNDdDBGVm1BZ1JKYXdzYTFJcWc4c1haT2FlMUNxc0NqU3RhNmtrblZKV1l3VURzTUMtemc0QmJyUQ?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-04T23:51:41.000Z",
-     "seen": "2026-12-05T01:32:04.140Z"
-    },
-    {
      "title": "ما هي \"ولائم الكانون الفرنسي\"؟",
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261204-%D9%85%D8%A7-%D9%87%D9%8A-%D9%88%D9%84%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D9%83%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A",
      "source": "فرانس 24",
@@ -463,11 +465,11 @@
    "title": "تكنولوجيا",
    "items": [
     {
-     "title": "تجربة غير مسبوقة.. قمر صناعي صيني يطلق قذيفة على صاروخ",
-     "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQXzJCNTRvczQzeFlKREZKYjAyaFE0Y3FWazVjVk1abHpiWUFKcTRwYmFQN3gwenBPOWNUR042dEJNU3pvalBlRWJyNGNjUVlEVTFxTzk2am1TNWFtQXowcTRjVzhKUGhJVUNuemc2UEEyWDF5Ql9QdzBXbUhIWENsWUlwVkNOUnlFRjJuRDlUeTdCYTNRUXZlcWF5a3JWdmtuZkdzX0ZkbUNNOUpJVXMtb05YbDk0azRrMzc2QS1jcFhyTzVCS294Y1UtSGcxRVNDUk9COUM1dnQ0bEVkRDBQR01ueG9NaE5Ma3VsZ0hxVHJETHpHU0tnNmtNLXBVc0puMlkxSkdoQkhpbnE2N2pSY3VhQjR3cUZRLXRxMmZqYm8ySHFnUmE5RTFkankyeEhjSGdsTmp5d3hqeF83MGNIU1hlLXZqRTRzWGw1cV9WRDBRR0o3bXJ5SEFkOTJkdkMzSml1TXdNSE54ZzVhRlh2RjFWUHVHRWxFR08tQlR2N0w1eElQNThUTtIBjgNBVV95cUxQdDFhQzU4bVVkeWd2S0k4R2ZXT1BMR2t4RHE1SE54Z2IyMVFJa2c3a1pHUGN6QmNlUFhfb19pWm1aNGZZX0xDWVlMLXo0R3lmM1ctaFZ5YkZEOFZpc3VNMTVsdGtHczMyaUliVFBpOWE1SVhSR0puRzVwdzBDMWhDM1JaQl9FbDBabHl3VmR6X2d6SXdtUmlvTHFRMGlTMGpDSEQxSWptemppV2ZaRDk3b3U1Ukpnc0dic0pGX0xua0R6N215T2ZGOEZUbWp2LW9taDhEQWFMaU85Vzl3eDkxaHdhM0pVVW9CU3c0c2xFV2dkakVoWVRqRy1hNjFIUVJjVlZQQzJ0OVd4aUJ1akNvX2JLWWR5MmdOcUl5MXpTUllzc0c4MVpuRjNzVmhJLTY1ZWdzXzFhVmVqdDVFc1h1cUpTSi1WbFZnS1lwdF9QWlBhYVhEYU9wcDZMck1wazVaNk9MWjBzeHlhdGE4THhkVFlub2d3NWpsWlhGYTlLbWlsN2NLTG5NU1A2RFpZdw?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-05T03:44:56.000Z",
-     "seen": "2026-12-05T04:32:03.489Z"
+     "title": "تواصل احتجاجات مناصرو حزب الله في بيروت وسط مواجهات مع القوى الأمنية",
+     "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxOUTZ4VWx1d2dVbHRwRDlCNkVwdmhkUTJ3bFA1a2syOU8yX1F5X1Jtb1hiWVdpcWRVeDFGeF9zM25Fc0VOenE2clZISVdJdUdCU3ZJZDFxMmZJUXZRTi13QWhNTmFrVEVlVlZYbDAyYlBmV09KUExRbDRhM2xZdjB3VWZMbEkycmthRGdhb2xDUHN3bnZza2duRnJROGIwd2JGblJRSFh6MW5TTTVOMWxfa2hudGhYSzlJMTZSMXZ3LXBmY3ZjaXVRX1V1M3pyOW1BUmtReWR6b0F6TlhiSW9oMW9YX1YzVkY4bE1UYjlYOVNwWDdUR3lhUXM0aDVhZWEtZk9NU0luUUJtZVQ4VjlPd2hISkJZSGd4aTJfWkx4M1ZGMjllVUlkSHQydExxaWFSSmNYWi1ldFJxYVYtanh1cjBGMlVpTC1GckVDZEhKMHdJQ2paZUJPR25qOHYwSVJ1eUlNQVMtdHdKRVdEX2xRVUpjWmVVOWo0aUZ3Z1llLU1ab003OHBWaE1JRThRampodGRYV0JKMUYzZEgyTmwtbmVXc3lxVU1aZklnVXJRMndKRlAyVi15OFFCVl9DMWNsZUczR2htN1R0djZSbEFCNHAyUlhkSWFVc2hjY2VzU2NaSWdrQmluc0diaw?oc=5",
+     "source": "DW.com",
+     "time": "2026-12-05T02:02:24.000Z",
+     "seen": "2026-12-05T00:52:03.630Z"
     },
     {
      "title": "من النزاعات إلى الذكاء الاصطناعي.. منتدى الدوحة يبحث تحديات عالم متغير",
@@ -492,13 +494,6 @@
      "time": "2026-12-04T22:24:58.000Z",
      "seen": "2026-12-04T10:59:43.188Z",
      "impact": "يزود المستخدمين والمهنيين بإرشادات حول الاستخدام الآمن والمتوازن لأدوات الذكاء الاصطناعي في الأعمال والقيام بالمهام."
-    },
-    {
-     "title": "تواصل احتجاجات مناصرو حزب الله في بيروت وسط مواجهات مع القوى الأمنية",
-     "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxOUTZ4VWx1d2dVbHRwRDlCNkVwdmhkUTJ3bFA1a2syOU8yX1F5X1Jtb1hiWVdpcWRVeDFGeF9zM25Fc0VOenE2clZISVdJdUdCU3ZJZDFxMmZJUXZRTi13QWhNTmFrVEVlVlZYbDAyYlBmV09KUExRbDRhM2xZdjB3VWZMbEkycmthRGdhb2xDUHN3bnZza2duRnJROGIwd2JGblJRSFh6MW5TTTVOMWxfa2hudGhYSzlJMTZSMXZ3LXBmY3ZjaXVRX1V1M3pyOW1BUmtReWR6b0F6TlhiSW9oMW9YX1YzVkY4bE1UYjlYOVNwWDdUR3lhUXM0aDVhZWEtZk9NU0luUUJtZVQ4VjlPd2hISkJZSGd4aTJfWkx4M1ZGMjllVUlkSHQydExxaWFSSmNYWi1ldFJxYVYtanh1cjBGMlVpTC1GckVDZEhKMHdJQ2paZUJPR25qOHYwSVJ1eUlNQVMtdHdKRVdEX2xRVUpjWmVVOWo0aUZ3Z1llLU1ab003OHBWaE1JRThRampodGRYV0JKMUYzZEgyTmwtbmVXc3lxVU1aZklnVXJRMndKRlAyVi15OFFCVl9DMWNsZUczR2htN1R0djZSbEFCNHAyUlhkSWFVc2hjY2VzU2NaSWdrQmluc0diaw?oc=5",
-     "source": "DW.com",
-     "time": "2026-12-04T21:57:31.000Z",
-     "seen": "2026-12-05T00:52:03.630Z"
     },
     {
      "title": "بمساعدة الذكاء الاصطناعي.. «نيويورك تايمز»: قراصنة مرتبطون بالصين يخترقون شبكات أمريكية حساسة",
@@ -566,6 +561,13 @@
      "source": "BBC عربي",
      "time": "2026-12-04T18:09:03.000Z",
      "seen": "2026-12-04T18:21:49.439Z"
+    },
+    {
+     "title": "الجيش الإسرائيلي يعلن استهداف مسلحين في الجنوب السوري قرب \"منطقة أمنية\" وكاتس يؤكد مقتل أربعة \"جهاديين\"",
+     "url": "https://www.bbc.com/arabic/articles/cmy0e5r6n657o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-04T17:59:10.000Z",
+     "seen": "2026-12-05T05:42:18.842Z"
     }
    ]
   }
@@ -573,21 +575,6 @@
  "failed": [
   {
    "section": "egypt",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "egypt",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "economy",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "economy",
    "feed": "www.bing.com",
    "error": "no items"
   }
