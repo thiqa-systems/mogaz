@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:32:33.999Z",
+ "updated": "2026-12-05T15:42:33.575Z",
  "minute": [
   "شهدت الساحة الإقليمية والدولية توترات وتحركات عسكرية شملت اليمن ولبنان وإيران.",
   "سجلت البورصة تراجعاً بفعل مبيعات المؤسسات بالتزامن مع نشر أسعار العملات في البنك المركزي وخسائر في وول ستريت قادتها إنفيديا.",
@@ -9,7 +9,9 @@
   "at": "2026-12-05T15:22:34.065Z",
   "model": "gemini-3.8-flash",
   "key": 1,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-05T15:42:33.575Z"
  },
  "markets": [
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 42764,
-   "change": -5.72,
-   "asOf": "2026-12-05T15:32:31.000Z",
+   "value": 42676,
+   "change": -5.91,
+   "asOf": "2026-12-05T15:44:44.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,25 +139,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "تقديم الرعاية البيطرية لـ125 رأس ماشية و1400 طائر بمركز طنطا",
-     "url": "https://www.elbalad.news/7206204",
+     "title": "الخطيب يستقبل حسين أمين لاعب الأهلي السابق وأسرته للاطمئنان على حالته الصحية",
+     "url": "https://www.elbalad.news/7206288",
      "source": "صدى البلد",
-     "time": "2026-12-05T15:32:02.000Z",
-     "seen": "2026-12-05T15:32:33.999Z"
+     "time": "2026-12-05T15:40:59.000Z",
+     "seen": "2026-12-05T15:42:33.575Z"
     },
     {
-     "title": "نجمة وادى دجلة هانيا الحمامي تتأهل إلى نهائي بطولة هونغ كونغ المفتوحة للإسكواش 2026",
-     "url": "https://www.elbalad.news/7206279",
+     "title": "لتدني مستوى الخدمة.. محافظ بورسعيد يقرر توقيع غرامة مالية قدرها 50 ألف جنيه على شركة النظافة",
+     "url": "https://www.elbalad.news/7206263",
      "source": "صدى البلد",
-     "time": "2026-12-05T15:31:52.000Z",
-     "seen": "2026-12-05T15:32:33.999Z"
+     "time": "2026-12-05T15:40:11.000Z",
+     "seen": "2026-12-05T15:42:33.575Z"
     },
     {
-     "title": "شقيقة حسين أمين تكشف تطورات الحالة الصحية لشقيقها.. وتوجه رسالة لـ محمود الخطيب",
-     "url": "https://www.elbalad.news/7206278",
+     "title": "رئيس اتحاد اليد يكشف كواليس إصابة الدولي محمد علي ومدة غيابه بعد مواجهة برشلونة",
+     "url": "https://www.elbalad.news/7206207",
      "source": "صدى البلد",
-     "time": "2026-12-05T15:30:34.000Z",
-     "seen": "2026-12-05T15:32:33.999Z"
+     "time": "2026-12-05T15:40:03.000Z",
+     "seen": "2026-12-05T15:42:33.575Z"
+    },
+    {
+     "title": "\"المصرية للمطارات\" تعزز ثقافة السلامة بمطاري أسيوط وسوهاج الدوليين",
+     "url": "https://www.youm7.com/story/2026/12/5/المصرية-للمطارات-تعزز-ثقافة-السلامة-بمطاري-أسيوط-وسوهاج-الدوليين/7644194",
+     "source": "اليوم السابع",
+     "time": "2026-12-05T15:38:00.000Z",
+     "seen": "2026-12-05T15:42:33.575Z"
     },
     {
      "title": "وزيرة التنمية المحلية تتابع مع محافظ الدقهلية مستجدات منظومة المخلفات والتصالح",
@@ -169,13 +178,6 @@
      "url": "https://www.youm7.com/story/2026/12/5/انطلاق-منافسات-اليوم-الأول-للمسابقة-العالمية-للقرآن-بمشاركة-10-متسابقين/7644181",
      "source": "اليوم السابع",
      "time": "2026-12-05T15:19:00.000Z",
-     "seen": "2026-12-05T15:32:33.999Z"
-    },
-    {
-     "title": "وزير الصحة يتابع تطوير مستشفى بولاق أبو العلا وجوستاف روسي",
-     "url": "https://www.youm7.com/story/2026/12/5/وزير-الصحة-يتابع-تطوير-مستشفى-بولاق-أبو-العلا-وجوستاف-روسي/7644174",
-     "source": "اليوم السابع",
-     "time": "2026-12-05T15:13:00.000Z",
      "seen": "2026-12-05T15:32:33.999Z"
     },
     {
@@ -241,6 +243,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سقوط مقاتلة أمريكية قرب مضيق هرمز وإنقاذ طيارها",
+     "url": "https://www.bbc.com/arabic/articles/ckpqrypelpr9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-05T15:38:09.000Z",
+     "seen": "2026-12-05T15:42:33.575Z"
+    },
     {
      "title": "الحوثيون يهددون باستهداف برج الفيصلية ومقر شركة أرامكو، إذا ضرب التحالف شركة النفط اليمنية في صنعاء",
      "url": "https://www.bbc.com/arabic/articles/c6zxv7en29r8o?at_medium=RSS&at_campaign=rss",
@@ -341,13 +350,6 @@
      "time": "2026-12-05T13:00:00.000Z",
      "seen": "2026-12-05T14:02:34.175Z",
      "impact": "يؤثر على القرارات الشرائية للراغبين في الاستثمار أو اقتناء الذهب في مصر بسبب زيادة التكلفة الإضافية."
-    },
-    {
-     "title": "البنك المركزي يبيع أذون خزانة بقيمة 185.26 مليار جنيه",
-     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPMkdrcUhHNTJISDdfOHhCQ05OOUY4cHVOLUkyMjVNbXJNLU8wQkJ5b0FnU1d0bGJEbjhjV3UySGpMNldza2xZOEJJNk0xeGJfbjNtNExpUUYzV1ZYU1lGUGdMMzRnbnRkeGs0aXNJWERWZ05tajYyX3JlVGFLQ1NRclVGWHhUYU1GUUFheW5sRHIxelNBcnFJMGdQYUJfa0tHeXVSWWJPSV9aNm1lOC1TTmhyX3lxc0hveFRmRkdZZzRjOHU0THZ0Z3FJZDVqOHJfQmxhWTM5WmZabExURHhCalhwVTM3S3A1WEZFQjR2anMzLW5ZdzcwWVRMLUtvZC1kMlE1NmxnMWRCcV9Eek5LV3F2dVg5cGhVTHRaWEFnQXZHSzllOTlZcTI1VFY3RFRrbXRmeV9jLUJ6bUd4cVE4N2l3?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-12-05T12:32:58.000Z",
-     "seen": "2026-12-05T15:32:33.999Z"
     }
    ]
   },
@@ -355,6 +357,13 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "غامبيا: الناخبون يختارون رئيسهم في اقتراع يسعى فيه بارو لتولي عهدة ثالثة",
+     "url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261205-%D8%BA%D8%A7%D9%85%D8%A8%D9%8A%D8%A7-%D8%A7%D9%84%D9%86%D8%A7%D8%AE%D8%A8%D9%88%D9%86-%D9%8A%D8%AE%D8%AA%D8%A7%D8%B1%D9%88%D9%86-%D8%B1%D8%A6%D9%8A%D8%B3%D9%87%D9%85-%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%B9-%D9%8A%D8%B3%D8%B9%D9%89-%D8%A8%D8%A7%D8%B1%D9%88-%D8%AA%D9%88%D9%84%D9%8A-%D8%B9%D9%87%D8%AF%D8%A9-%D8%AB%D8%A7%D9%84%D8%AB%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-05T15:31:51.000Z",
+     "seen": "2026-12-05T15:42:33.575Z"
+    },
     {
      "title": "الحوثيون يردون على دعوة \"التحالف\" بإخلاء موقع شركة النفط اليمنية بصنعاء",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/05/al-houthi-responds-to-cjfcspox-evacuate-yemen-oil-company",
@@ -421,6 +430,13 @@
      "seen": "2026-12-05T13:52:33.731Z"
     },
     {
+     "title": "ترك أجهزته بغرفة مع أليس بلا رقيب.. تسريب يلاحق جنسن هوانغ",
+     "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNZm9kTWZsb0d1T0hnZjFJT09hRzd3T3lrMmtaTnBBRkdQQ2U2OGt2WVFDZnlwU0lwS0RpY1R2bVJjNWNKVGx3T3FaSU9RSG92RzB3eWd3bE5pRzI4ZVZkcEFKQnNHQnRrTXM0amxvLXNteE5reG9EQXFWZ3NQTmRPNFJuSjNjb0JyS1RfRVJFeHRJS2FkOHhjTWlaUVZlTmRzak5zRWFiTHNsQXhhZ2tEOG5LODJIbTNtTVUycVpQLWVMRkZ0TGJ5UVp2VGM5S1JfQm9ldVg1dmptc3FZTkYwcGJUdDNWalRnbDZJRkxvX3g2NDUtRlA3Z2NQQUhDMXN1LWJIYWRaam8tNThtTjZ4YUdpSUFEQnhPVlNieVFTRHdKZTh3Q0t5NXJ5RGNHTTlZenRsRzJfblA3TzFkVmFIZUdlN2lCYWpVV3lMb1hqdHRwdUI1aHZCb24zLWdIbktTYTI5UXlkbWEyOGk1dzh1TUFFQ25TUHVUcFBWVmpJcTZETDlVQ0p1WWEzdElUVU9SSjBhQzdFemJ2OU1HczBzLUk0SUJKV3ZPWXhlQUZuemJKQ0pFYVRmUmJWUm1NQml6cGowb0NYM0V1XzJzd0RNYXNHeF9adXN3cTZDY3hKODRHU0VnOXRXako5TlVxdWPSAfQDQVVfeXFMT2UtQ1RLN09wUWxJTzlDcExnTHlBZDdlLVlUd2YtbVI1WDlBQzhkaGZFbHJZMkRVTVdfa3lDTXd3T1V4aHhBdW1IMy1QRTdJLWlvaVd6LUpXY3JLVnBzYXZDQnVzX0l4NGNGalJJRGQ3Vnk0aTNjX1EtWm82bDdjaEoyWEI1bDdUQ2J2WTVibWdham5YWVVTb1NhcVdVcnhDUFNQci1oc2g5b2JuTDRlTWloeng1eWxyMEpaZXNQSXFzUm55V0ZZdjQwYzZSY2lQQkh0djZKY0hjTndoRTlMUmw5eE4tUnlrQTY1ekFkcjZIZEdTQU5aMzZZdGphdzg0S0dSS2hlY1FUZDZ3QU05NHZJWDJqZnJrY25JUEFYSDN1NXZBdk81eS1OblhxVnZlQ1BOaEQwSWlidmxRVFlTSjdiVDJ1MV9MSkJvaXJZRmFsOC13VXA1SFk1ZGt3QnRZZmhGeGt2bllnZ3Z6NXJ3UXRDbzNCZHF5RWJrb1IwVlZXUFlieklURnJzMVhPdVU3dE1sNE94MDN3dzBMT0FlQ1NiQXhFT0hoQlFVUnhBbXFCZTNNT1RyUEVIcS1YUm91bEhxcDBJR3hYMi1oOFZlVF91dkRWNFV0SFFXRlRZa3hQVDMyS19pTE55aDNYOVE1c1VnYlc?oc=5",
+     "source": "العربية",
+     "time": "2026-12-05T13:43:00.000Z",
+     "seen": "2026-12-05T15:42:33.575Z"
+    },
+    {
      "title": "عملية أمنية في باكستان لتحرير رهائن بعد هجوم دام على منجم",
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261205-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%B1%D9%87%D8%A7%D8%A6%D9%86-%D8%A8%D8%B9%D8%AF-%D9%87%D8%AC%D9%88%D9%85-%D8%AF%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%AC%D9%85",
      "source": "فرانس 24",
@@ -435,25 +451,11 @@
      "seen": "2026-12-05T13:32:33.474Z"
     },
     {
-     "title": "رئيسة الاستخبارات البريطانية: مخاطر الذكاء الاصطناعي حقيقية",
-     "url": "https://www.dw.com/ar/رئيسة-الاستخبارات-البريطانية-مخاطر-الذكاء-الاصطناعي-حقيقية/a-80149512?maca=ara-rss-ar-all-1125-rdf",
-     "source": "DW عربية",
-     "time": "2026-12-05T13:22:00.000Z",
-     "seen": "2026-12-05T13:32:33.474Z"
-    },
-    {
-     "title": "لبنان: لماذا صعد حزب الله تحركاته ضد الحكومة؟",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261205-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%B5%D8%B9%D8%AF-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%AD%D8%B1%D9%83%D8%A7%D8%AA%D9%87-%D8%B6%D8%AF-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-12-05T12:50:39.000Z",
-     "seen": "2026-12-05T13:02:34.101Z"
-    },
-    {
-     "title": "مصدران يكشفان لـCNN تفاصيل عملية إنقاذ طيار أمريكي بعد تحطم مقاتلته قرب مضيق هرمز",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUUpJZkRsOVU1bnZoZG51bkdQa0FEdEUwRjNiTENVdkd3U2dGaXZJNnpPSzBXdWVTMEx0WkMyYlktXy1VLWg3dlNDQzdYc2tON3B0YjBTb0djem5LSmFxZEdScEJJR21nblRkVWsza0w5dXc1amR1T2s0RWdhSThTWDlxNmRNNWYxcTBHY2J2UWNSMV9CSHpWdklvQ3VDRTNmenBWYW0wb1l4bmdWeWxoSDVkbmM2MllaOHdxMVlwVjNrWnBYM29rZ1VsQWE?oc=5",
-     "source": "CNN Arabic",
-     "time": "2026-12-05T12:38:02.000Z",
-     "seen": "2026-12-05T13:22:33.399Z"
+     "title": "حزب الله يهاجم حكومة لبنان ويخونها.. ويقر بخلافات مع أمل",
+     "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxPYzhFdVZva01jRlRXSHZIVXUzNnh4Wk1pRHhOZDg1b0RkbUVFY2RVYlJhUFFZalhoeHlWekcwMVMwNXBwRDY4TmNaR0lUZHo5RjA2WXVsaTJfN0NOcWRhYWZ1X0FoRjlaa01TYzdZRGRMN1JOR1JpTXZadWlqSEotVE9PSXotQV9IX2otNGRjcU1CTnY1b0ZMZkxaazBVSzZIbzJzNmV3c1lhMU85UGxhREktSUN6VVJIX3FwRjk2SS1fcTBxSVo3VnBGb21VcmtrbUxxYUIzeHVWSXg1NkxXNk9rNGR0RE44Q0NPQ0VnR1d3WV8xbFZwVFlWbF80WVp6aHRVZWdVUWtvUklkaTJuREdiNTdlM0wzVWNmRVpEb2Q1dlB1NUJjRlpuVnIyQnJ6SGVUVUc2by05RHUtUWlueXhWY2p4NFhOS0V1NGpNZHZac2dEcGxSQ0hVSTR0OEt5Z1Zvd0hhOXlwZDE4X0FoclZnRko5Y1FfVk44OVpXV0ppOUZ6ZVFjY0I0WlczRUtoYm5VckYyeUM3TzJIdnJuYmFGdmNka2hvcnJwakhwdDhXU1I3UjlVcThaTy1zRzlreHh1dTRmc2dhYndkRHE2aGNmUnFiZ9IB2wNBVV95cUxOLXc0TEtQLUJCV2xva0VRZnpYNFd5SzdrRGdWZm50d0lMSjRrVEduZmU0S1ZyeTlVVnREVDY1VXVONkRtTVRELWpIWE1CbGRPNjVCcGtqQlNYV1ZmdnBiMG1YRFpJRzV0MzBTR3ZnR2NKdXVTa25QbFJ0QUFfMWJMcFhHTU5hMzM3eTNQZlp0ZHNxeldCVlVqMk14UDlYbXU0T1lJNklQYnJXVllFdzB3bUtka0t4ZlYwc204d05tb3JxdXp0SFJUUnQzNnZlaGJRZnVBR3hDMFBMdzRWcmFraFhBdklGNldVd2VMYlp1Tk9CNUtPQkNSTk02TjNUejlUZ09DMWtzbWptSDFCRjRzRktobERuaXVjd19aUzN3R2pIcGdtQjAwMWpkeEV0ek1qUEUycmZ2dTRWbUtwQ0hRdm9GR3dmOHV0T2haYTBQSTFjdFFZS0VDVHlkRWFtMnVya050dGo1Q2wxREJmRzZWRjk5MFU3NmlFczZYZnlENUl6MEdIX1NPNklJcmJVNHJGbUk4NEFrX0xWbTcwWDdxSkpPNW5KUmxDUkE3bGwycUIyVEJQMnJFbTZTR3kyYkc4a0ZvcUlvY3NNUzh0TlNGMmItSzkybWdISzRv?oc=5",
+     "source": "العربية",
+     "time": "2026-12-05T13:27:00.000Z",
+     "seen": "2026-12-05T15:42:33.575Z"
     }
    ]
   },
