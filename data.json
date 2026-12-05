@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:53:13.069Z",
+ "updated": "2026-12-05T23:03:12.482Z",
  "minute": [
   "تشهد مصر توقعات بتغيرات جوية تشمل تساقط أمطار غزيرة ورعدية وانخفاضاً في درجات الحرارة وارتفاعاً للأمواج.",
   "على الصعيد الاقتصادي، يعقد وزير السياحة لقاءات مع شركات أمريكية وتستمر حركة تداول السفن والبضائع بميناء دمياط.",
@@ -9,7 +9,9 @@
   "at": "2026-12-05T22:43:12.964Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 6
+  "impacts": 6,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-05T23:03:12.482Z"
  },
  "markets": [
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 43284,
-   "change": -4.57,
-   "asOf": "2026-12-05T22:53:06.000Z",
+   "value": 42777,
+   "change": -5.69,
+   "asOf": "2026-12-05T23:03:14.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,25 +139,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "بعد أول جراحة لاستئصال ورم بالبروستاتا.. كيف يجري الروبوت العمليات الجراحية؟.. شريف مراد يكشف أسرار التقنية الجديدة",
-     "url": "https://www.elbalad.news/7206616",
-     "source": "صدى البلد",
-     "time": "2026-12-05T22:52:33.000Z",
-     "seen": "2026-12-05T22:53:13.069Z"
+     "title": "«إغاثة» من بيت الزكاة والصدقات لمتضرري السيول والزلازل والحوادث.. تفاصيل",
+     "url": "https://www.youm7.com/story/2026/12/6/«إغاثة»-من-بيت-الزكاة-والصدقات-لمتضرري-السيول-والزلازل-والحوادث-تفاصيل/7640272",
+     "source": "اليوم السابع",
+     "time": "2026-12-05T23:00:00.000Z",
+     "seen": "2026-12-05T23:03:12.482Z"
     },
     {
-     "title": "أحمد دويدار: شيكوبانزا أفضل من «بن شرقي» ومش هرجع في كلامي",
-     "url": "https://www.elbalad.news/7206756",
+     "title": "سعر أقل دولار في البنوك الآن",
+     "url": "https://www.elbalad.news/7206573",
      "source": "صدى البلد",
-     "time": "2026-12-05T22:49:06.000Z",
-     "seen": "2026-12-05T22:53:13.069Z"
+     "time": "2026-12-05T23:00:00.000Z",
+     "seen": "2026-12-05T23:03:12.482Z"
     },
     {
-     "title": "خلال لقاء مع الوزير.. برلمانية تبحث مع وزير الصناعة مشكلات المستثمرين بالمنطقة الصناعية في بورسعيد",
-     "url": "https://www.elbalad.news/7206660",
+     "title": "بتصميم بيك أب.. مواصفات ريلي R8 2026 وهذا سعرها",
+     "url": "https://www.elbalad.news/7206511",
      "source": "صدى البلد",
-     "time": "2026-12-05T22:45:00.000Z",
-     "seen": "2026-12-05T22:53:13.069Z"
+     "time": "2026-12-05T23:00:00.000Z",
+     "seen": "2026-12-05T23:03:12.482Z"
+    },
+    {
+     "title": "تصل لآلاف الجنيهات.. احذر غرامة إضاءة لمبة التلاعب بعداد الكهرباء",
+     "url": "https://www.elbalad.news/7206334",
+     "source": "صدى البلد",
+     "time": "2026-12-05T23:00:00.000Z",
+     "seen": "2026-12-05T23:03:12.482Z"
+    },
+    {
+     "title": "حقيقة تأجيل مؤتمر تطوير الإعلام المصري إلى يناير.. مصدر مسؤول يرد",
+     "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxPR1d6bkpwYlVQTkt2Y1E2LTlHRW0tQVhHQzNkbms3VzdSWWpremU1WDJaMm5JSm9BMXI3aE1ZRFNIQ1QxN3E4azJTNnpPb2t6Z0NsRHNyeHRCNEI3ekRUQTFqcU1vZkJMRksxWFRvUlJqVjFOTThIMFY3eU5Wb1g5bkFpWjJTbDFXbDhyajl2bEU3aGR6S0J0NUdXV3AwSm0xUWZyakplbkhaSXlXdTVyN3paT3Z4R3RoSEN6MEhWeUE5b3NFaFMtdFVWSnlrY2lwdDA2eEZDakI5WnRMODBUeUpyLXljaVF2UWgyWlRDNTlzN1JNbGhTR0dQX0U0QmlfTGpPMjZaMWRmbnlsQnpuaDBTeEJQdkhaemx5LXBvNG9tdXlTUVhQS3FMeXJRZnRrcE9GQmQ4Nkt0dWsxVkpteW9WaFRMQ3BySS0tUGJNTGpDUlhTWmhwQTRwdVFicXg5VnVmeHltWGJocUhtRlZxTkVYcmh5TXVwV2NJVk1RYlI3N2tEWWpPVDdoTzFzVzFPdFZ3NEhrOWlZXzhtVEx1dlR4WHA0bkI1allXZDV6bGtZM2Q3S2NUYkNsLXdfRHdxRmZnWlYwMXc1M0lwMG5Fb3J4STVzZV93ZVBCclJDTUxfTnFHSUdKb2g5WmRFTUx4Y0VUa2hPb0ZzWHlVMUpMZnd5eXgxWGo0OFE2NjdoVFhxd2ZhaTBaM29uQmZILXRSa0ZWZWFIQ0hmZ9IBrwRBVV95cUxNdTh1dnVBVWhnMmo2bUxLeWdxSDJIQWVuR1puYlRzZktZUUhjZDltYWFOc1ZZeGJlS0RtSHNlVTdtM1ZBUmdlOEJoZHpMeENPVG5LcS1obWhHR2M1N0xoaDFaT29HV3J3QnNvaDRNWlJSakRJUmd6V280WkVXY3NPOXJTZ1lSNktLcWhOdUhTcVlIcG5rZXplXzE2VlYzTmVGUmJHTUdoVEk5NVpLOUw4STAzNXBWc3BPVlZEN1k5XzRwLTg4ZFh1djdTSjh6MTNkNkZyNjNnUkxVQkdhcEprQnp3enNEblBQWHV4SEFDWlJERUNoRXRoZ0JUZjd5VUZCWWE3QUpRZG9UUzVqYXJyWGxWeUtob0JwaTY4S3puWDU1U05aYkVBbE1Oak9MbGw2c2VWTVNYNU9FQjFTYnJXM3NNSWF0d2kybWhUZmUzUjFZX0dwRTR2SmxhVmNYbjl6Y19OeGc2VHFMZ2QyTEVXVk9mZ201MnBFSWVkN1lPOS0wNnluYWZSMEc0X2FmQldLRnN5U3FnMVF2eWlhbHhfRG5Vam1XNVdxbEZ2Wm1YMHZyZmRCcW9adVA5Qm1GRVFJTExOWVktQ2NHODNFaXpaODRkd1ZFTGNyYmZYNWtDenNCS0VpLXRKdlhvbDRrMWI4d1RkUkFTOHhTa0pxZjhfU2JLUjlvWnJUUXJPWmc5eVo3NE1PeGxyNkd2RXg5VW93QkozWElxaHNtOXB2RDRv?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-05T22:51:00.000Z",
+     "seen": "2026-12-05T23:03:12.482Z"
     },
     {
      "title": "أخبار 24 ساعة.. أمطار وانخفاض بالحرارة وارتفاع الأمواج على هذه المناطق",
@@ -172,13 +188,6 @@
      "time": "2026-12-05T22:00:00.000Z",
      "seen": "2026-12-05T22:03:12.397Z",
      "impact": "تفيد متابعة حالة الطقس المواطنين والمستثمرين في مصر لتفادي أي اضطرابات في الأنشطة اليومية واللوجستية بسبب الأمطار الغزيرة."
-    },
-    {
-     "title": "درجات الحرارة اليوم الأحد 6 ديسمبر 2026.. الصغرى بالقاهرة 11 درجة",
-     "url": "https://www.youm7.com/story/2026/12/6/درجات-الحرارة-اليوم-الأحد-6-ديسمبر-2026-الصغرى-بالقاهرة-11/7644038",
-     "source": "اليوم السابع",
-     "time": "2026-12-05T22:00:00.000Z",
-     "seen": "2026-12-05T22:03:12.397Z"
     },
     {
      "title": "خيانة وهتك عرض في صالة بلا كاميرات.. ننشر حيثيات سجن \"مدرب سلاح الشيش\" في واقعة أطفال نادي الصيد",
@@ -208,13 +217,6 @@
      "source": "Masrawy",
      "time": "2026-12-05T18:50:00.000Z",
      "seen": "2026-12-05T20:52:46.424Z"
-    },
-    {
-     "title": "ذبح أخته تأثرًا بكلام الناس.. قرار من \"الجنايات\" في جريمة آية رضوان \"فتاة الصف\"",
-     "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxOY0k4aDRrTUJ6WmFULXVkNHdadGNpQXNfQjYtYXFyU0RvdktwSDNkWGNodnVuS0hwaXY0bUZ6TUxOUlB0ODFjRmFsVGZBRFAySWlaWHFiSWFuRnczMlVMLWhQamFoOHEtUlh3U2RMZVNrby1EVC0xUkNiTUJmaGJib2VFRVFFR3F4WWdTZEtsMF9lVE1HQmxFMWthanZkTnUxUnhjN1drNElSTUFSMzQxdDhFcklMNXF3Um9haGpPVnppbkJ4OTFWRU1WLTBTSFBSbXNtWGVjMVlpckxKd0xOSUFqSFN0amdRaTg5Rnc0c1ZaM3MwOUtTd3d4eDdWamVJa3ozZ3c1ZENOeEY4SHBvckJFZlk4OE9iX242NElaMVIyekRKRFhCVERucjk0dXZXdU4wdEdBSXpwWHRzZE1vOUdpa2dOYUk1RFdYNGwyV1EzMWFrby1idGhyc3JxaVI0b2ZpYmdNRF9XbmM3R1lfQlpENzNSTWprRGp2Qjh5dlV3Nkw1UVM4OENHT0JJQVJ5eGV5RGJRUXk5blI3WDdlYUNnbDlneUpkTUd5a0tnd2Z2TlBmSU8tODU5MG4xOXUwcXE3OWZKSFBKR24tVFpnUDhlNTFzdjlVZFFDQXZHcG1zamRBRklxaUwzX0NrQWlfQ3JDbkdrdmdxZlBYQ3NYdG9fYTBhUXJfWjJaYjRXRTc2Ykd0aUI5TDR5eVlBNmdqVGd3bHpNS09zSkRQbDVZQk53YVc4aUV1emV3bW1R0gHmBEFVX3lxTE5Id1V4VHpJaEZKbFBjQkUta0Q5cFJQRUoxZ2dGWnc1djJ6b1l4eXlUUl9KTk11RlNFYS1SMi03VE5lV1RoUnU0c0NJUjZIYmw2ZVllUEtpaUpmaW1SeXNXcEJ4QXlwekVQa0w0SGlXNDFta2ZoTmE3VjJZUUV6ZFY4OWM5VXdGODh2Q0kyWFplU0gzZTlNTEEweUxSdmwtdWVkY1hvc05uRlI4bHJoWjFOOHoyazVvSDZpa09jaHplSGFMNHFNaEdrNGh2V19XSmdlTE5qQV9vWUpVX2Juc0dWY2NOTC1nYmoyNVVHNGU1Z3pZdXk3RzNyVG1neHFYSlBEdHVGazhCTnJjZW5qOWFDRXBaWjU1X0IwUHlxSUlJTTlXRVNMM3BEZVdIdmFZNTMzY0g1VnNiYVgwOVEwQllVSWlZUzV5aFBnMDZPZFlLZUpqUU03NTg4OGFnNHlteHhtRlBISTZFUVZkLWdTZE1Eb0Nsdzh3VDNWRjdENjFEbXBKNlF0N0FoTDg4LUg0ODRhRkJVSnlTVHZhbjd1MXFuM2t3THlON1JmdUNfREVkYVpBbWQ5eW9VR2hpa1ZWdVJTVWFVUVVuOFpBX3h0U2d4d2FQYVRMaGN2NDJuMkJsR2Fib0x4ekpUWVNlcElVYXZJUFh5cWtONFRHYU9MeDBFNkY1YTlwOENzVndGTGo0RDJiei1Mc1MtTXNkaldjZlR1ME9lRDBoaEVhRXo0UlRXMVZ0M2pQX0lEM0dNcHpvUG5YZXlXQ1VuSC1zblNhU2VnSklhWGdjTEh6TlRIbGhsRVlwSFln?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-05T18:50:00.000Z",
-     "seen": "2026-12-05T21:32:47.232Z"
     },
     {
      "title": "مصر لتخفيف أعباء ديونها عبر خطط للمبادلة",
@@ -359,6 +361,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "استمرار المواجهات بين أنصار حزب الله وقوات الأمن والجيش في بيروت",
+     "url": "https://www.dw.com/ar/استمرار-المواجهات-بين-أنصار-حزب-الله-وقوات-الأمن-والجيش-في-بيروت/live-80125650?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-05T22:54:00.000Z",
+     "seen": "2026-12-05T23:03:12.482Z"
+    },
+    {
      "title": "مصادر لـCNN: تحقيق أمريكي في احتمال إسقاط مقاتلة قرب مضيق هرمز بـ\"نيران صديقة\"",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/06/us-investigating-downed-fighter-jet-near-strait-of-hormuz",
      "source": "CNN بالعربية",
@@ -448,13 +457,6 @@
      "source": "فرانس 24",
      "time": "2026-12-05T19:34:46.000Z",
      "seen": "2026-12-05T19:42:47.154Z"
-    },
-    {
-     "title": "محمد أبو تريكة يقارن بين الأهلي المصري ومانشستر يونايتد (فيديو)",
-     "url": "https://www.aljazeera.net/sport/2026/12/6/%d8%a3%d8%a8%d9%88-%d8%aa%d8%b1%d9%8a%d9%83%d8%a9-%d9%8a%d9%82%d8%a7%d8%b1%d9%86-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d9%88%d9%85%d8%a7%d9%86-%d9%8a%d9%88%d9%86%d8%a7%d9%8a%d8%aa%d8%af?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-05T19:31:52.000Z",
-     "seen": "2026-12-05T22:53:13.069Z"
     }
    ]
   },
@@ -572,6 +574,22 @@
    ]
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "egypt",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "egypt",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "economy",
+   "feed": "www.bing.com",
+   "error": "no items"
+  }
+ ],
  "marketErrors": []
 }
