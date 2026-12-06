@@ -1,17 +1,62 @@
 {
   "name": "موجز الصباح",
   "short_name": "موجز",
-  "description": "أهم أخبار مصر والعالم والاقتصاد والتكنولوجيا من مصادر متعددة، تتحدّث كل 10 دقائق.",
+  "description": "أهم أخبار مصر والعالم والاقتصاد والعقارات والرياضة، مع أسعار الذهب والعملات وحاسبات للذهب والعقارات والادخار.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#F2F5F4",
-  "theme_color": "#0B6B6B",
+  "background_color": "#F3F1EC",
+  "theme_color": "#0A4F52",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "الأسعار",
+      "url": "./#prices",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "حاسبة الذهب",
+      "url": "./#calc",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "العقارات",
+      "url": "./#re",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
   ]
 }
