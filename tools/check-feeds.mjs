@@ -10,7 +10,7 @@ const out = await Promise.all(list.map(async ([sec, name, url]) => {
       r.status = res.status;
       if (!res.ok) continue;
       const xml = await res.text();
-      const items = parseFeed(xml, name);
+      const items = parseFeed(xml, /^(Google|Bing)/.test(name) ? "" : name); // جوجل وبنج: المصدر من داخل الخلاصة
       const firstItem = (xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/i) || [""])[0];
       r.rawDates = (firstItem.match(/<(pubDate|dc:date|updated|published)[^>]*>[\s\S]*?<\/\1>/gi) || []).slice(0, 2);
       r.rawSource = (firstItem.match(/<[^>]*source[^>]*>[\s\S]*?<\/[^>]*source>/i) || [""])[0].slice(0, 200);
