@@ -1,5 +1,5 @@
 {
-  "_comment": "مصادر الأخبار. أضف أو احذف من هنا فقط. name يظهر للقارئ؛ الخلاصات بلا name (جوجل وبنج) تقبل فقط المصادر في trusted. exclude: كلمات تُستبعد العناوين التي تحتويها. الخلاصة التي تفشل تُسجَّل في data.json تحت failed.",
+  "_comment": "مصادر الأخبار. أضف أو احذف من هنا فقط. name يظهر للقارئ؛ الخلاصات بلا name (جوجل وبنج) تقبل فقط المصادر في trusted. exclude: كلمات تُستبعد العناوين التي تحتويها. الخلاصة التي تفشل تُسجَّل في data.json تحت failed. ai:false في القسم يستبعده من «ماذا يعني لك» و«في دقيقة».",
   "sections": [
     {
       "id": "egypt",
@@ -16,6 +16,14 @@
         {
           "name": "صدى البلد",
           "url": "https://www.elbalad.news/rss.aspx"
+        },
+        {
+          "name": "القاهرة 24",
+          "url": "https://www.cairo24.com/rss.aspx"
+        },
+        {
+          "name": "فيتو",
+          "url": "https://www.vetogate.com/rss.aspx"
         },
         {
           "name": "",
@@ -52,6 +60,10 @@
           "url": "https://arabic.cnn.com/api/v1/rss/business/rss.xml"
         },
         {
+          "name": "سكاي نيوز عربية",
+          "url": "https://www.skynewsarabia.com/web/rss/business.xml"
+        },
+        {
           "name": "",
           "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=ar&gl=EG&ceid=EG:ar"
         },
@@ -66,6 +78,36 @@
         {
           "name": "",
           "url": "https://www.bing.com/news/search?q=%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9%20%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9&format=rss&cc=EG&setlang=ar"
+        },
+        {
+          "name": "",
+          "url": "https://news.google.com/rss/search?q=%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20OR%20%22%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1%22%20%D9%85%D8%B5%D8%B1%20when%3A1d&hl=ar&gl=EG&ceid=EG:ar"
+        }
+      ]
+    },
+    {
+      "id": "realestate",
+      "title": "عقارات",
+      "feeds": [
+        {
+          "name": "",
+          "url": "https://news.google.com/rss/search?q=%22%D8%A7%D9%84%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%22%20OR%20%22%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%22%20OR%20%22%D8%A7%D9%84%D9%85%D8%B7%D9%88%D8%B1%D9%8A%D9%86%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D9%8A%D9%86%22%20OR%20%22%D9%88%D8%AD%D8%AF%D8%A7%D8%AA%20%D8%B3%D9%83%D9%86%D9%8A%D8%A9%22%20when%3A1d&hl=ar&gl=EG&ceid=EG:ar"
+        },
+        {
+          "name": "",
+          "url": "https://news.google.com/rss/search?q=%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA%20%D9%85%D8%B5%D8%B1%20when%3A1d&hl=ar&gl=EG&ceid=EG:ar"
+        },
+        {
+          "name": "",
+          "url": "https://www.bing.com/news/search?q=%D8%A7%D9%84%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A&format=rss&cc=EG&setlang=ar"
+        },
+        {
+          "name": "",
+          "url": "https://www.bing.com/news/search?q=%D8%B4%D8%B1%D9%83%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%20%D9%85%D8%B5%D8%B1&format=rss&cc=EG&setlang=ar"
+        },
+        {
+          "name": "",
+          "url": "https://www.bing.com/news/search?q=%D9%88%D8%B2%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D8%A7%D9%86%20%D8%B4%D9%82%D9%82&format=rss&cc=EG&setlang=ar"
         }
       ]
     },
@@ -98,6 +140,22 @@
           "url": "https://rss.dw.com/rdf/rss-ar-all"
         },
         {
+          "name": "سكاي نيوز عربية",
+          "url": "https://www.skynewsarabia.com/web/rss/world.xml"
+        },
+        {
+          "name": "الشرق الأوسط",
+          "url": "https://aawsat.com/feed"
+        },
+        {
+          "name": "اندبندنت عربية",
+          "url": "https://www.independentarabia.com/rss.xml"
+        },
+        {
+          "name": "يورونيوز",
+          "url": "https://arabic.euronews.com/rss"
+        },
+        {
           "name": "BBC عربي",
           "url": "https://feeds.bbci.co.uk/arabic/rss.xml"
         },
@@ -120,6 +178,14 @@
           "url": "https://www.tech-wd.com/wd/feed/"
         },
         {
+          "name": "عرب هاردوير",
+          "url": "https://arabhardware.net/feed"
+        },
+        {
+          "name": "سكاي نيوز عربية",
+          "url": "https://www.skynewsarabia.com/web/rss/technology.xml"
+        },
+        {
           "name": "BBC عربي",
           "url": "https://feeds.bbci.co.uk/arabic/scienceandtech/rss.xml"
         },
@@ -130,6 +196,33 @@
         {
           "name": "",
           "url": "https://www.bing.com/news/search?q=%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A&format=rss&cc=EG&setlang=ar"
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "رياضة",
+      "ai": false,
+      "feeds": [
+        {
+          "name": "",
+          "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=ar&gl=EG&ceid=EG:ar"
+        },
+        {
+          "name": "سكاي نيوز عربية",
+          "url": "https://www.skynewsarabia.com/web/rss/sport.xml"
+        },
+        {
+          "name": "CNN بالعربية",
+          "url": "https://arabic.cnn.com/api/v1/rss/sport/rss.xml"
+        },
+        {
+          "name": "BBC عربي",
+          "url": "https://feeds.bbci.co.uk/arabic/sports/rss.xml"
+        },
+        {
+          "name": "",
+          "url": "https://www.bing.com/news/search?q=%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A%20%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A&format=rss&cc=EG&setlang=ar"
         }
       ]
     }
@@ -172,7 +265,33 @@
     "Enterprise",
     "الهيئة العامة للاستعلامات",
     "البوابة العربية للأخبار التقنية",
-    "عالم التقنية"
+    "عالم التقنية",
+    "الجريدة العقارية",
+    "جريدة حابي",
+    "حابي",
+    "بروبرتي بلس",
+    "التعمير",
+    "جريدة إسكان مصر",
+    "ايكونومي بلس",
+    "أموال الغد",
+    "Zawya",
+    "زاوية",
+    "مباشر",
+    "Mubasher",
+    "بوابة الوفد",
+    "العين الإخبارية",
+    "Kooora",
+    "كووورة",
+    "beIN SPORTS",
+    "FilGoal",
+    "في الجول",
+    "فى الجول",
+    "يلاكورة",
+    "يلا كورة",
+    "Goal.com",
+    "بطولات",
+    "يورونيوز",
+    "عرب هاردوير"
   ],
   "exclude": [
     "حظك اليوم",

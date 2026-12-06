@@ -22,16 +22,24 @@ async function yahoo(symbol) {
 }
 
 // بدائل احتياطية
+let erCache = null; // طلب واحد لـ ExchangeRate-API يكفي لكل العملات
+async function erRate(code) {
+  erCache ||= getJSON("https://open.er-api.com/v6/latest/USD");
+  const j = await erCache;
+  if (!j.rates?.EGP || !j.rates?.[code]) throw new Error("no " + code);
+  return { price: j.rates.EGP / j.rates[code], prev: null, asOf: new Date(j.time_last_update_unix * 1000).toISOString(), source: "ExchangeRate-API" };
+}
 const fallbacks = {
   gold: async () => {
     const j = await getJSON("https://api.gold-api.com/price/XAU");
     return { price: j.price, prev: null, asOf: j.updatedAt || new Date().toISOString(), source: "gold-api.com" };
   },
-  usdegp: async () => {
-    const j = await getJSON("https://open.er-api.com/v6/latest/USD");
-    if (!j.rates?.EGP) throw new Error("no EGP");
-    return { price: j.rates.EGP, prev: null, asOf: new Date(j.time_last_update_unix * 1000).toISOString(), source: "ExchangeRate-API" };
-  },
+  usdegp: () => erRate("USD"),
+  euregp: () => erRate("EUR"),
+  saregp: () => erRate("SAR"),
+  aedegp: () => erRate("AED"),
+  kwdegp: () => erRate("KWD"),
+  gbpegp: () => erRate("GBP"),
   btc: async () => {
     const j = await getJSON("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true");
     const p = j.bitcoin?.usd, c = j.bitcoin?.usd_24h_change;
@@ -39,17 +47,25 @@ const fallbacks = {
   },
 };
 
-// الترتيب هنا هو ترتيب الظهور في التطبيق
+// الترتيب هنا هو ترتيب الظهور في التطبيق. group يحدد مكان الرقم في صفحة الأسعار.
+// home: يظهر في شريط الأسعار أعلى الصفحة الرئيسية.
 export const ITEMS = [
-  { id: "usdegp", name: "الدولار / جنيه", yahoo: "EGP=X", unit: "ج.م", digits: 2 },
-  { id: "gold21", name: "ذهب عيار 21 (تقديري)", derived: true, unit: "ج.م/جرام", digits: 0 },
-  { id: "gold24", name: "ذهب عيار 24 (تقديري)", derived: true, unit: "ج.م/جرام", digits: 0 },
-  { id: "gold", name: "الذهب عالمياً", yahoo: "GC=F", unit: "$/أونصة", digits: 0 },
-  { id: "egx30", name: "البورصة المصرية EGX30", yahoo: "^CASE30", unit: "نقطة", digits: 0 },
-  { id: "eurusd", name: "اليورو / دولار", yahoo: "EURUSD=X", unit: "$", digits: 4 },
-  { id: "brent", name: "خام برنت", yahoo: "BZ=F", unit: "$/برميل", digits: 2 },
-  { id: "sp500", name: "S&P 500", yahoo: "^GSPC", unit: "نقطة", digits: 0 },
-  { id: "btc", name: "بيتكوين", yahoo: "BTC-USD", unit: "$", digits: 0 },
+  { id: "usdegp", name: "الدولار / جنيه", yahoo: "EGP=X", unit: "ج.م", digits: 2, group: "fx", home: true },
+  { id: "gold21", name: "ذهب عيار 21 (تقديري)", derived: true, unit: "ج.م/جرام", digits: 0, group: "gold", home: true },
+  { id: "gold24", name: "ذهب عيار 24 (تقديري)", derived: true, unit: "ج.م/جرام", digits: 0, group: "gold", home: true },
+  { id: "gold18", name: "ذهب عيار 18 (تقديري)", derived: true, unit: "ج.م/جرام", digits: 0, group: "gold" },
+  { id: "goldpound", name: "الجنيه الذهب (تقديري)", derived: true, unit: "ج.م", digits: 0, group: "gold" },
+  { id: "gold", name: "الذهب عالمياً", yahoo: "GC=F", unit: "$/أونصة", digits: 0, group: "gold", home: true },
+  { id: "euregp", name: "اليورو / جنيه", yahoo: "EUREGP=X", unit: "ج.م", digits: 2, group: "fx" },
+  { id: "saregp", name: "الريال السعودي / جنيه", yahoo: "SAREGP=X", unit: "ج.م", digits: 2, group: "fx" },
+  { id: "aedegp", name: "الدرهم الإماراتي / جنيه", yahoo: "AEDEGP=X", unit: "ج.م", digits: 2, group: "fx" },
+  { id: "kwdegp", name: "الدينار الكويتي / جنيه", yahoo: "KWDEGP=X", unit: "ج.م", digits: 2, group: "fx" },
+  { id: "gbpegp", name: "الإسترليني / جنيه", yahoo: "GBPEGP=X", unit: "ج.م", digits: 2, group: "fx" },
+  { id: "egx30", name: "البورصة المصرية EGX30", yahoo: "^CASE30", unit: "نقطة", digits: 0, group: "global", home: true },
+  { id: "eurusd", name: "اليورو / دولار", yahoo: "EURUSD=X", unit: "$", digits: 4, group: "global" },
+  { id: "brent", name: "خام برنت", yahoo: "BZ=F", unit: "$/برميل", digits: 2, group: "global", home: true },
+  { id: "sp500", name: "S&P 500", yahoo: "^GSPC", unit: "نقطة", digits: 0, group: "global" },
+  { id: "btc", name: "بيتكوين", yahoo: "BTC-USD", unit: "$", digits: 0, group: "global", home: true },
 ];
 
 const pct = (p, prev) => (typeof prev === "number" && prev ? ((p - prev) / prev) * 100 : null);
@@ -72,9 +88,10 @@ export async function fetchMarkets(prevList = []) {
   );
 
   // الذهب المحلي = السعر العالمي ÷ جرامات الأونصة × النقاء × سعر الدولار (بدون مصنعية أو فرق سوق)
+  // الجنيه الذهب = 8 جرامات عيار 21
   if (raw.gold && raw.usdegp) {
-    for (const [id, purity] of [["gold21", 0.875], ["gold24", 0.999]]) {
-      const f = (x) => (x / OZ) * purity;
+    for (const [id, purity, grams] of [["gold21", 0.875, 1], ["gold24", 0.999, 1], ["gold18", 0.75, 1], ["goldpound", 0.875, 8]]) {
+      const f = (x) => (x / OZ) * purity * grams;
       const price = f(raw.gold.price) * raw.usdegp.price;
       const prev = raw.gold.prev && raw.usdegp.prev ? f(raw.gold.prev) * raw.usdegp.prev : null;
       raw[id] = { price, prev, asOf: raw.gold.asOf, source: "محسوب من سعر الذهب العالمي وسعر الدولار" };
@@ -84,10 +101,10 @@ export async function fetchMarkets(prevList = []) {
   const out = ITEMS.map((it) => {
     const r = raw[it.id];
     if (r && typeof r.price === "number" && isFinite(r.price)) {
-      return { id: it.id, name: it.name, unit: it.unit, value: +r.price.toFixed(it.digits), change: (c => c === null ? null : +c.toFixed(2))(pct(r.price, r.prev)), asOf: r.asOf, source: r.source };
+      return { id: it.id, name: it.name, unit: it.unit, group: it.group, ...(it.home ? { home: true } : {}), value: +r.price.toFixed(it.digits), change: (c => c === null ? null : +c.toFixed(2))(pct(r.price, r.prev)), asOf: r.asOf, source: r.source };
     }
     const old = prevById.get(it.id);
-    return old ? { ...old, stale: true } : null;
+    return old ? { ...old, name: it.name, group: it.group, ...(it.home ? { home: true } : {}), stale: true } : null;
   }).filter(Boolean);
   return { markets: out, errors };
 }

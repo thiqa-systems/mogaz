@@ -215,7 +215,7 @@ async function main() {
       return { ...i, seen: old?.seen || nowIso, ...(old?.impact ? { impact: old.impact } : {}) };
     });
     console.log(`${s.id}: ${items.length} items from ${new Set(items.map((i) => i.source)).size} sources`);
-    sections.push({ id: s.id, title: s.title, items });
+    sections.push({ id: s.id, title: s.title, items, ...(s.ai === false ? { ai: false } : {}) });
   }
   if (failed.length) console.warn("Failed feeds:", JSON.stringify(failed, null, 1));
 
@@ -229,7 +229,7 @@ async function main() {
   let minute = prev.minute || [];
   let ai = prev.ai || null;
   const list = [];
-  sections.forEach((s) => s.items.slice(0, 5).forEach((it) => list.push({ id: list.length, sec: s.title, it })));
+  sections.filter((s) => s.ai !== false).forEach((s) => s.items.slice(0, 5).forEach((it) => list.push({ id: list.length, sec: s.title, it })));
   const needs = list.some((x) => !x.it.impact);
   const lastAt = ai?.at ? Date.parse(ai.at) : 0;
   const due = Date.now() - lastAt > AI_MIN_GAP_MIN * 60e3;
