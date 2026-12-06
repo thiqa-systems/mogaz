@@ -2,6 +2,7 @@
 // اختياري: لو وُجد مفتاح Gemini يضيف «في دقيقة» و«ماذا يعني لك» لأهم الأخبار.
 import { readFile, writeFile } from "node:fs/promises";
 import { fetchMarkets } from "./markets.mjs";
+import { updateFood, updateIndicators, applyIndicators, jobTrends } from "./auto.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 const MAX_AGE_H = 36;      // تجاهل ما هو أقدم من ذلك
@@ -261,7 +262,33 @@ async function main() {
   let indicators = [];
   try { indicators = JSON.parse(await readFile(new URL("indicators.json", ROOT), "utf8")).items || []; } catch {}
 
-  const data = { updated: nowIso, minute, ai, markets, indicators, sections, failed, marketErrors };
+  // ---------- التحديث الآلي: أسعار الطعام كل 4 ساعات، المؤشرات كل ساعتين، واتجاهات الوظائف كل دورة ----------
+  const autoStatus = { ...(prev.autoStatus || {}) };
+  const dueAuto = (k, h) => !autoStatus[k]?.at || Date.now() - Date.parse(autoStatus[k].at) > h * 3600e3;
+  let food = prev.food || null;
+  try {
+    const baseFood = JSON.parse(await readFile(new URL("food.json", ROOT), "utf8"));
+    if (!food) food = baseFood;
+    if (dueAuto("food", 4)) {
+      const r = await updateFood(prev.food, baseFood);
+      food = r.food || food; autoStatus.food = r.status;
+      console.log("Food:", JSON.stringify(r.status));
+    }
+  } catch (e) { autoStatus.food = { ok: false, at: nowIso, error: String(e.message || e) }; console.warn("Food failed:", e.message); }
+  let autoInd = prev.autoInd || {};
+  try {
+    if (dueAuto("indicators", 2)) {
+      const r = await updateIndicators(autoInd);
+      autoInd = r.auto; autoStatus.indicators = r.status;
+      console.log("Indicators:", JSON.stringify(autoInd));
+    }
+    indicators = applyIndicators(indicators, autoInd);
+  } catch (e) { autoStatus.indicators = { ok: false, at: nowIso, error: String(e.message || e) }; console.warn("Indicators failed:", e.message); }
+  let trends = prev.jobTrends || {};
+  try { trends = jobTrends(prev.jobTrends, sections.find((s) => s.id === "jobs")?.items || []); console.log(`Job trends: ${trends.total} ads, top ${trends.top.slice(0, 3).map((x) => x.ar + ":" + x.n).join(" ")}`); }
+  catch (e) { console.warn("Job trends failed:", e.message); }
+
+  const data = { updated: nowIso, minute, ai, markets, indicators, food, autoInd, jobTrends: trends, autoStatus, sections, failed, marketErrors };
   await writeFile(new URL("data.json", ROOT), JSON.stringify(data, null, 1) + "\n");
   console.log(`Wrote data.json with ${total} items.`);
 }
