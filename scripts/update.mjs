@@ -203,11 +203,13 @@ async function main() {
         }
       })
     );
+    // include: كلمات لازم يحتوي العنوان إحداها (للأقسام المتخصصة مثل العقارات)
+    const includeRe = s.include?.length ? new RegExp(s.include.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")) : null;
     // أخبار التشغيل السابق لنفس القسم تدخل كمرشحين، فلا يفرغ القسم لو تعطّل مصدر مؤقتاً
     const carried = (prev.sections || []).find((p) => p.id === s.id)?.items || [];
     const fetchedUrls = new Set(results.flat().map((i) => i.url));
     const pool = [...results.flat(), ...carried.filter((i) => !fetchedUrls.has(i.url))]
-      .filter((i) => !usedUrls.has(i.url) && !(excludeRe && excludeRe.test(i.title)));
+      .filter((i) => !usedUrls.has(i.url) && !(excludeRe && excludeRe.test(i.title)) && (!includeRe || includeRe.test(i.title)));
     const items = pick(pool).map((i) => {
       usedUrls.add(i.url);
       const old = prevByUrl.get(i.url);
