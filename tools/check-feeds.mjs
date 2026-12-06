@@ -21,10 +21,14 @@ const out = await Promise.all(list.map(async ([sec, name, url]) => {
       r.newest = times.length ? new Date(Math.max(...times)).toISOString() : null;
       r.sample = items.slice(0, 3).map((i) => i.title + " | " + i.source);
       r.accept = accept;
+      // لخلاصات جوجل وبنج: أكثر المصادر تكراراً، لاختيار ما يُضاف إلى trusted
+      const counts = {};
+      items.filter((i) => Date.now() - Date.parse(i.time) < 24 * 3600e3).forEach((i) => (counts[i.source] = (counts[i.source] || 0) + 1));
+      r.sources = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 25).map(([s, n]) => `${s}:${n}`);
       break;
     } catch (e) { r.error = String(e.message || e); }
   }
   return r;
 }));
 await writeFile(new URL("feed-check.json", import.meta.url), JSON.stringify(out, null, 1) + "\n");
-console.log(out.map((r) => `${r.status ?? "ERR"} ${String(r.fresh24h ?? "-").padStart(3)}/${String(r.items ?? "-").padEnd(3)} ${r.name}`).join("\n"));
+console.log(out.map((r) => `${r.status ?? "ERR"} ${String(r.fresh24h ?? "-").padStart(3)}/${String(r.items ?? "-").padEnd(3)} ${r.name}${r.sources?.length ? "\n    " + r.sources.join(" | ") : ""}`).join("\n"));
