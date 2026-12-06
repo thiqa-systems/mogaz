@@ -122,7 +122,8 @@ export function extractIndicators(text) {
   const t = AR_DIGITS(text).replace(/\s+/g, " ");
   const r = {};
   let m;
-  if ((m = t.match(new RegExp("التضخم السنوي(?! الأساسي)(?:[^%٪\\d]|لل?مدن| في){0,45}?" + PCT)))) r.headline = toNum(m[1]);
+  // تضخم المدن (الحضر) تحديداً، وليس إجمالي الجمهورية
+  if ((m = t.match(new RegExp("التضخم(?! الأساسي)[^%٪\\d.]{0,30}?(?:مدن|المدن|للمدن|الحضر)[^%٪\\d]{0,70}?" + PCT)))) r.headline = toNum(m[1]);
   if ((m = t.match(new RegExp("التضخم الأساسي[^%٪\\d]{0,45}?" + PCT)))) r.core = toNum(m[1]);
   if ((m = t.match(new RegExp("الإيداع والإقراض[^%٪\\d]{0,60}?" + PCT + "\\s*(?:و|،|,)\\s*" + PCT)))) { r.dep = toNum(m[1]); r.lend = toNum(m[2]); }
   else if ((m = t.match(new RegExp("(?:عائد|فائدة) الإيداع[^%٪\\d]{0,40}?" + PCT + "[^%٪]{0,60}?الإقراض[^%٪\\d]{0,30}?" + PCT)))) { r.dep = toNum(m[1]); r.lend = toNum(m[2]); }
