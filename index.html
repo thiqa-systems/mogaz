@@ -232,6 +232,12 @@ mark{background:var(--gold-soft);color:inherit;border-radius:3px;padding:0 2px}
 .plat .tt b{display:block}
 .plat .tt span{display:block;font-size:13px;color:var(--muted);line-height:1.5}
 .plat .go{color:var(--accent)}
+.bars{display:flex;flex-direction:column;gap:8px}
+.bar{display:grid;grid-template-columns:7.5em 1fr auto;gap:10px;align-items:center;font-size:14px}
+.bar .bt{height:10px;border-radius:5px;background:var(--surface-2);overflow:hidden}
+.bar .bt i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+:root[dir="rtl"] .bar .bt i{background:linear-gradient(270deg,var(--accent),var(--gold))}
+.bar b{font-variant-numeric:tabular-nums;min-width:2ch;text-align:end}
 .tips{margin:0;padding-inline-start:20px;display:flex;flex-direction:column;gap:6px;font-size:.95em}
 
 /* المؤشرات */
@@ -468,7 +474,7 @@ footer p{margin:0 0 6px}
       save:"حفظ", share:"مشاركة", saved:"اتحفظ ✓", unsaved:"اتشال من المحفوظ", copied:"اتنسخ الرابط", copyFail:"تعذّر النسخ", refreshed:"اتحدّث ✓", offline:"مفيش اتصال بالإنترنت",
       pricesToday:"الأسعار اليوم", pMarkets:"الذهب والعملات", pFood:"الطعام", pInd:"مؤشرات مصر", gGold:"الذهب", gFx:"العملات مقابل الجنيه", gGlobal:"الأسواق والسلع", lastVal:"آخر قيمة", noPrices:"الأسعار غير متاحة الآن.",
       marketsNote:"التغير مقارنة بإغلاق اليوم السابق. أسعار الذهب المحلية تقديرية من السعر العالمي وسعر الدولار الرسمي، وسعر محلات الصاغة يختلف (مصنعية ودمغة وفرق سوق). ليست نصيحة استثمارية.",
-      foodTitle:"متوسط أسعار الطعام الأساسي", foodAsOf:"متوسط سعر التجزئة بتاريخ %s", foodNote:"المتوسط على مستوى الجمهورية، والسعر بيختلف حسب المنطقة والماركة والمحل.", toBasket:"احسب سلتك الشهرية ‹",
+      foodTitle:"متوسط أسعار الطعام الأساسي", foodAsOf:"متوسط سعر التجزئة بتاريخ %s", foodNote:"المتوسط على مستوى الجمهورية ويتحدّث آلياً كل يوم، والسعر بيختلف حسب المنطقة والماركة والمحل.", toBasket:"احسب سلتك الشهرية ‹",
       indTitle:"مؤشرات مصر الأساسية",
       calcTitle:"الحاسبات", calcSub:"بأسعار آخر تحديث، وتقدر تعدّل أي رقم بنفسك.", cGold:"الذهب", cFx:"العملات", cSave:"الادخار", cBasket:"سلة الطعام",
       goldCalc:"حاسبة الذهب", gValue:"قيمة الذهب", gGrams:"كام جرام بمبلغ", k24:"عيار 24", k21:"عيار 21", k18:"عيار 18", kPound:"جنيه ذهب",
@@ -490,7 +496,7 @@ footer p{margin:0 0 6px}
       needRent:"اكتب السعر والإيجار.", netYield:"صافي العائد السنوي", grossYield:"العائد الإجمالي", netRent:"صافي الإيجار في السنة", payback:"سنين استرداد الثمن", vsDep:"مقابل فائدة الإيداع (%s%)", higher:"أعلى بـ ", lower:"أقل بـ ", pts:" نقطة",
       yieldNote:"المقارنة مع فائدة الإيداع للإيضاح فقط؛ العقار له أيضاً عائد من ارتفاع السعر ومخاطر سيولة مختلفة. ليست نصيحة استثمارية.",
       jobsTitle:"الوظائف", jobsSub:"أحدث الوظائف والمسابقات، والمطلوب في السوق، ومنين تقدّم.", jLatest:"أحدث الوظائف", jDemand:"المطلوب في السوق", jApply:"قدّم من هنا", searchJobs:"ابحث: محاسب، سائق، مهندس…",
-      jobsEmpty:"أخبار الوظائف هتظهر هنا مع التحديث الجاي.", jobsDemandH:"سوق العمل في أرقام", whiteH:"الأكثر طلباً في الوظائف المكتبية", blueH:"الأكثر طلباً في الوظائف الفنية والحرفية", officialH:"منصات رسمية (مجانية)", privateH:"مواقع التوظيف الخاصة", tipsH:"قبل ما تقدّم", srcL:"المصدر: ",
+      jobsEmpty:"أخبار الوظائف هتظهر هنا مع التحديث الجاي.", jobsDemandH:"سوق العمل في أرقام (المركز المصري للدراسات الاقتصادية، الربع الأول 2026)", trendsH:"الأكثر طلباً في إعلانات الوظائف الآن", trendsSub:"محسوب آلياً من %s إعلان وخبر وظائف في آخر 30 يوم، ويتحدّث باستمرار.", autoTag:"تحديث آلي", whiteH:"الأكثر طلباً في الوظائف المكتبية", blueH:"الأكثر طلباً في الوظائف الفنية والحرفية", officialH:"منصات رسمية (مجانية)", privateH:"مواقع التوظيف الخاصة", tipsH:"قبل ما تقدّم", srcL:"المصدر: ",
       svcTitle:"خدماتك", svcSub:"أرقام وخطوات لمشاكل البناء والكهرباء والمياه والغاز والضرائب والإسكان الاجتماعي.", emergency:"أرقام الطوارئ", latestFor:"آخر الأخبار", svcNewsH:"أخبار تهم المواطن", noteH:"مهم: ", reviewed:"آخر مراجعة للمعلومات: %s. الأرقام والروابط رسمية، لكن المواعيد والشروط بتتغير، فتأكد من الجهة قبل أي إجراء.",
       savedTitle:"الأخبار المحفوظة", clearAll:"مسح الكل", savedEmpty:"لسه ما حفظتش أخبار. اضغط علامة الحفظ جنب أي خبر عشان ترجعله بعدين.", cleared:"اتمسح المحفوظ",
       nNews:"الأخبار", nPrices:"الأسعار", nCalc:"الحاسبات", nRe:"العقارات", nJobs:"الوظائف", nSvc:"خدماتك", nav:"التنقل",
@@ -504,7 +510,7 @@ footer p{margin:0 0 6px}
       save:"Save", share:"Share", saved:"Saved ✓", unsaved:"Removed from saved", copied:"Link copied", copyFail:"Couldn't copy", refreshed:"Updated ✓", offline:"No internet connection",
       pricesToday:"Today's prices", pMarkets:"Gold & FX", pFood:"Food", pInd:"Egypt indicators", gGold:"Gold", gFx:"Currencies vs. EGP", gGlobal:"Markets & commodities", lastVal:"Last value", noPrices:"Prices aren't available right now.",
       marketsNote:"Change vs. the previous close. Local gold prices are estimates from the global price and the official dollar rate; jewelers' prices differ (making fees, hallmark, market spread). Not investment advice.",
-      foodTitle:"Average basic food prices", foodAsOf:"Average retail price as of %s", foodNote:"National average; prices vary by area, brand and shop.", toBasket:"Work out your monthly basket ›",
+      foodTitle:"Average basic food prices", foodAsOf:"Average retail price as of %s", foodNote:"National average, updated automatically every day; prices vary by area, brand and shop.", toBasket:"Work out your monthly basket ›",
       indTitle:"Egypt key indicators",
       calcTitle:"Calculators", calcSub:"Using the latest prices; you can edit any number yourself.", cGold:"Gold", cFx:"Currency", cSave:"Savings", cBasket:"Food basket",
       goldCalc:"Gold calculator", gValue:"Gold value", gGrams:"Grams for a budget", k24:"24K", k21:"21K", k18:"18K", kPound:"Gold pound",
@@ -526,7 +532,7 @@ footer p{margin:0 0 6px}
       needRent:"Enter the price and rent.", netYield:"Net annual yield", grossYield:"Gross yield", netRent:"Net rent per year", payback:"Years to recover the price", vsDep:"vs. deposit rate (%s%)", higher:"Higher by ", lower:"Lower by ", pts:" pts",
       yieldNote:"The deposit-rate comparison is illustrative only; property also earns from price growth and carries different liquidity risks. Not investment advice.",
       jobsTitle:"Jobs", jobsSub:"Latest jobs and competitions, what the market wants, and where to apply.", jLatest:"Latest jobs", jDemand:"In demand", jApply:"Where to apply", searchJobs:"Search (Arabic): محاسب، سائق، مهندس…",
-      jobsEmpty:"Job news will appear here with the next update.", jobsDemandH:"The job market in numbers", whiteH:"Most-wanted white-collar jobs", blueH:"Most-wanted blue-collar jobs", officialH:"Official platforms (free)", privateH:"Private job sites", tipsH:"Before you apply", srcL:"Source: ",
+      jobsEmpty:"Job news will appear here with the next update.", jobsDemandH:"The job market in numbers (ECES, Q1 2026)", trendsH:"Most-wanted roles in job ads right now", trendsSub:"Computed automatically from %s job ads and news over the last 30 days, updated continuously.", autoTag:"Auto-updated", whiteH:"Most-wanted white-collar jobs", blueH:"Most-wanted blue-collar jobs", officialH:"Official platforms (free)", privateH:"Private job sites", tipsH:"Before you apply", srcL:"Source: ",
       svcTitle:"Citizen services", svcSub:"Hotlines and steps for building, electricity, water, gas, taxes and social housing.", emergency:"Emergency numbers", latestFor:"Latest news", svcNewsH:"News for citizens", noteH:"Important: ", reviewed:"Information last reviewed: %s. Numbers and links are official, but deadlines and conditions change, so confirm with the authority before acting.",
       savedTitle:"Saved news", clearAll:"Clear all", savedEmpty:"No saved news yet. Tap the bookmark next to any story to come back to it later.", cleared:"Saved list cleared",
       nNews:"News", nPrices:"Prices", nCalc:"Tools", nRe:"Property", nJobs:"Jobs", nSvc:"Services", nav:"Navigation",
@@ -700,8 +706,8 @@ footer p{margin:0 0 6px}
     if (!box.children.length) box.appendChild(el("p", "state", t(state.data ? "noPrices" : "loading")));
 
     // الطعام
-    var fr = $("foodRows"); fr.textContent = ""; var food = state.food;
-    $("foodSub").textContent = food ? t("foodAsOf", fmtDate(food.asOf)) + " · " + L(food.source) : t("loading");
+    var fr = $("foodRows"); fr.textContent = ""; var food = foodData();
+    $("foodSub").textContent = food ? t("foodAsOf", fmtDate(food.asOf)) + " · " + L(food.source) + (food.auto ? " · " + t("autoTag") : "") : t("loading");
     ((food && food.items) || []).forEach(function(x){
       var li = el("li"); li.appendChild(el("span", "nm", L(x)));
       var vl = el("span", "vl"), b = el("b", null, nf(x.price)); b.appendChild(el("small", null, t("egp") + "/" + t(x.unit))); vl.appendChild(b);
@@ -714,7 +720,9 @@ footer p{margin:0 0 6px}
       row.appendChild(el("span", "t", lang === "en" && x.name_en ? x.name_en : x.name)); row.appendChild(el("span", "val", x.value));
       li.appendChild(row);
       var meta = el("div", "m"); meta.appendChild(el("span", null, (lang === "en" && x.note_en ? x.note_en : x.note) || ""));
-      meta.appendChild(link(x.url, "src", (lang === "en" && x.source_en) || x.source || "")); li.appendChild(meta); ind.appendChild(li);
+      meta.appendChild(link(x.url, "src", (lang === "en" && x.source_en) || x.source || ""));
+      if (x.auto) meta.appendChild(el("i", "new", t("autoTag")));
+      li.appendChild(meta); ind.appendChild(li);
     });
   }
   $("toBasket").addEventListener("click", function(e){ e.preventDefault(); state.calc = "basket"; go("calc"); });
@@ -722,6 +730,8 @@ footer p{margin:0 0 6px}
     var x = ((state.data && state.data.indicators) || []).filter(function(i){ return re.test(i.name); })[0];
     var n = x && parseFloat(String(x.value).replace(/[^\d.]/g, "")); return isFinite(n) ? n : null;
   }
+
+  function foodData(){ var f = state.data && state.data.food; return f && f.items && f.items.length ? f : state.food; }
 
   // ---------- الأخبار ----------
   var HIDE_IN_NEWS = { jobs: 1, citizen: 1 }; // لهما صفحات خاصة
@@ -841,6 +851,15 @@ footer p{margin:0 0 6px}
 
     var J = state.jobs; if (!J) return;
     var dm = $("jobsDemand"); dm.textContent = "";
+    var TR = state.data && state.data.jobTrends;
+    if (TR && TR.top && TR.top.length && TR.total >= 30){
+      var tc0 = el("div", "card calc"), th0 = el("h3"); th0.innerHTML = icon("chart"); th0.appendChild(document.createTextNode(t("trendsH"))); tc0.appendChild(th0);
+      tc0.appendChild(el("p", "sub", t("trendsSub", nf(TR.total))));
+      var mx = TR.top[0].n, bars = el("div", "bars");
+      TR.top.forEach(function(x){ var r = el("div", "bar"); r.appendChild(el("span", "bl", lang === "en" ? x.en : x.ar));
+        var tr = el("span", "bt"), fl = el("i"); fl.style.width = Math.max(4, x.n / mx * 100) + "%"; tr.appendChild(fl); r.appendChild(tr); r.appendChild(el("b", null, nf(x.n))); bars.appendChild(r); });
+      tc0.appendChild(bars); dm.appendChild(tc0);
+    }
     var hd = el("h3", "h2", t("jobsDemandH")); hd.style.fontSize = "17px"; dm.appendChild(hd);
     var st = el("div", "stats");
     J.insights.stats.forEach(function(x){ var c = el("div", "card stat"); c.appendChild(el("b", null, x.value)); c.appendChild(el("span", null, L(x))); st.appendChild(c); });
@@ -997,7 +1016,7 @@ footer p{margin:0 0 6px}
   // ---------- سلة الطعام ----------
   function qtyOf(x){ return state.basket[x.id] != null ? state.basket[x.id] : x.basket; }
   function renderBasket(){
-    var F = state.food, box = $("basketRows"); box.textContent = "";
+    var F = foodData(), box = $("basketRows"); box.textContent = "";
     if (!F){ box.appendChild(el("li", "sub", t("loading"))); return; }
     F.items.forEach(function(x){
       var li = el("li"), nm = el("span", "nm", L(x)); nm.appendChild(el("small", null, nf(x.price) + " " + t("egp") + "/" + t(x.unit)));
@@ -1009,7 +1028,7 @@ footer p{margin:0 0 6px}
     calcBasket();
   }
   function calcBasket(){
-    var F = state.food, out = $("bOut"); out.textContent = ""; if (!F) return;
+    var F = foodData(), out = $("bOut"); out.textContent = ""; if (!F) return;
     var tot = 0, n = 0;
     F.items.forEach(function(x){ var q = qtyOf(x); if (q > 0){ tot += q * x.price; n++; } });
     out.appendChild(el("span", "sub", t("basketTotal"))); big(out, money(tot), t("egp"));
