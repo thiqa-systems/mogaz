@@ -1,0 +1,92 @@
+{
+  "_comment": "قسم «خدماتك»: أرقام وروابط رسمية وخطوات مختصرة. راجع المعلومات المؤرخة (note) دورياً وحدّثها يدوياً. keywords تُستخدم لاختيار الأخبار المتعلقة بكل خدمة من قسم citizen.",
+  "reviewed": "2026-12-07",
+  "emergency": [
+    { "tel": "123", "ar": "الإسعاف", "en": "Ambulance" },
+    { "tel": "122", "ar": "شرطة النجدة", "en": "Police" },
+    { "tel": "180", "ar": "الحماية المدنية والمطافئ", "en": "Fire & civil defense" },
+    { "tel": "112", "ar": "رقم الطوارئ الموحد", "en": "Unified emergency" },
+    { "tel": "121", "ar": "أعطال الكهرباء", "en": "Electricity faults" },
+    { "tel": "125", "ar": "مياه الشرب", "en": "Drinking water" },
+    { "tel": "129", "ar": "طوارئ الغاز الطبيعي", "en": "Natural gas emergency" },
+    { "tel": "175", "ar": "الصرف الصحي (القاهرة والإسكندرية)", "en": "Sewage (Cairo & Alexandria)" }
+  ],
+  "items": [
+    {
+      "id": "building", "icon": "building",
+      "ar": { "title": "البناء والتصالح", "summary": "تراخيص البناء وطلبات التصالح في المخالفات من المركز التكنولوجي التابع للعقار.",
+        "steps": ["توجّه للمركز التكنولوجي بالحي أو المدينة التابع لها العقار واسأل عن المستندات المطلوبة لحالتك.", "المستندات الأساسية للتصالح: صورة الترخيص إن وُجد، صورة بطاقة الرقم القومي، ومستند يثبت صفتك (ملكية أو توكيل رسمي).", "قدّم الطلب واستلم إيصالاً برقمه، وتابع حالته حتى البت فيه."],
+        "note": "مهلة تقديم طلبات التصالح الأخيرة انتهت في 5 نوفمبر 2026، والحكومة تدرس تبسيط المنظومة دون إعلان مهلة جديدة حتى آخر مراجعة. تابع الأخبار بالأسفل." },
+      "en": { "title": "Building & violations", "summary": "Building permits and violation-settlement (tasaluh) requests go through the property's local technology center.",
+        "steps": ["Visit the technology center (al-markaz al-teknology) of the district or city where the property is, and ask which documents your case needs.", "Core settlement documents: a copy of the building license if any, a copy of your national ID, and proof of your standing (ownership or official power of attorney).", "Submit the request, keep the numbered receipt, and follow up until a decision is issued."],
+        "note": "The latest window for settlement requests closed on 5 Nov 2026. The government is studying simplifications, with no new window announced as of the last review. See the news below." },
+      "contacts": [{ "tel": "16528", "ar": "الشكاوى الحكومية", "en": "Gov. complaints" }],
+      "links": [{ "url": "https://digital.gov.eg/", "ar": "مصر الرقمية", "en": "Digital Egypt" }],
+      "keywords": ["تصالح", "مخالفات البناء", "مخالفة بناء", "تراخيص البناء", "ترخيص البناء", "المركز التكنولوجي", "إزالة"]
+    },
+    {
+      "id": "electricity", "icon": "bolt",
+      "ar": { "title": "الكهرباء", "summary": "أعطال وانقطاع التيار وشكاوى الفواتير والعدادات.",
+        "steps": ["للأعطال والانقطاع اتصل بالخط الساخن 121، وهو متاح على مدار 24 ساعة في كل المحافظات.", "جهّز رقم العداد أو رقم الحساب والعنوان بالتفصيل قبل الاتصال.", "لشكاوى الفواتير المرتفعة أو العداد المسبق الدفع: قدّم شكوى على 121 أو في مركز خدمة العملاء التابع لك، واحتفظ برقم الشكوى."] },
+      "en": { "title": "Electricity", "summary": "Outages, faults, billing and meter complaints.",
+        "steps": ["For faults and outages call the 121 hotline, available 24/7 in every governorate.", "Have your meter or account number and full address ready before calling.", "For high bills or prepaid-meter problems, file a complaint on 121 or at your customer service center and keep the complaint number."] },
+      "contacts": [{ "tel": "121", "ar": "طوارئ وشكاوى الكهرباء", "en": "Electricity hotline" }],
+      "links": [],
+      "keywords": ["الكهرباء", "التيار الكهربائي", "عداد", "العدادات", "فاتورة الكهرباء", "فواتير الكهرباء", "شرائح الكهرباء"]
+    },
+    {
+      "id": "water", "icon": "drop",
+      "ar": { "title": "المياه والصرف", "summary": "انقطاع المياه وضعف الضغط وكسر المواسير وطفح الصرف.",
+        "steps": ["لمياه الشرب اتصل بـ 125: انقطاع مفاجئ، ضعف ضغط، كسر مواسير، أو تغير لون وطعم المياه.", "للصرف الصحي في القاهرة والإسكندرية اتصل بـ 175.", "تقدر كمان تقدم الشكوى من تطبيق HCWW 125 على أندرويد وآيفون، ومعاها صورة."] },
+      "en": { "title": "Water & sewage", "summary": "Water cuts, low pressure, broken pipes and sewage overflow.",
+        "steps": ["For drinking water call 125: sudden cuts, low pressure, broken pipes, or water that changes color or taste.", "For sewage in Cairo and Alexandria call 175.", "You can also file a complaint with a photo through the HCWW 125 app on Android and iOS."] },
+      "contacts": [{ "tel": "125", "ar": "مياه الشرب", "en": "Drinking water" }, { "tel": "175", "ar": "الصرف الصحي", "en": "Sewage" }],
+      "links": [],
+      "keywords": ["المياه", "مياه الشرب", "انقطاع المياه", "قطع المياه", "الصرف الصحي"]
+    },
+    {
+      "id": "gas", "icon": "flame",
+      "ar": { "title": "الغاز الطبيعي", "summary": "التسريب والطوارئ وأعطال الشبكة.",
+        "steps": ["لو شممت رائحة غاز: لا تشعل نار ولا تشغّل أو تطفي أي مفتاح كهرباء، اقفل المحبس الرئيسي وافتح الشبابيك واخرج.", "اتصل بطوارئ الغاز 129 من خارج المكان.", "للإبلاغ عن تسريب أو كسر في خط غاز بالشارع يمكن الاتصال بـ 149 (جاسكو)."] },
+      "en": { "title": "Natural gas", "summary": "Leaks, emergencies and network faults.",
+        "steps": ["If you smell gas: no flames and don't switch any electrical switch on or off. Close the main valve, open the windows and leave.", "Call the 129 gas emergency line from outside.", "To report a leak or a broken gas line in the street you can also call 149 (GASCO)."] },
+      "contacts": [{ "tel": "129", "ar": "طوارئ الغاز", "en": "Gas emergency" }, { "tel": "149", "ar": "جاسكو", "en": "GASCO" }],
+      "links": [],
+      "keywords": ["الغاز الطبيعي", "توصيل الغاز", "عداد الغاز", "تسريب غاز", "أسطوانة البوتاجاز", "البوتاجاز"]
+    },
+    {
+      "id": "tax", "icon": "receipt",
+      "ar": { "title": "الضرائب", "summary": "ضريبة الدخل والإقرارات، والضريبة العقارية، وضريبة الإيجار.",
+        "steps": ["استفسارات ضريبة الدخل والقيمة المضافة والمرتبات: الخط الساخن لمصلحة الضرائب 16395.", "الضريبة العقارية: الإقرار إلكتروني عن طريق تطبيق «الضرائب العقارية المصرية» بدون زيارة المأمورية. الالتزام على المالك، والمستأجر غير ملزم.", "لو بتأجّر شقة أو محل: لازم تخطر مأمورية الضرائب المختصة خلال 30 يوم من التأجير، وفقاً لقانون الإجراءات الضريبية الموحد 206 لسنة 2020."],
+        "note": "وزارة المالية أعلنت استمرار تقديم إقرار الضريبة العقارية الحالي حتى 31 ديسمبر 2026." },
+      "en": { "title": "Taxes", "summary": "Income tax and returns, property tax, and rental income tax.",
+        "steps": ["Income tax, VAT and payroll inquiries: Egyptian Tax Authority hotline 16395.", "Property tax: file the declaration online through the 'Egyptian Real Estate Taxes' app, with no visit to the tax office needed. The duty falls on the owner, not the tenant.", "If you rent out a flat or shop, you must notify your tax office within 30 days of renting, under Unified Tax Procedures Law 206/2020."],
+        "note": "The Ministry of Finance said the current property-tax declaration stays open until 31 Dec 2026." },
+      "contacts": [{ "tel": "16395", "ar": "مصلحة الضرائب", "en": "Tax Authority" }],
+      "links": [{ "url": "https://www.eta.gov.eg/", "ar": "مصلحة الضرائب المصرية", "en": "Egyptian Tax Authority" }],
+      "keywords": ["الضرائب", "الضريبة", "الضريبة العقارية", "الضرائب العقارية", "الإقرار الضريبي"]
+    },
+    {
+      "id": "housing", "icon": "home",
+      "ar": { "title": "الإسكان الاجتماعي", "summary": "التقديم على «سكن لكل المصريين» والاستعلام والشكاوى.",
+        "steps": ["التقديم والاستعلام من الموقع الرسمي لصندوق الإسكان الاجتماعي ودعم التمويل العقاري بعد إنشاء حساب بالرقم القومي ورقم الموبايل.", "الشروط الأساسية: مصري الجنسية، سنك 21 سنة على الأقل، ومقيم أو بتشتغل في المحافظة اللي بتقدم فيها. باقي الشروط والدخل والأسعار في كراسة شروط كل طرح.", "للشكاوى: منصة الشكاوى على موقع الصندوق، أو خدمة العملاء."],
+        "note": "تفاصيل كل طرح (المدن، المقدم، الفائدة، المدة) بتتغير، فراجع كراسة الشروط على الموقع الرسمي قبل الدفع." },
+      "en": { "title": "Social housing", "summary": "Applying to 'Sakan Le Kol El Masreyeen', checking status, and complaints.",
+        "steps": ["Apply and check your status on the official Social Housing & Mortgage Finance Fund website, after creating an account with your national ID and mobile number.", "Core conditions: Egyptian, at least 21 years old, and living or working in the governorate you apply in. Income limits and prices are in each offering's terms booklet.", "Complaints: the complaints portal on the Fund's website, or customer service."],
+        "note": "Each offering's details (cities, down payment, interest, term) change, so check the terms booklet on the official site before paying." },
+      "contacts": [{ "tel": "5999", "ar": "خدمة العملاء (محمول)", "en": "Customer service (mobile)" }, { "tel": "1188", "ar": "خدمة العملاء (محمول)", "en": "Customer service (mobile)" }, { "tel": "090071117", "ar": "من الخط الأرضي", "en": "From landlines" }],
+      "links": [{ "url": "https://www.shmff.gov.eg/", "ar": "صندوق الإسكان الاجتماعي", "en": "Social Housing Fund" }, { "url": "https://cservices.shmff.gov.eg/SHAKWA", "ar": "منصة الشكاوى", "en": "Complaints portal" }],
+      "keywords": ["الإسكان الاجتماعي", "سكن لكل المصريين", "صندوق الإسكان", "التمويل العقاري", "كراسة الشروط"]
+    },
+    {
+      "id": "complaints", "icon": "chat",
+      "ar": { "title": "أي شكوى حكومية", "summary": "منظومة الشكاوى الحكومية الموحدة تابعة لمجلس الوزراء وبتوصل شكواك لأي جهة.",
+        "steps": ["اتصل بالخط الساخن 16528، أو قدّم الشكوى على البوابة الإلكترونية للمنظومة.", "أو من تطبيق «في خدمتك» على جوجل بلاي.", "احتفظ برقم الشكوى لتتابع الرد عليها أونلاين."] },
+      "en": { "title": "Any government complaint", "summary": "The Cabinet's Unified Government Complaints System routes your complaint to any government body.",
+        "steps": ["Call the 16528 hotline, or file the complaint on the system's web portal.", "Or use the 'Fi Khedmetak' app on Google Play.", "Keep the complaint number to track the response online."] },
+      "contacts": [{ "tel": "16528", "ar": "الشكاوى الحكومية", "en": "Gov. complaints" }, { "tel": "15999", "ar": "مصر الرقمية", "en": "Digital Egypt" }],
+      "links": [{ "url": "https://www.shakwa.eg/", "ar": "بوابة الشكاوى", "en": "Complaints portal" }, { "url": "https://digital.gov.eg/", "ar": "مصر الرقمية", "en": "Digital Egypt" }],
+      "keywords": ["الشكاوى", "شكوى", "منظومة الشكاوى"]
+    }
+  ]
+}
