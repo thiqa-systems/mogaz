@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:13:12.781Z",
+ "updated": "2026-12-06T02:23:12.670Z",
  "minute": [
   "تتابع الأخبار الاقتصادية في مصر تحركات أسعار صرف الدولار في البنوك والتسهيلات الائتمانية لقطاع الإنشاءات.",
   "محلياً، تبرز متابعة مواعيد حركة القطارات بين القاهرة والإسكندرية ونصائح لحماية المحاصيل من نوة قاسم.",
@@ -10,7 +10,9 @@
   "at": "2026-12-06T02:03:13.031Z",
   "model": "gemini-3.8-flash",
   "key": 2,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-06T02:23:12.670Z"
  },
  "markets": [
   {
@@ -89,9 +91,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 43684,
-   "change": -3.69,
-   "asOf": "2026-12-06T02:13:09.000Z",
+   "value": 43631,
+   "change": -3.81,
+   "asOf": "2026-12-06T02:24:27.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -138,20 +140,11 @@
    "title": "مصر",
    "items": [
     {
-     "title": "مواعيد قطارات القاهرة - الإسكندرية والعكس اليوم الأحد 6/ 12/ 2026",
-     "url": "https://www.youm7.com/story/2026/12/6/مواعيد-قطارات-القاهرة-الإسكندرية-والعكس-اليوم-الأحد-6-12-2026/7643854",
-     "source": "اليوم السابع",
-     "time": "2026-12-06T02:00:00.000Z",
-     "seen": "2026-12-06T02:03:13.031Z",
-     "impact": "تساعد المسافرين بين القاهرة والإسكندرية في تنظيم مواعيد رحلاتهم وتنقلاتهم اليومية بدقة."
-    },
-    {
-     "title": "نوة قاسم.. كيف تحمي المحاصيل الزراعية من الأمطار والرياح وانخفاض الحرارة؟",
-     "url": "https://www.youm7.com/story/2026/12/6/نوة-قاسم-كيف-تحمي-المحاصيل-الزراعية-من-الأمطار-والرياح-وانخفاض/7643609",
-     "source": "اليوم السابع",
-     "time": "2026-12-06T02:00:00.000Z",
-     "seen": "2026-12-06T02:03:13.031Z",
-     "impact": "تهم المزارعين والمستثمرين الزراعيين لحماية محاصيلهم من التلف وتقليل الخسائر جراء تقلبات الطقس."
+     "title": "مرهونة بتوفير السيولة أو فك القيد.. هشام نصر يكشف موعد حسم أزمة إيقاف القيد ومستحقات لاعبي الزمالك",
+     "url": "https://www.elbalad.news/7206792",
+     "source": "صدى البلد",
+     "time": "2026-12-06T02:22:15.000Z",
+     "seen": "2026-12-06T02:23:12.670Z"
     },
     {
      "title": "WhatsApp يطوّر مفاتيح اسم المستخدم لحماية أفضل من رسائل الغرباء",
@@ -169,11 +162,20 @@
      "seen": "2026-12-06T02:03:13.031Z"
     },
     {
-     "title": "نائبة بالبرلمان اللبناني: حزب الله يواجه منطق الدولة بمنطق اللا دولة",
-     "url": "https://www.elbalad.news/7206724",
-     "source": "صدى البلد",
+     "title": "مواعيد قطارات القاهرة - الإسكندرية والعكس اليوم الأحد 6/ 12/ 2026",
+     "url": "https://www.youm7.com/story/2026/12/6/مواعيد-قطارات-القاهرة-الإسكندرية-والعكس-اليوم-الأحد-6-12-2026/7643854",
+     "source": "اليوم السابع",
      "time": "2026-12-06T02:00:00.000Z",
-     "seen": "2026-12-06T02:03:13.031Z"
+     "seen": "2026-12-06T02:03:13.031Z",
+     "impact": "تساعد المسافرين بين القاهرة والإسكندرية في تنظيم مواعيد رحلاتهم وتنقلاتهم اليومية بدقة."
+    },
+    {
+     "title": "نوة قاسم.. كيف تحمي المحاصيل الزراعية من الأمطار والرياح وانخفاض الحرارة؟",
+     "url": "https://www.youm7.com/story/2026/12/6/نوة-قاسم-كيف-تحمي-المحاصيل-الزراعية-من-الأمطار-والرياح-وانخفاض/7643609",
+     "source": "اليوم السابع",
+     "time": "2026-12-06T02:00:00.000Z",
+     "seen": "2026-12-06T02:03:13.031Z",
+     "impact": "تهم المزارعين والمستثمرين الزراعيين لحماية محاصيلهم من التلف وتقليل الخسائر جراء تقلبات الطقس."
     },
     {
      "title": "«التأمين الصحي» يوضح إجراءات ومواعيد التظلم على قرارات اللجان الطبية",
@@ -199,10 +201,10 @@
     },
     {
      "title": "خيانة وهتك عرض في صالة بلا كاميرات.. ننشر حيثيات سجن \"مدرب سلاح الشيش\" في واقعة أطفال نادي الصيد",
-     "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQczB0T1paUVNQeElaUE1xLTdGbzBOZlEwdkVvTDgwdTJLTWEwSzlETGpaSlRRaUZFOV9LbzlsQV9zcTZQbi1MYW5ESDJvWTR0VGZxTlNSbTczaC1VVGFmSHp2VHQzVGVhVng3T3NJSTdzUnRQNUlaRDdwVkFZWS00enlIbFRWWjBnQ2tsVkJWd0ctaW95d1ozdUIxSHJHQW1Wci1rbm45Tzg3MkI2YmRoUWMtbjY1N0NEZTdVVTdyOHo1YVExX0gtZ3RqRWJKaGxSWU9yd3h1UG44LTJyUUE5endCRzZZZWpwaWxCRGJ3UHBrbTZzSlczWnFrd2dSRVZOZEZycDFfX3NIMUxEaTFNczVnVnM4Mk9KeEp6WGk1N1huV1JjMkZhNlBWaUtZZ05DQ192Ym1udV9LbzhHR2c0VzJJSTdWMnZLQVctZG4yYWI3Mm9hZTdUTnEzcFZCZjVQeUZNeHBoUDVTVHk2cS1hbHVxYnI5LVpDQjFxejM0ck84WVI5Rm5aZk55NVB0Y0JPVjhURGhuRlZkTlZPWUJSX3kwaXlKemhGamdfUFZxTGVCUk51bjJxcmM1WEh2OEt6V3JVRklkSEg4UzB2MXk1VFlzajF1Q3A2UjFNdmt0Q1dQU3RNZ3p1bGZOVFcwS3pRZlQwRERYTXVfQnM1N0ZwdVh5UUF2cng2eVIyMzNBMGRmSzlGVWJrVzA4ekxaYkl1N3RSekNsbUdzY09mLWdZWWh4M0NJUdIB6AVBVV95cUxOanFLOE9iU1FQbXN0VjNORnNlcFpGTnNfX1RibFE2dDFuRk1yMmQ0QWZiRjFVdWx3MzY4M3VPRkp2MkRVNC12MDAtSkY1Tjk3VkFUTHRRdjBTUTZ1cHRxM0kwUWNvdnhycFZnZGgzc21uMVpTNFd1dTA2MjNtN3doRUtFbHJTdFZ2TmRjS25yajNJd1d6NEVmNlpsb3ZlaE1adHV4bkd3V1gtWl9yX1BaXzY1RnREcUNMVTRhT3dwSkZ6dFZoREthLXhmX2REOHRYZXJVZFpGcHFBQU1Za1BROWhiVVF4T2tyQloxaXZsOVZDdzNTN245YmszckNrUi00WXVfVl8yX2lkS3RnbW5rQzd1QWZTRVNFTWYyTXlGYmZvenlKOFM1Y0FUNWNCRHFRaW5vUjBvSVF2bFRwNG1WZ1BZSnZuRzJoUmFtMjRhQlIzZ0ROckFvYXBzNUxmMXlJNTc3UWp0bnExWWw0ZGluYVVYN1REMmFDWlFmMXNFSXNBdFlicmR0aHRKTG9FZjdHd0VVVDNyenczOGU3NXR3X0RQZzN1amNYVnFSaTJDM1QwS05BZmJad3pqelFOcWJrQWdXQVR4eUI2ZERJUzYzUmZtbE91bzlCNWdjSkRDR09VQnVWVzR6dUFCT3JkeFdMaGFOUmJKWjdXeHktM0NDZUc3VGxNZElIbHNLeHJiVjZBLTIzX0gzenoxRjFPbi0tVGlYLUlmZ2x5X0xYQlg2VkVJb3ZoS0J6ZGFwS0ZOUGo0TWdvQTNYMzZvMVFxcFJCLVNQWEEzS1VSODFOZ1JNRFA1eWVGUUJHanpSNlR4VlhnUjJfTXZwZlpkMExNWkxoeU1QUVpsRjJmT2ZQaW4xb1lvclhkendjOHF2b3VDUkIyT1ZTd0FGR1R4cFVyVEVCR2ozaWtHWnZoc01UbUljeEx0VXNwckI5dFJ6Y1V4WHBLVlVPbE9veGRjZFY1bjNXV3N2VGpHN0s?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi4wVBVV95cUxPbVlNUzhZdWp3d3VPOVRXdEJnQ0h3S1lmYkdPdk9JQWZ1WTk0bnQ3NFFyT05JVFdsU0pqSkZmbUF4MmJTSUMzcXdDNnV5bXNqMlBXcWwxQVlHVjQ5MThsYldFTU50UmVFSUt3cjFQcXNLSHkzbExVckxYTW8tTDd6RDljcXJBQVd1RGppeTNNX0xDbzFaTmVoOUxEcnY2X3ZwY3FKaUJXSWhFbmNoQV9PVDd2ZUxzUEdYZnBRdjBzeFZTSVBQMUwyZk1MSEJxLXdpcEhDRkFUbU9QNzJYTUJHNmVWVnlpYVpZLVlKVUxHNURTMUduNm1jdzU0Nnh0R0xjT3dLdFphV0NlX0o1UTJaZUVwWU5OZUdrT2dFNXNyYTJ6RXlORnpValVzSUZpbzdlYUQyOWxoZHZyYXB1WXlKN3AwdjFkME4xUjR6OTBOQmg5SHBzVXZCVWRSUjQwREI1d2U2WC1wdVkzWXo5cXlkdGxVdS1KUm1LS0JsMXlfd2dHalFZdktmUi0yWENFRXVkUzh4S3ViSzRLbXJ4Wkt4QTNDNFJtdFhOYk1paHVfTVdhWmJGZ0RXMXFUeld5V21yWGdOb1g2a1VDSnRWb1VjRXpzSDZYOWZNcEt4QnktTDZJRkxraThNZVlQMkVPM09QMDRGYmpvay1tZXVZWXZLMmZONmlwWnh4V05wb3RRMnZYejlKWkVmSUozQ0t6LVhJNnI1SFJ5V0lFbVVYVTgyMUFOb3lhM3dHYUxXcXB4M1MtQWNxTHo1SC1ZM09ab2JJbW9FZk5WZVJUT1pIcmZkWUlLM0xFVW9rby1CdDU3SXdvYVJSLXQwRDVSUzgySkVPbjMzZ20wZlpHTWxKOGQtc2ZRU0dJQ1NjN245ZVdBbXE4a0REdVFlaGQ3cjRJdF9WU0JyN2s5Y1E0UHRwQ2ViT0pOMExWb0I3cUVmNnVYbGFFbmFTQUxEcFE4amwySE1ib3pr0gHoBUFVX3lxTE5qcUs4T2JTUVBtc3RWM05Gc2VwWkZOc19fVGJsUTZ0MW5GTXIyZDRBZmJGMVV1bHczNjgzdU9GSnYyRFU0LXYwMC1KRjVOOTdWQVRMdFF2MFNRNnVwdHEzSTBRY292eHJwVmdkaDNzbW4xWlM0V3V1MDYyM203d2hFS0VsclN0VnZOZGNLbnJqM0l3V3o0RWY2WmxvdmVoTVp0dXhuR3dXWC1aX3JfUFpfNjVGdERxQ0xVNGFPd3BKRnp0VmhES2EteGZfZEQ4dFhlclVkWkZwcUFBTVlrUFE5aGJVUXhPa3JCWjFpdmw5VkN3M1M3bjliazNyQ2tSLTRZdV9WXzJfaWRLdGdtbmtDN3VBZlNFU0VNZjJNeUZiZm96eUo4UzVjQVQ1Y0JEcVFpbm9SMG9JUXZsVHA0bVZnUFlKdm5HMmhSYW0yNGFCUjNnRE5yQW9hcHM1TGYxeUk1NzdRanRucTFZbDRkaW5hVVg3VEQyYUNaUWYxc0VJc0F0WWJyZHRodEpMb0VmN0d3RVVUM3J6dzM4ZTc1dHdfRFBnM3VqY1hWcVJpMkMzVDBLTkFmYlp3emp6UU5xYmtBZ1dBVHh5QjZkRElTNjNSZm1sT3VvOUI1Z2NKRENHT1VCdVZXNHp1QUJPcmR4V0xoYU5SYkpaN1d4eS0zQ0NlRzdUbE1kSUhsc0t4cmJWNkEtMjNfSDN6ejFGMU9uLS1UaVgtSWZnbHlfTFhCWDZWRUlvdmhLQnpkYXBLRk5QajRNZ29BM1gzNm8xUXFwUkItU1BYQTNLVVI4MU5nUk1EUDV5ZUZRQkdqelI2VHhWWGdSMl9NdnBmWmQwTE1aTGh5TVBRWmxGMmZPZlBpbjFvWW9yWGR6d2M4cXZvdUNSQjJPVlN3QUZHVHhwVXJURUJHajNpa0dadmhzTVRtSWN4THRVc3ByQjl0UnpjVXhYcEtWVU9sT294ZGNkVjVuM1dXc3ZUakc3Sw?oc=5",
      "source": "Masrawy",
      "time": "2026-12-05T20:20:00.000Z",
-     "seen": "2026-12-06T01:23:13.111Z"
+     "seen": "2026-12-06T02:23:12.670Z"
     },
     {
      "title": "الأوقاف: 15 مليون جنيه جوائز المسابقة العالمية للقرآن الكريم بدورتها الـ33",
@@ -575,6 +577,17 @@
    ]
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "egypt",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "tech",
+   "feed": "www.bing.com",
+   "error": "no items"
+  }
+ ],
  "marketErrors": []
 }
