@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:08:29.077Z",
+ "updated": "2026-12-06T23:18:28.434Z",
  "minute": [
   "تجري الحكومة المصرية مباحثات مع مجموعة إفريقية لضخ استثمارات جديدة في مجال تكرير وتصنيع المنتجات البترولية.",
   "حذرت الأرصاد الجوية من ذروة الأمطار في مصر خلال الساعات المقبلة، بالتزامن مع التذكير بالسرعات المقررة على الطرق.",
@@ -12,7 +12,7 @@
   "key": 1,
   "impacts": 9,
   "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-06T23:08:29.077Z"
+  "errorAt": "2026-12-06T23:18:28.434Z"
  },
  "markets": [
   {
@@ -33,8 +33,8 @@
    "group": "gold",
    "home": true,
    "value": 5735,
-   "change": 0.51,
-   "asOf": "2026-12-04T21:59:58.000Z",
+   "change": 0.18,
+   "asOf": "2026-12-06T23:08:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -44,8 +44,8 @@
    "group": "gold",
    "home": true,
    "value": 6547,
-   "change": 0.51,
-   "asOf": "2026-12-04T21:59:58.000Z",
+   "change": 0.18,
+   "asOf": "2026-12-06T23:08:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -54,8 +54,8 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "value": 4915,
-   "change": 0.51,
-   "asOf": "2026-12-04T21:59:58.000Z",
+   "change": 0.18,
+   "asOf": "2026-12-06T23:08:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -64,8 +64,8 @@
    "unit": "ج.م",
    "group": "gold",
    "value": 45876,
-   "change": 0.51,
-   "asOf": "2026-12-04T21:59:58.000Z",
+   "change": 0.18,
+   "asOf": "2026-12-06T23:08:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -75,8 +75,8 @@
    "group": "gold",
    "home": true,
    "value": 3783,
-   "change": 0.33,
-   "asOf": "2026-12-04T21:59:58.000Z",
+   "change": 0,
+   "asOf": "2026-12-06T23:08:29.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -145,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0826,
-   "change": 0.12,
-   "asOf": "2026-12-06T23:08:12.000Z",
+   "value": 1.0827,
+   "change": 0.13,
+   "asOf": "2026-12-06T23:18:12.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -157,8 +157,8 @@
    "group": "global",
    "home": true,
    "value": 91.63,
-   "change": -1.41,
-   "asOf": "2026-12-04T21:59:30.000Z",
+   "change": 0,
+   "asOf": "2026-12-06T23:08:23.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -177,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46296,
-   "change": 7.62,
-   "asOf": "2026-12-06T23:08:29.000Z",
+   "value": 46318,
+   "change": 7.67,
+   "asOf": "2026-12-06T23:18:27.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -235,17 +235,260 @@
    "source_en": "Central Bank of Egypt"
   }
  ],
+ "food": {
+  "asOf": "2026-12-07",
+  "source": {
+   "ar": "بوابة أسعار السلع – مركز المعلومات ودعم اتخاذ القرار",
+   "en": "Commodity Prices Portal – Cabinet IDSC",
+   "url": "https://alamalmal.net/article/945032/أسعار-السلع-الأساسية-اليوم-الأحد-6-12"
+  },
+  "sources": [
+   "alamalmal"
+  ],
+  "auto": true,
+  "items": [
+   {
+    "id": "rice",
+    "ar": "أرز معبأ",
+    "en": "Rice (packed)",
+    "unit": "kg",
+    "price": 34.95,
+    "basket": 5,
+    "asOf": "2026-12-07"
+   },
+   {
+    "id": "rice_loose",
+    "ar": "أرز سائب",
+    "en": "Rice (loose)",
+    "unit": "kg",
+    "price": 27.46,
+    "basket": 0,
+    "asOf": "2026-12-07"
+   },
+   {
+    "id": "sugar",
+    "ar": "سكر معبأ",
+    "en": "Sugar (packed)",
+    "unit": "kg",
+    "price": 36.77,
+    "basket": 4,
+    "asOf": "2026-12-07"
+   },
+   {
+    "id": "flour",
+    "ar": "دقيق معبأ",
+    "en": "Flour (packed)",
+    "unit": "kg",
+    "price": 29.86,
+    "basket": 2,
+    "asOf": "2026-12-07"
+   },
+   {
+    "id": "pasta",
+    "ar": "مكرونة معبأة",
+    "en": "Pasta (packed)",
+    "unit": "kg",
+    "price": 30.31,
+    "basket": 4,
+    "asOf": "2026-12-07"
+   },
+   {
+    "id": "beans",
+    "ar": "فول معبأ",
+    "en": "Fava beans (packed)",
+    "unit": "kg",
+    "price": 63.28,
+    "basket": 2,
+    "asOf": "2026-12-07"
+   },
+   {
+    "id": "lentils",
+    "ar": "عدس معبأ",
+    "en": "Lentils (packed)",
+    "unit": "kg",
+    "price": 68.97,
+    "basket": 1,
+    "asOf": "2026-12-07"
+   },
+   {
+    "id": "sunoil",
+    "ar": "زيت عباد الشمس",
+    "en": "Sunflower oil",
+    "unit": "l",
+    "price": 104.58,
+    "basket": 3,
+    "asOf": "2026-12-07"
+   },
+   {
+    "id": "cornoil",
+    "ar": "زيت ذرة",
+    "en": "Corn oil",
+    "unit": "l",
+    "price": 126.64,
+    "basket": 0,
+    "asOf": "2026-12-07"
+   },
+   {
+    "id": "chicken",
+    "ar": "دواجن طازجة",
+    "en": "Fresh poultry",
+    "unit": "kg",
+    "price": 105.51,
+    "basket": 6,
+    "asOf": "2026-12-07"
+   },
+   {
+    "id": "meat",
+    "ar": "لحوم طازجة",
+    "en": "Fresh beef",
+    "unit": "kg",
+    "price": 439.41,
+    "basket": 2,
+    "asOf": "2026-12-07"
+   },
+   {
+    "id": "egg",
+    "ar": "بيض بلدي",
+    "en": "Eggs (local)",
+    "unit": "egg",
+    "price": 5.38,
+    "basket": 60,
+    "asOf": "2026-12-06"
+   }
+  ]
+ },
+ "autoInd": {},
+ "jobTrends": {
+  "seen": {
+   "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GQ3RWVkdwaXo4Nk5KQlVMbU1kOEc4YmgxME91dno2RHB1ZkhRUGh4ZENGY3lNbWJVY01aZ3FSZklDeFl2?oc=5": {
+    "t": 1796598486000,
+    "k": []
+   },
+   "https://news.google.com/rss/articles/CBMiREFVX3lxTE1iTjRydWxLZmlsVy1NN2NsaVZUaVZ3VWJHWEpVUE1uSEJ1a0loenZJcW1xQVBpbU5wWmdwdVFfZm9ReHJx?oc=5": {
+    "t": 1796597115000,
+    "k": []
+   },
+   "https://news.google.com/rss/articles/CBMiREFVX3lxTE5LZW1vOTYyNE9wV3c3aEs2TWd2Ri1zemFIVjlsOW1oaXJSTEJ4Ym1Ba3cwVHgxdDJjc2ZEdGxEMXR5dG5L?oc=5": {
+    "t": 1796591794000,
+    "k": []
+   },
+   "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tYmEtTE5kR042bVpBQW5lVjdoNWwwRFNZZXh5UWNjYUtBSVNGdUJSdW1oUDhZVktGamZjdVZTcGRWYkh4c09j?oc=5": {
+    "t": 1796580480000,
+    "k": []
+   },
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSHUzcEViWHFQZmE1RTRSODRkVEpXRlJyeFlUWk1fRkVZeE4wLVRDdnZ6TXBET3dzNXVNUThEVlp2d3JjOERzdWRhZE5fbVFhbjF3a0VKX01SVDVqbnh4VE0xS0Y0MV92di1ZckVqV1Btam9VVDRtR3Y5S0xvWDROX3lMaDE5MkZvTGR4bXFvN3Q2N241OHNqd25iT0NPWDBLRnFva1IzR3Rpbmp4WmFRTTBCeURiZw?oc=5": {
+    "t": 1796578979000,
+    "k": []
+   },
+   "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8yLUJEWGNObTZSZURBM3Zoc1VTUUJFRl9PTmJxdXU3ejZaMmFQS2tYT1l6R3U3UEloMHZGVVNiVUtjM2xiOHc?oc=5": {
+    "t": 1796573090000,
+    "k": [
+     "فني"
+    ]
+   },
+   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QMlY0RW5ZdGFiOWQ0QktHV2lPTjdNZy1fanM3MTNEMWhDalk1SWVyTkpaR0xZa1R5Y043aGl3Q1V4UGw4Yll0a2J4U2VzVngzQTJDX2VCUkgtNkM3cGRv?oc=5": {
+    "t": 1796572860000,
+    "k": []
+   },
+   "https://news.google.com/rss/articles/CBMi2ANBVV95cUxOQVdRdDVURm5Ed0NBYW5ibHFtVkE3TjA5RG56Z3dlWlZmZzF6QTUtbEdqVG1QTkI2OTBybkZFUDZEWWFVVmRwWGRfVTh3LXozRzlyUl9sNWN2c1I3UWsyb2luRnpVTTRqeGlrU0pkOEhfMlpXVjd2MVYyZURZcTdiT2hMeTdQQ3VzbWJJb2JTeFVyMFhMWEs1YzJ3YkZjTG5lX0hYMVN1SGZZT3Y5dzB4Z25QbVFEam0tLXpiY29qREJaVEZaMTBBVGlaeENBU3BSc2lLdG0yZHUtWmUyNkEtNV9oWXJCaUdpOWRCNWRvaVVLVHFIU1RFNHEzWC1yTUxmREFJZ0ZFQ2g3XzdNX3JFWlF1RnliQkRuSk5zZEdBcGZfMURGUktsSEtRTVkwMkZmNW52SHlhejJJMHhDdWRLQnBFUlZ3ZTRRMWNqeV9ZYnNoV1JMOWJjdVNMeXdjaDlKY212djFxdHFMVWdVN1ZTMlNiMmw3bmViYzdyNmJEYWxZT0EyNnVzdW84ZHZyTkNwaXRaSlJvUkhQY0RXUmFYNy12Z2VubnRFak9OUXlvOENfSXpyQnpyQkF1cTdHV1pNY0NjaWFYdFRVbndpeFprb3hLR2ItaGZ30gHTA0FVX3lxTE1BX1VjNC1ZVk5LdDVxdDI5ZUJLdWhoQmVwY2RuT0NRRXBUZ2szbnlYUDRJOGlFNlhLbUJSUnhnM3VieE5uNGEyZzhCeHpfM2dwN3lyTzA4aTZGN0dPQXlVNWRMMGppU1dzNGF4V1lqQlFKWEgwOG9mb3NsQy01U2dvOUQyTFJkZGpUYTR1cUdwTEdzQ1gzdVVMSllYRFNRZDI2c0hFV1VWTEdKWEN5bVB5QXBMSzAtdDQ2RllBNExVR1pHNmJKV09ramFmcXNiVE8taXR3UHR4bzhlZWhsUWt6YnJsRXg1c3dEY2FuUE9QeklpLURXQ1lXZzk5OWFrcUkwTVBIbmwzNkZ3WW9idURMSXBfT1BhSkJfYUpPWllVTkhqOC1ObVNYdjBBeTRaOWx2bjJkNE1tc1FxSG9McWpjQ1M5WWZsMEkwbDUybFJ1RDg5UGhtZU5UcmF4NlNqZy1kZ05yY2p5S1F5R1I3c05xdW9vNjkyVHp5cE9tQVlPTGRqZ00zTnlRd2M4RWF0QThmaktpMk51QUJYNDdaX1ZaOTdfeGI2ZXFkUkVWLWJKSG8tWXNySkEyRzkzSjFFdDhNclg4NndJM3VfTEVGbWk0dDl3?oc=5": {
+    "t": 1796563980000,
+    "k": []
+   },
+   "https://news.google.com/rss/articles/CBMiwwRBVV95cUxPZGRob0lHQUw1a21yUHlGczBFc1owME44MVZKelN6Tno0dVhXdHVENWhIY1ZKRjVDZUNQZEhpaGpZS2QzZnNmb24wcUhjRXRHZzZkTE04TXJFY1BndHNBLVNjZEZ6MXdlT1VUYjk3Z1lhTGc5SWlRbUJscWJXdGtyNFZzeVFwTkc2ZmJ5YWhkX0FQSWwzMkVJUzlMalNkR1VfN2ZqRGpMU2RSMWtwNEFpQlc3eFdYb1BEMDNsME5VZWJqR1gwYVpYaThpSm9WUDNJZlljandpRmlpR2RzQS1PSVdvQzdVRVdQbFRHV2pGQ3J1U1IxZHJyMVJvTS1hSFlvME1nVlMtNzIweUV3ZURkdklVSUxCLTdDSGNLdjRDeFJkbDJ4eGNFU2JHNWpOS2ZHbWcwRmk3VlctaE44bkVXc3ZXaS1zNmFENVFHWVFRZk1YSzJIOFJybmxlTUlVVjRnUFdYU25BZ0tsSlM3M3NuNExsWTE4UjdrZjZIUHdFMmRHWnEta2hyLVlEelhoT3Bvc1FlQjcySlloYWNDck1xUTF0ZmlWbVBUSzNLVDNwWnAyMHk3UG42SUFuQnI0YU5qVE45YzNCd3FGQ1JLZWxqNzlqQnFXbTFieGtLUkpTVkVTLVBaNXA5eWRUTTFVcjctZ2k2dE5XOUxGVU1scjctN3NhTzNodHR5Znhxb1VQV3J1cElSTmtHc3BFVjdERWQzVWt6TU1pN25uQWNDck8xRG9wZzNVX3Y3ZUJKdGtZS0FKajQ?oc=5": {
+    "t": 1796562780000,
+    "k": []
+   },
+   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRENhNmNMZXN0RVRjU3duazNrYjhmbnBmSXZ5RFlGN2I5ek5VYWpKZkE1M2NfVzJNQ0d1bk1RUm5meUtFMUpyblF0aG4wcEwxY2FibHpuMUx2dGxFbXZ2R29rRjNZa2kzcVhwSGhVMEFTbXdRUW1sNi1NVjhFYTE0QXBIMTgxRkxzU1RRakN4ZTZrWHpLSlFlbmQycFVuTW90RkRPSFdrUWRuTkp1dkw3MVdZcUtpWmJGU0dLTUc4SV9WMW1wUFU1X255dkZwaTNpOXNVbUVZam1xbEp3VHZV?oc=5": {
+    "t": 1796561219000,
+    "k": []
+   },
+   "https://news.google.com/rss/articles/CBMiyARBVV95cUxORXFvbjVjcERiZ1FUQjlONTJSenNSTC15ZmFrMk1FOGZHdm0wQ2hXTW4ySkJ6NUJlazFvSFp1SWJJX2ZnMTdLZ0ZYVldhMXlaX3NlYXJrRWphWWVHRFF4RkZFOXlJemRielVGcUlaQk1MUkQ0Ui15MFB4OGxaRll5ZTMtdnF0ZzB0ZXJFN3dQbTV1VU5HN0hINDhvcFEyMW9QRFVFUFY4SjVvWkFta3REdzUtUUl1OGRYc28tQWh0UF9CeWcyb3hPTVZEVThOM0pwZWcwa1RQbzNGZHlraVRuWVh5Y3BFYmFWUG56aXNER0JHaEstaGJudkJTQUMyRy1nOUo1TkpFN0pSR2h3UzJXSHlGSjh1WkFyajBGRWh6U2RMeE45aFF1YmJSTjE1VjhNTDBfWG9lNjRNSzlxRFBkZV9LbERiSkVlUEpjSC04R2lqcmZFWWt1NjNQWk1lcy1tbTlaVjRScFRUUGNQSjJnZDJhZ3Q2V2g3ejFsZ3ZYcXQ2NWQwQTFyeTVZUEZvNFViRVJlUThTQTIxUm52Tjh5S0pwckVFb1A1T0hSWlU5QVk4YkNOZVhxelp6QmVzNnp5SkNTUDVtV29KWHlQaDNyczhwanpLaE1XaFp6b1FPaGdHNnh2T05MNi0zSEFicmlRSF9kWU1hYUFlVDcwZWpqQjZDUXkxalpsd01oaFZrMmlvYW44eHJfSkVYOVNIekIwNF9TeXVEYS1zR0R3ZVpiSmo2aGRUUEpqS3NQazlNQWd5QnEwekFheg?oc=5": {
+    "t": 1796560240000,
+    "k": []
+   },
+   "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PQTZXalVnT0ZZLUlPQkNfc2dlV2tvd09ORV9reER3cE1Pc0JGN3FUdzBIOE9ISE1NNUcydHYtcVdEVk8tc2c?oc=5": {
+    "t": 1796560126000,
+    "k": []
+   },
+   "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yTTJQakRsblpCTHZwWnZ1cmhPN01Yc2hhX2dhQ0lyNlNWbl9vWkZ5NlRCNnRLaWRfWXZfU3RqVm9nYnNQeFpCd2tYZFA?oc=5": {
+    "t": 1796556900000,
+    "k": []
+   },
+   "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9SM2hFVmtkclUyckoyQW8zMzBWSU9lSnlEYkxxbzB6X0g5eGVJeHptMGJCVDdFNFM0QTIycXRWb1hocTVFVFE?oc=5": {
+    "t": 1796555183000,
+    "k": [
+     "خريجين"
+    ]
+   }
+  },
+  "top": [
+   {
+    "ar": "فني",
+    "en": "Technicians",
+    "n": 1
+   },
+   {
+    "ar": "خريجين",
+    "en": "Graduates",
+    "n": 1
+   }
+  ],
+  "total": 14,
+  "since": "2026-12-06T11:06:23.000Z"
+ },
+ "autoStatus": {
+  "food": {
+   "ok": true,
+   "at": "2026-12-06T23:18:32.628Z",
+   "articles": 1,
+   "items": 11,
+   "changed": 0
+  },
+  "indicators": {
+   "ok": true,
+   "at": "2026-12-06T23:18:33.501Z",
+   "headlines": 17
+  }
+ },
  "sections": [
   {
    "id": "egypt",
    "title": "مصر",
    "items": [
     {
-     "title": "أخبار مصر: السيسي يدعم استثمارات دانجوتي.. و6221 فرصة عمل جديدة.. والتموين تكشف موعد استيراد السكر.. وتحذيرات من مافيا تقاوي البطاطس",
-     "url": "https://www.vetogate.com/5785929",
+     "title": "مباراة الـ11 هدفا.. ريال بيتيس يفوز على أتلتيكو مدريد في الدوري الإسباني",
+     "url": "https://www.cairo24.com/2542312",
+     "source": "القاهرة 24",
+     "time": "2026-12-07T00:17:55.000Z",
+     "seen": "2026-12-06T23:18:28.434Z"
+    },
+    {
+     "title": "10 بنوك تتصدر تعاملات البورصة المصرية خلال جلسة بداية الأسبوع",
+     "url": "https://www.vetogate.com/5785849",
      "source": "فيتو",
-     "time": "2026-12-07T00:07:54.000Z",
-     "seen": "2026-12-06T23:08:29.077Z"
+     "time": "2026-12-07T00:16:48.000Z",
+     "seen": "2026-12-06T23:18:28.434Z"
+    },
+    {
+     "title": "11 هدفا، ريال بيتيس يخطف فوزا مثيرا من أتلتيكو مدريد 6-5",
+     "url": "https://www.vetogate.com/5785933",
+     "source": "فيتو",
+     "time": "2026-12-07T00:16:13.000Z",
+     "seen": "2026-12-06T23:18:28.434Z"
+    },
+    {
+     "title": "أمطار غزيرة ورعدية وشبورة كثيفة، الأرصاد تحذر من طقس اليوم وانخفاض الحرارة لـ 18 بالقاهرة",
+     "url": "https://www.vetogate.com/5785904",
+     "source": "فيتو",
+     "time": "2026-12-07T00:15:05.000Z",
+     "seen": "2026-12-06T23:18:28.434Z"
+    },
+    {
+     "title": "متحدث الصحة: 71 إصابة ببكتيريا الإيكولاي بين عائدين من مصر في 2026.. والتقرير البريطاني لم يوصِ بتجنب السفر",
+     "url": "https://www.cairo24.com/2542311",
+     "source": "القاهرة 24",
+     "time": "2026-12-07T00:13:49.000Z",
+     "seen": "2026-12-06T23:18:28.434Z"
     },
     {
      "title": "أستاذ علاج أورام: تطور العلاجات أحدث طفرة في نسب الشفاء.. والعلاج المناعي قد يغني عن الكيماوي في حالات محددة",
@@ -255,53 +498,25 @@
      "seen": "2026-12-06T23:08:29.077Z"
     },
     {
-     "title": "مخطوطة عمرها أكثر من ألف عام تكشف تاريخًا مبكرًا للاحتفال بميلاد المسيح في 25 ديسمبر.. ما القصة؟",
-     "url": "https://www.cairo24.com/2542294",
-     "source": "القاهرة 24",
-     "time": "2026-12-07T00:04:47.000Z",
-     "seen": "2026-12-06T23:08:29.077Z"
-    },
-    {
-     "title": "مارسيليا يغتنم نقاط نيس القاتلة في الدوري الفرنسي بمشاركة محمد عبد المنعم",
-     "url": "https://www.vetogate.com/5785925",
-     "source": "فيتو",
-     "time": "2026-12-07T00:00:39.000Z",
-     "seen": "2026-12-06T23:08:29.077Z"
-    },
-    {
-     "title": "تفسير حلم غرق المركب في المنام وعلاقته بالهلاك والفقر والمعاصي",
-     "url": "https://www.vetogate.com/5785020",
-     "source": "فيتو",
-     "time": "2026-12-07T00:00:12.000Z",
-     "seen": "2026-12-06T23:08:29.077Z"
-    },
-    {
-     "title": "أحمد فتوح يحسم موقفه من الرحيل عن الزمالك ويتمسك بالاستمرار مع الفريق",
-     "url": "https://www.cairo24.com/2542306",
-     "source": "القاهرة 24",
-     "time": "2026-12-06T23:57:16.000Z",
-     "seen": "2026-12-06T22:58:28.850Z"
-    },
-    {
-     "title": "أمطار تضرب مناطق متفرقة بالإسماعيلية اليوم.. والمحافظة تحذر المواطنين",
-     "url": "https://www.elbalad.news/7208016",
+     "title": "سلاح على متن الطائرة يقودك للمؤبد.. قانون الطيران المدني يحدد المحظورات والعقوبات",
+     "url": "https://www.elbalad.news/7206687",
      "source": "صدى البلد",
-     "time": "2026-12-06T23:07:25.000Z",
-     "seen": "2026-12-06T23:08:29.077Z"
+     "time": "2026-12-06T23:18:04.000Z",
+     "seen": "2026-12-06T23:18:28.434Z"
     },
     {
-     "title": "الاحتلال يعلن استهداف قيادي جديد بحماس في غارة على غزة",
-     "url": "https://www.elbalad.news/7208015",
+     "title": "زكي عبد الحميد رئيسا لمجلس إدارة POD وجمال صلاح عضوا منتدبا",
+     "url": "https://www.elbalad.news/7207928",
      "source": "صدى البلد",
-     "time": "2026-12-06T23:06:50.000Z",
-     "seen": "2026-12-06T23:08:29.077Z"
+     "time": "2026-12-06T23:17:03.000Z",
+     "seen": "2026-12-06T23:18:28.434Z"
     },
     {
-     "title": "تحركات سياسية بعد إعلان أيزنكوت نجاحه في تشكيل حكومة جديدة بإسرائيل",
-     "url": "https://www.elbalad.news/7208013",
+     "title": "انتقادات لفيلم Violent Night 2 بعد طرحه.. وتفاصيل تراجع تقييمه عن الجزء الأول",
+     "url": "https://www.elbalad.news/7207932",
      "source": "صدى البلد",
-     "time": "2026-12-06T23:05:36.000Z",
-     "seen": "2026-12-06T23:08:29.077Z"
+     "time": "2026-12-06T23:15:52.000Z",
+     "seen": "2026-12-06T23:18:28.434Z"
     },
     {
      "title": "وزارة الصحة تحذر من الإفراط في مشروبات الطاقة: تؤثر على القلب وترفع ضغط الدم",
@@ -554,6 +769,13 @@
    "title": "وظائف",
    "items": [
     {
+     "title": "التقديم اليوم.. فرص عمل جديدة بمشروع الضبعة النووي برواتب تصل إلى 30 ألف جنيه",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GQ3RWVkdwaXo4Nk5KQlVMbU1kOEc4YmgxME91dno2RHB1ZkhRUGh4ZENGY3lNbWJVY01aZ3FSZklDeFl2?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-06T23:08:06.000Z",
+     "seen": "2026-12-06T23:18:28.434Z"
+    },
+    {
      "title": "عاجل.. رابط التقديم على وظائف مترو الأنفاق والمونوريل 2026.. التخصصات المطلوبة وشروط القبول والأوراق اللازمة",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1iTjRydWxLZmlsVy1NN2NsaVZUaVZ3VWJHWEpVUE1uSEJ1a0loenZJcW1xQVBpbU5wWmdwdVFfZm9ReHJx?oc=5",
      "source": "جريدة الدستور",
@@ -565,13 +787,6 @@
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5LZW1vOTYyNE9wV3c3aEs2TWd2Ri1zemFIVjlsOW1oaXJSTEJ4Ym1Ba3cwVHgxdDJjc2ZEdGxEMXR5dG5L?oc=5",
      "source": "جريدة الدستور",
      "time": "2026-12-06T21:16:34.000Z",
-     "seen": "2026-12-06T22:58:28.850Z"
-    },
-    {
-     "title": "وزارة العمل: 30 فرصة عمل جديدة لعمال الحياكة بالإسكندرية.. براتب 8 آلاف جنيه",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE16dXJtSXY5NU43bWo4X3RlZkpJeng2NkRKY3gzNzFOQWhnNF95Vl9CczBlN2M0dnJVRFBzVEJ2V0ROOXFX?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-06T20:36:59.000Z",
      "seen": "2026-12-06T22:58:28.850Z"
     },
     {
@@ -1007,11 +1222,25 @@
      "seen": "2026-12-06T22:18:28.376Z"
     },
     {
+     "title": "أهداف مباراة الأهلى وأسكو دى كارا التوجولى فى الكونفدرالية",
+     "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNR2N5Z1NTczdVcWhGcHlPUFlNejVjTkNhYkRjbGV0eUJ5T3pYRkVzd1pPNllrTUlWeXZ0Qk9qQ1R6ZHBRYmw3TDVxeFptRlNaQ3RoX0ZuSnk3UnFKTFJSbWp3V2FBeUg0OWtXdXh1WjVlcDZUMkNzRmNWa2Y4bm1XU1ViNEh0Vl84ZkQ4T0lZT1dSM3Q5M1BXc3N3VG5Ya3A5UGlzSnU5dGM1dlZ2VFVHMDRUR2VZck9xcG9yWlNyNUVodFNUa0RRUFJpWUx1WUM1bEFWOUhxOEtiS2dlNktUcTM2LUhYS2JyMm9vYWxHd2tCRno2NWY0bHdpdjh3WlhOeXdjSDhtMkR4aXFGbUVKUDZEcjM0ZjAtQm1HQVlrb1FRVkRWS2lhcEkwT3g4UXBCbWpoM3E4MWNEcERsWGY1ZGdJMnNsb0JEOWtwc1drbEN2Z1loVXB3TTZHU3FocEEyT09zaGJmS2s2b2w0OGJhRGxXMENnRXI3RjlHOVVWYXVDZ19JSFF2X00tRml6dm5tazQ1SE9VaERfN242em5veUdDcGFaNDhhWm9OVlNvWlluVE1xcFVBakxIRUtfVmU5bUNhakd1aU9UT3NTNFVQTE04cXFRN0NkazFkNk44N1RRRFJDTFZqSmJrdmIyN1pxdGFpRtIB7wNBVV95cUxPUHl5S0p2d2FoSTVaNjhDMDV0SjItdnJfTUVURWo1N3FkdXhBNDFZeTY4S2NlMHZWMS1ULUtRUXBUSW04OXFxZkdnSWJSZ2NGS1A1UTVINVlHWWZIQ3VjcG9jQVctNkNfdFZZLUtOYmhSUEh3OHpXb195cUZrMVFUUGlVMVh1ODBDeXhncm5UaElOc3hDbzlEOTJGWmhwMjJiWHYwSGtRd1lGMW9lcmlFbEJKNDhLdXp1QmNxSTZ3LVFYUTlRQkhKa2ljNGFtT1llaXhMVVd3NVRIU2JuQTlhMW5NM08tOWFkVFVzSUZTdGx5bDNyUlhka2NkdkFPa3FWOHZKUEZrSzZac0xnZ1U5MXBjQ3lwYVZwSmIzNnVESk9yYW8ya0FHc3E1akdsd1h6Z0dNV2ZHTzZlRVEyeDJ4WGdBcEQtdUR4Q1c3d2l2SnYwNnoxd0JZQmR3bGEtT1BUb3ZMY2JCaUxWOTRBUHd3dDNOSUN4RTFQZ0p5UXhBT0RkcDROS2RxSklIMFBUOHY2NmpXb3B0TEx2bjVxQ0JwXzhFRFY1NVA0QVFPV3lscklNb1FKZS1mOTdxTzlrdWhiYXNLczJFZFg4TWZmZ1BldnNjTVZHUk44ai1kaW9oRm4xTU5DcE1EQnhvZ2pFeU0?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-06T19:44:00.000Z",
+     "seen": "2026-12-06T23:18:28.434Z"
+    },
+    {
      "title": "3 انتصارات وشباك نظيفة.. الأندية المصرية وظهور مميز خارج الأرض في أفريقيا",
      "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxPSVdqcklNSnNxdzlRaWkxQ1psVjJDazlLTDBsMGVsMjZ0U0d2ekFLYnBMR2EyU3ZjS1dqUUI2OVFnblp5b195OVpyTFB2YzY0N0tqV0wtSzg1YTFFckJBS2ItbW1KSi04cXBnQkY2WHJTT0JkckM2YTF1ZlFrRVFkeVE1RS1oOW1TSVpyamNOYjZXMTVtUXRMT0pDWlZXeEdLZDNXNlZxSnpscWxQWmpDUl9HbUZWZjNUTnAzOFlpZS1FMGo4MzVzd3NQM1FpT2dyMnNjY2xqM2NDZFFxd19NZXV5amFtb0t3bUlEZXdLcTQ1VnlXMFJXaUxGTUYwUkNZcFhBdDJPaWllUWhnYUwzNUc3bVE1MFFHWGRsT1NVUGNpa3VITXl6NHp1QWNiaHhXMnNwcXdEXzRPV0hleEtTU1FkSnhXZVp5ZlAtQXh4WVBjRVpiakh1cFJfMEZubllNR1RORE5TNHNXWWRpRVpiQmZ4MjE0T3pmRDBNbU41eW5VMFQzQzZuaENoRDRtQThHS0RRbmFqX0hpcmtrM2k0TDJMUFZIbWlTRzgzNmlyYU1IRDVNMkhUTlBHQmNCYUoxT0l2NEZiZEc5OHJ0dE8wZW1DTjNDMUh6TzJzQXc2S1hCMXZFWGJZYVhrTkNwT0daVUFSNU1EeVFzQWgwLUNlNlpVQUJieGg0YUhhVjRXNG1lWVR5TUVsNlNlOGpmUWdpaFk3RV9MSDVmV0NKYnBweUxSWXNSQkpPOXVQMmtCS1pXdUhhdU56eExIUHV2Z0ktQ1VtSW0ybWJBNUk3a1JF0gHkBEFVX3lxTFBzQkVMWWdUOFZjUkJ6RV9lM01fa0lRelRFb2lUcVlqeTdfQjRrRlBFUkpaUG53VWd2XzlwejloSVZzRUlqYmdBOUxBYXNWeDlHVTI1VzA2MFhUY3U0djFOb242M25KMkNBTTNmbG1ZUDB0Mzk1TU95QmxnaEZzMHRLWHpyR0dCWXZ0U0lEVm8yLTFWdWZfdTg4WEpwZDNrcEg5b1J2WEptWTQ3VnlPeEhvNWlzN1pGM3ZQMy1fWHpjY1U2SFE5cVA0U2FHcUZ1MkEwbzBTSFJZZVN0NDdYdzhrN3k5SEZQU0RTMzh6SlBJZ0twVlM2d081NkRFOEpqWjVoYVh5ZGY0bFVqUlJ3dlpLYk1BY0YwbVJpT0lDTlZ2Z3loZ21WQWJnX0RoNEpweVExemVoaUZTYThId18xZzU0SlN5ZTk0SXNYNHotVmtFNzBYaFZrX3REcGdpUkhKaGJ5TjRFMjd4SWlpV3ZhMTR0OVJCdWxWdzhkcEVndzVOOTZvZW5fa1VzNTZMVmJuUkQwdk9IOTdvZFBBZ2VneXNpWmZ6aF83SUZSYjI0WnU5c09FbXB0aXFVMS1lTDZyNGdtWFJ5MmZkbDJweFJXNEQ1bzlrUk9wZElsUHppSmRKR3BzWFRCTHR4NnRqSWpDMm56MVhGNFdwVkprSWpLNmdMYS1LY0kyRXF6V3dQVDM5VFpiM2gxZzBFVkNVeDd4Zm9wTmFGQ1BVVmJ6dEkzcHJCX2FCRlhXbkJiakRJcWFJU09rc19RRlJ1M3RMdXRLMHd0ZXFLYi1fMWpUSUg5cUx5THlKSw?oc=5",
      "source": "يلاكورة",
      "time": "2026-12-06T19:39:00.000Z",
      "seen": "2026-12-06T23:08:29.077Z"
+    },
+    {
+     "title": "بهدف وصناعتين.. علي معلول يقود الصفاقسي للفوز برباعية على ريال باماكو",
+     "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNMDNoVm5uWUs1d0RMUjJSeVdLdXp2Q2RuWXZ3UldRUjhPU0ZuWTZmVjgwaHdPcnlBME5uUkpRRHBoNXVETVpwbjFtN0VPTjBfVG55SVBOdi1tRm9OaU5WMlVvOFpHUnMya3lQV0MyUTlfTlhTR05mQkRVamwyUll0cVFQQW42bTBleXJkSEhtVmhmUEkxb2R2RzZFX0hOT19uN01aNEVNVEIydTNEOGlIdUZDS0ZqaGxpTWV3QWYzeUVmaVY4UFNIc2FGcEJ3b2dWQnloN2xRcXA3QUlRbnZCMmhGMHhiLXI4bjI5TlhfVVh6SS1EbERJRHJYVGh0MlA5YzlUb0p3SFNwR09MTkdBdklzR0tQNWdkZlZsZ21WU3phMUE0ZEp5QzdKZjZBYVlaTzk1UW9Nb25qYmpPRnZLLW1HVXRKbGNmZGtaWjF3czlfUHdzMFVDU3Z3NVhlejE4YlJGbkdWQTJDUnZHWGI1LXk0OTFaREE3YUU2cWMzdVQ3RmVXRjMwQWJWUWY3SFNJNGFLLU9tcUxzSGRCTHBHOUNVX1l0SXJVUTRFdXB3NUxFVUJGbWQ4ZkowV0N6LUtyc3V4Z0lzUzJ6bU9QcGVwam1jMzF4amJHeXIwV1NGd1NibmY0c2h4YmxOTk1vMVdNTktldldZZG9aVWRnS2VTOURjY29XTGhRS0JJSmVLMjBXTERhdVQ3a3BLUVNBR3B1ekRyemU2NNIBrARBVV95cUxNZkpwU2xnWGR0MUozb3NPTlh2RUk1aUJsR192ajhnS2JMZnhBcVQ2QUdTNS1wRzgzVjBuUkFUR1RRcGwwbWZzWDJLMHlXZWd0VzAydDNaZ0E4X3FjbURPa1ZWY0hEdnZSTFZkclZKUVlPY2tNQ25XVHB1ZXFGSGZRZC0tc2Z1dnBzOHRUY0dTa19ZcHllQnBaVVlyYnY5NjJJdHVkM1F4VXA5V0Y5bzZqQS1HY3Y5Z3N3cF8xeDJiUXhYTWcxTjBOc3NocFREdEVEaUJjeE1ueXJQWXZRbnNSS2s1Snk4VVgwR0dlcDMzT1VpQWRjbGF5RW1kVUphZzJESFVfRElIX2FWa3RwU0xVZmU4a2E3VXpZY0ctMGQyUm1qdVU1RVlKMDQ4Rm1hTGktR0dhak5ReHRTMVFmUFVKbXUwWXc0cG9Uc2RmX09NUlR3M0hCZ08xU0EwREJoVVJqOGtSWHNPS1Ayclk1TnQyVWR1RDdZUzZfdkV4TXdzVHBhV2c3dS1KeERkMU55UW5lMzA5LVV0dFNmRUUwMGpxRFMyc3lWNHhQQlkzX25qV2diVlltMDRvb2JfaHdndUROekZFQmpkRmlvbVFLcWdMbW9STlotSTFSeVRrS2RjT1J2VHJBMEFpQjBBX0tHS2xQYWVQMzdLVExXdVphenJDMkgyekxWbTd2NklnY3U1QTY4WjVlN3pfbmRYYmcxdE4xeUNwaFh0NWZlcklx?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-06T19:37:00.000Z",
+     "seen": "2026-12-06T23:18:28.434Z"
     },
     {
      "title": "قمة مارسيليا ونيس على صفيح ساخن.. مواجهة مصرية جزائرية بنكهة مغربية",
@@ -1054,20 +1283,6 @@
      "source": "يلاكورة",
      "time": "2026-12-06T18:47:00.000Z",
      "seen": "2026-12-06T22:18:28.376Z"
-    },
-    {
-     "title": "بيراميدز يكتسح حوريا..والأهلي يحسم المواجهة بالدقائق الأخيرة",
-     "url": "https://www.skynewsarabia.com/sport/1909347-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%8A%D9%83%D8%AA%D8%B3%D8%AD-%D8%AD%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A8%D8%A7%D9%84%D8%AF%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-06T18:45:47.000Z",
-     "seen": "2026-12-06T22:18:28.376Z"
-    },
-    {
-     "title": "ياسر إبراهيم: نقدر حزن جمهور الأهلي وننتظر دعمهم",
-     "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPOHJ1WGpkMWtyb19kcV90MUpEZF9HQzY4XzloNmtwWDlmekduZWt4WmpScnpUZWlTYmZ6TW5OMC1jeFRRcUtrTEh0M1YxNjNNc2xmWGF5d3JRV1VYY0VEX2RtMUVfOHZuTVN0YUV3REJTSTllUTd2OGxNdVY3dDduUVloamFWZk54YUF2UEl6VUtlUHpHLWFrcHNudGktVWxuY2FzV1hQQ1JiNExxUUhyRjdmVkhhUVBmdThYT1hSNUdWemJ5TWhId2ZjY19jVzZtNnhSU3dzWkF2Z0hQUGxOZ2FVNzdTeWdUbGFUVnNnSDNWVlgzMnB5VjhJRThpZzFVenQyUm1ubzhIaWlKeVMwNXZ1VDJCZ2VDRy1aZTFBaWV3Q0RubHhBZFhET3EzYmxMU0NEdWJKTllYc0U4Wm5GaERUZEZMTnktTy1pS1FjTlBGZHQ1VU1ERXZEZ1FraFczVVFPbldhaS02MVR4WUFycFJ6bWVWR3lneS1KZmVqZXR2QXN6Y1ZVdnFZZldpX0FzNkNkNjBVMzMtaE3SAaADQVVfeXFMT19RTEw0MmtsdlBWTGZSRUpsUVFNSXBYa0R6WUZMTFZvTWpuemtvNy1Hdkd6N2Y5UEoweC1La3RnLVNYcG5CN2V4ZlBKNURQTTQ0bVdmSHJEUDFOakQ2YzRqbVdRNHpZZFI4dlI5S09sdEtHdDZLLXBFMGhiTEVQQ0JTZFFoQXNIdzM3RDF6N3FXdzN5dWl1bDBIN3JZV2NQWUl4QktLTEdqUnN1NzNDWkl3QWpZSU43aEN2Z3B2N1pYZ3ZjeS1XNXBYOEJ0TllKY0NOQUREQkJIRGcxVnYzVl9WRnZMM3UweGxZb1pER0gtLXNiMnI1aTI5UkFQdUxicGFhTFdmTmJuTmp0Y0tNOG9hZVZYLXNJUzZQQl93aDlYc0pxamFZNFZRdjBDNWVMWFgwUi1nVUIxVXl0ME1Ib0ttOWw4YVRTRHdHeUJ6ekg1WF9hMUc5TWNPZ0JHQlRtdllPNXJDd0thNmRHZHZrZE5yTG94bW5DbHJ0NTVuUkowYXVnV18yUkk4dGh5eTNnSGZwU21ZRlE5QjlxMU9JZkQ?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-06T18:43:00.000Z",
-     "seen": "2026-12-06T22:58:28.850Z"
     }
    ],
    "ai": false
