@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:23:28.648Z",
+ "updated": "2026-12-06T05:33:28.776Z",
  "minute": [
   "تتابع الأخبار الاقتصادية المحلية حركة سعر صرف الدولار في البنوك المصرية وتفاصيل التحول لمنظومة الدعم النقدي في التموين.",
   "إقليمياً، أعلن الحرس الثوري تعرض خمس ناقلات نفط لانفجارات مع انعقاد لقاء سعودي إيراني بالدوحة وتوترات أمنية في بيروت والأراضي الفلسطينية.",
@@ -10,7 +10,9 @@
   "at": "2026-12-06T05:13:28.560Z",
   "model": "gemini-3.8-flash",
   "key": 2,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-06T05:33:28.776Z"
  },
  "markets": [
   {
@@ -89,9 +91,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 44005,
-   "change": -2.98,
-   "asOf": "2026-12-06T05:23:30.000Z",
+   "value": 43906,
+   "change": -3.2,
+   "asOf": "2026-12-06T05:35:27.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -138,6 +140,27 @@
    "title": "مصر",
    "items": [
     {
+     "title": "موعد مباراة الأهلي و«أسكو دي كارا» اليوم في الكونفدرالية .. والقناة الناقلة",
+     "url": "https://www.elbalad.news/7206814",
+     "source": "صدى البلد",
+     "time": "2026-12-06T05:30:00.000Z",
+     "seen": "2026-12-06T05:33:28.776Z"
+    },
+    {
+     "title": "iPhone 18 قادم بثلاث ترقيات جديدة .. أبرزها بطارية أكبر",
+     "url": "https://www.elbalad.news/7206787",
+     "source": "صدى البلد",
+     "time": "2026-12-06T05:30:00.000Z",
+     "seen": "2026-12-06T05:33:28.776Z"
+    },
+    {
+     "title": "«زد» ينفي وصول عروض رسمية لضم عبد الرحمن البانوبي في الميركاتو الشتوي | خاص",
+     "url": "https://www.elbalad.news/7206820",
+     "source": "صدى البلد",
+     "time": "2026-12-06T05:29:09.000Z",
+     "seen": "2026-12-06T05:33:28.776Z"
+    },
+    {
      "title": "وزارة التضامن تبدأ اليوم تلقى طلبات التقديم لمبادرة الأم المثالية لعام 2027",
      "url": "https://www.youm7.com/story/2026/12/6/وزارة-التضامن-تبدأ-اليوم-تلقى-طلبات-التقديم-لمبادرة-الأم-المثالية/7643757",
      "source": "اليوم السابع",
@@ -149,27 +172,6 @@
      "title": "تنفيذا لمخرجات منتدى مصر.. استمرار إتاحة التقدم للدورة الثالثة من مبادرة معا",
      "url": "https://www.youm7.com/story/2026/12/6/تنفيذا-لمخرجات-منتدى-مصر-استمرار-إتاحة-التقدم-للدورة-الثالثة-من/7637759",
      "source": "اليوم السابع",
-     "time": "2026-12-06T05:00:00.000Z",
-     "seen": "2026-12-06T05:03:28.887Z"
-    },
-    {
-     "title": "موعد مباراة طرابزون سبور وتشوروم اليوم في الدوري التركي .. والقناة الناقلة",
-     "url": "https://www.elbalad.news/7206813",
-     "source": "صدى البلد",
-     "time": "2026-12-06T05:00:00.000Z",
-     "seen": "2026-12-06T05:03:28.887Z"
-    },
-    {
-     "title": "عدلي القيعي يكشف شروط نجاح عودة مارسيل كولر لقيادة الأهلي.. وهذه أسباب اعتراضه السابق",
-     "url": "https://www.elbalad.news/7206806",
-     "source": "صدى البلد",
-     "time": "2026-12-06T05:00:00.000Z",
-     "seen": "2026-12-06T05:03:28.887Z"
-    },
-    {
-     "title": "نظر محاكمة 6 متهمين بـ«خلية الجهاد» الإرهابية .. اليوم",
-     "url": "https://www.elbalad.news/7206789",
-     "source": "صدى البلد",
      "time": "2026-12-06T05:00:00.000Z",
      "seen": "2026-12-06T05:03:28.887Z"
     },
@@ -245,6 +247,21 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "هبوط كبير في أسبوع.. سعر الدولار مقابل الجنيه المصري اليوم الأحد 6 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wdG1EVW80NldXd0U4TDdoNzMyRWlDakdESEUtY1dNYzNiRHZBcWZuNGpOd1BiNHlYLUdBQlRyUnRSVnE4dm5pSTBrWTkzMzZHUXh3WkNqNWNxQU4xeFhr?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-06T05:27:00.000Z",
+     "seen": "2026-12-06T05:33:28.776Z"
+    },
+    {
+     "title": "سلام يتمسك بقرار حظر أنشطة حزب الله، وتصاعد المواجهات بين مناصري الحزب والقوى الأمنية في بيروت",
+     "url": "https://www.bbc.com/arabic/articles/cqrkg8j4rpnvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-06T05:26:34.000Z",
+     "seen": "2026-12-05T14:52:33.817Z",
+     "impact": "يزيد تصاعد الموقف العسكري في لبنان من المخاطر الجيوسياسية التي يراقبها المستثمرون لتقييم بيئة الاستثمار في الشرق الأوسط."
+    },
+    {
      "title": "أنفقت الملايين على طليقها وعائلته، ثم قتلوها بطريقة بشعة، فما القصة؟",
      "url": "https://www.bbc.com/arabic/articles/cxr5glpjvyz2o?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -274,14 +291,6 @@
      "time": "2026-12-06T04:38:00.000Z",
      "seen": "2026-12-06T04:43:28.865Z",
      "impact": "يفيد تحديث سعر الدولار في 5 بنوك المتعاملين والمستثمرين في مصر لتحديد أسعار الصرف وإدارة السيولة النقدية."
-    },
-    {
-     "title": "سلام يتمسك بقرار حظر أنشطة حزب الله وسط تصاعد المواجهات بين مناصري الحزب والقوى الأمنية في بيروت",
-     "url": "https://www.bbc.com/arabic/articles/cqrkg8j4rpnvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-06T02:59:33.000Z",
-     "seen": "2026-12-05T14:52:33.817Z",
-     "impact": "يزيد تصاعد الموقف العسكري في لبنان من المخاطر الجيوسياسية التي يراقبها المستثمرون لتقييم بيئة الاستثمار في الشرق الأوسط."
     },
     {
      "title": "تفاصيل سعر أعلى دولار في البنوك الآن",
@@ -343,13 +352,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-05T22:00:00.000Z",
      "seen": "2026-12-05T23:43:12.426Z"
-    },
-    {
-     "title": "ثبات سعر الدولار مقابل الجنيه فى البنوك اليوم الأحد 6 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOTXhTSHVQU0VyVWg2bWRWZHc5S2Z0RU5qVVk0dDU0Mi1aWGUzVGdBWk9LOGZ5MTlodWxnbnRNRlNRR05xRUJvM3pWbGpweUM4LV9mZngyeno3V1liWnRYMXdLNUZxSzN1b0QybF9WYk5aNHhLV1hRdUNrWEVVSnVTUkdQVUtpN2d1VmcwNG15dmxDb0FseE8zTEVrcnBjMmkwUU9aVUNtMFR5TzU5VmhZTlh1ZHBTZ2VvQ1UyRVYtYWVGeXJqMUdRZnlYZWhIMWNvWFNTY0REQTg5YTJGcFpsRU51ZHNiS29naXFXWVJkR255dkpZSGstN3FkUHliV2N1YTNQT0NSaF9sS3hBLXFvclVpTGNtRXdjNnRKQ01tYVRVUC1SMDhOay13LXFLdEdxazh1UjZNWnhHdnJDY3hEWTBmSEIxaHpnVDlCVHZ4aXFVNHhMSFZCc1VIelFBSmdvNVV5QmZwQ2ljd29iRWVmQUNRREwxV3hZUGF1QVA0blZOYzBmdXV6MW1FXzlsX2hpSWVGZmNVMEpZUVFUUnVOTUNQbGtqLVV2ZWhpdXRyV2FXV3ptNVNGTGdNalpFbmPSAboDQVVfeXFMT2IxWEhUSEtLRDltTVUyS1VzM2NiUXA3VU9qQm5uLTFJUUJCY3dpN1FqdGVVZ2tLQmRaa2d0YjNQUWRVNFVkYW42TDFIVEZndEE0amg1WDRBQnhjVDlEdnlmaXQ0X2NIbUItVURzaW54cGhsU0VCcFAtRjVWX3BoczJxQzJFUDFNby1HSy03aG9BSVM4UzZnOVZIbWtGeWFaaFI0RzJNTlRPc0N4TkdGcTM4RUpVVUloS2ZLanRtQncwUUxQRHJCU1Z5TGVINlVqVXZKVXl1STI0TzJFOWRUYnh2TEF6U0N0ZmxJR2NUdGFWSHFQQXlGZGxoT1pIWGt2MzR6Y3NORWVXOXBSQkpOSUt1ZjFRbTgzZkE2cTQ5cEZfYWJvb3JWRlVCTVJkcFFPMGctcWhhVUkyQkdRX001OWJEMVhUOHY4dy1IaG54UTFMQVY5bUhBM0Y5S0xQa3l4RGhGVm1OdnRmMUs1SFJ6bFluRnNDcGZkYkVuVU9XRVBBY3ZSWXJNQ0RwTVg2cHZ1TnNUY2hTb2VELXpRZTV6eXF2N0lQc1hza0p5YmszaF9od0kwUy1seDRiUQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-05T22:00:00.000Z",
-     "seen": "2026-12-06T04:03:28.636Z"
     }
    ]
   },
@@ -358,11 +360,26 @@
    "title": "العالم",
    "items": [
     {
+     "title": "سوريا.. رواج جملة قالها أحمد الشرع لفيصل القاسم وملخص سريع لأبرز تصريحاته بمنتدى الدوحة",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/06/syria-ahmed-alsharaa-israel-speech-viral-social",
+     "source": "CNN بالعربية",
+     "time": "2026-12-06T05:28:15.000Z",
+     "seen": "2026-12-06T05:33:28.776Z"
+    },
+    {
      "title": "الزيدي لن نسمح بإضعاف الدولة العراقية ونهب ثرواتها مرة أخرى",
      "url": "https://www.skynewsarabia.com/middle-east/1909270-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%86%D8%B3%D9%85%D8%AD-%D8%A8%D8%A5%D8%B6%D8%B9%D8%A7%D9%81-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D9%88%D9%86%D9%87%D8%A8-%D8%AB%D8%B1%D9%88%D8%A7%D8%AA%D9%87%D8%A7-%D9%85%D8%B1%D8%A9-%D8%A3%D8%AE%D8%B1%D9%89",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-06T05:01:56.000Z",
      "seen": "2026-12-06T05:13:28.560Z"
+    },
+    {
+     "title": "\"فجر اليمن\".. ملاحقة الحوثيين تتواصل على عدة جبهات",
+     "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOQ3FVbHl6WjZneGlSY2kwUmxJZl90SUZJR0JBZi01bmp4NVBGcF9JSllPZ3p1UG1QRXk4UXJMYnNDSjJDeVFHRnZCaV9FY1RLVGFLYndrQnpZbTE1ZGpiMGg5Ni1ONnFRUlRlSUVtQldDS29NZzhEeXY0SUNOdlFmNzl1SUpmV09LaXBtY2ZnUDNGd2k2bzVPdVVwV21mMVpWM2V6MjVWd2EzR0lqelRGLW90V2pKay15WGMyc3RyRnRDMTBqbGJvSENKMzJNaWxfRm1ZOXdBVnRvYnFOSThQbGJQZ0gyaU94VlhxczcxYVoxT2RHcGE4TkhkWWtURGdDMzI0cExUSFZsYlZleUhTQ3FFejdCY2V4ZS15c2ZrUEQ0NDZvdXExVjcxQjlFRDctNElnV042WmVPSi10S1BWZHZKS3lWREJNX3hrbzFXQ2VHZVNpYUdVb3NqX1dQYlg1NVhqU2dYN204dVV2WXpKQXAwQTJuWFV6czlTdDhjeVhndw?oc=5",
+     "source": "العربية",
+     "time": "2026-12-06T04:45:00.000Z",
+     "seen": "2026-12-06T01:23:13.111Z",
+     "impact": "تؤثر التطورات العسكرية في اليمن على أمن الملاحة في البحر الأحمر وحركة التجارة المؤثرة على قناة السويس."
     },
     {
      "title": "وسائل إعلام: 4 قتلى في الضفة وغزة.. وارتفاع حصيلة الضحايا",
@@ -391,14 +408,6 @@
      "source": "BBC عربي",
      "time": "2026-12-06T02:37:50.000Z",
      "seen": "2026-12-06T02:43:13.278Z"
-    },
-    {
-     "title": "\"فجر اليمن\".. ملاحقة الحوثيين تتواصل على عدة جبهات",
-     "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOQ3FVbHl6WjZneGlSY2kwUmxJZl90SUZJR0JBZi01bmp4NVBGcF9JSllPZ3p1UG1QRXk4UXJMYnNDSjJDeVFHRnZCaV9FY1RLVGFLYndrQnpZbTE1ZGpiMGg5Ni1ONnFRUlRlSUVtQldDS29NZzhEeXY0SUNOdlFmNzl1SUpmV09LaXBtY2ZnUDNGd2k2bzVPdVVwV21mMVpWM2V6MjVWd2EzR0lqelRGLW90V2pKay15WGMyc3RyRnRDMTBqbGJvSENKMzJNaWxfRm1ZOXdBVnRvYnFOSThQbGJQZ0gyaU94VlhxczcxYVoxT2RHcGE4TkhkWWtURGdDMzI0cExUSFZsYlZleUhTQ3FFejdCY2V4ZS15c2ZrUEQ0NDZvdXExVjcxQjlFRDctNElnV042WmVPSi10S1BWZHZKS3lWREJNX3hrbzFXQ2VHZVNpYUdVb3NqX1dQYlg1NVhqU2dYN204dVV2WXpKQXAwQTJuWFV6czlTdDhjeVhndw?oc=5",
-     "source": "العربية",
-     "time": "2026-12-06T01:03:00.000Z",
-     "seen": "2026-12-06T01:23:13.111Z",
-     "impact": "تؤثر التطورات العسكرية في اليمن على أمن الملاحة في البحر الأحمر وحركة التجارة المؤثرة على قناة السويس."
     },
     {
      "title": "3 شهداء بغارة إسرائيلية على غزة والاحتلال يعلن استهداف عنصر بارز في حماس",
@@ -451,13 +460,6 @@
      "time": "2026-12-05T22:00:00.000Z",
      "seen": "2026-12-05T23:23:13.017Z",
      "impact": "تساعد المواطنين على اتخاذ الاحتياطات اللازمة للتعامل مع انخفاض درجات الحرارة ونشاط الأمواج والتقلبات الجوية."
-    },
-    {
-     "title": "الجيش الأمريكي ينفذ حكم الإعدام بحق نضال حسن رمياً بالرصاص",
-     "url": "https://www.dw.com/ar/الجيش-الأمريكي-ينفذ-حكم-الإعدام-بحق-نضال-حسن-رمياً-بالرصاص/a-80151315?maca=ara-rss-ar-all-1125-rdf",
-     "source": "DW عربية",
-     "time": "2026-12-05T21:49:00.000Z",
-     "seen": "2026-12-05T22:03:12.397Z"
     }
    ]
   },
