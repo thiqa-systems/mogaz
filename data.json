@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:43:12.869Z",
+ "updated": "2026-12-06T00:53:13.008Z",
  "minute": [
   "شهدت الأخبار المحلية متابعة لمواعيد القطارات وحالة الطقس وتحركات سعر صرف الدولار في البنوك المصرية.",
   "أعلن بنك التعمير والإسكان عن زيادة تسهيلات ائتمانية لشركة إنشاءات، بينما عرض وزير الري جهود التوسع في زراعة المانجروف وحماية الشواطئ.",
@@ -9,7 +9,9 @@
   "at": "2026-12-06T00:33:12.634Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 7
+  "impacts": 7,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-06T00:53:13.008Z"
  },
  "markets": [
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 43113,
-   "change": -4.95,
-   "asOf": "2026-12-06T00:43:13.000Z",
+   "value": 43098,
+   "change": -4.98,
+   "asOf": "2026-12-06T00:54:10.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,25 +139,25 @@
    "title": "مصر",
    "items": [
     {
+     "title": "انطلاق دوري «مستقبل وطن بالشرقية» من العاشر من رمضان ورحلات عُمرة وسبائك ذهبية للحضور.. صور",
+     "url": "https://www.elbalad.news/7206788",
+     "source": "صدى البلد",
+     "time": "2026-12-06T00:50:12.000Z",
+     "seen": "2026-12-06T00:53:13.008Z"
+    },
+    {
+     "title": "ضبط 4 أطنان حشيش و25 كيلو هيروين ونحو 4 ملايين قرص مخدر بميناء غرب بورسعيد .. صور",
+     "url": "https://www.elbalad.news/7206782",
+     "source": "صدى البلد",
+     "time": "2026-12-06T00:48:11.000Z",
+     "seen": "2026-12-06T00:53:13.008Z"
+    },
+    {
      "title": "من الأقوى.. سامسونج Galaxy S 26 Ultra أم آيفون 18 برو ماكس؟",
      "url": "https://www.elbalad.news/7206778",
      "source": "صدى البلد",
      "time": "2026-12-06T00:31:03.000Z",
      "seen": "2026-12-06T00:33:12.634Z"
-    },
-    {
-     "title": "عدلي القيعي: بيراميدز يمتلك ميزة غائبة عن الأهلي والزمالك.. و«زيكو» يشبه بركات ومؤمن زكريا",
-     "url": "https://www.elbalad.news/7206780",
-     "source": "صدى البلد",
-     "time": "2026-12-06T00:29:50.000Z",
-     "seen": "2026-12-06T00:33:12.634Z"
-    },
-    {
-     "title": "عدلي القيعي يكشف كواليس انتقال صلاح محسن إلى الأهلي.. ويؤكد: تركي آل الشيخ تحمل الفارق المالي",
-     "url": "https://www.elbalad.news/7206777",
-     "source": "صدى البلد",
-     "time": "2026-12-06T00:12:19.000Z",
-     "seen": "2026-12-06T00:13:12.574Z"
     },
     {
      "title": "مواعيد القطارات على خط أسوان / القاهرة والعكس.. اليوم الأحد 6/ 12/ 2026",
@@ -189,6 +191,13 @@
      "seen": "2026-12-05T23:03:12.482Z"
     },
     {
+     "title": "إبراهيم عيسى: وضعنا الاقتصادي يُحتّم جمع الرئيس بين منصبه ورئاسة الوزراء",
+     "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxNUkpYb3FBNWNwdVUzX3J6RnNkMnp4X1A1cG9RVEpKLU16dlB3VFcxX1RzRXpIekNyUGwzSWtTYTJYMFItczVNWUpabG44OElDNVJUV3FkdWZWMldQRGxTZ2gyczVHVno2UlhvQy0xSkx0dHZDZnlzcVJtNzAxSmJWUnVqR3EzNFhOWHFyMHhOODd5elhNMlFMU2U5c2ZOVkJJcmJKbUhHWHBlbzF5TEVyMklJSmF2SlE3WHVJek9kVlhldGVjSlNNRjhJUV9IVUhRamE4T3VjLVJwWlVFZW9EVWctN1NGZHhQaHNBWV9xOUpTem1uQjc1UWlyeDZJV090UzdBUVRPbGRhZDJOVkVIc2VTdHc2SjlaWHdONjRvc2swTUtrdWdReGRqTjQ0RmExMzFNd0w4ZW1DekNHemY5dWUyVTJYTkV2VEFUcXZFUnM4cS03NTM1ZmpJaGMyTXJpM2xFSTJDSWpKZDN5dVlLWFFGVzFnNHpxc242T2NncWNVS3hUbnJpcDdGcmNGRmQ5MU54aHE1RWZRdVpBN1VOcEhwaTMyblY0SVJwX0hzTTJ0bWVjRUR6UmdZVUQ2Tm9rc3huVFNJOEtPV3lZS00zTVF6cTM3ZUVRUTVreXE3aV9SWEtmaDNXRkwwVW1FOE5vU1ZkQW1uYkVRU2NTOGx1Q3F0NGJQa2NOdFlHMVNhWTJfQXZ3TTd2WWNvUmJfYlFRUmpCd0V5RXh3VGJicWFEZTZqQVViQkh3VFh5amlKamtrbkV1b2ZiRl9PZDNIRjctX2hwbkx4UGp5c0tL0gHiBEFVX3lxTE5vdlR5ZTNFM0ppWGx6YzZLYmc1WEJmQnZPazF1RzdvTC1aeE5HQ3pOcE9VcDFuS201TTAweWR2Mm93X29UNlllTV9vX0RJTGw5eTBoV19fdEE3clJRYmwzaExveWpydHRrbTlYRm1SZUpIOU9IQ1hnZFFtcjgwc0dKX3dlcjgwc2F4TUM2QlJUZU1IR0lwOXAtV0lnQzR5Rl81alZPT0JveEEzMDZpT3MyMHNaakg3aGtkSURYWVM3aEF0YWdUdS1lN3l4c1BjS0pZckRmMGl3QXB1ZmhjY1FhUEhtMmFwRjZIU3A1bkpSMTczX1hfQXZUSnVZRFZTQV81UEhtU2pYcDROOUo0U1QtMWExQkFYUkZJYTBxOHQ4VmUxcjBLUGxPYjlYaV9mLW5GUHBBVzVmM1ZUSGNwRzBCQXJaYTN4VTNDbmFkdGJDQl9SbDZyRmUydWpZT0pWVkpnSTV2Wk9pODBuek9ZaERSQ3JiYjdhTEQ3aE5HRHYyVVMxTEctSWlQa082NVVSWU4zNUJtWmhVaFE3ZVRKUV9Jb3VFNXBCU1dNWWxBMm5uTkRhODQ0SmdKVFJmVmJSenZhN3hhb2pDWlVIRFJ1Ry05ZzRYM0lVeFZRMFdJRFlBalhqNV9mLXBqX1BfUnF3bHdGQldCRkNmLVZEM1ZpejFadTZKbm05ejFENVA4Z05mNG5HQ2tleHVuVmtKXzFLOHZUZ1l3Zm9ncDJqT0tuTXd2TGNKYjRlUUdqLVRZZVJNSE85WkUwTUExYjlzUFZBZHZKOHZLX25zbDFfVzlZWV9SbkE?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-05T22:43:00.000Z",
+     "seen": "2026-12-06T00:53:13.008Z"
+    },
+    {
      "title": "خيانة وهتك عرض في صالة بلا كاميرات.. ننشر حيثيات سجن \"مدرب سلاح الشيش\" في واقعة أطفال نادي الصيد",
      "url": "https://news.google.com/rss/articles/CBMi4wVBVV95cUxPbVlNUzhZdWp3d3VPOVRXdEJnQ0h3S1lmYkdPdk9JQWZ1WTk0bnQ3NFFyT05JVFdsU0pqSkZmbUF4MmJTSUMzcXdDNnV5bXNqMlBXcWwxQVlHVjQ5MThsYldFTU50UmVFSUt3cjFQcXNLSHkzbExVckxYTW8tTDd6RDljcXJBQVd1RGppeTNNX0xDbzFaTmVoOUxEcnY2X3ZwY3FKaUJXSWhFbmNoQV9PVDd2ZUxzUEdYZnBRdjBzeFZTSVBQMUwyZk1MSEJxLXdpcEhDRkFUbU9QNzJYTUJHNmVWVnlpYVpZLVlKVUxHNURTMUduNm1jdzU0Nnh0R0xjT3dLdFphV0NlX0o1UTJaZUVwWU5OZUdrT2dFNXNyYTJ6RXlORnpValVzSUZpbzdlYUQyOWxoZHZyYXB1WXlKN3AwdjFkME4xUjR6OTBOQmg5SHBzVXZCVWRSUjQwREI1d2U2WC1wdVkzWXo5cXlkdGxVdS1KUm1LS0JsMXlfd2dHalFZdktmUi0yWENFRXVkUzh4S3ViSzRLbXJ4Wkt4QTNDNFJtdFhOYk1paHVfTVdhWmJGZ0RXMXFUeld5V21yWGdOb1g2a1VDSnRWb1VjRXpzSDZYOWZNcEt4QnktTDZJRkxraThNZVlQMkVPM09QMDRGYmpvay1tZXVZWXZLMmZONmlwWnh4V05wb3RRMnZYejlKWkVmSUozQ0t6LVhJNnI1SFJ5V0lFbVVYVTgyMUFOb3lhM3dHYUxXcXB4M1MtQWNxTHo1SC1ZM09ab2JJbW9FZk5WZVJUT1pIcmZkWUlLM0xFVW9rby1CdDU3SXdvYVJSLXQwRDVSUzgySkVPbjMzZ20wZlpHTWxKOGQtc2ZRU0dJQ1NjN245ZVdBbXE4a0REdVFlaGQ3cjRJdF9WU0JyN2s5Y1E0UHRwQ2ViT0pOMExWb0I3cUVmNnVYbGFFbmFTQUxEcFE4amwySE1ib3pr0gHoBUFVX3lxTE5qcUs4T2JTUVBtc3RWM05Gc2VwWkZOc19fVGJsUTZ0MW5GTXIyZDRBZmJGMVV1bHczNjgzdU9GSnYyRFU0LXYwMC1KRjVOOTdWQVRMdFF2MFNRNnVwdHEzSTBRY292eHJwVmdkaDNzbW4xWlM0V3V1MDYyM203d2hFS0VsclN0VnZOZGNLbnJqM0l3V3o0RWY2WmxvdmVoTVp0dXhuR3dXWC1aX3JfUFpfNjVGdERxQ0xVNGFPd3BKRnp0VmhES2EteGZfZEQ4dFhlclVkWkZwcUFBTVlrUFE5aGJVUXhPa3JCWjFpdmw5VkN3M1M3bjliazNyQ2tSLTRZdV9WXzJfaWRLdGdtbmtDN3VBZlNFU0VNZjJNeUZiZm96eUo4UzVjQVQ1Y0JEcVFpbm9SMG9JUXZsVHA0bVZnUFlKdm5HMmhSYW0yNGFCUjNnRE5yQW9hcHM1TGYxeUk1NzdRanRucTFZbDRkaW5hVVg3VEQyYUNaUWYxc0VJc0F0WWJyZHRodEpMb0VmN0d3RVVUM3J6dzM4ZTc1dHdfRFBnM3VqY1hWcVJpMkMzVDBLTkFmYlp3emp6UU5xYmtBZ1dBVHh5QjZkRElTNjNSZm1sT3VvOUI1Z2NKRENHT1VCdVZXNHp1QUJPcmR4V0xoYU5SYkpaN1d4eS0zQ0NlRzdUbE1kSUhsc0t4cmJWNkEtMjNfSDN6ejFGMU9uLS1UaVgtSWZnbHlfTFhCWDZWRUlvdmhLQnpkYXBLRk5QajRNZ29BM1gzNm8xUXFwUkItU1BYQTNLVVI4MU5nUk1EUDV5ZUZRQkdqelI2VHhWWGdSMl9NdnBmWmQwTE1aTGh5TVBRWmxGMmZPZlBpbjFvWW9yWGR6d2M4cXZvdUNSQjJPVlN3QUZHVHhwVXJURUJHajNpa0dadmhzTVRtSWN4THRVc3ByQjl0UnpjVXhYcEtWVU9sT294ZGNkVjVuM1dXc3ZUakc3Sw?oc=5",
      "source": "Masrawy",
@@ -202,13 +211,6 @@
      "time": "2026-12-05T20:02:30.000Z",
      "seen": "2026-12-05T20:12:46.289Z",
      "impact": "يهم المهتمين بالمنافسات الدينية لمعرفة القيمة المالية المحددة لجوائز مسابقة الأوقاف العالمية."
-    },
-    {
-     "title": "الخارجية تكشف ملابسات غرق سفينة \"حليمة\" قبالة كوبا ومصرع بحاريين مصريين",
-     "url": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxPdkU4VUtpWG56S2RvS0d1bnhxMTNoeXBfQlJXcXI4d0Y2YlFsVFRMQ0xRN1RzbjhaaXBYSEZvaWozVlMzVDJBR2FRbjdmSWZDb1JDc2hWc0pqT0NvVHdMakFsR2UtUGFrZkpreEhZbkxjd1VOdjh3aU5jX3RmOFEwQWNjZ092RFdzalQ2TktMaHpydGtpNlFwZkpFUWNqdGpBdktwQmpMdFFnSUJKTVhPdXVTbUFsekFPUzRaZXg3TWJjOUpHWHNObHFLdFFiZ1ZPWFZHNm5lUkpnRHVPVjJMTzFHUFlYN3g0STNacVFCTnhEVVg2SDZWcm9ybVN1aU0zTEFsQ2JBdHg5Vk8xM0dZTDhERHlWWTZ2LV9vVW5fazZ5MmR0VWJkeS1BTlpBNXpyQ2t2dnpNWGRNeFhzdnkzWlQwakJ4X0tBNnBVbmFxWXhtaVlKVzZlZ0NQaDlKbkFMRGpJT0pVMHVRUUcyTS14YXlXSXhUUjR2ekFjZjIxSGkwT1lzdlJaT1NRbFc1cTNGd0F2d1gwTzdDTWxtdmUwd01wUTAwamFZbkRTdGNac0ZXelFCTWRkb3IxWDFXa1NrRXZteUtVTTJ1VHExUU5zYThYcXlnalVpaUhCNkpQMmMzcFlLZUZHeEVBYmx2X3FpRmtiWnFPRW84RG9kRWVCa080dUZOWWpELWR3eWRMZHQ1VVpxNHd6NDFxWjdENnlhbDVlQWJUN3ZaX1A1bnA0UFZTYkdnejlFMXZKYXlzeFN3MENGekJZLVhpUFJ0NlBUUlJ1Tl9wMjdZZ9IB3wRBVV95cUxOQVBfYzVRUWY2QmlkaVhOQk9nS0lDNW84NXZsTEQ3ZFBKbGpxenNqYnRzZU9hWUNzLWhHYTYwYTRUa1c2b0psOXFBZ0MzS19DWWE4R1cxVFdySmY4aFhwSzYtaFZiS1dtMlBWVTZtTFlaWW9qVVplZ0NqQ1IxZG1IYnFYQ040QWpMT3phSFRvU2ZjV2FrVlpaaE12UzR0WUhXMHZGUUtPVUxTWTNjTGUtenQ0UExsazI3eVN0cTItT1A5SDdvOHlUSVNmb2xxVFdHTEl6MWFjNFR4SmtvTXBCMXZfSDRQbDZVSkZRaENaOFVaMFJhMUM4MF9ZTFdNb0c3U1lJbG1wRm5OV2o0ck1nUl9qWE5LSnRScHg4aXVNNEV1WG1ncUcxV2VQdDktZEJFYkRxVS1TZHF4ZU9oR3FUYnM0eFJYRms4dERETzZUS1NHSi1iRmlLRlBmem5zcGpZc1Q1QkctNTZmcjBWajlPdkI1WldRMUZZZ3dSYVNLU2hfc1ZSZEtYOHJva3d1eFlaeDJDSFVpVmZZU0kySHV4VWNLSEpZUjVLUjE4MWN3RUNTM0Q2WUZpd3k5em03ejluc1NDNzRoSjdYR3JSOFlZcWRrSEx2MFlRRGd4WS1rd3cyQ18xX3B3c3BRVXRNd0VSNEt6XzdUSTBQQ0x1aVdoSEdmMkJDTFZiQXliNk5fY0xtNWlDMHFCVXJjN05fbWo5VFowVzlpVWVaZDJUTTJKMzFkMXFVV2xsUnVPUHl6bk1iWUVIQ0tkd1NWUVlKaXFqMk1iQUhteTdTbGJXQUow?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-05T18:50:00.000Z",
-     "seen": "2026-12-05T20:52:46.424Z"
     },
     {
      "title": "مصر لتخفيف أعباء ديونها عبر خطط للمبادلة",
@@ -357,6 +359,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "الأحد الحاسم.. مأزق آيزنكوت قبيل انتهاء مهلة تشكيل الحكومة",
+     "url": "https://www.skynewsarabia.com/middle-east/1909256-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D8%A7%D9%84%D8%AD%D8%A7%D8%B3%D9%85-%D9%85%D8%A3%D8%B2%D9%82-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%82%D8%A8%D9%8A%D9%84-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%85%D9%87%D9%84%D8%A9-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-06T00:51:23.000Z",
+     "seen": "2026-12-06T00:53:13.008Z"
+    },
+    {
      "title": "سقوط الـ\"إف 16\".. لماذا يرجح الجيش الأميركي النيران الصديقة؟",
      "url": "https://www.skynewsarabia.com/middle-east/1909254-%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D9%84-%D8%A5%D9%81-16-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B1%D8%AC%D8%AD-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A7%D9%84%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82%D8%A9",
      "source": "سكاي نيوز عربية",
@@ -400,11 +409,25 @@
      "seen": "2026-12-05T21:42:46.886Z"
     },
     {
+     "title": "القصة لم تنته بسقوطه.. فيمَ تفرد سانشيز؟ وماذا ترك لنا نحن العرب؟",
+     "url": "https://www.aljazeera.net/opinions/2026/12/6/%d8%a7%d9%84%d9%82%d8%b5%d8%a9-%d9%84%d9%85-%d8%aa%d9%86%d8%aa%d9%87-%d8%a8%d8%b3%d9%82%d9%88%d8%b7%d9%87-%d9%81%d9%8a%d9%85-%d8%aa%d9%81%d8%b1%d8%af?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-05T21:34:37.000Z",
+     "seen": "2026-12-06T00:53:13.008Z"
+    },
+    {
      "title": "«متميز على كل المستويات»... ترمب يُعيّن مايك والتز متحدثاً باسم البيت الأبيض",
      "url": "https://news.google.com/rss/articles/CBMitgVBVV95cUxPS0lId0oySGh4cHozQklUSHk1RlVkRmlfaTZIS2FjVFUtVERpWjUyd21hZXNFS3NLMTVad25wLTJrSWlrNE52VU1COXZjVVQ1NV9OSExzZFNTZl91bTlwY3JxbFpvX20tZjBha0tYNUJRTU0wZWh0Mkc4akJ0dEh5VFp0QlMtcjIwVHRvWE5CNmNOOXpTMDZfVjNQZVBFT0dBbnFTM0otdkFHOGF1YzdobGZ1M3RVR08wMUFCLUlpM01JMGpTWDJva1E4Rlh3VTl3anowWjBXMEI4TjUtX0VrMmJlSWYzdUliTTZ3TkRIQVdiX2pMYWNDX2xLNWUyWGhlSTJPTEdqYkZaX1JCQ0tKLXRpQ2JEcTB6TGU5d3pST1BUV0xuM3BUOVVHOW1BRHZLTjR2U0tUUkV2TjdpLWU0bW94aFgwNHR0cjdzT0xVRGRKWklja19rbHl4RXlBTGhaVl9ZTVVDZnQ5WThyTkJRTVdMT2dqXzJjVkpwQXJ0SmdwaV9IekFySG4zYk1EcnBYcmwtczgtR0hXVmJ0bGdaWS1jY1N2Z3gxcUZWSno4RkwzNWc1d01HMDVRVkF6M2dMZUNvNzFOQnBfTW9Bdk0zVFZUcGZILTMxZm1Ka1NxWVpER1A3VmdFR25KTjJZNnB4RmtIYjN6c0J6NjhHeTA4OXpiVkpsNTQzTnR4QUdOWmdLWk9GRjhveGtWWERkREpEUWFDNUVoMVNBMV9na21KN3hodndPS1VJdG9EWkktdUJpazBQYTBsaUc4ZmlMT1pERnhGYURnV1ljNy13N3Q4dzZIdzlrbzJPY21IOGo1bXJRRElvRFR2ekhsMUdza1FKWFh4VVpQYXpNeEpPc2lTTzBVT0I3THdxX3FtOWNZWERKVy1kaWFaYUI0YnZRUVJ5MVRBV1NR?oc=5",
      "source": "الشرق الأوسط",
      "time": "2026-12-05T21:24:40.000Z",
      "seen": "2026-12-05T17:32:46.843Z"
+    },
+    {
+     "title": "تعز.. أزمة الغاز تنتقل من المحطات إلى موائد الأسر",
+     "url": "https://www.aljazeera.net/ebusiness/2026/12/6/%d8%aa%d8%b9%d8%b2-%d8%a3%d8%b2%d9%85%d8%a9-%d8%a7%d9%84%d8%ba%d8%a7%d8%b2-%d8%aa%d9%86%d8%aa%d9%82%d9%84-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%ad%d8%b7%d8%a7%d8%aa-%d8%a5%d9%84%d9%89?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-05T21:18:30.000Z",
+     "seen": "2026-12-06T00:53:13.008Z"
     },
     {
      "title": "اتهامات متبادلة بين الصين والفلبين بعد حادث بحري قرب تايوان",
@@ -421,20 +444,6 @@
      "seen": "2026-12-06T00:03:13.179Z"
     },
     {
-     "title": "\"الرقابة\" أم غياب \"المناظرة\"؟.. إلغاء ندوة روائي إسرائيلي في روما يفجر أزمة ثقافية",
-     "url": "https://www.aljazeera.net/culture/2026/12/6/%d8%a5%d9%84%d8%ba%d8%a7%d8%a1-%d9%86%d8%af%d9%88%d8%a9-%d8%b1%d9%88%d8%a7%d8%a6%d9%8a-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a-%d9%81%d9%8a-%d8%b1%d9%88%d9%85%d8%a7?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-05T21:03:50.000Z",
-     "seen": "2026-12-06T00:23:12.616Z"
-    },
-    {
-     "title": "رفض الطعام والحديث مع الإمام.. اللحظات الأخيرة في حياة نضال حسن",
-     "url": "https://www.aljazeera.net/politics/2026/12/6/%d8%b1%d9%81%d8%b6-%d8%a7%d9%84%d8%b7%d8%b9%d8%a7%d9%85-%d9%88%d8%a7%d9%84%d8%ad%d8%af%d9%8a%d8%ab-%d9%85%d8%b9-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d9%85-%d8%a7%d9%84%d9%84%d8%ad%d8%b8%d8%a7%d8%aa?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-05T20:57:43.000Z",
-     "seen": "2026-12-06T00:23:12.616Z"
-    },
-    {
      "title": "أمين عام حزب الله يعلن انطلاق التحرك \"للدفاع عن الوجود\"",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LR2loZ3BUbm40LUV4bGtxVEtLTC05bWRvOUlWOS1NS1R6T0VQdjltMXJGaUhaaUc1UTZiYzNHR0hSelBVdU5FZVFwamo0bHZNSVloWElueVNWS1FZZWfSAWNBVV95cUxOaXR2a0JJanYzbVpJX2JmMEcyNGkzMFZhUkRzeG9mZXUzTUxSemhCcHlfUUxFTTFwODJtX3lsajFiaVJXNFJPc3gxSmpqd0hoLWl1SkpOb2k5VlQwc2RjYzlTQzA?oc=5",
      "source": "BBC",
@@ -447,13 +456,6 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-05T20:32:40.000Z",
      "seen": "2026-12-05T20:42:47.208Z"
-    },
-    {
-     "title": "\"فجر اليمن\".. ميليشيا الحوثي تحت ضغط الضربات",
-     "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOQ3FVbHl6WjZneGlSY2kwUmxJZl90SUZJR0JBZi01bmp4NVBGcF9JSllPZ3p1UG1QRXk4UXJMYnNDSjJDeVFHRnZCaV9FY1RLVGFLYndrQnpZbTE1ZGpiMGg5Ni1ONnFRUlRlSUVtQldDS29NZzhEeXY0SUNOdlFmNzl1SUpmV09LaXBtY2ZnUDNGd2k2bzVPdVVwV21mMVpWM2V6MjVWd2EzR0lqelRGLW90V2pKay15WGMyc3RyRnRDMTBqbGJvSENKMzJNaWxfRm1ZOXdBVnRvYnFOSThQbGJQZ0gyaU94VlhxczcxYVoxT2RHcGE4TkhkWWtURGdDMzI0cExUSFZsYlZleUhTQ3FFejdCY2V4ZS15c2ZrUEQ0NDZvdXExVjcxQjlFRDctNElnV042WmVPSi10S1BWZHZKS3lWREJNX3hrbzFXQ2VHZVNpYUdVb3NqX1dQYlg1NVhqU2dYN204dVV2WXpKQXAwQTJuWFV6czlTdDhjeVhndw?oc=5",
-     "source": "العربية",
-     "time": "2026-12-05T20:26:00.000Z",
-     "seen": "2026-12-05T22:23:12.478Z"
     }
    ]
   },
