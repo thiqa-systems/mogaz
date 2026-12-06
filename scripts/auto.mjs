@@ -6,10 +6,23 @@ const UA = { "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (
 const AR_DIGITS = (s) => s.replace(/[٠-٩]/g, (d) => d.charCodeAt(0) - 0x660).replace(/٫/g, ".");
 const toNum = (s) => parseFloat(AR_DIGITS(String(s)).replace(",", "."));
 
+// روابط المقالات تأتي من نتائج بحث، فنقبل https لمواقع عامة فقط، ونحد حجم الصفحة
+const MAX_BYTES = 3e6;
+function publicUrl(u) {
+  let x; try { x = new URL(u); } catch { return false; }
+  if (x.protocol !== "https:") return false;
+  const h = x.hostname;
+  return !(h === "localhost" || /^\d+\.\d+\.\d+\.\d+$/.test(h) || h.includes(":") || /\.(local|internal|lan)$/.test(h));
+}
 async function getText(url, ms = 15000) {
+  if (!publicUrl(url)) throw new Error("blocked url");
   const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(ms), redirect: "follow" });
   if (!res.ok) throw new Error("HTTP " + res.status);
-  return res.text();
+  if (!publicUrl(res.url || url)) throw new Error("blocked redirect");
+  if (+res.headers.get("content-length") > MAX_BYTES) throw new Error("too large");
+  const reader = res.body.getReader(); const chunks = []; let n = 0;
+  for (;;) { const { done, value } = await reader.read(); if (done) break; n += value.length; if (n > MAX_BYTES) { reader.cancel(); throw new Error("too large"); } chunks.push(value); }
+  return new TextDecoder().decode(Buffer.concat(chunks));
 }
 
 // خلاصة بنج: العنوان والوصف والرابط الحقيقي والتاريخ والمصدر
@@ -154,7 +167,9 @@ export async function updateIndicators(prevAuto = {}, log = console.log, trusted
   }
   const out = { ...prevAuto };
   for (const [k, byVal] of Object.entries(votes)) {
-    const best = Object.entries(byVal).sort((a, b) => b[1].src.size - a[1].src.size)[0];
+    // الأولوية للقيمة المؤكدة من مصدرين على الأقل والأحدث شهراً، ثم الأكثر مصادر
+    const mon = (x) => (x.month.length ? median(x.month) : -1);
+    const best = Object.entries(byVal).sort((a, b) => (b[1].src.size >= 2) - (a[1].src.size >= 2) || mon(b[1]) - mon(a[1]) || b[1].src.size - a[1].src.size)[0];
     const [val, info] = best;
     log(`ind ${k}: ${val}% from ${info.src.size} sources (${[...info.src].slice(0, 4).join(", ")})`);
     if (info.src.size < 2) continue; // نحتاج مصدرين على الأقل
@@ -174,7 +189,8 @@ export function applyIndicators(items, auto) {
     if (!a || a.value == null) return it;
     const base = parseFloat(String(it.value).replace(/[^\d.]/g, ""));
     if (a.value === base && !a.prev) return it;
-    const yr = new Date(a.at).getUTCFullYear();
+    // في يناير تكون أرقام ديسمبر عن السنة السابقة
+    const atD = new Date(a.at), yr = atD.getUTCFullYear() - (a.month != null && a.month > atD.getUTCMonth() ? 1 : 0);
     a = { ...a, prev: a.prev ?? (a.value !== base && isFinite(base) ? base : null) };
     const dir = a.prev == null ? "" : a.value < a.prev ? "نزولاً من " : a.value > a.prev ? "صعوداً من " : "دون تغيير عن ";
     const dirEn = a.prev == null ? "" : a.value < a.prev ? "down from " : a.value > a.prev ? "up from " : "unchanged from ";
@@ -195,17 +211,22 @@ export const OCC = [
   ["حرفيين", "Craftsmen", /كهربائي|سباك|نجار|حداد|لحام|ميكانيكي/], ["طهاة", "Cooks & F&B", /شيف|طباخ|مطعم|فندق/], ["مخازن", "Warehouse", /مخازن|أمين مخزن/],
   ["خريجين", "Graduates", /خريج|حديثي التخرج/], ["للعمل بالخارج", "Jobs abroad", /بالخارج|للعمل في (?:السعودية|الإمارات|قطر|الكويت|اليونان|إيطاليا|ألمانيا)|خارج مصر/],
 ];
+// للتوفير في حجم data.json: كل إعلان يُحفظ بمفتاح قصير [يوم، أرقام المهن]
+const h36 = (u) => { let h = 2166136261; for (let i = 0; i < u.length; i++) h = Math.imul(h ^ u.charCodeAt(i), 16777619); return (h >>> 0).toString(36); };
 export function jobTrends(prev = {}, jobItems = [], now = Date.now()) {
-  const seen = { ...(prev.seen || {}) };
+  const day = (ms) => Math.floor(ms / 86400e3);
+  const seen = {};
+  for (const [k, v] of Object.entries(prev.seen || {})) if (Array.isArray(v)) seen[k] = v; // الشكل القديم يُتجاهل
   for (const i of jobItems) {
-    if (seen[i.url]) continue;
-    const tags = OCC.filter(([, , re]) => re.test(i.title)).map(([ar]) => ar);
-    seen[i.url] = { t: Date.parse(i.time) || now, k: tags };
+    const k = h36(i.url);
+    if (seen[k]) continue;
+    const tags = OCC.map(([, , re], idx) => (re.test(i.title) ? idx : -1)).filter((x) => x >= 0);
+    seen[k] = [day(Date.parse(i.time) || now), ...tags];
   }
-  for (const [u, v] of Object.entries(seen)) if (now - v.t > 30 * 86400e3) delete seen[u];
-  const keep = Object.entries(seen).sort((a, b) => b[1].t - a[1].t).slice(0, 800);
+  const today = day(now);
+  const keep = Object.entries(seen).filter(([, v]) => today - v[0] <= 30).sort((a, b) => b[1][0] - a[1][0]).slice(0, 1500);
   const counts = {};
-  keep.forEach(([, v]) => v.k.forEach((k) => (counts[k] = (counts[k] || 0) + 1)));
-  const top = OCC.map(([ar, en]) => ({ ar, en, n: counts[ar] || 0 })).filter((x) => x.n).sort((a, b) => b.n - a.n).slice(0, 12);
-  return { seen: Object.fromEntries(keep), top, total: keep.length, since: keep.length ? new Date(Math.min(...keep.map(([, v]) => v.t))).toISOString() : null };
+  keep.forEach(([, v]) => v.slice(1).forEach((i) => (counts[i] = (counts[i] || 0) + 1)));
+  const top = OCC.map(([ar, en], i) => ({ ar, en, n: counts[i] || 0 })).filter((x) => x.n).sort((a, b) => b.n - a.n).slice(0, 12);
+  return { seen: Object.fromEntries(keep), top, total: keep.length, since: keep.length ? new Date(Math.min(...keep.map(([, v]) => v[0])) * 86400e3).toISOString() : null };
 }
