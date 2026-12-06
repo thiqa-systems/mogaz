@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:34:36.847Z",
+ "updated": "2026-12-06T12:44:36.815Z",
  "minute": [
   "تضمنت الأخبار الاقتصادية في مصر إتاحة استثمارات جديدة من مجموعة دانجوتي النيجيرية، وتقديم طلب إحاطة حكومي بشأن ارتفاع أسعار البطاطس والبصل، إلى جانب تحركات في أسعار الفضة والعملات.",
   "عالمياً، أعلن الجيش الإيراني اشتعال ناقلة نفط بمضيق هرمز، فيما علقت شركة باريك الكندية عملياتها في باكستان إثر هجوم مسلح.",
@@ -9,7 +9,9 @@
   "at": "2026-12-06T12:24:37.238Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 9
+  "impacts": 9,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-06T12:44:36.815Z"
  },
  "markets": [
   {
@@ -52,9 +54,9 @@
    "id": "egx30",
    "name": "البورصة المصرية EGX30",
    "unit": "نقطة",
-   "value": 50719,
-   "change": -0.76,
-   "asOf": "2026-12-06T12:14:59.000Z",
+   "value": 50811,
+   "change": -0.58,
+   "asOf": "2026-12-06T12:25:06.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -88,9 +90,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 46374,
-   "change": 7.8,
-   "asOf": "2026-12-06T12:34:36.000Z",
+   "value": 46897,
+   "change": 9.02,
+   "asOf": "2026-12-06T12:46:49.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -137,25 +139,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "محافظة الوادي الجديد تطلق برنامجًا وقائيًا لحماية الطلاب من مخاطر الإدمان وتعاطي المخدرات",
-     "url": "https://www.elbalad.news/7207265",
+     "title": "رئيس حي الهرم يشكر العاملين تقديراً لجهودهم في تدشين منظومة النظافة الجديدة",
+     "url": "https://www.elbalad.news/7207275",
      "source": "صدى البلد",
-     "time": "2026-12-06T12:34:03.000Z",
-     "seen": "2026-12-06T12:34:36.847Z"
+     "time": "2026-12-06T12:42:23.000Z",
+     "seen": "2026-12-06T12:44:36.815Z"
     },
     {
-     "title": "وزير التخطيط: نستهدف رفع مساهمة الطاقة المتجددة إلى 45% بحلول 2030",
-     "url": "https://www.elbalad.news/7207266",
+     "title": "فرص عمل بمشروع الضبعة برواتب تصل إلى 30 ألف جنيه",
+     "url": "https://www.elbalad.news/7207276",
      "source": "صدى البلد",
-     "time": "2026-12-06T12:34:00.000Z",
-     "seen": "2026-12-06T12:34:36.847Z"
+     "time": "2026-12-06T12:42:16.000Z",
+     "seen": "2026-12-06T12:44:36.815Z"
     },
     {
-     "title": "بعد 50 عامًا في الكونجرس.. تشاك شومر يعلن موعد اعتزاله السياسة الأمريكية",
-     "url": "https://www.elbalad.news/7207267",
+     "title": "في قلب الشتاء.. رجال الشرطة يحملون الدفء والبهجة إلى دور الرعاية والمستشفيات| فيديو",
+     "url": "https://www.elbalad.news/7207273",
      "source": "صدى البلد",
-     "time": "2026-12-06T12:33:17.000Z",
-     "seen": "2026-12-06T12:34:36.847Z"
+     "time": "2026-12-06T12:40:44.000Z",
+     "seen": "2026-12-06T12:44:36.815Z"
+    },
+    {
+     "title": "النيابة الإدارية تفتتح دورة تدريبية مكثفة لـ93 من معاونيها الجدد",
+     "url": "https://www.youm7.com/story/2026/12/6/النيابة-الإدارية-تفتتح-دورة-تدريبية-مكثفة-لـ93-من-معاونيها-الجدد/7645170",
+     "source": "اليوم السابع",
+     "time": "2026-12-06T12:37:00.000Z",
+     "seen": "2026-12-06T12:44:36.815Z"
     },
     {
      "title": "مأموريات الداخلية تنشر البهجة والدفء بين الأيتام والمسنين والمرضى",
@@ -169,13 +178,6 @@
      "url": "https://www.youm7.com/story/2026/12/6/مؤتمر-صحة-المرأة-يشهد-مشاركة-واسعة-لبحث-أحدث-المستجدات-الطبية/7645143",
      "source": "اليوم السابع",
      "time": "2026-12-06T12:29:00.000Z",
-     "seen": "2026-12-06T12:34:36.847Z"
-    },
-    {
-     "title": "سفير تركيا يحتفل باليوم العالمى للقهوة التركية على طريقته الخاصة",
-     "url": "https://www.youm7.com/story/2026/12/6/سفير-تركيا-يحتفل-باليوم-العالمى-للقهوة-التركية-على-طريقته-الخاصة/7645125",
-     "source": "اليوم السابع",
-     "time": "2026-12-06T12:28:00.000Z",
      "seen": "2026-12-06T12:34:36.847Z"
     },
     {
@@ -240,6 +242,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الدولار مقابل الجنيه فى البنوك اليوم الأحد 6/12/2026",
+     "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPZWRZMVlnQU5TTHlQcUxtNm8wSzdqMlY1a3lWZGo5QXloanFBMlNNTTlfbDlLeEx4dllNVElxN20yQ2FXS1NFTGJweW9GWTRFTUpJUTY0OFd1Y1pzcHh4MnNEQ2VuN1BySzFUUGJuU1hKVXVWbDRlbDVBdXZ3ZWZZWXJsSnVqUlkwNUcwZkR0b19hWVlIX09Fejg1OW1VUmZBZG12aTFYWm5TUF9uU2c3ZHZYQW9mcUt4MlhjeDFETjYxZUh5YVlSWTlBVkt3c3dIbGxMLTgyNHJwM3hnN0c0cmlHOGloM2E2b1hYMzUteXNtb0NFWlAzbmdMUThvZlRmVUxDejhQWGRoN0s2QmRVbWNCM0JVbGNkcWV5cjdTR1ZvZmpZNXA2LVBYZ1dzR2d0RjFXbUhIRkNyN2ExS3BpVlRfZktBWkNQZElHSTFBSlFQSVN2LXJZWW16X3pYZVAzUEhNODZZU0dwVkpJdFNUcGN6bDlNdHZMSlJuV0lxTjBfQVVrOFBoWUhLZExlLU1WV2dGckl1eDZpaGlWLW41RFJR0gGcA0FVX3lxTE1pRmw4bTRTS1lKbm5CcGNicVpFRDhIcDhxZzFoWjd5X0NqcndHODRzRG92cU5VMHhZS1JfLWRNd0tBQlh4NjVFdmZUOFlyRFdITkZ3MWpEMGxyV0FidjhUQmZaVWo0RVpsbVluVzA1c3VGOFlwT251S0NtRG5XSFJDVldBclNxSml0V1d1ODAwVEJDSmRoU1BOUTBuQzJrMmx4UHUwajdITk4wbXVfYkZVSVJDNk1sQV9WMGh5Unk5WkFWTV9ENmlfYXVURjFGV1RfcDRvZFdvN0NFdk5La3c4UkVpbHFaTmU0WUhENkhSS1NuaWN1RkZtVGR1ajBvdVNYX1BrZFltWnVWS01kRjVTUjZkWUtxS1pXWi1fV3RVcElUUDFqMlVLTEtxY3JXTlJhLXB1N0VvRXU4ZjdIazAxeUM1LUR1RHhrdkVkVlhJSGdCTVg1ajR1TWZISjJhNHBpWnVYOXZqYzhpZnAzTVlUMzVNM2ZlYkNnOHRtRlcydDFyZ2h0UUkyOGZlM0JNaWhMY1h3MDVuWHA4OTk?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-06T12:31:00.000Z",
+     "seen": "2026-12-06T12:44:36.815Z"
+    },
     {
      "title": "الحرس الثوري يعلن وقوع انفجارات في خمس ناقلات نفط، وطهران مستعدة لـ \"حوار مشروط\"",
      "url": "https://www.bbc.com/arabic/articles/ckpqrypelpr9o?at_medium=RSS&at_campaign=rss",
@@ -340,13 +349,6 @@
      "time": "2026-12-06T10:06:00.000Z",
      "seen": "2026-12-06T10:14:36.883Z",
      "impact": "يؤثر ارتفاع سعر الدولار أمام الجنيه على تكلفة السلع المستوردة ومدخلات الإنتاج وحسابات التسعير لدى التجار والمستهلكين في مصر."
-    },
-    {
-     "title": "سعر الدولار اليوم الأحد 6-12-2026 مقابل الجنيه المصري في البنوك",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WQnQ5ckNIUXJGNDVNZTc1TWk2N215T1ZVMFBMX00yZjZFNGx1S0RBdFFmNGNWeVFPaXhSRktOczFQQkdLLUdyZWlOQTdvN1pGSXdtNHJGOWtid01obmFr?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-06T09:43:00.000Z",
-     "seen": "2026-12-06T09:54:36.600Z"
     }
    ]
   },
@@ -354,6 +356,20 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "ظاهرة إل نينيو تغذي الظواهر المناخية المتطرفة في 2026",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261206-%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A5%D9%84-%D9%86%D9%8A%D9%86%D9%8A%D9%88-%D8%AA%D8%BA%D8%B0%D9%8A-%D8%A7%D9%84%D8%B8%D9%88%D8%A7%D9%87%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D8%B1%D9%81%D8%A9-%D9%81%D9%8A-2026",
+     "source": "فرانس 24",
+     "time": "2026-12-06T12:40:28.000Z",
+     "seen": "2026-12-06T12:44:36.815Z"
+    },
+    {
+     "title": "من رصد المخالفات إلى توقع المخاطر.. مصر تتجه للطرق الذكية",
+     "url": "https://www.skynewsarabia.com/middle-east/1909316-%D8%B1%D8%B5%D8%AF-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA-%D8%AA%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AA%D8%AC%D9%87-%D9%84%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-06T12:36:50.000Z",
+     "seen": "2026-12-06T12:44:36.815Z"
+    },
     {
      "title": "الجزائر: سجن مديرة صحيفة\"الفجر\" بعد جدل حول مبادرة \"رجال الفجر\"",
      "url": "https://www.dw.com/ar/الجزائر-سجن-مديرة-صحيفة-الفجر-بعد-جدل-حول-مبادرة-رجال-الفجر/a-80152417?maca=ara-rss-ar-all-1125-rdf",
@@ -412,18 +428,11 @@
      "seen": "2026-12-06T11:04:36.714Z"
     },
     {
-     "title": "بطريرك الموارنة: لا أحد فوق القانون في قضية متفجرات حزب الله",
-     "url": "https://www.skynewsarabia.com/middle-east/1909300-%D8%A8%D8%B7%D8%B1%D9%8A%D8%B1%D9%83-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D9%86%D8%A9-%D8%A3%D8%AD%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%82%D8%B6%D9%8A%D8%A9-%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-06T10:31:55.000Z",
-     "seen": "2026-12-06T10:34:36.377Z"
-    },
-    {
-     "title": "لبنان: الرئيس عون يحذر من تداعيات احتجاجات حزب الله على استقرار البلاد ويدعو إلى التهدئة",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261206-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%B9%D9%88%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D9%8A%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D9%82%D8%B6%D9%8A%D8%A9-%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA",
-     "source": "فرانس 24",
-     "time": "2026-12-06T10:22:50.000Z",
-     "seen": "2026-12-06T10:24:36.422Z"
+     "title": "إيران تتحدث عن خطة للتسوية وتأمل في فرصة لإغراق الأسطول الأميركي",
+     "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxQeVVnTWRCNkhnSVp5b1dKcTJyNDlycUdJcXpkVVZKeWMzVXh0UmY4RnJuZ29obmQ3V1RSYjE3aVNYVjl5LXFEMUFFUGgzMVA2M2FvTzgwQjIxVlhrRXBBR0tyM2FLTmFkaTdINENScFNOZmVIZVFDeGhRZEF3MHA2NTBFRTNqVWVlT3lieXlmbnNaX2MtT0JJa2p6Z3hnY2g0MVZkdWhUTHJ4TVY3cU9Kanp2b09kMzQtRHdDVGxsQkRVSklxVm5PUFdfdHFnYVRiczNwVDExcC0yY1pqdGhzV09MeDFITlduc195a2xXMkRyZ1ZucFo1YTgwbkNqLWJYNWhkOXVZNlNiTnBBN3JOSDhsQnZ4M21lNHB4a2hIWUZDYjVPQVFsQ0VDN29NUFI2cUtOeFBkT1BSZnBveTFwTllERklBUzdtZmtDaGwwVmpreUhPZ2RKblNzU21qakVPNElaT2QtX2IxZWkwYk4zWE96bHRIM2VJSVRNLUUyZUY2SnB1dzc4c092VGNxbE1OX2tIZjFXbXBGdXhIbmhhMkk5dzlCZ1VQRVc4VVY5OHBXdlRBUWRsamlNeFpyX3VYUHRUOWk1bnlFTXZlVEl4UDZxSl9XZnA3T1hnTXNSa2ppVUJKMllOLVQtQTVuSnpZVGpGejNWVm43WVowM0JxRmVuSzhYZnFfZElSUnRLZGNEd9IBlwRBVV95cUxOQkVncnl5VjZXWF9TV2E5Q3lKZTdoOERHVTVVLXlyMG9yMGxJTGdXckh4NU5aYUdUZFM5QThVRUl6TjE0b05FeDJia0VtbFRJN2tGSWpEY3l1UU1EcFZ6NWd1bkVzRkRtVDFiNkRHWjhFYVdTdC0wSG4yc0NmRm95LUwtcXNGSnFhYVBfeGE0em9WLTR2NWRKU1lOdmZHYXl5YlpPcW1vanZtREhjRTNnaE10eWxPbnp1WUJYU3JrSDRkOEdjNHZVX0RCSnVLWWxjRjlWUktMYzZhVFZnUzZOZXBwSl85U01GVVJaOWdRR3Y5R2lXQ21LcTVyUjg1ZTVXcUpJZS00ams3YUJqek5mdTZyTkpGQW40cy1JdFFvdFNGckotejdZdm5VX3RVbVlEdVAtQ1I5bVZUMFMxVlExVVFldXdVSUc1Mk95aXIyNE12N1ZHM0xUMHlDUW9wQXhuQlFMNVZ1eHhkaFM5VnFoOFlxM0JkRDZXN2g5dVFJSGVvMEtKSzVZeXd1akFkTnBienZ6aW51YjdzRElIWnJpMzVyZkhJQUs1MktQeVpuN2NudFIzN2o2MDhNOTd2ZFBmaHJMZ0wwSWlWcGd6dlBsN1JkT1V0STVLQ0c1U1pCYUoxODRISnJhV3J6S19tWDVzdHpIU25wS0tsbUdxeFlhd1AxcmE3bVNURVI1cmNxZVpuYXJqY3pZ?oc=5",
+     "source": "العربية",
+     "time": "2026-12-06T10:45:00.000Z",
+     "seen": "2026-12-06T12:44:36.815Z"
     },
     {
      "title": "مقتل ثمانية أشخاص، بينهم ثلاثة أجانب، في هجوم شنه مسلحون على منجم باكستاني",
@@ -445,13 +454,6 @@
      "source": "Masrawy",
      "time": "2026-12-06T09:38:00.000Z",
      "seen": "2026-12-06T11:44:36.955Z"
-    },
-    {
-     "title": "عشرات المستوطنين يقتحمون المسجد الأقصى",
-     "url": "https://www.aljazeera.net/news/2026/12/6/%d8%a7%d9%82%d8%aa%d8%ad%d8%a7%d9%85-%d8%a7%d9%84%d8%a3%d9%82%d8%b5%d9%89-%d9%85%d8%b3%d8%aa%d9%88%d8%b7%d9%86%d9%88%d9%86-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86-%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-06T09:09:53.000Z",
-     "seen": "2026-12-06T12:24:37.238Z"
     }
    ]
   },
@@ -534,6 +536,13 @@
      "seen": "2026-12-06T09:24:36.334Z"
     },
     {
+     "title": "\"هونر\" تستعد لإطلاق هاتف بشاشة قياس 7.5 بوصة وبطارية ضخمة",
+     "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQbjBhOVptdER5cTVka3ZIVGk1SDl5b1NyU1ZBZVUxQ1kwODlobk5GWm1SOExYS3NVcmw5LVZPeDZnNGpDLWY0NmJiNGFWUmtpUWNoMDhVOWVvSHp6MlFoUmF3anhjb2JXV2V1WFpfaFJSVlR4YkctSWFvYlRiRzhXUi1zV2NVamZDbU04dmFxRzVISDFlTWpGM1JIZktHRnpCRzJTQkxjRllIZkRTRGFYRHh6Q3pmSko4N1JrS3BkbUM4R1pPYzlHOWhMZkFQdFh2U2pmZjhPdFRKWTJfamd6OTRWUVJINmYxY0hNQVVaNVFpLUJqbmVCaGJWb3dqRkFIWktHWUYxdEppdWgweE81QWpibjRQZ2hYbVhSbVlaVTJFVGFqUGg0SUFTTVUwOXlSVy0wdDk0Nm16cmJSLVlROUg5N0hFUFljTW9vX0RIWFlDdFJSYVFGa0g5bTZ3a3RaeDhvWU85M29HOV9oaFNOX3ktTkhOQ3lhZWtFVXBQYi1tN0RpVlBEZ2E4ZjNXTGlsOFdUZkJ2LXc5VzFINWIxbVRHTFRFMWpILUlHRnh2U2RsT0hmOEZsRTQ4c2tjVXdDNjdwQkphNGduMlIwS2JLU1hJM27SAdoDQVVfeXFMTjJ2N2pINVRQZWo4Z0F2UUxlNmtSNGZBWTZtMm55bEpWazB5bFhpVkhoMUQwZW9FR00yTF9VRzF5d1ZSaV94RFJVZnZ1OGxaYTk4d0hrckZpZWhZRU5WSjltZVhCQ2dIQkV0aVNxWjlLdnU4UFN4LXBDN29DT2lMS1drXzd6dnVaRkdFbkdfYWltb3JnbkoxTUktamNSM2lrX0xnbjN3NlVyWDMxbGN6VWFwTUFVSHJHb3pnTmJfSE5WTWNQSmtkSXluVktaY0haLTB4QW1LdlVieVRtV1AwMi1rSmNyaGJuY0laNHFmcUlFVHh1UF9lNmZla0NqTFFEbEtNTVJiX0NNc0dwUlg3dVlwS0V6VlZtcjRfR2RsV3ctRG9UeEpoTnZUMWRBMkFWZ2ppUzBZTlRWN2NWM0hUeE55OE11ZWtqLWdIcEp2bTBjTHVmMHdaQmdoZ0hZOUwweDNkYzFEdFBkT1dFZEFHVEhkejNuY0dRZTljU2NhbzUtNzE2b09nUnV5cFlMWWJlNm1GTDVTMkx6TEV6VDRvWjg3YjFhdHRsTG9ha3d6b0d5U1BMemZsUlRzXzVmS20wSU52YlpHZnlGMndvRWNrcmVNZXU5LXFEcGd3?oc=5",
+     "source": "العربية",
+     "time": "2026-12-06T08:00:00.000Z",
+     "seen": "2026-12-06T12:44:36.815Z"
+    },
+    {
      "title": "هل يصعد الذهب على أنقاض أسهم الذكاء الاصطناعي؟.. \"الفيدرالي\" يهدد مكاسبه",
      "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxNMGJmcW5RWjhZOXUyMHpwX2RMTWh3eHVMaG03dk1wWVFKZjBLOENaejY5M0FmS0xwaUZiQkVjclVUMFFpdnZ2OURNa3pINzJOZ2tLXzJWWkdrTmhnam1CN3ZvbTYwWGgycEp4RTl6RHBsWUV5YzNIdklFbUFfQ0dKcFNNd2JtQlljVkZNUFVidm9weElUMFBNRTR4VFpMcXhkVExwRC1PMWxXR0lmQ21QZjF6NF9QcWV6WDZFWU1rYW9BT0hfREw4eTFrd2FaMnpGOFpOSEdxTmh6UnVnZjVwdEsyOWlRVGJyclU4TFdjUEZnQk5LTWNLS0g1MjBkZTdIMmtEQkJLM0ttSDRVbXowUFZucVJhOWNna1N1VUdEZTVwaFYtc0Fnd1ZRRDlBVllMR2J6U1dCUUVuRk5CdW15clRjWWUtWjB2YnRhTnlEZUZKYVZmNkN3aHR0ZkNVTURYSTBrT1pGM0hLRHN0YV83a0pESk5GbmhZcHRMd2F1VUNaekpjZnN0aXl5X3QzaXpNbzhkMXF5alJueElDUV9tRExiazFZTlVyNks1Yk9oSko5dVFrV2FPRExRbl9hS0l6YW5nMEc3MEF6OUN5MWFvLWVWREZhN21sdVJ5bHNKSlFBbDJVcXlNSDRldGpuT01yWDFXeTdZVFBoLVl0YVJ1MzR0UkVkZG83MWR4RFdjRTZ0NERleWt2NVo5ZXhZSXpQMHl4U2FkaVUxaEhQd0t6bUJacGVFbEV0dXZXWnNYRkTSAcYEQVVfeXFMTkNkSFNfZ242bkdWN0pwa0hiVm1kNExmeG9VdGNkdnlPNHdyRHpndmZUdGc3X3BnZ3gzcjBland5bnF3WnJ2aXhFSVE0Yy1MMFhlaFY0azhOMkc4VGd5UU9WSFNYT3dqYWJzaTFOUHhLTFBFR1NFQ0IxNGdQaXlyelRFcXl4REpyYU5hUC13ZmlQZ3h4ZnlVbTBZVVF2SW9GZWhpMGxWNE04OWxoOVgtdlhRQUxWMlRyaFdsMFdfZkZxM0N6dW0wRDBEblJTdmxabm9RcUdXUVB5VUJYb0RtNEN6U3Y0b255Z0gxWHgyaDVmME5lZTVYbF90MjExWmZmRG9NQ3NWSENJUldpRUQxejVTcUJrZFFoem9Lc19WZm5kVVlZcTl5dEU1eFRfZGdCTjhGQzlZSnVHS2tnb1hIR1d0VXdxQkRHelljU0tPTHVJZ3FGaExEN3J1dy1nWW56Ul80TTZvZHp2T2VTazRMcHJZSkdiTGRzYWZTQmFyV3RfSGhXTmZKcHVGamVtbXQwNW1VMkY4c2ppWVhjczJwRzM5MXJlNFJkbjdOTENtbndlb3dHd2psdzZEMU9NSEt2bTVSR0xRV2NhaG53aHVja3JkNkdfcjY3M1BQMlVYV3RqWUo1dmppWFhnUGhDTkgtRkpRVWhIRnFSVnY4ZU1VNTIzU3hmSzBJZF9TY0I3dnlXcHZzSWhLdDIwbmdYQmZZRWE1dFBRUU1MS2drbFc0dGY4cEJuTW5tSzNWSUNNUXJnQWpsV3pn?oc=5",
      "source": "العربية",
@@ -554,14 +563,6 @@
      "source": "BBC عربي",
      "time": "2026-12-06T05:15:39.000Z",
      "seen": "2026-12-06T12:34:36.847Z"
-    },
-    {
-     "title": "بـ8 مليارات دولار.. مصر تعتزم تنفيذ مشروعات رياح جديدة بقدرة 9.9 غيغاواط",
-     "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxQUVJkV0NBU1pTMUJKeTJfTENwbWpnNzVUUFlFUUVId0xsQldubERHOVpyRWwzZ0xkX203NE9aQ25mRzNJc204QldrZENuTi0xRXpwdlJjWEg2S3p6dFJxek14QkxJcVRuQUVaMEZEaDJ6UXBnbmdLOVFPenpxRUxsdklNZE9ldDMwM2JwV2NmN0p3WHd3Vmp3VDBuMmVRZm5feERQZ2swVFpxZ1NBaEVUZTFsamR0WGg0UHVmMXluOXZ6WmtMWDhVT1VTcnloQ3h6RHJnellqWC1ZOG1yOS1GQ08tTHFOUy0wai1jcVVNYm9jT3oyWEV2Nl9jZ04waVhFaWcwSVZCX1NGT3BzcGhlUnZqMDdpRVF5QWlWX0ZtRTN2UWx4REhkbDdJZXBiZkJ2MkdlUFp4Zy1UcS1yd0pEQ3lnQkxzYnJmMlBRNzNVc3RXblpLWVpTMUpaS19yTC1ScU1aVU9ma3BsZ09uQ2VxM0Ezc045UkgyMEpfSjI2SG9nUDJubERWeVFaZFJTNkgzSDU3Q1ZzTlVjbkdoSGdnTEowaTVkWWtOUUx5TGdGZWJFSDNaeHl4WDB1Wk5YQjl3QnRIZVdKbUNlQVlvN1J5d2kyd1J3a0NPaHp2aEhIbno4YUFWU1g0dWFQbzhoWHpheUUzVVZwZUZNbXdPeU1pTjZqYklfME9wWVliU2lhaDUzVEFwUUw4SGR2TDI5UDQwbWdBYk1oWUFub1JnZ2fSAbMEQVVfeXFMTTNjRzdsaDkyQWpidVp0cnFZQ0xKNGJhNy1OYjN0RDBKaE5YMU9YMVh3Nm5OV2EtajF1QTdfaC1Fa0tYRTFTcWs3UXNBTEFxalQ3ZllGZC1XcFJlME95VTFNZmtBb0VESEpWb2hmOFMtc3ZKWHlBb28zekdPWlliX2NKQVNIMXZvX2NuSS1UQ2dJUmZGTmVaZ2FvSjJ4TzBOUlpMdHNGdlZBd1NRYlZTMExPTWFjWExMUTNyRmlBUGVFd3h1ZWpnQS1xWmFfUjlkeldJVGxRZGZRd1E3dmVNaV9PUDUtR3Fyd3JpRzhVR0ZaaDN2d2hSekk3bUhYbXAyWUJySEhTdGFUaUFiS2lnYlJYalFscUNNZzRPdUtYb1hnR2RIN0UtSHhOUWw3RHVzcmM5WHJsV1A3UkV2M3g0dUVRODlMRFh1RmY0TU5nenNUWXBfdmtJNVZpbHlrUjNkUWpmWEF0S291OVQ2Tl9SaFFzUmVHbHFncDREcHR0cXRmekZmaWFTVjZRQndUNmlNalZkUGhjcE1rU21seWF5R09CTHZ0eFlHdmFtdkdObDhmWVpRNjBjaXRBSlNPQjZxWUVRS3RITXNxVWJfTVp1S0o0RHRoX2EzTzREaXB5S2RwZ3JoX0xGZjhueUtKc3ZLS21seHJweHQ2cnA3Q0xjdElqT215a09mTEtsZ2ZQb3NRVkVNeEdyMzF6WnBfMXZhZ2lPbExTRFNfX25paHN0LUZESzA?oc=5",
-     "source": "العربية",
-     "time": "2026-12-06T05:09:00.000Z",
-     "seen": "2026-12-06T08:23:28.706Z",
-     "impact": "يعزز تنفيذ مشروعات الرياح فرص الاستثمار الأجنبي المباشر ويساهم في استدامة إمدادات الطاقة بمصر."
     }
    ]
   }
