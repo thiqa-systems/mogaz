@@ -696,7 +696,7 @@ footer p{margin:0 0 6px}
     var interest, fin;
     if (pay === 0){ fin = P0 * Math.pow(1 + r, n); interest = fin - P0; }
     else { interest = P0 * r * n; fin = P0 + interest; }
-    out.appendChild(el("span", "sub", "إجمالي العائد بعد " + nf(n) + " سنة"));
+    out.appendChild(el("span", "sub", "إجمالي العائد بعد " + (n === 1 ? "سنة" : n === 2 ? "سنتين" : nf(n) + (n >= 3 && n <= 10 ? " سنوات" : " سنة"))));
     big(out, money(interest), "ج.م");
     if (pay > 0) kv(out, "العائد كل " + ({ 12: "شهر", 4: "3 شهور", 1: "سنة" })[pay], money(P0 * r / pay) + " ج.م", true);
     kv(out, "المبلغ في النهاية", money(fin) + " ج.م");
