@@ -170,11 +170,12 @@ export async function updateIndicators(prevAuto = {}, log = console.log, trusted
 export function applyIndicators(items, auto) {
   const map = { "التضخم السنوي (المدن)": "headline", "التضخم الأساسي": "core", "فائدة الإيداع لليلة واحدة": "dep", "فائدة الإقراض لليلة واحدة": "lend" };
   return items.map((it) => {
-    const a = auto[map[it.name]];
+    let a = auto[map[it.name]];
     if (!a || a.value == null) return it;
     const base = parseFloat(String(it.value).replace(/[^\d.]/g, ""));
     if (a.value === base && !a.prev) return it;
     const yr = new Date(a.at).getUTCFullYear();
+    a = { ...a, prev: a.prev ?? (a.value !== base && isFinite(base) ? base : null) };
     const dir = a.prev == null ? "" : a.value < a.prev ? "نزولاً من " : a.value > a.prev ? "صعوداً من " : "دون تغيير عن ";
     const dirEn = a.prev == null ? "" : a.value < a.prev ? "down from " : a.value > a.prev ? "up from " : "unchanged from ";
     const isRate = /فائدة/.test(it.name);
