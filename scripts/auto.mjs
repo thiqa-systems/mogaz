@@ -79,11 +79,11 @@ function articleText(html) {
 export async function updateFood(prev, base, log = console.log) {
   const now = Date.now();
   const items = [];
-  for (const q of ["أسعار السلع الأساسية اليوم", "أسعار السلع الغذائية اليوم مصر"]) {
+  for (const q of ["أسعار السلع الأساسية اليوم", "أسعار السلع الغذائية اليوم مصر", "أسعار السلع اليوم الأرز السكر الزيت", "بوابة أسعار السلع مجلس الوزراء اليوم"]) {
     try { items.push(...parseBing(await getText(bing(q)))); } catch (e) { log("food bing:", e.message); }
   }
   const seen = new Set();
-  const cands = items.filter((i) => /أسعار السلع/.test(i.title) && now - i.time < 36 * 3600e3 && !seen.has(i.url) && seen.add(i.url))
+  const cands = items.filter((i) => /أسعار (?:السلع|المواد الغذائية)/.test(i.title) && now - i.time < 36 * 3600e3 && !seen.has(i.url) && seen.add(i.url))
     .sort((a, b) => b.time - a.time).slice(0, 8);
   log(`food: ${cands.length} candidate articles`);
   const per = {}; const used = [];
@@ -132,15 +132,16 @@ export function extractIndicators(text) {
 }
 const BOUNDS = { headline: [0, 60], core: [0, 60], dep: [3, 40], lend: [3, 40] };
 
-export async function updateIndicators(prevAuto = {}, log = console.log) {
+export async function updateIndicators(prevAuto = {}, log = console.log, trusted = [], windowH = 72) {
   const now = Date.now();
   const items = [];
   const queries = [["b", "معدل التضخم السنوي مصر"], ["b", "التضخم الأساسي البنك المركزي"], ["b", "البنك المركزي سعر الفائدة الإيداع والإقراض"],
-    ["g", '"التضخم السنوي" مصر when:3d'], ["g", '"لليلة واحدة" البنك المركزي المصري when:3d']];
+    ["g", `"التضخم السنوي" مصر when:${Math.ceil(windowH / 24)}d`], ["g", `"لليلة واحدة" البنك المركزي المصري when:${Math.ceil(windowH / 24)}d`]];
   for (const [k, q] of queries) {
     try { items.push(...(k === "b" ? parseBing(await getText(bing(q))) : parseGoogle(await getText(google(q))))); } catch (e) { log("ind feed:", e.message); }
   }
-  const recent = items.filter((i) => now - i.time < 72 * 3600e3);
+  // مصادر مصرية موثوقة فقط (من trusted في feeds.json)، حتى لا نأخذ تضخم دولة أخرى
+  const recent = items.filter((i) => now - i.time < windowH * 3600e3 && (!trusted.length || trusted.some((t) => (i.source || "").includes(t))));
   const votes = {}; // key -> value -> Set(sources)
   for (const i of recent) {
     const r = extractIndicators(i.title + " . " + i.desc);

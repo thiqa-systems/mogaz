@@ -278,7 +278,7 @@ async function main() {
   let autoInd = prev.autoInd || {};
   try {
     if (dueAuto("indicators", 2)) {
-      const r = await updateIndicators(autoInd);
+      const r = await updateIndicators(autoInd, console.log, trusted);
       autoInd = r.auto; autoStatus.indicators = r.status;
       console.log("Indicators:", JSON.stringify(autoInd));
     }
