@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:43:13.278Z",
+ "updated": "2026-12-06T02:53:12.621Z",
  "minute": [
   "شهدت الأسواق المصرية متابعة لأسعار صرف الدولار في البنوك، مع قيام بنك التعمير والإسكان برفع التسهيلات الائتمانية لشركة إنشاءات.",
   "نُشرت تفاصيل مواعيد قطارات القاهرة والإسكندرية إلى جانب إرشادات لحماية المحاصيل الزراعية بالتزامن مع نوة قاسم.",
@@ -10,7 +10,9 @@
   "at": "2026-12-06T02:33:12.977Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-06T02:53:12.621Z"
  },
  "markets": [
   {
@@ -89,9 +91,9 @@
    "id": "btc",
    "name": "بيتكوين",
    "unit": "$",
-   "value": 43717,
-   "change": -3.62,
-   "asOf": "2026-12-06T02:43:11.000Z",
+   "value": 43744,
+   "change": -3.56,
+   "asOf": "2026-12-06T02:54:14.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -138,24 +140,24 @@
    "title": "مصر",
    "items": [
     {
+     "title": "مالك عمرو حارس منتخب مصر للناشئين يكشف دعم مصطفى شوبير له قبل وبعد المباريات: «كان بيتواصل معايا على طول»",
+     "url": "https://www.elbalad.news/7206801",
+     "source": "صدى البلد",
+     "time": "2026-12-06T02:51:09.000Z",
+     "seen": "2026-12-06T02:53:12.621Z"
+    },
+    {
+     "title": "لازم تحط حدود .. عدلي القيعي يُوجّه رسالة لإدارة الأهلي بشأن شروط التعاقد مع اللاعبين",
+     "url": "https://www.elbalad.news/7206798",
+     "source": "صدى البلد",
+     "time": "2026-12-06T02:44:16.000Z",
+     "seen": "2026-12-06T02:53:12.621Z"
+    },
+    {
      "title": "«هيجيلي موجوع» و«تيجي نتراهن».. تامر عاشور يُشعل ثاني حفلات مهرجان الفسطاط الشتوي بحضور جماهيري كبير.. شاهد",
      "url": "https://www.elbalad.news/7206795",
      "source": "صدى البلد",
      "time": "2026-12-06T02:42:40.000Z",
-     "seen": "2026-12-06T02:43:13.278Z"
-    },
-    {
-     "title": "ضيق الوقت .. الزمالك يؤجّل عودة حمد ومحمد السيد للتدريبات الجماعية بعد مواجهة المصري",
-     "url": "https://www.elbalad.news/7206797",
-     "source": "صدى البلد",
-     "time": "2026-12-06T02:40:02.000Z",
-     "seen": "2026-12-06T02:43:13.278Z"
-    },
-    {
-     "title": "خطوة مُرعبة.. نيويورك تايمز: الصين تستخدم سلاحًا فضائيًا لاعتراض صاروخ أرضي",
-     "url": "https://www.elbalad.news/7206794",
-     "source": "صدى البلد",
-     "time": "2026-12-06T02:37:53.000Z",
      "seen": "2026-12-06T02:43:13.278Z"
     },
     {
@@ -246,6 +248,14 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "لقاء سعودي إيراني في الدوحة وسط تهديدات متبادلة باستهداف منشآت في الرياض وصنعاء",
+     "url": "https://www.bbc.com/arabic/articles/c6zxv7en29r8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-06T02:46:23.000Z",
+     "seen": "2026-12-05T11:52:33.800Z",
+     "impact": "قد يثير اهتمام المستثمرين بمتابعة تداعيات التصعيد العسكري على أمن المنشآت النفطية وأسعار الطاقة."
+    },
     {
      "title": "\"أصبح الهواء في مدينتنا ملوثاً إلى درجة أننا نحد من الوقت الذي يقضيه طفلنا البالغ من العمر ثلاث سنوات خارج المنزل\"",
      "url": "https://www.bbc.com/arabic/articles/cxr5gl797mzeo?at_medium=RSS&at_campaign=rss",
@@ -342,13 +352,6 @@
      "source": "Investing.com",
      "time": "2026-12-05T20:00:09.000Z",
      "seen": "2026-12-06T00:13:12.574Z"
-    },
-    {
-     "title": "الجيش الأمريكي ينفذ حكم الإعدام بحق نضال حسن، فما هي قصة أول إعدام ينفّذ منذ عام 1961؟",
-     "url": "https://www.bbc.com/arabic/articles/cwn701m106plo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-05T19:48:57.000Z",
-     "seen": "2026-12-05T19:52:46.503Z"
     }
    ]
   },
@@ -486,6 +489,13 @@
      "impact": "تؤثر قرارات يوتيوب بشأن استبعاد الأغاني المولدة كليًا بالذكاء الاصطناعي على خطط وصانعي المحتوى والمستثمرين في هذا المجال."
     },
     {
+     "title": "الجيش الأمريكي ينفذ حكم الإعدام بحق نضال حسن، فما هي قصة أول إعدام ينفّذ منذ عام 1961؟",
+     "url": "https://www.bbc.com/arabic/articles/cwn701m106plo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-05T19:48:57.000Z",
+     "seen": "2026-12-05T19:52:46.503Z"
+    },
+    {
      "title": "بيروت.. إصابة عشرات من الأمن باحتجاجات حزب الله",
      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNRGowbjBRWTJ2UXc1OFRZU1BhZDNnN3RIWkhyVHV3SU14cUV2d2dESWdCUVRWU01vakt1VVNENVdmOGVnUjFyU0ItdWtfTVpYd0lvV0l6ZENIcTZ0bkVObjR5Yzk2M25ERUhaUWlKLU9ZdVV1VGhMRXNvbWtmcUZfUFpRWlBfMWxlb29iVDliSHV6NXJsM0tONkZkc1JSc2Fvc1BKNkkwcUh1XzBOXzI5dDNMTE8xYTdmX2tfbndtU3FFWFJxZTV6Nk9ENjNaTEZQOFhxWWNLRl9sMFRyQ0NCdGc0TkxiZTR2UzBFYmZwQk9HVjhDYmxmUjA5VXVnQWFzc250UHNRZTRISk5GZktwVjQxMEJ0ellDU1o1UW9WWkxOZm9YNHZKcVZFX094MFJ2ODNPSTZwX3dUR0NfZm5ZS1NWdklLcHcyUHdaQ1BKV0UyS3p4aldCWU1mb0hSUmt2N1gwWkdQYjZpTmdVTC1wM0d5V3Y5cGp4Xy1SYjRMc0R2ZDJTOVRz0gGMA0FVX3lxTE9Gc0ZLS2RubURBcUhwZmZ6NmZtMjdXcVc0WWQxRUZzLXBPTGZQQWI5X0Y3NG1rMV9QdGFpVnM4Q2xqV05MLVJlSGZwQnVlRkpsbVpsVnRHVzZZdHp6YWVkV0MteEVnSFRaTFd3XzBMd3htUzNoT3EzcHVXTnBOaU9rZkRmZWlfYV9rOTZvc1FuWk84MVN6Nk9NenpfU2NtRXRTU0FSa2JNTWZLVl91amVuX1U3SlV1WDRDWFJXT1M1SE9HMzZEa0dGcVQzUlFDWXo2VE4yWUZYd1NyX2F0VmdOQTJRNFowN3BSZFNKNzBCMVNzOHFWelNhdzB4NWJESU1KY1lxNjVEVm13RzFWNWx3NVF2VnRMZlVBNHp0c1hvNDZrRHktVENDR2Rudk5rUGFvQWtNQmhiRGhjVlFISnJMRkpuTjRkTVZKbVc1WUViMjgtOHVfSGZKODNBMDZZeFpoSlZZdFZjdkxhdGNZUGRzZUU1YmotRVprS1hDUkhJS1o4Ulh5V1EwTWM0eg?oc=5",
      "source": "سكاي نيوز عربية",
@@ -507,14 +517,6 @@
      "time": "2026-12-05T19:05:06.000Z",
      "seen": "2026-12-05T15:42:33.575Z",
      "impact": "يهم المستثمرين في مصر لمتابعة تأثير التوترات الأمنية قرب مضيق هرمز على خطوط الملاحة وأسعار النفط عالمياً ومحلياً."
-    },
-    {
-     "title": "الإعلام الحوثي يقول إن التحالف استهدف موقع شركة النفط في صنعاء، ويهدد بضرب برج الفيصلية ومقر شركة أرامكو",
-     "url": "https://www.bbc.com/arabic/articles/c6zxv7en29r8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-05T18:53:27.000Z",
-     "seen": "2026-12-05T11:52:33.800Z",
-     "impact": "قد يثير اهتمام المستثمرين بمتابعة تداعيات التصعيد العسكري على أمن المنشآت النفطية وأسعار الطاقة."
     },
     {
      "title": "من فضيحة \"سيغنال غايت\" إلى البيت الأبيض؟ من هو مايك والتز، المتحدث الجديد باسم ترامب؟",
