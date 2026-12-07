@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:50:03.498Z",
+ "updated": "2026-12-07T17:50:22.975Z",
  "minute": [
   "أصدرت مصر قراراً جمهورياً بتوريد نسب من فائض جهاز مستقبل مصر وعوائد الصندوق السيادي للخزانة العامة، بالتزامن مع تسجيل طروحات البورصة أعلى حصيلة بالجنيه منذ 20 عاماً.",
   "أتاحت وزارة الإسكان وهيئة المجتمعات العمرانية وحدات سكنية بديلة لسكان جزيرة الوراق بمساحات تبدأ من 90 متراً وبنظام مساحة مقابل مساحة.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-07T17:50:03.498Z"
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-07T17:50:22.975Z"
  },
  "markets": [
   {
@@ -31,9 +31,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5729,
-   "change": 0.08,
-   "asOf": "2026-12-07T17:40:05.000Z",
+   "value": 5731,
+   "change": 0.13,
+   "asOf": "2026-12-07T17:41:33.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +42,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6540,
-   "change": 0.08,
-   "asOf": "2026-12-07T17:40:05.000Z",
+   "value": 6544,
+   "change": 0.13,
+   "asOf": "2026-12-07T17:41:33.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +52,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4910,
-   "change": 0.08,
-   "asOf": "2026-12-07T17:40:05.000Z",
+   "value": 4913,
+   "change": 0.13,
+   "asOf": "2026-12-07T17:41:33.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +62,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45829,
-   "change": 0.08,
-   "asOf": "2026-12-07T17:40:05.000Z",
+   "value": 45851,
+   "change": 0.13,
+   "asOf": "2026-12-07T17:41:33.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +73,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3775,
-   "change": -0.23,
-   "asOf": "2026-12-07T17:40:05.000Z",
+   "value": 3776,
+   "change": -0.19,
+   "asOf": "2026-12-07T17:41:33.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,7 +146,7 @@
    "group": "global",
    "value": 1.0873,
    "change": 0.55,
-   "asOf": "2026-12-07T17:49:09.000Z",
+   "asOf": "2026-12-07T17:51:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +155,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 90.5,
-   "change": -1.23,
-   "asOf": "2026-12-07T17:40:03.000Z",
+   "value": 90.43,
+   "change": -1.31,
+   "asOf": "2026-12-07T17:41:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -165,9 +165,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7206,
-   "change": -1.25,
-   "asOf": "2026-12-07T17:50:08.000Z",
+   "value": 7207,
+   "change": -1.24,
+   "asOf": "2026-12-07T17:51:36.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47461,
-   "change": 2.27,
-   "asOf": "2026-12-07T17:50:08.000Z",
+   "value": 47432,
+   "change": 2.2,
+   "asOf": "2026-12-07T17:51:33.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -471,8 +471,8 @@
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-07T15:50:43.930Z",
-   "headlines": 30
+   "at": "2026-12-07T17:51:37.688Z",
+   "headlines": 28
   }
  },
  "sections": [
@@ -480,6 +480,13 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "ارتفاع سعر الدينار الأردني مقابل الجنيه في البنك الأهلي مساء اليوم الإثنين",
+     "url": "https://www.vetogate.com/5786403",
+     "source": "فيتو",
+     "time": "2026-12-07T18:50:07.000Z",
+     "seen": "2026-12-07T17:50:22.975Z"
+    },
     {
      "title": "مقتل وإصابة 92 عنصراً، الجيش اليمني يكشف خسائر الحوثيين خلال الساعات الماضية",
      "url": "https://www.vetogate.com/5786443",
@@ -492,13 +499,6 @@
      "url": "https://www.vetogate.com/5786442",
      "source": "فيتو",
      "time": "2026-12-07T18:41:56.000Z",
-     "seen": "2026-12-07T17:50:03.498Z"
-    },
-    {
-     "title": "ألسن عين شمس تنظم معرضًا خيريًا للملابس مجانًا لدعم طلاب التكافل الاجتماعي وذوي الهمم",
-     "url": "https://www.vetogate.com/5786441",
-     "source": "فيتو",
-     "time": "2026-12-07T18:40:59.000Z",
      "seen": "2026-12-07T17:50:03.498Z"
     },
     {
@@ -523,6 +523,13 @@
      "seen": "2026-12-07T17:30:03.445Z"
     },
     {
+     "title": "أسرة محمد منير: حالته الصحية تتحسن ومازال داخل العناية المركزة",
+     "url": "https://www.elbalad.news/7208944",
+     "source": "صدى البلد",
+     "time": "2026-12-07T17:50:16.000Z",
+     "seen": "2026-12-07T17:50:22.975Z"
+    },
+    {
      "title": "وزير الخارجية ورئيس هيئة الرقابة الإدارية يشهدان توقيع اتفاق بشأن بناء قدرات كوادر الدول الأفريقية بالتعاون مع الوكالة اليابانية للتعاون الدولي",
      "url": "https://www.elbalad.news/7208949",
      "source": "صدى البلد",
@@ -534,13 +541,6 @@
      "url": "https://www.elbalad.news/7208952",
      "source": "صدى البلد",
      "time": "2026-12-07T17:48:43.000Z",
-     "seen": "2026-12-07T17:50:03.498Z"
-    },
-    {
-     "title": "منظمة التجارة البحرية البريطانية: تعرض ناقلة نفط لمقذوف مجهول في مضيق هرمز دون أضرار",
-     "url": "https://www.elbalad.news/7208946",
-     "source": "صدى البلد",
-     "time": "2026-12-07T17:47:44.000Z",
      "seen": "2026-12-07T17:50:03.498Z"
     },
     {
@@ -1236,6 +1236,13 @@
      "seen": "2026-12-07T17:30:03.445Z"
     },
     {
+     "title": "في الجول يكشف عرض كأس الأمم الإفريقية لـ حسام حسن",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yVlRDRlR5OFZWM0ZHc0dWQl9VQm1FVEVVZlBlY050RDBtTzZBdmx1enEwSVRxMW9BSl9CdlpzSWRYSFJwTjBGeUpDNDQtM1Ft0gGjA0FVX3lxTE9HNDVjc0NyXzlURlVOc24waHV3R1VMTGpoZV9nREJZU3FEd1dNTm1fQ0hqZW11ZGt3aFp5UlYtNlh3LW1kNlBncnJGeEM2TUg1YlFSeUN2Nkpmdzg0R0FlUW9TWTR4Z1d5WXdCN0lVWkkyY2pEWGMxSEVxcFdmdWNwbFRjbDFNZVBOY0ZMeUIxZVRFQUdqWkJ3bWFGb2psYzkwZ2RIQjd6T3BveVgybWRmUnVyN2c1MGZsbWVaeTZsVnUyd2d3QXlVazR4My1TQnJkeWpKV1pnZThONVFsQWdCXzNKenE2NEFaQWtrWXNSUDJRc0ZtOHRIWnZEUm5mc3h6dEhFRm55ZHdDOEt2U19COFdJSmV5bGM4cGRBRUdjSVBYQ05GaklkVWhXYlppa0ZmZ0hyQVNOM29raVRKemNMZGEwYm94eGJBVXEwNm4zSEZhYmR4ellXcWg5dUhNd2phSng1MU9zVFJ3ZTJjakluVldDOUFVLXQ4bmQzbm1jM2NId3NEZE9Dai05TDR3V3dYOFFoNWM5ejBwRmNPTGN3T3Vr?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-07T17:11:00.000Z",
+     "seen": "2026-12-07T17:50:22.975Z"
+    },
+    {
      "title": "أزمة المليار جنيه.. الزمالك يكشف حقيقة العجز المالي",
      "url": "https://www.skynewsarabia.com/sport/1909605-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D9%83%D8%B4%D9%81-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D8%B9%D8%AC%D8%B2-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A",
      "source": "سكاي نيوز عربية",
@@ -1262,6 +1269,13 @@
      "source": "اليوم السابع",
      "time": "2026-12-07T15:26:00.000Z",
      "seen": "2026-12-07T17:00:04.418Z"
+    },
+    {
+     "title": "تقييم رسمي للأهلية.. مستقبل قادة مانشستر سيتي تحت التهديد",
+     "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxOZG5YVnY1LXBlSmdGbEh3YVI2YUpmRDE5emF3SkRfdUZZRkNZeDZPd05KYTcyZlZLV0E0U2U1aG5YTHBkUVBBNWV2Yi1HT1ZQaU5YTHZWUmx4ZmluM2p6b1ozdWMzNURPM0k0akFjSUM0STNYQ2kwbXY2LTh4S0lhYjQ5UzZoVEdJYTFSRm9FZVJTLVZaSFItRFlxMnFkeW02SXVoVEphTEVjbFhKZ3dyS1lFb1gxN0hFSmItUnBKR3BBbW1BbUJBV2tLdzFOQy1tRmdjMTcwalg2aUd1ZGIzSHFyRG53TnZiRGdjcG1QcW5fMjVpOXBPX2JTSnFSckRUd01CWlhBNEFZMWMzcHNxZlA5YjJqVHBaeXNjc2ZHSng0SHpzeVJEYTNQTUxLa1FFa3hrYUg0RzNPdFo5aml6WlVScVZXZ2QtbkFqYXUyN0RQYVJBejNDeGpMbzd6c3lDSjhjNVpYSTJXNWVYaDlZZV9TX3VnaDhyVkk5U3YtRlFtc3pKNEJmanNHV3Y2S3lhTVA2TF84QXhhLXhidG55OGllMTR4endPeEhPZnVOUDh5YnRuaWJ3SlFGT0NMZjRJQUdiZFk0bm1KMWtSREo5SVhWNUJBaUhvZHYteU9mLXVHOXdTYkIyWURtWXNvclNsZEh6LWZGLWhPTmE0SkhPLVhEdHJfVTVfWktSa3FVUkdxWE54SEZPSklVQTE2QjAybG9Za2JyQ0ZGVkMxUk5GSXlQQ2ZHdndzLU9FZ1F3?oc=5",
+     "source": "Kooora",
+     "time": "2026-12-07T15:01:23.000Z",
+     "seen": "2026-12-07T17:50:22.975Z"
     },
     {
      "title": "\"أتفقد جدول مانشستر سيتي بالخطأ\".. تصريح عاطفي من رودري قبل مواجهة فريقه السابق",
@@ -1311,25 +1325,22 @@
      "source": "يلاكورة",
      "time": "2026-12-07T14:13:00.000Z",
      "seen": "2026-12-07T15:00:03.551Z"
-    },
-    {
-     "title": "فرصة ضائعة تطلق الشرارة.. أديمي يشارك في السخرية من فيران توريس بتصرف غير متوقع",
-     "url": "https://news.google.com/rss/articles/CBMi1AVBVV95cUxPeFZSQU5ndUI1NF90UWNCMktubkFhT1BBaU80alJCQWgzSzE1aXBpWHNwVXl0Ym9uRnlLWGZRazVpNzYzZ080TjlTVlFjVlprbldIelJfS1ZNTE1sRFdmakNDVVBxSEVXaUxnMGNkaUtMNTNIVGFNWTl4a3B6QjlKZXhUcFFrUVo0ZERaMzFFVnpoSGNUTkhKMEpQbEJ4clpTLWF5T2NoUTBrN1pvSXdqc2dLWGdQSS12Qi0wbW04YWVCNW95aG5OaHg4eGhQdHFrd3pjS0ZLcjh2dW90Zm1YQlk2M1NfOTZ4RjYxZU9mZ1VFbWtDcl9XNmRSRUlKNXZKSHBUNjhtX2xZaTVkMGNCcmFNRDQ1QnFmYU5ybHE2SGM1d3pkdUZKTjhPNm1oeGVkbFZVT2pSRXdPOEFTdWhBR3JFRjNfNTNPUm1KRngyVzNTY0d6aThCSjh2bW81ZC1ubWE2MU9pRzlRTktva3BtajlYNTl1dU5UVVBHZ1JlU0RxMGFJN3NVSWtRYmhWVnJqcHZwRDBndS0ySlZhNWY5Ym82UDJTOEtDRFktZllGZzhIdXhqYVNYMFM3Um9EVWJ6WTF3ZUMzTFFCTWZGbjBQalozSFJFMzdsTzFtaGxGU3UzSGhPaHNEYWpaTkJoMmc2d2RIcTVCRlVpSWt6YmlxdTJOZnNuQkhod2FFR0lRN2NScEp4S2ZMUVJuRHVCSlA0ZlFIUUdqTW05emxxenZPV21malVHU1NTYkFMNi1fWVdOV2ZRb0tYZXhoM09mQ0FscUxMUG1tWFA1WDFzRTRfd0lWa2d6aFBqWnBBR00tQXYxOEltam1fMjhrdkdkOWpuellvNG92M1Iwb2NBdkx4OS12Y2s0a2RaTUFFQTJoNENyMGNSMFRMeWtUQ0p1cHJsMW5YLXZzbF8zSDRIVmZnVl9LNWlzZ1k2NUlPV2Z5MG9ab0Jy?oc=5",
-     "source": "Kooora",
-     "time": "2026-12-07T14:12:59.000Z",
-     "seen": "2026-12-07T16:20:02.600Z"
-    },
-    {
-     "title": "آيزنكوت يسعى إلى توسيع ائتلافه قبل تصويت قد ينهي حكم نتنياهو",
-     "url": "https://www.bbc.com/arabic/articles/cw8r74jv1d0vo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-07T14:12:29.000Z",
-     "seen": "2026-12-07T10:19:07.456Z"
     }
    ],
    "ai": false
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "economy",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "citizen",
+   "feed": "www.bing.com",
+   "error": "no items"
+  }
+ ],
  "marketErrors": []
 }
