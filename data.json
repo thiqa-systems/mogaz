@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:08:28.488Z",
+ "updated": "2026-12-07T00:18:28.253Z",
  "minute": [
   "تنوعت الأخبار المحلية بين متابعة مستجدات أسعار الذهب بالسوق المصري، وانطلاق معرض \"فوود أفريكا\" بمشاركة واسعة، واستجلاء التمويلات المستهدفة لدعم الصناعات الريفية والإسكان.",
   "كما تضمنت القرارات الحكومية متابعة إجراءات التعامل مع الأمطار وإزالة المخالفات العقارية، إلى جانب الإعلان عن تفاصيل صفقة استثمارية في قطاع الطاقة بمحطة جبل الزيت.",
@@ -9,7 +9,9 @@
   "at": "2026-12-06T23:58:28.418Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-07T00:18:28.253Z"
  },
  "markets": [
   {
@@ -29,9 +31,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5813,
-   "change": 1.55,
-   "asOf": "2026-12-06T23:58:28.000Z",
+   "value": 5824,
+   "change": 1.75,
+   "asOf": "2026-12-07T00:08:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -40,9 +42,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6637,
-   "change": 1.55,
-   "asOf": "2026-12-06T23:58:28.000Z",
+   "value": 6649,
+   "change": 1.75,
+   "asOf": "2026-12-07T00:08:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -50,9 +52,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4983,
-   "change": 1.55,
-   "asOf": "2026-12-06T23:58:28.000Z",
+   "value": 4992,
+   "change": 1.75,
+   "asOf": "2026-12-07T00:08:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -60,9 +62,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46504,
-   "change": 1.55,
-   "asOf": "2026-12-06T23:58:28.000Z",
+   "value": 46593,
+   "change": 1.75,
+   "asOf": "2026-12-07T00:08:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -71,9 +73,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3835,
-   "change": 1.37,
-   "asOf": "2026-12-06T23:58:28.000Z",
+   "value": 3842,
+   "change": 1.56,
+   "asOf": "2026-12-07T00:08:29.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -142,9 +144,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0827,
-   "change": 0.13,
-   "asOf": "2026-12-07T00:08:08.000Z",
+   "value": 1.083,
+   "change": 0.16,
+   "asOf": "2026-12-07T00:18:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -153,9 +155,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 91.47,
-   "change": -0.17,
-   "asOf": "2026-12-06T23:58:12.000Z",
+   "value": 91.6,
+   "change": -0.03,
+   "asOf": "2026-12-07T00:02:58.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -174,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46499,
-   "change": 8.09,
-   "asOf": "2026-12-07T00:08:28.000Z",
+   "value": 46513,
+   "change": 8.12,
+   "asOf": "2026-12-07T00:18:36.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -437,6 +439,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "السعودية: اعتداء حوثي يستهدف محطة توليد الكهرباء بجزيرة فرسان",
+     "url": "https://www.vetogate.com/5785944",
+     "source": "فيتو",
+     "time": "2026-12-07T01:08:57.000Z",
+     "seen": "2026-12-07T00:18:28.253Z"
+    },
+    {
      "title": "مواقيت الصلاة، موعد أذان الفجر اليوم الإثنين في القاهرة والمحافظات",
      "url": "https://www.vetogate.com/5780546",
      "source": "فيتو",
@@ -449,13 +458,6 @@
      "source": "فيتو",
      "time": "2026-12-07T01:00:07.000Z",
      "seen": "2026-12-07T00:08:28.488Z"
-    },
-    {
-     "title": "شهيدان ومصابون في غارة إسرائيلية على مدينة غزة (فيديو)",
-     "url": "https://www.vetogate.com/5785943",
-     "source": "فيتو",
-     "time": "2026-12-07T00:56:17.000Z",
-     "seen": "2026-12-06T23:58:28.418Z"
     },
     {
      "title": "صادر بحقه قرار هدم.. مصرع فتاة وإصابة سيدة إثر انهيار أجزاء من عقار قديم بمنطقة اللبان بالإسكندرية",
@@ -542,6 +544,13 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "بعد انخفاض عيار 21 الآن بالمصنعية.. سعر الذهب اليوم الإثنين 7 ديسمبر 2026 بالصاغة",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByT2VRb0xBZWlNdjNEclNadUcySjV2UXNFXzh3Q3NjdllyTy1EZkRsX0pGdGNVX2plTDBKa0FZVU03OEV5S3lVSTlscmtZU3Z1OHhRRGxoSVppT055VWJ3?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-07T00:09:00.000Z",
+     "seen": "2026-12-07T00:18:28.253Z"
+    },
+    {
      "title": "سعر الدولار على مدار الساعة.. 53.87 جنيه شراء الأخضر فى بنك مصر",
      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxOcUVZYUNlN01KR3JVelV0Y2tHdlBDMmRhV3FzLWk5ZHJTSnd0YW1iNndPeHlhWm1FaWtxZ1o1U3dLUVBGdHg5amNCelhsd3F4WkVNOWxXc3dyWlRGYTVUTm1PZkVXaFlqSEEzaDg2VEFHQkowekxMWkRacVFWS2o0cndDUkZpWFVJcmo3c1JFY0ZfUWJKLThxX3h1LWtRamJ2alZ4YUZZZVp1Ri1HdURRbTRxb0lWd3dabTRzMGNRcHRMVFFERXhZUlJMdlpqRVh1eVUxck1xMWZnZ2tWaUM3d0tYZ1BkQ2hCRDlrczRBMkRrcGRkSFlWcVRTVWZCSURiZXJ3emhURlVYNmZhSUQ5TUlfTElQZ2d6TFhDME1VR2tSZnR5SkJxbUVtM2RXVlVQN3YzSlNqa1Q4V3JSWFJaNUFTTUVibnNFOTlKUjdMdktlOFpqSXZIVTczRmdKeWpPWmFQYkZsWFhvQ0g2TVpkWVg3c3JkN0ZQWWI1akNNdGxFZElfQTkwRzdsRDNId0xrVVlj0gGOA0FVX3lxTE4yNGJfb2EzNmMzWm1SWEpxWHJESF9sX1kzQm9Sc3VYVXhTQlFNZFZMSzg5SFBLYVBpeVZVOFlCb3E2dmVNT3JJYjJMeUUyZnRxb25uajI5bmFlNkJUSmNaejR0NFhQVkVpMGxvNkJBUDBDcDVTQzNXVTc2VHJwRk9FSEZXMmRXenpXVzkyOU9sbjhMS0d2dGIwYmZQWHBTNkVKZkxGb2pJUFk2SWNXVlA3Q2Vlc0xaNi1EbEdjTEJuTnRIaG04blR3aVBkaXY3U0hYdEU0d2F4WGV0Q1lDcE8zT3czUkY1YzgxSlhBVjdkS0V4ODUtVzh6alY2c1luTS13UXk0aEI2NWdTMEE0Y2ZHRHJIWXlfd0lrck9EVExYelhnY1huWnpqbWc4aVVRdGNNTGVibVZERlctaUtFa1lnaXRiZDZyVzFSTlFSenlRWS03WHc4UEVObTdISzF6V3lSYnFCbmxxNkh1MXVhbU5kTEhTeHNMUEFmaFQyT1FRajRpcWpKQzlsSXlQZlFR?oc=5",
      "source": "اليوم السابع",
@@ -599,13 +608,6 @@
      "source": "البورصة",
      "time": "2026-12-06T22:15:58.000Z",
      "seen": "2026-12-06T23:38:28.605Z"
-    },
-    {
-     "title": "رسميًا بعد التحرك الجديد.. سعر الدولار مقابل الجنيه المصري اليوم الإثنين 7 ديسمبر 2026 بالبنوك",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RY3lGYlU1WmxMUHBjVTNhYlhIQzNESDBpQ3UyRnp5cFRtbllCZ1NjYTlaZlJpTXRPVGZPTFBqTnBudzBJLU1URFUzTW02TXB2eGVJaHBpd1R6SFhCLUJJ?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-06T22:07:00.000Z",
-     "seen": "2026-12-06T22:18:28.376Z"
     },
     {
      "title": "آيزنكوت يبلّغ الرئيس الإسرائيلي بنجاحه في تشكيل حكومة جديدة",
@@ -754,18 +756,18 @@
    "title": "وظائف",
    "items": [
     {
+     "title": "عاجل.. رابط التقديم على وظائف مترو الأنفاق والمونوريل 2026.. التخصصات المطلوبة وشروط القبول والأوراق اللازمة",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1iTjRydWxLZmlsVy1NN2NsaVZUaVZ3VWJHWEpVUE1uSEJ1a0loenZJcW1xQVBpbU5wWmdwdVFfZm9ReHJx?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-07T00:08:52.000Z",
+     "seen": "2026-12-06T22:58:28.850Z"
+    },
+    {
      "title": "التقديم اليوم.. فرص عمل جديدة بمشروع الضبعة النووي برواتب تصل إلى 30 ألف جنيه",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GQ3RWVkdwaXo4Nk5KQlVMbU1kOEc4YmgxME91dno2RHB1ZkhRUGh4ZENGY3lNbWJVY01aZ3FSZklDeFl2?oc=5",
      "source": "جريدة الدستور",
      "time": "2026-12-06T23:08:06.000Z",
      "seen": "2026-12-06T23:18:28.434Z"
-    },
-    {
-     "title": "عاجل.. رابط التقديم على وظائف مترو الأنفاق والمونوريل 2026.. التخصصات المطلوبة وشروط القبول والأوراق اللازمة",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1iTjRydWxLZmlsVy1NN2NsaVZUaVZ3VWJHWEpVUE1uSEJ1a0loenZJcW1xQVBpbU5wWmdwdVFfZm9ReHJx?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-06T22:45:15.000Z",
-     "seen": "2026-12-06T22:58:28.850Z"
     },
     {
      "title": "وزارة العمل: 195 فرصة عمل جديدة في 16 تخصصًا",
@@ -981,7 +983,7 @@
      "seen": "2026-12-06T23:28:29.058Z"
     },
     {
-     "title": "مقتل فلسطينيين في غارة إسرائيلية استهدفت منزلا بغزة",
+     "title": "إسرائيل تعلن قتل قائد عسكري في حركة حماس بقطاع غزة",
      "url": "https://www.skynewsarabia.com/middle-east/1909364-%D9%85%D9%82%D8%AA%D9%84-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D9%85%D9%86%D8%B2%D9%84%D8%A7-%D8%A8%D8%BA%D8%B2%D8%A9",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-06T23:24:25.000Z",
@@ -1108,6 +1110,13 @@
      "seen": "2026-12-06T21:08:28.607Z"
     },
     {
+     "title": "عاجل: مؤلف الأب الغني يخون أفكاره بعد 6 سنوات..ويبيع كامل حيازاته من البيتكوين",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoRkN3R3MyZnhwZ1pTT0tNd0hZbENKSXkzdGttTDZWS0o4UTJCZ0lvSXZQeHhabmZJeUhFM3NPTkFKS3NpMUNwd1huNkYxS0FEVm40ZEdzZTYyX1JNc1pwUUxEaFlJOUZQM1E?oc=5",
+     "source": "Investing.com",
+     "time": "2026-12-06T19:05:50.000Z",
+     "seen": "2026-12-07T00:18:28.253Z"
+    },
+    {
      "title": "تعرف على أكبر 10 دول في استضافة مراكز البيانات وموقع الدول العربية في السباق",
      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNd1JMMmQxQWdiME1NazZkRFp5bW5TcHV0eW4tYUdBOE1vbW15NlpPejhoVGNYQlJYTmJmYTVmTGx6UXdKaFBWYnJEZXRKSGhOZEowbUdaMGQ5NlhILUc3SmFhQk1xcHBqYWFKa3dUQ1lTSGNyTmhjRHVlWkpXVWp4RmNqYjNHOW1lSXpOdURhRTgyLVB4a0dOSWU0eUdkNWZmYmJsNUF6UUY1YnBuS2tFT1otLWtnaFdvdGtHNGtBNDlRSlRMbmE2RGdVNTZPcWN2dUNybFl2R0RNUUJldV84ZVVad1ZCeXFnbW1ZdWJYXzFYNDY1NjNPaFJHN1JiaUs1UWlDNFRjMWxVTW5DR3dvS3RfLW5oaWVHNDRlWGVWbE1FVW11V19LS05sLVNBRFprbmZqSnltX21ScW9EdFhR?oc=5",
      "source": "الجزيرة نت",
@@ -1162,13 +1171,6 @@
      "source": "الجزيرة نت",
      "time": "2026-12-06T15:38:41.000Z",
      "seen": "2026-12-06T18:17:56.171Z"
-    },
-    {
-     "title": "عاجل: إشارة إيلون ماسك تدفع البيتكوين لصعود 9% اليوم",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tZlN0THlSeU50V0Y5QnYyYVZDTjh4Mkl2bEU4d0tYSG93SlFkbXhVaGpGQ3o2VmFDMnZwcDZ4QjM1TTJ4djRfSE9rbXJFTmVKR0hHZkRLcThlV0tmMUpVXzNhMmc3amp2bzg4VnE5ZEtYakU?oc=5",
-     "source": "Investing.com",
-     "time": "2026-12-06T15:31:00.000Z",
-     "seen": "2026-12-06T21:28:28.514Z"
     }
    ]
   },
