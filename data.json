@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:38:45.470Z",
+ "updated": "2026-12-07T04:48:45.972Z",
  "minute": [
   "تناولت الأخبار المحلية في مصر متابعة أسعار الذهب والدولار وطرح شقق إسكان جديدة بفترات تقسيط تصل إلى 20 عاماً.",
   "كما شهد القطاع العقاري والتنموي بدء تجارب تشغيل المدفن الصحي بأكتوبر وإعلان تفاصيل صفقة استحواذ على محطة جبل الزيت للطاقة.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 8,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-07T04:38:45.470Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-07T04:48:45.972Z"
  },
  "markets": [
   {
@@ -31,9 +31,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5740,
-   "change": 0.28,
-   "asOf": "2026-12-07T04:29:06.000Z",
+   "value": 5749,
+   "change": 0.43,
+   "asOf": "2026-12-07T04:38:42.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +42,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6554,
-   "change": 0.28,
-   "asOf": "2026-12-07T04:29:06.000Z",
+   "value": 6563,
+   "change": 0.43,
+   "asOf": "2026-12-07T04:38:42.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +52,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4920,
-   "change": 0.28,
-   "asOf": "2026-12-07T04:29:06.000Z",
+   "value": 4928,
+   "change": 0.43,
+   "asOf": "2026-12-07T04:38:42.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +62,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45922,
-   "change": 0.28,
-   "asOf": "2026-12-07T04:29:06.000Z",
+   "value": 45990,
+   "change": 0.43,
+   "asOf": "2026-12-07T04:38:42.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +73,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3789,
-   "change": 0.14,
-   "asOf": "2026-12-07T04:29:06.000Z",
+   "value": 3794,
+   "change": 0.29,
+   "asOf": "2026-12-07T04:38:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -83,9 +83,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.34,
-   "change": 0.3,
-   "asOf": "2026-12-07T04:38:08.000Z",
+   "value": 58.33,
+   "change": 0.29,
+   "asOf": "2026-12-07T04:48:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -123,9 +123,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 70,
-   "change": 0.37,
-   "asOf": "2026-12-07T04:38:08.000Z",
+   "value": 69.99,
+   "change": 0.36,
+   "asOf": "2026-12-07T04:48:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,7 +146,7 @@
    "group": "global",
    "value": 1.0824,
    "change": 0.1,
-   "asOf": "2026-12-07T04:39:08.000Z",
+   "asOf": "2026-12-07T04:48:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +155,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 92.98,
-   "change": 1.47,
-   "asOf": "2026-12-07T04:26:53.000Z",
+   "value": 93,
+   "change": 1.5,
+   "asOf": "2026-12-07T04:38:33.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47304,
-   "change": 9.96,
-   "asOf": "2026-12-07T04:39:14.000Z",
+   "value": 47482,
+   "change": 10.38,
+   "asOf": "2026-12-07T04:48:46.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -443,6 +443,27 @@
    "title": "مصر",
    "items": [
     {
+     "title": "للقضاء على قوائم الانتظار.. صحة المنوفية: إجراء 665 عملية وخدمة طبية خلال يوم واحد",
+     "url": "https://www.cairo24.com/2542161",
+     "source": "القاهرة 24",
+     "time": "2026-12-07T05:48:31.000Z",
+     "seen": "2026-12-07T04:48:45.972Z"
+    },
+    {
+     "title": "بعثة بيراميدز تصل القاهرة بعد الفوز على حوريا كوناكري في دوري أبطال إفريقيا",
+     "url": "https://www.cairo24.com/2542327",
+     "source": "القاهرة 24",
+     "time": "2026-12-07T05:47:17.000Z",
+     "seen": "2026-12-07T04:48:45.972Z"
+    },
+    {
+     "title": "للمرة الثالثة على التوالي، النفط يتراجع بفعل مخاوف مرتبطة بزيادة المعروض",
+     "url": "https://www.vetogate.com/5785964",
+     "source": "فيتو",
+     "time": "2026-12-07T05:45:13.000Z",
+     "seen": "2026-12-07T04:48:45.972Z"
+    },
+    {
      "title": "ربيع ياسين يفتح ملف مدرب الأهلي ويكشف رأيه في استمرار سامي قمصان",
      "url": "https://www.vetogate.com/5785916",
      "source": "فيتو",
@@ -457,13 +478,6 @@
      "seen": "2026-12-07T04:18:46.250Z"
     },
     {
-     "title": "التحقيق مع أليس هوانج بطلة فضيحة إنفيديا بوزارة العدل الأمريكية",
-     "url": "https://www.vetogate.com/5785963",
-     "source": "فيتو",
-     "time": "2026-12-07T05:14:29.000Z",
-     "seen": "2026-12-07T04:18:46.250Z"
-    },
-    {
      "title": "مجلس مدينة كفر الدوار بالبحيرة يعلن عن أعمال تعبئة مادة رائحة الغاز اليوم الاثنين بمحطة سيدي شحاتة",
      "url": "https://www.cairo24.com/2542163",
      "source": "القاهرة 24",
@@ -471,18 +485,11 @@
      "seen": "2026-12-07T04:18:46.250Z"
     },
     {
-     "title": "بعثة الأهلي تصل القاهرة بعد الفوز على أسكو دي كارا في الكونفدرالية",
-     "url": "https://www.cairo24.com/2542326",
-     "source": "القاهرة 24",
-     "time": "2026-12-07T05:11:11.000Z",
-     "seen": "2026-12-07T04:18:46.250Z"
-    },
-    {
-     "title": "شركة مياه مطروح.. رفع حالة الطوارئ لشفط تجمعات المياه بالشوارع",
-     "url": "https://www.cairo24.com/2542296",
-     "source": "القاهرة 24",
-     "time": "2026-12-07T05:02:20.000Z",
-     "seen": "2026-12-07T04:08:45.854Z"
+     "title": "زعيم الديمقراطيين في الشيوخ الأمريكي: أخيرا لن يكون نتنياهو رئيسا للوزراء",
+     "url": "https://www.elbalad.news/7208077",
+     "source": "صدى البلد",
+     "time": "2026-12-07T04:38:41.000Z",
+     "seen": "2026-12-07T04:48:45.972Z"
     },
     {
      "title": "حودة بعد مشاركته الغناء مع تامر عاشور: لحظة من أسعد أيام حياتي",
@@ -496,13 +503,6 @@
      "url": "https://www.elbalad.news/7208070",
      "source": "صدى البلد",
      "time": "2026-12-07T04:36:01.000Z",
-     "seen": "2026-12-07T04:38:45.470Z"
-    },
-    {
-     "title": "سقط من الطابق الثالث.. مصرع طـ.فل في جسر السلطان بأسيوط",
-     "url": "https://www.elbalad.news/7208075",
-     "source": "صدى البلد",
-     "time": "2026-12-07T04:34:05.000Z",
      "seen": "2026-12-07T04:38:45.470Z"
     },
     {
@@ -642,12 +642,11 @@
      "seen": "2026-12-07T00:38:28.627Z"
     },
     {
-     "title": "اليوم.. انطلاق «فوود أفريكا» بمشاركة 1400 عارض من 52 دولة",
-     "url": "https://alborsaanews.com/2026/12/07/2011634",
-     "source": "البورصة",
-     "time": "2026-12-06T22:40:15.000Z",
-     "seen": "2026-12-06T23:38:28.605Z",
-     "impact": "يهتم به المستثمرون والعاملون في قطاع الأغذية للاستفادة من فرص الشراكة والعرض المتاحة بالمعرض."
+     "title": "تحرك جديد.. سعر الدولار أمام الجنيه المصري اليوم الاثنين 7 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQTGM1c0lvbGFWeDNmb0VwSzRJbEdwU3pKY0kwdzNlVV9TTVB5dUs0ZGlKM1JPTldVMjFoTkNuYWxkYzZWM3Qxc2hSWFpia2p5ZWVQVG5fUTJZN2VDTEhqQXBGeVVhQTZyU2FNY2RRSVlRZl80dXVJM2NhUWRmRHNLWDgwVHQyWk5jR1hubzdLcnRkOVFFVi0xemxHUHFOM0FqNWVvOGg3eGxYTzhubVlCZC10R285Q2ltR05pa0xKM2htQy1QLWpDWHduRzJsLUdsYVlacFFUSVYyMjRpbWx3YldNUUJ1eWhXbnI2Z19JNXNPSlU1QVJhNUdXamJkVkFra3dndmNoaXZqSUhpUzY2WGRTXzVFRFZ2TGgxcUU1U25aNUxrMFo0QS1qZGx6elNCZDJKSUp4b3Y3M2hVYXBNLVM5VmNKQTU0dGNRNjl6QmdhQVpHdFZibVVva2tTd2d0aGdkY1BWXzBwaGVKdlRmZzRHQWVzWEZlZGZnY28xUE40amFMRlRzajlVZHp2ZzMzWHUwemplZEN3UE4xOW1UUE1UczRSUWZtSTc1c1VvdXZZM2w0Q2dsX29RMGdFVjhMQkNELVZzTlR3c19NU3Nz?oc=5",
+     "source": "الجريدة العقارية",
+     "time": "2026-12-06T22:53:05.000Z",
+     "seen": "2026-12-07T04:48:45.972Z"
     }
    ]
   },
@@ -764,7 +763,7 @@
      "title": "عاجل.. رابط التقديم على وظائف مترو الأنفاق والمونوريل 2026.. التخصصات المطلوبة وشروط القبول والأوراق اللازمة",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1iTjRydWxLZmlsVy1NN2NsaVZUaVZ3VWJHWEpVUE1uSEJ1a0loenZJcW1xQVBpbU5wWmdwdVFfZm9ReHJx?oc=5",
      "source": "جريدة الدستور",
-     "time": "2026-12-07T03:08:52.000Z",
+     "time": "2026-12-07T04:38:52.000Z",
      "seen": "2026-12-06T22:58:28.850Z"
     },
     {
