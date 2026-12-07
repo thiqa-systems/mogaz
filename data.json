@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:50:02.724Z",
+ "updated": "2026-12-07T14:00:03.698Z",
  "minute": [
   "شهدت الأسواق المصرية استقرارًا في سعر صرف الدولار وتراجعًا في أسعار الذهب بمقدار 20 جنيهًا.",
   "حذرت إدارة المرور السائقين من السرعات الزائدة بسبب هطول أمطار خفيفة على الطرق.",
@@ -10,7 +10,9 @@
   "at": "2026-12-07T13:40:02.830Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-07T14:00:03.698Z"
  },
  "markets": [
   {
@@ -19,9 +21,9 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 53.92,
-   "change": 0.26,
-   "asOf": "2026-12-07T13:47:33.000Z",
+   "value": 53.9,
+   "change": 0.22,
+   "asOf": "2026-12-07T13:58:49.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5739,
-   "change": 0.26,
-   "asOf": "2026-12-07T13:40:07.000Z",
+   "value": 5740,
+   "change": 0.28,
+   "asOf": "2026-12-07T13:52:09.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6552,
-   "change": 0.26,
-   "asOf": "2026-12-07T13:40:07.000Z",
+   "value": 6553,
+   "change": 0.28,
+   "asOf": "2026-12-07T13:52:09.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4919,
-   "change": 0.26,
-   "asOf": "2026-12-07T13:40:07.000Z",
+   "value": 4920,
+   "change": 0.28,
+   "asOf": "2026-12-07T13:52:09.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45911,
-   "change": 0.26,
-   "asOf": "2026-12-07T13:40:07.000Z",
+   "value": 45920,
+   "change": 0.28,
+   "asOf": "2026-12-07T13:52:09.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3783,
-   "change": 0,
-   "asOf": "2026-12-07T13:40:07.000Z",
+   "value": 3786,
+   "change": 0.06,
+   "asOf": "2026-12-07T13:52:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -82,9 +84,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.68,
-   "change": 0.89,
-   "asOf": "2026-12-07T13:48:09.000Z",
+   "value": 58.66,
+   "change": 0.86,
+   "asOf": "2026-12-07T13:58:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -122,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 70.13,
-   "change": 0.56,
-   "asOf": "2026-12-07T13:48:09.000Z",
+   "value": 70.11,
+   "change": 0.53,
+   "asOf": "2026-12-07T13:58:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0875,
-   "change": 0.57,
-   "asOf": "2026-12-07T13:49:09.000Z",
+   "value": 1.087,
+   "change": 0.53,
+   "asOf": "2026-12-07T14:02:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 92.35,
-   "change": 0.79,
-   "asOf": "2026-12-07T13:40:07.000Z",
+   "value": 92.32,
+   "change": 0.75,
+   "asOf": "2026-12-07T13:52:01.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46696,
-   "change": 0.62,
-   "asOf": "2026-12-07T13:50:05.000Z",
+   "value": 46702,
+   "change": 0.63,
+   "asOf": "2026-12-07T14:02:08.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -471,25 +473,25 @@
    "title": "مصر",
    "items": [
     {
-     "title": "جامعة قناة السويس توقع مذكرة تفاهم مع جامعة صينية لفتح مسار جديد لاستقدام الطلاب الوافدين",
-     "url": "https://www.elbalad.news/7208630",
+     "title": "نقيب المعلمين يشهد تسليم عقود 4000 معلم جديد بالمنوفية",
+     "url": "https://www.elbalad.news/7208631",
      "source": "صدى البلد",
-     "time": "2026-12-07T13:49:40.000Z",
-     "seen": "2026-12-07T13:50:02.724Z"
+     "time": "2026-12-07T13:57:02.000Z",
+     "seen": "2026-12-07T14:00:03.698Z"
     },
     {
-     "title": "أخبار خدمية| أسعار الذهب والدولار وحالة الطقس اليوم الإثنين",
-     "url": "https://www.elbalad.news/7208611",
+     "title": "نائب محافظ الجيزة يتفقد مشروعات المياه والطرق ويتابع ملف تقنين أراضي الدولة بكرداسة",
+     "url": "https://www.elbalad.news/7208619",
      "source": "صدى البلد",
-     "time": "2026-12-07T13:49:15.000Z",
-     "seen": "2026-12-07T13:50:02.724Z"
+     "time": "2026-12-07T13:52:29.000Z",
+     "seen": "2026-12-07T14:00:03.698Z"
     },
     {
-     "title": "نزع الاستيكر الأصفر للهروب.. القبض على شخص استعرض بدراجته النارية في الجيزة",
-     "url": "https://www.elbalad.news/7208618",
+     "title": "علي صوتك.. أنغام تناشد محمد منير العودة لجمهوره: قلوب لا تتمنى سوى أن تراك بخير",
+     "url": "https://www.elbalad.news/7208628",
      "source": "صدى البلد",
-     "time": "2026-12-07T13:48:59.000Z",
-     "seen": "2026-12-07T13:50:02.724Z"
+     "time": "2026-12-07T13:51:02.000Z",
+     "seen": "2026-12-07T14:00:03.698Z"
     },
     {
      "title": "الأربعاء المقبل.. الإفتاء تستطلع هلال رجب 1448 هـ.. والخميس غرة الشهر فلكيا",
@@ -575,6 +577,20 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "ارتفاع سعر الدولار الأمريكي أمام الجنيه المصري منتصف تعاملات اليوم 7 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPM1VlVkQwdmo5LTBSRTA1Mk1jQUJXX3BHRllHYmdqUDhqTEJ5c1pNeWpNQkFxcXlhMklmNkl0S284MDlmV2ItM3NnUUFwdHpxOGEtQUhDMGJVY2JpY1NyVTBsS2R2T0lWb0J3MzdTdnBBSExrSmdFZFQwWGNEd3BQSmNvN3ItQ3M1cmYxM2J6M0lxcFFNYnFlQ1NCWXAtalZKQWlVQ01GT3lmTmQ4bUN6YkpYWFFrWUYzLU43R3dscEwzQjd2S2g2N3I5S2k1eENMczdHRF9kSi1RaTNMTEJSb2FiN1V3Rm01R3hjMHhMN2JrNzVQNGdVUHJ0U0lFYnBBazNkQXpiS0FlQU9LRU9ucVZiR2NTdS1pZ1RDQVJDQzRnU3lkbUNEamlWSGpHUVFTRDFCZUEwTV9BeFRoOWJINThiaVRndFg2LW1LWi1mYVhwQlNSWWJRb2RNWlc1ekExY2xrRWZ3RFV0anFLY0hIeEpWUG5rbkE3XzhrMnBB?oc=5",
+     "source": "بوابة أخبار اليوم الإلكترونية",
+     "time": "2026-12-07T13:52:01.000Z",
+     "seen": "2026-12-07T14:00:03.698Z"
+    },
+    {
+     "title": "أخبار خدمية| أسعار الذهب والدولار وحالة الطقس اليوم الإثنين",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXXzAyQy10SU9VOFM1ZDMyUU92ZU96Um5DR0p4empmTUYzVHBnVGpzMEYxWjFGVG9RaU9KaVRMR21zd1BsMVBB?oc=5",
+     "source": "صدى البلد",
+     "time": "2026-12-07T13:49:00.000Z",
+     "seen": "2026-12-07T14:00:03.698Z"
+    },
     {
      "title": "تراجع أسعار الذهب في مصر 20 جنيهًا.. تعرف على سعر عيار 21",
      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNOVN1N1VQdzE2YTVFUVNneGJKcXJvcTNOeFZfaDBVTVk4Y3FaQmVsYkh5WFB2cDVudkt4S2RZYndUcVh3Q0VFcUo3VXJJdkNzOG12SU5GTEVieUE5Ty10eHYtaU9zU1ROajJxLXJ0d3N4SDRNdFpwQ3F2YkZtUEYzUVdQN1hOcFp1MGVyc2tCVER2c0kxRnBkT2o2LXRsN3psMXpXR25WV3czXzNZenpuSXNLNTNjbGZscWhZNmsxOF9yMEEwRXotems2S3Rmb1IwSW0zVEp1WE05MWRlZ0xVY0F2YlRCam5EMjFZZXFES2hUX19kMDZiZnZMX2ZjSVYzWVpQLXMtMVVUTUJBUWFWWnpSN3NBaXB5aEJ5OERHbGs?oc=5",
@@ -663,22 +679,6 @@
      "source": "الأهرام اوتو",
      "time": "2026-12-07T12:54:26.000Z",
      "seen": "2026-12-07T13:40:02.830Z"
-    },
-    {
-     "title": "البنك المركزي يجري الاختبار السنوي لخطط الطوارئ وبرنامج استمرارية العمل",
-     "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNcTFxS0tvX0FXa2RJejU1Z1JHeUlMU05TLTdveE1yd0kxZVg2MWZhaVpQUlNmclBlQUwycXJzMEJkTElFdlJIX3pDV1EyYjZhNUUwYVZ6NE5nMGVQT2tDbXJhQ0Q4azdnN200TkQzb3hxWktTMEFOaUhUOXdCR3gzQ21XMnZhUzdTcE92b2NTYXN1aFNvaW9FQlEwQ2tteEJqeWgyRmtZUXk5MEhEM1BBYVp6dzFmZElxR0xoMGNWYnB0Zm5PMmlsbWJVOFN2bVlqTDlLZ0FYdl9veHBYb2ZiMTRxbU5SdjNIZE9LZEtTUTYta0trZ1BpOVhsc0RqTmlRTEE1WUN1UDdCbklobU1ZdWQ5elFPeVhJVjU4a0dIdjN0OFV0eUxZSnBMaFF2Vnk1aUlCcmUyd3hQUGdPZG1oNGg1SmhzTGttRmdXTXNDSkRtM2RiUWNOVkVENUFIVkpkeHRkTFpZdDl0MXQ3OVg5cVc0RkYwelFZOEtUMV85YUhhUTRiODVvTWZCRzhNVVVHX1U2ZFJB?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-12-07T12:43:52.000Z",
-     "seen": "2026-12-07T12:50:02.704Z",
-     "impact": "يهم المتعاملين مع البنوك والمستثمرين لضمان استقرار الخدمات المالية وجاهزية القطاع المصرفي للأزمات."
-    },
-    {
-     "title": "تحديث أسعار العملات اليوم الاثنين 7 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JYTFIQUwxSEVWdkptSW55dEdEZl9mbVN0bFlfaEs4N1psRGZXXzZNb19OejVmcmV6dkdsaHcwZnVsbENuZHYxREt2bVY0TGhLZUM5cTVVRW54bzVH?oc=5",
-     "source": "الوطن",
-     "time": "2026-12-07T12:43:41.000Z",
-     "seen": "2026-12-07T13:00:03.043Z",
-     "impact": "يهم المستوردين والمستهلكين لمتابعة تغييرات أسعار الصرف وتأثيرها المباشر على أسعار السلع."
     }
    ]
   },
@@ -897,6 +897,13 @@
    "title": "عقارات",
    "items": [
     {
+     "title": "وزارة الإسكان تتيح وحدات سكنية بديلة لأهالي جزيرة الوراق",
+     "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxOV2p0X2pXNFNsUlhsa20zeGtqaC1VbEdFS0taMHNrYTBPaENSeXNKeGJNRHJUQVV5TXdkVW1nNkszdUc2Y3IzeWcwUzMtWmlNc0wzdWd3blF2REk2VndvWEVuTEhUTWtoV3dFRGVsVmYzVHpjZjAwYUNieHB0WVRHc3VFUWhrRXFXTG1ibGRsOFlKd0w4MTRiNHEzb2RyZnNiR2Z5cy11aGxoa3JsVldMYmlyNHFyRVgxSE9uczBYd1M5aGNNbGUxRGZPc1JXNDJqR2JhVG95OG82al91blBTemVuYkxuRXBOMGVNeEhsOS1JZk5IZ1JRanFGaWFSV3JHN0o2SEhkRGFQX3VtWWFxNko1YkJXWWR0RGF4SVh2QUhKN3dUcmJhNFNpZnI1RUdrYWdUT1JDZGt4Qk9SY2ttNFViWjFvV1ZCWFV6MV9DZ3RNVTBLVDRPLWdZYUpQN1RyV2RDSnd4MldkZlE4M3VWMmdmaUoxTE56VjQwdmt6WmdyQmdDNmstVTBvZFJ5Rm1WekFfTGxNd3Z0NndWMGZZVUpjelU0RURWbTBSN2NJMlZPZFJkMm9CRW5ER0pQLTYwdVRqR2gxX3Nsd21zVmZSbjlTaW5Ea2Z6QVo2eWNQWGVLck1z0gHfA0FVX3lxTFBLRVFEclI5NkFnRms4T3lpZG54bGhLNTg2Zm40RTIzaW5EcEJZa0tnd3duQkpyMWpjOWhrQmcxdXNhbXIwUEZzNWpNOUJfSWYzbFVRUVQwbHZOdjdXUTBsUTdlTHlyNGk4QnlTb3pScU5JWk9RYUg5aFZYSmlZbmE2cUJyQXdJZzBabTV5T2JVdWI3YzJXd2VOYTdubjU3TFZObHRyV1FZN1hJZ3o1UFhJRWZfNV9RTXlPdFN0SFM0ZWp4RV9wOFNrN05lQXZCc21HX3NzckZPOEN3eWpiZXRzbFBIWlVYVGFSUWJLNGNUUlZyNjJNX2wxa0ZUYVFnczdaeEs4WE9yVGZ5RFZWM0E3NFVWaldDZEhlSnpFWkpiUEVVZWRBWXhSdkhVMmNMSktRNjZCNXA3MnN2QnlheGcyOEREYmRjODdRXzRVdHl1NEEyWFA2NldPNmxmel9FQ1pDaHhBMDkxOUsyamZ4cTJKSkxvaTRJbHlvTWpSMU9GV25zSndqdjh2a3VhR25OT2oxS3RvS3lDOXdwNUxSdXd4TU40dkNVOHJ3NHZfenNrbnMzb0FvM1NyMkdmNjBrRC1uR2UzZ2FrZlA2Q3FOdEpVcmVqMEE0cmd1SXZWOTFV?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-07T13:47:00.000Z",
+     "seen": "2026-12-07T14:00:03.698Z"
+    },
+    {
      "title": "رئيس الإسكان الاجتماعي تستعرض لبناء وحدات سكنية لمنخفضي الدخل مع القطاع الخاص",
      "url": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxOT0dMOEpMZ1F0U0hzMjJ2WU5HYTliV1ctaml5cFdKWHoyaEVNcHlJSUFaUDhUS2pwc0R4UFpmaUN5T2RnUC1kcENNUzJVUjlza0RpSnRWUjhpUDM4NmZJaWxTRkdMOVBGSUZ1aTZHNkxGaVJmUkc0YWphaWR5cmwtcjdiVXltVkZzNDlnQUloTUNrTk01Uzdva0xSMDB6RzVRN2NCQ3huZlY4MjAxZ0JWckFraURYV05TcFNWM0FpVXdEbzRWaVpHdkVaUlNKM3JOd2xWS1RWazNONjNTcFhkbFZZV3JnTllBdHZqM3RKTks3bWFJRllJcTkwWkxNVXRseVJWTzRZeWpFbFlXeTBQdTJLS0JmczFLOWJrSFVnSTY5UFg0MlpMbXZGZlQxdFpuUUk4YktJc2M1ZXVrcGdyb1d2NTR3VXNwYjM2aU9WUUVLQmdfZU52ZjEySlRvNGFoRFJiZlhQVVBPdTRFTldZSmQyVGUwQjV3cW5haGVNV21yTjI2Q0hGVW1YaW1LTThMX0pudGxCbURXZFo2bDZmak9NMW10MzRRc1N3dndkdDhEWXdjY2M3dE9MeEVqRklKTW1idjZ1andLSDE1U1A5WmFIUF9DOThpV2F0Q3dON2dtTy1vRWxFTElfQ2VVVmNnOHVlUDFmNmVlWmt1eVZvWEhDRDZXdWdLX1VqSmxGOWhzQkZUTVBnaVpqOUlXeEhOQTNLeWFiWmd2c2QwcVpnNlVNZTdEcG5vTXBDMWUtVm1oSndZMzltU254V1pBQ1ZsVVlwM3hMSkp3dUExMnNWU0w2dWRXNlVuVEZjaHdQYmNnbFk0aThSRXlGUFkzUQ?oc=5",
      "source": "الهيئة الوطنية للإعلام",
@@ -994,14 +1001,6 @@
      "time": "2026-12-07T08:15:12.000Z",
      "seen": "2026-12-07T08:19:08.204Z",
      "impact": "يعزز التوجه لتأسيس صناديق عقارية وتكنولوجية من إتاحة أدوات استثمارية متنوعة أمام المستثمرين."
-    },
-    {
-     "title": "خبير عقاري: المطورون في ورطة بسبب نقص السيولة.. وتخفيض الأسعار ضرورة",
-     "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxOZkJ5cWQ5RGk5dHF1VUZsLWpTMHl1Nk9vU3VWbXdVMUx6eVRiR1BUVTlEODl3dW9BVVc3MzVCcVE5TjBFSzdvSjVoZG1xVm1OR3JGeFJOazhiVmtEOVZjZVFGbzNrRmgxSHhkWjI3ZzVxQ3FQZVVFY05oQmFLbS1LSlp6eUZFU19SdjczejVKZ2FVckI5WGR6OVBqSkhURHF6ZDlNcWRHQkhUM29rUzNQY05CckdvWkdkU01MNDJwQ2pGeE5BTWpBWnpGN1ZwZDhFZ0dMa21mN2dLMDh2N2hPcFZVUGhZOU1uYlIxVUVMZTNKR2lleTJrZ1ZKeGZxc0ZJQUlnMUZ3cGROZmdfZ2hQazJnSGJ3dVROTFVpcXhma0NlSlRCWVdhRkZUMVBMbGlLUF8wcHlWRlQtX3l4VF91WXdQc2VGaG85ekE1SXhBX0xkV0hjcHlzcDByTmhmLUM0YTNUWnQ4emRXWVdUWXA4dHR1M3RlMVhnU0dvb05aTDRLQVU2MzdnQXE5UDhLXzA5NkxYbTlTSGpGUl9nVVdnY3FySU9NeUF4LTBmdmpmSDJRMEdnbE40T3lhMlNabFJFV3JpWXZfSEdwdno4cFh6cWN4ZTJvSXRsSmRmckxEY2ZqNzlDU2JNYjFPWXdhbHlJTlVjOWlydjdWQVAyeDl3VHh4NmhwU0owTDd6d0paVDZud0JmSl90YkpTdE1FUUNwSG9XckxMb3hmWGY4akNUam1MRFZWckM1QUNwQXdTT09DUdIBxwRBVV95cUxPbzlBSGlkNTFLZUtHQ18xOGZwZTRaMDZ6VVhXUkR3UmYxQl9GT3dJWlZQOW5HeGdhN2pQOWY1S1paMmhaYk11ZV9XUlQyajhMb21QQUh3NG1mUjVqOFl1My1wbDBubG1hcm5VU0V6X0hmRm1KVDc1MnFSX2o3WTZObnZCSUE0U2JneTE3c2tnM05ycXVYLW8ydXE1amlLUjB0QzBvbU1YR2Zsd1Z0VW56b2FXYlphcmxvdm9Bcm1kelYwbHlycjlaTGEtUXhIZ2JQZndaWUh5em9pdldLQVpHLVJfeDFUYmNPTHk1QVloZDBtcldzOWdXblhGekpCZkphM25WY0hKc3V5TW1lU3k2MUFZRS1ORUxWc253cjRmLTF4YzB3TEMteE16RG43SUZvaGItTGVOWmo4endNVlVNTDBnMFhNdW1QQnJpWUhRYUgtNlZubHpwYmRnVTZ6a1BsTE00ZW1HRU5zYlNrMzlyTTZnczl6cUZ3OElhNElOdE9mbk9xdGdHNzRmeWoyUE0xZFlKNDdzdFN4YjhtaG5LSHNKa0pzUXc1cGlPbUd5YXJidV9HNjZZYWJ3ZE9xU25Mb0hTNzdqWWhQMnZ5c3V2cFBjdUN3RmJLbHA5bkNXc05iUm5mN184V3BDcDRiRUNSNDRtMGtyWmdFMXdhUjhLMTZQS1JfWWhQWGxTbndsdjhReVJuYjdULWpuQXFnbDdERWFrN3dlUUd1Sk11endJRzJJS2tBdXdmUmJ2MjQ0QjF0dXFwVXBn?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-07T07:00:00.000Z",
-     "seen": "2026-12-07T07:09:07.495Z",
-     "impact": "تساعد التوقعات بشأن نقص سيولة المطورين وتخفيض الأسعار المشترين في فهم مستجدات تسعير العقارات بالسوق."
     }
    ]
   },
@@ -1262,6 +1261,13 @@
      "seen": "2026-12-07T13:20:02.772Z"
     },
     {
+     "title": "هل انتهت آمال ريال مدريد في الليجا؟ التاريخ الصادم مع مورينيو وزيدان يكشف الحقيقة",
+     "url": "https://news.google.com/rss/articles/CBMi4wVBVV95cUxORk9ITHNDcWI1TWpmd1lRbUZWT0hIYnN1cWpkaVhpRU83NWVBTzRROWFiczFibU5pUXBqb1RYV1h2LVZOdG5vbGtTLV9YUzFOc0Vvd3NYN0owR0tFaDNRNEJFbG9TRHliX1AxUTBSRHZCZDhDa1dPY19zVHFETFVyU2k0UjFZVHlaTWdhd3FHeGcwMmR2ZmJGMTdHeHBYMGptbFZpSXpoZ3Z3anZPazFMRWtRZUh2ZGs3aFhZQkdRRHJwZHUwd0Zob0x5SDlqTnotX09zclpKY0F4eGZtZlBWdjFxOWtrMFhhTWtQMF9EOHNmVzM5WGl3Zjd5aTBBTThpYm1CT2NIVlY4LXRJbHBDNkYteFRVNXVkNll2N0lqM1BCaVM3X0gySktJVkVrU3BPRENFaXFUbjdhT2VNTkY4eTFHVGs2R3FXcXV3SHJaSEMwdVRQMjJscWNOVGJhMUxZSVRwY1ZBUTlCTGlsY2tJY3o3eW1Db3owak5PdHotdWpTeEI3MHhZRVhrOU9yTXpUSFZkWmVpZEtNMjZhT1BIU1FOMjNHZTFoNDVaRVh6TXVMV0J4RGpDc3NpLTQ5aTdOaWZ4VkNTRVdhNEo4SVFlQzRxblRHd3NWbVRvQTZKcENJZkNIcHpCMXBWVW1TTVREN0xJYXhyNDZ1eXI4TW8xWHpKZXk4eWFaZnprYmMwbHdwZHdoc0FuMllrNHBabGdJVGtyMEhnNWI0YVhPYXhTN1VFVkc5Q3VGRHAwSWRUallMZFdGNHdiTWF2YW5yYjEwTjl5QmZnRVpkYXNVLVBlX005VEJHekd0OENDbGlya1pfWGNXQkh6bUszdEEyQk1aTTNNWURCY1FiRmtEOG00aXk0UU5JaUd2bzgxRThHeHdKaGN2aGVwNGZqdVBtTFEtTy03c1BaQU1JaTJ6UWZuUmxYNWJEN0dWRm5MNUxiamUzb1ZvaTZYV1lCaXR4aFEwS0lv?oc=5",
+     "source": "Kooora",
+     "time": "2026-12-07T09:55:24.000Z",
+     "seen": "2026-12-07T14:00:03.698Z"
+    },
+    {
      "title": "الأول منذ 7 سنوات.. سامي قمصان يحقق رقما غائبا مع الأهلي",
      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOUEpZMmNOWjFIb2lTNkNqM04zaDVINEU0QllHS1FzN3Bxc0d5WXcwc0Fqd19zNl9hOUszRW5pMXM1THBGZkoxTFpKMzd4Q2pKdHJHMmdpcmZ0ejkzRExaa2pnSlVvTW9LbURwb0dEckJTZHdDc0FUazB1aEFKOWdKdXhsZlY2eENDVlBQYlJtMVlVNXlMcnBuLW10VXhoV1RXcndJSjlWS3h1ZVpnMkZ5Y2hxVWdwME1UREdSbm16Zzk4QXNNQllmV3J2QXFKWVZJYVcwdVd1N1k1aWc4aVpVQmNfTGl5ZEhoRGVYTGFFSHI3MEs3dy02eXRmWXRYSVJ3czJlUFNIekV5dVhOWFZzQVQtSHVPNzJpQ2tQaG1Yd0hieE8zc3c1MWluZ2RPTE15cjRMLXhGcGdxY2s2SEdKaWRZU2lIU2RNY3R1VXBhZE5qV2piVjdRUFZ2aUk0bkFsdVdjWUdxSzdUakZ5clZNRUpiaEdBcWt5Uk1oTFZRUEZETmd4Y1VhLTdVTzRVaXByUWdMNk8zV1ZQSGlzOHNsYXlhZVFfalNvQzBIemx0SzRURkpJVVl2TjRmNXh2UlhhZ0pOOTJnWmd5THNZS2ZFNXVrR2U5Mk9TWFJnYVlqc9IB5ANBVV95cUxPRjVGRDZsNGFzYTVXV0VKbWRyaDdvbVBsX3FkYmxfVTFndDNQS3Jzb0pSM1dTWkdrUVZPZ0tRdk8tOU9RckRXbEI4OGc4NzVOUEtINVAybWNGSnBHLVYwX2FMMlJOMVM1UGdXN1FySEtqcEpIdTE1NXZlUzRpRlo5cmZJX09tcm9Pb2QzdFBqZmZFVWlPbklLczBNUzlFX3k0R0hlQmdfM0hCSG9UeGNDVDBKWGpydEstN0ZjSlZ3WDg0aU9SclhHWXdtNnJQeXc0cEtTS0xMcXBnZ0F4V0dTTWtad0F1XzBtT2NoOHpCMkxPdmt3RHgyOHdFY1J0N2ZxQlp1bEVFUDV1a2cybUN2ZXA1LU1tS3I1a21uXzkxSnRfWkhhTkVTTnpqaF9Za19GcXltUDViYU1HaVdZZFJrckFiR2RfTWhZY3IyLTIzRzRjU3lTeTN6NTFxOWNqSU14dmJWR0IzbGxrVkFBOWxlTTViYlc5WGJOVExVYTdPaXpkbG5WU2ZDeEdGOXNHVkhaVkdoT0ZEaDd3ZWh2MDZnSVhPSlVfNkFkUThoaGs5SWRCaTJ4WnNCdDBIY1VsVVk0ZWNxenF2SWtiemZ0RHRiZGhkY2d4SWZ1cUlIeGVFajNPNHFi?oc=5",
      "source": "يلاكورة",
@@ -1309,13 +1315,6 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-07T07:46:26.000Z",
      "seen": "2026-12-07T07:59:07.659Z"
-    },
-    {
-     "title": "مواعيد مباريات الإثنين 7 ديسمبر.. الهلال ضد العين وقمة دوري السيدات",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1POFFiNkVqd3JwRzJpNDdFbkdhLWZyQXE0ZVZwNXBjYlMwWlVBc3BGUHVNX1VfTUhUS1BQYy1QMFhoZVAwTks1RnVfMl83Nzlh0gGWBEFVX3lxTE9pZnJ1eGFCcDhOd0V6aUJiR1pHNTJ5VW9FdElwbDBKN1hTOFhMVnpWeTdRd3ZMak1LbFBISXA0bzY0X0Q0TktoeWRMMTgwU3FXVkU2anplMnhNTk5hcWlkYTBKTldWNTRJOEtreEZoNUl3bk1fUHBPRHlNX1pQakRPMkM1Q2NwRUZkdTFXODJVc2lIOEo2Y29HbFY0SFAyYzVXZ2pKLTZ6cHp5Sl9tVTBYM1N1c29QdFFkWmJZWGJfU2w4cUFYUlF3OHNlUE5LYlZlamsxdnhuTDV5VGJFMFJ5cnk4bXp3UHN2UTRtS1UzRWg3UEZ3WVdzWUFGSE43V2ltUHRnWXlRZkRpZUJmeTRhdkxHMVdNeVVjcFpYQTB6MmFNZXhrZWxPVXpSMUV2dF9EWWtyUEFqVmFYc0F1dnhYem90MVB5VXFvdUFfNldyclhrQ2owRW5kb1BBdTJIS0dXc0ZRYWFYY0ZVVDdpRmEwU2k4V3k4SWp2OUZxNGktRXo0R29XbVlnZ21DTTllaDk3SWI2NlZIWHB6OHEzc085aEd3R1AwQmF6V1FfaU1fLVVmS2FSd3JxS0sxZzFqVnA0ckZVcG16NjVsXy1SMWhmOWd2M0hiR05RTmdOcGdPWnMwdUVEVkY4RWptOGJNcE9zcXBXdk94amVXZWhUYlQxaFRDYVQ4Y2pQenZsS2tiYjA0VlhUZw?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-07T07:36:00.000Z",
-     "seen": "2026-12-07T13:50:02.724Z"
     }
    ],
    "ai": false
@@ -1343,12 +1342,7 @@
    "error": "no items"
   },
   {
-   "section": "jobs",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "jobs",
+   "section": "realestate",
    "feed": "www.bing.com",
    "error": "no items"
   },
@@ -1358,7 +1352,12 @@
    "error": "no items"
   },
   {
-   "section": "tech",
+   "section": "world",
+   "feed": "فرانس 24",
+   "error": "HTTP 403"
+  },
+  {
+   "section": "sports",
    "feed": "www.bing.com",
    "error": "no items"
   }
