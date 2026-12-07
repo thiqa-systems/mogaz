@@ -3,6 +3,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { fetchMarkets } from "./markets.mjs";
 import { updateFood, updateIndicators, applyIndicators, jobTrends } from "./auto.mjs";
+import { fetchAiJobs } from "./aijobs.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 const MAX_AGE_H = 36;      // تجاهل ما هو أقدم من ذلك
@@ -290,7 +291,17 @@ async function main() {
   try { trends = jobTrends(prev.jobTrends, sections.find((s) => s.id === "jobs")?.items || []); console.log(`Job trends: ${trends.total} ads, top ${trends.top.slice(0, 3).map((x) => x.ar + ":" + x.n).join(" ")}`); }
   catch (e) { console.warn("Job trends failed:", e.message); }
 
-  const data = { updated: nowIso, minute, ai, markets, indicators, food, autoInd, jobTrends: trends, autoStatus, sections, failed, marketErrors };
+  // وظائف تدريب الذكاء الاصطناعي: كل ساعتين من واجهات الوظائف العامة للشركات
+  let aiJobs = prev.aiJobs || null;
+  try {
+    if (dueAuto("aijobs", 2)) {
+      const r = await fetchAiJobs();
+      if (r.items.length) aiJobs = { at: nowIso, items: r.items, counts: r.counts };
+      autoStatus.aijobs = { ok: !!r.items.length, at: nowIso, ...r.counts, errors: r.errors };
+    }
+  } catch (e) { autoStatus.aijobs = { ok: false, at: nowIso, error: String(e.message || e) }; console.warn("AI jobs failed:", e.message); }
+
+  const data = { updated: nowIso, minute, ai, markets, indicators, food, autoInd, jobTrends: trends, aiJobs, autoStatus, sections, failed, marketErrors };
   await writeFile(new URL("data.json", ROOT), JSON.stringify(data, null, 1) + "\n");
   console.log(`Wrote data.json with ${total} items.`);
 }

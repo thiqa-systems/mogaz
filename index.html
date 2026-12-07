@@ -240,6 +240,11 @@ mark{background:var(--gold-soft);color:inherit;border-radius:3px;padding:0 2px}
 .bar .bt i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,var(--accent),var(--gold))}
 :root[dir="rtl"] .bar .bt i{background:linear-gradient(270deg,var(--accent),var(--gold))}
 .bar b{font-variant-numeric:tabular-nums;min-width:2ch;text-align:end}
+.ajob{display:flex;flex-direction:column;gap:3px;padding:12px 16px;border-top:1px solid var(--line);text-decoration:none}
+.ajob:first-child{border-top:0}
+.ajob b{font-weight:600;line-height:1.5;direction:ltr;text-align:left;unicode-bidi:isolate}
+.ajob .m{direction:ltr;justify-content:flex-start}
+.intro{padding:14px 16px;border-inline-start:4px solid var(--accent)}
 .tips{margin:0;padding-inline-start:20px;display:flex;flex-direction:column;gap:6px;font-size:.95em}
 
 /* المؤشرات */
@@ -402,12 +407,13 @@ footer p{margin:0 0 6px}
   <!-- الوظائف -->
   <section class="view" id="v-jobs" hidden>
     <div><h2 class="h2" data-t="jobsTitle"></h2><p class="sub" data-t="jobsSub"></p></div>
-    <div class="seg" id="jobSeg"><button type="button" data-j="latest" data-t="jLatest"></button><button type="button" data-j="demand" data-t="jDemand"></button><button type="button" data-j="apply" data-t="jApply"></button></div>
+    <div class="seg" id="jobSeg"><button type="button" data-j="latest" data-t="jLatest"></button><button type="button" data-j="ai" data-t="jAi"></button><button type="button" data-j="demand" data-t="jDemand"></button><button type="button" data-j="apply" data-t="jApply"></button></div>
     <div data-jj="latest">
       <label class="search" style="margin-bottom:12px"><span class="sico"></span><input id="jq" type="search" data-tp="searchJobs" autocomplete="off" enterkeyhint="search"><button class="qclr" type="button" hidden></button></label>
       <div class="feed" id="jobsFeed"></div>
     </div>
     <div data-jj="demand" hidden><div class="feed" id="jobsDemand" style="gap:14px"></div></div>
+    <div data-jj="ai" hidden><div class="feed" id="jobsAi" style="gap:14px"></div></div>
     <div data-jj="apply" hidden><div class="feed" id="jobsApply" style="gap:14px"></div></div>
   </section>
 

@@ -40,7 +40,8 @@
       yieldCalc:"العائد الإيجاري", buyPrice:"سعر الشراء", rent:"الإيجار الشهري", costs:"مصاريف سنوية", pctRent:"% من الإيجار", occ:"شهور الإشغال", of12:"من 12",
       needRent:"اكتب السعر والإيجار.", netYield:"صافي العائد السنوي", grossYield:"العائد الإجمالي", netRent:"صافي الإيجار في السنة", payback:"سنين استرداد الثمن", vsDep:"مقابل فائدة الإيداع (%s%)", higher:"أعلى بـ ", lower:"أقل بـ ", pts:" نقطة",
       yieldNote:"المقارنة مع فائدة الإيداع للإيضاح فقط؛ العقار له أيضاً عائد من ارتفاع السعر ومخاطر سيولة مختلفة. ليست نصيحة استثمارية.",
-      jobsTitle:"الوظائف", jobsSub:"أحدث الوظائف والمسابقات، والمطلوب في السوق، ومنين تقدّم.", jLatest:"أحدث الوظائف", jDemand:"المطلوب في السوق", jApply:"قدّم من هنا", searchJobs:"ابحث: محاسب، سائق، مهندس…",
+      jobsTitle:"الوظائف", jobsSub:"أحدث الوظائف والمسابقات، والمطلوب في السوق، ومنين تقدّم.", jLatest:"الأحدث", latestJobsH:"أحدث الوظائف", jDemand:"المطلوب", jApply:"قدّم منين", jAi:"تدريب AI",
+      aiOpenH:"وظائف مفتوحة الآن", aiAr:"عربي أو متاحة في مصر", aiAll:"عن بُعد للجميع", aiCount:"%s وظيفة · تتحدّث كل ساعتين من مواقع الشركات الرسمية", aiEmpty:"الوظائف هتظهر هنا مع التحديث الجاي.", aiPlatH:"منصات تدريب الذكاء الاصطناعي", aiTipsH:"قبل ما تبدأ", searchJobs:"ابحث: محاسب، سائق، مهندس…",
       jobsEmpty:"أخبار الوظائف هتظهر هنا مع التحديث الجاي.", jobsDemandH:"سوق العمل في أرقام (المركز المصري للدراسات الاقتصادية، الربع الأول 2026)", trendsH:"الأكثر طلباً في إعلانات الوظائف الآن", trendsSub:"محسوب آلياً من %s إعلان وخبر وظائف في آخر 30 يوم، ويتحدّث باستمرار.", autoTag:"تحديث آلي", whiteH:"الأكثر طلباً في الوظائف المكتبية", blueH:"الأكثر طلباً في الوظائف الفنية والحرفية", officialH:"منصات رسمية (مجانية)", privateH:"مواقع التوظيف الخاصة", tipsH:"قبل ما تقدّم", srcL:"المصدر: ",
       svcTitle:"خدماتك", svcSub:"أرقام وخطوات لمشاكل البناء والكهرباء والمياه والغاز والضرائب والإسكان الاجتماعي.", emergency:"أرقام الطوارئ", latestFor:"آخر الأخبار", svcNewsH:"أخبار تهم المواطن", noteH:"مهم: ", reviewed:"آخر مراجعة للمعلومات: %s. الأرقام والروابط رسمية، لكن المواعيد والشروط بتتغير، فتأكد من الجهة قبل أي إجراء.",
       savedTitle:"الأخبار المحفوظة", clearAll:"مسح الكل", savedEmpty:"لسه ما حفظتش أخبار. اضغط علامة الحفظ جنب أي خبر عشان ترجعله بعدين.", cleared:"اتمسح المحفوظ",
@@ -76,7 +77,8 @@
       yieldCalc:"Rental yield", buyPrice:"Purchase price", rent:"Monthly rent", costs:"Annual costs", pctRent:"% of rent", occ:"Occupied months", of12:"of 12",
       needRent:"Enter the price and rent.", netYield:"Net annual yield", grossYield:"Gross yield", netRent:"Net rent per year", payback:"Years to recover the price", vsDep:"vs. deposit rate (%s%)", higher:"Higher by ", lower:"Lower by ", pts:" pts",
       yieldNote:"The deposit-rate comparison is illustrative only; property also earns from price growth and carries different liquidity risks. Not investment advice.",
-      jobsTitle:"Jobs", jobsSub:"Latest jobs and competitions, what the market wants, and where to apply.", jLatest:"Latest jobs", jDemand:"In demand", jApply:"Where to apply", searchJobs:"Search (Arabic): محاسب، سائق، مهندس…",
+      jobsTitle:"Jobs", jobsSub:"Latest jobs and competitions, what the market wants, and where to apply.", jLatest:"Latest", latestJobsH:"Latest jobs", jDemand:"In demand", jApply:"Apply", jAi:"AI training",
+      aiOpenH:"Open roles now", aiAr:"Arabic or open in Egypt", aiAll:"Global remote", aiCount:"%s roles · refreshed every 2 hours from companies' official job boards", aiEmpty:"Roles will appear here with the next update.", aiPlatH:"AI training platforms", aiTipsH:"Before you start", searchJobs:"Search (Arabic): محاسب، سائق، مهندس…",
       jobsEmpty:"Job news will appear here with the next update.", jobsDemandH:"The job market in numbers (ECES, Q1 2026)", trendsH:"Most-wanted roles in job ads right now", trendsSub:"Computed automatically from %s job ads and news over the last 30 days, updated continuously.", autoTag:"Auto-updated", whiteH:"Most-wanted white-collar jobs", blueH:"Most-wanted blue-collar jobs", officialH:"Official platforms (free)", privateH:"Private job sites", tipsH:"Before you apply", srcL:"Source: ",
       svcTitle:"Citizen services", svcSub:"Hotlines and steps for building, electricity, water, gas, taxes and social housing.", emergency:"Emergency numbers", latestFor:"Latest news", svcNewsH:"News for citizens", noteH:"Important: ", reviewed:"Information last reviewed: %s. Numbers and links are official, but deadlines and conditions change, so confirm with the authority before acting.",
       savedTitle:"Saved news", clearAll:"Clear all", savedEmpty:"No saved news yet. Tap the bookmark next to any story to come back to it later.", cleared:"Saved list cleared",
@@ -392,7 +394,7 @@
     seg("jobSeg", "data-j", state.jt, "[data-jj]", function(v){ state.jt = v; renderJobs(); });
     var f = $("jobsFeed"); f.textContent = ""; var s = section("jobs"), q = norm(state.jq.trim());
     var items = ((s && s.items) || []).filter(function(i){ return matchQ(i, q); });
-    if (items.length) f.appendChild(sectionBlock(s, items, { lead: !q, q: q, title: t("jLatest") }));
+    if (items.length) f.appendChild(sectionBlock(s, items, { lead: !q, q: q, title: t("latestJobsH") }));
     else emptyState(f, q ? "search" : "brief", q ? t("noResults", state.jq.trim()) : t("jobsEmpty"));
 
     var J = state.jobs; if (!J) return;
@@ -416,6 +418,7 @@
     });
     var src = el("p", "fine"); src.appendChild(document.createTextNode(t("srcL"))); src.appendChild(link(J.insights.source.url, null, L(J.insights.source))); dm.appendChild(src);
 
+    renderAiJobs(J);
     var ap = $("jobsApply"); ap.textContent = "";
     function platCard(title, list, official){
       var c = el("div", "card group"); c.appendChild(el("h2", "h2", title));
@@ -434,6 +437,37 @@
     var ol = el("ul", "tips"); L(J.tips).forEach(function(x){ ol.appendChild(el("li", null, x)); }); tc.appendChild(ol); ap.appendChild(tc);
   }
   bindSearch($("jq"), "jq", renderJobs);
+
+  // ---------- وظائف تدريب الذكاء الاصطناعي ----------
+  state.aiF = "ar";
+  function renderAiJobs(J){
+    var box = $("jobsAi"); box.textContent = "";
+    var A = J.aiTraining || {};
+    var intro = el("div", "card intro"); intro.appendChild(el("p", null, L(A.intro))); intro.firstChild.style.margin = "0"; box.appendChild(intro);
+    var AJ = state.data && state.data.aiJobs, items = (AJ && AJ.items) || [];
+    var c = el("div", "card group"), h = el("h2", "h2"); h.innerHTML = icon("brief"); h.appendChild(document.createTextNode(t("aiOpenH"))); c.appendChild(h);
+    var sg = el("div", "seg"); sg.style.margin = "4px 16px 8px";
+    [["ar", "aiAr"], ["all", "aiAll"]].forEach(function(p){ var b = el("button", null, t(p[1])); b.type = "button"; b.setAttribute("aria-pressed", state.aiF === p[0] ? "true" : "false");
+      b.addEventListener("click", function(){ state.aiF = p[0]; renderAiJobs(J); }); sg.appendChild(b); });
+    c.appendChild(sg);
+    var list = items.filter(function(x){ return state.aiF === "ar" ? x.arabic : !x.arabic; }).filter(function(x){ return safe(x.url); });
+    var sub = el("p", "sub gsub", list.length ? t("aiCount", nf(list.length)) : t("aiEmpty")); c.appendChild(sub);
+    list.forEach(function(x){
+      var a = link(x.url, "ajob"); a.appendChild(el("b", null, x.title));
+      var m = el("span", "m"); m.appendChild(el("span", "src", x.company)); if (x.loc) m.appendChild(el("span", null, x.loc)); if (x.date) m.appendChild(el("span", null, ago(x.date)));
+      a.appendChild(m); c.appendChild(a);
+    });
+    box.appendChild(c);
+    if (A.platforms){
+      var pc = el("div", "card group"); pc.appendChild(el("h2", "h2", t("aiPlatH")));
+      A.platforms.forEach(function(p){ var a = link(p.url, "plat"), ic = el("span", "ico", p.name.charAt(0)), tt = el("span", "tt");
+        tt.appendChild(el("b", null, p.name)); tt.appendChild(el("span", null, L(p))); var g = el("span", "go"); g.innerHTML = icon("link");
+        a.appendChild(ic); a.appendChild(tt); a.appendChild(g); pc.appendChild(a); });
+      box.appendChild(pc);
+    }
+    if (A.tips){ var tc = el("div", "card calc"), th = el("h3"); th.innerHTML = icon("shield"); th.appendChild(document.createTextNode(t("aiTipsH"))); tc.appendChild(th);
+      var ul = el("ul", "tips"); L(A.tips).forEach(function(x){ ul.appendChild(el("li", null, x)); }); tc.appendChild(ul); box.appendChild(tc); }
+  }
 
   // ---------- خدماتك ----------
   function telBtn(c){ var a = el("a", "cbtn call"); a.href = "tel:" + c.tel; a.innerHTML = icon("phone"); a.appendChild(el("b", null, c.tel)); a.appendChild(el("span", null, L(c))); return a; }

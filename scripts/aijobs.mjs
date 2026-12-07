@@ -1,0 +1,65 @@
+// وظائف تدريب الذكاء الاصطناعي (عن بُعد) من واجهات الوظائف العامة الرسمية للشركات: Greenhouse وLever وAshby.
+// هذه واجهات مخصصة لعرض الوظائف على مواقع أخرى. الأولوية للوظائف العربية والمفتوحة لمصر.
+const UA = { "user-agent": "Mozilla/5.0 (compatible; mogaz-bot; +https://thiqa-systems.github.io/mogaz/)", accept: "application/json" };
+
+// [نوع اللوحة، اسمها، الاسم الظاهر، كل الوظائف تدريب ذكاء اصطناعي؟]
+export const BOARDS = [
+  ["gh", "agency", "Meridial (Invisible)", true],
+  ["lever", "weloglobal", "Welo Data", true],
+  ["ashby", "mercor", "Mercor", true],
+  ["gh", "scaleai", "Scale AI", false],
+  ["gh", "prolific", "Prolific", false],
+  ["gh", "toloka", "Toloka", false],
+  ["gh", "invisibletech", "Invisible", false],
+  ["gh", "turing", "Turing", false],
+  ["ashby", "handshake", "Handshake AI", false],
+];
+const AI_RE = /trainer|annotat|evaluat|rlhf|label(?:l)?ing|linguist|language (?:expert|specialist)|red.?team|rater|contributor|freelance|transcri|dialect|tutor|ai (?:expert|specialist|data)|data (?:specialist|contributor)|expert\b/i;
+const STAFF_RE = /\b(?:technical staff|manager|director|head of|recruit|account executive|engineering manager|vp|chief|counsel|sales|marketing|finance|people|talent|operations lead)\b/i;
+// وظائف «للجميع»: عن بُعد عالمياً وبدون لغة أخرى غير الإنجليزية أو العربية
+const REMOTE_RE = /remote|world ?wide|anywhere|global/i;
+const OTHER_LANG_RE = /japanese|korean|chinese|mandarin|cantonese|spanish|portuguese|brazil|latin america|mexic|french|german|italian|dutch|russian|turkish|hindi|urdu|bengali|bangla|indonesian|thai|vietnamese|polish|serbian|swedish|norwegian|danish|finnish|greek|hebrew|persian|farsi|malay|tagalog|filipino|swahili|ukrainian|czech|romanian|hungarian|tamil|telugu|marathi|gujarati|punjabi|kannada|malayalam|catalan|croatian|slovak|bulgarian|lithuanian|latvian|estonian|slovenian|amharic|yoruba|hausa|zulu|afrikaans/i;
+// arabic = وظيفة عربية أو مفتوحة لمن في مصر
+const AR_RE = /arab|egypt|عرب|مصر|cairo|alexandria|levant|gulf|khaleeji|hijazi|maghreb|mena|middle east/i;
+
+function boardUrl(kind, org) {
+  if (kind === "gh") return `https://boards-api.greenhouse.io/v1/boards/${org}/jobs`;
+  if (kind === "lever") return `https://api.lever.co/v0/postings/${org}?mode=json`;
+  return `https://api.ashbyhq.com/posting-api/job-board/${org}`;
+}
+function normalize(kind, j) {
+  if (kind === "gh") return { title: j.title, loc: j.location?.name || "", url: j.absolute_url, date: j.updated_at };
+  if (kind === "lever") return { title: j.text, loc: j.categories?.location || (j.workplaceType === "remote" ? "Remote" : ""), url: j.hostedUrl, date: j.createdAt ? new Date(j.createdAt).toISOString() : null };
+  return { title: j.title, loc: j.location || (j.isRemote ? "Remote" : ""), url: j.jobUrl, date: j.publishedAt };
+}
+
+export async function fetchAiJobs(log = console.log) {
+  const all = [], errors = [];
+  for (const [kind, org, company, allAi] of BOARDS) {
+    try {
+      const r = await fetch(boardUrl(kind, org), { headers: UA, signal: AbortSignal.timeout(20000) });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      const j = await r.json();
+      const list = kind === "lever" ? j : j.jobs || [];
+      let n = 0;
+      for (const x of list) {
+        const it = normalize(kind, x);
+        if (!it.title || !/^https:\/\//.test(it.url || "")) continue;
+        const text = it.title + " " + it.loc;
+        const arabic = AR_RE.test(text);
+        const ai = allAi ? !STAFF_RE.test(it.title) : AI_RE.test(it.title) && !STAFF_RE.test(it.title);
+        if (!ai) continue;
+        if (!arabic && !(REMOTE_RE.test(it.loc + " " + it.title) && !OTHER_LANG_RE.test(it.title))) continue;
+        all.push({ title: it.title.trim().slice(0, 140), company, loc: String(it.loc).trim().slice(0, 60), url: it.url, date: it.date || null, arabic });
+        n++;
+      }
+      log(`aijobs ${company}: ${n}/${list.length}`);
+    } catch (e) { errors.push(company); log(`aijobs ${company} failed: ${e.message}`); }
+  }
+  // العربية أولاً ثم الأحدث، وحد أقصى للعدد حتى يبقى الملف صغيراً
+  const seen = new Set();
+  const items = all.filter((x) => !seen.has(x.url) && seen.add(x.url))
+    .sort((a, b) => (b.arabic - a.arabic) || (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
+  const arabic = items.filter((x) => x.arabic).slice(0, 40), other = items.filter((x) => !x.arabic).slice(0, 40);
+  return { items: [...arabic, ...other], counts: { arabic: items.filter((x) => x.arabic).length, total: items.length }, errors };
+}
