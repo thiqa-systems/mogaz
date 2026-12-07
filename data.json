@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:50:22.737Z",
+ "updated": "2026-12-07T22:00:23.167Z",
  "minute": [
   "شهد القطاع الاقتصادي والعقاري تطورات بارزة تمثلت في إتاحة وحدات سكنية بديلة بجزيرة الوراق وإبرام شراكات استثمارية جديدة.",
   "توقع نقيب الزراعيين تراجع أسعار البطاطس خلال أسبوعين، بالتوازي مع تغيرات جديدة في أسعار الذهب بالسوق المحلي.",
@@ -9,7 +9,9 @@
   "at": "2026-12-07T21:40:22.304Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-07T22:00:23.167Z"
  },
  "markets": [
   {
@@ -30,8 +32,8 @@
    "group": "gold",
    "home": true,
    "value": 5772,
-   "change": 0.84,
-   "asOf": "2026-12-07T21:40:24.000Z",
+   "change": 0.83,
+   "asOf": "2026-12-07T21:51:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -40,9 +42,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6591,
-   "change": 0.84,
-   "asOf": "2026-12-07T21:40:24.000Z",
+   "value": 6589,
+   "change": 0.83,
+   "asOf": "2026-12-07T21:51:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -50,9 +52,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4948,
-   "change": 0.84,
-   "asOf": "2026-12-07T21:40:24.000Z",
+   "value": 4947,
+   "change": 0.83,
+   "asOf": "2026-12-07T21:51:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -60,9 +62,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46180,
-   "change": 0.84,
-   "asOf": "2026-12-07T21:40:24.000Z",
+   "value": 46173,
+   "change": 0.83,
+   "asOf": "2026-12-07T21:51:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,8 +74,8 @@
    "group": "gold",
    "home": true,
    "value": 3803,
-   "change": 0.53,
-   "asOf": "2026-12-07T21:40:24.000Z",
+   "change": 0.52,
+   "asOf": "2026-12-07T21:51:03.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -81,9 +83,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.7,
+   "value": 58.71,
    "change": 0.93,
-   "asOf": "2026-12-07T21:48:09.000Z",
+   "asOf": "2026-12-07T21:58:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -121,9 +123,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 70.18,
+   "value": 70.19,
    "change": 0.63,
-   "asOf": "2026-12-07T21:48:09.000Z",
+   "asOf": "2026-12-07T21:58:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -142,9 +144,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0874,
-   "change": 0.56,
-   "asOf": "2026-12-07T21:50:09.000Z",
+   "value": 1.0872,
+   "change": 0.54,
+   "asOf": "2026-12-07T22:01:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -153,9 +155,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 89.52,
-   "change": -2.3,
-   "asOf": "2026-12-07T21:37:41.000Z",
+   "value": 89.44,
+   "change": -2.39,
+   "asOf": "2026-12-07T21:50:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -174,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47625,
-   "change": 2.62,
-   "asOf": "2026-12-07T21:50:24.000Z",
+   "value": 47667,
+   "change": 2.71,
+   "asOf": "2026-12-07T22:01:27.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1074,8 +1076,8 @@
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-07T20:00:30.573Z",
-   "headlines": 26
+   "at": "2026-12-07T22:01:29.497Z",
+   "headlines": 24
   },
   "aijobs": {
    "ok": true,
@@ -1091,11 +1093,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "اتحاد الكرة يتقدم بشكوى جديدة ضد الإعلامي كريم حسن شحاتة",
-     "url": "https://www.vetogate.com/5786596",
+     "title": "سقوط المقاتلة إف 16 كاد يشعل الحرب، تفاصيل لقاء وزير الخارجية الإيراني مع الإعلامي تاكر كارلسون",
+     "url": "https://www.vetogate.com/5786575",
      "source": "فيتو",
-     "time": "2026-12-07T22:49:12.000Z",
-     "seen": "2026-12-07T21:50:22.737Z"
+     "time": "2026-12-07T23:00:05.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
+    },
+    {
+     "title": "طرق الحفاظ على الوزن مع زيادة الشهية في الشتاء",
+     "url": "https://www.vetogate.com/5786463",
+     "source": "فيتو",
+     "time": "2026-12-07T23:00:05.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
+    },
+    {
+     "title": "مزايا بطاقات فيزا وماستر كارد للخصم الفوري من بنك مصر",
+     "url": "https://www.vetogate.com/5786461",
+     "source": "فيتو",
+     "time": "2026-12-07T23:00:05.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
+    },
+    {
+     "title": "السيدة انتصار السيسي تشهد احتفالية الهلال الأحمر المصري باليوم العالمي للتطوع.. وتكرّم المتطوعين المشاركين في الاستجابة لحادثي الوراق والعياط",
+     "url": "https://www.cairo24.com/2542877",
+     "source": "القاهرة 24",
+     "time": "2026-12-07T22:53:24.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
+    },
+    {
+     "title": "يتاجر في المخدرات.. الداخلية تكذب راوية أب ادعى تلفيق قضية لنجله بالبحيرة",
+     "url": "https://www.cairo24.com/2542874",
+     "source": "القاهرة 24",
+     "time": "2026-12-07T22:50:36.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
     },
     {
      "title": "برشلونة ينافس ميلان على ضم برونو فرنانديز في صيف 2027",
@@ -1105,74 +1135,46 @@
      "seen": "2026-12-07T21:50:22.737Z"
     },
     {
-     "title": "نشأت الديهي يرد على اتهامه بارتباط قناة Ten بالموساد: \"الإخوان فقدوا عقولهم\"",
-     "url": "https://www.cairo24.com/2542870",
-     "source": "القاهرة 24",
-     "time": "2026-12-07T22:40:18.000Z",
-     "seen": "2026-12-07T21:40:22.304Z"
-    },
-    {
-     "title": "إنفيديا ومايكروسوفت وأوبن إيه آي تشكل تحالفًا لتسهيل تبادل البيانات بين وكلاء الذكاء الاصطناعي",
-     "url": "https://www.cairo24.com/2542871",
-     "source": "القاهرة 24",
-     "time": "2026-12-07T22:37:56.000Z",
-     "seen": "2026-12-07T21:40:22.304Z"
-    },
-    {
-     "title": "الأوقاف تواصل فعاليات برنامج «المساجد المحورية» بـ 3655 مسجدًا وتناقش آداب الطريق",
-     "url": "https://www.vetogate.com/5786591",
-     "source": "فيتو",
-     "time": "2026-12-07T22:34:29.000Z",
-     "seen": "2026-12-07T21:40:22.304Z"
-    },
-    {
-     "title": "وكالة إيسنا: رفع 8 ناقلات نفط مرتبطة بإيران من لائحة العقوبات",
-     "url": "https://www.vetogate.com/5786570",
-     "source": "فيتو",
-     "time": "2026-12-07T22:34:28.000Z",
-     "seen": "2026-12-07T21:40:22.304Z"
-    },
-    {
-     "title": "الإكوادور تفكك شبكة لتهريب الكوكايين داخل شحنات موز.. تملك بعضها عائلة الرئيس نوبوا",
-     "url": "https://www.elbalad.news/7209280",
-     "source": "صدى البلد",
-     "time": "2026-12-07T21:46:19.000Z",
-     "seen": "2026-12-07T21:50:22.737Z"
-    },
-    {
-     "title": "مقترح برلماني لتعزيز الأمان المروري بمحطات الأتوبيس الترددي على الطريق الدائري",
-     "url": "https://www.elbalad.news/7209281",
-     "source": "صدى البلد",
-     "time": "2026-12-07T21:45:55.000Z",
-     "seen": "2026-12-07T21:50:22.737Z"
-    },
-    {
-     "title": "أولاش تونا أستبي مازحا: وصول محمد صلاح خطف الأضواء مني في طرابزون",
-     "url": "https://www.elbalad.news/7209278",
-     "source": "صدى البلد",
-     "time": "2026-12-07T21:43:28.000Z",
-     "seen": "2026-12-07T21:50:22.737Z"
-    },
-    {
-     "title": "الأرصاد تكشف خريطة سقوط الأمطار وسرعات الرياح المتوقعة غدا",
-     "url": "https://www.youm7.com/story/2026/12/7/الأرصاد-تكشف-خريطة-سقوط-الأمطار-وسرعات-الرياح-المتوقعة-غدا/7645881",
+     "title": "درجات الحرارة اليوم الثلاثاء 8 ديسمبر 2026.. الصغرى بالقاهرة 10 درجات",
+     "url": "https://www.youm7.com/story/2026/12/8/درجات-الحرارة-اليوم-الثلاثاء-8-ديسمبر-2026-الصغرى-بالقاهرة-10/7646663",
      "source": "اليوم السابع",
-     "time": "2026-12-07T21:41:00.000Z",
-     "seen": "2026-12-07T21:50:22.737Z"
+     "time": "2026-12-07T22:00:00.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
     },
     {
-     "title": "التأمين الصحي يوضح أماكن تقديم خدمات زراعة القوقعة بالمستشفيات",
-     "url": "https://www.youm7.com/story/2026/12/7/التأمين-الصحي-يوضح-أماكن-تقديم-خدمات-زراعة-القوقعة-بالمستشفيات/7646587",
+     "title": "حالة الطقس اليوم الثلاثاء 8 ديسمبر 2026.. أمطار غزيرة ورعدية",
+     "url": "https://www.youm7.com/story/2026/12/8/حالة-الطقس-اليوم-الثلاثاء-8-ديسمبر-2026-أمطار-غزيرة-ورعدية/7646660",
      "source": "اليوم السابع",
-     "time": "2026-12-07T21:22:00.000Z",
-     "seen": "2026-12-07T21:30:22.466Z"
+     "time": "2026-12-07T22:00:00.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
     },
     {
-     "title": "الأرصاد تحذر من انخفاض درجات الحرارة.. والصغرى بالقاهرة تصل لـ 9 درجات",
-     "url": "https://www.youm7.com/story/2026/12/7/الأرصاد-تحذر-من-انخفاض-درجات-الحرارة-والصغرى-بالقاهرة-تصل-لـ/7647105",
+     "title": "مواقيت الصلاة اليوم الثلاثاء 8 ديسمبر 2026 بمحافظات الجمهورية",
+     "url": "https://www.youm7.com/story/2026/12/8/مواقيت-الصلاة-اليوم-الثلاثاء-8-ديسمبر-2026-بمحافظات-الجمهورية/7646380",
      "source": "اليوم السابع",
-     "time": "2026-12-07T21:16:00.000Z",
-     "seen": "2026-12-07T21:20:22.714Z"
+     "time": "2026-12-07T22:00:00.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
+    },
+    {
+     "title": "أخبار التوك شو| تعليق قوي لأحمد موسى على تطوير ميناء السحنة وسر ارتفاع أسعار البطاطس والأرصاد تحذر من تقلبات جوية",
+     "url": "https://www.elbalad.news/7209262",
+     "source": "صدى البلد",
+     "time": "2026-12-07T22:00:00.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
+    },
+    {
+     "title": "عيار 24 عند 6766 جنيها.. تعرف على أسعار الذهب اليوم الثلاثاء",
+     "url": "https://www.elbalad.news/7209205",
+     "source": "صدى البلد",
+     "time": "2026-12-07T22:00:00.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
+    },
+    {
+     "title": "Android Auto يكشف عن واجهة جديدة بـ «ثيم» فاتح وإعدادات سريعة",
+     "url": "https://www.elbalad.news/7209191",
+     "source": "صدى البلد",
+     "time": "2026-12-07T22:00:00.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
     },
     {
      "title": "انتقادات مصرية لمنح بريطانيا اللجوء لـ8 مرتبطين بـ«الإخوان»",
@@ -1194,6 +1196,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "ارتفاع أسعار الذهب في مصر بالتعاملات المسائية.. عيار 21 يقترب من 6 آلاف جنيه",
+     "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOTDRuRWJpVVBuR1NwSDRBbUxiV0RMaWRWUUpfd1U4MkJSbFFJNHlCekx6d29Ca2lXYzRFMmoxMGN1YzFJaXdOTU02XzFoQ3JuTlJYcTJkTFRxVmtNZEt5c09WOWoxamlqeWRWaFNXSlI5cnhjbTljb1VmT3pfTTVQMV83QV90ZlVjV0c4ajBpblluRGFxUTBTLTBQdC1TenJLUm5HUTk0cHhMeHFqNU01QWNuRGFlMXdsTzdIZG53YlVHUXlJM3ZvNDBrSDZWWnRkRmtPX0J6MnpJQklfNkRCSjZvczRwYlRGV1c4d1pnYk14TUZaWVJ3dDB4bldTcUFxVFhySlRTMGRPbzBRdThZNHcwUTdCZGlyWlJkeXM1TmtvWF9TZlViOElpMTJNdVdRb2xwWmhaWG5VT1BteEcxMUJYdWdXdmFnTXRkd0EwM0tOc0JWdGl3SG9VLWRodEwxR2xtcFlwYnRLWjZLYjVnMGI0NDhhTmFMYzg1ZmdfVEc2X0VuU2c?oc=5",
+     "source": "جريدة المال",
+     "time": "2026-12-07T21:50:25.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
+    },
     {
      "title": "«ياس باك» تعتزم إنشاء مصنع باستثمارات مليار جنيه في “غانا”",
      "url": "https://alborsaanews.com/2026/12/07/2011916",
@@ -1293,14 +1302,6 @@
      "source": "صدى البلد",
      "time": "2026-12-07T19:26:00.000Z",
      "seen": "2026-12-07T19:30:22.547Z"
-    },
-    {
-     "title": "سعر الدولار مقابل الجنيه اليوم 7 ديسمبر 2026 في البنوك المصرية",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE03UnppYjFMQ2tZNEFFNV82NjZLbWx2V0pobDJ3YUFObHNzLWRvbEcyOFNFV0tFejgwdTdJZWhjenpRdE9OSnhR?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-07T19:15:00.000Z",
-     "seen": "2026-12-07T19:20:22.427Z",
-     "impact": "يهتم به الأفراد والمستثمرون في مصر لمتابعة أسعار الصرف وتأثيرها على التعاملات المالية والتجارية."
     }
    ]
   },
@@ -1632,6 +1633,27 @@
    "title": "العالم",
    "items": [
     {
+     "title": "صحف إسبانية تنشر تسريبات حول \"دخول أمنيين مغاربة إلى سبتة عشية تدفق المهاجرين\"",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D9%8A%D8%A9/20261207-%D8%B5%D8%AD%D9%81-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A9-%D9%86%D8%B4%D8%B1-%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA-%D8%AF%D8%AE%D9%88%D9%84-%D8%A3%D9%85%D9%86%D9%8A%D9%8A%D9%86-%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D8%A9-%D8%B3%D8%A8%D8%AA%D8%A9-%D8%AA%D8%AF%D9%81%D9%82-%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D9%8A%D9%86",
+     "source": "فرانس 24",
+     "time": "2026-12-07T21:54:37.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
+    },
+    {
+     "title": "إيران تعلن احتراق 4 ناقلات نفط بعد \"اصطدامها بألغام في هرمز\"",
+     "url": "https://www.skynewsarabia.com/middle-east/1909646-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%82-4-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D9%86%D9%81%D8%B7-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85%D9%87%D8%A7-%D8%A8%D8%A3%D9%84%D8%BA%D8%A7%D9%85-%D9%87%D8%B1%D9%85%D8%B2",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-07T21:51:30.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
+    },
+    {
+     "title": "الغلاء ينغص على السوريين فرحتهم بسقوط الأسد ... أين التعافي الاقتصادي؟",
+     "url": "https://www.dw.com/ar/الغلاء-ينغص-على-السوريين-فرحتهم-بسقوط-الأسد-أين-التعافي-الاقتصادي؟/a-80163105?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-07T21:46:00.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
+    },
+    {
      "title": "زيلينسكي: روسيا في أضعف مراحلها \"ميدانيا\" منذ سنوات",
      "url": "https://www.skynewsarabia.com/world/1909644-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A3%D8%B6%D8%B9%D9%81-%D9%85%D8%B1%D8%A7%D8%AD%D9%84%D9%87%D8%A7-%D9%85%D9%8A%D8%AF%D8%A7%D9%86%D9%8A%D8%A7-%D8%B3%D9%86%D9%88%D8%A7%D8%AA",
      "source": "سكاي نيوز عربية",
@@ -1657,13 +1679,6 @@
      "url": "https://www.skynewsarabia.com/middle-east/1909642-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D8%A3%D8%B7%D9%84%D9%82%D9%87-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-07T21:18:21.000Z",
-     "seen": "2026-12-07T21:20:22.714Z"
-    },
-    {
-     "title": "ترامب يرفض اتصال نتنياهو وينفي التوجه لضرب إيران",
-     "url": "https://www.skynewsarabia.com/world/1909641-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B1%D9%81%D8%B6-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%88%D9%8A%D9%86%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D9%88%D8%AC%D9%87-%D9%84%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-07T21:08:56.000Z",
      "seen": "2026-12-07T21:20:22.714Z"
     },
     {
@@ -1695,13 +1710,6 @@
      "seen": "2026-12-07T20:40:22.525Z"
     },
     {
-     "title": "تحقيق لهيومن رايتس ووتش يتهم الإمارات بتدريب مرتزقة كولومبيين انتشروا في السودان",
-     "url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261207-%D9%87%D9%8A%D9%88%D9%85%D9%86-%D8%B1%D8%A7%D9%8A%D8%AA%D8%B3-%D9%88%D9%88%D8%AA%D8%B4-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D9%8A%D9%86-%D9%83%D9%88%D9%84%D9%88%D9%85%D8%A8%D9%8A%D9%8A%D9%86-%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86",
-     "source": "فرانس 24",
-     "time": "2026-12-07T20:18:11.000Z",
-     "seen": "2026-12-07T20:20:23.038Z"
-    },
-    {
      "title": "\"النمر الأبيض\".. سابقة بألمانيا تكشف خطورة استدراج الأطفال في الإنترنت",
      "url": "https://www.dw.com/ar/النمر-الأبيض-سابقة-بألمانيا-تكشف-خطورة-استدراج-الأطفال-في-الإنترنت/a-80163019?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
@@ -1721,13 +1729,6 @@
      "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxNem9rakRwLWsyX0Q1OFE2RWcyUWZVYUd6VnJNSFRfX1BaTDdKSHc3dVBxcGpLSElycVFCaGZvbXNWV1diWUV5aHZMTmUzR2dIeGpNZkdSc2lwZDNCRlh3Sl9pTE1xcmZWSTZlWDFlMkk3Z2Z3NjBlc0dPazktSkNmbXRVS2pYamlnSUpYUVdZbGVEVEZySFNvNE4xeEZkY1gyUzU1cEcwNVV1RW5ROGpHYnVWTTVEN0R5cmNSdE43MjdOcmpaQXhwcl90TWZuNEJkUzVkeW41OGVGcXVhTkhZU1EyTVpha2diY2x0dUFWWnZxRXRaNW1fcmIyWXRqX0t5OEZ0UnZsVFBWcW1iNFhESXdkTmQ1RmdIaXVOTWVtX1NtVnA0c0FCa2xwQVQ2WGJKVkI1dHhDMEt5LTZxVjVIcG5idmpzUFpUUkZKbGZHV3VwX1FtUXhDMEh6WktfSWx6YVJDRU42eFhSRlpUNnBIT1ZkeEMtVEYwdjducDV5SU1ra1BSR0JmVXpOanVNWWdYMHlKakZpeEd4M3VjdENIby05S0NDbE5rcnE1cXZPMmxWT0hoVXdtNFY3czUzSnlSMVBPTTE5ajJnX0N4b290VXEtdERxQzBkMFk4aEdTNWxOeEFhdVZPUXQ4cHlDbDJvOGpFWFNRczR2Q0VSaXZCT1dQTFg5UdIBiwRBVV95cUxOTGQxb0ZuNEJNQUoyaDljTC1JWjJCcjlmZW5lcmFHblNqVEpYZEU5dVFJM0ZoNFN4bDJUdUFUWC15VE5DdHJYbG5PbEZsTjhCSUxkcUZCNUQ3OUZTSTdPVzU4VTI5VXQtaklwaHFacVhlMTBMS1dCdmp2c294S2VkWEo2RmdoWHVjalpvbFZxQ1ZNdzF1MkJNVFB5Nk4wR1NFaElIbzBOSVpqbVZEeU81OUN4azhEN2VuZXFyN2JuSDYwVUhXX3FyalBhd3lqUk5XMmRSZkZ0R004Q3FjbmlWOHZzRmpzN1lvd3F1SS1ubmpkbldsTGxhUHNlcUxraDBuckJ1TVR3RXJ6bndHb0hJblRNX1RwZnEwUjllU1ZfYmRhVUlnQi1lXzZJR2VWUHJ6WEMwOTR0bTVEV1RKWXpQRl9XVXRNQ1BvMmFaZ01wbGV3VHAyOWZIM1VQYjBNS2N2V2UzMFpWbld0RjRULURMbE1uWkItMzFNWnF1X0puZ0VtMmxINmRubDhveXZHTUJ3QXBySVB6V0dXT21Cck1adXJyYXd6NmUwSWM1NEdLV1dSZTI0SG9YcV9LUWhCTGxJdlB4eDVtZHBFZkFCZ0hwenRPSktNRk5sRG1PVEFvT08xVVg1Rl9WWUJweFllTXlsWFZVUXVaRWkwWGR1cnl0WkwxSnhoQlZnSGc4?oc=5",
      "source": "العربية",
      "time": "2026-12-07T18:53:00.000Z",
-     "seen": "2026-12-07T21:10:23.166Z"
-    },
-    {
-     "title": "إيران تعلن احتراق أربع ناقلات نفط في هرمز وتجدّد شروطها لإعادة فتح المضيق",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ub2ZzY2dWc0R1enpPMnZLbjN3eXlROEp4MnI0UFNhUXkzLW9GWVNwenJjZ1BTWXNTZkN4WEhHTDQwbDRLbTNnRjVQeVFXeXpLSDJNVV9lNHlkMWtFZ3fSAWNBVV95cUxOLVJ3V0FKSV8xUllRRG1DTGlOWWctaHpfaWJlWjQ3NlFGVFNrLWxoUnJUTmNMU20xZkJ4M0x2eTJ2cC1TQUdjemtLdGdBQ2Y1MkpRU3ZsWWFqTEhzQnl3ZTJFY0k?oc=5",
-     "source": "BBC",
-     "time": "2026-12-07T18:52:02.000Z",
      "seen": "2026-12-07T21:10:23.166Z"
     }
    ]
@@ -1796,6 +1797,13 @@
      "seen": "2026-12-07T21:00:22.779Z"
     },
     {
+     "title": "مصادر من صنعاء: هجمات المسيرات على مواقع وشخصيات خلقت حالة ذعر",
+     "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxPeDNUUkZQRzhtajdLRFA5MEs0dE5ZdWVQaEh3M1kzZmlERUV6MnVNVjlVMlNYbU5rYjlWWk9SOWN3RlBORlQtUlVmUTFXeUNoVmhpZEZ0WDY4VHE5aVdlVkhBRkZObmhyb1I3SVlVbDdnS0NSRWc5b0lHWTZkcFgycEpmc1NMaFRrMnl1OGktZ0N6WVlhWGc0bEtPcmdkU0FEbTdwMW5uV2Zmd24weWM2X0RBS2FqR2daRHYtNUN2cXRzNVRXcXp3YjNubmpLZllVc01oWlNMSkhuOVE3RnM5VWZqbXBQMUxBX3l5M2hTWUJzZk14Q3NKU3hoX3U5eDVVakJCTTJVRHlGQ1RraUxWOE9jV1h2QTdMWEh6VVhWOTdCWEE2RzZNd3BuZzI2NTR2cTF4M2UtdFYtMEtfLWlHMU9UT01QNXN6ZTBLOVBpbWlLcEd2MDBCNURVeXdXMVBmdVQ2eDlERU9hQmpYVUJMWXBNRVM4RlFXQkkyWFZDbjRwc2ZJeUdMdWUwN2FEeEc2dXo1Y3N1M0thbndnejZTRnBJQmhOMEpxb081NE1VM1NlMldMZVVIYzhMLTJHTkE4N1dFdmRQWkE1MGlVVTRjTVBQcUFwbVl2TWYtd3UwY0pWQkw0Tm5zME5mTzB1dzZudnMzYzNTNkk3SkJpdG1NcUZGblV1NjRJVWdGMUY1Y2PSAZYEQVVfeXFMTTRIMV9FaWFkWHFSelgwQ3dZeWxMS1J5di1tY19uVkxOV2VoeFRfLXEzd0dIRDFQckRmUVB4M05DREI3ZXpiNXBDT3Z0eFJibzRYVXgtaWdCQl9iNloydFVJMDgzbzZSNkYxcG5tTkJYNHR0dUpwekhnY0hCSElKNGxkX011cVBxWnd4Y2RsckFXSEpTc01qWVNDSHM1aFhsVDlQc3FZVjhCVmNXcF9rd2pRZGU3M1RDTG9EbVE1bno3UzFieGJyajFJak84U3R1QjZwMGR6aVc2V2dleGJyakVNQWxMeS1qX2loS2pOWF85TldmQk1jWlo0ejlLUm1CamU3dkRrYjRkT3UxZU85UE8ySkJhS2M1NXA0dnpRTERocHJlUGFZVTJucldLUkktUjBJVTBZbzJKT3RLUDhiRUo0ak9ILWktSzZlTEZ1N0REWUJaTTBRZExvdzFXblhSQmx6ZmltdXZhYUxvNjh0RzNZd29CYjBmaEZBR1pOSzFTVjFucmZWbVh2R2lXRlJuWElPU0ZlRGt2c2VlNzBTVXFiVmptZUY1b0pCUTFQTUowd09fSnNyM05ULTV3UVFfdFZwd2lOWUVnS1drbUxMaUNGYVd3ZEI2aWhoQ0oyRjhvajZzS29LNTVaUi1Qa2k2UXRMejdXZTV3bHFqSW1FOElxQWhfb3g5ZmNueTlQblE1dDNOYXdB?oc=5",
+     "source": "العربية",
+     "time": "2026-12-07T17:42:00.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
+    },
+    {
      "title": "أسرع بـ 100 مرة.. كيف تسرّع تقنية Nuclera تطوير الأدوية بالذكاء الاصطناعي؟",
      "url": "https://www.bbc.com/arabic/watch/cj5y177zy0gxo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -1825,19 +1833,11 @@
      "seen": "2026-12-07T18:00:22.728Z"
     },
     {
-     "title": "شاومي ستطلق ساعة Xiaomi Watch 6 في 10 ديسمبر بهيكل تيتانيوم بقياس 46 ملم",
-     "url": "https://www.tech-wd.com/wd/2026/12/07/%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d8%b3%d8%aa%d8%b7%d9%84%d9%82-%d8%b3%d8%a7%d8%b9%d8%a9-xiaomi-watch-6-%d9%81%d9%8a-10-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-%d8%a8%d9%87%d9%8a%d9%83%d9%84-%d8%aa%d9%8a/",
-     "source": "عالم التقنية",
-     "time": "2026-12-07T16:25:59.000Z",
-     "seen": "2026-12-07T16:30:03.739Z",
-     "impact": "يهتم به مستهلكو التكنولوجيا القابلة للارتداء لمتابعة مواصفات الساعات الذكية الجديدة ومواعيد توفرها."
-    },
-    {
-     "title": "Copilot Code يصل إلى Windows Insiders لبناء تطبيقات دون كتابة الشيفرة",
-     "url": "https://arabhardware.net/news/copilot-code-windows-insiders",
-     "source": "عرب هاردوير",
-     "time": "2026-12-07T16:23:17.000Z",
-     "seen": "2026-12-07T18:00:22.728Z"
+     "title": "حين تصبح الآلة مُصغياً نفسياً.. هل يداوي الذكاء الاصطناعي الوحدة أم يعمّقها؟",
+     "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxQY3ZQSGljajNQdDVyUW8zdzdvNTFuMTJsMjZVbHMtSG1pSDN2bGJ4ZnVlNGNpNk9XZFlNamUxR0xJWDNBd3pLaUtxTDlxc3BiYjMzRjk1Y2xHZ0xPQms4dUxOTGZVZDVxUlJPU0ZXY3NOMGpLUmZXeHhScWdzX2xGNXRBZ29SdmQyMXQ0Z1ZCS3FYdUhXZXBHYlVJOFA1VFRGaUFSbkFGSEVXWE1vem1VcGJ4X05PNEM4eVZ5ZFV6SHdvS21sS21GbzctZTBVZk5oM2dwa0F5MHNhdEFVQm1heGR4Q1RZVUJLUzQ3b2lHbVVrMUxIaEJyWHJkUlJMRUhRSDJoa2wyUF9sSnQwS2V2bTFBenBqV2x2SF96TDIzWk5qaURyOUdXbXJ1LThoR1lEcjVNMlU3dUtwQ2lBNld1b3Z6dHBqazhhd3J4OXEzSFVONGtUWk9XSjVQeXdmQXFtcDhkenBXLUZjQmN4VzIzNVlpeUhuVm1RU3l5MUZ6Z3lMSTBEWU5KNC1xRGs0WklrcExOU2lJZmctY3JLUnduS0NxaVNpdkF5cExNVGRGV2ZaMWtwUUpxNFd5M2NuQ2VaWlJWbTM3Qm5kRGZDaTNvcUZjVjdfQ3dHN1gyMS1MN2xCTnpsaDcwRk5jMVJTTEZLVGVveTJwMlJkOVc5alAwUnNlRGnSAYQEQVVfeXFMT2JURklPOGpNSHhlZFRNbDZuTjcwaHRhX0FYb25XbTZqNmZHaE9nb2Z5TmtibjR4NTBFTnVLRjlDdEpUSnlaTDJ4RE4wckNZenMxY3pnb3FEZTlOcE1rVnZrZE16UlItcUVoUVNwZ2hhMnJ1ak1ua011ZkhkV1VyMzZpUFIydHFYRU94anRlUEtQbzhhaXlHTjZsMlVfY1VDOUwxSlkwNThkQTZEbmNMZk5KaFBvYjZwZklYb0M5V2prZllpVmFYeThqZDlaZWx2aFRfdFVCM2Z6ZXgzRU1LcHBsc2habU95SmcwOTdELVRTMTh1ZUl0WklqbDNXMTNqRDkwdlcybTRzZHRhU3RoVVdkak1uQU0tRXJkdExZeFVLRkYzYkxfMVdDTDRtcXpuT1JfdHM0b1NmMzViVG5LekpKOTE2cHFkWnhEbXkyb2dWR2hqeHFFTnU5V0Rac3NfWFFUTEJ0Z0NCQlVUWFktV0JVZ2JtWFRuZzRsdFlEZWhFeE1wX3pKYlB5WVdzb0hIUkduUTdwUlVfeGh0TlZ3NnJUWWRzb1JQeTF4eDk1LTRsMEgtczJhOFlQMzlpcmYyemc0TTh6c3pickl0VHlQVmxfaklENEU1ZDlYQzF6N1FyNGUycUlIbGtXNmR5ZktYcjc3S0ZtS2wwMTNMMEtzRnJjWTV0?oc=5",
+     "source": "DW.com",
+     "time": "2026-12-07T16:55:26.000Z",
+     "seen": "2026-12-07T22:00:23.167Z"
     }
    ]
   },
@@ -1947,37 +1947,6 @@
    "ai": false
   }
  ],
- "failed": [
-  {
-   "section": "economy",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "citizen",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "citizen",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "citizen",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "jobs",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "tech",
-   "feed": "www.bing.com",
-   "error": "no items"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
