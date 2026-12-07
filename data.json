@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:10:03.088Z",
+ "updated": "2026-12-07T17:20:03.451Z",
  "minute": [
   "أصدرت مصر قراراً جمهورياً بتوريد نسب من فائض جهاز مستقبل مصر وعوائد الصندوق السيادي للخزانة العامة، بالتزامن مع تسجيل طروحات البورصة أعلى حصيلة بالجنيه منذ 20 عاماً.",
   "أتاحت وزارة الإسكان وهيئة المجتمعات العمرانية وحدات سكنية بديلة لسكان جزيرة الوراق بمساحات تبدأ من 90 متراً وبنظام مساحة مقابل مساحة.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 10,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-07T17:10:03.088Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-07T17:20:03.451Z"
  },
  "markets": [
   {
@@ -31,9 +31,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5741,
-   "change": 0.29,
-   "asOf": "2026-12-07T17:00:25.000Z",
+   "value": 5746,
+   "change": 0.39,
+   "asOf": "2026-12-07T17:10:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +42,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6554,
-   "change": 0.29,
-   "asOf": "2026-12-07T17:00:25.000Z",
+   "value": 6561,
+   "change": 0.39,
+   "asOf": "2026-12-07T17:10:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +52,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4921,
-   "change": 0.29,
-   "asOf": "2026-12-07T17:00:25.000Z",
+   "value": 4925,
+   "change": 0.39,
+   "asOf": "2026-12-07T17:10:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +62,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45925,
-   "change": 0.29,
-   "asOf": "2026-12-07T17:00:25.000Z",
+   "value": 45971,
+   "change": 0.39,
+   "asOf": "2026-12-07T17:10:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +73,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3782,
-   "change": -0.02,
-   "asOf": "2026-12-07T17:00:25.000Z",
+   "value": 3786,
+   "change": 0.08,
+   "asOf": "2026-12-07T17:10:03.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +144,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0874,
-   "change": 0.56,
-   "asOf": "2026-12-07T17:10:08.000Z",
+   "value": 1.0872,
+   "change": 0.54,
+   "asOf": "2026-12-07T17:19:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +155,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 90.8,
-   "change": -0.91,
-   "asOf": "2026-12-07T17:00:36.000Z",
+   "value": 90.6,
+   "change": -1.12,
+   "asOf": "2026-12-07T17:10:03.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -165,9 +165,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7225,
-   "change": -0.99,
-   "asOf": "2026-12-07T17:10:31.000Z",
+   "value": 7224,
+   "change": -1.01,
+   "asOf": "2026-12-07T17:20:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47503,
-   "change": 2.36,
-   "asOf": "2026-12-07T17:10:33.000Z",
+   "value": 47478,
+   "change": 2.3,
+   "asOf": "2026-12-07T17:20:05.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -481,24 +481,31 @@
    "title": "مصر",
    "items": [
     {
-     "title": "النيابة العامة تطلق خدمات إلكترونية جديدة للمحامين.. تعرف على التفاصيل",
-     "url": "https://www.cairo24.com/2542716",
+     "title": "بوتشيتينو: آمل أن نصل في الوقت المحدد لخوض اللقاء أمام لايبزيج",
+     "url": "https://www.cairo24.com/2542718",
      "source": "القاهرة 24",
-     "time": "2026-12-07T18:08:30.000Z",
-     "seen": "2026-12-07T17:10:03.088Z"
+     "time": "2026-12-07T18:18:15.000Z",
+     "seen": "2026-12-07T17:20:03.451Z"
+    },
+    {
+     "title": "الأرصاد تكشف موعد بداية فصل شتاء 2026",
+     "url": "https://www.cairo24.com/2542720",
+     "source": "القاهرة 24",
+     "time": "2026-12-07T18:13:22.000Z",
+     "seen": "2026-12-07T17:20:03.451Z"
+    },
+    {
+     "title": "حسام المندوه: الزمالك الوحيد في مصر الذي يعلن ميزانية قطاع كرة القدم",
+     "url": "https://www.cairo24.com/2542717",
+     "source": "القاهرة 24",
+     "time": "2026-12-07T18:12:45.000Z",
+     "seen": "2026-12-07T17:20:03.451Z"
     },
     {
      "title": "حسام المندوه يحسم الجدل حول نسبة الزمالك في شركة الكرة وشروط دخول المستثمرين",
      "url": "https://www.vetogate.com/5786423",
      "source": "فيتو",
      "time": "2026-12-07T18:08:25.000Z",
-     "seen": "2026-12-07T17:10:03.088Z"
-    },
-    {
-     "title": "أسماك تتفوق على السردين في فيتامين د.. والتروتة تتصدر بـ5 أضعاف",
-     "url": "https://www.cairo24.com/2542715",
-     "source": "القاهرة 24",
-     "time": "2026-12-07T18:07:58.000Z",
      "seen": "2026-12-07T17:10:03.088Z"
     },
     {
@@ -509,32 +516,25 @@
      "seen": "2026-12-07T17:10:03.088Z"
     },
     {
-     "title": "تأجيل محاكمة 6 متهمين في واقعة أم الحويطات إلى فبراير المقبل",
-     "url": "https://www.cairo24.com/2542713",
-     "source": "القاهرة 24",
-     "time": "2026-12-07T18:06:14.000Z",
-     "seen": "2026-12-07T17:10:03.088Z"
+     "title": "اعرف كيفية إخراج زكاة الزروع ونصابها بالأوزان القديمة والحديثة",
+     "url": "https://www.elbalad.news/7208915",
+     "source": "صدى البلد",
+     "time": "2026-12-07T17:19:17.000Z",
+     "seen": "2026-12-07T17:20:03.451Z"
     },
     {
-     "title": "جولة ميدانية لمحافظ بورسعيد لمتابعة أعمال التطوير «تعاونيات الجيزة» و«علي طاقة شمسية»",
-     "url": "https://www.elbalad.news/7208873",
+     "title": "توتر في بيروت| حزب الله يغلق طريق ساحة الشهداء بـ \"عوائق حديدية\".. وحشد على طريق المطار",
+     "url": "https://www.elbalad.news/7208909",
      "source": "صدى البلد",
-     "time": "2026-12-07T17:09:46.000Z",
-     "seen": "2026-12-07T17:10:03.088Z"
+     "time": "2026-12-07T17:19:07.000Z",
+     "seen": "2026-12-07T17:20:03.451Z"
     },
     {
-     "title": "انسحبوا.. خالد الغندور يصعّد ضد مجلس الزمالك ويسأل عن مستحقات اللاعبين",
-     "url": "https://www.elbalad.news/7208886",
+     "title": "سمية الخشاب تودع هاني مهنا وتدعو له بالرحمة والمغفرة",
+     "url": "https://www.elbalad.news/7208912",
      "source": "صدى البلد",
-     "time": "2026-12-07T17:08:01.000Z",
-     "seen": "2026-12-07T17:10:03.088Z"
-    },
-    {
-     "title": "أعلى رتبة شيعية.. منح المرشد الإيراني سلطة إصدار الفتاوى وإعلان الجهاد",
-     "url": "https://www.elbalad.news/7208900",
-     "source": "صدى البلد",
-     "time": "2026-12-07T17:07:13.000Z",
-     "seen": "2026-12-07T17:10:03.088Z"
+     "time": "2026-12-07T17:19:07.000Z",
+     "seen": "2026-12-07T17:20:03.451Z"
     },
     {
      "title": "سفير الصين: فرص واسعة للتعاون مع مصر فى تبادل التقنيات الطبية وتدريب الكوادر",
@@ -584,6 +584,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "رحيل هاني مهنا، الموسيقار الذي جدّد صوت الطرب الشرقي",
+     "url": "https://www.bbc.com/arabic/articles/ckm2m9r931q3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-07T17:08:14.000Z",
+     "seen": "2026-12-07T17:10:03.088Z"
+    },
     {
      "title": "أسعار الذهب اليوم الاثنين 7 ديسمبر 2026 في مصر.. عيار 21 يرتفع 10 جنيهات",
      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxQdVdEdUZuYU1oNTVYTkxWOGs1SzFnRWxNcVQ5N2UwZTdJdzJ3V2N2dTVsRFktVV9BV09KZ0lEbjkwLWZsdGtlU2hmc3ViLTl4a2ZZNnVJOUlKY05sQ09QVFdfX3ZlZ08yUWJhSlBaeDJjY1RoeXIxRGJtS0lYWGdEc2pIbXhmX1dsdzFSbFJWRHYySWk0ZE55cEZla040OWVpaUpJcDJyS1FBU0x5WXF5blZuSUFrTXpkZHB1ZDBLYmRseHE1M3p1YXZzYXhoWkhHWTJLTFpmY0JfUV8yeFlnM2FaTUttZXpSMXI4R2RFMTJJdWtvLXU2aXFCZS05Z05zUUtabWpaUUpxRlNQX3AwLUlPX0Q3VkhUcHF2Q2hPUGxVak51SjI3X0tlV0xJNFoyMDY3VG1aNm9vM2xYc2JWX1dNWDhOVl9QOGxlbDNHa2Q4elJ0aFlYcEtVVVA0SlpwNVd1eGMweDl6MGp2NmpwNmIxZFNvU3h6cVNTaTRlSDYyc3ZmbjljRXotMVdOaUhXSThmcNIBjwNBVV95cUxNN0R0MkdDNU8yLXN3X2dhSlp6Z1Y5ZEs0YThUejNuekJfT1A4SHVMS1dzcEZDME5zRk9YNjJUZnBoWnVFWjlULVpNRjhOcnNiNGZIN3hYeUNfX1ZOb1J4TEQ3WlV1Q3hkckYxbEVvXzdPR3NTU1pwUzUtaVpubWl6SmR6RGZnTXUxdGlwdmxhTm5zZUp1UE9JSktkdHpTVEtYTlV0eTdPdFZ3dUhLOEpXN1IyUVMwaGRON3Z6c0ZtQy1PQ1h0TXczMjZCQ3A5UTc4Qmo1RG9jTWhEOUd3VWlBQlBGc1lOMzd6eWFidllCcEQ0NkFiZ1BqQWJtSzgwejc3dXZBbkQ4OUNTUjZTa2x6X0h0d3FwQ0x3aW1PNUgtcmVPYU53bThiVGhhV3ZYSXRDcDZyXzdrdEw0WkxGR0diOE5jNTBvYndMU3BVMDNrYS1sNmd3QlRxSlkxcE5tMjM2OS10c2NtTW5maE12eE9RQWgwek5VczE0MkQ0YUd5QVRiOHdaZDRnSThGRVhNb2c?oc=5",
@@ -682,13 +689,6 @@
      "time": "2026-12-07T16:00:00.000Z",
      "seen": "2026-12-07T16:10:03.190Z",
      "impact": "يهتم به المتعاملون والمستثمرون لمتابعة سعر صرف الدولار مقابل الجنيه في البنوك المصرية."
-    },
-    {
-     "title": "تراجع طفيف بأسعار الذهب في مصر بحلول تعاملات مساء اليوم الاثنين 7 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxNVmtqbVYxT3A2ek14RVNROEZNcElGTW5QVURUcmVQMndGeXRwSHRneENVd1dvSFRRRmh3VGg1bGQ3V2tDdUF5bjludGJxLWNUdkhXX3NQam1UdVIwUTVRX0pManVaLTRzQUtCejIyVTZjTW5FeHNBam5pODRUeEJRcU5TcXRHVngzeGhHOTctMGs2cHNlWkFvNEhwZkotemlKZEJjY1MwUkFuc21GeklCaWxSQUUwYmVvS0NQaXJvU3ZkdC1DcTFDZEhoTUhtaVJILXZSbTR2OUN2Z0VUNHdNdHZjakRzeTdZNUlaR1VTOUwzZVVqdTZ6UnZLT1d0dHFHaW1ib2U0Y1YzenJRUUJoNlNXNXA0QW1Jc0NaVnQ4eXRGQXFkczllRDhiVEJXeUtQazJfSHVKR0NleS1QcjRXUHh0NXdaN2tlVVI3MENwdm9zdmVidDZYZDR1OVlxWjdIeFVoS1BWMmptVzdjLXdmZ0szazRNREgwb2tOWDV5MGJUMlItWFN5MDZMbC1vemI1R096S2JhWGJtZjhZMVMyN3o0V3cwdDI4Q0FmMlV5cVhfeWZPYlQ3OW5RMTJKaDY4TDRKU1dNeUU0VzV2b1hnNHhWTnFra2F6VXlBU25hdVRTLXRvVHAxVmhvRzJSUjNERjhqQzZQTkE1dG9HMU04b2QtYVhIZFZPSWtzVmJWN0tmU0tTZC1XZkdtWGM0UXJxVFowRngwWHJXOW15akZuTmlHQUtZRDc5a2dUTUhxYw?oc=5",
-     "source": "مباشر بنوك مصر",
-     "time": "2026-12-07T15:54:16.000Z",
-     "seen": "2026-12-07T16:20:02.600Z"
     }
    ]
   },
@@ -907,6 +907,13 @@
    "title": "عقارات",
    "items": [
     {
+     "title": "جزيرة الوراق.. وحدات سكنية بديلة وتطوير شامل",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSXpLYktEbzEtV1NaZ01ucmc2VHFJV2ZIME1KeWFQTjhVRDdXSTdlVXQycUpKNTIwTjY3NWo3U3NseHA1UjFuX1VPQXNrZU5vcWlzYnpvaHM5OTkxMGdDUmVMNnhEdmpVeEJ1cGVnUGhhRDhzTEpOaU03cTVVLVhUYjMwSkx0WVdTSXZUU3hmeXU3dFJVMHo2ZzRwdUN1dVJrRkZJTmRZazNvMUJOUkpJVVIyXzBXY0RvN1dqRzJn?oc=5",
+     "source": "الجريدة العقارية",
+     "time": "2026-12-07T17:07:23.000Z",
+     "seen": "2026-12-07T17:20:03.451Z"
+    },
+    {
      "title": "شركة جيرة للتطوير العقاري تتعاون مع مجموعة فنادق ومنتجعات IHG لإطلاق علامة فينيت كوليكشن في منطقة أهرامات الجيزة",
      "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOTEdYYlBCNVdaSGM2WTd5ZC1SaTA5M09GVU1zbURsSXpCMFdTM0ZnNnVkTldsZkt3SzJway0tNXNDWWtYTXVrTkwyZmFScGd2VTZZamFKdWV6Ynd2aW9CaG9pTUdIS3M4enFFWTJxN0RkVVhJX1B2X1RTQk5HRldrTGw4WjJvRlQyOWFET241QmZRS09PMGowQnA1TnYxS1MzNldRUlQzRWJfelhGNDFQbTBhVWxOaG0yNmpNVmNsZWFNZkR6YjdiZ0l4dENhdjd0SzAyLTRvMzV2d3pQdVloNk1pTENJSGozVlFDS09JN0ROSnk4b3pDbDZJS19TS0xYWGpXcko5MEt5WV9hMURubkpwT3NiM3JtQ2JjdDllNUp3R0t5NThWOERzdWZsbk1xX2J3RENFTU12eXZodTE4bTJQNTFZcFJNQk1RTDVqOVJVR05CWTRMOUJwbDg5clVnZU1zWi1VYkIzQ2J6QkM4aGRnMkE2WDYwNkpOSUdiNXlOeDdueVZYNlJncWVrcDY1YjhyOTUzSVRWd3RaV3FWeTFncTBNX1dZV1BkNXlEMjJiZVVyU1pVa1J2LTVsNWlnWlZQVVdNLWlVUkstMUdjbjBfOWh6djlUY0FIREdRNi1QNlQ4c3QybzA4R09SVGtPWlHSAewDQVVfeXFMTmplN2FXUS1MQ3JqeGZXMG82aUMtYTI2VE9neV9nX1JIb280VHREY2pic0hFQks3Sml2QWQ3bVRSYS1JOGlPRkk1LUNYUnoweE9SRzgxZDZYdGJST3UtWXQxQmlNTndDZHphQ0tsXzFvZV85STdDYzNLNHljYkNOUHhxQkVJZGdMcURjYXZ0cm43TnRoMldIbVlBTnN2SmdZdmRITS1sUVJLVXk5YndDbGZLeEhsUklncExaLVhhTVhhendhbDRHZjZ5YTgxZm11d0MxbmhXQk1Na1JESzNpX093MVVGOHU0WVpqN05kaVA1aDdFa2VzZWM4UG02b0F2dnBVQlZfOTUxUENfcjROVWt3VEQ0MUlzNnF5Zl9ESHM3aUtWblNOY2NNZXVONEFyT0wxQkhRVkRScmFsYVRUMGl4bld5eDFMZXRobEdKSzRhNnhBUk1GMFZ0OE4zTWQtVVQtXzhuY1IyTS01U3BOQk9JNnpULWdjeUF0dFhJYlZGMXladTNranNHU19hTUp2WXN0bTRBUXhTU284TXp3b1ZacEo3amRUUDRNT2V5QkZEWFlyZTFQbWFmQXJqOHA3QjVndHFJUENoUUNuUHpqcERzSUw0SVhKTTFSQS1fUnNWSjZmNG85TmtRVDYw?oc=5",
      "source": "اليوم السابع",
@@ -1004,14 +1011,6 @@
      "time": "2026-12-07T10:50:32.000Z",
      "seen": "2026-12-07T10:59:07.944Z",
      "impact": "إدخال علامات فندقية جديدة في السوق المصري يدعم قطاع الضيافة والتطوير العقاري السياحي."
-    },
-    {
-     "title": "\"رئيس صندوق الإسكان\" تستعرض تجربة مشاركة القطاع الخاص لبناء وحدات سكنية لمنخفضي الدخل",
-     "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxNb0dxbF9nYjNjSmo5RzRXeHo5V3haOU9FdjdzQjhfMDFkQmgxWjE5dEUtcEF2NVhGai1WdFRKOC1PYUs5bG1jbExOQzUxaFgzU1k5T1JDcUVUeHFxZ18ycHlmeXhteVNLQTVjYVNod25EX2lHNk1GcmRud25tZG51ZDJZRkptcFhVUmR1eDhGWWt1Qi1ZRVhFSDdOSVQ3TFFYT3pHVVNtaUZ4dVhRM0dKT3hWR1c1V0pQcVF1YUhpd2RyeXBzRTFlVVZ2X3dvSDBjMjN4MGZVbWVYWkdWVEY1bm52bkdlQjNzTGRXc3dlaDBfU2NwRC16a3ltaDlrN25JZjBUZlVhdXFQN3B4ZFU2VUoyQVNWZHBMdnJiVm9QZlRQVzdETUZhVlN4OXlLbXVVd3VZempiRlBnc2FkUFFaMjI5ZlJhYnFpdFE5QmkxbGY1N05jZDlxYm41TTF3S3c3VDN2Rl9tOVh1c0dPSk5IV0xiT2Y0bzF5V1U5Zm5OTUVxSkNfQnRYV3VVZktWYTBRRkd5aUZIQmNiSVkwdUNLb19jdFpvd0NfZmh6WnVMZFgzYWxNWGhvYmxBd1hoT0lwN19ISDY3amoyZXVUSGg4ZkFuek9mYTgzckk5WnlPR1FuYVV4V3pldDhtc25RWGJYNXZZVFYtc25FY3p3TlJLWloyMDJDQVU3RTMyY0JQbTRLR3VseEHSAZAEQVVfeXFMT0hMeEhXNC1PZGF3blFiaGh3RWxzY2NKYlRfdnFFVVhQWWpta3dUeC1oajc4YW9nNkMwSWZneEkxak9CQkMzMUUzako2dVp4ek5wS3JEVmRyM0Z4d1FiOGZKd3RKcDNXQzljMWdIS3Q3VTlDRHktOE1OZnhIT1BibzN2QjNSc3p3NXR2VjFvd090UXJ3akFNVHhjdFlFY3ZSRENwQjZlOGREamxPZkI3QlBCTHpFenNLVXlBNlZnOWJ6VGZRLXFOQkJvNkFKV2hxZHlLMWRWMWtCM2xyaXVzazJoNjIwMkhoZlFKRWtYcXdnM3JHSnBicEVtR19sUmNWZkJ2SmVpbWctTnF5Zkx4bHhmM2lybUJGX05OOUFQbXlqZGd6T0FyZHVtQmxxZGduX2RsUG1Id2w4ZkJxRHlnYTBXQ3p3U0VsWlZMNFc1akJGRmdlZzEzV0ljVlFJQmRKTkNJVXpyOEpjOVo2cFhYOWZYaE1ocExoVkNQR3hBVkFXRkdkRjYydGRWWEdCREtxWFlBWlRmWHhvNmRGRS0yMTRkZVRKb2YxcnZDMDJHamVYcUtzblhXWHIydU9STVZzZjBRWmhxXzJFRkhHcURWeVJ4MW5waEFGYVhibFFBRlFuajNyeVA2YTVvUURzOGJpdWlQei1ZWHo4czdhWkhONURla1AzMUNWXzdSaFBDdlNI?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-07T10:48:00.000Z",
-     "seen": "2026-12-07T10:59:07.944Z",
-     "impact": "يهم الفئات منخفضة الدخل والمطورين العقاريين متابعة خطط مشاركة القطاع الخاص في بناء الوحدات السكنية المدعومة."
     }
    ]
   },
@@ -1019,13 +1018,6 @@
    "id": "world",
    "title": "العالم",
    "items": [
-    {
-     "title": "رحيل هاني مهنا، الموسيقار الذي جدّد صوت الطرب الشرقي",
-     "url": "https://www.bbc.com/arabic/articles/ckm2m9r931q3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-07T17:08:14.000Z",
-     "seen": "2026-12-07T17:10:03.088Z"
-    },
     {
      "title": "كاتدرائية نوتردام في باريس تكشف 6 نوافذ زجاجية جديدة بعد حريق 2019",
      "url": "https://arabic.euronews.com/2026/12/07/six-new-contemporary-stained-glass-windows-unveiled-at-notre-dame-de-paris",
@@ -1117,6 +1109,13 @@
      "source": "CNN بالعربية",
      "time": "2026-12-07T15:41:51.000Z",
      "seen": "2026-12-07T15:50:02.928Z"
+    },
+    {
+     "title": "رئيس \"أوبن إيه آي\" يتحدّث عن تقارب مع الحكومة الأمريكية لسدّ ثغرات الأمان",
+     "url": "https://www.bbc.com/arabic/articles/c6p9dvj7pyx3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-07T15:29:12.000Z",
+     "seen": "2026-12-07T15:40:03.220Z"
     }
    ]
   },
@@ -1146,13 +1145,6 @@
      "time": "2026-12-07T16:16:48.000Z",
      "seen": "2026-12-07T16:20:02.600Z",
      "impact": "يساعد المستهلكين المهتمين بالتكنولوجيا على التخطيط المالي قبل شراء الهواتف الذكية الجديدة."
-    },
-    {
-     "title": "رئيس \"أوبن إيه آي\" يتحدّث عن تقارب مع الحكومة الأمريكية لسدّ ثغرات الأمان",
-     "url": "https://www.bbc.com/arabic/articles/c6p9dvj7pyx3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-07T15:29:12.000Z",
-     "seen": "2026-12-07T15:40:03.220Z"
     },
     {
      "title": "\"هونر\" تستعد لإطلاق هاتف بشاشة قياس 7.5 بوصة وبطارية ضخمة",
@@ -1197,6 +1189,13 @@
      "source": "BBC عربي",
      "time": "2026-12-07T14:33:51.000Z",
      "seen": "2026-12-07T14:50:02.490Z"
+    },
+    {
+     "title": "في أكثر من 958 صفحة... الشخصيات المؤثرة وكواليس الخداع الذي مارسه مانشستر سيتي",
+     "url": "https://www.bbc.com/arabic/articles/ck4gn6j3nl1qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-07T14:23:28.000Z",
+     "seen": "2026-12-07T17:20:03.451Z"
     },
     {
      "title": "أبل تختبر خامة شبيهة بالجلد مستخلصة من الفطريات لأغطية آيفون",
@@ -1336,6 +1335,22 @@
    "ai": false
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "egypt",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "citizen",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "realestate",
+   "feed": "www.bing.com",
+   "error": "no items"
+  }
+ ],
  "marketErrors": []
 }
