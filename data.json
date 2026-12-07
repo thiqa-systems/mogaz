@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:20:23.038Z",
+ "updated": "2026-12-07T20:30:23.233Z",
  "minute": [
   "شهدت الأسواق المصرية متابعة لسعر صرف الدولار واستقرار سعر الذهب عيار 21، مع تراجع في تراخيص السيارات الجديدة بنسبة 4.96%.",
   "أعلنت وزارة الإسكان تفاصيل إتاحة الوحدات السكنية البديلة في جزيرة الوراق بمساحات تبدأ من 90 متراً.",
@@ -9,7 +9,9 @@
   "at": "2026-12-07T20:10:22.363Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 7
+  "impacts": 7,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-07T20:30:23.233Z"
  },
  "markets": [
   {
@@ -29,9 +31,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5766,
-   "change": 0.74,
-   "asOf": "2026-12-07T20:10:19.000Z",
+   "value": 5764,
+   "change": 0.7,
+   "asOf": "2026-12-07T20:20:11.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -40,9 +42,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6584,
-   "change": 0.74,
-   "asOf": "2026-12-07T20:10:19.000Z",
+   "value": 6581,
+   "change": 0.7,
+   "asOf": "2026-12-07T20:20:11.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -50,9 +52,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4943,
-   "change": 0.74,
-   "asOf": "2026-12-07T20:10:19.000Z",
+   "value": 4941,
+   "change": 0.7,
+   "asOf": "2026-12-07T20:20:11.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -60,9 +62,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46131,
-   "change": 0.74,
-   "asOf": "2026-12-07T20:10:19.000Z",
+   "value": 46113,
+   "change": 0.7,
+   "asOf": "2026-12-07T20:20:11.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -71,9 +73,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3799,
-   "change": 0.43,
-   "asOf": "2026-12-07T20:10:19.000Z",
+   "value": 3798,
+   "change": 0.39,
+   "asOf": "2026-12-07T20:20:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,7 +146,7 @@
    "group": "global",
    "value": 1.0875,
    "change": 0.57,
-   "asOf": "2026-12-07T20:20:07.000Z",
+   "asOf": "2026-12-07T20:30:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -153,9 +155,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 89.59,
-   "change": -2.23,
-   "asOf": "2026-12-07T20:10:16.000Z",
+   "value": 89.63,
+   "change": -2.18,
+   "asOf": "2026-12-07T20:20:04.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -164,8 +166,8 @@
    "unit": "نقطة",
    "group": "global",
    "value": 7212,
-   "change": -1.16,
-   "asOf": "2026-12-07T20:20:23.000Z",
+   "change": -1.17,
+   "asOf": "2026-12-07T20:30:28.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -174,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47510,
-   "change": 2.37,
-   "asOf": "2026-12-07T20:20:23.000Z",
+   "value": 47706,
+   "change": 2.79,
+   "asOf": "2026-12-07T20:30:25.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1091,6 +1093,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "أمين الفتوى: وجود الفقراء في حياتنا نعمة وفرصة لنحمل زادنا إلى الآخرة",
+     "url": "https://www.vetogate.com/5786550",
+     "source": "فيتو",
+     "time": "2026-12-07T21:27:14.000Z",
+     "seen": "2026-12-07T20:30:23.233Z"
+    },
+    {
      "title": "وزير التعليم العالي يعلن صدور قرارات جمهورية بتعيين قيادات جامعية جديدة",
      "url": "https://www.vetogate.com/5786548",
      "source": "فيتو",
@@ -1119,13 +1128,6 @@
      "seen": "2026-12-07T20:20:23.038Z"
     },
     {
-     "title": "دوري أبطال آسيا، السد يتقدم 5-1 على القوة الجوية في الشوط الأول",
-     "url": "https://www.vetogate.com/5786542",
-     "source": "فيتو",
-     "time": "2026-12-07T21:13:15.000Z",
-     "seen": "2026-12-07T20:20:23.038Z"
-    },
-    {
      "title": "رئيس نقابة الضباط البحريين عن جنوح سفينة على سواحل تركيا: لم تغرق.. والرياح جرفتها إلى الشاطئ | خاص",
      "url": "https://www.cairo24.com/2542819",
      "source": "القاهرة 24",
@@ -1133,25 +1135,25 @@
      "seen": "2026-12-07T20:10:22.363Z"
     },
     {
-     "title": "مقترح برلماني لإنشاء منظومة ذكية لتأمين شاحنات نقل المواد البترولية",
-     "url": "https://www.elbalad.news/7209157",
+     "title": "الأوقاف تواصل فعاليات برنامج المساجد المحورية بـ 3655 مسجدًا",
+     "url": "https://www.elbalad.news/7209168",
      "source": "صدى البلد",
-     "time": "2026-12-07T20:19:40.000Z",
-     "seen": "2026-12-07T20:20:23.038Z"
+     "time": "2026-12-07T20:28:10.000Z",
+     "seen": "2026-12-07T20:30:23.233Z"
     },
     {
-     "title": "الدفاع المدني بغزة يتلقى 6000 نداء استغاثة وسط نقص الإمكانات والوقود",
-     "url": "https://www.elbalad.news/7209150",
+     "title": "ترامب: إذا تسبب الديمقراطيون في إغلاق حكومي سنضطر إلى سحب قواتنا من مناطق بالخارج",
+     "url": "https://www.elbalad.news/7209162",
      "source": "صدى البلد",
-     "time": "2026-12-07T20:19:39.000Z",
-     "seen": "2026-12-07T20:20:23.038Z"
+     "time": "2026-12-07T20:26:04.000Z",
+     "seen": "2026-12-07T20:30:23.233Z"
     },
     {
-     "title": "فابريجاس يكشف كواليس فشل محمد صلاح في تشيلسي: لم يحصل على فرصته.. وليفربول منحه الثقة",
-     "url": "https://www.elbalad.news/7209124",
+     "title": "ترامب ينتقد استعداد الكونجرس لمنح مبالغ وذخائر لأوكرانيا ورفضه دعم القوات الأمريكية",
+     "url": "https://www.elbalad.news/7209158",
      "source": "صدى البلد",
-     "time": "2026-12-07T20:19:30.000Z",
-     "seen": "2026-12-07T20:20:23.038Z"
+     "time": "2026-12-07T20:25:23.000Z",
+     "seen": "2026-12-07T20:30:23.233Z"
     },
     {
      "title": "أذكار النوم الإثنين 7 ديسمبر 2026.. 10 أدعية وسنن نبوية تمنحك السكينة",
@@ -1194,6 +1196,27 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الذهب اليوم الإثنين في مصر..تحديث فوري بختام التعاملات",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42UXFrbDJLSkdDNFIwOFEwX0JXdmU1SHVvbVZISXR4QWM3T29CYUdaZm43S0lVakhER053cnVOT1BqdUlfUl9ZTTJyYlFuMnJrcjRCOTJB?oc=5",
+     "source": "بوابة الأهرام",
+     "time": "2026-12-07T20:27:00.000Z",
+     "seen": "2026-12-07T20:30:23.233Z"
+    },
+    {
+     "title": "سعر سبيكة ذهب جرام 6766 جنيهاً .. ننشر أسعار باقي الأوزان بالتعاملات المسائية",
+     "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPYjVOck00MW9YbUY4YVBjR01RYlRFYVR2VER6M2Y1OWdWMmw4elZRRHVRNzFBV094U3B5S1BKdWtmNlphZ1NRMFlTS3RraEduMEZkcXRlZlRhdmg0ckFSZFUxTGJhakFYQTV5Um9pSUJ6MmZLZjBndnZ4SGlsNDFtLTlwWlJVVi1DTW5IdXJGN1BTaE0ybmRrVWFxb1FWcmh6VERvcGJacWRsN2lqejMxaGNVNkswRFRGMFREcDVlTy1oNWNGS2ZKY2FVVV9WVWVrUURsMWV1UHVudmlhaEVTWk9RalBwc3U1UEZpd19FQS1VOGRTOHBWYWxYY3pwd1pFQzMxTHRyWWh2dG9EdldoNjFNUVNXeDA0OEVDU0NZU25aVF9ib0x5VzFkM0twejYzbmpzV19Pc2c1T29UU1FzZjFhR2IzUWhqc2g5ZE40Zw?oc=5",
+     "source": "بوابة أخبار اليوم الإلكترونية",
+     "time": "2026-12-07T20:22:21.000Z",
+     "seen": "2026-12-07T20:30:23.233Z"
+    },
+    {
+     "title": "خبير اقتصادي: رفع الفائدة الأمريكية يضغط على أسعار الذهب عالميا",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBTVFqaDRYc1ppVmdJYnU1NWVMb3p3UGVzRmVpMzBvSVg4dWdXbVVfUEktbGtSMTR6UjJRY0xzbTJNcno3VnVF?oc=5",
+     "source": "صدى البلد",
+     "time": "2026-12-07T20:20:00.000Z",
+     "seen": "2026-12-07T20:30:23.233Z"
+    },
     {
      "title": "54.02 جنيه سعر الدولار فى بنك كريدى اجريكول اليوم الإثنين",
      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPTlREY19GR1VmdE9USkNPbjVIdWZOcGtNcTZtM3pHTWRQbUV4Mzc5bUhqWkUwSFhad1F2d1k0V3RablM2cVRDa2lfVUxobVBJWEVldlhOYXhGZExzX1psdGluYkJkNVN1ZGxpLWhzX2hBU3ZuWXRwWDluQ3F5X0VmOVVKdDV0RTBobFpsTW1ZWHl4eXVGOWZlSFVLNjVrMGlCMnNSWk1TUDR6WlZJZ2FYcDdvVHI5bEs5aDl4RjJYVHlfMVFGb3piVHJOUnFaS0ViNG1FTFRZd19WeTduamFYSWZWQURxS3ZCTGJuV0lrSUpkUW82OWk3THBLWnB1ZG1TZ2VNZzB2anlmLS1TRTdZeVdWYjBrRXhtTml6NjdFelJPT09wZ1MyOUZQX25BX1ZzVHd0YnJTX0V1Rm8wM09GdlFIMXNWeTRiSDdjNDlaVWZmYlJpS3o5aDJqODFFSUl0SFdjc1NOaXpsUGxiWXhZX1ZWenoxdE4wUmFjZ2VfakNEVC12T0M3NW9Ua9IBhgNBVV95cUxNdFZ0aDZpM2twQnVEWC1jVm9XQjVqaHNWQ3Y0SWdadXBQdHM4Ym5ISlpvY0ZTU1BiTF9FWWVQaFZmWVVCUXM1MDBlZEc1M0poRkFXNmFOV0xQczJGTHQ3aUJvLVBNV2tkSTFVLUNMVl83RXE1eGdYWk1Vd0RlTGFSYkNrUThwNjRPc0UyWDhFV0NSeV92dUpNakRzalZpSTRaWUVXT0pZMVowRzlqSUs1azNaeTVudFM1ajg5aWxHd2d1V1lLS1VFdTc4UmxfTmd4M1JMSlh6QW9rWjNYTk5zOEIxUmQxcXdGV1VZdjZZcmdPUFhDSV81cElUYzlXbGlsai1YQXhOdWc4NER4ZFVUVUV5cnNSLWJwbTAwZndPZUdfb2FmY2F0Q09iN0oyYjI4eWVCQi05SmgwNEdRbjFzUTAydnVfbVl3WnhPWFBHTFhtWHFCdHdoVHZhclU0My1nT3ZhbTRJQkNNVkVTQWdMTkZxX1R6TXZydTBPM2taUGhmLUFNT2c?oc=5",
@@ -1262,14 +1285,6 @@
      "seen": "2026-12-07T20:10:22.363Z"
     },
     {
-     "title": "\"هونر\" تستعد لإطلاق هاتف بشاشة قياس 7.5 بوصة وبطارية ضخمة",
-     "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQbjBhOVptdER5cTVka3ZIVGk1SDl5b1NyU1ZBZVUxQ1kwODlobk5GWm1SOExYS3NVcmw5LVZPeDZnNGpDLWY0NmJiNGFWUmtpUWNoMDhVOWVvSHp6MlFoUmF3anhjb2JXV2V1WFpfaFJSVlR4YkctSWFvYlRiRzhXUi1zV2NVamZDbU04dmFxRzVISDFlTWpGM1JIZktHRnpCRzJTQkxjRllIZkRTRGFYRHh6Q3pmSko4N1JrS3BkbUM4R1pPYzlHOWhMZkFQdFh2U2pmZjhPdFRKWTJfamd6OTRWUVJINmYxY0hNQVVaNVFpLUJqbmVCaGJWb3dqRkFIWktHWUYxdEppdWgweE81QWpibjRQZ2hYbVhSbVlaVTJFVGFqUGg0SUFTTVUwOXlSVy0wdDk0Nm16cmJSLVlROUg5N0hFUFljTW9vX0RIWFlDdFJSYVFGa0g5bTZ3a3RaeDhvWU85M29HOV9oaFNOX3ktTkhOQ3lhZWtFVXBQYi1tN0RpVlBEZ2E4ZjNXTGlsOFdUZkJ2LXc5VzFINWIxbVRHTFRFMWpILUlHRnh2U2RsT0hmOEZsRTQ4c2tjVXdDNjdwQkphNGduMlIwS2JLU1hJM27SAdoDQVVfeXFMTjJ2N2pINVRQZWo4Z0F2UUxlNmtSNGZBWTZtMm55bEpWazB5bFhpVkhoMUQwZW9FR00yTF9VRzF5d1ZSaV94RFJVZnZ1OGxaYTk4d0hrckZpZWhZRU5WSjltZVhCQ2dIQkV0aVNxWjlLdnU4UFN4LXBDN29DT2lMS1drXzd6dnVaRkdFbkdfYWltb3JnbkoxTUktamNSM2lrX0xnbjN3NlVyWDMxbGN6VWFwTUFVSHJHb3pnTmJfSE5WTWNQSmtkSXluVktaY0haLTB4QW1LdlVieVRtV1AwMi1rSmNyaGJuY0laNHFmcUlFVHh1UF9lNmZla0NqTFFEbEtNTVJiX0NNc0dwUlg3dVlwS0V6VlZtcjRfR2RsV3ctRG9UeEpoTnZUMWRBMkFWZ2ppUzBZTlRWN2NWM0hUeE55OE11ZWtqLWdIcEp2bTBjTHVmMHdaQmdoZ0hZOUwweDNkYzFEdFBkT1dFZEFHVEhkejNuY0dRZTljU2NhbzUtNzE2b09nUnV5cFlMWWJlNm1GTDVTMkx6TEV6VDRvWjg3YjFhdHRsTG9ha3d6b0d5U1BMemZsUlRzXzVmS20wSU52YlpHZnlGMndvRWNrcmVNZXU5LXFEcGd3?oc=5",
-     "source": "العربية",
-     "time": "2026-12-07T17:59:43.000Z",
-     "seen": "2026-12-07T09:09:08.129Z",
-     "impact": "تطلع مستهلكي الهواتف الذكية في مصر على المواصفات الجديدة المرتقبة لأجهزة هونر."
-    },
-    {
      "title": "أسعار الذهب اليوم الإثنين في مصر.. القائمة لأسعار البيع والشراء",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84WUVBekdza19RUnlxNlB4MThsQWI4ak9aVnBJME1rNlAwVHJLUXJ2b2RUM3FXZEVtR1BLM1RjQUIzVWdsTWNoWnpRNHAwZVpXYndRWHdn?oc=5",
      "source": "بوابة الأهرام",
@@ -1283,21 +1298,6 @@
      "source": "المصري اليوم",
      "time": "2026-12-07T17:39:00.000Z",
      "seen": "2026-12-07T17:50:03.498Z"
-    },
-    {
-     "title": "أسرع بـ 100 مرة.. كيف تسرّع تقنية Nuclera تطوير الأدوية بالذكاء الاصطناعي؟",
-     "url": "https://www.bbc.com/arabic/watch/cj5y177zy0gxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-07T17:38:45.000Z",
-     "seen": "2026-12-07T17:50:03.498Z"
-    },
-    {
-     "title": "رغم التراجع اليومي.. الجنيه الذهب يرتفع 1360 جنيها منذ بداية ديسمبر",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5vdExUVTlRTlZSeGg5TUJhYzh0SS0tVE5mbW41d2Vsa0lGa2ZobkRtVDRCaVdrWEhsN1Q1MmkxbXBULWN2S0pV?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-07T17:37:00.000Z",
-     "seen": "2026-12-07T17:40:03.138Z",
-     "impact": "يوضح ارتفاع الجنيه الذهب بقيمة 1360 جنيهًا منذ بداية ديسمبر تحركات السوق للمهتمين بالادخار والاستثمار."
     }
    ]
   },
@@ -1327,13 +1327,6 @@
      "seen": "2026-12-07T20:00:24.205Z"
     },
     {
-     "title": "شقق الإسكان الاجتماعي 2026.. خطوات الاستعلام عن نتيجة الحجز بالرقم القومي ومعرفة موقف التخصيص",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1HWmtiWFkzR0h0ckprWGlBbF9XTFhNTVRpaFBFZlVVQXVlekF4TnVBZFliUG1JMVd2VWFlTENXdjFiWV9y?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-07T19:21:54.000Z",
-     "seen": "2026-12-06T22:58:28.850Z"
-    },
-    {
      "title": "بـ 50 ألف جنيه احجز شقة العمر.. تفاصيل طرح وحدات جديدة بالإسكان الاجتماعي لمحدودي الدخل",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkc1BwZ205SE1BOGNRRG9IRkV3Y292QVhaUDB2VUlyNW9LRFB0TlY2OGVQSmdwRTFEaEp6elpBdUdsYkk2STNaWVU4YVBMZFdBVnlKOGkybUlpWnFjTkZB?oc=5",
      "source": "المصري اليوم",
@@ -1346,6 +1339,13 @@
      "source": "قناة صدى البلد",
      "time": "2026-12-07T18:34:06.000Z",
      "seen": "2026-12-07T18:40:23.089Z"
+    },
+    {
+     "title": "شقق الإسكان الاجتماعي 2026.. خطوات الاستعلام عن نتيجة الحجز بالرقم القومي ومعرفة موقف التخصيص",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1HWmtiWFkzR0h0ckprWGlBbF9XTFhNTVRpaFBFZlVVQXVlekF4TnVBZFliUG1JMVd2VWFlTENXdjFiWV9y?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-07T17:51:54.000Z",
+     "seen": "2026-12-06T22:58:28.850Z"
     },
     {
      "title": "تحميل كراسة شروط سكن لكل المصريين 8 (PDF).. الرابط وخطوات الحجز",
@@ -1629,11 +1629,32 @@
    "title": "العالم",
    "items": [
     {
+     "title": "الإمارات تدين استهداف جماعة الحوثي مدينة الرياض السعودية",
+     "url": "https://www.skynewsarabia.com/middle-east/1909638-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%AC%D9%85%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-07T20:22:57.000Z",
+     "seen": "2026-12-07T20:30:23.233Z"
+    },
+    {
      "title": "تحقيق لهيومن رايتس ووتش يتهم الإمارات بتدريب مرتزقة كولومبيين انتشروا في السودان",
      "url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261207-%D9%87%D9%8A%D9%88%D9%85%D9%86-%D8%B1%D8%A7%D9%8A%D8%AA%D8%B3-%D9%88%D9%88%D8%AA%D8%B4-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D9%8A%D9%86-%D9%83%D9%88%D9%84%D9%88%D9%85%D8%A8%D9%8A%D9%8A%D9%86-%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86",
      "source": "فرانس 24",
      "time": "2026-12-07T20:18:11.000Z",
      "seen": "2026-12-07T20:20:23.038Z"
+    },
+    {
+     "title": "انفجار في منجم للفحم بتركيا.. إصابات واستنفار فرق الإنقاذ",
+     "url": "https://www.skynewsarabia.com/world/1909632-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%85%D9%86%D8%AC%D9%85-%D9%84%D9%84%D9%81%D8%AD%D9%85-%D8%A8%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%A7%D8%B3%D8%AA%D9%86%D9%81%D8%A7%D8%B1-%D9%81%D8%B1%D9%82-%D8%A7%D9%84%D8%A5%D9%86%D9%82%D8%A7%D8%B0",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-07T20:18:01.000Z",
+     "seen": "2026-12-07T20:30:23.233Z"
+    },
+    {
+     "title": "\"النمر الأبيض\".. سابقة بألمانيا تكشف خطورة استدراج الأطفال في الإنترنت",
+     "url": "https://www.dw.com/ar/النمر-الأبيض-سابقة-بألمانيا-تكشف-خطورة-استدراج-الأطفال-في-الإنترنت/a-80163019?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-07T20:17:00.000Z",
+     "seen": "2026-12-07T20:30:23.233Z"
     },
     {
      "title": "بريطانيا تعتزم تزويد أوكرانيا بحزمة جديدة من صواريخ \"ستورم شادو\" بعيدة المدى",
@@ -1679,20 +1700,6 @@
      "impact": "يؤثر مباشرة على ميزانية الأسرة الفردية في مصر لكون البطاطس من السلع الغذائية الرئيسية."
     },
     {
-     "title": "حال الإغلاق الحكومي.. ترامب يهدد بسحب القوات ووقف المساعدات",
-     "url": "https://www.skynewsarabia.com/world/1909625-%D8%AD%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D9%88%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-07T19:12:59.000Z",
-     "seen": "2026-12-07T19:20:22.427Z"
-    },
-    {
-     "title": "مقتل صيني بنيويورك.. احتجاج رسمي وتأشيرات لعائلة الضحية",
-     "url": "https://www.skynewsarabia.com/world/1909618-%D9%85%D9%82%D8%AA%D9%84-%D8%B5%D9%8A%D9%86%D9%8A-%D8%A8%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC-%D8%B1%D8%B3%D9%85%D9%8A-%D9%88%D8%AA%D8%A3%D8%B4%D9%8A%D8%B1%D8%A7%D8%AA-%D9%84%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D8%A7%D9%84%D8%B6%D8%AD%D9%8A%D8%A9",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-07T19:03:49.000Z",
-     "seen": "2026-12-07T19:10:22.995Z"
-    },
-    {
      "title": "المفوضية الأوروبية تعرض مساعدة اليونان في التصدي لهجوم سيبراني يستهدف بنيتها التحتية الرقمية",
      "url": "https://arabic.euronews.com/2026/12/07/greece-cyberattacks-investigation-artificial-intelligence-accusations-warning",
      "source": "يورونيوز",
@@ -1719,13 +1726,6 @@
      "source": "CNN بالعربية",
      "time": "2026-12-07T17:53:35.000Z",
      "seen": "2026-12-07T18:00:22.728Z"
-    },
-    {
-     "title": "كان يمكن التعامل معه بشكل أفضل.. ريتيغ يقارن ملف موسيالا بتجربة دايسلر",
-     "url": "https://www.dw.com/ar/كان-يمكن-التعامل-معه-بشكل-أفضل-ريتيغ-يقارن-ملف-موسيالا-بتجربة-دايسلر/a-80161774?maca=ara-rss-ar-all-1125-rdf",
-     "source": "DW عربية",
-     "time": "2026-12-07T17:27:00.000Z",
-     "seen": "2026-12-07T17:40:03.138Z"
     }
    ]
   },
@@ -1747,6 +1747,28 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-07T19:16:29.000Z",
      "seen": "2026-12-07T19:30:22.547Z"
+    },
+    {
+     "title": "اجتماع عاجل بالقاهرة مع سفراء مجلس الأمن والاتحاد الأفريقي للتحذير من التصعيد على حدود السودان الشرقية",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PZkdOc1V3d3EwVGhaZnFoeFViQVptbmROTUhjZlRDbXFGbmZXRmdQLTVBUlZjcWh1VzJLQjZLa3RFOUJUOGQzMXJaZTlfSWlkc3VWcGRNVkZQQjBVcVBJ?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-07T18:51:00.000Z",
+     "seen": "2026-12-07T20:30:23.233Z"
+    },
+    {
+     "title": "\"هونر\" تستعد لإطلاق هاتف بشاشة قياس 7.5 بوصة وبطارية ضخمة",
+     "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQbjBhOVptdER5cTVka3ZIVGk1SDl5b1NyU1ZBZVUxQ1kwODlobk5GWm1SOExYS3NVcmw5LVZPeDZnNGpDLWY0NmJiNGFWUmtpUWNoMDhVOWVvSHp6MlFoUmF3anhjb2JXV2V1WFpfaFJSVlR4YkctSWFvYlRiRzhXUi1zV2NVamZDbU04dmFxRzVISDFlTWpGM1JIZktHRnpCRzJTQkxjRllIZkRTRGFYRHh6Q3pmSko4N1JrS3BkbUM4R1pPYzlHOWhMZkFQdFh2U2pmZjhPdFRKWTJfamd6OTRWUVJINmYxY0hNQVVaNVFpLUJqbmVCaGJWb3dqRkFIWktHWUYxdEppdWgweE81QWpibjRQZ2hYbVhSbVlaVTJFVGFqUGg0SUFTTVUwOXlSVy0wdDk0Nm16cmJSLVlROUg5N0hFUFljTW9vX0RIWFlDdFJSYVFGa0g5bTZ3a3RaeDhvWU85M29HOV9oaFNOX3ktTkhOQ3lhZWtFVXBQYi1tN0RpVlBEZ2E4ZjNXTGlsOFdUZkJ2LXc5VzFINWIxbVRHTFRFMWpILUlHRnh2U2RsT0hmOEZsRTQ4c2tjVXdDNjdwQkphNGduMlIwS2JLU1hJM27SAdoDQVVfeXFMTjJ2N2pINVRQZWo4Z0F2UUxlNmtSNGZBWTZtMm55bEpWazB5bFhpVkhoMUQwZW9FR00yTF9VRzF5d1ZSaV94RFJVZnZ1OGxaYTk4d0hrckZpZWhZRU5WSjltZVhCQ2dIQkV0aVNxWjlLdnU4UFN4LXBDN29DT2lMS1drXzd6dnVaRkdFbkdfYWltb3JnbkoxTUktamNSM2lrX0xnbjN3NlVyWDMxbGN6VWFwTUFVSHJHb3pnTmJfSE5WTWNQSmtkSXluVktaY0haLTB4QW1LdlVieVRtV1AwMi1rSmNyaGJuY0laNHFmcUlFVHh1UF9lNmZla0NqTFFEbEtNTVJiX0NNc0dwUlg3dVlwS0V6VlZtcjRfR2RsV3ctRG9UeEpoTnZUMWRBMkFWZ2ppUzBZTlRWN2NWM0hUeE55OE11ZWtqLWdIcEp2bTBjTHVmMHdaQmdoZ0hZOUwweDNkYzFEdFBkT1dFZEFHVEhkejNuY0dRZTljU2NhbzUtNzE2b09nUnV5cFlMWWJlNm1GTDVTMkx6TEV6VDRvWjg3YjFhdHRsTG9ha3d6b0d5U1BMemZsUlRzXzVmS20wSU52YlpHZnlGMndvRWNrcmVNZXU5LXFEcGd3?oc=5",
+     "source": "العربية",
+     "time": "2026-12-07T17:59:43.000Z",
+     "seen": "2026-12-07T09:09:08.129Z",
+     "impact": "تطلع مستهلكي الهواتف الذكية في مصر على المواصفات الجديدة المرتقبة لأجهزة هونر."
+    },
+    {
+     "title": "أسرع بـ 100 مرة.. كيف تسرّع تقنية Nuclera تطوير الأدوية بالذكاء الاصطناعي؟",
+     "url": "https://www.bbc.com/arabic/watch/cj5y177zy0gxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-07T17:38:45.000Z",
+     "seen": "2026-12-07T17:50:03.498Z"
     },
     {
      "title": "هاتف Xiaomi 18 قادم في 10 ديسمبر بكاميرتين بدقة 200 ميجابكسل",
@@ -1809,34 +1831,11 @@
      "seen": "2026-12-07T16:10:03.190Z"
     },
     {
-     "title": "رئيس \"أوبن إيه آي\" يتحدّث عن تقارب مع الحكومة الأمريكية لسدّ ثغرات الأمان",
-     "url": "https://www.bbc.com/arabic/articles/c6p9dvj7pyx3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-07T15:29:12.000Z",
-     "seen": "2026-12-07T15:40:03.220Z"
-    },
-    {
      "title": "من القهوة إلى الذكاء الاصطناعي.. مياه نستهلكها ولا نراها",
      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOc1Q4ZlZsbFk4TFRfdWNvRXhBbGIxal8yRzFCcTlSdVlxSnJOQVF1eFlDQUZHcDJEWkVoMXItUGY2b0V3RFRMTjlxRDZhYnRGckQtMWs3Wno1ZzJUYTJRZ1N0U3BMYkJ1b3hCU2g2X0ttdTlUZGdDTkN4Zk5TUk5SVDVOcC1nS1Zvd2YwMi1BbUQ2OU1ZelF6OVZTRDNqWUVxUFlVMHZDVS10T1czWlJENW5qVWVzQ1dwMGpXMmVmRWkwLUE5X2QxTTV6eU51cFliVF9hb01tX0hSc3Y3Nl9vWUVJOEVza1A4V0FPaTNLYW1RenQzTlZCSFZXNGk0VlpEZmJ1YVBoMXFkdXJWYnVyYmlQbHdpd2VIU3Z0VGtRZk84Q3hSOG9ValNrS0ZUenNIVDdUbmVxVkxKMWd5eElmZzhUc3NmbVlaby1IZ291eGVzdlEtR0VuWEIwUFNjYVdxOGJkU3NkYzVEUXhIdkNsMHh2YTZlOWxGa1BfVjJfQjZ0T200Rnpyblo0YlZZYlZuaVBxLTVvU08zMGduTEV0UkVWODNwTWItX2lGcXZB0gGzA0FVX3lxTE1qR2xDLWplckpFYUlkcGtmaGdUcFJkZVVmMmZLeFVOVWg3S2RGbkVoMGlJUWxoYkRhaVJOU2QzYTYtTVU2LXRpTGlKTW0yNlY0c1E4ZjZLRC1sWEhtUTVQbWQzTFpmcjZ0TTNKMEtaaDdyXzdjY1dKYnExX0k2VXdKMXdhcTlGLU9oT0NHQUlWQ2pnb0tjOFlHZUNkbUhlbTJKUWFwQzlDbUl3aldqMlU0eWQ1ZHpYOUJEQ3o0VUhQVUxDOUgtaHRDcW1zbzlxUkhmaGJmb1RvUGRTNnd1QWQwMm1HSVc1V19fb2p0LTM0dk1Kb3MzVk1JUlRHWjhFYXFWZ21TVmdxYno0TDVFRmJGSUduVU12RldWTXVIbERIdkJuaHQ0LXNJaHk0MkNhd3ZoTGJ6cGc2WVlWYXFDM295UXRYR1BqQUlSa3dFbVMtdUUyUjRDNlB6MnhIQld4U0RiWWd4U1NlQ3dkRHEzdjBEczdhLTNNdXFiMFItUHh4Mmt1bk9YX2pFZVlQZTEtLWxfT1lsQ010VjR1SkJlUmJnUjBtdmFmR2stMkh1ME5fRlNjZw?oc=5",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-07T15:02:40.000Z",
      "seen": "2026-12-07T19:00:22.658Z"
-    },
-    {
-     "title": "خفض الدهون الثلاثية يبدأ من مائدتك.. هذه أبرز النصائح",
-     "url": "https://www.skynewsarabia.com/technology/1909585-%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AF%D9%87%D9%88%D9%86-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D9%8A%D8%A8%D8%AF%D8%A3-%D9%85%D8%A7%D8%A6%D8%AF%D8%AA%D9%83-%D9%87%D8%B0%D9%87-%D8%A3%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D9%86%D8%B5%D8%A7%D8%A6%D8%AD",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-07T14:56:12.000Z",
-     "seen": "2026-12-07T15:10:03.074Z",
-     "impact": "تقدم للمواطنين في مصر إرشادات غذائية صحية تساعد في الحد من ارتفاع الدهون الثلاثية."
-    },
-    {
-     "title": "أبل تختبر خامة شبيهة بالجلد مستخلصة من الفطريات لأغطية آيفون",
-     "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxPLVZlYkRzd3lkOEEyVy1qOFgyMHZYNnBoVERlY29pQWlaQ0cwSHJaZ1ZkM1Y4VWJoX3U4Mm5ZVmx0cXk5XzNQaW03WnRaZkRuUEtLU0VLUFFkdjcwbnNWOUZ1MHZlYkVCc1k4RmdtWUxxc2Y3UjZtMlBobV9hblBmRUE4SmxIbVdVWDh0RGprcjZ5aGJ2QUFmakwyU0s0WkgtZ3ZMNVZ3Q1UzLU12a2UwcDQ3MW16VnFwR29HTEVXZW8zS18wSkx5NWg5SzljaEJlcG5CZkV0dTkwbnZ3T29zZUo3Mmp3MGJEejE4ai1vUUJuTkNvZV9lX19HWXc2LTR5UmJ3VTJLX25qZVJsSEVBU0QtZ21nQVJHd1c1dnpMMENXVlFfLURMU0tQXzBSRnR6ckR5ZERDTUtFZWEzejUybmVWN0hKeHFRcUhSSFpQZHRjbFE5b0gzd09SNTRyRXBVRi1aQnpON2dNNUYyWG1pbWFobmpCVzI0V1BjZWE3OGFic2ZPeFZKVDZ5UjF6MjB5T1dCeUdwT05lTjB1QUQ5RnFiWFI1aDFRMWUwSFdpNlZXdEFlNnlVZktJdUtZR1FvMGNJQnBPS3V6N1FxdncwOUZGZmMzWEVzajNISm5sckFpd1pUTDZSZVJJcDJadU0wUERJ?oc=5",
-     "source": "الشرق للأخبار",
-     "time": "2026-12-07T13:56:27.000Z",
-     "seen": "2026-12-07T14:40:03.296Z",
-     "impact": "تُعرّف مستهلكي المنتجات التكنولوجية في مصر بالاتجاهات الحديثة لاستخدام المواد البيئية البديلة في ملحقات الهواتف."
     }
    ]
   },
@@ -1844,6 +1843,13 @@
    "id": "sports",
    "title": "رياضة",
    "items": [
+    {
+     "title": "للمرة الثانية.. شكوى ضد كريم حسن شحاتة بسبب تصريحاته بشأن لقاء الأهلي وزد",
+     "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxPVW9ERmh0aDYwa3ZOT1BoNVVULWxhVUJnMFplOEp3azYyZkJMT2VYVEhvX045RmZMRjUyWXVSYjNVZGl0c2xfZW4yRFUzU1ZVVUp1bXU1Y29DcFhuS3dmZ3hYX21ZYzl6ZDR4RzZPZnlGWXcySlFaUUNObW00SDh0V0tDSnNISUs3cm9wN2pRY3h1QUI1aWpSNXNTcGtGQUEyY29JZlBmSGpZZi01UmNodEJVRHB4MEdBazE5Q1RjMVZrWTExXzNzQ0hFcURwMlFLRGY5aENGd2FzT0tSekdMY3c5R0oyWkR6eTVrU3pKWHdldjFEbzJ6Rk16cXpmQjI0X0xORHFCUUxCZ3JxLVoyanBmUzdmU3BwZnBsSG5JZXJQX2FWVHlYYVF6WjMxWDY0a3VReFNCX2VZVVNtZWtNUVVPdlJCeml6QWdqWTkwUmczY3M3a1h5ZzBHbVJ3NW1qRldlVHJNOENzZmNzWWt2ZUZlWDZLRTNaX0o4aUM2ZXlsTW1vMmZ3Uk13ZzRqMmJzZFhEQ0s2NVJyTUxEOFdNLVpRcVd2SVhvaHZPQnB5UGFIVDdJV3BKaUNtRUJaV2NlZDZzT3lxWUF6XzV6VFZ0R2o5X2FISzFMcHlERDlIMDZrMkE3WDNFUVRtZ09laTljS2I4Ukd4dWJra3NXQlJTazlZMEV4R2J1dDlUTHFTRkZ5M0JKZThmbnZQdWhfZC0ta2NHd3FJTFhhdkllb3RPay13eWk4dHNmN1HSAb8EQVVfeXFMTm9XZ0ljQWxGVzJKeS1JRFdFbnVBSFJBTVVwaXAtcEJ5dDFJSkcyM3N3VFhtWXN3RkhWelpIaGx6SVlURFd0WlB1aWVjUGwwa01qV1F1WF92NXVfU2Y1MUtlcnA3SDdsSFQzbmNSRHpybmlWRTNRd2N0bnRPbG9sN2lET091NHFCWldtSE83blNPMzRqN2FsQll0LXJRZy1ibU5wTmc3dkE4UUtTUmRpVGUtTFpkVUhMdWk4bjFvQTlxVVF6cThDN0daUlhCVE1DZXZrLVhDY0pWaFBYRWNKWDI1TW1QQmJMX0piV3V4cllKbjBKNmxrbHNJMHA2R0M1dGYtVFJwbThseVVVdFNhU24tLUZPX3JDOC1ZOFBFbVY1c2RwVzU1eWR3UXFuV1M0Y2ZMaU5pY1p3a2NhTTRfU2xqMXpDR2lSbkstNDBRbEFXSXFERWVXbGNTUW9mZjhUTEVzdnYwVmItLWZJYXppQmRXQVpUT01lT2xMZlFaS3Bwa0xIOUVjS1FZUi1hUDFmN2dqaG5uZWJmQkRnWE9kNEw2akdKSmFlaWlJTm96OGx3bWEzajdDVi1RTDNCWGZway1CTWxBRW0yRF9OSGNLclA5NkxoYXFqRlZrYi1hN2g2MERIbFR3cHFOSS1HM1o2SnRzNXBTSHZsNkszSTBJTzF3UmlGX0YydFdqUUVwUWpDSC01SWhXRGVRZ2dXREhwNmo4dzZ1d1g0RTVQX2xwMk9ycTc1S2R5NVdnclRPTkk?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-07T19:55:00.000Z",
+     "seen": "2026-12-07T20:30:23.233Z"
+    },
     {
      "title": "من هم المتأهلون لنصف نهائي كأس العالم للناشئين 2026؟",
      "url": "https://arabic.cnn.com/sport/article/2026/12/07/spain-senegal-france-italy-u-17-world-cup",
@@ -1922,13 +1928,6 @@
      "seen": "2026-12-07T17:40:03.138Z"
     },
     {
-     "title": "تغطية حية مباشر لمباراة فريقي إسبانيا | تحت 17 و الأرجنتين | تحت 17 في بطولة كأس العالم تحت 17 - ربع النهائي",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hbEVYVlhxWllranNnY2xxRVpmallhUTFySFVMWnpkMURqa25wR1RXbFVRU20xVy0wUTJ4a2ZnTFZkQ0IxMHVXaHVrRnBfTnc?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-07T16:00:00.000Z",
-     "seen": "2026-12-07T19:00:22.658Z"
-    },
-    {
      "title": "4 غيابات تضرب غزل المحلة قبل مواجهة الأهلي فى الدوري",
      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNZThrUXFCRVZVVTJhUF9fd2laNEJ4RXh0dkdGb0h0MzRXc2FLNGlWenBBeExmbVRzc2tYNkdZVlNlS0E4Y0U5YTY3dmJwVFJWSmVfNjZTMnBKOGhHVzR6bWs2VW51dHZybm1QMHAyLWNtcW01TnVvOHFsRV9QNkF0eTZ6c3ZUb21DYUhBYzBwcjlUY1BoOXdHcTlJRC1sZHNVbnVkczFLSE1kcF9mWXo2TGhoQnVoUUluVTRrZ1dLRUZZZFlmblZpTHJUVFlUaW5aZVNHQ1ZBYlVPelNQYWpPUGpTdEdGRDBRZmxUSHp2NTVYYnZtX2RGY2JDRVdKWWNQNHdqLXZzQ2d4TW1TcTAzUXVMdC1lSlBEam9DMHMwVnVoUW84cU9ILXVSdXVMSDlxVkZxZ203aThZNlFieUtVRWRFYW5WeVpSS0NkaFlZWXRmN2tSX2VxU1R0Tjl5T3k2eVFtY25RanZYdWU3VjZsalFGNF9PSnJhSXBJcWQySFlsWnFnQncxLXlqRE1wRXhHa0xERDZtaGdYck9lQ1lLdWpWa2k4amNGbkl4YTZPcElXVk1nUFlv0gGyA0FVX3lxTE1yYi1JUWtHLTVwaUx5cGtLamlFSHhUTlp5VG41OWR4d3l0aVNUNmNvbndRZVNEUUVNWlRoa1hEMkpsVXVHU0xabHNhczBsZENxRXNld2xuMXFaMWRKUWlRaXNzRzBaaE9mMWhfS3YwaHFnR2JSa2NTdV9zYm1PcnZ1cmtMcG4wMDZJZXBXRFFib1hWclJkNk5kTDczTTYzRmJLeXdxSmthTlN5OU5nUnhqYnFjaEl2MER6OFBlTFBkM095b3hOMFMtYmI4dTJfSGpCbXpocE9FMHVYa3Y2alRfNzl6R0JreGZldzVCbnFOSUl4NnBzd0RJX0dNMmFVREtuX0Jkc2V1QmYwX1hMM0YzTmllZ25HekRRaFJjamZsQ201dDZQdVptdnFHeVRvQjBXM05DLWdYdWZEbHdrTHNZaHJrZnh4b0FQUGpfTXdQbmRLQ3lUR0ZHb3VzUTBERW8wSi1iZGFYNHJpU2tjTnRsVTVBX21qdXBDSnZlZlJKTE5LTE4wM0hvbjRBeWY1UkpNakdhdXZpM2dmOFFKTS1NaGc0ODdzVENiY1lJcnlQQjln?oc=5",
      "source": "اليوم السابع",
@@ -1936,16 +1935,22 @@
      "seen": "2026-12-07T17:50:03.498Z"
     },
     {
-     "title": "أمين صندوق الزمالك يتحدث عن عجز ميزانية الزمالك بـ مليار و200 مليون جنيه",
-     "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxPVHM3cG41SlVmUFlJMTdmdDB4SDFMd3ZkSHFrck9EQlRnWDl4MGl3T3ZMNEd4REVVQ0tOVmdXMlF1STJSendPazVkamhVZWl3Z2FVbGZQTVA5N25lOEhab3A4dGlSRVI3Q19IdVpBZ2toMlVlR254WU1EWEgtTGVCRHNIaDM2WTY0bWpKSFhIaU9SR0xPNnc4UGRtYy1IUHVrbFNraS1URDhfWTVMVXVoN3dNbXZMNzhYcF9OMU5wbFU3S2NteFBRRmw5MGsxYzJuLWQ5ZjNwYkZ0ejhlOXltdXZTYW5HeGFEVTJSOUxLcUdpZkU0dGVkU0U5c3QtZGQ4UG9PRG1EUXhIcjNHai1QMkViVlktYjRaN3BSUmZ2d1pxaHBzdlEtN3NwSWNVUEpTV2ppTHktOG9iOS1oempqMW5ycWdhVDB2bmZsUXdpTlIxakVkWGtJUF9VODRGeGdNeU5tVXBWQ2t0MkZ3TEhQck4tN2c4cHhNRUNUanRqVUF1NFF3NlY5RkU0N0pDbDM1aGJ4cnp4R2NJS3RVeFBCczNKV1djRWo1ME1scDJMSkMxZ29KYzFXSjluWlFlZEZzZHIxYTZSNkVvdWM0Tzl1NktkVUJYUUhCLW1fVFZ30gHYA0FVX3lxTFBpVmZfYUhrOFlQWWQ2ZFB5TFNGa0MwVkgwYzlEblA3cDgtWmNEdTlKaHJkX2FxRW1xODNtdG1PUVZ5aWRjX3lLZjF6SnEzYWNUMUlaN0l4NktqbTZXd09TczVjU1V6MGVQQTFQdHBpZVlKcnluVkVuTDJSdWs1UnNzb2dKX1RNbDJta1k1dElqeVlLNGFpeTlyY0pkQ0JjTEp4WTl6SU5HSkpuQUVKQ2d3bmN4RlV2S3MzRDhDcFZxZ0ptdUtPa1Rqb2JOZ3ZmVEFJYUx1UlNUVkVJc0hDV0F6U1d5MTRaRVI4dnZmRFJGMkNmdVAxdEh4RkszXy1Uc1pvd182X2VKWHNDT2tnSGV4ZlI1UGFldF9TaHdJOEl1LXBMOXBYMWlBWEstNGZ2U3ZXQW5hU3NMcUV2UlZrenQxU0hIdGFZZmZkaS1EMEZSYlY1S0NQbXlDM2JVVl9VbG42MFRWSk8yc3lWT1FTeGppOTFyWDFXS1hZOWNZMFZCc3NfR0hfUjBjYUh1NUZQdmItN2VoRy1rbmVXZXozWGFJaDZqeGtVeFJ6RV83ZDFTYnN4X1N5WG5MVWprRmR4cUc3cFVyM1pwODIwWFUyempVaDh2UG1CQWk?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-07T15:26:00.000Z",
-     "seen": "2026-12-07T17:00:04.418Z"
+     "title": "رئيس \"أوبن إيه آي\" يتحدّث عن تقارب مع الحكومة الأمريكية لسدّ ثغرات الأمان",
+     "url": "https://www.bbc.com/arabic/articles/c6p9dvj7pyx3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-07T15:29:12.000Z",
+     "seen": "2026-12-07T15:40:03.220Z"
     }
    ],
    "ai": false
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "citizen",
+   "feed": "www.bing.com",
+   "error": "no items"
+  }
+ ],
  "marketErrors": []
 }
