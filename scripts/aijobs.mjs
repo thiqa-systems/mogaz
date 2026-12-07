@@ -49,7 +49,7 @@ export async function fetchAiJobs(log = console.log) {
         const arabic = AR_RE.test(text);
         const ai = allAi ? !STAFF_RE.test(it.title) : AI_RE.test(it.title) && !STAFF_RE.test(it.title);
         if (!ai) continue;
-        if (!arabic && !(REMOTE_RE.test(it.loc + " " + it.title) && !OTHER_LANG_RE.test(it.title))) continue;
+        if (!arabic && !(REMOTE_RE.test(it.loc) && !OTHER_LANG_RE.test(it.title + " " + it.loc))) continue; // الموقع نفسه لازم يكون عن بُعد عالمياً
         all.push({ title: it.title.trim().slice(0, 140), company, loc: String(it.loc).trim().slice(0, 60), url: it.url, date: it.date || null, arabic });
         n++;
       }
