@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:33:38.149Z",
+ "updated": "2026-12-08T16:43:38.246Z",
  "minute": [
   "ارتفع احتياطي النقد الأجنبي في مصر إلى 57.57 مليار دولار بالتزامن مع زيادات جديدة في أسعار الذهب محلياً.",
   "واصلت وزارة الإسكان وهيئة الرقابة المالية طرح فرص استثمارية ووحدات سكنية جديدة وتسهيل الإجراءات لشركات التطوير العقاري.",
@@ -9,7 +9,9 @@
   "at": "2026-12-08T16:23:37.690Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 7
+  "impacts": 7,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-08T16:43:38.246Z"
  },
  "markets": [
   {
@@ -29,9 +31,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5766,
-   "change": 0.42,
-   "asOf": "2026-12-08T16:23:43.000Z",
+   "value": 5763,
+   "change": 0.36,
+   "asOf": "2026-12-08T16:33:40.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -40,9 +42,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6583,
-   "change": 0.42,
-   "asOf": "2026-12-08T16:23:43.000Z",
+   "value": 6579,
+   "change": 0.36,
+   "asOf": "2026-12-08T16:33:40.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -50,9 +52,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4942,
-   "change": 0.42,
-   "asOf": "2026-12-08T16:23:43.000Z",
+   "value": 4939,
+   "change": 0.36,
+   "asOf": "2026-12-08T16:33:40.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -60,9 +62,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46129,
-   "change": 0.42,
-   "asOf": "2026-12-08T16:23:43.000Z",
+   "value": 46102,
+   "change": 0.36,
+   "asOf": "2026-12-08T16:33:40.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -71,9 +73,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3806,
-   "change": 0.57,
-   "asOf": "2026-12-08T16:23:43.000Z",
+   "value": 3804,
+   "change": 0.51,
+   "asOf": "2026-12-08T16:33:40.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,7 +146,7 @@
    "group": "global",
    "value": 1.0873,
    "change": 0.48,
-   "asOf": "2026-12-08T16:33:08.000Z",
+   "asOf": "2026-12-08T16:43:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -153,9 +155,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 89.59,
-   "change": -0.33,
-   "asOf": "2026-12-08T16:23:07.000Z",
+   "value": 89.69,
+   "change": -0.22,
+   "asOf": "2026-12-08T16:33:40.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -163,9 +165,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7212,
-   "change": -0.14,
-   "asOf": "2026-12-08T16:33:42.000Z",
+   "value": 7216,
+   "change": -0.09,
+   "asOf": "2026-12-08T16:43:44.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -174,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46335,
-   "change": -2.25,
-   "asOf": "2026-12-08T16:33:38.000Z",
+   "value": 46354,
+   "change": -2.21,
+   "asOf": "2026-12-08T16:43:41.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1143,8 +1145,8 @@
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-08T14:43:22.542Z",
-   "headlines": 29
+   "at": "2026-12-08T16:43:46.231Z",
+   "headlines": 15
   },
   "aijobs": {
    "ok": true,
@@ -1160,47 +1162,46 @@
    "title": "مصر",
    "items": [
     {
-     "title": "الحرس الثوري الإيراني يعلن اشتعال النيران في 3 ناقلات نفط بعد اصطدامها بألغام بحرية في مضيق هرمز",
-     "url": "https://www.elbalad.news/7210269",
+     "title": "الصحة العالمية تحذر: أكثر من 950 ألف شخص في غزة يواجهون خطر السيول",
+     "url": "https://www.elbalad.news/7210261",
      "source": "صدى البلد",
-     "time": "2026-12-08T16:31:56.000Z",
-     "seen": "2026-12-08T16:33:38.149Z"
+     "time": "2026-12-08T16:43:14.000Z",
+     "seen": "2026-12-08T16:43:38.246Z"
     },
     {
-     "title": "الجامعة العربية تدين الاعتداء الإيراني على ناقلة الغاز القطرية أم صلال",
-     "url": "https://www.elbalad.news/7210272",
+     "title": "وزير الأوقاف في ختام المسابقة العالمية للقرآن: مصر لن تتخلى عن فلسطين",
+     "url": "https://www.youm7.com/story/2026/12/8/وزير-الأوقاف-في-ختام-المسابقة-العالمية-للقرآن-مصر-لن-تتخلى/7648168",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T16:43:00.000Z",
+     "seen": "2026-12-08T16:43:38.246Z"
+    },
+    {
+     "title": "الهند تسمح لشركات التكرير الحكومية باستئجار سفن صينية لاستيراد النفط والغاز من الخليج",
+     "url": "https://www.elbalad.news/7210288",
      "source": "صدى البلد",
-     "time": "2026-12-08T16:31:49.000Z",
-     "seen": "2026-12-08T16:33:38.149Z"
+     "time": "2026-12-08T16:42:45.000Z",
+     "seen": "2026-12-08T16:43:38.246Z"
     },
     {
-     "title": "ليبيا تواجه أزمة نقص غاز الطهي بضخ شحنات عاجلة لإنهاء معاناة المواطنين",
-     "url": "https://www.elbalad.news/7210266",
+     "title": "ممثل المحكمين بالمسابقة العالمية للقرآن: مصر احتضنت العلماء من المشرق والمغرب",
+     "url": "https://www.youm7.com/story/2026/12/8/ممثل-المحكمين-بالمسابقة-العالمية-للقرآن-مصر-احتضنت-العلماء-من-المشرق/7648126",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T16:42:00.000Z",
+     "seen": "2026-12-08T16:43:38.246Z"
+    },
+    {
+     "title": "ترحيب فلسطيني بتمديد ولاية «أونروا» حتى 2029 .. ومطالب بتوسيع دورها في غزة",
+     "url": "https://www.elbalad.news/7210286",
      "source": "صدى البلد",
-     "time": "2026-12-08T16:31:36.000Z",
-     "seen": "2026-12-08T16:33:38.149Z"
+     "time": "2026-12-08T16:42:00.000Z",
+     "seen": "2026-12-08T16:43:38.246Z"
     },
     {
-     "title": "وزارة التموين تستعد لشهر رمضان 2027 بـ 120 منفذا جديدا ضمن مشروع كارى أون",
-     "url": "https://www.youm7.com/story/2026/12/8/وزارة-التموين-تستعد-لشهر-رمضان-2027-بـ-120-منفذا-جديدا/7648160",
+     "title": "مصر تدين استهداف محطة للغاز فى المملكة العربية السعودية",
+     "url": "https://www.youm7.com/story/2026/12/8/مصر-تدين-استهداف-محطة-للغاز-فى-المملكة-العربية-السعودية/7648185",
      "source": "اليوم السابع",
-     "time": "2026-12-08T16:22:00.000Z",
-     "seen": "2026-12-08T16:23:37.690Z",
-     "impact": "تتيح زيادة المنافذ التموينية فرصاً إضافية للمواطنين في مصر للحصول على السلع الأساسية بأسعار مناسبة."
-    },
-    {
-     "title": "الرعاية الجيدة حق أصيل.. التضامن تعلن تطوير منظومة رعاية كبار السن",
-     "url": "https://www.youm7.com/story/2026/12/8/الرعاية-الجيدة-حق-أصيل-التضامن-تعلن-تطوير-منظومة-رعاية-كبار/7648133",
-     "source": "اليوم السابع",
-     "time": "2026-12-08T16:14:00.000Z",
-     "seen": "2026-12-08T16:23:37.690Z"
-    },
-    {
-     "title": "فخامة الرئيس السيسى لطلاب الأكاديمية العسكرية: يجب المواظبة على الرياضة وحسن إدارة الوقت",
-     "url": "https://www.youm7.com/story/2026/12/8/فخامة-الرئيس-السيسى-لطلاب-الأكاديمية-العسكرية-يجب-المواظبة-على-الرياضة/7648124",
-     "source": "اليوم السابع",
-     "time": "2026-12-08T16:11:00.000Z",
-     "seen": "2026-12-08T16:13:37.761Z"
+     "time": "2026-12-08T16:39:00.000Z",
+     "seen": "2026-12-08T16:43:38.246Z"
     },
     {
      "title": "199 مشروعًا ضمن رؤية «أسوان 2040».. خطة لتحويل المحافظة إلى مركز لوجستي إقليمي يربط مصر بأفريقيا",
@@ -1265,6 +1266,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "تعرف على سعر الدولار مقابل الجنيه فى البنك المركزى المصرى اليوم الثلاثاء",
+     "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOMzN0dVNjLWRKeGI3ZmktdnlHcFAtY2RJWTI4bUl0bEV0YzhNY1BGMEt3Z3RMWFdlZDNaSkdNNnYxaURVbTJGZWF1VWd6WGdIUEF0UHE4dF9OMXNxQlEwc0xBbHBkc2lMUlItYnRxbUotbm9URzNJc2Q0ZFRURWFDeERkcW1YdHd0S25XeW01WHVhbmloekl3YURNYTFwemxJaXlCMk1lVnplRWZSTHE4cy1WdUdOanNSd2hfdlRCLUxfa2N6bUxTeTc1dmxLZE9OU05tb09DZnM4TjNLalBZUzAxMHIyVC1nU0RISmhVY1ZSTFZuVDZKdnZMaU81cDdSM084T0lUSGI5ZmVCWllJTjBKUEc3S2RzdDZOeGRJQVE0R2lRRlVqM094RjR4SVRlUldGT2ltcHpNbW9mcFhDVUpUdEMzUkdmY05CbTVPSnRKT3ozRlJHdnljS0lnZjFCOElfakxZaVBLeVpnU01XU1NyenEtTlBCMWV1NHJSZ18ycHE1OHZVT1RxX3NSYndNVnJ4X3ZrMGxJa2xwa0lXT3hGc09sdjNjdXRDUjBWM1dSM0sxRlMxMjh3QVVFd09yeXF4Rm9fV2RyVERXalJHNUpaUklrY05UTmF6TzJsRTRGYjk3NkHSAeADQVVfeXFMTUJVMXNDR3MzdVZrS3BLclF0YUFLUEhNV29Hczkza2FGSkpLWlNpeUYtaUNWV1NuQmF2RTNPa0s5cFhCc1NxSEczYzZRUUExU09NOFhpYmtaUGZXanNVeTFsZ3JHM0I4WGp3UndtQ2hUNWRCS1JwMUhfaVJhNjNWc1dJVmRlUG1XejdDYzhXTVN1cks5dUdEcV9UbFMwT29wMXJPQ1FtbURycDBtRjRfVlFzWl9JSkVpd2hrUWJZZWwzNlZUNjQzTUNVSGVXTUoxWWR2STlHck9CWVl4Yks1aG9FWDVtbDM1dUtlX3UxZ3Z1N2RqaHdTSXNiM0RjRmM5VkVVbndYbGNBVnR3Z3VPamMtU3lyYm52NUxBSjlYeW1oU281aVpKb3duQWQxWVpPMGtXbjFsNGJXaXhMbElYaFFreENid2swRFhvTTBEZ05OM0c1T2xnS0JDNUFXT0hyT1QyZXU5RUpBWXVKNTlFMkUxUjNQOVpZaWhrbXBNQUNYLVVibmFKLUhkQTN4XzJLTkJ4NnRaRE5DWE8yRW05YWhvVUxWNlZZX0pCcXJKZnJNQ3dlVVlJZnVEN0VIbmdHSkUxSGM5RWpOV0MwSUYzaEk4RmRuTXVwTE1feVVrWmU4?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T16:18:00.000Z",
+     "seen": "2026-12-08T16:43:38.246Z"
+    },
     {
      "title": "كم يبلغ سعر سبيكة الفضة اليوم في مصر؟",
      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNLXdCZ3Y4ZkhtdV82WURRR3owUi02d1kzeW0xSlJ1N1J5M1VNOHlMT0Vadnl2bjMwUkFJeWh2WEVfMjlCVGFlSXBLRkZ2dVNDTDQ1RnFyUXlaRDhpQVFkNHEwbTlzb2lBRTJ4bFl3aHRJaXl5ckhfT2hRZktOMzVhTmlwRkg4YmQ2Wi0xRkJpWmhPNnl3MklTa2RLanF5ai1XZ0FYRjIxYjNZYWFaS3hpVWt5OHV0MVpYbVo5dmUtWHpVWlI3YzdDT0F1ZVNaZ2JSbTBsQjFwNWNhaTQwSVBfbVBfbmpjdE9lY3Z4MDVjejgxS0ozVlZyMXlYV2RIcDB3YnJMXzFfZERYaGEtc3ZxWVZXMnV6enZVM2JIc0NUeUJMcHB3N084WVZib2RHd1FiVllNRjFNaTQzWkM3QUZ3X0JIZ2hvbGFxcVRrQXFOSXRYTHlMRjFyZE1QQlFiSGpzNnRCQWdxbzJqQdIB7wJBVV95cUxNMVlXZVlna3FoQmk1dHBKaUdaaWNNYXd1ZFZKbHloQnhyOVBSTk1kdTg0VUlndzlFdG9UaTNHNE9qVDZlbFBqMHFoNGlZZmp4c29KQWJQUUNKSVAwM0NBZEJ0dDJXcUdYMVlhVjVzZWQ2Ml9iZ09LVGp4ZWpBMDNSbVZQa1lpNldYekJ5d0V1ejVlay0zQzNyaFo4VjU4dVpFMkp0c0lVNFNuMHVTV0lud0xoWVZTVU90NVdDQ1hpNEhKNlpWZGtuVXZqTHJneTBmVGN0N2FFLW5ybHNVWWxLaXFLeUlIcmhJMF93ckRyVkxDdHhNRkFvMm0tRVViNHFEZ0dubWd4bng5OFpReVBZNUFrbVdQSlpjVmhmWW1kbnRaMnJVYzFzVWxNQ0hJVHVvU1FFbTJjaWxQZFlSRFd6bTlqWWE5aVFvcG4yYkR1TzlXRlhhZ1Q5eXhXNG9uWERXSmNibzhZaXlrdkU0SG1F?oc=5",
@@ -1358,13 +1366,6 @@
      "source": "البورصة",
      "time": "2026-12-08T15:19:45.000Z",
      "seen": "2026-12-08T15:33:16.022Z"
-    },
-    {
-     "title": "سوريا بعد عامين من سقوط الأسد: ماذا تحقق وماذا تعثر؟",
-     "url": "https://www.bbc.com/arabic/articles/cmn90p3wreqvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-08T15:14:58.000Z",
-     "seen": "2026-12-08T15:23:16.320Z"
     }
    ]
   },
@@ -1691,6 +1692,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "سوريا تحيي الذكرى الثانية لسقوط نظام بشار الأسد",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261208-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D8%AD%D9%8A%D9%8A-%D8%A7%D9%84%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%B3%D9%82%D9%88%D8%B7-%D9%86%D8%B8%D8%A7%D9%85-%D8%A8%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D8%AF",
+     "source": "فرانس 24",
+     "time": "2026-12-08T16:34:36.000Z",
+     "seen": "2026-12-08T16:43:38.246Z"
+    },
+    {
+     "title": "\"يمكن العيش من دون النفط الإيراني\".. واشنطن تشدّد الخناق الاقتصادي على طهران",
+     "url": "https://arabic.euronews.com/2026/12/08/iran-us-sanctions-oil-bessent-clayton-economy",
+     "source": "يورونيوز",
+     "time": "2026-12-08T16:33:08.000Z",
+     "seen": "2026-12-08T16:43:38.246Z"
+    },
+    {
      "title": "تصعيد عسكري متواصل.. إصابة 4 أشخاص في هجوم حوثي على محطة غاز جنوبي السعودية",
      "url": "https://arabic.euronews.com/2026/12/08/four-injured-houthi-drone-attack-gas-station-southern-saudi-arabia",
      "source": "يورونيوز",
@@ -1698,7 +1713,7 @@
      "seen": "2026-12-08T16:33:38.149Z"
     },
     {
-     "title": "ألمانيا: من هو أولريش زيغموند الذي قاد اليمين المتطرف لرئاسة ولاية لأول مرة منذ 1945؟",
+     "title": "ألمانيا: من هو أولريش سيغموند الذي قاد اليمين المتطرف لرئاسة ولاية لأول مرة منذ 1945؟",
      "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261208-%D8%A3%D9%88%D9%84%D8%B1%D9%8A%D8%B4-%D8%B2%D9%8A%D8%BA%D9%85%D9%88%D9%86%D8%AF-%D9%8A%D9%85%D9%8A%D9%86-%D9%85%D8%AA%D8%B7%D8%B1%D9%81-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7-%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%A8%D9%88%D8%B1%D8%AA%D8%B1%D9%8A%D9%87-1945",
      "source": "فرانس 24",
      "time": "2026-12-08T16:30:22.000Z",
@@ -1716,13 +1731,6 @@
      "url": "https://www.skynewsarabia.com/middle-east/1909881-%D8%AC%D9%86%D9%88%D8%AD-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D8%AA%D9%82%D9%84-10-%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84-%D9%88%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%AA%D8%AD%D8%B1%D9%83",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-08T16:19:09.000Z",
-     "seen": "2026-12-08T16:23:37.690Z"
-    },
-    {
-     "title": "أربوريتوم فولتشي بوتوك في سلوفينيا يتحول إلى قرية أضواء عيد الميلاد",
-     "url": "https://arabic.euronews.com/video/2026/12/08/slovenian-botanical-garden-lights-up-for-christmas-with-23-million-lights",
-     "source": "يورونيوز",
-     "time": "2026-12-08T16:14:12.000Z",
      "seen": "2026-12-08T16:23:37.690Z"
     },
     {
@@ -1761,11 +1769,11 @@
      "seen": "2026-12-08T15:23:16.320Z"
     },
     {
-     "title": "ترامب يهدد بسحب قوات من أوروبا وخفض التمويل لأوكرانيا إذا حصل إغلاق حكومي في بلاده",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261208-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%B3%D8%AD%D8%A8-%D9%82%D9%88%D8%A7%D8%AA-%D9%85%D9%86-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%88%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D9%84%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%A5%D8%B0%D8%A7-%D8%AD%D8%B5%D9%84-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D9%81%D9%8A-%D8%A8%D9%84%D8%A7%D8%AF%D9%87",
-     "source": "فرانس 24",
-     "time": "2026-12-08T15:25:35.000Z",
-     "seen": "2026-12-08T15:33:16.022Z"
+     "title": "سوريا بعد عامين من سقوط الأسد: ماذا تحقق وماذا تعثر؟",
+     "url": "https://www.bbc.com/arabic/articles/cmn90p3wreqvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-08T15:14:58.000Z",
+     "seen": "2026-12-08T15:23:16.320Z"
     },
     {
      "title": "انطلاق الاحتفالات الشعبية بذكرى سقوط الأسد، وحادث إطلاق نار يعكر الأجواء شمال شرقي سوريا",
@@ -1775,18 +1783,11 @@
      "seen": "2026-12-08T09:51:01.211Z"
     },
     {
-     "title": "وفيات في فصل الشتاء في غزة، كيف يموت الإنسان من البرد؟",
-     "url": "https://www.bbc.com/arabic/articles/c31742dp81nqo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-08T14:02:34.000Z",
-     "seen": "2026-12-08T14:13:15.735Z"
-    },
-    {
-     "title": "العنف ضد النساء في تونس.. أرقام تكشف فجوات الحماية",
-     "url": "https://www.aljazeera.net/politics/2026/12/8/%d8%a7%d9%84%d8%b9%d9%86%d9%81-%d8%b6%d8%af-%d8%a7%d9%84%d9%86%d8%b3%d8%a7%d8%a1-%d9%81%d9%8a-%d8%aa%d9%88%d9%86%d8%b3-%d8%a3%d8%b1%d9%82%d8%a7%d9%85-%d8%aa%d9%83%d8%b4%d9%81?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-08T13:07:31.000Z",
-     "seen": "2026-12-08T16:23:37.690Z"
+     "title": "عقوبة الإعدام حول العالم: لغة الأرقام بين صدور الأحكام وتنفيذها",
+     "url": "https://www.dw.com/ar/عقوبة-الإعدام-حول-العالم-لغة-الأرقام-بين-صدور-الأحكام-وتنفيذها/a-80157026?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-08T14:24:00.000Z",
+     "seen": "2026-12-08T16:43:38.246Z"
     }
    ]
   },
@@ -1828,6 +1829,13 @@
      "url": "https://www.skynewsarabia.com/technology/1909868-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-400-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B4%D8%AE%D8%B5-%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D9%88%D9%86-%D8%AE%D8%B7%D8%B1-%D8%A7%D9%84%D8%A5%D8%AC%D9%87%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-08T14:09:05.000Z",
+     "seen": "2026-12-08T14:13:15.735Z"
+    },
+    {
+     "title": "وفيات في فصل الشتاء في غزة، كيف يموت الإنسان من البرد؟",
+     "url": "https://www.bbc.com/arabic/articles/c31742dp81nqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-08T14:02:34.000Z",
      "seen": "2026-12-08T14:13:15.735Z"
     },
     {
@@ -1884,13 +1892,6 @@
      "url": "https://arabhardware.net/news/plus500-gulf-24-7-trading-uae",
      "source": "عرب هاردوير",
      "time": "2026-12-08T09:45:57.000Z",
-     "seen": "2026-12-08T10:01:00.730Z"
-    },
-    {
-     "title": "Sber تطلق GigaChat 4 وتكشف عن جيل جديد من نماذج الذكاء الاصطناعي",
-     "url": "https://arabhardware.net/articles/sber-launches-gigachat-4-open-source",
-     "source": "عرب هاردوير",
-     "time": "2026-12-08T09:40:40.000Z",
      "seen": "2026-12-08T10:01:00.730Z"
     }
    ]
@@ -1992,16 +1993,41 @@
     },
     {
      "title": "الأهلي يكشف حقيقة تغريم أقطاي عبد الله بعد إلقاء القميص أمام أسكو دي كارا",
-     "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNYzg0WUZHUTFGWFZVZW51OEhkOHVxMDk4ZXNadmtqN3hVd2Jyb0hpa3hITGlXeHpYRnkxREFYNHhqUGMtVHBuTmp3bjVkRENiMXktR3doaVFRN2RzVEtRTDB6dnBPQUJaQWdESGtnZEp4NzFNdEQxZy1iMVJXMkd6bHJFWC1PdGVVa1BFUkZvRXlFd3R6dkdJZzFTaWFLaGhDdDFwclNjR2VKYTVNbUp4VW42LXlpS2tRQlNNdlZGNUZ2OXZGYW56SjhScGF0WmRod1YzaEV5UnlDWVpjY1FPZTZTaHZpbVhHajlPZlVNSHFWbzJsSE5INDZsT3pBWUpYTWNyNUc2S0JId3Q2Zlh1QjRLUkk0aHU0ZkpadzVMTWEzZUgtQXJQY3pFd1JwQTZDRG5zZWs4ZlRfLUtzMlZkTXRYMHdwSFVVdU5Idldkbnl0VVZvUjF6VlE0Mk5XNnc4c3FrNW9KSnVZaU51UkVmX21vQ1ZDY0ZSMmEtZzkyMTQ5RlViaC1OUV93dEJQOUlGSjl4c0o3ZmFvYkMxWkpQMDdQY1B0WkJWdHpYRWVRZGdnTHhvZzZmdG01SlZhVlhrMnZZNXR3V3h4aDFvRi13NmNBZHd5dw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNYzg0WUZHUTFGWFZVZW51OEhkOHVxMDk4ZXNadmtqN3hVd2Jyb0hpa3hITGlXeHpYRnkxREFYNHhqUGMtVHBuTmp3bjVkRENiMXktR3doaVFRN2RzVEtRTDB6dnBPQUJaQWdESGtnZEp4NzFNdEQxZy1iMVJXMkd6bHJFWC1PdGVVa1BFUkZvRXlFd3R6dkdJZzFTaWFLaGhDdDFwclNjR2VKYTVNbUp4VW42LXlpS2tRQlNNdlZGNUZ2OXZGYW56SjhScGF0WmRod1YzaEV5UnlDWVpjY1FPZTZTaHZpbVhHajlPZlVNSHFWbzJsSE5INDZsT3pBWUpYTWNyNUc2S0JId3Q2Zlh1QjRLUkk0aHU0ZkpadzVMTWEzZUgtQXJQY3pFd1JwQTZDRG5zZWs4ZlRfLUtzMlZkTXRYMHdwSFVVdU5Idldkbnl0VVZvUjF6VlE0Mk5XNnc4c3FrNW9KSnVZaU51UkVmX21vQ1ZDY0ZSMmEtZzkyMTQ5RlViaC1OUV93dEJQOUlGSjl4c0o3ZmFvYkMxWkpQMDdQY1B0WkJWdHpYRWVRZGdnTHhvZzZmdG01SlZhVlhrMnZZNXR3V3h4aDFvRi13NmNBZHd5d9IB0ANBVV95cUxQN1RCcmtLTnBaSGpibl9mOUZzTEhPNDhZUFdLX3U2Vy04RDlyWEpPT0pVaUhIbHVCcDlfMEN5S3FFRVg3akdaOVVvWXYyT2ljZnp5WE9JZ0NxNUpRZjJNUm11ZXZzT0NqY3Q2OHhKcWNGemswd0Z2YVJ5eHRPSXFSTWpOQVNULWYyNlRrT1dCT3doWU96dk5MMDd4N09GOEFGelZOU0JOWnFpQXgzZnpDV09RbU50RF9pNnVqc2hrWTdCZ3dnZ0hkdWFXUHJpb3NGWE15aFlLb20xaHpLM0IxR19TUXhsUDI1dmt6b1JfUlEtX1FuM0NicVE2OGQxQWlUeElyRWVxQ0VIVy1GbTJyVUU4SVIwNWFlVHdZYjB0a1AzQjFiMXBUbnBiQnhFWjhZUWRENkQweVZ3QXUxd2dmRmRsVUtOREFxazQxLW5vZ1hFb0xLcmNudTFtLUZsY3lVV241MEZ0OVgydzR4YWwxdXdoYXNMWGVURWV6VThIWm1KNUxYeTRrNVFNcWhRbTd4bWRiMEtZeWdiOTloYkhVeTUwX3p1dWl4RFNWOWh3aDc1M3cyOEdnZEJxcUJpUjhmamI5Z3RRVmZ3NkJOOWpEaA?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-08T11:34:00.000Z",
-     "seen": "2026-12-08T16:33:38.149Z"
+     "seen": "2026-12-08T16:43:38.246Z"
     }
    ],
    "ai": false
   }
  ],
  "failed": [
+  {
+   "section": "egypt",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "economy",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "citizen",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "realestate",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "tech",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
   {
    "section": "sports",
    "feed": "www.bing.com",
