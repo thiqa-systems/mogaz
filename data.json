@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:53:15.749Z",
+ "updated": "2026-12-08T15:53:37.920Z",
  "minute": [
   "أعلنت مصر إسناد 27 قطاعًا للتنقيب عن الذهب والفوسفات إلى 11 شركة، وانضمامها لمبادرة المياه للمستقبل.",
   "ارتفع احتياطي النقد الأجنبي لمصر إلى 57.57 مليار دولار بنهاية شهر نوفمبر.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 8,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-08T15:53:15.749Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-08T15:53:37.920Z"
  },
  "markets": [
   {
@@ -32,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5762,
-   "change": 0.36,
-   "asOf": "2026-12-08T15:43:17.000Z",
+   "value": 5765,
+   "change": 0.39,
+   "asOf": "2026-12-08T15:44:46.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -43,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6579,
-   "change": 0.36,
-   "asOf": "2026-12-08T15:43:17.000Z",
+   "value": 6581,
+   "change": 0.39,
+   "asOf": "2026-12-08T15:44:46.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -53,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4939,
-   "change": 0.36,
-   "asOf": "2026-12-08T15:43:17.000Z",
+   "value": 4941,
+   "change": 0.39,
+   "asOf": "2026-12-08T15:44:46.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -63,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46099,
-   "change": 0.36,
-   "asOf": "2026-12-08T15:43:17.000Z",
+   "value": 46116,
+   "change": 0.39,
+   "asOf": "2026-12-08T15:44:46.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3804,
-   "change": 0.5,
-   "asOf": "2026-12-08T15:43:17.000Z",
+   "value": 3805,
+   "change": 0.54,
+   "asOf": "2026-12-08T15:44:46.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -145,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0867,
-   "change": 0.42,
-   "asOf": "2026-12-08T15:53:07.000Z",
+   "value": 1.0868,
+   "change": 0.43,
+   "asOf": "2026-12-08T15:54:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -156,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 89.81,
-   "change": -0.09,
-   "asOf": "2026-12-08T15:43:16.000Z",
+   "value": 89.86,
+   "change": -0.03,
+   "asOf": "2026-12-08T15:44:33.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -166,9 +166,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7224,
-   "change": 0.02,
-   "asOf": "2026-12-08T15:53:15.000Z",
+   "value": 7221,
+   "change": -0.02,
+   "asOf": "2026-12-08T15:54:53.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -177,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46572,
-   "change": -1.75,
-   "asOf": "2026-12-08T15:53:17.000Z",
+   "value": 46637,
+   "change": -1.62,
+   "asOf": "2026-12-08T15:54:54.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -410,6 +410,9 @@
    "1xfbmiz": [
     20795
    ],
+   "v93t7z": [
+    20795
+   ],
    "7y3vn2": [
     20794
    ],
@@ -526,7 +529,7 @@
     "n": 1
    }
   ],
-  "total": 43,
+  "total": 44,
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
@@ -1157,6 +1160,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "السعودية: السيطرة على حريق جراء استهداف محطة الغاز الأهلية بخميس مشيط وإيقاف مؤقت لبعض العمليات التشغيلية",
+     "url": "https://www.elbalad.news/7210208",
+     "source": "صدى البلد",
+     "time": "2026-12-08T15:53:07.000Z",
+     "seen": "2026-12-08T15:53:37.920Z"
+    },
+    {
      "title": "مايا طلم تتصدر التريند عقب عرض Maserati: The Brothers وسط إشادات صحفية وجولة عربية لافتة",
      "url": "https://www.elbalad.news/7210212",
      "source": "صدى البلد",
@@ -1168,13 +1178,6 @@
      "url": "https://www.elbalad.news/7210211",
      "source": "صدى البلد",
      "time": "2026-12-08T15:52:23.000Z",
-     "seen": "2026-12-08T15:53:15.749Z"
-    },
-    {
-     "title": "40 مستهدفًا و185 إجراءً.. عبد المنعم السيد يكشف تفاصيل البرنامج الاقتصادي الوطني الجديد لمصر",
-     "url": "https://www.elbalad.news/7210207",
-     "source": "صدى البلد",
-     "time": "2026-12-08T15:52:08.000Z",
      "seen": "2026-12-08T15:53:15.749Z"
     },
     {
@@ -1535,6 +1538,13 @@
      "seen": "2026-12-08T14:33:15.547Z"
     },
     {
+     "title": "200 ألف فرصة عمل حتى 2030.. وزير العمل يكشف خطة التوظيف عبر التطبيقات الرقمية",
+     "url": "https://www.elwatannews.com/news/details/8412629",
+     "source": "الوطن",
+     "time": "2026-12-08T05:58:00.000Z",
+     "seen": "2026-12-08T15:53:37.920Z"
+    },
+    {
      "title": "فرصة أخيرة للتقديم في 3421 وظيفة بسكك حديد مصر.. اعرف الموعد والتخصصات",
      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQR0Q4Z2Z0cEJYU1RtSDlfOUhVd3FFMEJlWUpvTGliMXFoSm9OeGpLYVVFSl9ITWIwMkxoU2ZCYWpYUURHNjRSMlVaVjM0RUZ0WFVORXVJQ0FWOEFvVWtWZnBhcERmdGx1MFNqVVQwYWE1Q0Fabmp5UDNFOG9ZWG1nbm9ac0g2a3Z0el9MRUlZYmJTcHpyZTRQbW9XUmF6TW5ZQWR4LVZUSkZzOFZFeEdGWXpGWnJIRWoyQlhBelV1OVVIUVVUc08wWWEtY3ZHdHpDb29jaE5DTGtDdW0tTTV4SkpaYU9Hd0MzYVJhVkMwVzZoSVVEVjEwel9wbm1OV2t4ek8tU25uaFZrckhVMEU3QTZWbFFUTnVNenVJUm9iT183eG1Cc3pieVlPT2FGU21yTWxKc3NESjZ0ZnRmWTF3MXkzQ0YwRjRLaFhQTnUxMjVjTlNoQnJYb1pHZW5fTXRMdlZfeEpGUnVXZVZxN29pVk1zRFBtRGdhNEd0SWdtQ2NaYV8ySkQxWGx2NWEyd0RackJOXy0yX0EtR3fSAZYDQVVfeXFMTXhVQ2ZxS0V0OWZ4SG1YcG5UeFRFa2hWQ0dCUVV2M3pwS1pBSWd0TW1yMXZuRldJNDBkNC1vNGJqdllBeGo1U25ORmRfMnJCSk9GWDdXUlZocjZueDZyeHJwRUxBam9tbUxwU1J5QnZ2c2dydjd5UGs2dERLWDBxa1JpZEhaMmdPRFg2eEdfYWxjNUpLaXFVMkFpNWJaWld1czhyaHBlRXpHeW9GREpINTVzRVhqSjhVUGFtQmM2Zm5GVGZXZnltbGU0Um1ubUQ3M3h1MndwX2lIUGRFYl8wWEYzT3R5RDhjVzB3eGtubFNCbzcybjl3QVQ0NFVoazZSYW9SZ0FqcEFxWkVvZ1dDc3YwZDd6R1N1U3d3NWtFM0JoVDVLbGE2ZExyRmE1TFhfN3diM00wVEdTZTVxdV9pVUhlVlVyWUtRdFN6Y3dXV0VUNkRWR3BwdDJGYnlfazF2Smxwc1VIaGlsSFNGaW9hZGVjaUtOVWtLTnJPdDRMRldCeFIyVWoyVEtRZ1YtZTRGVkRqR3BCQQ?oc=5",
      "source": "اليوم السابع",
@@ -1561,13 +1571,6 @@
      "source": "القاهرة 24",
      "time": "2026-12-07T16:21:53.000Z",
      "seen": "2026-12-07T17:00:04.418Z"
-    },
-    {
-     "title": "محمود مسلم لـ وزارة العمل: اهتموا بالتدريب بعيدا عن «نشرة الوظائف»",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGd2MVg1bjNXNWJJYU1SNFEwc2d0ZU00aXZScVg0MVBQMkdWeF9HUHRVM3cyd3lFMFdLQTdJSXBDWWNtLVNzV05WN0lMNlBwQ0NQdmhfT0wzdm0zekRYVzVTaHVBNTlLd3luU0hUUjJvSWlLVVFabkFTZVFBaHZHUzVNcDFiSEdtMndRRm5Ba1kwSnA0YUdJdkpPajcyNk5scVdULW9kSQ?oc=5",
-     "source": "بوابة الشروق",
-     "time": "2026-12-07T12:30:33.000Z",
-     "seen": "2026-12-07T12:40:02.846Z"
     }
    ],
    "ai": false
@@ -1686,6 +1689,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "ضربات روسية تخلف قتلى وتغرق مدينة أوكرانية في الظلام",
+     "url": "https://www.skynewsarabia.com/world/1909885-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%AA%D8%AE%D9%84%D9%81-%D9%82%D8%AA%D9%84%D9%89-%D9%88%D8%AA%D8%BA%D8%B1%D9%82-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B8%D9%84%D8%A7%D9%85",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-08T15:53:04.000Z",
+     "seen": "2026-12-08T15:53:37.920Z"
+    },
+    {
      "title": "مارين لوبن تتعهد بمواجهة الرسوم المصرفية التعسفية للبنوك في فرنسا",
      "url": "https://arabic.euronews.com/2026/12/08/this-drift-must-stop-marine-le-pen-attacks-banks-excessive-fees",
      "source": "يورونيوز",
@@ -1754,13 +1764,6 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-08T14:28:37.000Z",
      "seen": "2026-12-08T15:53:15.749Z"
-    },
-    {
-     "title": "عون: مشكلتنا مع سلاح حزب الله.. ولا تراجع بملف المتفجرات",
-     "url": "https://www.skynewsarabia.com/middle-east/1909878-%D8%B9%D9%88%D9%86-%D9%85%D8%B4%D9%83%D9%84%D8%AA%D9%86%D8%A7-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D9%84%D8%A7-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A8%D9%85%D9%84%D9%81-%D8%A7%D9%84%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-08T14:17:31.000Z",
-     "seen": "2026-12-08T14:23:15.892Z"
     },
     {
      "title": "وفيات في فصل الشتاء في غزة، كيف يموت الإنسان من البرد؟",
@@ -1943,6 +1946,13 @@
      "seen": "2026-12-08T14:03:16.329Z"
     },
     {
+     "title": "كرة يد - فرصة الوصول لكأس العالم.. منتخب السيدات يفوز على الجزائر ويتأهل لمباراة تحديد المركز الخامس",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nTTY1bXBvNndWZGdXenZ3SndacXpSZTBkdE9rOGNNTjFfd1Qxc0NjTjFSMjR6Ry1CSXpIMW5LVUFXbGtZcjk2WG1JbElhaXkz0gHzBUFVX3lxTE9TZFFtYlhyN2Z6dzkydDBMN3JxVEdKRjZOU2xpVDdvUG1VQTB3czcxN2FVZVkxN0NQWi1ESG1QM05DVGFPTjRza3dDUTRmcHdWcW9jT0t2eGc4SlN0YzJvbWpUQTFqckV1b1ZqWDYzdy1ucXBZaTZoTjhkNGFjTUFVYzZJa3V4YmRVbmEwV09ZMzdCMDU1TmtnM2lObllsQ2ZPenZTWEV0VlNXbnowc2g5aV95MGFtVEJ3dzdZa2MyZTd5OW50QWFwTEQ0anZlXzgyMnRUNnVmNXFoalVYN0xJUk9XWlFJTFZ3RFk1OTRRaERPcHlaSUlwY2ZPRUdTc0s2bHUzQTNZeGlMVGZlWnBaSGFDVjIwUlNUZlJMWThpMEE3cEgxMkYwUU9SXzR1N1VoR19vd1ZQcnYwaFl0MFliTmprRFh2ZFBoQkpiX1l3M2dsZDVHVkd1Uk1rZEFFc294ZXU3QkJhc3VqVXNuT2drM3JoY1U4WVJQaExfbWJaSVcxeUhfZXBNZl94LVktdTc5c01CMDBxbHpCWTlQLVNSbWVubHM3N09RLUF5aGJYNzVtMkdBMUZPODVPUlZrckVTQXZXTExNeFZGcEdTOXNhSF9wX3ZQWHNrRFQ5ZzlvR0FsUjRDajdlMTB4VjJIMjJRRmNZSHVjcmt0RGIwQTRDX0M4eU5uM0Q3bGVPb2JaN3NZMXNKeWtYbTQtdndfZWlqTGxCWEtodTVnZ25aeHl3MVFMQUl1TEhoaG5ORW40ejI2VVNsdWV3UkhBQ3RKTXhkSko3RUYyWkZ0ZzQxellMWEV6eFBOMkNGWXNIVEtiWW9LMmkxbTVvek5MTHNWb29nWDZFb3ZRTEx4TVBpMUg4VDlLWkJTaS1YNHBqaWFDNUFfTHhjZ2JrQXRObG9kdDFTQm5neVN0Sm1kWnpsUzdRazE2N0xHTFlzZXJ0cE5RV1p5cEVwc0YzRVJjVHZnN3QwYTd1VFhyNGNlN1hCR2x2YTlB?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-08T12:38:00.000Z",
+     "seen": "2026-12-08T15:53:37.920Z"
+    },
+    {
      "title": "\"لم أجد السعادة\".. ميسي يكشف معاناته بعد وفاة والده ويقيّم موسم إنتر ميامي",
      "url": "https://arabic.cnn.com/sport/article/2026/12/08/lionel-messi-sad-after-death-of-father",
      "source": "CNN بالعربية",
@@ -1983,18 +1993,17 @@
      "source": "يلاكورة",
      "time": "2026-12-08T11:02:00.000Z",
      "seen": "2026-12-08T13:13:15.967Z"
-    },
-    {
-     "title": "\"ملكش دعوة بالأهلي.. انتوا عملتوا إيه؟\".. شوبير يوجه رسالة نارية لعضو مجلس الزمالك",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TTTFhYnA3a1BMRk03MmN3dTdFNzdUVVZ4NXJ4dExKaFF5dnN4VWxBRXRkOWZOdkwwLWFGa200ZWhsVjBreFo0YjBrdVFKUkRpUkNKOTNveGRodjh3U3VYLWNReGtkaE1HWmQ0d1RjRUx0ZnZ2TGpj0gGHBUFVX3lxTE5rZEs3eV9ob1BZZmM4b28xWUxWeDNUdm1FdmwtZEpDQVVaYi05NGNJN1hiLU9JZVJlTFZpUzh1UmZ2V3lwSDNIU2p6bXdoWW9nTnpXQjY0Q3k0ZGZ6T2VISEpIdldrcHhqSkROblBjU3Q5ZlRrZ2NTSFJvMEtISnF6TzhIa2VBRkNqRWQ0NTBLV3ctZFRMbXFZZVVFX01RcEpPS0dfcFRhVTh4QkdVTEdMaFRuSTYwam1hVl91aGRsbFN1WERVejNzZnFvSmpoakNJUXlucnp4Sm9sZjFvdHhpVW5ZMlZPLUdnX20zaXhBMXRzV1lXTm5Zd0tVYjNkM3h1ZzNZN0lORDVUakV4R2lBLTJNMUxBYk1MOWFaQUhUb1FEZTViOWp2UlFnMXRoX1BRVFpqRFJaQTB1b1J2ZTZocUxxX005cm9vREZKZEd1UmFkLUFvN0wtSjU4cVUyOGFaMWhxOEllSXdpTnlTZkk3WDJFZXRYZFFRWV9EZTFHVDZid3ZlMUozemROOFFzZkpXeXZKSkx2aUxLaUZoOTZMaUtYUHQ0RWpPLTFIZzJpZjVkdHF1WWlEeEZ0RVY4ZU43UnFYVzZPcDFkemZMVVQ2RkFOcDh6TEpUN0hNTHFncmJSeGZfRnIwaG9wTWhmeXhKUWZvMlN0OGdxVzFnTW9sREJ5VUdYSEV0YWh6TjR4emhLczNLSm1pZWNoejBQMGx0SWpBY2FNbGFRemloUlk5eHlBTkQ1bi1iMVFpOFU5Zm9NbE1uOVFQTnZGYk9UY21EbGhBbmF2UmNpS19ycldRRWQtWGdEZjlfdTQ2eVprbnFTdDVhbFdCa2J1TVBEWTZodzgyTF8w?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-08T10:42:00.000Z",
-     "seen": "2026-12-08T14:13:15.735Z"
     }
    ],
    "ai": false
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "citizen",
+   "feed": "www.bing.com",
+   "error": "no items"
+  }
+ ],
  "marketErrors": []
 }
