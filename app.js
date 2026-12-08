@@ -48,6 +48,10 @@
       nNews:"الأخبار", nPrices:"الأسعار", nCalc:"الحاسبات", nRe:"العقارات", nJobs:"الوظائف", nSvc:"خدماتك", nav:"التنقل",
       settings:"الإعدادات", language:"اللغة", theme:"المظهر", thAuto:"تلقائي", thLight:"نهاري", thDark:"ليلي", textSize:"حجم الخط", langNote:"اللغة الإنجليزية للواجهة فقط؛ الأخبار تظهر بلغتها الأصلية (العربية).",
       savedBtn:"المحفوظ", settingsBtn:"الإعدادات", refreshBtn:"تحديث",
+      instH:"نزّل تطبيق موجز على موبايلك", instSub:"مجاني، من غير تسجيل، ومساحته صغيرة. يفتح من الشاشة الرئيسية زي أي تطبيق.", instGo:"تنزيل التطبيق", instLater:"مش دلوقتي", close:"إغلاق",
+      iosS1:"اضغط زرار المشاركة تحت في Safari", iosS2:"اختار «إضافة إلى الشاشة الرئيسية»", iosS3:"اضغط «إضافة»… وخلاص!",
+      inappS1:"اضغط على النقط (⋯) فوق", inappS2:"اختار «فتح في المتصفح» (Chrome أو Safari)", inappS3:"هتلاقي زرار «تنزيل التطبيق» هناك",
+      andS1:"افتح قايمة المتصفح (⋮) فوق", andS2:"اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية»", installed:"اتثبّت ✓",
       foot1:"العناوين من مصادرها المذكورة، والضغط على الخبر يفتحه في موقع المصدر. الجمع والترتيب آليان بدون تحرير بشري.", foot2:"فقرة «ماذا يعني لك» إن ظهرت يكتبها مساعد آلي من العناوين فقط، وليست نصيحة استثمارية." },
     en: { app:"Mogaz", install:"Install the app", updated:"Updated ", loading:"Loading…",
       g1:"Good evening, here's the latest", g2:"Good morning, here's today's brief", g3:"Good afternoon, here's what's new", g4:"Good evening, here's today's brief",
@@ -85,6 +89,10 @@
       nNews:"News", nPrices:"Prices", nCalc:"Tools", nRe:"Property", nJobs:"Jobs", nSvc:"Services", nav:"Navigation",
       settings:"Settings", language:"Language", theme:"Appearance", thAuto:"Auto", thLight:"Light", thDark:"Dark", textSize:"Text size", langNote:"English applies to the app interface only; news stays in its original language (Arabic).",
       savedBtn:"Saved", settingsBtn:"Settings", refreshBtn:"Refresh",
+      instH:"Get the Mogaz app on your phone", instSub:"Free, no sign-up, tiny download. Opens from your home screen like any app.", instGo:"Install the app", instLater:"Not now", close:"Close",
+      iosS1:"Tap the Share button at the bottom of Safari", iosS2:"Choose “Add to Home Screen”", iosS3:"Tap “Add”, and you're done!",
+      inappS1:"Tap the dots (⋯) at the top", inappS2:"Choose “Open in browser” (Chrome or Safari)", inappS3:"You'll find the “Install the app” button there",
+      andS1:"Open the browser menu (⋮) at the top", andS2:"Choose “Install app” or “Add to Home screen”", installed:"Installed ✓",
       foot1:"Headlines come from the sources named; tapping one opens it on the source's site. Collection and ranking are automatic, with no human editing.", foot2:"The 'What it means for you' note, when shown, is written by an AI assistant from headlines only and is not investment advice." }
   };
   var SEC_EN = { egypt:"Egypt", economy:"Economy & markets", citizen:"Citizen", jobs:"Jobs", realestate:"Real estate", world:"World", tech:"Tech", sports:"Sports" };
@@ -124,6 +132,11 @@
     chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
     phone:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
     link:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+    install:'<path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 19h14"/>',
+    shareIos:'<path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/>',
+    plusSq:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/>',
+    dots:'<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>',
+    globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/>',
     chev:'<path d="M6 9l6 6 6-6"/>'
   };
   function icon(n){ return '<svg class="i" viewBox="0 0 24 24" aria-hidden="true">' + (P[n] || "") + "</svg>"; }
@@ -190,7 +203,7 @@
   $("btnSettings").addEventListener("click", function(){ openSheet(true); });
   $("sheetBg").addEventListener("click", function(){ openSheet(false); });
   document.addEventListener("keydown", function(e){ if (e.key === "Escape") openSheet(false); });
-  qsa("#langSeg button").forEach(function(b){ b.addEventListener("click", function(){ lang = b.getAttribute("data-l"); save("lang", lang); applyLang(); renderSheet(); render(); }); });
+  qsa("#langSeg button").forEach(function(b){ b.addEventListener("click", function(){ lang = b.getAttribute("data-l"); save("lang", lang); applyLang(); renderSheet(); render(); if (!$("instWrap").hidden) renderInst(); }); });
   qsa("#themeSeg button").forEach(function(b){ b.addEventListener("click", function(){ save("theme", b.getAttribute("data-th")); applyTheme(); renderSheet(); }); });
   qsa("#fsSeg button").forEach(function(b){ b.addEventListener("click", function(){ var f = +b.getAttribute("data-fs"); save("fs", f); document.documentElement.style.setProperty("--fs", f + "px"); renderSheet(); }); });
   $("btnSaved").addEventListener("click", function(){ go("saved"); });
@@ -753,10 +766,42 @@
   setInterval(function(){ if (!document.hidden) fetchData(); }, 5 * 60 * 1000);
   if (window.matchMedia) { var mq = matchMedia("(prefers-color-scheme: dark)"); (mq.addEventListener ? mq.addEventListener.bind(mq, "change") : mq.addListener.bind(mq))(applyTheme); }
 
+  // ---------- خانة تنزيل التطبيق: تظهر لمن يفتح الرابط من المتصفح ----------
   var deferred = null, ibtn = $("install");
-  window.addEventListener("beforeinstallprompt", function(e){ e.preventDefault(); deferred = e; ibtn.hidden = false; });
-  ibtn.addEventListener("click", function(){ if (!deferred) return; deferred.prompt(); deferred = null; ibtn.hidden = true; });
-  window.addEventListener("appinstalled", function(){ ibtn.hidden = true; track("install", "ثبّت التطبيق"); });
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var UA = navigator.userAgent || "";
+  var isIOS = /iPad|iPhone|iPod/.test(UA) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var inApp = /FBAN|FBAV|FB_IAB|Instagram|Line\/|Snapchat|TikTok|musical_ly|Twitter|WhatsApp/i.test(UA); // متصفحات جوه التطبيقات مبتعرفش تثبّت
+  var isMobile = isIOS || /Android|Mobile/i.test(UA);
+  function stepList(items){ var ul = el("ol", "inst-steps"); items.forEach(function(p){ var li = el("li"); if (p[0]) li.innerHTML = icon(p[0]); li.appendChild(document.createTextNode(t(p[1]))); ul.appendChild(li); }); return ul; }
+  function renderInst(){
+    var b = $("instBody"); b.textContent = "";
+    if (deferred){ var go = el("button", "inst-go"); go.type = "button"; go.innerHTML = icon("install"); go.appendChild(document.createTextNode(t("instGo")));
+      go.addEventListener("click", doInstall); b.appendChild(go); }
+    else if (inApp) b.appendChild(stepList([["dots", "inappS1"], ["globe", "inappS2"], ["install", "inappS3"]]));
+    else if (isIOS) b.appendChild(stepList([["shareIos", "iosS1"], ["plusSq", "iosS2"], ["install", "iosS3"]]));
+    else b.appendChild(stepList([["dots", "andS1"], ["plusSq", "andS2"]]));
+  }
+  function showInst(force){
+    if (standalone) return;
+    var until = load("instSnooze", 0);
+    if (!force && (until > Date.now() || !isMobile && !deferred)) return;
+    renderInst(); $("instWrap").hidden = false;
+  }
+  function hideInst(snooze){ $("instWrap").hidden = true; if (snooze) save("instSnooze", Date.now() + 3 * 86400e3); }
+  function doInstall(){
+    if (deferred){ deferred.prompt(); deferred.userChoice && deferred.userChoice.then(function(c){ if (c && c.outcome === "accepted") { hideInst(false); toast(t("installed")); } }); deferred = null; ibtn.hidden = true; }
+    else showInst(true);
+  }
+  $("instX").innerHTML = icon("x"); $("instX").setAttribute("aria-label", t("close"));
+  $("instX").addEventListener("click", function(){ hideInst(true); });
+  $("instLater").addEventListener("click", function(){ hideInst(true); });
+  window.addEventListener("beforeinstallprompt", function(e){ e.preventDefault(); deferred = e; ibtn.hidden = false; if (!$("instWrap").hidden) renderInst(); });
+  ibtn.addEventListener("click", doInstall);
+  // زرار الرأس يظهر للآيفون وللمتصفحات اللي جوه التطبيقات كمان، ويفتح الخطوات
+  if (!standalone && (isIOS || inApp)) ibtn.hidden = false;
+  setTimeout(function(){ showInst(false); }, 2500);
+  window.addEventListener("appinstalled", function(){ ibtn.hidden = true; hideInst(false); track("install", "ثبّت التطبيق"); });
 
   // إحصائيات مجهولة (GoatCounter): عدد الزيارات، التثبيت، والفتح كتطبيق. لا cookies ولا بيانات شخصية.
   function track(path, title, tries){
@@ -764,7 +809,6 @@
     if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: path, title: title, event: true });
     else if (tries < 20) setTimeout(function(){ track(path, title, tries + 1); }, 500);
   }
-  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
   if (standalone) track("open-as-app", "فتح من التطبيق المثبّت");
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function(){});
 })();

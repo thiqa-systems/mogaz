@@ -71,6 +71,23 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .dates .dot{width:7px;height:7px;border-radius:50%;background:#7BE0A6;box-shadow:0 0 0 3px rgba(123,224,166,.25)}
 .install{border:0;border-radius:999px;background:#F3D08A;color:#3B2A06;font-weight:600;font-size:13.5px;padding:7px 14px;cursor:pointer}
 
+/* خانة تنزيل التطبيق */
+.inst{position:fixed;inset:auto 12px calc(var(--nav-h) + 12px + env(safe-area-inset-bottom)) 12px;z-index:25;max-width:520px;margin:0 auto;background:var(--surface);color:var(--ink);
+  border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 50px -10px rgba(0,0,0,.45);padding:16px;display:flex;flex-direction:column;gap:12px;animation:up .3s ease}
+.inst-top{display:flex;gap:12px;align-items:center;padding-inline-end:28px}
+.inst-top img{width:56px;height:56px;border-radius:14px;flex:none;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.inst h2{margin:0;font-family:var(--display);font-size:18px;line-height:1.35}
+.inst p{margin:2px 0 0;font-size:13.5px;color:var(--muted);line-height:1.5}
+.inst-x{position:absolute;top:10px;inset-inline-end:10px;width:32px;height:32px;border:0;border-radius:50%;background:var(--surface-2);color:var(--muted);display:grid;place-items:center;cursor:pointer}
+.inst-x svg.i{width:16px;height:16px}
+.inst-go{width:100%;border:0;border-radius:14px;background:var(--accent);color:#fff;font-weight:700;font-size:16px;padding:13px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px}
+:root[data-theme="dark"] .inst-go{color:#06201F}
+.inst-steps{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;counter-reset:s}
+.inst-steps li{display:flex;align-items:center;gap:10px;font-size:14.5px;background:var(--surface-2);border-radius:12px;padding:9px 12px;counter-increment:s}
+.inst-steps li::before{content:counter(s);width:24px;height:24px;border-radius:50%;background:var(--gold);color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center;flex:none}
+.inst-steps svg.i{width:20px;height:20px;color:var(--accent);flex:none}
+.inst-later{border:0;background:none;color:var(--muted);font-size:13.5px;cursor:pointer;padding:2px;align-self:center}
+
 /* لوحة الإعدادات */
 .sheet-bg{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:30;animation:fade .2s ease}
 .sheet{position:fixed;inset:auto 0 0 0;z-index:31;background:var(--surface);border-radius:22px 22px 0 0;padding:18px 18px calc(22px + env(safe-area-inset-bottom));
@@ -457,6 +474,14 @@ footer p{margin:0 0 6px}
     <button type="button" data-v="svc"><span data-ico="shield"></span><span data-t="nSvc"></span></button>
   </div>
 </nav>
+<div id="instWrap" hidden>
+  <div class="inst" role="dialog" aria-modal="false" aria-labelledby="instH">
+    <button class="inst-x" id="instX" type="button"></button>
+    <div class="inst-top"><img src="icons/mogaz-192-v2.png" alt="" width="56" height="56"><div><h2 id="instH" data-t="instH"></h2><p data-t="instSub"></p></div></div>
+    <div id="instBody"></div>
+    <button class="inst-later" id="instLater" type="button" data-t="instLater"></button>
+  </div>
+</div>
 <div id="sheetWrap" hidden>
   <div class="sheet-bg" id="sheetBg"></div>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetH">
