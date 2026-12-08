@@ -1,5 +1,5 @@
 {
-  "_comment": "قسم الوظائف: ملخص سوق العمل ومنصات التقديم. الأخبار اليومية للوظائف تأتي آلياً من قسم jobs في feeds.json. حدّث insights يدوياً عند صدور تقارير جديدة.",
+  "_comment": "قسم الوظائف: ملخص سوق العمل ومنصات التقديم. الأخبار اليومية للوظائف تأتي آلياً من قسم jobs في feeds.json. حدّث insights يدوياً عند صدور تقارير جديدة. aiTraining.platforms[].ref=true يعني رابط إحالة (تظهر علامة «إحالة»)، وlogo اسم ملف في icons/logos. featured وظائف مختارة بروابط إحالة.",
   "reviewed": "2026-12-07",
   "insights": {
     "source": {
@@ -150,52 +150,118 @@
     },
     "platforms": [
       {
-        "name": "Outlier",
-        "url": "https://outlier.ai/languages/ar-eg-us",
-        "ar": "مشاريع بالعامية المصرية والفصحى، ودفع أسبوعي",
-        "en": "Egyptian Arabic and MSA projects, weekly pay"
-      },
-      {
         "name": "Mercor",
-        "url": "https://mercor.com/",
-        "ar": "مشاريع لخبراء التخصصات والمراجعين، بالساعة",
-        "en": "Projects for domain experts and reviewers, hourly"
+        "logo": "mercor",
+        "ref": true,
+        "url": "https://work.mercor.com/explore?referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral",
+        "ar": "مشاريع لخبراء التخصصات والمراجعين، بالساعة. اختار مجالك:",
+        "en": "Projects for domain experts and reviewers, hourly. Pick your field:",
+        "domains": [
+          {
+            "ar": "الطب",
+            "en": "Medicine",
+            "url": "https://work.mercor.com/explore?domain=medicine&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+          },
+          {
+            "ar": "القانون",
+            "en": "Law",
+            "url": "https://work.mercor.com/explore?domain=law&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+          },
+          {
+            "ar": "البرمجة",
+            "en": "Software engineering",
+            "url": "https://work.mercor.com/explore?domain=software-engineering&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+          },
+          {
+            "ar": "تحليل البيانات",
+            "en": "Data analysis",
+            "url": "https://work.mercor.com/explore?domain=data-analysis&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+          },
+          {
+            "ar": "المالية",
+            "en": "Finance",
+            "url": "https://work.mercor.com/explore?domain=finance&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+          },
+          {
+            "ar": "إدارة الأعمال",
+            "en": "Business operations",
+            "url": "https://work.mercor.com/explore?domain=business-operations&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+          },
+          {
+            "ar": "العلوم",
+            "en": "Life, physical & social science",
+            "url": "https://work.mercor.com/explore?domain=life-physical-and-social-science&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+          },
+          {
+            "ar": "الفنون والتصميم",
+            "en": "Arts & design",
+            "url": "https://work.mercor.com/explore?domain=arts-design&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+          },
+          {
+            "ar": "اللغة والصوت",
+            "en": "Language & audio",
+            "url": "https://work.mercor.com/explore?domain=language-and-audio&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+          }
+        ]
       },
       {
-        "name": "Meridial (Invisible)",
-        "url": "https://job-boards.eu.greenhouse.io/agency",
-        "ar": "مشاريع كثيرة للهجات العربية والمصرية",
-        "en": "Many Arabic and Egyptian dialect projects"
-      },
-      {
-        "name": "Welo Data",
-        "url": "https://jobs.lever.co/weloglobal",
-        "ar": "شبكة مدربين عرب ومقرها القاهرة",
-        "en": "Arabic AI trainers network, Cairo-based"
-      },
-      {
-        "name": "DataAnnotation",
-        "url": "https://www.dataannotation.tech/",
-        "ar": "محادثة الشات بوتات بالعربي والإنجليزي وتقييمها",
-        "en": "Chat with and rate chatbots in Arabic and English"
+        "name": "Begun",
+        "logo": "begun",
+        "ref": true,
+        "url": "https://app.begun.com/refer/yhubmba4430f",
+        "ar": "شبكة خبراء: تدريب ذكاء اصطناعي ومكالمات استشارية مدفوعة وأبحاث، بملف واحد",
+        "en": "Expert network: AI training, paid expert calls and research, from one profile"
       },
       {
         "name": "micro1",
-        "url": "https://www.micro1.ai/",
+        "logo": "micro1",
+        "ref": true,
+        "url": "https://refer.micro1.ai/referral/jobs?referralCode=c3960f51-eb9e-4db8-a8c1-5282d232c426&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
         "ar": "مقابلة بالذكاء الاصطناعي ثم مشاريع تخصصية",
         "en": "AI interview, then specialist projects"
       },
       {
         "name": "Turing",
-        "url": "https://www.turing.com/",
-        "ar": "مشاريع برمجة وتقييم صوت ونص بالعربي",
-        "en": "Coding, voice and text evaluation in Arabic"
+        "logo": "turing",
+        "ref": true,
+        "url": "https://work.turing.com/r/edtuTLFHom",
+        "ar": "مشاريع تقييم وصوت ونص بالعربي، وبرمجة",
+        "en": "Arabic evaluation, voice and text projects, plus coding"
+      },
+      {
+        "name": "Outlier",
+        "url": "https://outlier.ai/languages/ar-eg-us",
+        "ar": "مشاريع بالعامية المصرية والفصحى، ودفع أسبوعي",
+        "en": "Egyptian Arabic and MSA projects, weekly pay",
+        "logo": "outlier"
+      },
+      {
+        "name": "Meridial (Invisible)",
+        "url": "https://job-boards.eu.greenhouse.io/agency",
+        "ar": "مشاريع كثيرة للهجات العربية والمصرية",
+        "en": "Many Arabic and Egyptian dialect projects",
+        "logo": "meridial"
+      },
+      {
+        "name": "Welo Data",
+        "url": "https://jobs.lever.co/weloglobal",
+        "ar": "شبكة مدربين عرب ومقرها القاهرة",
+        "en": "Arabic AI trainers network, Cairo-based",
+        "logo": "welo"
+      },
+      {
+        "name": "DataAnnotation",
+        "url": "https://www.dataannotation.tech/",
+        "ar": "محادثة الشات بوتات بالعربي والإنجليزي وتقييمها",
+        "en": "Chat with and rate chatbots in Arabic and English",
+        "logo": "dataannotation"
       },
       {
         "name": "OpenTrain AI",
         "url": "https://www.opentrain.ai/ar/jobs/",
         "ar": "سوق وظائف تدريب ذكاء اصطناعي بواجهة عربية",
-        "en": "AI training job marketplace with an Arabic interface"
+        "en": "AI training job marketplace with an Arabic interface",
+        "logo": "opentrain"
       }
     ],
     "tips": {
@@ -211,6 +277,49 @@
         "Apply yourself on the company's official site, not via a Telegram or WhatsApp link.",
         "You can work on several platforms at once; projects open and close with demand."
       ]
+    },
+    "featured": [
+      {
+        "title": "AI Quality Analyst (Personalization) - Arabic",
+        "company": "Turing",
+        "logo": "turing",
+        "pay": "$15/hr",
+        "url": "https://work.turing.com/r/edtuTLFHom",
+        "arabic": true
+      },
+      {
+        "title": "Audio/Voice/Annotation Trainer - Arabic Language",
+        "company": "Turing",
+        "logo": "turing",
+        "url": "https://work.turing.com/r/hTpoyo_9__",
+        "arabic": true
+      },
+      {
+        "title": "Business Analyst (Arabic Language)",
+        "company": "Turing",
+        "logo": "turing",
+        "url": "https://work.turing.com/r/AUocn8orPE",
+        "arabic": true
+      },
+      {
+        "title": "Attorney, Legal Research and Analysis Expert",
+        "company": "micro1",
+        "logo": "micro1",
+        "url": "https://jobs.micro1.ai/post/4eaceca8-77fd-4953-bab2-4f046c6f8f47?referralCode=c3960f51-eb9e-4db8-a8c1-5282d232c426&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+        "arabic": false
+      },
+      {
+        "title": "AI Quality Analyst (Personalization) - Japanese",
+        "company": "Turing",
+        "logo": "turing",
+        "pay": "$15/hr",
+        "url": "https://work.turing.com/r/Rd4-3C-CrX",
+        "arabic": false
+      }
+    ],
+    "disclosure": {
+      "ar": "بعض الروابط هنا روابط إحالة: التسجيل منها مجاني ومش بيغيّر حاجة عندك، وبيدعم استمرار التطبيق.",
+      "en": "Some links here are referral links: signing up through them is free, changes nothing for you, and supports the app."
     }
   }
 }
