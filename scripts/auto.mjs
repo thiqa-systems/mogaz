@@ -102,10 +102,13 @@ export async function updateFood(prev, base, log = console.log) {
   const per = {}; const used = [];
   for (const c of cands) {
     try {
-      const text = articleText(await getText(c.url));
+      const html = await getText(c.url);
+      const text = articleText(html);
       // نقبل فقط المقالات اللي بتنقل متوسطات بوابة الأسعار الرسمية، مش أسعار سوق أو مزرعة متفرقة
-      if (!/مركز المعلومات|مجلس الوزراء|بوابة الأسعار|بوابة أسعار/.test(text)) { log(`  skip (no official source) · ${c.source}`); continue; }
-      const f = extractFood(text);
+      if (!/مركز المعلومات|بوابة الأسعار|بوابة أسعار/.test(text)) { log(`  skip (no official source) · ${c.source}`); continue; }
+      let f = extractFood(text);
+      // بعض المواقع تكتب الأسعار خارج الفقرات: نجرّب نص الصفحة كله
+      if (Object.keys(f).length < 5) { const all = extractFood(decode(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " "))); if (Object.keys(all).length > Object.keys(f).length) f = all; }
       const n = Object.keys(f).length;
       log(`  ${n} items · ${c.source} · ${c.url.slice(0, 90)}`);
       if (n < 5) continue;
@@ -120,8 +123,9 @@ export async function updateFood(prev, base, log = console.log) {
     const old = prevById[b.id] || b;
     const vals = per[b.id];
     if (!vals?.length) return { ...b, price: old.price, asOf: old.asOf || prev?.asOf || base.asOf };
-    const v = +median(vals).toFixed(2);
-    if (old.price && Math.abs(v - old.price) / old.price > 0.35) { log(`  reject ${b.id}: ${old.price} → ${v}`); return { ...b, price: old.price, asOf: old.asOf || prev?.asOf || base.asOf }; }
+    // 3 مصادر أو أكثر: الوسيط. أقل من كده: الأقرب للسعر السابق (عشان مقال شاذ ميغيّرش الرقم)
+    const v = +(vals.length >= 3 || !old.price ? median(vals) : vals.reduce((a, b) => (Math.abs(b - old.price) < Math.abs(a - old.price) ? b : a))).toFixed(2);
+    if (old.price && Math.abs(v - old.price) / old.price > 0.15) { log(`  reject ${b.id}: ${old.price} → ${v}`); return { ...b, price: old.price, asOf: old.asOf || prev?.asOf || base.asOf }; }
     if (v !== old.price) changed++;
     return { ...b, price: v, asOf: cairoDate(now) };
   });
