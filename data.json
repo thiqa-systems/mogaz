@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:23:15.594Z",
+ "updated": "2026-12-08T11:33:15.995Z",
  "minute": [
   "ارتفع احتياطي النقد الأجنبي لمصر إلى 57.57 مليار دولار بنهاية شهر نوفمبر، حيث سجلت أرصدة الذهب المدرجة فيه 15.3 مليار دولار.",
   "عدلت الهيئة العامة للرقابة المالية القواعد لتيسير تحول شركات التطوير العقاري المنقسمة إلى صناديق استثمار عقاري.",
@@ -10,7 +10,9 @@
   "at": "2026-12-08T11:13:15.362Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-08T11:33:15.995Z"
  },
  "markets": [
   {
@@ -19,9 +21,9 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 54,
-   "change": 0.13,
-   "asOf": "2026-12-08T11:23:12.000Z",
+   "value": 53.99,
+   "change": 0.12,
+   "asOf": "2026-12-08T11:33:56.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5789,
-   "change": 0.82,
-   "asOf": "2026-12-08T11:13:15.000Z",
+   "value": 5788,
+   "change": 0.8,
+   "asOf": "2026-12-08T11:25:20.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6609,
-   "change": 0.82,
-   "asOf": "2026-12-08T11:13:15.000Z",
+   "value": 6608,
+   "change": 0.8,
+   "asOf": "2026-12-08T11:25:20.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4962,
-   "change": 0.82,
-   "asOf": "2026-12-08T11:13:15.000Z",
+   "value": 4961,
+   "change": 0.8,
+   "asOf": "2026-12-08T11:25:20.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46311,
-   "change": 0.82,
-   "asOf": "2026-12-08T11:13:15.000Z",
+   "value": 46303,
+   "change": 0.8,
+   "asOf": "2026-12-08T11:25:20.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,7 +76,7 @@
    "home": true,
    "value": 3811,
    "change": 0.68,
-   "asOf": "2026-12-08T11:13:15.000Z",
+   "asOf": "2026-12-08T11:25:20.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -82,9 +84,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.65,
-   "change": 0.5,
-   "asOf": "2026-12-08T11:23:11.000Z",
+   "value": 58.64,
+   "change": 0.47,
+   "asOf": "2026-12-08T11:33:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -93,8 +95,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 14.4,
-   "change": 0.13,
-   "asOf": "2026-12-08T11:23:12.000Z",
+   "change": 0.12,
+   "asOf": "2026-12-08T11:33:56.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -103,8 +105,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 14.7,
-   "change": 0.13,
-   "asOf": "2026-12-08T11:23:12.000Z",
+   "change": 0.12,
+   "asOf": "2026-12-08T11:33:56.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -112,9 +114,9 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 174.64,
-   "change": 0.13,
-   "asOf": "2026-12-08T11:23:12.000Z",
+   "value": 174.61,
+   "change": 0.12,
+   "asOf": "2026-12-08T11:33:56.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -122,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 70.27,
-   "change": 0.35,
-   "asOf": "2026-12-08T11:23:11.000Z",
+   "value": 70.26,
+   "change": 0.33,
+   "asOf": "2026-12-08T11:33:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -133,9 +135,9 @@
    "unit": "نقطة",
    "group": "global",
    "home": true,
-   "value": 51229,
-   "change": -0.19,
-   "asOf": "2026-12-08T11:08:18.000Z",
+   "value": 51248,
+   "change": -0.15,
+   "asOf": "2026-12-08T11:20:27.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0857,
-   "change": 0.33,
-   "asOf": "2026-12-08T11:23:11.000Z",
+   "value": 1.0852,
+   "change": 0.28,
+   "asOf": "2026-12-08T11:35:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 90.56,
-   "change": 0.75,
-   "asOf": "2026-12-08T11:13:09.000Z",
+   "value": 90.62,
+   "change": 0.81,
+   "asOf": "2026-12-08T11:25:27.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47914,
-   "change": 1.08,
-   "asOf": "2026-12-08T11:23:17.000Z",
+   "value": 47812,
+   "change": 0.86,
+   "asOf": "2026-12-08T11:35:25.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1132,18 +1134,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "دعاء شهر رجب المستجاب.. ردده يغفر ذنوبك ويرزقك من حيث لا تحتسب",
-     "url": "https://www.elbalad.news/7209792",
+     "title": "بقي القرآن شاهدا على عطائها.. وفاة محفّظة أفنت عمرها في خدمة كتاب الله بالشرقية",
+     "url": "https://www.elbalad.news/7209807",
      "source": "صدى البلد",
-     "time": "2026-12-08T11:22:08.000Z",
-     "seen": "2026-12-08T11:23:15.594Z"
+     "time": "2026-12-08T11:32:17.000Z",
+     "seen": "2026-12-08T11:33:15.995Z"
     },
     {
-     "title": "إصابة 3 أشخاص إثر اصطدام أتوبيس مدرسة بمعرض ملابس بالقناطر الخيرية",
-     "url": "https://www.elbalad.news/7209782",
+     "title": "في ظل قسوة الشتاء.. سامح حسين: اللهم دفئًا لمن لا مأوى له وغطاءً لمن لا غطاء له",
+     "url": "https://www.elbalad.news/7209798",
      "source": "صدى البلد",
-     "time": "2026-12-08T11:20:15.000Z",
-     "seen": "2026-12-08T11:23:15.594Z"
+     "time": "2026-12-08T11:31:12.000Z",
+     "seen": "2026-12-08T11:33:15.995Z"
+    },
+    {
+     "title": "كواليس تصوير فيلم ولاد رزق 4 بطولة أحمد مالك.. صور",
+     "url": "https://www.elbalad.news/7209787",
+     "source": "صدى البلد",
+     "time": "2026-12-08T11:30:47.000Z",
+     "seen": "2026-12-08T11:33:15.995Z"
+    },
+    {
+     "title": "رئيس الوزراء يتابع الإجراءات التنفيذية لفض التشابكات المالية بين «المالية» و«التموين»",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1dlBoeWpfZ2JKQ2hmR2YzSUt5M0NVaFUyRnZrdHdvMVpDNnR4bjZvdW5tc3BDYm5ZR1RNQVcxeHZCTWJnTEN3MXFLemhhMkVEcmJYLWdUSXV2V1BCZW40?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-08T11:24:00.000Z",
+     "seen": "2026-12-08T11:33:15.995Z"
     },
     {
      "title": "صندوق مكافحة الإدمان : ضبط 36 سائقا لحافلات مدرسية يتعاطون المخدرات",
@@ -1156,13 +1172,6 @@
      "title": "رئيس الوزراء يتابع إجراءات فض التشابكات المالية بين وزارتي المالية والتموين",
      "url": "https://www.youm7.com/story/2026/12/8/رئيس-الوزراء-يتابع-إجراءات-فض-التشابكات-المالية-بين-وزارتي-المالية/7647663",
      "source": "اليوم السابع",
-     "time": "2026-12-08T11:19:00.000Z",
-     "seen": "2026-12-08T11:23:15.594Z"
-    },
-    {
-     "title": "محافظ البحيرة: البت في 16.4 ألف طلب تصالح على مخالفات البناء وإصدار 9188 نموذجًا نهائيًا",
-     "url": "https://www.elbalad.news/7209775",
-     "source": "صدى البلد",
      "time": "2026-12-08T11:19:00.000Z",
      "seen": "2026-12-08T11:23:15.594Z"
     },
@@ -1222,13 +1231,6 @@
      "source": "فيتو",
      "time": "2026-12-08T08:53:04.000Z",
      "seen": "2026-12-08T08:01:00.492Z"
-    },
-    {
-     "title": "الأرصاد: انخفاض الحرارة 5 أيام.. والصغرى تصل 5 درجات في هذه المناطق",
-     "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxNNWZMX2c5V09PbEg3YUhBU0NkX1l3S1R4RUdaeWpXUE9Wdkpjd0d1ek1VNU1WSVdsdDdIUlNEdjVjWUJyV1hNOHpGazRoNlBYYmQ4R3hRNWg2dTBvUm9WRG9jVE1LR0xLZ1ZjR2hzdXpleEk2Uy0tNkdRU1MxUUhCTnVFOEwtRWJTYTRKZGdJSm1MNk8xMVpjaTAxOHZxR2tpWUt5Mi1PU3dTcFhKMzZUbEZMTV95a3d6dTlGZDRCWjlJV1Z1Z0VUandZcVlRMzZreDN1MTNCdFVNYnBmRWphcjU3SmNsaHhvUlFsLW1WZmV1OWJPblNoYXZRODE4WWJYTGNPQ3lrVktCUGJpaUgta0pTUkRHdGhtSTZHNlM2RFFWTGpuRnhNWGlvVTZaLW4xVmJlTmJvbHVWX2QxM0xCSENoMFFkVHlxbm1UNkUzb1BJMFQ4eEdhckduRlJTZ0ZiTjF1TG9hS0c3Nk5ONmtmRWdaNEF6YUtNNDEweHJ2eXEwbWxzYlhuS2liTWhoV0RCVGw4OGxKS2Q5NmZuYXRyR1hKZFM5WjNDSjVaS1dRblhJX21ZbmFVaXdRclNUZzFaQmx6VzR5Q3p0aVRQLVY3RHRlNXRuSEJpeFFqQ055R3QwQWdBbThFcHFLTS04TTljOFY2RWNIZ01DZktEN3l2X3h5V3N4QURnMFU1MS1HNGg3b0tXeXozUm5nQTZUQdIBowRBVV95cUxQc283aDFpUnZIa2RBYXZVVEJsQ24zZ3RhaHoxbEhUUkUxaWNwYnVGZzdNUkNtakd2ZlRoLXNnQ3NKQXdDYXBTa0lDY2JMSFdUOTFadVQ3NWZlMUM4d05IVXdIZUEyXzVTcXBtSlVhZmJnNEpYWG5iX25wUlpfSlM0QWtIMTZOWW9jN3FZMDFwaFI2MEQwSFZ0a05CNVBDS20wTTNBcS1LQnBvTW5YbmtXdTMzWEo1aEd4WGpyTmN4eFY1Tjh6WTE0RXVsbUptRVdsS3pKXzdjY215Sk1ybHU3QVFtLWJGTmFobUlLT0s3TWRUczRrQmlxZmRBNkxHWEZtZHVsYk1IQmp4Qy05cm1DU2VFT1Ytd0VjbDJLb0lSd0NNc1A5Y3ZBNnNvUGtjTllhcDdhVk5EOEhrejZndUlJeVJ2WTZPendqSmxEREdKdHNraHVXMnVIZ0xEQmlXR2xPcnRNRl9rRnJkX2FtTUhYOUxtc19rZFFtVE40a0ktMjZUV3hBQTZJSDZGYm9kbC1HSEJXUzF5OEpyb1prMUNTOS14RTZXaXdydnV1dzRzcE9HYWVpZWs3VmdCeXRaa3FWYjJaaVRXMU5QVnJvOGUyMGdNWS1sVjdZWDBKZWZGVXhPV2t1Tk9jMEtCVHA2OS1fSHJLZDVha202VDJDZ2tyRlhfMlVYcFVLaXRLVEwtM3lJa2Z4Q2xBbmNadEduanB4YXpB?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-08T08:00:00.000Z",
-     "seen": "2026-12-08T10:11:00.580Z"
     }
    ]
   },
@@ -1237,11 +1239,32 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "فلاي دبي تؤكد طلبيتها لشراء 150 طائرة إيرباص A321neo",
+     "url": "https://www.skynewsarabia.com/business/1909832-%D9%81%D9%84%D8%A7%D9%8A-%D8%AF%D8%A8%D9%8A-%D8%AA%D8%A4%D9%83%D8%AF-%D8%B7%D9%84%D8%A8%D9%8A%D8%AA%D9%87%D8%A7-%D9%84%D8%B4%D8%B1%D8%A7%D8%A1-150-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A8%D8%A7%D8%B5-a321neo",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-08T11:28:08.000Z",
+     "seen": "2026-12-08T11:33:15.995Z"
+    },
+    {
+     "title": "مصر تتصدر الاقتصادات النامية في طفرة الاستثمارات الأجنبية بالقطاعات الاستراتيجية",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15a1JqRERvZGd5SHFIaTQ1VEM1cTZ1X2ZjVVRHWXZxRFdKRWRVczQ2UTVZU2dGNVJKdnl5RURsQ3F5LU5xT0Njc0RZWmtJZFpNWlhtaGlB?oc=5",
+     "source": "جريدة البورصة",
+     "time": "2026-12-08T11:22:22.000Z",
+     "seen": "2026-12-08T11:33:15.995Z"
+    },
+    {
      "title": "\"Hub71\" تستقطب أكثر من 640 شركة ناشئة",
      "url": "https://www.skynewsarabia.com/business/1909829-hub71-%D8%AA%D8%B3%D8%AA%D9%82%D8%B7%D8%A8-%D8%A3%D9%83%D8%AB%D8%B1-640-%D8%B4%D8%B1%D9%83%D8%A9-%D9%86%D8%A7%D8%B4%D8%A6%D8%A9",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-08T11:16:06.000Z",
      "seen": "2026-12-08T11:23:15.594Z"
+    },
+    {
+     "title": "آي صاغة: تراجع مبيعات الذهب في مصر ترقبا لاجتماع الفيدرالي",
+     "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxNZW5LSklQUW1ScXU1SHY2elljUFh2YjcwTi01NUV1ckhDNlRlUDJ3VXpqRHRucUFzanV2LWFFR3BVR1V0RGthS29mckVsdm1rc0hlckNhcl9QR0lTNWI0YTNCNmlnYnVMM3FYTGltRkVXNEVCT2s2bG80U2pSZXRXSXhVN1JzTmFYQng2WHJ3QzRzZVlhdF9NbThZdkxvZFNoSEllSE9OOUJTMW5oLTUtanlBSGtpMTZEMUlUTWg5aThKNVo2REpEaVNLb2hEaGM1X1ZEOEdwbUJjY25DS2xLc29SYWRtalRRNXhFNFk3UGpUYWpsQmV4U1lndmRoREVKOFFDNHgxOTBNeVNTdzBEZ0szeWZ3b3JITlV3NkhTcW1yRElpZmZySHc1SloxSm1VQjE4VVJmcEVZSE9wRzA5eVU4b0UxUEp4YVhmNV9kMXdSQnI0TnB2QzNFSmNzQWN3NDAyVHpvUlRUbGpBNkxjeFk2bFVRaEg2a0FRY0F0ZHZadk10VjUxSHc4MWMwMjhWdVVfY0ZnNnZ5czBqREdHSFZxOWJyZmdXemd3eWlWZTIxWjc2Sm93a3l0dUVoZ29NdGNoNGo1eTdTNF94ZHVISEJkcHlPazJNRGFwd0JXaTY1RHU1ZDZRM3J4RVhacW92MHRXOUZqNVcweUtLbzE0cEpSb9IBiARBVV95cUxObXltWGFucWlFLUtCX2JSMXJ4NzdZd19yRl9aOXJGbE85M3VzdnZVVThXZmhHODEwSzFsMlFCSWNJVU5MeUVJd0Z4UjZ1eFJBLWRPV2t0RHczYkRXQS1YMmVYSFNGSHB6MXdDMjNnSGdDbUJ1SEtRejhVcEdSZ3A3NmgyVEVuanRiM2txNGxWZjZmZ0x2Z0szRzlRUE1IaVV6VUlUcjR2WU00N3JQNGlwTXRuSzlxaGxRUk8yY2dsXzFSLU1aVWVvVFM4WVp0bkhRQ2FPOC1JQWNMbXhxRlpDcDBPMEI2WTZUZ0FzQWxZUFpzZ0xEM0JDY0p4V1RpM1hzRHlQSmdGUzd1ZmYtc2pyUWRib283UnNWa0FLQmFBdXlTVlNoZGVacnF6VC13a0MtSF9ITmM3Ym5IN3J5SGoydDNaLVdMeVhFN1dPNmlEaHRydzdhaXNjYlNIVDBiWmtycUFVV0hBa05hdVpOYXRJcE1RTXRNQ1UxbDRiXzFsdlBJSGVkRTk4bmltd1U4aEdDNml2VVFKVUZYMmd1WmxjenhBalhrNllvbGxuNDUyVWQ1NVVWdVpnSG5zcWtGUXZyQVQzWDc4YlJTR2ROWHBYX3RUc3M2S1RiWEhyTE5ZSnJpcGtkMW92WVdrdVNaeF9OdTBrQXlQb0tNRDMzdmxBWTU2cU1TNHhh?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-08T11:16:00.000Z",
+     "seen": "2026-12-08T11:33:15.995Z"
     },
     {
      "title": "«المركزي المصري»: أرصدة الذهب بالاحتياطي الأجنبي تُسجل 15.3 مليار دولار بنهاية نوفمبر 2026",
@@ -1256,6 +1279,13 @@
      "source": "بوابة التكنولوجيا المالية",
      "time": "2026-12-08T11:15:21.000Z",
      "seen": "2026-12-08T11:23:15.594Z"
+    },
+    {
+     "title": "خريطة الأسعار اليوم: انخفاض الطماطم والبلطي وارتفاع الذهب",
+     "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxPY0NCeGVMS2E3QU1SZ2dwb3NEZ0wzbEpJZ2xJT2E5YklOTURCbDNOeS1FVmNVUTNSTmpHbzh5bmNReWJDMTBiTkUtTVVHZnYxenVrbDM1UlQybmZRNGtVS0pVdEZCTUllT2p4RjJJcGpYVm12Y0pxU3lKMzBvS1lXWDYzOG1KSktlemJvM2ljNnUtZ2QtbnV4eTRsb3FqV2t0VXdOcmF3eE90aTZWVzl0aHRVbkVEeWZNYnZqTU5pOVdaUDJIbVZFRGMyaFRsalYwQ2VCZWtvWW5IV3RSLW1XakpEMndXZDJSSGNaMGk5eS0xZm9iNW9aN2RjUFc0dlJuei1TdmFCY21OcllFSHVCVmU0U3dRRlhRN2N3cEc4c1pqRnRvZThzZ0EzMkxCQzN3cmU1dXhFUExzcng1RlZ3RllZdnhWNUFoWnFvcTdINmFZakJBblEtUTVoOEtzY2paSTlfVjYwcENhaHNZMzBHLXkxcXhXZWlCVXFRMVNFbWZIZ3R2elFZQkFMNHJGTTNpNFF4MFY4X0hpTjNkRUZsVWpGeS1WWlF5ZmVyS0RHZ3JhS29CVGJid0tQTHgtcnNvR05LOWV2VmlTc2c4V2NiQXJRVjhTOU0xZHhzSlphV0NGY1J2NzB5b1dOWWhRSndmYXExNF9TNDF1dEdfZW5JZTBUY2Z3YTYy0gGOBEFVX3lxTE5ldXdtZHRBSHNyWUs4X3lLZHgtdWlnT1dsaU80bjNmY01oeXQ2U3RvVHRuaDlGSTBWY0J1cXNUcjViaXdVMkFVR1VLblBNU1hsWDZiVWJwSlZVM3BPVmNQVjlrY0ZLZFdEeE1odHROaUtQUEFpTHVwVVBtOWNRaGN2WExNRkcwNklhQmd4MzBwVFJIOVVvaWJGcXNCdmN1UzVPWXc3OThjU0VwU09Wb241ZVVMZGFtQ0IwVllmdXpnaDV6Z1Juclk4SzVBcE1QZndkak9NMEw2NmZPeEI0TGdBaUpaYUxmaVEzMEttSFZ5M2U2QzFSclZ2UGwyUFFoLWJLVFRtdUY4OXJ2MFliZF9LZHl0UnQwaXl1Sktka2Z2bWJ1aXAycmFVX0ZZcFk3QzJxQkZ5UGd4ZHh5TFhaaHhzT2xodHcyRTZsMnlCZWI5aFFZRE1hZUVIN2FUb25kTG9aNjl4cEVIUlNseGhINHBRWnoxZjlJdWFHSWFwekxuMDdFR1hpSVpaUHdRX1dQVDBLRmlNMm5lRjFoNlo2bkluZkZMekwwT2RoVjV2TXJaUjNENWczaFY5dWgyZDFodThjcFg1SUNNQ2FXaWpsMTNIMkpWU0p4Z2U0SWphbXdYMmVnOWxmaXlSUU83U0VYTGhETDhGU0FMcGtEaGMwZFNFRWZsX3NlTHVDem9SZlE?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-08T11:14:00.000Z",
+     "seen": "2026-12-08T11:33:15.995Z"
     },
     {
      "title": "أسعار الذهب اليوم في مصر ترتفع 10جنيهات وسط ترقب اجتماع الفيدرالي",
@@ -1309,34 +1339,6 @@
      "time": "2026-12-08T10:53:43.000Z",
      "seen": "2026-12-08T11:03:15.772Z",
      "impact": "يسهم في معرفة أسعار الذهب عيار 18 اليومية للمستهلكين الراغبين في الشراء أو البيع بالسوق المحلي."
-    },
-    {
-     "title": "الاحتياطي الأجنبي لمصر يرتفع بـ70 مليون دولار خلال نوفمبر مسجلا 57.57 مليار دولار",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPT29nbzZYcG52c3ZiVDhkTG9FS1k3aTJpOXZ5QWZPUURLdTc5NXlDMkJvY1lOMnU5U0F4OTlCYkN0Ym1QbHZPWFp2S2htclE4?oc=5",
-     "source": "ايكونومي بلس",
-     "time": "2026-12-08T10:52:38.000Z",
-     "seen": "2026-12-08T11:03:15.772Z"
-    },
-    {
-     "title": "أرصدة العملات الأجنبية بالاحتياطي النقدي ترتفع إلى 41.82 مليار دولار بنهاية نوفمبر",
-     "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQbTh6bmdDOWRXR3pBeTlETWpUZW9pRTlRT3Vvb1pSYUJ1TC0wbW9LSnlNR2pvTFNLX0NEYmpkT1FxampoWk9WQ01Eb01hYWZmTDFiZzNNOWg0UUgtMmdNQjJzLTMycTRYZV9UUWtVMDkxMkNJa0NmcWZLM3otTkpMbEpSblBFVkxjczZLWTNNaVd6dFNjdUl5Q01XUWdFczlzcVZzOTA3bUc4aXlUcXdwNXc0dkdMSDMtb3I1QXNjYV9xNTFWNWlId1VDQ1d6eUt3c1AyMWVXN2xBZ0htYm1vQzg2WnhMZjhlTEN5QlZudHdBZWh6d3FXd19yemtUeXU1N2tUT1h5XzEzZ3lXQ3p4ZVcwbHAwMFVvZW54Y1Y2UEZicnBYX3FhVWtCcjZaZU44dllTNkk1MG1DLTI5c0hNZXR5aWJ1NVFLSnFEUkpOLXhhRmlSaTl5Ty1xQm9GV2cxUXRFcTVObkRUdE5MZlpxSEZ5MExSclBTbW5wMVlZYS13S1BaSmxpMk1QOTlzZEE1a0VjaEJyUmV0NWtfM21zakhxY0JnaU1TcUZuTDN3?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-12-08T10:47:57.000Z",
-     "seen": "2026-12-08T11:03:15.772Z"
-    },
-    {
-     "title": "صافي الاحتياطيات الدولية لمصر يقفز إلى 57.57 مليار دولار بنهاية نوفمبر",
-     "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQ1AybmpiVzNiLWZfbHllSVF1YlMtYUZMUGJMLVg3d0ZJMGVpbFRtV0VrXzdIZk4zNXRGdGRHQVp6aFY0RzZ5WkZMbU1aNE5HS21SZi0xQW9sbFQ3ZUtWYlRhMWQ1cE40aDVSTnJVX0ZWQTFUT1pWODU1WUVZVTdvdmFocHhvUGYwQnZGYS1jNWRsZEQtMGNxMm94M3g1ZzFianFfRWxRQnhZZWJ3YWE5dDZkQ2ppZzVhX2g5N05HYllkUlF5UTVJRG40UnZ3Zm9ZZGtCVHZlSHFFMlIxMWY2LU85YXBuVXpEUEtQMFZxQzdyNXhkWjJ1OXE5OHZ1OFhBM2lleVQxT3NLcGkzRVNua2F4WDgzb0dVYndQOU5oSmZiSVVDVHg3OXkybF9YeXMxZWFRZ0pFT2RpSGtzWkgtZWk5Z0xKU2ZMc2gzdEJWdGFGLUpPNXYzOQ?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-12-08T10:47:48.000Z",
-     "seen": "2026-12-08T11:03:15.772Z"
-    },
-    {
-     "title": "احتياطي النقد الأجنبي لمصر يقفز لمستوى تاريخي جديد مسجلا 57.57 مليار دولار بنوفمبر",
-     "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxQZTNvVzhBQ2g2V3RHYzM1aEY2TEVvanVveExwT2VlQWh1b0F0RHhILUlFSlVHYmlWUUVQRjNVdUFKUWI5VFQ0Qk9LY1RzVmU3clgtMHpiYVcxUzVPUk4wMG5zazNRYTdWLUp3TzhsSkxfU2VXeThWVUI1YmpQTU9uN0Z1bXhUSlRhRVdUbHBNdjdtMkZGMFZGX0RCTnZFaS1NQWJYUU14eXJ2MHZVUmFKNXAzZk5zSnpBVkFvTU8tdWQtSHBmWW9Icndha1JXNkVZNEEzNjVnTkVmSVFfV1hSR0E3VFRodGZaVTlONUVNT1lTY1FFRW5hbGtNaG5iRWhVUHd6dS1hX1o4MU5iajhDd05WUmE0WUJfaHRaU0hmSHNELUs5WFo3ZFFnb1Y3NnpJSmliU3hLOU11cDZRNEt4cV9xSy16M091Q0lwMHIwWmhVU1NQSS1YT0xxX2xYdDVickVwN0RMV19qelBPdmxNOWVjUlBZeXRZQ0g2UDY3NlR1ZloyVERCX0xvYW14RDNtWXZNZVB6cGhPMFQ0aUxBMmgwMDFtN21kN1JKMVo1Q3dqNUN2bFdTaWxBUUdCelJnR0ZGem45Ulo1bU9jbTVmYVRkSXhNN0p2ZVlDOVNmZWxmUnhMQUJxWXdWXzZqeEloSlhPcHRtWlFMVXhLY04tVXlxNUNYV1lwdXlGNHM1ZEJBdy1DdXlFMkNVeVg0Y3hhVGZ0WEVWVWZUTG1pMjNReWtyME5pdjFONHBaR211UzdyQWZXZVY4NE5tR01YMDFQUTB1QUVUcEkzWElm0gGbBUFVX3lxTE5uc0NYbFBNVXFKa296ZzVWTEhCYjZHc3lHb3FLQTU3MWZydjB4LXdNRTd2RjJKSkhKSmdsNHNDQnVvY0ViWXEtNWtQV3czUUp3RW0xY0RRRkRtMTVsUEYtQllFNkVTWlZpU1IwSC1OMzFueVFUWnlEOGlmSEpVejB4UTN6RVNwR1VRTUROT2Y4dEpNVkVjbnp1cEtLbWdDbl9YaUF6bjVmaEJ2TDhzRDZUNDZhSjdBNGVSTGlwNElRWVd6Z0VXOGFUZEVTbUk0YjdVOVhTRURIRnk2aExQcW1mR2I5X2NHMVRBTFpiS1NVZkJtNnNMbGRZV25TS3pPYWlxZFhlb0dqUFprNTlLb3dRVDhvck9jX0dFbnJXb190WDdCcndFbjEtVTMtbVpxUXRGNUd5RUtQZ1duV2FxbmFuVGFxWm1BbzctZGVYaTZCYXYwV2xYekRKSEtrVjZqTkdqRFRyc2p6VjlWY2M4U1VZZmFCTXU4T0hrdFBaMTFjZzE3VlY3NXpVQTR3Wl85cFMtSXFNLXNtbFFpYUdBTWs1VThMZkY0ZTdqbm40Z0ZjSk5fZ2pXbDFrYkFpazZlc2tjWE44X2FQaEtMcUhoQWhvclE0SkNaeWxhUC13U25fOXA4QVNKNXl4QTh4RGdfcnNGckFIcDVtaGxFQnR5S2ZPVEJBSmR6aWhXdzZEbVlTMy1ac3phOVNOTDdtaDZRM1E0U0taSjVVbUZiem94dG1xNFJ0RWlUdU12TFNOTEVDTzhPLU9vR2xBVDFob29qUHZsY2JPWk9kbTNyZ081QTdBSzdUZTBuM2p0dWx5QjBCOWxsZDNJLVltNlFieUM3QlNxUFBzZjlveHVpMEs2UTNkMDhrc2hnd1VSUjA?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-08T10:47:00.000Z",
-     "seen": "2026-12-08T11:03:15.772Z"
     }
    ]
   },
@@ -1344,6 +1346,13 @@
    "id": "citizen",
    "title": "خدماتك",
    "items": [
+    {
+     "title": "وزيرة الإسكان تتابع تنفيذ مشروعات «سكن لكل المصريين» و«ديارنا» بمدن الصعيد الجديدة",
+     "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNVUhvMl9UN05hS2E2d2dFamxldGVXdExyZzNwWG40ZDU5REQ3QkVleTItcU9RcFNTSkpTYmkycDJ3dHkwMTl4WG9lTXQ4YjJTRUtvN3k2VmlNVE1meUxMQzBSMGRXd1FCU0RKNVRCVlZENVlHTk1reFVmUVctWklBd0FXRjFJX1JHRDNkRi02THNidU1XRy05cGhLY29CbDV5cFBtYlJPNm0zUDVNX19zdmNfWjhyU0VkWjdqVXZJUWJOd1lqQ29pRkltRkM1a0liWTJWOEJhbEJJRGlnTU5PalotNjBkUlRnc3p6WDZOWlVhVzNpUzhHdDdwekRLMUlPRlEtbVMwcndiUFRuMGFPbFo1bUJmY0xxZ2FRTWdLbVI1U0lzaXdyYWRpUTJPdFlYVzRhY2R1SXNhbUZDZmpBNHVnTHU5dmhyMkI0aFI5RThSRE9BdS10YUhwY0hTMWZhNndMSmVERkxUcHdhZERjN0piQ0xFQQ?oc=5",
+     "source": "عالم المال",
+     "time": "2026-12-08T11:29:42.000Z",
+     "seen": "2026-12-08T11:33:15.995Z"
+    },
     {
      "title": "الإسكان تُعلن تفاصيل مشروعات سكن لكل المصريين والكهرباء والمرافق في مدن الصعيد",
      "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxQZDdvcXNlVXhLSFhrVUkyQlR4TGxsVjdKYkwzSWhoOVZmbjR2bW1GNEpTU0NVX3BkMnF3WU5DS0duMm5wVVhaUWtyRkNzbEpmeEdaRUYwaGZFMHV6dHprM0R0dnEyQlhGRnV3TnJqRlByQm1tYi1MZFplMnRTSFc4NjNod2ZoZ1prV0VxNDJZT0VsNWxocVRZZGVvZVBuOU9ZUXJnLXE5R1lYUjZhMExZV0FuOURJUkpHV19zeTl3Y0QtTGtucjRvN1Z4UU5FTkJPSHV1ZXBPNVVlM204OGg5djQ1Tm9jVTNJN3gtZG9UbW90Y0k5UWdmYmlONU9UUjV5S191eEVvTk5BdkR0OUNxR2dVZGF5V0xCLUlPX1lPMkdQMXk4eElVNHRKeU4yYVVrVmU2V3dWNGczZUxFV2tYRTJLVk5lLV9qVVhEQzNIeW8xVDA1aDV0NGtJUXZ4bDY4RUhNbnZtd0tGRDhzOXZ4cEtraHFoU0llejRUcVE2QjhLUWRrbTMwdFE0NWFmSFlMM1BfekFJdE1tUDJ2NzFudDFjdm8yYXFoNG10M1hLVWdYeHEyQTQ3RWRwRXlWZE5ieE55eEZKLTQxdTFDckNSVHdYWjRMNXp5RVZVNVhxcFQwOFhOMzJKcXlPSE9pWDYwdXl0OXVGeUN1Q2RyT3liU3J3YjdGY2VUZFdTdzVLSlF0M1o2UGc5VEtVbjl3ZTVGMmxuLUllc2EteXlZdXJOb0N4bzh6RTFpNnFad1Q1eUJEbG1lZF9qN3ViNmdiZ1NuXzJwSDl2WmVicy1QRmVNSzk2U2JVZThvQWowUWxQR3hmQkpxWUR3VkI4eGVoSTE1LTc3U01MSGNWckhWY3otNjh6UEF2YUN6UnfSAaAFQVVfeXFMTlJ4cGM2MlNndkxRLUJjOVdQNWdpRjZFS3J3N0ZZVkJSaXBjUFBrUDBodjVDMktCYjE0U3d4UXM5VkQ5ZFRMY2F1T2pUNWJWejhSaUdROGpCMWNRMUJxdlZMTE4wTDNKRTJyS1REUng4eFlRb0xVOFBpaFl0aldXcDhxYzFPeUVvN0d4Y3dwWG8xbnNPQmRBVzk1VHo0X01IVGNVdkxuSVl6RWNvU0lfeXNaTTluaGFtcWc4dV9fazhMcVBXZmxKSGxXSHNPcVJSTGNHVjYwRmljbWlua1phb1psdjM4TTZyYjhXVUFuUFZQSGNBRmhLWFZWVHVTV3BXVXZpOG4tZFByQ0V2VUdCQXBpbzVnT0ZQb002VnpIMS0yNFVsZFdST0JoZW9ESlBBb1JPSEtzRl9hT0NuRlhKXzl2Ump2YXY5VmxKUlFXUVBZSE42azlUaDlBTEZyTUYtVGhYd2JsekNFdjRxX1pYeWdNQm5pM2d1R1NlYjB3THdHb1RtUnhwbTN1NE9SeFhpODltVTNIUFota1I0SEFaTDlQLXZIVDFSbjBycGVhSXl0cll4cDRaVVlwOWZjcHZfdk9waUpWbERidFhadWVfb2diR2RWRk5waVZDSEg5QWh4S0l3Z2NLZTNZYlNDV1JMdlR5RVpJbkxYVHhFSVN3MW1ta0o2OEt1UDFWNkp1TUFJWGxwa255Ukg2V0FTOXpseEYyb0FvNEhuR3o2UGpNTjU2dzRTUGd6dzNuRHF1N0JfRi16amdFTnlwUTlnc3htRVI5WGdmVy1CSzhfRk1vNF9sX2pkdnlkcmFKdnpzYVFnY011ZlBYWmdyRUIzZ25JR0lpZ1pMZG94QXl0bU1IYzdlLTJNeENKN3FXVmdBbEVL?oc=5",
@@ -1415,6 +1424,13 @@
      "seen": "2026-12-08T07:31:01.046Z"
     },
     {
+     "title": "محافظ الدقهلية يفاجئ رئاسة مركز طلخا.. مراجعة ملفات التصالح وتراخيص البناء وتقنين أراضي الدولة",
+     "url": "https://www.youm7.com/story/2026/12/8/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D8%AF%D9%82%D9%87%D9%84%D9%8A%D8%A9-%D9%8A%D9%81%D8%A7%D8%AC%D8%A6-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D9%85%D8%B1%D9%83%D8%B2-%D8%B7%D9%84%D8%AE%D8%A7-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B5%D8%A7%D9%84%D8%AD-%D9%88%D8%AA%D8%B1%D8%A7%D8%AE%D9%8A%D8%B5/7647349",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T03:27:00.000Z",
+     "seen": "2026-12-08T11:33:15.995Z"
+    },
+    {
      "title": "تحرك عاجل بحدائق العاصمة لمتابعة الموقف التنفيذي لمشروعات \"سكن لكل المصريين\"",
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4zd1FIcXU5MzdaZWlVemE4MkFSaXBsNWdCWFd4X254djlUS1RvQXVIUkgzZktBSl9rU21KWGs1dnM5R01ITnc?oc=5",
      "source": "بوابة الوفد الإلكترونية",
@@ -1427,20 +1443,6 @@
      "source": "المصري اليوم",
      "time": "2026-12-07T19:59:00.000Z",
      "seen": "2026-12-08T04:30:42.853Z"
-    },
-    {
-     "title": "خبير اقتصادي لـ DMC: البنية التحتية تؤهل مصر لتصبح مركزا لإسالة الغاز",
-     "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxPM2hmXzhVU1UxWFk2blN4MUZ0dng1bktteEYzRldoYjV4elBFdm9zUk1EVzFjamhwTi02MTZhaWlNblBqTy1WcnNPcXJndk13RUNTM3ZRd1VYOGJ4MGJtd1g1WkxPY2xKeXBIS1ZjU3ZaejQwTGNoLVQxSUlaVWhWN2M4Q05IQUYxM2l1MjBuWnFEZUMxeFFQQzZxU2RqVkJWRVItM2FXQ1JvSTR3QVNkalI5QWdaV05NNlR3cm9yZ0ZYa1FDVl82Y2M5dkJQc01obUZ2alozajJsblFxTXltaHRBNUFKOEZzUklxM0JhR1ZheTluS0pYRGxsMVRWSHdtRjN6Z0lsZzFIZG84T21GZnZpRE1jczRQYXVzVC1HMVVVd2RWeTBMb2poRzRKcWdBWlpRNmhLdXBIc0o3SFpMYmlWUUkzMGhwcUpZdDdRRG1oOGVTNnFTVE96aHpGblNfQVZEc0pMYW9USThDb2Y2WE5DU2JVYUUyRHkyV1RhUEN1cUJNODU4ZVlVc01HMHB5dUZYaE9nVF9LaUd1Zk5KWWw1VWtuaFRLbkhaa2tPaFpRSU5LSWd6aFVLaUZkYzAza1HSAbwDQVVfeXFMUFBuWHpVZHJBWVVBVkpfT0NnZ2ZrdlFqbVBUX0xPY29od25OTE9TM0RqY0dwTUp5NExES0hTRnp2RC1JRFljMGlNaVBIb05ZalI4QTNyeVRqT2w3MjV0WlZUUGJaN2ZuSmxXcFN5U0JGRDNlRkdqZjd0bjdJX19qc3lIQ3NaV1NnSzdWSUVvaFE3eW5reWdCRktRZi1HSHM4dF9YVHJWTk1GSldCdWlxY185N0dsTzI4NmVWU3NLWE1Ed3RDVTZJVlFRNWZzTHdJWklLRU96QjA5dlVTM3FHMjhZRkZtbTNhbFJMcGlEZVJJYVhLRjE3aUxKd0FER2tXSUFvT0xQNm5WRG9QdEowbzdoUlJLaU4xbTk2cUx1Tl9kZElvaVhpSWQ4VnlFVDJDbG5Rbm93ZTZPRTRuWVZiSDhoNGl6UmtVVEpWbUFCeTd5b1lrV3BoVzlpSmIxUm1TYy05ZHNOVXN4c1l5V211eUdFdWFSRFpEd2NqalhPVzMwNWpjd0thQkNDWURxNUstSllldmhNMERPSk9OdDZiMVZyLU5TMm8zUGdERXVvUE9GUnlBczVjM3RHUDFR?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-07T19:48:00.000Z",
-     "seen": "2026-12-07T20:00:24.205Z"
-    },
-    {
-     "title": "الفئات المستحقة لشقق الطرح الثالث من «سكن لكل المصريين 8»..التقديم في يناير",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkenhCOHBfR3lyZVo4MHZYd2VaMVJ5TTQ0VHZ4LTY3S201TlVKMnY2RjNaeHBjXzlyTVBHc0R2bmhBZi1sOXotY2FIdDdqMy1ISi04T0RldTJDQzU5?oc=5",
-     "source": "الوطن",
-     "time": "2026-12-07T19:40:16.000Z",
-     "seen": "2026-12-07T20:00:24.205Z"
     }
    ],
    "ai": false
@@ -1665,6 +1667,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "قطر تتهم إيران باستهداف ناقلة الغاز \"أم صلال\" وتحذّر من \"تصعيد خطير\"",
+     "url": "https://arabic.euronews.com/2026/12/08/qatar-accuses-iran-of-targeting-lng-tanker-umm-slal",
+     "source": "يورونيوز",
+     "time": "2026-12-08T11:30:52.000Z",
+     "seen": "2026-12-08T11:33:15.995Z"
+    },
+    {
      "title": "سوريا تحيي الذكرى الثانية لسقوط الأسد... والشرع يتعهد ببناء البلاد \"بما يليق بتضحياتها\"",
      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261208-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9-%D9%8A%D8%AA%D8%B9%D9%87%D8%AF-%D8%A8%D9%86%D8%A7%D8%A1-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D8%A5%D8%B7%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%AF-%D8%A7%D9%84%D8%A3%D9%83%D8%B1%D8%A7%D8%AF-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84",
      "source": "فرانس 24",
@@ -1697,13 +1706,6 @@
      "url": "https://arabic.euronews.com/2026/12/08/hegseth-drafts-plan-halt-ukraine-aid-withdraw-troops-europe-avert-government-shutdown",
      "source": "يورونيوز",
      "time": "2026-12-08T11:00:04.000Z",
-     "seen": "2026-12-08T11:03:15.772Z"
-    },
-    {
-     "title": "رئيس مارفل كيفن فيغي ينفي استخدام الذكاء الاصطناعي في كتابة الأفلام والأداء لكنه لا يستبعده",
-     "url": "https://arabic.euronews.com/2026/12/08/doomsd-ai-marvel-chief-kevin-feige-said-he-has-no-interest-in-ai-but-does-not-rule-out-the",
-     "source": "يورونيوز",
-     "time": "2026-12-08T10:57:35.000Z",
      "seen": "2026-12-08T11:03:15.772Z"
     },
     {
@@ -1902,6 +1904,13 @@
      "seen": "2026-12-08T11:13:15.362Z"
     },
     {
+     "title": "بن شرقى يقود هجوم الأهلى أمام غزل المحلة.. وأقطاى ورقة رابحة على الدكة",
+     "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNbHZ4SmpFWGIzc2Y5UzdKOU9EWG9wSWpjdTRqaUR0d1pGVHdmRFVvM3gxVDFuSnhsSzh2LUVvQXRuSXU4VVUzaG5aRjg3UE82c3FlenRaSVI0Yy1XcmlJZXpQTm94UWVWWEJjaGNjaDJOamNfY2tGSEczaFE5WkFKQnVOOUFvVW5zeWUwWXZzemhYRmFmdUdmV09JWHFoSGlBSWZ0NWYwUm1BSUFKOVo2X2NpWnVxYlYxT1dHa3p1VUdnengtMFh1elZjTEZvZ3NNcUtmcnhITTRueDhpTkhyLW54QmRuNlZhWnBIT0tidEpkYm02VTlTOVJIUEwxcVBYWlJBTnByTzdMN1hpMzZ4S1FFTEp5dWM2QXJZRHpnbEN1UVlKZVZzUVVxUldNM2dVdzVXTHlpRUJxWUl1N01MQzVXYVNfU2hpbkk3LWctR2k0V1Ezai0wRV83WmZydmZGRE9XdmhmSm1objNsM1VqcEdzcUN3NlRmbzNCTlUzekxiSGZjejZxN1FlZk0xZVJyTzBPTGFNbFFKLUZxd05FVHNFeHR4ZUc4WGJYZ2M4cjV1RG84RE5PY2lwellnd9IBuANBVV95cUxQU1U5ZDQ2Uld0RTVZQkE0bFBnNUI3VTBJOHptNk9LMmo3S2JTbWJEYV9oa0t3dUgxOEc5QUZTTks5OENfQWEtNXVxZTNfVS1kelJRaHJwX3EwaDNUbkxTM1BhU3JUeHJBQVRIMnJhZTB2ZHdKZzJnM2hINE9jZ3BFQ3Z5OWtFUzBPcVVhSm51N3J1TXMxeHhaTWFzUVBRQTdRZm9DN3dsa3ItMkhZYXNiU0plSEZBRDJXTlNGS1RZNXhULS13aVNTNmlsVTZYV3Z6LU5sTENYeDNPRVJ2UXd5TFIwMFFBOWlTRDRwZ0ZBcXZ3WEFHM1doMHd3QXhBbTlvV094MERMT2kxS2JjeGNubmRlSFQ0MllEaHRrdjR6aFFGVDA4dEJZaWJ0RVBITHN1dEliUm56dUxORGZIMkVnQ0xqVlNveEFzclFWU2ZyclNTTW03S1EzZUU3Wm95b0h3Y3BfYUtGbnRYZnYzNENMTFM2ZkFCVmJsS2hUckJIVldrM2ZCWi1FOVo1cUh1bkdOTWdzU0pieW9hOFpVc19PX0M4cWJQcUM1a1Zjb1hQclJTMWpVU0VVdg?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T09:34:00.000Z",
+     "seen": "2026-12-08T11:33:15.995Z"
+    },
+    {
      "title": "\"وجه مألوف\".. بيرسي تاو يعود إلى صنداونز",
      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPSjFmM2lWMWNjcThXNklOa2FPaWMxZktwNmQyM285ejN1MEpRWkQzU0dSTjNfVVBSUjlZaUVwX3RMSHAwNkpobmVqbmdJcFdZZDNBYl9OUm1VRGU3SFpQUzV5WGFjSnIyMkVfVWN0cmV0RlowWGRyX2hjNXdhNkxJb1dad3hzMzdlUzRDcXRTZmRDekpBTWNxYlowOXBrYVgyX3hueUZpUllHWWlZTUJLNHVnMGhUSHNPeVhIMnBlMG9JQXJSVzFBNWRkck81Z3E5NTB4TVZvQ05paVBIWTNqU0xBTHdRaXAta1ViYXo2NXJiUGR5LWIxeHV4ZmpLSllfeHA1N0tBMl9oYm9FdkNmZTE3TlFPUEdlNXhiNlRIX2xFN1VGUkY2cGYyandUdkxCSG02MkRfczhLNm1HX1ZqdDdJQndXMDJMQkYtdmgyeFlrbjFjZ1VEODNFQ0ttY2liTFI1QkVrY3U2N3QxMlNaT9IB9gJBVV95cUxPMG1sZ0toTTdTTG53azJlb0pLSEdzc3dsSF9sWjVRRk9uSUw5WHQxT3JRUDhreW43dy1YQTRuR0QxOC14aE5jVjM2bUVoRUFZM1pBbU10NkNCM2lOb1FFWUFDdUJFYVlVNzRVdlhibk1sNHZaZHpPVW5TbFZPSVBucngzQ0ZzUUlJUUZ5Qi1qa3BFZE5CVWhDd1huVVFyd0lLQUlpanBxS05aTnduVFBIaS16N1BLdzNBMHhYSTVlWjlCYU0ycEVyV0xrQjBrUjBLMkFhUVR6eXF1cE5hbm1aUi03UTlvdHVTVlJHLUF1eUNsV3BqQlRFZEh2RTgtdGxoeHJRSVRGUkZQUmluRmpuNGUyeUZZVDdRWmlueE04dUMwYnlaaTF6Nk5IVjVsNjUweko4RUh6bEJwSVV2VUVST1RHUXpzSk1MMW94dXB0MWhWUFJDd0RpRU8tMjBPZDdOdzBUTzdMWjNZY25LOGFRWE5MMkU3QQ?oc=5",
      "source": "يلاكورة",
@@ -1963,18 +1972,17 @@
      "source": "اليوم السابع",
      "time": "2026-12-08T06:30:00.000Z",
      "seen": "2026-12-08T09:01:00.908Z"
-    },
-    {
-     "title": "\"مكان هادئ جدًّا\".. هكذا وصف لاعب النصر جواو فيليكس الحياة في الرياض لمسعود أوزيل",
-     "url": "https://arabic.cnn.com/sport/article/2026/12/08/joao-chatting-with-ozil-about-riyadh",
-     "source": "CNN بالعربية",
-     "time": "2026-12-08T05:39:42.000Z",
-     "seen": "2026-12-08T05:41:01.221Z"
     }
    ],
    "ai": false
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "egypt",
+   "feed": "اليوم السابع",
+   "error": "fetch failed"
+  }
+ ],
  "marketErrors": []
 }
