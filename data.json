@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:13:38.225Z",
+ "updated": "2026-12-08T17:23:37.881Z",
  "minute": [
   "شهدت أسواق الذهب والدولار في مصر تحركات جديدة بالتزامن مع إعلان أسعار الصرف الرسمية والتطورات الاقتصادية.",
   "أعلن اتحاد عمال مصر عن تشديد العقوبات المالية على مخالفات الحد الأدنى للأجور، بينما طرحت وزارة الإسكان وحدات جديدة في مدينة أكتوبر.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 9,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-08T17:13:38.225Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-08T17:23:37.881Z"
  },
  "markets": [
   {
@@ -31,9 +31,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5750,
-   "change": 0.14,
-   "asOf": "2026-12-08T17:03:35.000Z",
+   "value": 5754,
+   "change": 0.2,
+   "asOf": "2026-12-08T17:14:38.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +42,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6565,
-   "change": 0.14,
-   "asOf": "2026-12-08T17:03:35.000Z",
+   "value": 6569,
+   "change": 0.2,
+   "asOf": "2026-12-08T17:14:38.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +52,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4929,
-   "change": 0.14,
-   "asOf": "2026-12-08T17:03:35.000Z",
+   "value": 4932,
+   "change": 0.2,
+   "asOf": "2026-12-08T17:14:38.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +62,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46001,
-   "change": 0.14,
-   "asOf": "2026-12-08T17:03:35.000Z",
+   "value": 46029,
+   "change": 0.2,
+   "asOf": "2026-12-08T17:14:38.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +73,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3796,
-   "change": 0.29,
-   "asOf": "2026-12-08T17:03:35.000Z",
+   "value": 3798,
+   "change": 0.35,
+   "asOf": "2026-12-08T17:14:38.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +144,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.087,
-   "change": 0.45,
-   "asOf": "2026-12-08T17:13:09.000Z",
+   "value": 1.0873,
+   "change": 0.48,
+   "asOf": "2026-12-08T17:24:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +155,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 89.9,
-   "change": 0.01,
-   "asOf": "2026-12-08T17:03:33.000Z",
+   "value": 89.82,
+   "change": -0.08,
+   "asOf": "2026-12-08T17:13:12.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -165,9 +165,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7235,
+   "value": 7234,
    "change": 0.17,
-   "asOf": "2026-12-08T17:13:43.000Z",
+   "asOf": "2026-12-08T17:24:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46420,
-   "change": -2.07,
-   "asOf": "2026-12-08T17:13:37.000Z",
+   "value": 46628,
+   "change": -1.64,
+   "asOf": "2026-12-08T17:24:40.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1162,45 +1162,45 @@
    "title": "مصر",
    "items": [
     {
-     "title": "وزير الاستثمار: تسهيل تسجيل الأدوية واعتمادها بين الدول الأفريقية يدعم التجارة البينية والتكامل الصناعي بالقارة",
-     "url": "https://www.elbalad.news/7210336",
+     "title": "الخارجية اليمنية تطالب إيران بسحب خبرائها ووقف تقديم الأسلحة والتمويل للفصائل",
+     "url": "https://www.elbalad.news/7210356",
      "source": "صدى البلد",
-     "time": "2026-12-08T17:13:16.000Z",
-     "seen": "2026-12-08T17:13:38.225Z"
+     "time": "2026-12-08T17:22:52.000Z",
+     "seen": "2026-12-08T17:23:37.881Z"
     },
     {
-     "title": "مباحثات مصرية ألمانية على مستوى وزيري الخارجية بالقاهرة غدا",
-     "url": "https://www.elbalad.news/7210332",
+     "title": "استثمارات جديدة بغرب القاهرة تعزز الشراكة بين الدولة والقطاع الخاص وتدعم التنمية العمرانية.. تفاصيل",
+     "url": "https://www.elbalad.news/7210358",
      "source": "صدى البلد",
-     "time": "2026-12-08T17:12:51.000Z",
-     "seen": "2026-12-08T17:13:38.225Z"
+     "time": "2026-12-08T17:22:50.000Z",
+     "seen": "2026-12-08T17:23:37.881Z"
     },
     {
-     "title": "الجيوشي خلال مؤتمر صحفي: تنامي الطلب على المجتمعات السكنية محدودة النطاق يعزز فرص الاستثمار العقاري في مصر",
-     "url": "https://www.elbalad.news/7210330",
+     "title": "مستجدات ملف تقنين واسترداد أراضي الدولة بدمياط",
+     "url": "https://www.elbalad.news/7210347",
      "source": "صدى البلد",
-     "time": "2026-12-08T17:12:10.000Z",
-     "seen": "2026-12-08T17:13:38.225Z"
+     "time": "2026-12-08T17:22:18.000Z",
+     "seen": "2026-12-08T17:23:37.881Z"
+    },
+    {
+     "title": "حى الهرم يشن حملة لرفع الإشغالات بكفر طهرمس وإزالة غرفة مخالفة أسفل محور عمرو بن العاص",
+     "url": "https://www.youm7.com/story/2026/12/8/حى-الهرم-يشن-حملة-لرفع-الإشغالات-بكفر-طهرمس-وإزالة-غرفة/7648248",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T17:21:00.000Z",
+     "seen": "2026-12-08T17:23:37.881Z"
+    },
+    {
+     "title": "إعلان أسماء الفائزين فى المسابقة العالمية الـ33 للقرآن الكريم.. تفاصيل",
+     "url": "https://www.youm7.com/story/2026/12/8/إعلان-أسماء-الفائزين-فى-المسابقة-العالمية-الـ33-للقرآن-الكريم-تفاصيل/7648224",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T17:13:00.000Z",
+     "seen": "2026-12-08T17:23:37.881Z"
     },
     {
      "title": "وزير الخارجية يلتقي أعضاء لجنة العلاقات الخارجية والعربية والأفريقية بمجلس الشيوخ",
      "url": "https://www.youm7.com/story/2026/12/8/وزير-الخارجية-يلتقي-أعضاء-لجنة-العلاقات-الخارجية-والعربية-والأفريقية-بمجلس/7648221",
      "source": "اليوم السابع",
      "time": "2026-12-08T17:06:00.000Z",
-     "seen": "2026-12-08T17:13:38.225Z"
-    },
-    {
-     "title": "إعلام القاهرة تنظم ندوة ترند أم اتجاه عام الأحد المقبل",
-     "url": "https://www.youm7.com/story/2026/12/8/إعلام-القاهرة-تنظم-ندوة-ترند-أم-اتجاه-عام-الأحد-المقبل/7647202",
-     "source": "اليوم السابع",
-     "time": "2026-12-08T17:04:00.000Z",
-     "seen": "2026-12-08T17:13:38.225Z"
-    },
-    {
-     "title": "التأمين الصحي يقر تيسيرات جديدة لمرضى الفشل الكلوي وزراعة الكلى",
-     "url": "https://www.youm7.com/story/2026/12/8/التأمين-الصحي-يقر-تيسيرات-جديدة-لمرضى-الفشل-الكلوي-وزراعة-الكلى/7648213",
-     "source": "اليوم السابع",
-     "time": "2026-12-08T17:02:00.000Z",
      "seen": "2026-12-08T17:13:38.225Z"
     },
     {
@@ -1695,6 +1695,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "البحرية الأمريكية تكشف عدد حالات الانتحار على حاملات طائرات منذ بدء حرب إيران",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/08/navy-reports-14-suicides-124-attempts-on-carrier-groups-since-start-of-iran-war",
+     "source": "CNN بالعربية",
+     "time": "2026-12-08T17:15:28.000Z",
+     "seen": "2026-12-08T17:23:37.881Z"
+    },
+    {
+     "title": "بعد 9 أشهر من الحرب.. قائد أمريكي يبحث عن معنى “النصر” في إيران",
+     "url": "https://arabic.cnn.com/middle-east/video/2026/12/08/v206730-top-us-commander-asks-what-victory-in-iran-looks-like",
+     "source": "CNN بالعربية",
+     "time": "2026-12-08T17:15:21.000Z",
+     "seen": "2026-12-08T17:23:37.881Z"
+    },
+    {
      "title": "طهران تسعى لاستعادة قدراتها العسكرية.. كيف ساعد خبراء من الصين في تأهيل مصنع محركات نفاثة في إيران؟",
      "url": "https://arabic.euronews.com/2026/12/08/tehran-seeks-to-restore-its-military-capabilities-how-did-chinese-experts-help-rehabilita",
      "source": "يورونيوز",
@@ -1777,20 +1791,6 @@
      "source": "DW عربية",
      "time": "2026-12-08T15:27:00.000Z",
      "seen": "2026-12-08T15:23:16.320Z"
-    },
-    {
-     "title": "سوريا بعد عامين من سقوط الأسد: ماذا تحقق وماذا تعثر؟",
-     "url": "https://www.bbc.com/arabic/articles/cmn90p3wreqvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-08T15:14:58.000Z",
-     "seen": "2026-12-08T15:23:16.320Z"
-    },
-    {
-     "title": "انطلاق الاحتفالات الشعبية بذكرى سقوط الأسد، وحادث إطلاق نار يعكر الأجواء شمال شرقي سوريا",
-     "url": "https://www.bbc.com/arabic/articles/cvx2x1knjx0lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-08T15:11:09.000Z",
-     "seen": "2026-12-08T09:51:01.211Z"
     }
    ]
   },
@@ -1829,6 +1829,20 @@
      "seen": "2026-12-08T15:23:16.320Z"
     },
     {
+     "title": "سوريا بعد عامين من سقوط الأسد: ماذا تحقق وماذا تعثر؟",
+     "url": "https://www.bbc.com/arabic/articles/cmn90p3wreqvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-08T15:14:58.000Z",
+     "seen": "2026-12-08T15:23:16.320Z"
+    },
+    {
+     "title": "انطلاق الاحتفالات الشعبية بذكرى سقوط الأسد، وحادث إطلاق نار يعكر الأجواء شمال شرقي سوريا",
+     "url": "https://www.bbc.com/arabic/articles/cvx2x1knjx0lo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-08T15:11:09.000Z",
+     "seen": "2026-12-08T09:51:01.211Z"
+    },
+    {
      "title": "ملوثات غذائية شائعة ترتبط بارتفاع ضغط الدم والسكري",
      "url": "https://www.skynewsarabia.com/technology/1909821-%D9%85%D9%84%D9%88%D8%AB%D8%A7%D8%AA-%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B4%D8%A7%D8%A6%D8%B9%D8%A9-%D8%AA%D8%B1%D8%AA%D8%A8%D8%B7-%D8%A8%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%AF%D9%85-%D9%88%D8%A7%D9%84%D8%B3%D9%83%D8%B1%D9%8A",
      "source": "سكاي نيوز عربية",
@@ -1849,13 +1863,6 @@
      "source": "BBC عربي",
      "time": "2026-12-08T14:02:34.000Z",
      "seen": "2026-12-08T14:13:15.735Z"
-    },
-    {
-     "title": "ناسا تنشر أولى صور الكون من تلسكوب فضائي جديد",
-     "url": "https://www.bbc.com/arabic/articles/cxvg2z6l9536o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-08T12:56:58.000Z",
-     "seen": "2026-12-08T13:03:15.778Z"
     },
     {
      "title": "من تاسي والذهب إلى بيتكوين وإنفيديا.. أي الأصول أكثر تأثراً بقرار الفيدرالي؟",
@@ -1886,13 +1893,6 @@
      "seen": "2026-12-08T14:53:15.358Z"
     },
     {
-     "title": "هل تراجع تأييد الإعدام في أمريكا بعد قضية نضال حسن؟ - في الواشنطن بوست",
-     "url": "https://www.bbc.com/arabic/articles/cq742r9mj1r8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-08T10:54:02.000Z",
-     "seen": "2026-12-08T11:03:15.772Z"
-    },
-    {
      "title": "Plus500 الخليج تطلق خدمة التداول على مدار الساعة في الإمارات",
      "url": "https://arabhardware.net/news/plus500-gulf-24-7-trading-uae",
      "source": "عرب هاردوير",
@@ -1906,11 +1906,32 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "دونيس يجدد عقده مع المنتخب السعودي.. وهذا ما قاله في أول تصريح",
+     "url": "https://arabic.cnn.com/sport/article/2026/12/08/georgios-donis-saudi-national-team",
+     "source": "CNN بالعربية",
+     "time": "2026-12-08T17:13:19.000Z",
+     "seen": "2026-12-08T17:23:37.881Z"
+    },
+    {
      "title": "مرة أخرى.. \"يويفا\" يكافئ الحكم عمر أرتان بتكليفه بقيادة مباراة أوروبية",
      "url": "https://arabic.cnn.com/sport/article/2026/12/08/omar-artan-referee-uefa",
      "source": "CNN بالعربية",
      "time": "2026-12-08T16:25:28.000Z",
      "seen": "2026-12-08T16:33:38.149Z"
+    },
+    {
+     "title": "إيميليانو: بعد اعتزالي سأخبركم عما حدث في نهائي كأس العالم",
+     "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQb1JnN0VnbWNobjJKWFNoNmplWFVfX2h3RHc5S1NBWVpMQWtXYzZ3TXZqVjlCWm1BX0d6T0QxQ2RqTXVfeTdrdl9mQ1JOQzFUcHUwWVFCeHFTRG8xNWJWNTdidGNlNmtyMVRia05tQzd1b09OdmdJNm1kVHRLSjlwVWVsZmZHOXVvdmJyaFo5ekxwRXlIRWIxOUoySDNtcGNmTDZWcjBJVjBTeGtEb1hWT1ByalZ1djhQYWlNRDNJWUM2OEdtT2gwNFlQVlN0V2VmbDVlcWJMdWNOREFNcVBBc3BiRW9JcU5iVDMxNmZ0OURxQ0tiZlRWU29VT0lsOWNiSFNzaFpUV3VTV1hRaVVzMDUzUDBJTE51VHNSQzFZZU1nc2tOR3B2OE5VQThMRGxGQjJtSGJTTXVTUTJmX3h3QkRIUlc3eXduTzhvVFFERXNHTVJ0XzVuZmFaLW5mcjczNG5DNlExaE16TGlXR2VpS1J4d1MwN2JzT0F5N0h5Y2tGRll5RVdrSU5oU05seGhJbTVsZlFzdjNuc1RmcVI5QjJMQ0lqUXcxemJCa0FpVHEzZzNNSVZ0bm5mUWswQ1dPQU1PTEdFZjUyc2VkVTEwSTZwcWxnNTV4LUtheEFB0gHjA0FVX3lxTFAxMEFRTDVuWnZVbVFZeG9mWFBkSm9zRE5TcWhDbUwzSHJMS2N5Yi1UTnBzdHBlSTNnbkcyclpxTGl5eXU2WUJUM3BvcEtOdUVPN2ZPYWtoanFneU1yZ1A3TkpsNWFTQS1QTWpjWGpIMVZJT1p5RkxSMzhTbFBTbHFFcmZpc2lEMXZIem1IV3lRSTliSjMyVGtEUi1GR2pMT1hVQ0xtSDRVNmxPNUVZV1libDhwbndUd0YwbWZ2SE4wZXlnYXBSdUc3TzFXYkNUWVhYeXpUY0ZNNW14R1NjUnBuNmRXQUw1ZHJEeTAyZ0FueU5hemx6cnpFaEpkYzJhS1IybXVVWlpITlBrUjZsa1JCRWNkeFlIYmoweS12ampDUDVvNmxfUGlMcm1OS2FucHBEbVNaUHVwc09MYXpFOE9Ud01IaGtaWW4zbG9tNXF5eWpqYURudmxhQ3Z5YnlIeVJBR2F0QS1UanpnU0RoQXktZkRMLTE3aC1aMThJaTJZMlhONllzeWwweWI1dzFTNGkxQ05VWjRILUZLQXdkMWQ1S00yWHB4bGZxc0Rva0tPWHZkTG50S3dFdmxrMDZjOFZUT2stSU9TYzBYbk5nX2lzcXlwT0NjcXo3UnVaSFBHR3BBVQ?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-08T16:24:00.000Z",
+     "seen": "2026-12-08T17:23:37.881Z"
+    },
+    {
+     "title": "بعد إصابته الأخيرة.. هل وقع مبابي ضحية لرغبته في المشاركة بكل المباريات؟",
+     "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxPZTVtQ2RDQWlnX1ViODRDVFRhN0phRnExSnM3alZfNERPV3ByeUY3SUotMTZhSkJjOUxvQi1uajZIdXRKZmtGUkhPZUNMMVdvLXdYV1ZCX1ZHNTBUSnlGcXZLaVJhOTB3TzVVMWloMnFic0JBRnlfaDc2TXM3bHE4eTB1a293WkFudGdRSzB0MzREeUl1RUF2dXpwTDNmQWN3enUxRF8yclNjY1NjNlViTV9aRzc0N0dHWWRjOG9BWllwOG1IRnN1WHVwOFBDSTl0QkJhWlB6NWJZNWdMdVhNaHFQc3JhQzlULXRKRnFsalU3ZldhbmdKT3BKX1duQXczNzdkTlB0YmdQa1BTSWJWMnBhbG50dDhRVHBPY0hkM0swRy1iWE43U0hhREtXbnkwSUlPcHMwbWpmbWlnd3ZIb0FIZEYtdVdFa3pHSDU5MmlrMXBURHRsQVZITkxIWDJQMWVaVXV2bUNvdVc0azRXT1hsWUwtcmNsbVdaN3QxN2g2cjFmZHBuRmJfOHAyb1REcEwwdE4xZi1RUnpnNWxmQmhPT25NQTdRZXdDdmp4RUJEaGY4ZGhzazV6bHJZRl9DYnVrSkZKSHdhdlZDeENPMDBPTjdpWGhFa0ZpekpYZk1Yb3VBMGI4Qk1DZWZwVUtTREFkVHQ5TmFoZGx0TXNTOFM5R2wzRDJGd2hRdDB3dHpWanRodEVPeVZiZXpWakZWLWNETG5nTDg3eHVZWVQyZVluTzJUUDJmRXNjZnA4S2PSAcYEQVVfeXFMTk9NamRXNnNScTd0R0RwcjlELXBSazFYU2hqVG1NS0pxYTUxVmFNSms5cnhiZVZUVFFWRHM5RWZZZm9YVDZlOFBsWHg5Nk9kN25JTnhMc1c1SEhhS3BkUnJGX1pHaGZUMEc4UlN0dU9RalhhbFFIancyaTdldXpiVWMyOFVac2FmR0lEQXhpZG9BeERibjVWc0s5bEdRR3VzaGpqZml0UzlHSUtQQndzOFNhNDc4UG84aXZwOFQ5d1RQOWUzZHRwSnNIVlZIZElIMl9ua0Nya0ZwZElXdkthWlMtajlzTWZFbGNQVXp2Z3VQTE9Tb1M5RWl6NnFIa1hGWjRjRGxmWXNYX242SnJNMUk1cVB2anhCczF3dXV1UlFOaWJ2OWNYVWZJOTZ6MEgwZWNiU2VCc1BEZzBCQTNzLWJwel9zSFhUQ0tyc3Vwckd3X25ZV3NKM0k5YjE1MWpyVWhjQ0t5bjlicV9GQ1MtNnV2a2hOTTdFYjAzM25PUF9BUWkxb0lmcGo4N2lzNHhiRlgxNGhpbEwxQ1M3STNjcmtrdjE0VHI3Q1F4M1VLNm5yVTFsLXJGeHExMFU0bjBqTGZ0MXhZOFBCcDl5a3pETDA5cHZVb04wYVBjbElMdjJTajBpazJVRXNJSGl5NUcwaGNITVdVeXg1ZGlXOGRZUlFmbHVyS08tNU5pZ0c1Z1FCUGFUdnZxTDY2ZXVvaEtOSU9DcTRfT2JGQlQ5VEd3bzU0TGRRSlJtYzBKUUluTGNhdUtBNnFn?oc=5",
+     "source": "يلاكورة",
+     "time": "2026-12-08T15:36:00.000Z",
+     "seen": "2026-12-08T17:23:37.881Z"
     },
     {
      "title": "سلة – بمشاركة الأهلي.. الإعلان عن انطلاق النسخة السابعة لبطولة The BAL",
@@ -1948,6 +1969,13 @@
      "seen": "2026-12-08T14:43:15.924Z"
     },
     {
+     "title": "أكرم توفيق يعود لتشكيل الأهلي أمام غزل المحلة لتعويض غياب مروان عطية",
+     "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQZnI3aWp3OXFZMF9JSUNfV3lSTFRmdlBxcmRsNm5DV0JxWV8xV3prbng4VHZJai03eGtpSlMwT29ZS3lSVF9DTXpCWlVhM0VFZ3l3cEFudjRqV2NPMXJLT0lscmlHSEhEV016UjZUMi1hQkhKYjNEMHNxcmFETVYwV21RT0ZudU5rV1M1bmhfZTkyZGFMNnV6NDdiSS1sdnZqQS1Jd2VKd3VDWE5BXzA4RmVzc2RHdzdUM01FM1ZRT29OQldQOGtYLTBlZTdUMWdqdHg1VGMzeHNzUFJHYjZCWF93amlrU0ZkR1JhcmpET05fSjNQMm9wS21YTzE3bm0xMlgwUlF3Smd4Mk9GZ1g0U1ladWtleFZ3U1dDRXdjNmk1RzNtbllWUGRnQ1BycEdQYXBKekNvMWdIOC1wZDRsT0tCWFJveUZwU19SbkI3bVNjazY3bmJyWUc1VHBhNEpTdXlMRnFXandVNldLdk5USUVGRzNNY3RWR0V6dWZENi1IVmRLQ0JlNDV1ZktreVloSGd4MWVCeHVybElYU0JBRjcxSDNzVklFbWxpR2xVZ3l1NjF4TTVxbXNrR25Fa0lHbF9JVzlWeTM0elV4cVNvTHdrenp6WWd4S0dVeDJ4dUlUUVBuZ2fSAeADQVVfeXFMTloxVXFKZ1NTUHVJUVZDU0s2dk8zRVozZ3I3eUNOYmNDM3RzWlRhQm1nY1dIQXZOSXFmdXVfNzFFbWRsaXprXzh4Z0c0eDFwTGRuXzFxc1dUR3FlN3lzVl8tUlhQUzNFU0hFX05tUU1hdEktaVVucVptOHVaelhBVFlGbV9tQzJTVE9LZXB1eFE5dWU4Zm9OZG1TZFIxa2VKTmktdEw3a2ZfbmhYdkpkQ3NVZ0lYd0NCVlF5N0J1NEozbmc1Tl9QSDRfOWlGMURuc1FSb0s2Yy1iSGV6ZTlYUll5OEFUejNfY1phalozazg2ekxSNDBhZk5GYmN6MUltWEJMMVlaZXpzcDAyem5lU2xaYjJvaG9fV3NLWTJUTldFY2xmazBZRG1wNlQ3WVpKWEZiQ2pFSnJGNFZrcHhpbGJUbnhONTNtR2ZzcXhGdDVLb1Q5N3IzNnBQal8xUUxUM1h5OHFKdW5BZTB6UTQ5eVdMMmItQVQ0eTRocGRVeHotU1hXdFkyX3E0Zi1TNktqSU4wZnZ4SEliXzJ2T1FHUVduTUMyQUZMdUMxQzVmVm9NenNhOWVGckFHVGwtdkFCaTdVSDZiTkhMUWZhZ21lWFJNa1RHZW9BbUpvZGxFeXVu?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T14:00:00.000Z",
+     "seen": "2026-12-08T17:23:37.881Z"
+    },
+    {
      "title": "شوبير يفجر مفاجأة بشأن مدرب الأهلي الأجنبي.. ويكشف موقف قمصان والمدير الرياضي",
      "url": "https://news.google.com/rss/articles/CBMi4gVBVV95cUxOTXdDamJUWDJna3l0REwzYi1PS3dYeXBaR2RraHpSVW5Nbk53U25aaVVJU3Njczl1dXlnQ1J0bEhFQ1lDN3FlS3FzaDdZTlRJYnQwN2Nka2JUazNQaUxsa2FfdlB2VDJSWFA4MXhrVERpN2c0ZG54ZzRzUnpxUUh4U1pDSVdWT0JSODg2YzRtem40bTlUbkhfSDhqSEtRUTdOallHSVpKLS1sLUszbUxGMElXZ3pSQWgzTzZycVVvdGVpNVBLbVltYmZDb1BveUZibHdTcHl3NE9taUdmMmZiMTRzaXlHWlg4TkFmOTZWQXV3VUVQaXhuZDQtc0FTZTJZVzdTUC1nOVoxOWpRcTVEYTFRVHBQNk1mOTZ6UWUwY2F2eWdXeGM5NHRYZlBtUTBWTmxnR2lHRmhBVEtMcllWUVdGckdNWW1sblVqSGRuazBvaDRLSW9WZ19QVFUtbWRsN3dfb0VwdkRuTGwwT3k0ZWV4QjRkZjdJZW1GNWQzc3FpelRVLUtFZzNtaHczNDF4a09kZUJsSGpEWHY5TVdZQXdHdHBwVnZXenRIRlJXM0JSZUx0ZENtSG1ucDB5aHh5cU5QZjVZUzZBTVd5OHpCX3NWQy1ZV1daYzg0c3hRNWUyUTIwbTE4YUdLRVRRR1VDUDQwZ2JrNGl5TkNOMWhJMmFCNXR6eDhRTGJzRFQ5aWFfNWgwYlhLVUV0cWk5dEN3dXVEVTA2dkhxdjVzSDVheW9ZZ0trNnFLUkdTckhYdTZzbERMZ3pKMkNteHQzYWg3LWdGVEF2dFR6ZVRsYU5qUDAzTmtJYnh5Q1RZalFKblZtaGhRZzlPVW0wRWRrQkZ3dXZSZzJTWG1UNWktcDUtT09vQWZYQ0E0UDNWTmcyeDhrcTRaSGFiSGpNMjJwSFRYX25Pb09rSHJjZTRiU1kxVmUtRnF5QW9QV0VQbTJ6YjFMZEp6VDhpel9JNmpxUzhNVkE?oc=5",
      "source": "Kooora",
@@ -1974,34 +2002,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-08T13:21:00.000Z",
      "seen": "2026-12-08T14:23:15.892Z"
-    },
-    {
-     "title": "الفرصة الأخيرة.. هل يحطم مبابي رقم ميسي بدوري الأبطال قبل عامه الـ28؟",
-     "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxNbVFGT3ZfYTZBd3MwMC10VjVMblNkVC1uaFFmaFRSUUNhbk56WGdSMG1yMDdfZFpRUjZVYXdsY19FbHFCd2szQ2p0ZEw2dWwtVlgwSlB6QWR6dk1RU0ZWX1dIVmhNc055RDR2d2x3TGNSWEZ6VDV4LXJNTm1JaDEwRnN6eG9JTllwbWM0a3RYLXQ4cHh4Y2ZnSzItU2d0WGNoQkRLdGJoeTZOQjFRdllRM290anNHaUVNejV6MUVOVHVkU2VKdzVRa05JNlJYekRyWkdMSjAyV0tMZG5sSVZtaHpWY2ttRlR0c1pGYXgyUFlTVkd4bzR5NUIzYVhyXzkzLW9IZzF1dzBtYzhrYkctcE1uY1BMRFM4ZXdkb280Zm9PVVVUM193M2dLdEdIelU2dTdITUd5R0tVRlQ1ZkVfdkRUblJWYW1HOEZqTlNYLXNZSHU3V19ZdENjS1VicUUzbUFHclI4dTVUcGUyUUJMSjJQaHFJOFJ3MVVKaUM2VlVxRUY0VVBDcGFNcGNqVk1SNEg1Tkw0akdSYWFmU2hGN1d3dTJWanB6WEFQRkhrc0lWWkc0TF9vUV9WV2xSQ1FNc2FUR1pOSmtIRlFuSkJhWkctVHpXTzZXSmk1VG96QTJxVmx3M3EzdjVnak5ueWtqbnJYTFhQcnlmMXE0S1FpYjlrMFg1UHJzQk04VG9fWjZYNUdTa2N30gGcBEFVX3lxTFBfSk1Na1FIR092dUpHUE9HYWVKZkNieUNCU3dsc0ItRjk0SU0wdFZRQWhJRHd4VjJYZ3VhMDdnb09YMktSUnFNaVNxdHNxU28xYUJfa3c1bU84Z0ZQTFdRQnBTZUVSME05WWl4QWZ4TFBvOWIxaWpfTGRiUVE0cUZGUUduWW5lbjNkMi11ZDBRODdPdUdqa2Q5emlKdVBfdjBUVnh6ZUN6RWxLcF9VcVZMeWFoZFFQNk45MlEza19XNGZjckZTWnFGQzJYYlR6WG1lQzlXdlRjRFhwNGJWb01lNV80VzlSNVVhUHJrV2gwVHhBMnBtbS1NVXZuRU9yUU9nOUFhTW8zbEdIaC1CaGlMNTlVdFZVaHBQSVlPN054UThpTHo0U3VkQzJMWU1RYmpmSmdRQmFEdEdZa1hjQ3FRRXNnMTJkdldqTDMwMUdRUXk1bEk2WTdQUnZYZUZtMTNuMlk1OTgySmNKOTJRbEp0QlRLUWlDMGlqQ05tN1kxc3A0aTdPY3NvVVI0dFliM0NPcTlnZmRNY0FaU0xBd2cxanY1R2NPSWNmdUcwUkdsZ2FvZ2I4Z1NKV2hqVExDOHQ1bVVOakdrTHhMZ2pXYnFhdVhzUVJXaEpscXlwMkxLbEItd09fdjZzdllObzV5VTA5X21CUHZPdWxpei1UdHkwNXl5azc1a194ZUxzSGtUVThpTk80czBlOGpmdg?oc=5",
-     "source": "يلاكورة",
-     "time": "2026-12-08T13:11:00.000Z",
-     "seen": "2026-12-08T15:03:16.164Z"
-    },
-    {
-     "title": "المحامي الذي أعاد كأس أفريقيا للسنغال يكشف: المغرب ارتكب خطأً فادحاً",
-     "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxNc0l4ZUxJWVY3WHJLMF9Dc2lWUE50Y0lXWm1LZGIxSzNIblR2Y3lTSlRHOHhNVng5R2J5MlZWUmtiRmxycVJRX050Sk82NHZyaXh5UDYybDBBbUtOdmtYX1lvVk5TeVNaaVB2STRlTUg5X2h5UUxnTE95d1JiOGU4dmQ0ZHhuVjR4OEV3bU0tLUtMa3FlN3lpT2pOOGh2Y1lPZmZXMFhXbkpYT21XanpTbDlCR3pHV1VkTjRCWm9OVm1IMklnT3BlbkQ2VzJscHdiVEhNWUNfQlB1SnlPMHhKZHVQT2NoZHdOMEFUR3ZUSDFrVnhCNmpuN1UwQ2lfbjlHbE14LTVvRWJTSFRXdUFreXYxQ1M5TkhiQmJqOXl6U29Xc3ZKdTNlOHZGb1hIMnpYV1NKN3RiRTRjcmM3MzBCSGh0V2VKUG5BcFhSQW05T2NqNkZCSlBMdVp5VDdYV3JqbDJsSEF1LUdMdERnUy1YblhkM0ctdG5qUmE4Z0psaGx6bjJ3UXI5aXRFYmZla1UwUmxMb09PUzBmSlByY2M2ZmdOMzgtOU9CSnpjQzVJWkxZdnRWQzAzNGpjNnFPSVhHbEJ0THFpZjc2YnhKYnFzZkNmSHhiTUtJOExobjFXaFFNOHdMRW9vbzcxQnNJMmJoTzNYTXdPZlUxWWZ2WkFzd19kMTJCS1dBMFRBTVhqSDgxc2ZIZXh2VWpWZE3SAaIEQVVfeXFMUFRmODdEV2FNZDFmTDVlR1o2ZEFNM1NCN2pUNFBjaHhBUXl1bFVuUU96Z2VrbDVmMzR5M3hiWHFFV3ZzbjM2NW1JY00tVVBBRkF1eFNwMXpGbGFYN05tQTU0WHlxU1JFTmFxRjRsWi1uOWFha1lVamM0RHJ0a3o1anU5aUdMVlhMM3RHYk5RbnZ2czFrdmQ1eVBXQVNDenFyeVBIQ0lsc2ppdjZTcWl1WXdKVUJ4cnVNWGNRVzliUElUTDJxdFFhTVE0a2NFeG0zbnY3dlRueklIaXBibjUzRTRsZllrMGVWYXFGZG9fRFJCblVkM29tOENETURDaV93NWx6VkNzb05VNllaYnB5Zm90Y01ZTzVQbEdiazZlXy1TMm8tZUZlY2JnV3RDOUdoeHd4TVNUUHBtM1ZfY2NKLUtxdWdjSDluUzZid0xESEZWSzZEOHd0UV9DVDJON1F5ZkRVd3AybzdlQ2pINWtlVzNCcDAzUi03SmxjN2hOa0lrS3ZDYTAtRjBEcVRIWFZXZWxocTg2WFlqODc0UHBaam5nLWdVdzAzUExROWZjVHBrWXBRZGVWVkFDT09nZE1lVjZMWGpXY2VGTlIzVHBDRDM3aHBKdm1IdXhVdzN3c2pWWXZqMWctMFF3ak5aYkctVzlzVEx0bHVlME4yTFdDNEtxM3FfbXBONzJtczFLUmhnOEFVa1dnSS1LV3BYVVZZM1BR?oc=5",
-     "source": "العربية",
-     "time": "2026-12-08T12:57:00.000Z",
-     "seen": "2026-12-08T14:03:16.329Z"
-    },
-    {
-     "title": "كرة يد - فرصة الوصول لكأس العالم.. منتخب السيدات يفوز على الجزائر ويتأهل لمباراة تحديد المركز الخامس",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nTTY1bXBvNndWZGdXenZ3SndacXpSZTBkdE9rOGNNTjFfd1Qxc0NjTjFSMjR6Ry1CSXpIMW5LVUFXbGtZcjk2WG1JbElhaXkz0gHzBUFVX3lxTE9TZFFtYlhyN2Z6dzkydDBMN3JxVEdKRjZOU2xpVDdvUG1VQTB3czcxN2FVZVkxN0NQWi1ESG1QM05DVGFPTjRza3dDUTRmcHdWcW9jT0t2eGc4SlN0YzJvbWpUQTFqckV1b1ZqWDYzdy1ucXBZaTZoTjhkNGFjTUFVYzZJa3V4YmRVbmEwV09ZMzdCMDU1TmtnM2lObllsQ2ZPenZTWEV0VlNXbnowc2g5aV95MGFtVEJ3dzdZa2MyZTd5OW50QWFwTEQ0anZlXzgyMnRUNnVmNXFoalVYN0xJUk9XWlFJTFZ3RFk1OTRRaERPcHlaSUlwY2ZPRUdTc0s2bHUzQTNZeGlMVGZlWnBaSGFDVjIwUlNUZlJMWThpMEE3cEgxMkYwUU9SXzR1N1VoR19vd1ZQcnYwaFl0MFliTmprRFh2ZFBoQkpiX1l3M2dsZDVHVkd1Uk1rZEFFc294ZXU3QkJhc3VqVXNuT2drM3JoY1U4WVJQaExfbWJaSVcxeUhfZXBNZl94LVktdTc5c01CMDBxbHpCWTlQLVNSbWVubHM3N09RLUF5aGJYNzVtMkdBMUZPODVPUlZrckVTQXZXTExNeFZGcEdTOXNhSF9wX3ZQWHNrRFQ5ZzlvR0FsUjRDajdlMTB4VjJIMjJRRmNZSHVjcmt0RGIwQTRDX0M4eU5uM0Q3bGVPb2JaN3NZMXNKeWtYbTQtdndfZWlqTGxCWEtodTVnZ25aeHl3MVFMQUl1TEhoaG5ORW40ejI2VVNsdWV3UkhBQ3RKTXhkSko3RUYyWkZ0ZzQxellMWEV6eFBOMkNGWXNIVEtiWW9LMmkxbTVvek5MTHNWb29nWDZFb3ZRTEx4TVBpMUg4VDlLWkJTaS1YNHBqaWFDNUFfTHhjZ2JrQXRObG9kdDFTQm5neVN0Sm1kWnpsUzdRazE2N0xHTFlzZXJ0cE5RV1p5cEVwc0YzRVJjVHZnN3QwYTd1VFhyNGNlN1hCR2x2YTlB?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-08T12:38:00.000Z",
-     "seen": "2026-12-08T15:53:37.920Z"
-    },
-    {
-     "title": "\"لم أجد السعادة\".. ميسي يكشف معاناته بعد وفاة والده ويقيّم موسم إنتر ميامي",
-     "url": "https://arabic.cnn.com/sport/article/2026/12/08/lionel-messi-sad-after-death-of-father",
-     "source": "CNN بالعربية",
-     "time": "2026-12-08T12:28:54.000Z",
-     "seen": "2026-12-08T12:33:15.819Z"
     }
    ],
    "ai": false
@@ -2009,7 +2009,7 @@
  ],
  "failed": [
   {
-   "section": "egypt",
+   "section": "economy",
    "feed": "www.bing.com",
    "error": "no items"
   }
