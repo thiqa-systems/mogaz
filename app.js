@@ -19,7 +19,7 @@
       save:"حفظ", share:"مشاركة", saved:"اتحفظ ✓", unsaved:"اتشال من المحفوظ", copied:"اتنسخ الرابط", copyFail:"تعذّر النسخ", refreshed:"اتحدّث ✓", offline:"مفيش اتصال بالإنترنت",
       pricesToday:"الأسعار اليوم", pMarkets:"الذهب والعملات", pFood:"الطعام", pInd:"مؤشرات مصر", gGold:"الذهب", gFx:"العملات مقابل الجنيه", gGlobal:"الأسواق والسلع", lastVal:"آخر قيمة", noPrices:"الأسعار غير متاحة الآن.",
       marketsNote:"التغير مقارنة بإغلاق اليوم السابق. أسعار الذهب المحلية تقديرية من السعر العالمي وسعر الدولار الرسمي، وسعر محلات الصاغة يختلف (مصنعية ودمغة وفرق سوق). ليست نصيحة استثمارية.",
-      foodTitle:"متوسط أسعار الطعام الأساسي", foodAsOf:"متوسط سعر التجزئة بتاريخ %s", foodNote:"المتوسط على مستوى الجمهورية ويتحدّث آلياً كل يوم، والسعر بيختلف حسب المنطقة والماركة والمحل.", toBasket:"احسب سلتك الشهرية ‹",
+      foodTitle:"متوسط أسعار الطعام الأساسي", asOfItem:"آخر سعر متاح: %s", foodAsOf:"متوسط سعر التجزئة بتاريخ %s", foodNote:"المتوسط على مستوى الجمهورية ويتحدّث آلياً كل يوم، والسعر بيختلف حسب المنطقة والماركة والمحل.", toBasket:"احسب سلتك الشهرية ‹",
       indTitle:"مؤشرات مصر الأساسية",
       calcTitle:"الحاسبات", calcSub:"بأسعار آخر تحديث، وتقدر تعدّل أي رقم بنفسك.", cGold:"الذهب", cFx:"العملات", cSave:"الادخار", cBasket:"سلة الطعام",
       goldCalc:"حاسبة الذهب", gValue:"قيمة الذهب", gGrams:"كام جرام بمبلغ", k24:"عيار 24", k21:"عيار 21", k18:"عيار 18", kPound:"جنيه ذهب",
@@ -56,7 +56,7 @@
       save:"Save", share:"Share", saved:"Saved ✓", unsaved:"Removed from saved", copied:"Link copied", copyFail:"Couldn't copy", refreshed:"Updated ✓", offline:"No internet connection",
       pricesToday:"Today's prices", pMarkets:"Gold & FX", pFood:"Food", pInd:"Egypt indicators", gGold:"Gold", gFx:"Currencies vs. EGP", gGlobal:"Markets & commodities", lastVal:"Last value", noPrices:"Prices aren't available right now.",
       marketsNote:"Change vs. the previous close. Local gold prices are estimates from the global price and the official dollar rate; jewelers' prices differ (making fees, hallmark, market spread). Not investment advice.",
-      foodTitle:"Average basic food prices", foodAsOf:"Average retail price as of %s", foodNote:"National average, updated automatically every day; prices vary by area, brand and shop.", toBasket:"Work out your monthly basket ›",
+      foodTitle:"Average basic food prices", asOfItem:"Latest available: %s", foodAsOf:"Average retail price as of %s", foodNote:"National average, updated automatically every day; prices vary by area, brand and shop.", toBasket:"Work out your monthly basket ›",
       indTitle:"Egypt key indicators",
       calcTitle:"Calculators", calcSub:"Using the latest prices; you can edit any number yourself.", cGold:"Gold", cFx:"Currency", cSave:"Savings", cBasket:"Food basket",
       goldCalc:"Gold calculator", gValue:"Gold value", gGrams:"Grams for a budget", k24:"24K", k21:"21K", k18:"18K", kPound:"Gold pound",
@@ -256,7 +256,9 @@
     var fr = $("foodRows"); fr.textContent = ""; var food = foodData();
     $("foodSub").textContent = food ? t("foodAsOf", fmtDate(food.asOf)) + " · " + L(food.source) + (food.auto ? " · " + t("autoTag") : "") : t("loading");
     ((food && food.items) || []).forEach(function(x){
-      var li = el("li"); li.appendChild(el("span", "nm", L(x)));
+      var li = el("li"), nmF = el("span", "nm", L(x));
+      if (x.asOf && food.asOf && x.asOf !== food.asOf) nmF.appendChild(el("small", null, t("asOfItem", fmtDate(x.asOf))));
+      li.appendChild(nmF);
       var vl = el("span", "vl"), b = el("b", null, nf(x.price)); b.appendChild(el("small", null, t("egp") + "/" + t(x.unit))); vl.appendChild(b);
       li.appendChild(vl); fr.appendChild(li);
     });
