@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:01:01.087Z",
+ "updated": "2026-12-08T05:11:01.023Z",
  "minute": [
   "تترقب الأسواق المحلية والعالمية اجتماع الفيدرالي الأمريكي لتحديد أسعار الفائدة وتأثيرها على الذهب والدولار.",
   "تواصل الجهات الحكومية في مصر تقديم المبادرات الخدمية وتوفير السلع المخفضة وإتاحة الوحدات السكنية البديلة وطرح الإسكان الاجتماعي.",
@@ -10,7 +10,9 @@
   "at": "2026-12-08T04:51:00.431Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-08T05:11:01.023Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5758,
-   "change": 0.32,
-   "asOf": "2026-12-08T04:50:59.000Z",
+   "value": 5774,
+   "change": 0.56,
+   "asOf": "2026-12-08T05:02:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6574,
-   "change": 0.32,
-   "asOf": "2026-12-08T04:50:59.000Z",
+   "value": 6593,
+   "change": 0.56,
+   "asOf": "2026-12-08T05:02:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4935,
-   "change": 0.32,
-   "asOf": "2026-12-08T04:50:59.000Z",
+   "value": 4949,
+   "change": 0.56,
+   "asOf": "2026-12-08T05:02:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46063,
-   "change": 0.32,
-   "asOf": "2026-12-08T04:50:59.000Z",
+   "value": 46195,
+   "change": 0.56,
+   "asOf": "2026-12-08T05:02:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3792,
-   "change": 0.24,
-   "asOf": "2026-12-08T04:50:59.000Z",
+   "value": 3803,
+   "change": 0.49,
+   "asOf": "2026-12-08T05:02:03.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -82,9 +84,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.67,
-   "change": 0.53,
-   "asOf": "2026-12-08T04:58:07.000Z",
+   "value": 58.68,
+   "change": 0.55,
+   "asOf": "2026-12-08T05:08:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -122,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 70.12,
+   "value": 70.13,
    "change": 0.14,
-   "asOf": "2026-12-08T04:58:07.000Z",
+   "asOf": "2026-12-08T05:08:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0866,
-   "change": 0.41,
-   "asOf": "2026-12-08T05:00:08.000Z",
+   "value": 1.0865,
+   "change": 0.4,
+   "asOf": "2026-12-08T05:11:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 89.54,
-   "change": -2.28,
-   "asOf": "2026-12-08T04:45:48.000Z",
+   "value": 89.61,
+   "change": -0.31,
+   "asOf": "2026-12-08T05:01:20.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47306,
-   "change": 1.93,
-   "asOf": "2026-12-08T05:01:00.000Z",
+   "value": 47217,
+   "change": 1.74,
+   "asOf": "2026-12-08T05:12:03.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -358,6 +360,9 @@
  "autoInd": {},
  "jobTrends": {
   "seen": {
+   "pltlzq": [
+    20795
+   ],
    "7y3vn2": [
     20794
    ],
@@ -466,11 +471,11 @@
     "n": 1
    }
   ],
-  "total": 31,
+  "total": 32,
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-08T03:10:43.101Z",
+  "at": "2026-12-08T05:11:01.023Z",
   "items": [
    {
     "title": "Language Alignment & Resource Partner (Arabic) - Freelance AI Trainer Project",
@@ -1085,7 +1090,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-08T03:10:43.101Z",
+   "at": "2026-12-08T05:11:01.023Z",
    "arabic": 34,
    "total": 147,
    "errors": []
@@ -1097,25 +1102,39 @@
    "title": "مصر",
    "items": [
     {
+     "title": "بعد نشر القاهرة 24.. القبض على سائق توك توك اعتدى على فتاة بالضرب داخل مدخل عمارة بالمحلة الكبرى",
+     "url": "https://www.cairo24.com/2542949",
+     "source": "القاهرة 24",
+     "time": "2026-12-08T06:08:37.000Z",
+     "seen": "2026-12-08T05:11:01.023Z"
+    },
+    {
+     "title": "الجامع الأزهر يعقد اليوم ملتقى \"القراءات العشر\" لخدمة علوم القرآن الكريم",
+     "url": "https://www.vetogate.com/5786621",
+     "source": "فيتو",
+     "time": "2026-12-08T06:05:27.000Z",
+     "seen": "2026-12-08T05:11:01.023Z"
+    },
+    {
+     "title": "رئيس مدينة المنيا: رفعنا التراكمات وأعدنا فتح الطريق بحي غرب",
+     "url": "https://www.cairo24.com/2542943",
+     "source": "القاهرة 24",
+     "time": "2026-12-08T06:05:04.000Z",
+     "seen": "2026-12-08T05:11:01.023Z"
+    },
+    {
+     "title": "اتهامات بنشر أخبار كاذبة وإثارة البلبلة، النيابة تحقق مع شاب ادعى رفضه بأكاديمية الشرطة",
+     "url": "https://www.vetogate.com/5786624",
+     "source": "فيتو",
+     "time": "2026-12-08T06:03:39.000Z",
+     "seen": "2026-12-08T05:11:01.023Z"
+    },
+    {
      "title": "في خطوات بسيطة، طريقة عمل العجة المصرية بمذاق لذيذ",
      "url": "https://www.vetogate.com/5786646",
      "source": "فيتو",
      "time": "2026-12-08T06:00:40.000Z",
      "seen": "2026-12-08T05:01:01.087Z"
-    },
-    {
-     "title": "اليوم، قطع المياه عن الباجور و19 قرية بمنوف وسرس الليان بالمنوفية لمدة 7 ساعات",
-     "url": "https://www.vetogate.com/5786669",
-     "source": "فيتو",
-     "time": "2026-12-08T05:56:09.000Z",
-     "seen": "2026-12-08T05:01:01.087Z"
-    },
-    {
-     "title": "ترامب يحذر من رد فعل \"غير سعيد\" إذا رفع الفيدرالي أسعار الفائدة",
-     "url": "https://www.vetogate.com/5786671",
-     "source": "فيتو",
-     "time": "2026-12-08T05:44:50.000Z",
-     "seen": "2026-12-08T04:50:42.847Z"
     },
     {
      "title": "محافظة الوادي الجديد تواصل توفير الخضروات والفاكهة بأسعار مخفضة بالمنافذ السلعية",
@@ -1124,20 +1143,6 @@
      "time": "2026-12-08T05:44:07.000Z",
      "seen": "2026-12-08T04:50:42.847Z",
      "impact": "يوفر للمواطنين في المحافظة فرصاً للحصول على السلع الغذائية الأساسية بأسعار مخفضة لتخفيف الأعباء المعيشية."
-    },
-    {
-     "title": "قمة برشلونة ومانشستر سيتي تتصدر مشهد الجولة السادسة من دوري أبطال أوروبا",
-     "url": "https://www.cairo24.com/2542743",
-     "source": "القاهرة 24",
-     "time": "2026-12-08T05:38:45.000Z",
-     "seen": "2026-12-08T04:40:42.797Z"
-    },
-    {
-     "title": "صحة القليوبية تواصل تقديم خدماتها الطبية المجانية.. انطلاق القافلة الطبية بمنشية الجبل الأصفر",
-     "url": "https://www.cairo24.com/2542942",
-     "source": "القاهرة 24",
-     "time": "2026-12-08T05:38:36.000Z",
-     "seen": "2026-12-08T04:40:42.797Z"
     },
     {
      "title": "فرصة أخيرة للتقديم في 3421 وظيفة بسكك حديد مصر.. اعرف الموعد والتخصصات",
@@ -1201,6 +1206,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الجنيه الذهب اليوم الثلاثاء 8 ديسمبر 2026 في مصر.. استقرار عند 47320 جنيها",
+     "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxNZzRzckhyZFgyVkszMld1QUY1VWZ3WmZLNkpTLUM3WEI3azZLdEwtS2hKb1J2Z1VSamJVdXRCRXpOdHRCZHo4YllaekJrMkFxcTFvdlpHbEd2bW5hSEN6UGxRZlZHODRWejZ4SnRmNW9HS2huak9VODVUd1cxTjl5WWR0bGVtUGNVb1lrOTdpRTY5MjZ1Ukw3ODRIalBkeDlCN0d1UVg3MmVrWUNhN1lVc1JZUTJxY21HbjEzdVNVQXI3azMta1EtQ08tRHB2QUN0aUZUQnlZUTNFa1FKMzFvaUsyTVVydXBUeFlpR0ZGOHk1M0I4QnlHNTQwREdPN0RaY1J1MTQ4YzdTX0xYZ05wbHhoVFlDQTdiSGctT0RNc21XMS1rdUMwSEFzVnpYZVVPdXV4eVJaYzYyaDRLRUxpOU9OemZYZG94WG1MU3pzLWE0X0RaQkRMYjlQWGhYaTMzQk5WVlhDSHUxM29QSnZubmc3bDE0bkFnNFNqT3p6aDdlbmZRUUpZYjZyZ2tydGhGOWNvczQtR1VHQ3Ba0gGXA0FVX3lxTFA5bVRjZjR1WjRZTkdQRUwyemRpQjNEV0N4cTBRXzU5OHR6dTZfVlg0WU91czJiM2s2WEhQWXVWcGxYR1hJcUJYMm0xZUhweDJiUWh5OGhNTHFGV1dxMGpVVTNLNzhBN2NydnJTeVRoem42SUdIVTJIdXFLNnJBTldCc25aTGZXMTZabjdSSWdSS2k2UXFranFLTFhfa2ttYWE1Z1YyQ1U5dDlfckxZdE4xcjRMdTFmb28tNGZTRGFnTjh1YjVLclRwRjF4UXRQRVo4aFlpREt4c0dCOU1Ud0dmeERCaldTS2kxYlNrd0NpUEg1X1RzU0FIMDlQeEJWcmtkX1hYV2lzZV8zT0ZjWTVrRVpEZmk1dWRMYmNyYjZ5STZUZFg2aExxME9vTXI2MkJVUVIyNVJRdm9hTzMxVTU3QXoyampkcmRISnhGNVdnclJhZEUyVVZqZjBxMi1vemxJNVVBa0VxWGZtTmcwdnlKaU1HWW4tUnNtUTdYbVZqVGdUTW11MnJ4TTVJd3BzUmFVNnJsNFQ4?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T05:00:00.000Z",
+     "seen": "2026-12-08T05:11:01.023Z"
+    },
     {
      "title": "أبوظبي.. عاصمة تبتكر مستقبل رأس المال",
      "url": "https://www.skynewsarabia.com/business/1909665-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%AA%D8%A8%D8%AA%D9%83%D8%B1-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D9%85%D8%A7%D9%84",
@@ -1287,13 +1299,6 @@
      "source": "BBC عربي",
      "time": "2026-12-08T00:43:25.000Z",
      "seen": "2026-12-08T00:50:42.433Z"
-    },
-    {
-     "title": "الجنيه الذهب اليوم الثلاثاء فى مصر عند 47320 جنيهًا",
-     "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQeHRRZmNrQUFDM0hiVnA0aE9QOFplQmI5bGZZMTdoVUNQMHJaSDFoOXZzSmJTMEJrMnhjaXdwajk5YnhXN3pMeFl3WF9kYzI5LWU4X3gyU19zd3ViYWE3U3daV09XUmpWUFRkTDhVbVllX3cwZm1EdXp1SzJLbGVsUzJIdk9YUW9qNkVKYnJhNEFVVzd4am01X3h1VjRaNHIxUjY4aWl4bW42bGJPMjJsU3J2RTZEX09sOF9GYld3MS1aSDB5b3VldExOV291WFZhVnZKZDU2SFlxSnhtejlFRTNNb0VBRnRDZ0RoT3dpMER0VzFCRFVTMFh2UzJmWW0wNjBBUm1yU1gzUXQzNGJrRzdPbVQxWG1hbkdsdEZNOGh5amxYYTZkMTRvOUowdTc2UmIzYVNFSmY3SVJzTUd6VjRmYWkzUnFSdzhXOGFnVFFtM1FHcm9kTnlRQlBlclFMNmRrdDJxOVlfOTdzb3NBRnNpLW1tM2hWb3VQTkhyRlpjdWY2MDB5cWl1Z1hkWERDdy10N1VLdmZGSDTSAZYDQVVfeXFMTi1zOWpXengyeUZ1VGw5Y2IzaTkwX0hXakE1azRVaWs3OGF2empqUnBPX3NpbTBhY2t1dDRSOHUwbTFWRjV3YXFrQ25HUkozdE1iSEdMRUVqN1RsMU1RRGd3ekZWT29ZZmI4Z2ZZSmZPaWhtekdkUEFxR19CX2h4aGRLZkNjdkk1cjFhTl9IVmFtRTJmLVh4enpoN1hETVpWOFZKVE9YVzVGQzVKcFhUOS1HSXM2c1dtRTZuU2hRSU1VazZaOHpmNHlBWDdYYk5nNEo4M0tBRFZYYmFrSHB3Y1ItNjJlYXQ1bkI1MzdIRHJESVVBbUhPbWozVGc0S210alN0eDQxalZybm5jeGRyRXFzMWNvbm5nRm1vWVBQN0lqcmZwekFHcklzazVzcExjM0dhOTU2NUl2U2M0WGxYNnhHcmhsQ1gyRXlMdUhMeFJfN0dnQjFNNXMtZl9WdkZYM2w2ZGc3MmdtLW9UbnZ5emZmaFBGWlZ2Y25XVXBfcENnVmdhQkpYcTV4b0FObk1GZTdWaDgwQQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-08T00:00:00.000Z",
-     "seen": "2026-12-08T03:40:42.987Z"
     },
     {
      "title": "عيار 21 يواصل الآن ارتفاعه الكبير.. سعر الذهب اليوم الثلاثاء 8-12-2026 بالصاغة محليًا وعالميًا",
@@ -1414,6 +1419,13 @@
    "title": "وظائف",
    "items": [
     {
+     "title": "فرصة أخيرة للتقديم في 3421 وظيفة بسكك حديد مصر.. اعرف الموعد والتخصصات",
+     "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQR0Q4Z2Z0cEJYU1RtSDlfOUhVd3FFMEJlWUpvTGliMXFoSm9OeGpLYVVFSl9ITWIwMkxoU2ZCYWpYUURHNjRSMlVaVjM0RUZ0WFVORXVJQ0FWOEFvVWtWZnBhcERmdGx1MFNqVVQwYWE1Q0Fabmp5UDNFOG9ZWG1nbm9ac0g2a3Z0el9MRUlZYmJTcHpyZTRQbW9XUmF6TW5ZQWR4LVZUSkZzOFZFeEdGWXpGWnJIRWoyQlhBelV1OVVIUVVUc08wWWEtY3ZHdHpDb29jaE5DTGtDdW0tTTV4SkpaYU9Hd0MzYVJhVkMwVzZoSVVEVjEwel9wbm1OV2t4ek8tU25uaFZrckhVMEU3QTZWbFFUTnVNenVJUm9iT183eG1Cc3pieVlPT2FGU21yTWxKc3NESjZ0ZnRmWTF3MXkzQ0YwRjRLaFhQTnUxMjVjTlNoQnJYb1pHZW5fTXRMdlZfeEpGUnVXZVZxN29pVk1zRFBtRGdhNEd0SWdtQ2NaYV8ySkQxWGx2NWEyd0RackJOXy0yX0EtR3fSAZYDQVVfeXFMTXhVQ2ZxS0V0OWZ4SG1YcG5UeFRFa2hWQ0dCUVV2M3pwS1pBSWd0TW1yMXZuRldJNDBkNC1vNGJqdllBeGo1U25ORmRfMnJCSk9GWDdXUlZocjZueDZyeHJwRUxBam9tbUxwU1J5QnZ2c2dydjd5UGs2dERLWDBxa1JpZEhaMmdPRFg2eEdfYWxjNUpLaXFVMkFpNWJaWld1czhyaHBlRXpHeW9GREpINTVzRVhqSjhVUGFtQmM2Zm5GVGZXZnltbGU0Um1ubUQ3M3h1MndwX2lIUGRFYl8wWEYzT3R5RDhjVzB3eGtubFNCbzcybjl3QVQ0NFVoazZSYW9SZ0FqcEFxWkVvZ1dDc3YwZDd6R1N1U3d3NWtFM0JoVDVLbGE2ZExyRmE1TFhfN3diM00wVEdTZTVxdV9pVUhlVlVyWUtRdFN6Y3dXV0VUNkRWR3BwdDJGYnlfazF2Smxwc1VIaGlsSFNGaW9hZGVjaUtOVWtLTnJPdDRMRldCeFIyVWoyVEtRZ1YtZTRGVkRqR3BCQQ?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T05:00:00.000Z",
+     "seen": "2026-12-08T05:11:01.023Z"
+    },
+    {
      "title": "وظائف مشروع الضبعة النووية 2026.. رواتب تصل إلى 35 ألف جنيه شهريًا والشروط وطريقة التقديم",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB6NEd0UkJLcVpZMzZ1ZGxIODFpck1iZ2MyaE92a0NiUGN0ZEVkMU1ROUpPTDFXWV82VG1URnM1czc3Wkdl?oc=5",
      "source": "جريدة الدستور",
@@ -1503,13 +1515,6 @@
      "source": "بانكير",
      "time": "2026-12-07T03:03:00.000Z",
      "seen": "2026-12-07T11:19:07.410Z"
-    },
-    {
-     "title": "مرتب 35 ألف جنيه.. وظائف متوفرة للشباب في مشروع قومي مهم (تفاصيل)",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XTDdDMEtqOFZFdWIyZkpBNVNsTzFFYUsyMVFRak5raW5DYkNiTDJWdnBFVkJlcm10alFwY18xLXRzdWgwRFotWXcxMHZ6Qlc4TUtJMjlweEJ6clVKYUVJ?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-07T01:12:00.000Z",
-     "seen": "2026-12-07T01:18:29.091Z"
     }
    ],
    "ai": false
@@ -1633,6 +1638,34 @@
    "title": "العالم",
    "items": [
     {
+     "title": "وزير الخزانة الأمريكي: إيران ستخسر كل عائدات نفطها بنهاية الشهر الحالي",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/08/iran-will-lose-all-oil-income-by-the-end-of-the-month",
+     "source": "CNN بالعربية",
+     "time": "2026-12-08T05:03:57.000Z",
+     "seen": "2026-12-08T05:11:01.023Z"
+    },
+    {
+     "title": "تلسكوب الفضاء \"نانسي غريس رومان\" التابع لناسا يكشف اتساع الكون في الصور الأولى",
+     "url": "https://arabic.euronews.com/2026/12/08/first-photos-from-nasas-new-roman-space-telescope-reveal-the-vastness-of-the-universe",
+     "source": "يورونيوز",
+     "time": "2026-12-08T05:02:23.000Z",
+     "seen": "2026-12-08T05:11:01.023Z"
+    },
+    {
+     "title": "أعمال حفر لشبكة الغاز تكشف قبرين أثريين يعودان إلى ما قبل الحقبة الإسبانية في بيرو",
+     "url": "https://arabic.euronews.com/2026/12/08/gas-workers-discover-two-pre-hispanic-tombs-with-human-remains-and-chancay-figurines-in-li",
+     "source": "يورونيوز",
+     "time": "2026-12-08T05:00:26.000Z",
+     "seen": "2026-12-08T05:11:01.023Z"
+    },
+    {
+     "title": "حكومة آيزنكوت أمام اختبار الصمود.. ونتنياهو يترقب",
+     "url": "https://www.skynewsarabia.com/world/1909686-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D9%85%D9%88%D8%AF-%D9%88%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AA%D8%B1%D9%82%D8%A8",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-08T04:59:12.000Z",
+     "seen": "2026-12-08T05:11:01.023Z"
+    },
+    {
      "title": "ضربة ضد إيران تشعل الجدل في إسرائيل.. وواشنطن تنفي",
      "url": "https://www.skynewsarabia.com/world/1909666-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%B6%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B4%D8%B9%D9%84-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D9%86%D9%81%D9%8A",
      "source": "سكاي نيوز عربية",
@@ -1652,13 +1685,6 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-08T03:14:36.000Z",
      "seen": "2026-12-08T03:20:42.808Z"
-    },
-    {
-     "title": "تحذيرات أممية وتحشيدات مسلحة.. هل تشهد ليبيا ردة سياسية؟",
-     "url": "https://www.skynewsarabia.com/middle-east/1909660-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A3%D9%85%D9%85%D9%8A%D8%A9-%D9%88%D8%AA%D8%AD%D8%B4%D9%8A%D8%AF%D8%A7%D8%AA-%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D8%AA%D8%B4%D9%87%D8%AF-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%B1%D8%AF%D8%A9-%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-08T02:51:47.000Z",
-     "seen": "2026-12-08T03:00:42.838Z"
     },
     {
      "title": "بعد عامين على سقوط الأسد.. سوريون يعولون على أنفسهم لإعادة بناء ما دمرته الحرب",
@@ -1708,27 +1734,6 @@
      "source": "الجزيرة",
      "time": "2026-12-08T00:47:53.000Z",
      "seen": "2026-12-08T04:30:42.853Z"
-    },
-    {
-     "title": "صورة سانشيز بعد 50 عاما.. رجل إصلاحات أم انقسامات؟",
-     "url": "https://www.aljazeera.net/politics/2026/12/8/%d8%b5%d9%88%d8%b1%d8%a9-%d8%b3%d8%a7%d9%86%d8%b4%d9%8a%d8%b2-%d8%a8%d8%b9%d8%af-50-%d8%b9%d8%a7%d9%85%d8%a7-%d8%b1%d8%ac%d9%84-%d8%a5%d8%b5%d9%84%d8%a7%d8%ad%d8%a7%d8%aa-%d8%a3%d9%85?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-08T00:34:39.000Z",
-     "seen": "2026-12-08T04:00:42.917Z"
-    },
-    {
-     "title": "الولايات المتحدة \"ليست في مرحلة عمليات قتالية كبرى\" مع إيران، وطهران تعلن احتراق أربع ناقلات نفط في هرمز",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ub2ZzY2dWc0R1enpPMnZLbjN3eXlROEp4MnI0UFNhUXkzLW9GWVNwenJjZ1BTWXNTZkN4WEhHTDQwbDRLbTNnRjVQeVFXeXpLSDJNVV9lNHlkMWtFZ3fSAWNBVV95cUxOLVJ3V0FKSV8xUllRRG1DTGlOWWctaHpfaWJlWjQ3NlFGVFNrLWxoUnJUTmNMU20xZkJ4M0x2eTJ2cC1TQUdjemtLdGdBQ2Y1MkpRU3ZsWWFqTEhzQnl3ZTJFY0k?oc=5",
-     "source": "BBC",
-     "time": "2026-12-08T00:27:52.000Z",
-     "seen": "2026-12-08T04:30:42.853Z"
-    },
-    {
-     "title": "صراصير مُزوَّدة بتكنولوجيا سيبرانية قد تُنقذ حياة البشر",
-     "url": "https://www.dw.com/ar/صراصير-مُزوَّدة-بتكنولوجيا-سيبرانية-قد-تُنقذ-حياة-البشر/a-80157042?maca=ara-rss-ar-all-1125-rdf",
-     "source": "DW عربية",
-     "time": "2026-12-07T22:42:00.000Z",
-     "seen": "2026-12-07T22:50:22.332Z"
     }
    ]
   },
