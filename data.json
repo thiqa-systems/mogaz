@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:53:15.813Z",
+ "updated": "2026-12-08T13:03:15.778Z",
  "minute": [
   "أظهرت البيانات الاقتصادية ارتفاع احتياطي النقد الأجنبي لمصر إلى 57.57 مليار دولار وزيادة السيولة المحلية، مقابل انخفاض صافي الأصول الأجنبية لأدنى مستوى في 14 شهراً.",
   "أدخلت الهيئة العامة للرقابة المالية تعديلات تيسر تحول شركات التطوير العقاري المنقسمة إلى صناديق استثمار عقاري لتشجيع الاستثمار.",
@@ -9,7 +9,9 @@
   "at": "2026-12-08T12:43:16.174Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-08T13:03:15.778Z"
  },
  "markets": [
   {
@@ -29,9 +31,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5764,
-   "change": 0.38,
-   "asOf": "2026-12-08T12:43:15.000Z",
+   "value": 5760,
+   "change": 0.32,
+   "asOf": "2026-12-08T12:53:51.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -40,9 +42,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6581,
-   "change": 0.38,
-   "asOf": "2026-12-08T12:43:15.000Z",
+   "value": 6577,
+   "change": 0.32,
+   "asOf": "2026-12-08T12:53:51.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -50,9 +52,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4941,
-   "change": 0.38,
-   "asOf": "2026-12-08T12:43:15.000Z",
+   "value": 4937,
+   "change": 0.32,
+   "asOf": "2026-12-08T12:53:51.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -60,9 +62,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46112,
-   "change": 0.38,
-   "asOf": "2026-12-08T12:43:15.000Z",
+   "value": 46082,
+   "change": 0.32,
+   "asOf": "2026-12-08T12:53:51.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -71,9 +73,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3796,
-   "change": 0.29,
-   "asOf": "2026-12-08T12:43:15.000Z",
+   "value": 3793,
+   "change": 0.22,
+   "asOf": "2026-12-08T12:53:51.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -81,9 +83,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.58,
-   "change": 0.38,
-   "asOf": "2026-12-08T12:53:08.000Z",
+   "value": 58.6,
+   "change": 0.41,
+   "asOf": "2026-12-08T13:03:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -122,8 +124,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 70.18,
-   "change": 0.21,
-   "asOf": "2026-12-08T12:53:08.000Z",
+   "change": 0.22,
+   "asOf": "2026-12-08T13:03:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -142,9 +144,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0846,
-   "change": 0.23,
-   "asOf": "2026-12-08T12:53:08.000Z",
+   "value": 1.0848,
+   "change": 0.24,
+   "asOf": "2026-12-08T13:03:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,7 +157,7 @@
    "home": true,
    "value": 90.65,
    "change": 0.85,
-   "asOf": "2026-12-08T12:42:20.000Z",
+   "asOf": "2026-12-08T12:53:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -174,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47713,
-   "change": 0.65,
-   "asOf": "2026-12-08T12:53:13.000Z",
+   "value": 47559,
+   "change": 0.33,
+   "asOf": "2026-12-08T13:03:51.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1131,25 +1133,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "تحالف الشرعية: إصابة 4 أشخاص إثر هجوم حوثي على خميس مشيط",
-     "url": "https://www.elbalad.news/7209933",
+     "title": "وزير الطيران يعقد سلسلة مباحثات ثنائية خلال زيارته لـ غينيا الاستوائية",
+     "url": "https://www.elbalad.news/7209948",
      "source": "صدى البلد",
-     "time": "2026-12-08T12:52:18.000Z",
-     "seen": "2026-12-08T12:53:15.813Z"
+     "time": "2026-12-08T13:00:39.000Z",
+     "seen": "2026-12-08T13:03:15.778Z"
     },
     {
-     "title": "رامي نصوحي يحث الجمعية العمومية على المشاركة في رسم مستقبل الزمالك",
-     "url": "https://www.elbalad.news/7209932",
+     "title": "وظائف السكة الحديد 2026.. آخر موعد للتقديم على 3421 فرصة عمل والتخصصات المطلوبة",
+     "url": "https://www.elbalad.news/7209877",
      "source": "صدى البلد",
-     "time": "2026-12-08T12:51:51.000Z",
-     "seen": "2026-12-08T12:53:15.813Z"
+     "time": "2026-12-08T13:00:00.000Z",
+     "seen": "2026-12-08T13:03:15.778Z"
     },
     {
-     "title": "اختراق أمني يهز وزارة الخارجية الأمريكية وتحرك عاجل لحماية نظام المدفوعات",
-     "url": "https://www.elbalad.news/7209929",
+     "title": "هل يتسبب ربط الشعر أثناء النوم في تقصفه؟.. احذري هذه الأخطاء",
+     "url": "https://www.elbalad.news/7209437",
      "source": "صدى البلد",
-     "time": "2026-12-08T12:51:47.000Z",
-     "seen": "2026-12-08T12:53:15.813Z"
+     "time": "2026-12-08T13:00:00.000Z",
+     "seen": "2026-12-08T13:03:15.778Z"
+    },
+    {
+     "title": "اللجنة المصرية بغزة ترعى 3 أطفال فقدوا الرعاية الأسرية وتنقل عائلات لمخيمات",
+     "url": "https://www.youm7.com/story/2026/12/8/اللجنة-المصرية-بغزة-ترعى-3-أطفال-فقدوا-الرعاية-الأسرية-وتنقل/7647864",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T12:54:00.000Z",
+     "seen": "2026-12-08T13:03:15.778Z"
+    },
+    {
+     "title": "مجلس الوزراء: صحة المواطن بمقدمة أولويات الدولة.. وإنجازات بارزة بالطب الوقائى",
+     "url": "https://www.youm7.com/story/2026/12/8/مجلس-الوزراء-صحة-المواطن-بمقدمة-أولويات-الدولة-وإنجازات-بارزة-بالطب/7647856",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T12:54:00.000Z",
+     "seen": "2026-12-08T13:03:15.778Z"
     },
     {
      "title": "«مدبولي» يستعرض ملامح رؤية «أسوان 2040» والموقف التنفيذي للمشروعات الخدمية والتنموية والسياحية بالمحافظة",
@@ -1166,18 +1182,11 @@
      "seen": "2026-12-08T12:53:15.813Z"
     },
     {
-     "title": "رئيس الوزراء يستعرض ملامح رؤية «أسوان 2040» والموقف التنفيذي للمشروعات الخدمية والتنموية والسياحية بالمحافظة",
-     "url": "https://www.youm7.com/story/2026/12/8/رئيس-الوزراء-يستعرض-ملامح-رؤية-«أسوان-2040»-والموقف-التنفيذي-للمشروعات/7647859",
-     "source": "اليوم السابع",
-     "time": "2026-12-08T12:47:00.000Z",
-     "seen": "2026-12-08T12:53:15.813Z"
-    },
-    {
-     "title": "قناة السويس تستعد.. أسامة ربيع: عودة كاملة للخطوط الملاحية الكبرى خلال 2027",
-     "url": "https://www.youm7.com/story/2026/12/8/قناة-السويس-تستعد-أسامة-ربيع-عودة-كاملة-للخطوط-الملاحية-الكبرى/7647831",
-     "source": "اليوم السابع",
-     "time": "2026-12-08T12:47:00.000Z",
-     "seen": "2026-12-08T12:53:15.813Z"
+     "title": "تفاصيل اجتماع رئيس الوزراء لمتابعة ملف التشابكات المالية: دعم السلع والاحتياطي الاستراتيجي",
+     "url": "https://news.google.com/rss/articles/CBMi-AVBVV95cUxOSmFqNF8ydzNJeUxlNmE5Tlk5OWd1MFN4TmwzRTVTRldNakhjLUgzY1hzV2dSZjV1QnVNZGQ1cjJJYVBMOG5yckNBbEFVUDlIbnhmUzVwUWxDR3JMbzRzaUVtQjZ3M3R2YnRsUkhYQnhVSm1jVEJzYWV0TXdteHBjaDkwRDFyLWQtSW1zWGZDRjJWNW5HZlBYaWstSm1HYnRCUlJSMVVaSWFNU1llbWlzbEg2LUIzVVVpZWU5SEhIa2V1eFVBU1dNSkdVT2hqdE1yMFRoWHpsbHgzT1NLZE1ueHNvVVZZMnJjNTBjSzAwOWlyUlRFYmtPSFk3bkdERUYtTElYNWhMOXdsSG9CaEh3eHNiMkludVY2UFZZdmpfTWg5ZV9pTUV4LW1sTTh1WTZFdVA3UEdVYlExbGs0VTUxS19hRVRqSndhWG5WUE1UcHFOdmh2NmtWNFZsaVo2cmJLbWc2SHZ5QXF4bmtGMHlyQXlhU3ZfdEZhdG1iZllXZU5JdGp3Z0R1T0F5cGZISjdqbGVISllVaVRQQ0tKdzRvbU5TQUlKcDdPWmh3RkVQQURZZW0ta1ZyY2JlS0dLdUVIZE9tOFp4SWFIYVpSSDAyQmU2WDRHZEpQNWdvMm5xN2YwRFIzODVGYXI5aGhLT1RYRkFMQ0g2NnNJWTRsWlhIMUJreHplQllSbkdFd1I4TEo0Mk9pdTM5SlpIMlRKX0xsdkdKcDg3WVdhdFIzeHpTMzFTN0YwX1RWMThJM24wanJwOUJNbjdCU0xRVWtKOXRJeWxUN25GSzhrSXZTWjd6eDJIYzdicUVRaXZTZ0Y2dUp5VEl3aVg1NnVlWXo3MjdSN2RHM3ZWOW1MX2t2N1lUMFVHWjBRbnpCWnlRUVV3bWlSeVRIdXFUbEY4TGxyd1VDcUtsQndPN1FJN3hRQzlXNnFLRjh6WHpOekI0WnJtaGdyZEhfem1nekZZRlJtbXdDYXJiZ0h0WnN4S256SjY2RC1KbExpQTJV0gH4BUFVX3lxTE5KYWo0XzJ3M0l5TGU2YTlOWTk5Z3UwU3hObDNFNVNGV01qSGMtSDNjWHNXZ1JmNXVCdU1kZDVyMklhUEw4bnJyQ0FsQVVQOUhueGZTNXBRbENHckxvNHNpRW1CNnczdHZidGxSSFhCeFVKbWNUQnNhZXRNd214cGNoOTBEMXItZC1JbXNYZkNGMlY1bkdmUFhpay1KbUdidEJSUlIxVVpJYU1TWWVtaXNsSDYtQjNVVWllZTlISEhrZXV4VUFTV01KR1VPaGp0TXIwVGhYemxseDNPU0tkTW54c29VVlkycmM1MGNLMDA5aXJSVEVia09IWTduR0RFRi1MSVg1aEw5d2xIb0JoSHd4c2IySW51VjZQVll2al9NaDllX2lNRXgtbWxNOHVZNkV1UDdQR1ViUTFsazRVNTFLX2FFVGpKd2FYblZQTVRwcU52aHY2a1Y0VmxpWjZyYkttZzZIdnlBcXhua0YweXJBeWFTdl90RmF0bWJmWVdlTkl0andnRHVPQXlwZkhKN2psZUhKWVVpVFBDS0p3NG9tTlNBSUpwN09aaHdGRVBBRFllbS1rVnJjYmVLR0t1RUhkT204WnhJYUhhWlJIMDJCZTZYNEdkSlA1Z28ybnE3ZjBEUjM4NUZhcjloaEtPVFhGQUxDSDY2c0lZNGxaWEgxQmt4emVCWVJuR0V3UjhMSjQyT2l1MzlKWkgyVEpfTGx2R0pwODdZV2F0UjN4elMzMVM3RjBfVFYxOEkzbjBqcnA5Qk1uN0JTTFFVa0o5dEl5bFQ3bkZLOGtJdlNaN3p4MkhjN2JxRVFpdlNnRjZ1SnlUSXdpWDU2dWVZejcyN1I3ZEczdlY5bUxfa3Y3WVQwVUdaMFFuekJaeVFRVXdtaVJ5VEh1cVRsRjhMbHJ3VUNxS2xCd083UUk3eFFDOVc2cUtGOHpYek56QjRacm1oZ3JkSF96bWd6RllGUm1td0NhcmJnSHRac3hLbnpKNjZELUpsTGlBMlU?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-08T11:39:33.000Z",
+     "seen": "2026-12-08T13:03:15.778Z"
     },
     {
      "title": "رئيس الوزراء يتابع الإجراءات التنفيذية لفض التشابكات المالية بين «المالية» و«التموين»",
@@ -1221,13 +1230,6 @@
      "source": "فيتو",
      "time": "2026-12-08T09:00:05.000Z",
      "seen": "2026-12-08T08:01:00.492Z"
-    },
-    {
-     "title": "استجابة لما نشرته \"فيتو\"، إصلاح عطل بعمود ضغط عالٍ في السنطة بالغربية",
-     "url": "https://www.vetogate.com/5786698",
-     "source": "فيتو",
-     "time": "2026-12-08T08:56:07.000Z",
-     "seen": "2026-12-08T08:01:00.492Z"
     }
    ]
   },
@@ -1235,6 +1237,20 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "ناسا تنشر أولى صور الكون من تلسكوب فضائي جديد",
+     "url": "https://www.bbc.com/arabic/articles/cxvg2z6l9536o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-08T12:56:58.000Z",
+     "seen": "2026-12-08T13:03:15.778Z"
+    },
+    {
+     "title": "هبوط كبير في صافي الأصول الأجنبية لبنوك مصر خلال أكتوبر بسبب خروج الأجانب",
+     "url": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxPWnRadzlWeGl5UDBsQkRMZlRScGtKclpJVHBZME5pYTVXUElVUnFYZ29yYXYzZjF2aEpqZWxtR0tQLTd0RGdNRGQ1aUFmWkh6TUxXUE1MOVNjUkpjRG8xeWFHYVhocWUtRDMxa2plSDZDQ3JXSnNGWGlObWpnaEc3aU9OaklVd0dxSTA1bFZMbmQxN1ZOMzlpZDlZbzNqYklxRDMzbUtvWUFzX0JhQmV1d1VVT0kycXV1VzRzM0xMQmNKRTNJZ2ozeUxtUnFFWmkxY1pMTmpuc0lRMGFpd3ItcVQ2X09ILUozS0ZmTk9wRFMtWTBQQ3RCR19zeW41YUppYVJYbzdZYVhhZkViNVAtZnZZMFZFTUF6YkhIb1RWSzlLQ2VNLUhJZFhWVU55QUNocGdmTFMwcnBHY2lEbU95LUY4cS0teGh6MXB4NEwtTjljV1pVT2V2RUdNdHFYMzVBelpKa29PRWRMMjcwdlJTZFBZYWFncGoweXpsMEVwOEJnOWVDT2E0OFQwa3loWGp1VEZZb0M3aWhrYTJ5VDgyRWFzWXM2N2dQY0hHUE9qWE1Zck9hVmZ4bjVxcm11NElQalNBNDNxRS1uMEpvZHVSSEdZYXluQjhnVmtseWN3VHBDYkw3SjVqSHp6NXFsZXJfcjJCekNoMGFkcEtNcXhtTGM5R0Njc2tfRkFYMU01V0FtTmMyYnVRa1ZndnFZOWRxUXFlTm1zaVhGQW1za1NuaHRsVmEtSVZXbVFKblpKOFlrbU9MVUgyY0N3SGo2andadk5hcGlUclhIdmJWSjhoVkd3QjhQUVdyNVc4YWtWc9IB9ARBVV95cUxOdGtvUGE5el9jMkZsUWU3TFJTWWhDVGZaYVo4TUxoVXVTSVNFRzlTTUNna3Y3NGVUTWg2bTJyX19UUjdYUzA4QVRfdk10cm8zLUs2N0NXV3pWelhGMjZneEk3Q3FKemdmV0I4VTVnZUhxdlNROGg0RWpTYmRnOGUzV0hlbktEd2c3eTYyYUlsNnRuLTBTV0tjeGh0R1poNXVzaXk0bl9ZdThrZ011dzRrRGNMRTA1U1ZZbjFJZU1PTVpOMDBrUHNJeHlyVnhydGVOYTJYczVuV2Q5VTlYMllHSUhyTDBodlBkYVFxdTZEbG1hdFctejViU29DbDBCdFF1bHhpV0Mta2NlMlEyTlp1RWFXcU5BVWs4ZW52c3FtY3l1LUdfeXlJYll2TzliX2ZoWUcxLW9LcjBYbnhsZHFBRm5aenk4d3ZtOUl6SFRCR21WOFI0TWp1UWVOcVhNeDdkS2V6U0k3VjdOQTJWdEx1YW5NVFIxeVB5blJ4NVpORlhwajNyX3IybTRLLTRVMXVjc2VLNGFrVmVPbVJFc3BYZ3NuTHlwNU00TlN1SHVNOWtLSEJPZ3d5ZTJjYm9kNFlmendQYXowX0pRdjdVVkhtMU1zZG8taXJXZWNDclF4U1ZMTTJyVUZvZ3lpWlNvT3RMcVQ1Z0xJUHQtd1dTV0xCUy0xUUQ5ZWdabmdlNmtPX3czbkJ2VDdVS0wtandHa2ZfMlhOQzlmZGRHenozZ0pReTRSYlI0X21BSjd1SWxkUlV6MG5tYW5QZDQ2LVBxYkJneDgxamRVQmw4bkFzanZ1OEpUNnV1ZXk3NGhqNHpBV1FseXcw?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-08T12:47:00.000Z",
+     "seen": "2026-12-08T13:03:15.778Z"
+    },
     {
      "title": "احتياطي النقد الأجنبي المصري يرتفع إلى 57.57 مليار دولار",
      "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxONGhVX2lMdmhKTEozcXVnVlpxRFZjcjNoRzVxWjZ1VEdSb0I5MlYyMU5WaFpKWUQ0NzB5Rzd1MjliRzVBVmtRajVRTDNHdE1jU2xuYlRSYnlvX2VMSEpBTk5hVVVkTWt6eHNBTlNmRXZCQjVVdXE5aGNPazVJYlNYNEt4ZjFzOFFlV3VIWHo2VnR1SmliYzUyajd4VjF6TEYxbUtDblJqQWRpNzk3OFlzRS1IcnBQRDhVcnQ4eHh2S0JoemtCdk9lcnRYeDFXRlFJR1JmUkpiVVZVNHhnZmd2Ym82VDc4Mmo2MDdYSGI1UElGVXVLdGdvc1R5ajE1X3VpdWdyLVY1alRKeTJHc3l1aGtQQ1NELWpCVG1tSTN5cjZCa3lSQlJMMzZwa1FrVWx1ZWwwTV92Q09MUVUzc05BNE82N1NENkdXZ3EtV2EzalR5VWxyaDJkTU1ZSHQ2TGhYczVZTllDTTIxM0ZGSVR0VWpsUDBVTDVWU2hycjZSY043c0FubnJmLXZQbG1QS0pQYWVHdzNaUWFUTWNnMno5bW5wMjM1U3FxdWp2VTJ0b0tzZWZ0RnR0bGJiWjIxRU5FZk9pRllUaC1OcFNyVlRGdDFoXzBremlKazFyOE5VVXA1aXd1UXZGSXVB?oc=5",
@@ -1322,20 +1338,6 @@
      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOUVdsMUk2UTVxUjN4ZURJMl81c3hWb01WOHN2SDBvNUlhWU00VkM2dFN4dTVYUmZMWm4weGswc0x0dzRBMUFoVFdqUUdKenFrcWphbFh3SG52Ni1qVEFocE1hcnJHWjdGWUdveG5LSG94SWVTTU5oUkgtTXFidzlLLVJoNjhpaWVBRkJIWmhEbFIyaDBSLVAyS1VLU2JNSW5WLVBPeGEzREhLZDdlRTlFRm1nQUtKNEF3cS1iYzRRdTZZVWdJVlR6VWxGc3hHdTRaWkRTelowcS1CUHZmT0dNYkhXajBuQlloUmlWa3FHaW5CcThFRjk2a2NyZllTT2NDcTc1eHFBa1h2akJiNmV2aVFaY0tuTFpjcnlYWFItOGc3MVlabGtSOEd4VlNTcXp1RWNhakQ2N3FySlg1SmROcWRkYVVqWGR5Zi1sa2V0Wm0?oc=5",
      "source": "أموال الغد",
      "time": "2026-12-08T11:56:51.000Z",
-     "seen": "2026-12-08T12:03:16.424Z"
-    },
-    {
-     "title": "البنك المركزي: ارتفاع الاحتياطي النقدي الأجنبي لـ57.57 مليار دولار نوفمبر الماضي",
-     "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQX0FvZ0tMZHFfeEZSdU9TWktLZHdzQ2dIbXkzUmJDOXA4bnY4MklHdm9xOHVpY0dhdFhiTC0wUGpIZTd6dVFWWlktQnFyakE2SU9OTXZJX1pJNUozSWRLX1doYnBocmdiQ3NDc3l3YW9oSlkzWm5rcnM0WDV4MGFMdk1rU0pDeVh4TWROTkU1aXF0ejZxdW5hR2tLWk1fSl9YRXk5dWMzSUx0bHpJbHV6LTVQdFEzTUd6TF94dHhDbVRMTk8yZkd3M05ZdU5OQTJNaHM3aEltWVZ6LWk3MnhNMTYzcW4xVUN0amszT0NKNmVNejFSb29QMUc0RkpLZV83eGNWZ1d5XzNhYWxSWTdHUXNqVEtsZUR6MXNaY2FZS0szWUptRTBWaG9qR29Rc1RZd0JDUmpsS29GcDd5VGZESW14cnlwV1ZiYmlUemN2bjBsR1dILW5XamJWMjRrNlZJRFZFSllyMy1WeFU3SUgxTHVIRHVNZjFYRTM0T3hn?oc=5",
-     "source": "بوابة أخبار اليوم الإلكترونية",
-     "time": "2026-12-08T11:54:40.000Z",
-     "seen": "2026-12-08T12:03:16.424Z"
-    },
-    {
-     "title": "البنك المركزي: الودائع بالعملة المحلية ترتفع إلى 10.88 تريليون جنيه بنهاية أكتوبر",
-     "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNWmxtM2dLb0tDSHZONnhnb2w5VllCQ0Y0NlFtODhFaXp2bXhZclZvdDJCaWdnekZld1I5Mlh6ZkZ6d21QM1V4RTdsX1M1YWZuWERRVmdYSlBucXVDam1WZ3FhMDhwZEtZVDAyM09nUTBHZzZic1VKOXp5STJsQ0Jybzg5VGJoa2lFWXo4S0puVWtTeWRzZDFsOWhlbjlyV01qbDg5VlNiWE9YWTNsREszTU1FYktyc3RLUmdUSUxodTczbkJuaXNXeUZkSldMZFc0T0JGTHdMSlN0bklIRy0teTJsWS1OQVRnLU9BRkxQNDY2emFJRjh3OGhQdVpRZGE3aXBpRzlISHJ0V3M3bVEwMFhFZlFCelA0RDBkNDNEajVMNFk0SmVzQ1FJV1o0b3o2UGlJOVVEUktXejBTQmhUYWdjZktwMlBaUy1nQXJUUkV3VTlkYURjckpYZlpKd21TQW1XaFBia3lsSWItUHBPVWhZTFRhMVk2UXhiZnd2dkZkNHB1Qmx3cG0tRE1zSGZSQmN6UWpB?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-12-08T11:54:28.000Z",
      "seen": "2026-12-08T12:03:16.424Z"
     }
    ]
@@ -1583,6 +1585,13 @@
      "seen": "2026-12-08T10:23:16.088Z"
     },
     {
+     "title": "الرقابة المالية تُسهل تحويل شركات التطوير العقاري المنقسمة إلى صناديق استثمار عقاري",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1qc25VNlluLXFGeTBCeTFUbE82OVZYTF9vS1M5NHpQTkdsUTVodjdKdWVpSldNUGFjMk9fdXduLVZiSmN3UVE?oc=5",
+     "source": "القاهرة 24",
+     "time": "2026-12-08T09:47:07.000Z",
+     "seen": "2026-12-08T13:03:15.778Z"
+    },
+    {
      "title": "وزارة البلديات والإسكان السعودية تطلق خدمة الإصدار المتعدد للرخص الإنشائية",
      "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxPQmVSRGpLS1J2MG15MnUyR0NxdU1welY3bDU3Rm5xdXQyZTNiZmtXd2pJcVEtNXFaRjBUNWwwSWNuNlFtcVBrVTJHS3F0Skp0Q3Qtb2FDejljeElLZTNUUnBZSmg0WGxnclJmbW5VMURwS2YyeFJ2bW0zRzhHbWlfZk5TQzBZdm9xOUprZUZJVER4NExFeHRMUlBoLXgxT19lYU1DRl92emZTY2lqajhwT1hOTFZ5WGV1Q3Nuc2FtME1WNmY4UkliNEplQmJVZWhYTnVqa2lNeDVpR3g2cGZWQU5sT3VJRi1sbzk1VkRxbU5nNWxKT0ZUclg0NDVCZHQ5RG1iRmo3ZkU1VzBSRnVQS1FpU3dnNTE4a21XempuakszcFlSRmotQUZELUJEbGYyQlVCaDlPN3hKUlhrRXFfV2ZDdGlfS2dTaDRSd04xYlZuUThNby1XVHJZNzkzR2FORl9DWF9Xd21GUEx2Vy1JNjMyS2R0QVAzeGF0OVREVjZsbFFQdERGX1hmMXZjcEFnb25IODlnbTJXX09OSm1xUkZXVXFLajlWUzB0ZkJtOEtsNlJvdG5ONmREM09VMWVfRUctcWV1Vy0xTnEtcmgxZk42V3RJWnY5NHJFVHVyUlhqWHpqZ2VyQmVqSE44QUxhb29YQkl0V1BUWEZQS3VvQjhpMWg3NlZQQ3M2MlRYT1ZZQ1NUVU1tUkFUQ1d5TjhPZXdaVjY4WEVzLVhfcW5oRmRNSFlJLWlDY3k5alZCVi12cTc3OXlzTTk1czFjZWJaeTMtbXpISmtsdmhrYVZHdUthVXZaOE5ZN2ZKN3p30gHoBEFVX3lxTFA3ZVdfTVp1R2JKZ3V2SFZ4QVRQdl95M3M3WXV6R0VGdVhYMk1xVVhmblhPa3dlTGlCMEg4b3c0T1cxTkoxeHUwY3VoTlJ4VE1CYXZpNEIzS3NNdTNzWERzblN2OVZOVzA5bzloV21pR0x0TEdCTUxteGxiTGpnNF9uY0pPYXpyc3hURWRIbEZxUW9IQkdnZklpM0hGWWdhUjAzZXZ6WVVLYTVzMFRfTC1ROFJna3g3RXp5VUFWYUxvdE1ISmFRSzMzS0w1cXRlcXMwUFJPbWVsRVZZT3NEWVppNFYzaDVKX2FTT2MxRXBHbEtBdGQzaXNUWmxxQjJtc3lZb0JUMVZDamY3cjNSdVROUTIyd1ROMFo3dFFhRTltWVNDREpDNS12M19pM3VRYnYwVVVPdlpEb2xPWEtfQkwwdVdDY000dHJld3IzdURyejhIMTkwZENMd01TUVAtZnFOQnZXZ0I1ekp4dVd1VklTV2tWV1liQUZEUlZGTkRteHJfMjFUUlAtM2x2VFV2aFBxeUpVXy1lTkpPZEt0T29CSkhKeUpRTTRSQzgzWWJkemNjZHYzbHNzRTZ4QUdXdXFtZEVFWm1XU1FRT0lUcXBQV24wMkk4ZERzd1c0aVlRSHJNZEtuYWhSN05wVy1jUVdLRUlDbHFtMHZyNG9lWmYwVFBVTW5UYkVZOWw1SFZkeXpEdzZMNHd6Q1hHTmhHYWI3c2JjYWtlS0ZkeC1tenpGMW51ZFlKWGRMVFlqampOVmk1bURTNXhsbFlpc2tNZkhuZzVVbERXWlh6UDBMcGFzQUxVbl9BQzg?oc=5",
      "source": "اليوم السابع",
@@ -1649,13 +1658,6 @@
      "time": "2026-12-08T05:00:16.000Z",
      "seen": "2026-12-08T05:01:01.087Z",
      "impact": "يهم المستثمرين لمتابعة خطط الدولة والاستثمارات المقررة في قطاع الموانئ واللوجستيات وعوائد المشروعات القومية."
-    },
-    {
-     "title": "الرقابة المالية تُسهل تحويل شركات التطوير العقاري المنقسمة إلى صناديق استثمار عقاري",
-     "url": "https://www.cairo24.com/2543044",
-     "source": "القاهرة 24",
-     "time": "2026-12-08T03:42:00.000Z",
-     "seen": "2026-12-08T11:53:15.816Z"
     }
    ]
   },
@@ -1663,6 +1665,20 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "الاتحاد الدولي للنقل الجوي يتوقع تراجع أرباح شركات الطيران بـ36% رغم تعافي حركة السفر",
+     "url": "https://arabic.euronews.com/2026/12/08/airline-profits-are-set-to-plunge-despite-a-rebound-in-passenger-traffic",
+     "source": "يورونيوز",
+     "time": "2026-12-08T13:00:59.000Z",
+     "seen": "2026-12-08T13:03:15.778Z"
+    },
+    {
+     "title": "لمنع حكومة بدعم عربي.. بن غفير يقدم عرضا لنتنياهو",
+     "url": "https://www.skynewsarabia.com/world/1909814-%D9%84%D9%85%D9%86%D8%B9-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A8%D8%AF%D8%B9%D9%85-%D8%B9%D8%B1%D8%A8%D9%8A-%D8%A8%D9%86-%D8%BA%D9%81%D9%8A%D8%B1-%D9%8A%D9%82%D8%AF%D9%85-%D8%B9%D8%B1%D8%B6%D8%A7-%D9%84%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-08T12:51:11.000Z",
+     "seen": "2026-12-08T13:03:15.778Z"
+    },
     {
      "title": "السعودية: جرحى باستهداف محطة غاز بمسيرة حوثية",
      "url": "https://www.skynewsarabia.com/middle-east/1909857-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AC%D8%B1%D8%AD%D9%89-%D8%A8%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D8%AD%D8%B7%D8%A9-%D8%BA%D8%A7%D8%B2-%D8%A8%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%AD%D9%88%D8%AB%D9%8A%D8%A9",
@@ -1685,13 +1701,6 @@
      "seen": "2026-12-08T12:33:15.819Z"
     },
     {
-     "title": "مسؤولون أميركيون ينفون التخطيط لضربة وشيكة ضد إيران وسط اتهامات لنتنياهو بمحاولة \"افتعال حرب\"",
-     "url": "https://arabic.euronews.com/2026/12/08/us-officials-deny-imminent-iran-strike-netanyahu-war",
-     "source": "يورونيوز",
-     "time": "2026-12-08T12:22:41.000Z",
-     "seen": "2026-12-08T12:33:15.819Z"
-    },
-    {
      "title": "اليمين المتطرف يتولى رئاسة حكومة ولاية ألمانية لأول مرة منذ 1945",
      "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261208-%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7-%D8%B3%D8%A7%D9%83%D8%B3%D9%88%D9%86%D9%8A%D8%A7-%D8%A3%D9%86%D9%87%D8%A7%D9%84%D8%AA-%D8%A3%D9%88%D9%84-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D8%B1%D9%81-1945",
      "source": "فرانس 24",
@@ -1704,13 +1713,6 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-08T12:11:29.000Z",
      "seen": "2026-12-08T12:33:15.819Z"
-    },
-    {
-     "title": "ترامب يضع شرطا لدعوة زيلينسكي إلى قمة مجموعة العشرين",
-     "url": "https://www.skynewsarabia.com/world/1909843-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B6%D8%B9-%D8%B4%D8%B1%D8%B7%D8%A7-%D9%84%D8%AF%D8%B9%D9%88%D8%A9-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%82%D9%85%D8%A9-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D9%86",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-08T12:11:29.000Z",
-     "seen": "2026-12-08T12:23:15.841Z"
     },
     {
      "title": "زيغموند: الوجه المبتسم للـ\"بديل\" يحكم ولاية ساكسونيا- أنهالت الألمانية",
