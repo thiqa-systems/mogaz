@@ -92,17 +92,20 @@ function articleText(html) {
 export async function updateFood(prev, base, log = console.log) {
   const now = Date.now();
   const items = [];
-  for (const q of ["أسعار السلع الأساسية اليوم", "أسعار السلع الغذائية اليوم مصر", "أسعار السلع اليوم الأرز السكر الزيت", "بوابة أسعار السلع مجلس الوزراء اليوم"]) {
+  for (const q of ["أسعار السلع الأساسية اليوم", "أسعار السلع الغذائية اليوم مصر", "أسعار السلع اليوم الأرز السكر الزيت", "بوابة أسعار السلع مجلس الوزراء اليوم", "خريطة الأسعار اليوم مصراوي", "سعر الأرز والسكر والسلع الأساسية اليوم", "أسعار الدواجن واللحوم والبيض اليوم مجلس الوزراء"]) {
     try { items.push(...parseBing(await getText(bing(q)))); } catch (e) { log("food bing:", e.message); }
   }
   const seen = new Set();
-  const cands = items.filter((i) => /أسعار (?:السلع|المواد الغذائية)/.test(i.title) && now - i.time < 36 * 3600e3 && !seen.has(i.url) && seen.add(i.url))
-    .sort((a, b) => b.time - a.time).slice(0, 8);
+  const cands = items.filter((i) => /أسعار (?:السلع|المواد الغذائية)|خريطة الأسعار|سعر الأرز والسكر|الدواجن (?:و|و)?(?:اللحوم|البيض)/.test(i.title) && now - i.time < 48 * 3600e3 && !seen.has(i.url) && seen.add(i.url))
+    .sort((a, b) => b.time - a.time).slice(0, 12);
   log(`food: ${cands.length} candidate articles`);
   const per = {}; const used = [];
   for (const c of cands) {
     try {
-      const f = extractFood(articleText(await getText(c.url)));
+      const text = articleText(await getText(c.url));
+      // نقبل فقط المقالات اللي بتنقل متوسطات بوابة الأسعار الرسمية، مش أسعار سوق أو مزرعة متفرقة
+      if (!/مركز المعلومات|مجلس الوزراء|بوابة الأسعار|بوابة أسعار/.test(text)) { log(`  skip (no official source) · ${c.source}`); continue; }
+      const f = extractFood(text);
       const n = Object.keys(f).length;
       log(`  ${n} items · ${c.source} · ${c.url.slice(0, 90)}`);
       if (n < 5) continue;
