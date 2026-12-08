@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:31:01.186Z",
+ "updated": "2026-12-08T05:41:01.221Z",
  "minute": [
   "شهدت الأسواق المحلية استقرارًا في أسعار الجنيه الذهب في مصر، وسط متابعة لتأثير تباطؤ التضخم على القدرة الشرائية للمواطنين.",
   "أعلنت مصر عن ضخ استثمارات ضخمة في قطاع الموانئ واللوجستيات وتحويل جزء من عوائد مشروع مستقبل مصر للخزانة العامة.",
@@ -10,7 +10,9 @@
   "at": "2026-12-08T05:21:00.501Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-08T05:41:01.221Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5760,
-   "change": 0.32,
-   "asOf": "2026-12-08T05:21:00.000Z",
+   "value": 5764,
+   "change": 0.39,
+   "asOf": "2026-12-08T05:31:01.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6577,
-   "change": 0.32,
-   "asOf": "2026-12-08T05:21:00.000Z",
+   "value": 6581,
+   "change": 0.39,
+   "asOf": "2026-12-08T05:31:01.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4937,
-   "change": 0.32,
-   "asOf": "2026-12-08T05:21:00.000Z",
+   "value": 4941,
+   "change": 0.39,
+   "asOf": "2026-12-08T05:31:01.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46082,
-   "change": 0.32,
-   "asOf": "2026-12-08T05:21:00.000Z",
+   "value": 46113,
+   "change": 0.39,
+   "asOf": "2026-12-08T05:31:01.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3799,
-   "change": 0.37,
-   "asOf": "2026-12-08T05:21:00.000Z",
+   "value": 3801,
+   "change": 0.44,
+   "asOf": "2026-12-08T05:31:01.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -82,9 +84,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.66,
-   "change": 0.52,
-   "asOf": "2026-12-08T05:18:08.000Z",
+   "value": 58.64,
+   "change": 0.47,
+   "asOf": "2026-12-08T05:38:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -122,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 70.12,
-   "change": 0.13,
-   "asOf": "2026-12-08T05:18:08.000Z",
+   "value": 70.07,
+   "change": 0.06,
+   "asOf": "2026-12-08T05:38:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0866,
-   "change": 0.41,
-   "asOf": "2026-12-08T05:30:08.000Z",
+   "value": 1.0871,
+   "change": 0.46,
+   "asOf": "2026-12-08T05:41:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 89.68,
-   "change": -0.23,
-   "asOf": "2026-12-08T05:21:01.000Z",
+   "value": 89.93,
+   "change": 0.04,
+   "asOf": "2026-12-08T05:31:13.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47198,
-   "change": 1.7,
-   "asOf": "2026-12-08T05:31:02.000Z",
+   "value": 47296,
+   "change": 1.91,
+   "asOf": "2026-12-08T05:41:09.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -238,9 +240,11 @@
   "source": {
    "ar": "بوابة أسعار السلع – مركز المعلومات ودعم اتخاذ القرار",
    "en": "Commodity Prices Portal – Cabinet IDSC",
-   "url": "https://www.banker.news/164927"
+   "url": "https://iqraa24.com/104404/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%84%D8%B9-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%B2%D9%8A%D8%AA-%D8%B9%D8%A8%D8%A7%D8%AF-%D8%A7%D9%84/"
   },
   "sources": [
+   "iqraa24.com",
+   "صدى البلد",
    "بانكير"
   ],
   "auto": true,
@@ -250,7 +254,7 @@
     "ar": "أرز معبأ",
     "en": "Rice (packed)",
     "unit": "kg",
-    "price": 34.71,
+    "price": 34.42,
     "basket": 5,
     "asOf": "2026-12-08"
    },
@@ -268,7 +272,7 @@
     "ar": "سكر معبأ",
     "en": "Sugar (packed)",
     "unit": "kg",
-    "price": 34.47,
+    "price": 33.74,
     "basket": 4,
     "asOf": "2026-12-08"
    },
@@ -277,7 +281,7 @@
     "ar": "دقيق معبأ",
     "en": "Flour (packed)",
     "unit": "kg",
-    "price": 28.27,
+    "price": 27.81,
     "basket": 2,
     "asOf": "2026-12-08"
    },
@@ -313,7 +317,7 @@
     "ar": "زيت عباد الشمس",
     "en": "Sunflower oil",
     "unit": "l",
-    "price": 95.9,
+    "price": 83,
     "basket": 3,
     "asOf": "2026-12-08"
    },
@@ -322,9 +326,9 @@
     "ar": "زيت ذرة",
     "en": "Corn oil",
     "unit": "l",
-    "price": 126.64,
+    "price": 112.45,
     "basket": 0,
-    "asOf": "2026-12-07"
+    "asOf": "2026-12-08"
    },
    {
     "id": "chicken",
@@ -1076,10 +1080,10 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-08T03:40:48.613Z",
-   "articles": 1,
-   "items": 7,
-   "changed": 1
+   "at": "2026-12-08T05:41:18.952Z",
+   "articles": 3,
+   "items": 8,
+   "changed": 5
   },
   "indicators": {
    "ok": true,
@@ -1099,6 +1103,13 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "اليوم، تعديل الاتجاهات المرورية بمنطقة سموحة في الإسكندرية، اعرف الخريطة الجديدة",
+     "url": "https://www.vetogate.com/5786670",
+     "source": "فيتو",
+     "time": "2026-12-08T06:40:04.000Z",
+     "seen": "2026-12-08T05:41:01.221Z"
+    },
     {
      "title": "انفجار قوي يهز مدينة زرنج بجنوب غرب أفغانستان قرب الحدود مع باكستان وإيران",
      "url": "https://www.vetogate.com/5786675",
@@ -1133,13 +1144,6 @@
      "source": "فيتو",
      "time": "2026-12-08T06:20:36.000Z",
      "seen": "2026-12-08T05:21:00.501Z"
-    },
-    {
-     "title": "الجامع الأزهر يعقد اليوم ملتقى \"القراءات العشر\" لخدمة علوم القرآن الكريم",
-     "url": "https://www.vetogate.com/5786621",
-     "source": "فيتو",
-     "time": "2026-12-08T06:05:27.000Z",
-     "seen": "2026-12-08T05:11:01.023Z"
     },
     {
      "title": "هل تجوز صلاة الشروق في البيت؟.. بشرى تغير صباحك ولا يعرفها كثيرون",
@@ -1191,11 +1195,12 @@
      "seen": "2026-12-08T03:30:42.779Z"
     },
     {
-     "title": "مدبولي يصل عمّان للمشاركة بمؤتمر صون الإنسانية في الحرب",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5Cc0JDSGM4a3JOdzhXYTh6Z0VNbHIyUjNYZTR1RWNTRnVmQWZ2R05FcHJtd21YYldYMmtRWmVWMzFTa25w?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-07T23:36:44.000Z",
-     "seen": "2026-12-07T23:20:43.047Z"
+     "title": "بدء تطبيق الدعم النقدي الشهر المقبل.. وموقف بطاقة التموين ورغيف العيش (التفاصيل الكاملة)",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CeHI3VE5FYW9FQlY0Q01yTy1qX0lQVklnMWxXTWFTeTdueTdHcktaZTRtemptTGtZSWxHem1xZ2xHSl9qN3FLLTlvMUZ6Ylp1bWYxeGJqa241RU9KN2Vj?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-08T01:00:00.000Z",
+     "seen": "2026-12-08T02:40:43.035Z",
+     "impact": "يمس بدء تطبيق الدعم النقدي الميزانية الشهرية للأسر المصرية المستفيدة من منظومة التموين بشكل مباشر."
     }
    ]
   },
@@ -1203,6 +1208,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "هل تهدد أزمة بيتكوين إمبراطورية سايلور؟",
+     "url": "https://www.skynewsarabia.com/business/1909702-%D8%AA%D9%87%D8%AF%D8%AF-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A8%D9%8A%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9-%D8%B3%D8%A7%D9%8A%D9%84%D9%88%D8%B1",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-08T05:37:38.000Z",
+     "seen": "2026-12-08T05:41:01.221Z"
+    },
     {
      "title": "سعر الذهب اليوم في مصر الثلاثاء 8 ديسمبر 2026.. عيار 21 يربح من جديد",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VVGFLM09aT2lVSmlGQ2JZUTBxUG9pblNXZUg3MVl3V2xDZThHTXpWMkU0blVobF91ZXpTTGQxWlNiXzFYQ090Z09MQm9UcWFVOEVTdjF1TFUyMmJ3ZXIyMXVTTXVlRUNCOXBXdUEyZWg4eUtEVGc?oc=5",
@@ -1271,6 +1283,13 @@
      "seen": "2026-12-08T03:20:42.808Z"
     },
     {
+     "title": "أسعار الدولار اليوم 8 ديسمبر 2026 في البنوك.. اعرف بقى بكام",
+     "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxNeW9xR0tuYU5nV3B6aUZocl96WEZOYzIzVnJlUkFxWW5vXy0zVUFXejlhN1hrVkI2UnlLSFdYMDVvTHRGdXE4aEVuVnl1QnU0NjhVd2Qwa09SWE5PZEZvaWRpbnhFQ3FEZThOMFVyaGRxNm53R1I1VVdjQzZvQ1dHSHZXWGg1b3AtYmI5ZEF3Y2lsRnkxaThPb0ZhUVZzNGI3N184b3hEbHZuU0RITXFWQXBPRTdEQWtVTWtOYTE2R3dwYmtMUDQwOW5GRXhqR3lQUlRhbERsel9STmZDbU9nWlBQcUpYNG5wQUY5TllEaEJhZmJmMG5LbmRsUGtwUlVId2RELU04NEVNWUFUSG9mSW93X1YyV2xCMXh5c1czR1IxOE9hbmJlVlBpV2lWXzRoaHk3dFF6Ukdjay1iQktBNUZHb2c2dDhOYTlDdjdqYmNvdXlBZ0NYWldVcTVZSDRiSk1peU5ZSjdfSnRXeFJudW5kVjI4NlJtdllVcFFxZnRlS2l6bktkR2t0QmZnQ2VVVEtvX3pkMGprYjhSTDA3c2Vncmg1dXVIczRtOHVWMDZpT01jU0E?oc=5",
+     "source": "مبتدا",
+     "time": "2026-12-08T02:42:54.000Z",
+     "seen": "2026-12-08T05:41:01.221Z"
+    },
+    {
      "title": "ارتفاع أسعار سبائك الذهب اليوم الثلاثاء 8 ديسمبر 2026.. وعيار 21 يسجل رقمًا جديدًا في محلات الصاغة",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LdGR4S3hJWExNVnlkYlZ4dWw5VGFUUWtBVGM2ZGNsczNrUUstd1c4UUVqQjlzMTJxSml5cGo4Vnhza0k4OGJSTzVidTNHLThaRk1pSG11TVlSNmJ3YWNN?oc=5",
      "source": "المصري اليوم",
@@ -1290,20 +1309,6 @@
      "source": "المصري اليوم",
      "time": "2026-12-08T02:00:00.000Z",
      "seen": "2026-12-08T02:10:43.065Z"
-    },
-    {
-     "title": "مباشر | العنوان : المجموعه المصريه العقاريه (AREH.CA) قرار لجنة القيد بجلستها المنعقدة بتاريخ 12/08/2026اسم الشركة : المجموعه المصريه العقاريهكود ال",
-     "url": "https://news.google.com/rss/articles/CBMiwAdBVV95cUxORVU5M3JsN3NHcEd6dTNWX1VCS1JONHE1VWxydTVrU2lDR1RtREttQlYxTzBqc3NmSkRCVWZUSTZkc29qNkx0cWRBbEl5VkttR3JJT21ic0VyV1MyQmkxeTd5Z0pUZjYwQ1RiRkgxcFpadVltLTdYVF93Q1F0NWNyQmRyMWgyeWNXOWVRcUs1WWlLRXpOTmR1VEpNN2FSLWMyTGlIckp3NE9vOGkyellINHZ4TE1LNWljTnJJUW5ILXdtWEZfZHN5Vko4YlJKYzY1QVlIV1pIX19JYWdwSHhjRlRUTUM1dHFiQUgwNy1WX0t4aGJvNllyeW1fd3dPV2ltc1B1RW00TEZCa2lFUVZuQ25pVDVWeEQzZDJacHJ6ZVlEV3BDa0czTUwtczBfTjRMTkJPRnNNSGFHazhsVTlnNkFwRjB3SU93bVZKVHgtWDJxSHVFNVBlaXhZZXU0dlRyUWNzN05PY0pNR2VDSVFSY2Rnazc1RG9DZTkxb290Y0RpT0dMaTcwaDdaR2doX3F1M2s0a3Y5U3FjUWR2dzBlTW5xaWszZ05Jb1RnUFdLRnBZRjgwYlh1eHRkTjBvd2VyUkUtcVpFZ1Z1elAwRmtQUFM3cE9RUG5zXzFGMkJUVkdVRGN6WE9WaGR6c0JldE1JNnY2VnhFcXREb1lCRkdmazBGdFctMTZDS0l4TkdHZldHaXU1c0V2UXVpSTZNMC05RGlyYkNMby1WSF9wS3BEVWlURDRhSnhyNkhqWUZ0aDRGOC0tTHRQTmtGLXlrU0dtR1ozbmJDWmx0U2VIRjQtcGlzdTN1MzJzN1RLYjhoOG9Sd2p3dWxFcldtQUpGb2JzX0dLS2lEeXl6Y2xtb1Q2V1BaZ3pydkM5X0dkMVAxZmp5amZ5VjV5MW9FWUdvTUhZbTJfbEdWOWtaQnk3eWlCYVFXMFYtbXphQTlkb3pPeFc0a1JWd3B0eXNpNHlHaTdxc2U5ZHJycDFQeXJwa0RoUjBIS3RvakNTY0QxVTlCNTg1OUh1UWY1UjFaVkdIcWo3aEszUkl1OTVMclM3YW92UklJMmdiUzlCZEZTdzNOTG9kbXBremg0eHVDdzFiR1BGTS1lMVRkSFdzQTVDZ0FDa0JYVmhveXpHc2s5X0NLZTg2aVBrU29OUktSNmo3Y0VzdFNleXUxd0VPbEZjYWFKb2t2N3RXOVYwdFJUNG9sQ3ZVMVVxc29ETHI0b2FmV0JVV3lkZHlIZzd5c01aUVYwRVhiYU4tMm1TVF9MdTQtNWI?oc=5",
-     "source": "Mubasher",
-     "time": "2026-12-08T01:53:49.000Z",
-     "seen": "2026-12-08T05:31:01.186Z"
-    },
-    {
-     "title": "أسعار الذهب اليوم الثلاثاء 8 ديسمبر 2026 في مصر.. استقرار عيار 21",
-     "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxOdUlLb1BxdXBDSUlvdnJHV3FxLTdOZE1XNDNZeHJrLVhzS1N3Y1NfWW1qdDM1S1FBTXZia0tlQ3NhU0IybHZRVjA4aVVSaGlfV1dRLVhQcTEtNm5hLVZ1dlFkTDVVcmc0ZEhOZWVPelYyQ1pQSm5ORjZFallEejdkY0tGYkY1Rmc2REs3dEtnMHB2WlRYLVVKLXFqa2Vid0lkQnByRDBxaVlRSkNVbTFwUEd6M20xTVpUczNEWDEtX1g1amE1TFk2VXF0b3gwaWxKSWJqcE83aVYyd2swSXJFWFU1MHZ0TGJ6dTVhbm43bEJkTWx2R2hvSFV2ZDVjdmpHSkdXSlR5bXlmUHl1MXJBSmdyN0c4dVhKWEdHZEViVjc5UVZud3o4dnpUWEJFS2t1blh2ZkFzZXZVZUVIZDkyWm1wZWpUQlBjZHdURk90QWhFVVY3UmkzYjBvMHB1bnIwOGFQaU9JY3lFRU5FeHpGOG1mUDIzWmVIVGZfSjltb1pUTjJvUVJFTlBSQTF3cjVmY1d5MndqaU4ydGItZjdGMWxoM2k5SFFnQlpRTVV2YWFoQkRI0gGvA0FVX3lxTE1rNUZ6Q3g5cEhXUnJsYy01MDB4VWNKSjN3c0RpTHlVdkZTVTlwZV9GbURJNzZfaVhZNk1KU3hWeUR5NmI3aFRZVjRsZVJkdm1aVG5kZ0V6NTh1UEF2TlItOVV4azM2cDcxMXdDSFNpRHJDdURER3pocGowbmRZSTZDS1Q0WmE4WEtrVWNubi02SUxueU1jeVlpN3BVWXhXM1N0Y2dPSVRJd3JtaldQVlVvX280elA5U3Y2ZkZzb3ZqbG1tQUZYRHRCS1liMWh3ZExUaUotM1ZMMmthNl9nZTl1dFFSWkxzNmVJN05kTG93N0t6dV9mbVNkN0JNU0o2RHg5YzFSV3JrR1pCbGpjQk9fV0tTYmJVX3Rsa1doRWRtcmVLZWoyNUR5WmRCcWRiU3dpVExCMFNCcVNfRV93REFzT1lISHEwYVh2bjdveUk2TTN6UkZmMmtieDZNSTV6djk4cWtDWHEwSXJTb05tRXFmMWpHWjE1VTNCbDFRMXlBRVNVSWZOZFJqUTJJMF9WT2dCMGVmNjFraWVkUWw1dXpJOVB4amRNdUlqblBjODZr?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-08T01:00:00.000Z",
-     "seen": "2026-12-08T01:10:42.544Z"
     }
    ]
   },
@@ -1541,9 +1546,16 @@
      "title": "شقق الإسكان الاجتماعي 2027.. الطرح الجديد وموعد التقديم والمدن المطروحة والفئات المستحقة للحجز",
      "url": "https://www.dostor.org/5805176",
      "source": "جريدة الدستور",
-     "time": "2026-12-07T21:31:00.000Z",
+     "time": "2026-12-07T21:41:00.000Z",
      "seen": "2026-12-08T03:50:43.009Z",
      "impact": "تسمح تفاصيل طرح الإسكان الاجتماعي للمواطنين من الفئات المستحقة بالتخطيط المالي المسبق للتقديم والحجز."
+    },
+    {
+     "title": "شقق لمحدودي الدخل بمقدم 50 ألف وتقسيط على 20 سنة.. الأسعار والمساحات ومقدم الحجز وشروط التقديم",
+     "url": "https://www.almasryalyoum.com/news/details/4432004",
+     "source": "المصري اليوم",
+     "time": "2026-12-07T21:37:00.000Z",
+     "seen": "2026-12-08T05:41:01.221Z"
     },
     {
      "title": "رئيس رابطة التجار: إغلاق معارض السيارات أسفل العقارات السكنية يهدد استثمارات بعشرات الملايين",
@@ -1622,13 +1634,6 @@
      "time": "2026-12-07T13:59:40.000Z",
      "seen": "2026-12-07T14:10:03.172Z",
      "impact": "تتيح الوحدات السكنية البديلة بنظام مساحة مقابل مساحة خيارات واضحة للمستحقين بجزيرة الوراق لتسوية أوضاعهم السكنية."
-    },
-    {
-     "title": "وزارة الإسكان تتيح وحدات سكنية بديلة لأهالي جزيرة الوراق",
-     "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxOV2p0X2pXNFNsUlhsa20zeGtqaC1VbEdFS0taMHNrYTBPaENSeXNKeGJNRHJUQVV5TXdkVW1nNkszdUc2Y3IzeWcwUzMtWmlNc0wzdWd3blF2REk2VndvWEVuTEhUTWtoV3dFRGVsVmYzVHpjZjAwYUNieHB0WVRHc3VFUWhrRXFXTG1ibGRsOFlKd0w4MTRiNHEzb2RyZnNiR2Z5cy11aGxoa3JsVldMYmlyNHFyRVgxSE9uczBYd1M5aGNNbGUxRGZPc1JXNDJqR2JhVG95OG82al91blBTemVuYkxuRXBOMGVNeEhsOS1JZk5IZ1JRanFGaWFSV3JHN0o2SEhkRGFQX3VtWWFxNko1YkJXWWR0RGF4SVh2QUhKN3dUcmJhNFNpZnI1RUdrYWdUT1JDZGt4Qk9SY2ttNFViWjFvV1ZCWFV6MV9DZ3RNVTBLVDRPLWdZYUpQN1RyV2RDSnd4MldkZlE4M3VWMmdmaUoxTE56VjQwdmt6WmdyQmdDNmstVTBvZFJ5Rm1WekFfTGxNd3Z0NndWMGZZVUpjelU0RURWbTBSN2NJMlZPZFJkMm9CRW5ER0pQLTYwdVRqR2gxX3Nsd21zVmZSbjlTaW5Ea2Z6QVo2eWNQWGVLck1z0gHfA0FVX3lxTFBLRVFEclI5NkFnRms4T3lpZG54bGhLNTg2Zm40RTIzaW5EcEJZa0tnd3duQkpyMWpjOWhrQmcxdXNhbXIwUEZzNWpNOUJfSWYzbFVRUVQwbHZOdjdXUTBsUTdlTHlyNGk4QnlTb3pScU5JWk9RYUg5aFZYSmlZbmE2cUJyQXdJZzBabTV5T2JVdWI3YzJXd2VOYTdubjU3TFZObHRyV1FZN1hJZ3o1UFhJRWZfNV9RTXlPdFN0SFM0ZWp4RV9wOFNrN05lQXZCc21HX3NzckZPOEN3eWpiZXRzbFBIWlVYVGFSUWJLNGNUUlZyNjJNX2wxa0ZUYVFnczdaeEs4WE9yVGZ5RFZWM0E3NFVWaldDZEhlSnpFWkpiUEVVZWRBWXhSdkhVMmNMSktRNjZCNXA3MnN2QnlheGcyOEREYmRjODdRXzRVdHl1NEEyWFA2NldPNmxmel9FQ1pDaHhBMDkxOUsyamZ4cTJKSkxvaTRJbHlvTWpSMU9GV25zSndqdjh2a3VhR25OT2oxS3RvS3lDOXdwNUxSdXd4TU40dkNVOHJ3NHZfenNrbnMzb0FvM1NyMkdmNjBrRC1uR2UzZ2FrZlA2Q3FOdEpVcmVqMEE0cmd1SXZWOTFV?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-07T13:47:00.000Z",
-     "seen": "2026-12-07T14:00:03.698Z"
     }
    ]
   },
@@ -1687,13 +1692,6 @@
      "seen": "2026-12-08T03:30:42.779Z"
     },
     {
-     "title": "مصادر: قائد أمريكي كلف ضباطه بوضع تصور لما قد يُعتبر\"نصراً\" على إيران | CNN Arabic | CNN",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUtMSGpmY0Q0bEJSSUpWMjVpb2dtdjFTY1VuYXdPNlpRWTZheFZEUURHODIzeDgzZWY0VlY4SjVrU29jSkszak5PMXZNZFBZa3l2X2VPRmRBT1BYbDlqTDBBVnJxY083RkNtd19sbDZpbk9SRGlGTk01T2MwajlNOVNleFBsYzc1R0VuUnlJc0FWcUxaTTNZUWdWN3laX1FfRjZoSkplMjdsdjgxZnNlNmo2b2tmWUs0XzlvWA?oc=5",
-     "source": "CNN Arabic",
-     "time": "2026-12-08T03:06:01.000Z",
-     "seen": "2026-12-08T05:31:01.186Z"
-    },
-    {
      "title": "بعد عامين على سقوط الأسد.. سوريون يعولون على أنفسهم لإعادة بناء ما دمرته الحرب",
      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261208-%D8%A8%D8%B9%D8%AF-%D8%B9%D8%A7%D9%85%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D8%B3%D8%AF-%D8%B3%D9%88%D8%B1%D9%8A%D9%88%D9%86-%D9%8A%D8%B9%D9%88%D9%84%D9%88%D9%86-%D8%B9%D9%84%D9%89-%D8%A3%D9%86%D9%81%D8%B3%D9%87%D9%85-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D8%A7-%D8%AF%D9%85%D8%B1%D8%AA%D9%87-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
      "source": "فرانس 24",
@@ -1734,6 +1732,13 @@
      "source": "BBC",
      "time": "2026-12-08T01:07:09.000Z",
      "seen": "2026-12-08T02:00:43.139Z"
+    },
+    {
+     "title": "الجنائية الدولية تبدي استعدادها للحوار مع واشنطن وتتمسك باستقلالها",
+     "url": "https://www.aljazeera.net/news/2026/12/8/%d8%a7%d9%84%d8%ac%d9%86%d8%a7%d8%a6%d9%8a%d8%a9-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a%d8%a9-%d8%aa%d8%a8%d8%af%d9%8a-%d8%a7%d8%b3%d8%aa%d8%b9%d8%af%d8%a7%d8%af%d9%87%d8%a7?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-08T00:47:53.000Z",
+     "seen": "2026-12-08T05:41:01.221Z"
     }
    ]
   },
@@ -1761,14 +1766,6 @@
      "source": "الجزيرة نت",
      "time": "2026-12-08T01:04:49.000Z",
      "seen": "2026-12-08T01:20:43.118Z"
-    },
-    {
-     "title": "بدء تطبيق الدعم النقدي الشهر المقبل.. وموقف بطاقة التموين ورغيف العيش (التفاصيل الكاملة)",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CeHI3VE5FYW9FQlY0Q01yTy1qX0lQVklnMWxXTWFTeTdueTdHcktaZTRtemptTGtZSWxHem1xZ2xHSl9qN3FLLTlvMUZ6Ylp1bWYxeGJqa241RU9KN2Vj?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-08T01:00:00.000Z",
-     "seen": "2026-12-08T02:40:43.035Z",
-     "impact": "يمس بدء تطبيق الدعم النقدي الميزانية الشهرية للأسر المصرية المستفيدة من منظومة التموين بشكل مباشر."
     },
     {
      "title": "صاروخ بالستي يستهدف الرياض، وتقارير عن قتلى وجرحى إثر \"غارات سعودية\" على اليمن",
@@ -1842,6 +1839,13 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-07T19:16:29.000Z",
      "seen": "2026-12-07T19:30:22.547Z"
+    },
+    {
+     "title": "بريطانيا.. طرد مشبوه بثكنة عسكرية يستنفر الأمن",
+     "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQaUhXRURJa1NVZE1IeXVqQXlwSFFqbDRjRXhFUGNwbHVOTEV6cnNzUUgzZ0tweUQyUFJnT00xS19ZbGwxZ3NxQ0lrTmFmeVVXcnphT2hqWGJvQkRwYjl4TTVZaUpBVkdheEZ5Y0NQZjFWQm5fZTdpdWxERkRMLXlpcGpnanV0Nnh6MDVmbng4NHpLX0RyUkdXanRsM1dORzZTN2UzTUNxbkZRRl9jX0pIVnIzOVNHTDZVZzFsdWx2aFhUc0hqZlljZk5tT1pNUUtCWUZtbGNVbTFMSXhMaUFEbjdRZ1ljYk5TaDRsVmluNWNjVm1veGhjUmZXRHNvWmg2azVXdWl0cG44eGJWZG9jTkI2UkZYQVRobWVTSG5fWHVDNUhjRTZ0MjhZSGNEc2ZNa1ZTT0duWF9zZW5jQzcxYW8zaWFSRExSRy1mTkxmbXV6UHptVjBEUTZIcEgwLTR1dkZMLUg5S1JFMHk5MjVrcW1vWHUzVGRicnBCRTRWT3pMdm1DRjNQY2dJMGo4bE3SAZQDQVVfeXFMUF9DN0JxeXRHeDhMRXU5WDJKdDA2N3pRTFEyR0JiT2tkQm1rS2RJS1dYVHFnOWYzcUlqdVlqUjB1UVFPNE1lYTZHZzRLTVpUdVBjZklWME0yWlpIUjJuMGlTNHN4Y3RacnRuOGhuMTZRSkM2d1JvWUxVMWFjSlkwYnpveW9WZ3ZrYW9qOVpBTUY5ZEYzbGRUUnNpV09SNHBwZnhnS0hJU2pNSFNGR0lHWFBZdldWSWRYT2k5TFhmcGRRVF9vSVJkYnMtMEgyQVRHSGhmSjFMdjBxUjN0SVZuMlJ2M1VkVWFyMF9JWlJIMEFvM0k1RWpkWXUwMGszWW4wTVVwbm5MNzJCbHJYMEM1RnZOTHVKVV9nMDh0d0puOXJSZS1GZExwM3hnVzR6VHJ4UHE5YWg2UTh1Nkd4OFBwb0Npc29INDRMM2hraDEzdV9JZS1wRnNwRW9HdFJoSjh5bi02b1lQMi1CRTRCcVdNNmlkVzA5X1NnMXdDSllUV1ZXb19tanZfcEJlSVQzRThqbHgtcTk?oc=5",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-07T19:08:11.000Z",
+     "seen": "2026-12-08T05:41:01.221Z"
     }
    ]
   },
@@ -1849,6 +1853,13 @@
    "id": "sports",
    "title": "رياضة",
    "items": [
+    {
+     "title": "\"مكان هادئ جدًّا\".. هكذا وصف لاعب النصر جواو فيليكس الحياة في الرياض لمسعود أوزيل",
+     "url": "https://arabic.cnn.com/sport/article/2026/12/08/joao-chatting-with-ozil-about-riyadh",
+     "source": "CNN بالعربية",
+     "time": "2026-12-08T05:39:42.000Z",
+     "seen": "2026-12-08T05:41:01.221Z"
+    },
     {
      "title": "أبطال آسيا للنخبة.. الوصل الإماراتي يفوز على الاتحاد السعودي",
      "url": "https://www.skynewsarabia.com/sport/1909656-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A2%D8%B3%D9%8A%D8%A7-%D9%84%D9%84%D9%86%D8%AE%D8%A8%D8%A9-%D8%A7%D9%84%D9%88%D8%B5%D9%84-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D9%8A%D9%81%D9%88%D8%B2-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
@@ -1939,13 +1950,6 @@
      "source": "FilGoal",
      "time": "2026-12-07T21:13:00.000Z",
      "seen": "2026-12-07T21:50:22.737Z"
-    },
-    {
-     "title": "مصدر من الحكام لـ في الجول: بيراميدز والزمالك لم يطلبا تحكيم أجنبي.. والأقرب إقامة المباراة بطاقم مصري",
-     "url": "https://news.google.com/rss/articles/CBMi_wVBVV95cUxNMFpfdGhXZnI1ek9YUE1tNi1tTUFBeUtIS3pUNjQ0ZXhRb1VwUUhLWldiSmsweGFNanJnbVRVZ29uNDYzNWY0VklGU1VuZ1VQMk1jeUx3YmUxZjN4Y3dyZUFLQUZERUpwUldkNWtTVVYtNVk1REF1R0lhbzc4VlotUjZXWHY5RzM1NzlMcF85dzJBSFBTOHBPWTZpQ210azFOQVNBOUZQbl9rWHR4TkFMME9aaFFBa1FCWDNQVXVfTDVyaW5pYUhVQXFPYTQyZG5tSTdOZTJFQlBWc2dvN181dW9ZUjQ4UmJfbnliNXk5aU52aWJFOU1qS1pQem53RDl3THNZaDJiWWowWmRaemRWMEZTOEM4VW14NlBGYmNGanRROEtKd2VQYWd5LUZUa24xZTVPS2ZOTHRrQUJzZWNuckloeHRhRGt3TzF6YWRqUFRuQjc5RUdyLXhOajlQOVRURGJudFRwMS10bzNmN2tSYjZ5ZFVqNkI5V0tNZVNrVnNWSUhWQUQzLWZLSTlpRFR3em1MZjdkZVdQWmhOa2ozbjlMSHN2b0FUaHBTYlVVSHhtN1Rlc05GS0hmQ3pRQU9XbEZMbG11Qkw4UDUtNzhiYS01V2tocTBqNGh4cVpUSG1UTHJVT0FDdGdyMG9ma3Rsb2dVUk5Sa0dnRi00b0l6OURoLTg5TXNmMmJNU29IMVRxbWpIWTZPMmdrN1lVRTRIeUtXS0FiY0lnUXQ3ZjhHUHVEOUlXelNrbmt1UEVhWXNpa1FqTER0NlpGNUVTVmMzc1JFVjNGcllnU0YxX1puTktOUGtLMlJSd3dCNlJ3S08wVHVMSHVsXzQ0T3IzVEl0dWlGRUJjMElmN081NWw3WE96cm40aVhxSzBqQmFpLUgyZ2J0R2o4c0VZQlhHaHc0T013cURrT05iWXQ2N3pHYW5qZElVRDgydG5sT3p0MWdYRVk5bUZva2w4RWp1Q0ktUzFURkpQZUJLTzBrQWJJdWRpVjVlT1I1dzJGRmdvONIBhAZBVV95cUxNZzdYSFhVNGpiaEFETjZiMW1wWE13RnBFVWtlRzZwNUs3aFg5bUxHOU4tWEhVekpTX0Q0bGJhY0VDTjBYeUp3MHFacC1DRHpRVlZlcmhEc2xOQ1ZTSC11bVVsU3BJNEduLV80SVhZcFNnNkd6amZ5TWVNYkpFdVMtd0JZNElIdTVzbVMxS19hak5UNE5FMTVBVjJWZlJLZElkZS1Rek9DYWNEcVRJMHJ4cnJzcFFUSjBwRWFZVmdXekVXeUQzMlBjT2R5VHR6S1VoVmZ3dzJ2bHJLZmRqcVZyM1ZRZFhxZGk5MUNkWjdER21vS1NTdmV6YXZpSEhiOTM4emZyTU1qUks3QVNLTDJkWW9XX19lNkpwZE4zY3lSZHN1VnpYaUsweUt0MmJkVE1TdWRLTnRERWFZZTNJc0pJZUMzSld4SDhnbndWbmhTZF9GV0lOWEJRQmt0SnZPbUpnbHhjczdZOUY3U2VIY0NzdU5fbnF6R0cteUxJTmI4bmZBVll0c0FOZlR3NTJLLV9mTk5tVk1sMEpBb3BjM3c0WmFrS0paRGZnSzNPRmJFTjlwaDhBamlXTUw2bjkxZE9CLTJmM1N2aXlKTFpIbEVOR0gydmpYWGtwbmFCVnhab3d4dFpOUmJTWWlEcnZNNkJabUt5Rk13bExxa3RxRXZXUmVQS0M0OURSMGxBYXZDR0k1TkgwR093dmxuRnZETVNFdVk1M05oc0lQVDNPb3RpMHJPc0hBUmhNNXZLV0Y2a1RyMkF6ak5mXzRFM0V6Mk5YZ25FSHRpR0RNMExNUHBwRkprb2xBa0JQUkJTV0xwdWF0WUdlSS1heFhMb3dwN2hKTjFDdkdsODNDLXpvdEZ5cjlZcVBaQ0ZLeF9DdEdHTm1sN1NWdl95V3pqOXljaC1ES2YwTWVLd0NLWldSS3hoS1hUOG9uUEdnSGo2ZVJSRHZMMmhEWElzRFZXQVNfMG5JZ1dmRnNYelNGNE9NOUJvMnU5cHZmSXRiWlF4QkZ5MXN2cTV0?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-07T21:11:00.000Z",
-     "seen": "2026-12-08T04:50:42.847Z"
     }
    ],
    "ai": false
