@@ -48,7 +48,7 @@
       nNews:"الأخبار", nPrices:"الأسعار", nCalc:"الحاسبات", nRe:"العقارات", nJobs:"الوظائف", nSvc:"خدماتك", nav:"التنقل",
       settings:"الإعدادات", language:"اللغة", theme:"المظهر", thAuto:"تلقائي", thLight:"نهاري", thDark:"ليلي", textSize:"حجم الخط", langNote:"اللغة الإنجليزية للواجهة فقط؛ الأخبار تظهر بلغتها الأصلية (العربية).",
       savedBtn:"المحفوظ", settingsBtn:"الإعدادات", refreshBtn:"تحديث",
-      instH:"نزّل تطبيق موجز على موبايلك", instSub:"مجاني، من غير تسجيل، ومساحته صغيرة. يفتح من الشاشة الرئيسية زي أي تطبيق.", instGo:"تنزيل التطبيق", instLater:"مش دلوقتي", close:"إغلاق",
+      lockH:"فيه %s وظيفة كمان مستنياك في التطبيق", lockSub:"نزّل التطبيق مجاناً عشان تشوف كل الوظايف وتقدّم عليها، وأول ما تنزل وظيفة جديدة هتلاقيها.", instH:"نزّل تطبيق موجز على موبايلك", instSub:"مجاني، من غير تسجيل، ومساحته صغيرة. يفتح من الشاشة الرئيسية زي أي تطبيق.", instGo:"تنزيل التطبيق", instLater:"مش دلوقتي", close:"إغلاق",
       iosS1:"اضغط زرار المشاركة تحت في Safari", iosS2:"اختار «إضافة إلى الشاشة الرئيسية»", iosS3:"اضغط «إضافة»… وخلاص!",
       inappS1:"اضغط على النقط (⋯) فوق", inappS2:"اختار «فتح في المتصفح» (Chrome أو Safari)", inappS3:"هتلاقي زرار «تنزيل التطبيق» هناك",
       andS1:"افتح قايمة المتصفح (⋮) فوق", andS2:"اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية»", installed:"اتثبّت ✓",
@@ -89,7 +89,7 @@
       nNews:"News", nPrices:"Prices", nCalc:"Tools", nRe:"Property", nJobs:"Jobs", nSvc:"Services", nav:"Navigation",
       settings:"Settings", language:"Language", theme:"Appearance", thAuto:"Auto", thLight:"Light", thDark:"Dark", textSize:"Text size", langNote:"English applies to the app interface only; news stays in its original language (Arabic).",
       savedBtn:"Saved", settingsBtn:"Settings", refreshBtn:"Refresh",
-      instH:"Get the Mogaz app on your phone", instSub:"Free, no sign-up, tiny download. Opens from your home screen like any app.", instGo:"Install the app", instLater:"Not now", close:"Close",
+      lockH:"%s more jobs are waiting in the app", lockSub:"Install the free app to see and apply to every job, and catch new ones as soon as they're posted.", instH:"Get the Mogaz app on your phone", instSub:"Free, no sign-up, tiny download. Opens from your home screen like any app.", instGo:"Install the app", instLater:"Not now", close:"Close",
       iosS1:"Tap the Share button at the bottom of Safari", iosS2:"Choose “Add to Home Screen”", iosS3:"Tap “Add”, and you're done!",
       inappS1:"Tap the dots (⋯) at the top", inappS2:"Choose “Open in browser” (Chrome or Safari)", inappS3:"You'll find the “Install the app” button there",
       andS1:"Open the browser menu (⋮) at the top", andS2:"Choose “Install app” or “Add to Home screen”", installed:"Installed ✓",
@@ -132,6 +132,7 @@
     chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
     phone:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
     link:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+    lock:'<rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
     install:'<path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 19h14"/>',
     shareIos:'<path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/>',
     plusSq:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/>',
@@ -160,6 +161,14 @@
   var state = { view: "news", sec: "all", q: "", jq: "", data: null, svc: null, jobs: null, food: null,
     saved: load("saved", {}), calc: load("calc", "gold"), re: "news", jt: "latest", pt: "markets", karat: load("karat", "21"), gmode: "value", basket: load("basket", {}) };
 
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  var UA = navigator.userAgent || "";
+  var isIOS = /iPad|iPhone|iPod/.test(UA) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var inApp = /FBAN|FBAV|FB_IAB|Instagram|Line\/|Snapchat|TikTok|musical_ly|Twitter|WhatsApp/i.test(UA); // متصفحات جوه التطبيقات مبتعرفش تثبّت
+  var isMobile = isIOS || /Android|Mobile/i.test(UA);
+  // الوظائف كاملة لمن ثبّت التطبيق فقط (على الموبايل). على الكمبيوتر تظهر كلها.
+  var JOBS_LOCKED = !standalone && isMobile;
+  var PREVIEW = 3;
   function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function ago(iso){
     var tm = Date.parse(iso); if (!isFinite(tm)) return "";
@@ -405,11 +414,27 @@
   }
 
   // ---------- الوظائف ----------
+  function lockCard(hidden){
+    var c = el("div", "card lock"), ic = el("span", "lock-ic"); ic.innerHTML = icon("lock"); c.appendChild(ic);
+    c.appendChild(el("b", null, t("lockH", nf(hidden))));
+    c.appendChild(el("p", null, t("lockSub")));
+    var go = el("button", "inst-go"); go.type = "button"; go.innerHTML = icon("install"); go.appendChild(document.createTextNode(t("instGo")));
+    go.addEventListener("click", doInstall); c.appendChild(go);
+    return c;
+  }
+  // معاينة مموّهة لبعض الوظائف المقفولة (من غير روابط)
+  function blurRows(items){
+    var w = el("div", "blurred"); w.setAttribute("aria-hidden", "true");
+    items.slice(0, 2).forEach(function(x){ var r = el("div", "brow"); r.appendChild(el("b", null, x.title)); r.appendChild(el("span", null, x.company || x.source || "")); w.appendChild(r); });
+    return w;
+  }
   function renderJobs(){
     seg("jobSeg", "data-j", state.jt, "[data-jj]", function(v){ state.jt = v; renderJobs(); });
     var f = $("jobsFeed"); f.textContent = ""; var s = section("jobs"), q = norm(state.jq.trim());
     var items = ((s && s.items) || []).filter(function(i){ return matchQ(i, q); });
-    if (items.length) f.appendChild(sectionBlock(s, items, { lead: !q, q: q, title: t("latestJobsH") }));
+    var shown = JOBS_LOCKED ? items.slice(0, PREVIEW) : items;
+    if (items.length) f.appendChild(sectionBlock(s, shown, { lead: !q, q: q, title: t("latestJobsH") }));
+    if (JOBS_LOCKED && items.length > PREVIEW){ f.appendChild(blurRows(items.slice(PREVIEW))); f.appendChild(lockCard(items.length - PREVIEW)); }
     else emptyState(f, q ? "search" : "brief", q ? t("noResults", state.jq.trim()) : t("jobsEmpty"));
 
     var J = state.jobs; if (!J) return;
@@ -471,9 +496,10 @@
     var intro = el("div", "card intro"), ip = el("p", null, L(A.intro)); ip.style.margin = "0"; intro.appendChild(ip); box.appendChild(intro);
 
     // وظائف مختارة (روابط إحالة)
-    var F = (A.featured || []).filter(function(x){ return safe(x.url); });
+    var F = (A.featured || []).filter(function(x){ return safe(x.url); }), Fh = [];
     if (F.length){
       var fc = el("div", "card group"), fh = el("h2", "h2"); fh.innerHTML = icon("spark"); fh.appendChild(document.createTextNode(t("aiFeatH"))); fc.appendChild(fh);
+      Fh = JOBS_LOCKED ? F.slice(PREVIEW) : []; if (JOBS_LOCKED) F = F.slice(0, PREVIEW);
       F.forEach(function(x){
         var a = link(x.url, "ajob row"); a.appendChild(logoEl(x.logo, x.company));
         var tt = el("span", "tt"); tt.appendChild(el("b", null, x.title));
@@ -491,6 +517,8 @@
     c.appendChild(sg);
     var list = items.filter(function(x){ return state.aiF === "ar" ? x.arabic : !x.arabic; }).filter(function(x){ return safe(x.url); });
     c.appendChild(el("p", "sub gsub", list.length ? t("aiCount", nf(list.length)) : t("aiEmpty")));
+    var hiddenAi = JOBS_LOCKED ? list.slice(PREVIEW) : [];
+    if (JOBS_LOCKED) list = list.slice(0, PREVIEW);
     list.forEach(function(x){
       var a = link(x.url, "ajob row"); a.appendChild(logoEl(null, x.company));
       var tt = el("span", "tt"); tt.appendChild(el("b", null, x.title));
@@ -498,6 +526,8 @@
       tt.appendChild(m); a.appendChild(tt); c.appendChild(a);
     });
     box.appendChild(c);
+    var lockedN = hiddenAi.length + Fh.length;
+    if (lockedN){ box.appendChild(blurRows(hiddenAi)); box.appendChild(lockCard(lockedN)); }
 
     if (A.platforms){
       var pc = el("div", "card group"); pc.appendChild(el("h2", "h2", t("aiPlatH")));
@@ -768,11 +798,6 @@
 
   // ---------- خانة تنزيل التطبيق: تظهر لمن يفتح الرابط من المتصفح ----------
   var deferred = null, ibtn = $("install");
-  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
-  var UA = navigator.userAgent || "";
-  var isIOS = /iPad|iPhone|iPod/.test(UA) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-  var inApp = /FBAN|FBAV|FB_IAB|Instagram|Line\/|Snapchat|TikTok|musical_ly|Twitter|WhatsApp/i.test(UA); // متصفحات جوه التطبيقات مبتعرفش تثبّت
-  var isMobile = isIOS || /Android|Mobile/i.test(UA);
   function stepList(items){ var ul = el("ol", "inst-steps"); items.forEach(function(p){ var li = el("li"); if (p[0]) li.innerHTML = icon(p[0]); li.appendChild(document.createTextNode(t(p[1]))); ul.appendChild(li); }); return ul; }
   function renderInst(){
     var b = $("instBody"); b.textContent = "";
