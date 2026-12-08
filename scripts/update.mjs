@@ -265,14 +265,14 @@ async function main() {
   let indicators = [];
   try { indicators = JSON.parse(await readFile(new URL("indicators.json", ROOT), "utf8")).items || []; } catch {}
 
-  // ---------- التحديث الآلي: أسعار الطعام كل 4 ساعات، المؤشرات كل ساعتين، واتجاهات الوظائف كل دورة ----------
+  // ---------- التحديث الآلي: أسعار الطعام كل ساعتين، المؤشرات كل ساعتين، واتجاهات الوظائف كل دورة ----------
   const autoStatus = { ...(prev.autoStatus || {}) };
   const dueAuto = (k, h) => !autoStatus[k]?.at || Date.now() - Date.parse(autoStatus[k].at) > h * 3600e3;
   let food = prev.food || null;
   try {
     const baseFood = JSON.parse(await readFile(new URL("food.json", ROOT), "utf8"));
     if (!food) food = baseFood;
-    if (dueAuto("food", 4)) {
+    if (dueAuto("food", 2)) {
       const r = await updateFood(prev.food, baseFood);
       food = r.food || food; autoStatus.food = r.status;
       console.log("Food:", JSON.stringify(r.status));

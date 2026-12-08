@@ -57,9 +57,9 @@ export const ITEMS = [
   { id: "goldpound", name: "الجنيه الذهب (تقديري)", derived: true, unit: "ج.م", digits: 0, group: "gold" },
   { id: "gold", name: "الذهب عالمياً", yahoo: "GC=F", unit: "$/أونصة", digits: 0, group: "gold", home: true },
   { id: "euregp", name: "اليورو / جنيه", yahoo: "EUREGP=X", unit: "ج.م", digits: 2, group: "fx" },
-  { id: "saregp", name: "الريال السعودي / جنيه", yahoo: "SAREGP=X", unit: "ج.م", digits: 2, group: "fx" },
-  { id: "aedegp", name: "الدرهم الإماراتي / جنيه", yahoo: "AEDEGP=X", unit: "ج.م", digits: 2, group: "fx" },
-  { id: "kwdegp", name: "الدينار الكويتي / جنيه", yahoo: "KWDEGP=X", unit: "ج.م", digits: 2, group: "fx" },
+  { id: "saregp", name: "الريال السعودي / جنيه", cross: "SAR", derived: true, unit: "ج.م", digits: 2, group: "fx" },
+  { id: "aedegp", name: "الدرهم الإماراتي / جنيه", cross: "AED", derived: true, unit: "ج.م", digits: 2, group: "fx" },
+  { id: "kwdegp", name: "الدينار الكويتي / جنيه", cross: "KWD", derived: true, unit: "ج.م", digits: 2, group: "fx" },
   { id: "gbpegp", name: "الإسترليني / جنيه", yahoo: "GBPEGP=X", unit: "ج.م", digits: 2, group: "fx" },
   { id: "egx30", name: "البورصة المصرية EGX30", yahoo: "^CASE30", unit: "نقطة", digits: 0, group: "global", home: true },
   { id: "eurusd", name: "اليورو / دولار", yahoo: "EURUSD=X", unit: "$", digits: 4, group: "global" },
@@ -86,6 +86,21 @@ export async function fetchMarkets(prevList = []) {
       }
     })
   );
+
+  // الريال والدرهم مربوطان بالدولار، فسعرهما بالجنيه = سعر الدولار ÷ سعر الربط، ويتحدّث مع الدولار كل دورة.
+  // الدينار الكويتي: سعره مقابل الدولار من ExchangeRate-API (يتغير ببطء) × سعر الدولار اللحظي.
+  if (raw.usdegp) {
+    const PEG = { SAR: 3.75, AED: 3.6725 };
+    let er = null;
+    for (const it of ITEMS.filter((i) => i.cross)) {
+      try {
+        let perUsd = PEG[it.cross];
+        if (!perUsd) { er ||= await (erCache ||= getJSON("https://open.er-api.com/v6/latest/USD")); perUsd = er.rates?.[it.cross]; }
+        if (!perUsd) throw new Error("no rate");
+        raw[it.id] = { price: raw.usdegp.price / perUsd, prev: raw.usdegp.prev ? raw.usdegp.prev / perUsd : null, asOf: raw.usdegp.asOf, source: "محسوب من سعر الدولار" };
+      } catch (e) { errors.push(`${it.id}: ${e.message}`); }
+    }
+  }
 
   // الذهب المحلي = السعر العالمي ÷ جرامات الأونصة × النقاء × سعر الدولار (بدون مصنعية أو فرق سوق)
   // الجنيه الذهب = 8 جرامات عيار 21
