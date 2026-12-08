@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:01:00.730Z",
+ "updated": "2026-12-08T10:11:00.580Z",
  "minute": [
   "شهدت سوق الصرف المصرية ارتفاعاً في سعر الدولار مقابل الجنيه ليصل إلى 54.22 جنيه.",
   "أقرت الرقابة المالية تيسيرات جديدة لتحول شركات التطوير العقاري المنقسمة إلى صناديق استثمار عقاري.",
@@ -10,7 +10,9 @@
   "at": "2026-12-08T09:51:01.211Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-08T10:11:00.580Z"
  },
  "markets": [
   {
@@ -19,9 +21,9 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 54.19,
-   "change": 0.49,
-   "asOf": "2026-12-08T10:00:56.000Z",
+   "value": 54.09,
+   "change": 0.3,
+   "asOf": "2026-12-08T10:12:50.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5802,
-   "change": 1.05,
-   "asOf": "2026-12-08T09:50:57.000Z",
+   "value": 5792,
+   "change": 0.86,
+   "asOf": "2026-12-08T10:03:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6624,
-   "change": 1.05,
-   "asOf": "2026-12-08T09:50:57.000Z",
+   "value": 6612,
+   "change": 0.86,
+   "asOf": "2026-12-08T10:03:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4973,
-   "change": 1.05,
-   "asOf": "2026-12-08T09:50:57.000Z",
+   "value": 4964,
+   "change": 0.86,
+   "asOf": "2026-12-08T10:03:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46417,
-   "change": 1.05,
-   "asOf": "2026-12-08T09:50:57.000Z",
+   "value": 46333,
+   "change": 0.86,
+   "asOf": "2026-12-08T10:03:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,7 +76,7 @@
    "home": true,
    "value": 3806,
    "change": 0.56,
-   "asOf": "2026-12-08T09:50:57.000Z",
+   "asOf": "2026-12-08T10:03:02.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -82,9 +84,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.82,
-   "change": 0.79,
-   "asOf": "2026-12-08T09:58:09.000Z",
+   "value": 58.78,
+   "change": 0.72,
+   "asOf": "2026-12-08T10:08:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -92,9 +94,9 @@
    "name": "الريال السعودي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.45,
-   "change": 0.49,
-   "asOf": "2026-12-08T10:00:56.000Z",
+   "value": 14.42,
+   "change": 0.3,
+   "asOf": "2026-12-08T10:12:50.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -102,9 +104,9 @@
    "name": "الدرهم الإماراتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.76,
-   "change": 0.49,
-   "asOf": "2026-12-08T10:00:56.000Z",
+   "value": 14.73,
+   "change": 0.3,
+   "asOf": "2026-12-08T10:12:50.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -112,9 +114,9 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 175.26,
-   "change": 0.49,
-   "asOf": "2026-12-08T10:00:56.000Z",
+   "value": 174.93,
+   "change": 0.3,
+   "asOf": "2026-12-08T10:12:50.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -122,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 70.43,
-   "change": 0.58,
-   "asOf": "2026-12-08T09:58:09.000Z",
+   "value": 70.42,
+   "change": 0.57,
+   "asOf": "2026-12-08T10:08:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -133,9 +135,9 @@
    "unit": "نقطة",
    "group": "global",
    "home": true,
-   "value": 51338,
-   "change": 0.03,
-   "asOf": "2026-12-08T09:46:01.000Z",
+   "value": 51275,
+   "change": -0.1,
+   "asOf": "2026-12-08T09:57:59.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0851,
-   "change": 0.27,
-   "asOf": "2026-12-08T10:00:09.000Z",
+   "value": 1.0853,
+   "change": 0.29,
+   "asOf": "2026-12-08T10:12:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 90.03,
-   "change": 0.16,
-   "asOf": "2026-12-08T09:50:33.000Z",
+   "value": 90.08,
+   "change": 0.21,
+   "asOf": "2026-12-08T10:02:15.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47478,
-   "change": 0.16,
-   "asOf": "2026-12-08T10:00:59.000Z",
+   "value": 47467,
+   "change": 0.14,
+   "asOf": "2026-12-08T10:13:02.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1114,25 +1116,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "أجور متدنية وحماية اجتماعية غائبة.. برلماني يفتح ملف مصير 7.5 مليون عامل مؤقت تحت قبة الشيوخ",
-     "url": "https://www.elbalad.news/7209663",
+     "title": "تموين القاهرة تضبط 102 مخالفة بالمخابز وتصادر سلعا مجهولة المصدر",
+     "url": "https://www.elbalad.news/7209694",
      "source": "صدى البلد",
-     "time": "2026-12-08T10:00:20.000Z",
-     "seen": "2026-12-08T10:01:00.730Z"
+     "time": "2026-12-08T10:10:15.000Z",
+     "seen": "2026-12-08T10:11:00.580Z"
     },
     {
-     "title": "محاكمة 30 متهما في خلية الدعم المالي للإخوان بالتجمع الأول.. بعد قليل",
-     "url": "https://www.elbalad.news/7209634",
+     "title": "من المسؤول عن تأهيل الشباب؟.. مطالب بتوحيد الجهات المشرفة على سوق العمل",
+     "url": "https://www.elbalad.news/7209690",
      "source": "صدى البلد",
-     "time": "2026-12-08T10:00:00.000Z",
-     "seen": "2026-12-08T10:01:00.730Z"
+     "time": "2026-12-08T10:09:48.000Z",
+     "seen": "2026-12-08T10:11:00.580Z"
     },
     {
-     "title": "سامي قمصان يقلب حسابات ميركاتو الأهلي.. ومدافع المقاولون مفاجأة الترشيحات.. وصفقة الـ40 مليون تثير الجدل.. ماذا يحدث في القلعة الحمراء؟",
-     "url": "https://www.elbalad.news/7209593",
+     "title": "124 كتابًا بمعرض القاهرة للكتاب و39 إصدارًا جديدًا.. حصاد مطبوعات مجمع البحوث الإسلامية في 2026",
+     "url": "https://www.youm7.com/story/2026/12/8/124-كتابًا-بمعرض-القاهرة-للكتاب-و39-إصدارًا-جديدًا-حصاد-مطبوعات/7647447",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T10:09:00.000Z",
+     "seen": "2026-12-08T10:11:00.580Z"
+    },
+    {
+     "title": "برلمانية: التدريب المهني وتأهيل الكوادر ضرورة لربط خريجي الجامعات باحتياجات سوق العمل",
+     "url": "https://www.elbalad.news/7209681",
      "source": "صدى البلد",
-     "time": "2026-12-08T10:00:00.000Z",
-     "seen": "2026-12-08T10:01:00.730Z"
+     "time": "2026-12-08T10:08:38.000Z",
+     "seen": "2026-12-08T10:11:00.580Z"
     },
     {
      "title": "ضبط 102 مخالفة للمخابز ومضبوطات تموينية متنوعة في حملات مكثفة بالقاهرة",
@@ -1146,13 +1155,6 @@
      "url": "https://www.youm7.com/story/2026/12/8/الرئيس-السيسى-يوفد-مندوبا-للتعزية/7647486",
      "source": "اليوم السابع",
      "time": "2026-12-08T09:57:00.000Z",
-     "seen": "2026-12-08T10:01:00.730Z"
-    },
-    {
-     "title": "وزير الأوقاف يرفع إعانة نقابة محفظى وقراء القرآن إلى 5 ملايين جنيه سنويا",
-     "url": "https://www.youm7.com/story/2026/12/8/وزير-الأوقاف-يرفع-إعانة-نقابة-محفظى-وقراء-القرآن-إلى-5/7647481",
-     "source": "اليوم السابع",
-     "time": "2026-12-08T09:56:00.000Z",
      "seen": "2026-12-08T10:01:00.730Z"
     },
     {
@@ -1206,11 +1208,11 @@
      "seen": "2026-12-08T08:01:00.492Z"
     },
     {
-     "title": "انتقادات مصرية لمنح بريطانيا اللجوء لـ8 مرتبطين بـ«الإخوان»",
-     "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxOTkY2S3pmWndaTUZheXZ6elE2bE1HbXBaaVdXbnV2RXdaTGZROWN3cnZyRkhtMXd6bFhJOWVobExpbVBDeEEybC1VdmpMbjJ2Y1JlX3hjczMyTm1XUHE2djZ4UTI5TXFvZk1uMzJxM3JTQ0pXd3NDM1ZwQzBqWGE3VzlmRm1SR1lBT0NjNFBQcGZfQlktS3EzYmd0YmRuMDU1VV85eGtQaHhpQVl6RTJhb1Z4d2QwZHExN3pCbHBZUXl0WE9IUllLY1BWZkJ0RERPalRINTRYcUtKV3lDUXhBN2RuQlozcFRXaUI3am9kYkI4SHZPQThFMlRsc3Q0bEczSHZyRVV5NUlSak9ibFJKLTdYU2pLaGc5Zm1aTE0zMFVRUEZXUDJ0WTN2dzdBVHBqMWJTRzdNYVUxV2RjQ1NIWFgwd2J3YWVDMzNBUWlQU05QVTVROFBCam03dHJ5dVA1QnBraUllUDRsQ3VzRGxjMHFWeFVJSnFIdkxwSzljdzd5VkpkaTZpLTN5eFh6THl4TjNGM1FkWmx5R1BsX3hRaWJmakpueWNrZzVEc05RQmEyX2t4VGRGMXRoZ1FRdEcxanc2Z2VqbGlibnNMckhDWC14b3oydjFVcnR1VFBPNzRaREw3WG1QMFVZYkpTRzRMQS01Tk00ZTlBYmdqNnBqRDBXVkVaUWhVaWpSX1N2VWx0ZnBuaDJTQlNfQmhBZmMzVXNQdHUxYW5wd3V0dmt5U19UaE9vekxkRWtQR0pkdzBqRUVrWUlFNXB1dkJuT1F6Y0N4aXV3TTlMVTZORW96MVd5NlFPZnZIcUY3ODM1TzE5RDlxQ1BsYVJTN2hReFhtSTZ4SFVKZElISWtTeS1yWA?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-08T04:01:04.000Z",
-     "seen": "2026-12-08T03:30:42.779Z"
+     "title": "الأرصاد: انخفاض الحرارة 5 أيام.. والصغرى تصل 5 درجات في هذه المناطق",
+     "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxNNWZMX2c5V09PbEg3YUhBU0NkX1l3S1R4RUdaeWpXUE9Wdkpjd0d1ek1VNU1WSVdsdDdIUlNEdjVjWUJyV1hNOHpGazRoNlBYYmQ4R3hRNWg2dTBvUm9WRG9jVE1LR0xLZ1ZjR2hzdXpleEk2Uy0tNkdRU1MxUUhCTnVFOEwtRWJTYTRKZGdJSm1MNk8xMVpjaTAxOHZxR2tpWUt5Mi1PU3dTcFhKMzZUbEZMTV95a3d6dTlGZDRCWjlJV1Z1Z0VUandZcVlRMzZreDN1MTNCdFVNYnBmRWphcjU3SmNsaHhvUlFsLW1WZmV1OWJPblNoYXZRODE4WWJYTGNPQ3lrVktCUGJpaUgta0pTUkRHdGhtSTZHNlM2RFFWTGpuRnhNWGlvVTZaLW4xVmJlTmJvbHVWX2QxM0xCSENoMFFkVHlxbm1UNkUzb1BJMFQ4eEdhckduRlJTZ0ZiTjF1TG9hS0c3Nk5ONmtmRWdaNEF6YUtNNDEweHJ2eXEwbWxzYlhuS2liTWhoV0RCVGw4OGxKS2Q5NmZuYXRyR1hKZFM5WjNDSjVaS1dRblhJX21ZbmFVaXdRclNUZzFaQmx6VzR5Q3p0aVRQLVY3RHRlNXRuSEJpeFFqQ055R3QwQWdBbThFcHFLTS04TTljOFY2RWNIZ01DZktEN3l2X3h5V3N4QURnMFU1MS1HNGg3b0tXeXozUm5nQTZUQdIBowRBVV95cUxQc283aDFpUnZIa2RBYXZVVEJsQ24zZ3RhaHoxbEhUUkUxaWNwYnVGZzdNUkNtakd2ZlRoLXNnQ3NKQXdDYXBTa0lDY2JMSFdUOTFadVQ3NWZlMUM4d05IVXdIZUEyXzVTcXBtSlVhZmJnNEpYWG5iX25wUlpfSlM0QWtIMTZOWW9jN3FZMDFwaFI2MEQwSFZ0a05CNVBDS20wTTNBcS1LQnBvTW5YbmtXdTMzWEo1aEd4WGpyTmN4eFY1Tjh6WTE0RXVsbUptRVdsS3pKXzdjY215Sk1ybHU3QVFtLWJGTmFobUlLT0s3TWRUczRrQmlxZmRBNkxHWEZtZHVsYk1IQmp4Qy05cm1DU2VFT1Ytd0VjbDJLb0lSd0NNc1A5Y3ZBNnNvUGtjTllhcDdhVk5EOEhrejZndUlJeVJ2WTZPendqSmxEREdKdHNraHVXMnVIZ0xEQmlXR2xPcnRNRl9rRnJkX2FtTUhYOUxtc19rZFFtVE40a0ktMjZUV3hBQTZJSDZGYm9kbC1HSEJXUzF5OEpyb1prMUNTOS14RTZXaXdydnV1dzRzcE9HYWVpZWs3VmdCeXRaa3FWYjJaaVRXMU5QVnJvOGUyMGdNWS1sVjdZWDBKZWZGVXhPV2t1Tk9jMEtCVHA2OS1fSHJLZDVha202VDJDZ2tyRlhfMlVYcFVLaXRLVEwtM3lJa2Z4Q2xBbmNadEduanB4YXpB?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-08T08:00:00.000Z",
+     "seen": "2026-12-08T10:11:00.580Z"
     }
    ]
   },
@@ -1218,6 +1220,20 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الدولار اليوم الثلاثاء 8 ديسمبر في البنوك",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sN2MtVjRrZElTMF9lUHhSc2RMdjFwZDl6Y251Vm9zNVE5b1FJRmZDSEktaVBNRG93djNub2dTVzN6bGhJUTZUYldXV1Y2c0t5aXQ2anhB?oc=5",
+     "source": "بوابة الأهرام",
+     "time": "2026-12-08T10:09:00.000Z",
+     "seen": "2026-12-08T10:11:00.580Z"
+    },
+    {
+     "title": "سعر الدولار يواصل الارتفاع أمام الجنيه خلال منتصف تعاملات اليوم الثلاثاء",
+     "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxNS0ZaeUhyZWZCS1ZVelM0cVFJRXZ1RFlsTjRaRTgtNmlRU29JYmR4djNvTER2Mmo5QWxKVlI5bFptdmlTQ0RDZ1dLOHQ1Sm9HcTlHa1g0ZVU3cUoydXB4WUFPOTVrbmk0NkRqamVMeTU0X3pXaldXR21idzVvYzkzZnhQLWIydmt1cTlkaV94dUdaTlIzSTlZb2Eycm5nVGRaX091ck1LV1VnUU5nd1pMRHdsdE02ZkU5UVQybjhRdnRWOEV6MFZTTUV3Zk9KbDZZZVladW9oQzlwWGxXcUpMWmxOd2JLTDlVaGl3RkM3TDg1bzl5aDRzR2N1aDB5SDBBdnBSUUpmUmg0LVcyZlRDRnl6cEtHN1BtcUpqRzB4ckZJVjhtQURxdEw1OHpCek9YMzNmTHp1R1c4cHE0b2p3eVJPZmZBbmNZN2w2WG04NTVmQXpReW9jYkxXeFJJWGNMNXE1S25wb3dERHdDNG5rY0ZYUzIzWUpvUU5xbXBzSHk4YXVmQk1nWUptazZ1b2d1QUFUUlhDVzZSMl93Zi0wdFBmV1BwNE1OYnRHQ0tqcDc4Y3lUdXNpWXpsS0pZNERfN2E3N0FBc1dSMHhmZjI5YUZiOG9WcnFmVlNuMzVwNVo4ODZDLXMxUW9NUERHRzRyY1dCb1J4UFJKeTROam9GaEx3QzN1eHJ4aUk4dzBUZVRHaG9JN1HSAZAEQVVfeXFMTlF4cVNmakZiV3N3a1lKcUxLalhmQUhKVjBCQVU2S1o0V19zazdwSDlIVHI4NXhydmdMWHpxclhZM09TRTh4X1lvQnhHNWRqb240MG1Xb25nWFgyYlFWSlAwMTBlOHdUMENNYnlrWi10MWlsbkJWNGpZbGdTb1pVVWw3bFV6cUUwOFdmZ1ZkWS1RQ1VITlNZNDNmdW1GYVVXaHRlOENicjN0b19pN05BblhyMV9ITXZtQlk3SHo1dVhQYXAwTFVmTWhfWEZSdS11T2c3bHJQbFY2TW5EY0NBLXJnVk5lS1pkRmlHOTBIMTAtWnhVOEFteHlFMlkzQkRyX1FUTFlvTnJXOFVhZTdudW10T0tud1BqUVVrZmdnc1llZU01WjJGNnpfdmVwQVBRcThJT294ejNHZ3NsRHAwRTdmWEN0djdRblI0YzhXbkRFUTU3dTdDRXNweGVzZmViS0pzU1FpMEZoSFpoUW9vVnZxa0JkYWx5NVpLQmpsdklhTDh6YmQ5Q1FwRDJPei1DSUtvaWx6T256bzBiVTdmSEh1bS1IdDRsVW84ZU5hd2VqRFhYWXZoRGpLTlRqMEIzaEt5bGNNQmZRYlZ0eEFYdTBodmJLTXlNVVZEWnlIWDVGTFBSNHA5SmJ5dUxkM3RqLUViaGV6X19ZdmVFVFl4dmVaTFNwRWNvNlh5b21TNjRT?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T10:00:00.000Z",
+     "seen": "2026-12-08T10:11:00.580Z"
+    },
     {
      "title": "\"أدنوك للتوزيع\" تبرم تعاوناً استراتيجياً مع \"لانكسيس\"",
      "url": "https://www.skynewsarabia.com/business/1909801-%D8%A3%D8%AF%D9%86%D9%88%D9%83-%D9%84%D9%84%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D8%AA%D8%A8%D8%B1%D9%85-%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D8%A7-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A7-%D9%84%D8%A7%D9%86%D9%83%D8%B3%D9%8A%D8%B3",
@@ -1303,21 +1319,6 @@
      "url": "https://alborsaanews.com/2026/12/08/2012060",
      "source": "البورصة",
      "time": "2026-12-08T09:24:47.000Z",
-     "seen": "2026-12-08T10:01:00.730Z"
-    },
-    {
-     "title": "عيار 21 الآن في مصر.. آخر تحديث لـ سعر الذهب اليوم الثلاثاء 8-12-2026 داخل أسواق الصاغة",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UM0RwQzhxVUNSNlFrTFp3U3RtT182VzA4aG1UZ0Y4UERTbWc1dEZFUFplRDhEVFJoVjQyMExTSnQ4UXhzanB3SHU5MThfSUdPVUJ2dmdNaWMybDhJdGZv?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-08T09:23:00.000Z",
-     "seen": "2026-12-08T09:31:00.742Z",
-     "impact": "يفيد الراغبين في الشراء أو الاستثمار في مصر بمتابعة مستجدات أسعار أسواق الصاغة لعيار 21."
-    },
-    {
-     "title": "خام الحديد يهبط لأدنى مستوى منذ أواخر نوفمبر",
-     "url": "https://alborsaanews.com/2026/12/08/2012058",
-     "source": "البورصة",
-     "time": "2026-12-08T09:20:08.000Z",
      "seen": "2026-12-08T10:01:00.730Z"
     }
    ]
@@ -1650,6 +1651,34 @@
    "title": "العالم",
    "items": [
     {
+     "title": "المملكة المتحدة تبدأ حظر مواقع التواصل على من دون 16 عاماً في 26 مايو 2027",
+     "url": "https://arabic.euronews.com/2026/12/08/uk-social-media-ban-for-children-starts-in-may-2027-what-changes",
+     "source": "يورونيوز",
+     "time": "2026-12-08T10:07:05.000Z",
+     "seen": "2026-12-08T10:11:00.580Z"
+    },
+    {
+     "title": "السودان: هيومن رايتس تتهم الإمارات بتدريب مرتزقة كولومبيين ومقاتلين لصالح قوات الدعم السريع",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261208-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%87%D9%8A%D9%88%D9%85%D9%86-%D8%B1%D8%A7%D9%8A%D8%AA%D8%B3-%D8%AA%D8%AA%D9%87%D9%85-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%85%D8%B1%D8%AA%D8%B2%D9%82%D8%A9-%D9%83%D9%88%D9%84%D9%88%D9%85%D8%A8%D9%8A%D9%8A%D9%86-%D9%88%D9%85%D9%82%D8%A7%D8%AA%D9%84%D9%8A%D9%86-%D9%84%D8%B5%D8%A7%D9%84%D8%AD-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9",
+     "source": "فرانس 24",
+     "time": "2026-12-08T10:04:00.000Z",
+     "seen": "2026-12-08T10:11:00.580Z"
+    },
+    {
+     "title": "أوبن إيه آي وأنثروبيك تتفقان على قياس سرعة الذكاء الاصطناعي وتختلفان على حدود الإبطاء",
+     "url": "https://arabic.euronews.com/2026/12/08/who-decides-when-ai-should-slow-down-openai-and-anthropic-agree-on-measuring-but-not-on-th",
+     "source": "يورونيوز",
+     "time": "2026-12-08T10:03:16.000Z",
+     "seen": "2026-12-08T10:11:00.580Z"
+    },
+    {
+     "title": "في سابقة تاريخية... الجزائري مصطفى براف يتولى رئاسة اتحاد اللجان الأولمبية الوطنية كأول أفريقي",
+     "url": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261208-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%A8%D8%B1%D9%91%D8%A7%D9%81-%D8%A3%D9%88%D9%84-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A3%D9%86%D9%88%D9%83-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%84%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-08T10:01:44.000Z",
+     "seen": "2026-12-08T10:11:00.580Z"
+    },
+    {
      "title": "أزمة الميزانية الأميركية تثير مخاوف أمنية في إسرائيل",
      "url": "https://www.skynewsarabia.com/world/1909751-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D8%AB%D9%8A%D8%B1-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
      "source": "سكاي نيوز عربية",
@@ -1684,34 +1713,6 @@
      "source": "فرانس 24",
      "time": "2026-12-08T09:37:24.000Z",
      "seen": "2026-12-08T09:41:00.708Z"
-    },
-    {
-     "title": "الشرع يتعهد ببناء سوريا بعد عامين على إطاحة الأسد.. لكن ما المسافة بين الوعود والواقع؟",
-     "url": "https://arabic.euronews.com/2026/12/08/assad-regime-fall-2-years-anniversary-ahmad-al-sharaa-achieved-syria-us-turkey",
-     "source": "يورونيوز",
-     "time": "2026-12-08T09:30:43.000Z",
-     "seen": "2026-12-08T09:01:00.908Z"
-    },
-    {
-     "title": "سوريا بعد عامين من سقوط الأسد: الإعمار يتعثر والنازحون يرممون بيوتهم بأيديهم",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261208-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%B9%D8%A7%D9%85%D9%8A%D9%86-%D9%85%D9%86-%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D8%B3%D8%AF-%D8%A7%D9%84%D8%A5%D8%B9%D9%85%D8%A7%D8%B1-%D9%8A%D8%AA%D8%B9%D8%AB%D8%B1-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%88%D9%86-%D9%8A%D8%B1%D9%85%D9%85%D9%88%D9%86-%D8%A8%D9%8A%D9%88%D8%AA%D9%87%D9%85-%D8%A8%D8%A3%D9%8A%D8%AF%D9%8A%D9%87%D9%85",
-     "source": "فرانس 24",
-     "time": "2026-12-08T09:15:18.000Z",
-     "seen": "2026-12-08T09:31:00.742Z"
-    },
-    {
-     "title": "سوريا ما بعد الأسد: الدولة بين تحديات المواطنة والعدالة واختبار الوحدة الوطنية",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261208-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%85%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%A3%D8%B3%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A8%D9%8A%D9%86-%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-%D9%88%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-12-08T09:09:04.000Z",
-     "seen": "2026-12-08T09:31:00.742Z"
-    },
-    {
-     "title": "آيزنكوت لترامب: الأسلحة الكيميائية الإيرانية تشكّل تهديدًا لكنه ليس وشيكًا",
-     "url": "https://arabic.euronews.com/2026/12/08/eisenkot-iran-chemical-threat-nuclear-bigger-danger",
-     "source": "يورونيوز",
-     "time": "2026-12-08T09:08:23.000Z",
-     "seen": "2026-12-08T09:11:00.821Z"
     },
     {
      "title": "البنتاغون يستعد لسحب قوات من أوروبا ووقف المساعدات لأوكرانيا في حال حدوث إغلاق حكومي",
@@ -1861,6 +1862,13 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "بعد ارتباطه بالانتقال إلى برشلونة.. مدرب مانشستر سيتي يعلق على مستقبل هالاند",
+     "url": "https://arabic.cnn.com/sport/article/2026/12/08/maresca-expects-haaland-stay-amid-barca-links",
+     "source": "CNN بالعربية",
+     "time": "2026-12-08T10:06:09.000Z",
+     "seen": "2026-12-08T10:11:00.580Z"
+    },
+    {
      "title": "القضايا وصلت إلى 5.. فيفا يعلن إيقاف قيد جديدًا للزمالك",
      "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxNREpqVVdPNHVWUGVOdnlNY3RqbzhFZG5TVGxjNVZpMFR2bHh2OTkzbkw2Q3pkelJVVko4SHZpeGZMQjB0YnVzMDIybkNxcUtiRFpuaXNHcG4tUzUyVnJMeTNlTnBWSGdSU3hBNjhyVW5Dbk8yOE5tT2gxWXhoZUxvZVVtUUtvM0xXNmVuY3dzSUk4WmZZUzRSNzd2bWNYS0VZWGtrMGE5TDhfQ1kyZF8tLXduLU9MZEhsMjR0YVZBMnZUMnNGWl9Tdk1BSWwwNTd4N2NNeTBHMjF3c2pwd29qc2hEUy1DTGwyWEs3N0wtQS15LVgxb2gwaGd5MlZvTDlLNlQ0MV9MVGtvQVZzNzAyd0pNUVNDUGxfOFMyamtwb3VlZzhqaXFQby1WODV6RDh6OXJSUWdfNjFWYlJpSEY0NS14dHU2WU4zc3ZNcnJUMDBGUDlsWVpSVmVDdE0ybkZZM3lhTEVpN25GdUl3YXNnR1pHeGQ0MmZIdnR2dG5ZbmlNajNERE9IN2FYaWZuUXhLMFRlUl9JelNlY1c4YzBRcFVNV1hHU19zc2M2TC1PaXpjMW9WMVlOaEo0TVlLZ25MSnJzZzFQc3owd9IBzwNBVV95cUxOZHBGUW5CaW5WTXR2MlVMeUNFWjUzZUIzM0tvVU45S2VCQUpFckhjUGYzS0stWFllZVZOY3RLTktuSDBRcy1PcmZ0NUVZY3Y5aVlLR0lxb0Z4QTJYMU5GQ0ZBd1ZDbzluMXA1STVXZmlEbkM3TzdSeVExN3l5OVBNVUpQOVhqM2o5M20zUWtEYlhkSDhzb2pJWkJEMVBxcmw2dXFVVHZ3X1RkME4yWTlPV2w4SXhoY2RkMGlnaTBDM085RWgwNXNjRk9iMXBCSXB6TFkzTzhEYlVFeEozZm9vQlVfSHlyMl9IZVBGMEJhZjBZR3Q0SXpBaG42WnRFWkZNN0E3aHptbHZsUWxRMEJLWWx1WWhnengzOFd0OU5KOFZvcXJtOVJXbVJUU3Jqc19wMzJzczlMVW4wZXozbDNIUE9sR1NvdWtXYlJwMVN6Y0drVXdoNjFkQVg2YTBJM01HQWt2NzR6V3A4Rk44V0pKTXExUERtdVE0MkRyT0xfYjlLVnJnZVFRYWwwdVZVa3Axb2xVRjBjYzZZNDROUmFRdTBSeGhibjVHQmV1eEtfdGdZRjlneGFDcVI2LWJoVDM5SzlFXzJhQWdCamdYMlpZ?oc=5",
      "source": "يلاكورة",
@@ -1950,13 +1958,6 @@
      "source": "بطولات",
      "time": "2026-12-08T00:25:57.000Z",
      "seen": "2026-12-08T09:11:00.821Z"
-    },
-    {
-     "title": "هشام نصر يثير الجدل برسالة حول تركي آل الشيخ والإسماعيلي",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQQzVJamExbEk4X0llVDlwWWg0dE9UbnNQSlhTQkZaOGp0WmxuWjJMNlJ1ek9ZYzdxWUk4MmE3enFvOGFOVUl3N2lZRXdidkpqaE1BVGpNYlg3UVRrVkc4?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-07T23:26:00.000Z",
-     "seen": "2026-12-08T03:50:43.009Z"
     }
    ],
    "ai": false
