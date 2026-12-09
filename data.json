@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:09:26.295Z",
+ "updated": "2026-12-09T23:19:26.246Z",
  "minute": [
   "أعلنت لجنة التسعير في مصر رسمياً عن تحريك أسعار البنزين.",
   "أشار خبير إلى تأثيرات رفع الفائدة الأمريكية على الجنيه وتدفقات الاستثمارات، في حين سجل الدولار ثباتاً في البنوك.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.8-flash",
   "key": 1,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-09T23:09:26.295Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-09T23:19:26.246Z"
  },
  "markets": [
   {
@@ -32,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5858,
-   "change": 1.6,
-   "asOf": "2026-12-09T21:59:59.000Z",
+   "value": 5834,
+   "change": 1.18,
+   "asOf": "2026-12-09T23:09:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -43,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6688,
-   "change": 1.6,
-   "asOf": "2026-12-09T21:59:59.000Z",
+   "value": 6660,
+   "change": 1.18,
+   "asOf": "2026-12-09T23:09:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -53,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 5021,
-   "change": 1.6,
-   "asOf": "2026-12-09T21:59:59.000Z",
+   "value": 5000,
+   "change": 1.18,
+   "asOf": "2026-12-09T23:09:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -63,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46861,
-   "change": 1.6,
-   "asOf": "2026-12-09T21:59:59.000Z",
+   "value": 46668,
+   "change": 1.18,
+   "asOf": "2026-12-09T23:09:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3859,
-   "change": 1.62,
-   "asOf": "2026-12-09T21:59:59.000Z",
+   "value": 3843,
+   "change": 1.21,
+   "asOf": "2026-12-09T23:09:02.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -147,7 +147,7 @@
    "group": "global",
    "value": 1.0893,
    "change": 0.2,
-   "asOf": "2026-12-09T23:09:07.000Z",
+   "asOf": "2026-12-09T23:18:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -158,7 +158,7 @@
    "home": true,
    "value": 88.13,
    "change": -2.89,
-   "asOf": "2026-12-09T21:54:56.000Z",
+   "asOf": "2026-12-09T23:08:29.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -177,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 50308,
-   "change": 6.36,
-   "asOf": "2026-12-09T23:09:29.000Z",
+   "value": 50256,
+   "change": 6.26,
+   "asOf": "2026-12-09T23:20:06.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -601,7 +601,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-09T21:19:26.693Z",
+  "at": "2026-12-09T23:19:26.246Z",
   "items": [
    {
     "title": "Language Alignment & Resource Partner (Arabic) - Freelance AI Trainer Project",
@@ -1182,7 +1182,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-09T21:19:26.693Z",
+   "at": "2026-12-09T23:19:26.246Z",
    "arabic": 30,
    "total": 141,
    "errors": []
@@ -1194,46 +1194,67 @@
    "title": "مصر",
    "items": [
     {
-     "title": "110 دولارات لبرميل النفط وارتفاع الدولار.. البترول تكشف أسباب زيادة أسعار البنزين والسولار",
-     "url": "https://www.cairo24.com/2544248",
+     "title": "محافظ القليوبية يقر تعريفة الركوب الجديدة لسيارات الأجرة والسرفيس بعد زيادة أسعار الوقود 10%",
+     "url": "https://www.cairo24.com/2544250",
      "source": "القاهرة 24",
-     "time": "2026-12-10T00:08:50.000Z",
-     "seen": "2026-12-09T23:09:26.295Z"
+     "time": "2026-12-10T00:18:10.000Z",
+     "seen": "2026-12-09T23:19:26.246Z"
     },
     {
-     "title": "رسميا.. زيادة أسعار البنزين والسولار والغاز والبوتاجاز",
-     "url": "https://www.vetogate.com/5788120",
+     "title": "التموين: لا مساس برغيف الخبز المدعوم رغم زيادة أسعار الوقود",
+     "url": "https://www.vetogate.com/5788124",
      "source": "فيتو",
-     "time": "2026-12-10T00:08:38.000Z",
-     "seen": "2026-12-09T23:09:26.295Z"
+     "time": "2026-12-10T00:17:54.000Z",
+     "seen": "2026-12-09T23:19:26.246Z"
     },
     {
-     "title": "لانس يضرب بودو جليمت برباعية في دوري أبطال أوروبا",
-     "url": "https://www.vetogate.com/5788066",
+     "title": "بعد رفع البنزين والسولار، محافظ المنوفية يعتمد تعريفة الركوب الجديدة لسيارات الأجرة والتاكسي",
+     "url": "https://www.vetogate.com/5788123",
      "source": "فيتو",
-     "time": "2026-12-10T00:08:34.000Z",
-     "seen": "2026-12-09T23:09:26.295Z"
+     "time": "2026-12-10T00:15:49.000Z",
+     "seen": "2026-12-09T23:19:26.246Z"
     },
     {
-     "title": "أمطار ليلًا وشبورة كثيفة صباحًا، الأجواء الشتوية تسيطر على القاهرة والمحافظات",
-     "url": "https://www.vetogate.com/5788116",
+     "title": "قافلة اللجنة الطبية بمجلس الوزراء توقع الكشف الطبي على 872 مريضا بالفيوم",
+     "url": "https://www.vetogate.com/5788097",
      "source": "فيتو",
-     "time": "2026-12-10T00:07:50.000Z",
-     "seen": "2026-12-09T23:09:26.295Z"
+     "time": "2026-12-10T00:15:43.000Z",
+     "seen": "2026-12-09T23:19:26.246Z"
     },
     {
-     "title": "ضبط شخصين بحوزتهما مخدر الشابو وسلاح أبيض داخل سيارة ملاكي و70 مطلوبًا لتنفيذ أحكام بسوهاج",
-     "url": "https://www.cairo24.com/2544245",
+     "title": "وزير التموين: لا مساس بسعر رغيف الخبز البلدي المدعم.. ويستمر بـ20 قرشًا رغم تحريك أسعار الوقود",
+     "url": "https://www.cairo24.com/2544249",
      "source": "القاهرة 24",
-     "time": "2026-12-10T00:05:48.000Z",
-     "seen": "2026-12-09T23:09:26.295Z"
+     "time": "2026-12-10T00:11:46.000Z",
+     "seen": "2026-12-09T23:19:26.246Z"
     },
     {
-     "title": "رسميًا.. زيادة أسعار البنزين والسولار وأسطوانات البوتاجاز في مصر اعتبارًا من اليوم",
-     "url": "https://www.cairo24.com/2544247",
+     "title": "مصدر يكشف لـ القاهرة 24 سبب عدم طرد كريم العراقي بعد تدخله على محمد شحاتة في لقاء الزمالك والمصري",
+     "url": "https://www.cairo24.com/2544246",
      "source": "القاهرة 24",
-     "time": "2026-12-10T00:01:53.000Z",
-     "seen": "2026-12-09T23:09:26.295Z"
+     "time": "2026-12-10T00:09:57.000Z",
+     "seen": "2026-12-09T23:19:26.246Z"
+    },
+    {
+     "title": "محافظ سوهاج يصدر قرارًا بتعديل تعريفة الركوب 10%",
+     "url": "https://www.elbalad.news/7212040",
+     "source": "صدى البلد",
+     "time": "2026-12-09T23:19:09.000Z",
+     "seen": "2026-12-09T23:19:26.246Z"
+    },
+    {
+     "title": "مورينيو يعلق على فوز ريال مدريد أمام آرسنال برباعية في دوري أبطال أوروبا.. ويكشف موقفه من أداء مبابي",
+     "url": "https://www.elbalad.news/7212042",
+     "source": "صدى البلد",
+     "time": "2026-12-09T23:16:52.000Z",
+     "seen": "2026-12-09T23:19:26.246Z"
+    },
+    {
+     "title": "شبانة يحذر الأهلي قبل مواجهة غزل المحلة: مباراة صعبة وزحف جماهيري منتظر",
+     "url": "https://www.elbalad.news/7212047",
+     "source": "صدى البلد",
+     "time": "2026-12-09T23:15:37.000Z",
+     "seen": "2026-12-09T23:19:26.246Z"
     },
     {
      "title": "كيف تعاملت مصر مع أسعار المحروقات خلال الأزمات السابقة؟ الحكومة توضح فى انفوجراف",
@@ -1254,27 +1275,6 @@
      "url": "https://www.youm7.com/story/2026/12/10/محافظ-القاهرة-يعتمد-تعريفة-الركوب-الجديدة-للسرفيس-والأقاليم-والتاكسي/7649822",
      "source": "اليوم السابع",
      "time": "2026-12-09T23:05:00.000Z",
-     "seen": "2026-12-09T23:09:26.295Z"
-    },
-    {
-     "title": "أسطوانة البوتاجاز ترتفع .. شعبة البترول تكشف الأسعار الجديدة | فيديو",
-     "url": "https://www.elbalad.news/7212033",
-     "source": "صدى البلد",
-     "time": "2026-12-09T23:04:50.000Z",
-     "seen": "2026-12-09T23:09:26.295Z"
-    },
-    {
-     "title": "عقب تحريك أسعار الوقود.. محافظ القليوبية يناقش تعريفة الركوب لسيارات الأجرة والسرفيس",
-     "url": "https://www.elbalad.news/7212027",
-     "source": "صدى البلد",
-     "time": "2026-12-09T23:02:08.000Z",
-     "seen": "2026-12-09T23:09:26.295Z"
-    },
-    {
-     "title": "سعر بنزين 92 اليوم بعد الزيادة الجديدة",
-     "url": "https://www.elbalad.news/7212030",
-     "source": "صدى البلد",
-     "time": "2026-12-09T23:00:54.000Z",
      "seen": "2026-12-09T23:09:26.295Z"
     },
     {
@@ -1313,10 +1313,10 @@
     },
     {
      "title": "مصر ترفع أسعار الوقود للمرة الثانية في 2026",
-     "url": "https://www.skynewsarabia.com/business/1910193-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B1%D9%81%D8%B9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-2026",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-09T22:33:44.000Z",
-     "seen": "2026-12-09T22:39:26.972Z"
+     "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPSFROWVRnUDBfNGdNclFZbl92YWRLeTVmRmZwTmRfTHlkQzhxN1MyNm5EYk52WUVtOXN2cFRZZHRlMGNmMWZqMEVIOEtwQkJrTlZURFpmREQtS283Y3JqRjBDLXdzYXBVeE5zdF9tMkhzdzFIMlpfY1k3UGIyczZuZS1zQ29kbVRFLTFqdTdmSHBTd1pGYzF2TFp6Z1pjbUZmdGhPWS1zb2tuTUU2cVFkMlBwdmhwcmMwQVRNRTdWMU1LSlVsODhhSEx2eGVybTBEV2ttc01wNkVXZU9oQzZCeFBQT0I3YXFvZGNZb0ZkNWRzODdoV1BqZjVJM1F4bWNBTzBqLUF5ZUVqNkZrN3B4UTlIWV9XSFFHeE1UVDZYVmdDZ0d1VkRvV3otR1A1emRBcnJieHdwYnRfRXRaVVBZN29LdVV5N0ljNnhaU25lUUlHcHlS?oc=5",
+     "source": "اقتصاد سكاي نيوز عربية",
+     "time": "2026-12-09T22:41:27.000Z",
+     "seen": "2026-12-09T23:19:26.246Z"
     },
     {
      "title": "أسعار البنزين والسولار والبوتاجاز الجديدة بعد زيادتها رسميًا الخميس 10-12-2026",
@@ -1936,6 +1936,13 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "بثنائية أمام أرسنال.. مبابي يحطم رقمي ميسي ورونالدو في ليلة واحدة",
+     "url": "https://arabic.cnn.com/sport/article/2026/12/10/mbappe-messi-ronaldo-champions-league",
+     "source": "CNN بالعربية",
+     "time": "2026-12-09T23:13:17.000Z",
+     "seen": "2026-12-09T23:19:26.246Z"
+    },
+    {
      "title": "ريال مدريد ينهي أسطورة أرسنال في الأبطال.. ويهدي إيبسويتش تاون رقمًا لم يحلم به",
      "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxOUlp5cDVwekJWVjJNV29rX0ZZajk3ZkZWYUJqeGw2U3QzbGQtZE1oWHVMQzJCTGxRWVp4NklDaTBLWGlJZGFWbVNwZERKTzBWVXd0V0NBZGtFV0xUY2ZBb2ZhSlBRSDFSVl9uOThNTi1jSVdDb2hhWXJvYl80NFB6YnRNNHVOMFRZcjFxYWdaemVVT2lKR25iTGdVMGs4di1heWZrcjJMcWVMUHVHRkJ5RUJDeFVRelZXLUJvSmpKZEM5QTNYSGhNRm9LRXZHMzl1SlB0azlIMUFLME1HbmRENHZPelVoekJVUHR4TnBlUzNxalpYTGx3NEgxdXp6TUgwcVlhcWd3MVk0czdsdzJKd2dEYlZVTmtlRG5FZy1TU05yR2Z0T1ZpMlFUWlhtNTROODItY2ZhdG8zNHZEWHQwZVN0UjBuM1ZOSzBOWUVPVldWRzdpZG5KV0VwMW1MRDJiS0ZIYXlUUVpDX05MZFZjMGQyZ2hyalV3WG1LZng4NHRqNUFmdUV2TngxN3Y2eS0xdmZvcG9nT2dkZ3F1VUlwVEwxZVV3ZW54OFV3UndrWFlOa3hydUR4OTVFRVZOR0o2WmE4VEc2VXdKa2NqM3NiQ3ZTMW00RUJmMDdYRnlOU2F1b1V5a2FoSlRId3Mwdy1FTkhlcExjU2lWdDA4QjZQRTFPb01PMkJReGFpajVnYXRfeHFvaXh3Nnptd3BxTWFWQ1hZclVQdmpyY1BVYlUzeGphT3RpXzFOeHh5Q0ZoVVFHOTh6eUw3RGcxRjdDNWh4X3RlTHkxazZKS3RocGp4amhJOFZRUlJtbE1paHphQnR2eUw5LTVPa2NZVFFMUGhkNlIxWWFBLU5fQQ?oc=5",
      "source": "Kooora",
@@ -1955,6 +1962,20 @@
      "source": "CNN بالعربية",
      "time": "2026-12-09T22:06:15.000Z",
      "seen": "2026-12-09T22:19:27.126Z"
+    },
+    {
+     "title": "بالفيديو.. بورتو يفرض الصمت في عرين ليفربول بالضربة القاضية",
+     "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxOM0doMzc2QjFPRGZNeUhvcE5VWTBJSmk3dzRHQ1phVWlHVjUxUW5SZ08tVEZsU0lZX01qdnQzZ3l5aGhXRU9Nb0pnRXFBY0F5LWhxY0tUOUhsamxwYkVaSzJKbmJKRUZPOGk1TW1Zd09yS0JRMURvRS1Rc0hsUXRfWVZ1QmlLZ1NrcTJPSVMyWDgtQjhTQXNsQ1JmODhGcEZMV3Zqa0tkTmQ5THBZZm1lMDZqUnR3bkdsQTB2YmdyOWxvYTBCVERQbnJ4aW1yYkZVSU1BY1p5ZHB3eURSbGVuWjN1STBxZTlnLTU4RzAtNTBvOTJTS0ZMdUtnTmI2NldKMEdoUk5helExcThXeVhqWG1vS2VaaUhLYkJwR2l1bUY4YzNZTjZRYm53XzktODVHcUlUR2Z5UXpudlNiLWpic1Z5Y3ViVHNnOUJTblFGMXU0SHozU1FOYUphTnRaV2FHTXpDTW83NDNHd0pRQzRkZ3d6YUdqYWI4cmplLVQxRHFaemlPcjBvYm9lOXZvcXV0Tk95UVVQZ1RVZTctcjA2NjNWTkEyODNUMzNuSmlieE5sNWRYam9lVkVwd2Uzd0pxekdkTmlMS0tzd3NqeGlGalVzQWtETENxU294UU1RM04zVG9hR0NEano3Ri1pUHhpd2R2N1FWZWJELXQxd0ZwRVNlVjh3Zng5Q0c4NXc5bUR6YmNXd3BUX2M1N0FGX0txUWpMSm5BQUdhajlEZDBLeFFwUFFwTGlwMVo0WW5yM0VZSVZOb1E?oc=5",
+     "source": "Kooora",
+     "time": "2026-12-09T22:04:24.000Z",
+     "seen": "2026-12-09T23:19:26.246Z"
+    },
+    {
+     "title": "رسميًا.. الزمالك يعلن شكوى أمين عمر والغندور بسبب مباراة المصري",
+     "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQLVJsVnk3LTBZWmhrcGNvNjFjUng3NEhmSU5abVZ4TVFJcllPVk5GcVdhVEtYcHdJd1JKRjNVcDlySE1IRi1kRGY5VlNEUG10WWV4ZzZmSEJSNDg3dlNFWjBWZWVsSjB2SUZDWTNDZFNLREM1cllncHBRSXFmMVB4b3ZiaElMYl9CSEpucm5MbFVXdDhKX0pxT18xOTJHajV6NFNkcU1aM0ppTVM3clllYzluTy1iblFhVlR2ZU1tRlFSbjlkV1lObUoyWnJTcWI4UE03TkdWa19LYTRraE9YUzV3dGo1c0ZPVC1OMHFrdWRjSmJ6SFFISmtBbjhjX0h2djVwdjk1UUY1MW94QUpzM2gyS19odWRSOVVTdno1MGQtcWViRVpvdEFHaHpWQmYzSW9YbWRNTE05clJaVFBiSXdXNXgxbzRXaDQ2X3RKZXBZTzRiQl9kRXZLWmdZbVJ1YVl0VnVZYTQxQ1JGbjhmUFdiLW1DS18zVk1NSkZId3FFUDJrbUVUSzRnNUxudGYyaTNNUUYyX1N6MHA3cm1zUm80d3duQWZRREttOEsyUGxLUHlTZl9ObVdEQkZJVzhMOVB4X0NMX1NNSTJiV3lac3ZGVVVjSEQ0NUVtV0tfcERyd2NyRUNXalVCRDVteWlLeDVuLXIzeV8zdi1nUEtMRENNblk2M1JaLU9sbTRVemvSAZYEQVVfeXFMT1VLcnkyZzQzNEpYUVRjUUhNZ2k5aXVtR3o2anZMNW5IWllJSmoxRlRRWlRleUdRYjVyLXlFa1YzdXRCMWVRb1gxaS1GUmVVS2wzUGVQbmpWSzdONzhsOVJFdHRhQ2M1bThKMlVaX05oUGdBV0hFY3pkeTBWMDZZRkEzRU9jN1VTeVg0NUtxeWEtQTZ1SGF0aVRYenpsbkRCalg0dXFsMDZIZ2dETm50LWxTOGtNcWZGV25UaWVMUjhXUngwOWl5RmJEa05QOUxGbTlUT0tyNXMxcVlQSHJRVXJnd0VZcmwwblZfQWVCUUh3NDdPUm5tX1JGQ3MwSkUtbVJuSlNOZU9JM00wa0FUOEVnWVF0V0NIX28tYUVqRVllam5GS2M5SGlKNVhOOFYwRGZQTXJ0cXBWS1N2U1RHSUlaNV91Q0ZaYTZBRlBrb3RYM0hfekRXc3NhbE1NTmNTalo2bktWZVlreXByaWxidlBFUDdEazB3Y2pzN2lUS0M5R2lNVS1NNlhUVmhRMlRlRkJsTEtITXQwRzMyLWJWU2lKOUdOdnhCbWJYTUlPMm1qNWUzcjQ1aFBfcnRPT2lsUUUtc2tFb2hqb05mUUVFRnVfODVLUm5NbXY5MXBQQUdHYTRyMnFRMlhWRzkyTnhhRERtSTlPY0lmTWdKSTVYN21qQmx1Zmw2aUxKdDFGUGhCZjhUMnZ3?oc=5",
+     "source": "يلاكورة",
+     "time": "2026-12-09T22:02:00.000Z",
+     "seen": "2026-12-09T23:19:26.246Z"
     },
     {
      "title": "في 9 دقائق.. بورتو يقلب الطاولة ويفوز على ليفربول بدوري أبطال أوروبا",
@@ -2006,58 +2027,16 @@
      "seen": "2026-12-09T21:09:26.724Z"
     },
     {
-     "title": "بعد التعادل أمام المصري.. موعد مباراة الزمالك القادمة",
-     "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQREZZakVuNHVpZUFTM3FFb2h5M2JNemo4YldGc0tLenV5X2UtT1R1VlEwa2lxNzRESjJtLTRvNHJnR2hiYkpMNFk0OUc2UWtUMlRBOHZTV09GZGlrOVpTbzdzcXBaWFpnT05OQ3hlenRIQUg5QjZzY0VtMmRkdnJVLWoyd2x0OUsweTlvd29UdkZYcWlTSWNqcDdSajR3M1VZWmphcjQzZ05RVkdsLXlNdHNycWJPellQUzlnVi1OVWZQSmtVNi1tbkFRbUtkVk1NQ2FEOE5HRXk5RkRsbFFaQXVnSm9zblFJV3FTZm16dWp6R1BzeUxWaWZqb3hQSTdROVVxRWU1WGVhNFJmeUkxRzlHUkEtb3FpTzFxbXloMk9LUGNrc1FoZnNQSzNrT3VKWk82aGlDek9CVEwzb0JjM1NVWnFoWk5DN0E4aFoxR3YwWXJpM3gyMVN3TS1iTndDaDFBQXVPZDB1R1BDbXBMX2h4X3JwZlJ5Z0pyMzBxdV9NV3htQ2szcEt6WWpEbW5GVDhSUGxCS0xSWnpzT280MDg2WXotc0pKX0RCTHJkMzVCWlJTX3cxYnF0SEllOHFBbXpRZFJWZGJHMkYtcXFVMWpoSEjSAdoDQVVfeXFMTlJNeWFDZUFDLXhQS3VHMVJ0MU9xemprYmhpcXBRMWFNUGxwbl9MOXN3NjF1bGxTejlGZFdnWF9LMDltUWV6eTJRSDVrVmJ1dnc1U0JISlNQb3JBNmc4WFRmTFBMeWp0RkFQN1E0cFE2cjI0M2NuaWU2VFVlc0pXdkdlc1h0UVVvN245cVF1M2wteGJzakJuNGFsS3V2X05JVnZ3eEJtaG9YaXF1bk9GeUR4dEh4R0txSzdqRjZBZllNdmhvbmZDWTIzeXVPd2VER0pySXhUcC1jVW9MeUdpSWQwb0xwaHpYQ0l2ZWZKVmJSVGkyOHI2WC02Z240SkhvUmdGTDhFcGlKUWJfRWpfcFN1ZVl1b29CT19BblZ4TWp1WUJ5OHBLZ2M5a1NDVDVGdDdFZ0Vmdkt0aGJYcEZJSjA3dmFBU3l4NGZwa092UU8zb1hoZW4yMXNIZFh6Mk5xeXFlM2xPU0ltaDlOLWRqM24yeWFoMWVpVU5TTzRrVzB6UVZaTVQtVm1fY0MxWGRQSGx2VHZ6bUtvaGM0NE1ERHFkaFVsSFBNVmNXUFAyN2hGV2xpTFEwUHYtN182ODZyUEVCbmh4MndzSV9kdnV6cUR4WEJNQ2Y1M0VB?oc=5",
-     "source": "يلاكورة",
-     "time": "2026-12-09T20:14:00.000Z",
-     "seen": "2026-12-09T22:09:26.350Z"
-    },
-    {
      "title": "إنتركونتيننتال - بالميراس يفوز على تولوكا ويضرب موعدا مع صنداونز في كأس التحدي",
      "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxPSjZTVHFzZWlscHRnMFByaVdja3ZuZVhaNHc0SjRtV2RxcFY4RkgzR2lJWDY3dGRYbkloRllUeUJTcUtQOXNVQ1JXTWhDYVg2TjRFSzQwelRIZ0wzOVB6WEI3anFKU3lWQkcwZGFFUkhWOFdRVUpuY09oYy1KNVFWM044MXNFVXZ4M1lrOG44TDl4M0lUY3o0UlFCX1Jrbm13TGpldVhOYjhRemRvQnV5bDA1ZElmTDdPeWFPaU1HdGo3UEJSLURIUURyZnFZTkpYUWJEVFZ3WDVraXdGcDVPbkFEUDB6QUdLZGs4MlRLNWhzal8xZV9tSEVoR2ttQ3ZqRGpWX0d1VDcwaFk3UUYtMlhFalc2REJsYTZRenBZMlNUbGZuNFRsNEhXZ09kdkRrdTNOTkpZdlBrNzVUUWVfMzcwcXFLOHBpTXFpVlBMSHZtbHhqOHZHYm5YMGFfQWY0dDRZSmE1b1JyMWVQc3BneFIwenZnaUpIMm1RTTNod09hY3ZsQUttV3pISG82aERDZXhLTkxpRi1Nd1VPbXpZNUhwOFhHR2JWYi1IazBsZHFhRTlGMDhyVkRtSUh5UmZfOFJsSndPWnFzUmVBRTFvUmN2T3NSLWhKMEp4RTRTTnRfY1BGVFR0bUJqQmZ5eHhZQy1GTi1UNzB3Mm9IQjhzVTNGNHVoZU5KQnQ5dDdXbVlWS3NCMHhPQ2FmS3U3X2hCdjJrMEs3MTB1TUoxOUhQaXlKVE9mMlVPLVltWTBVT0laME83VEJVOE9SQ3puRWZvLXBCWWstci1qX2gzVHpoWWQ1Uld5bFdi0gHuBEFVX3lxTE1kOHFqYXdzRk1SMWdqNjktLXlpX1lpd0VsVWxTWlRKSlZhT1FyRzJ5elJva1dPN0RaNU51bWhHa3NLS0hKMGo2VzZIUnJtMjhVRlFPdGhxZzFsRTFXNmZ5MUpsQzJWNnhBVHI1TURydW9wREhDYXdHTkFiUXNrRklhUG5rYVBUOXBBNFdjVlpPY3R3LU5RX1JVSUFjb01WQ21HYXQwNFVhQzV3MTU2bXYyY3ZWWTZWMzNOcnNyZHE5dUdoVFlpUlNjOHcyZGM3V1BXVUFBRkZuNW9qandCY3JZbmNiTWMtSW9DS3Y3RjdDLUJwWjJUa3lfZFlueE1IdjhHcVFvcjJHQ3hWYUtkU1o3NkJEZjdVajBqRTlQZGdNc1hDN2dSUHF2aXozc3o3VF9RNERMS2x2WWJCZXlFdVVoT3ZqYkJwUGVzZGRmandRS0kwREJQVHlZWFU3b1M2ckVZUFI1T1JYUWdBdFB5MjFmTFpWNkxrRzRRb0E3OHVoZ0x6cFgxVmUxc1BEamNneW5nc2xnMUxOZFQwbVFZaTBmbjlLQVFya3VnODhPQ1FKenEwYmk0Zko5eFl0ZlN6Z01pdlYtN0FLdXJyeDN0UmQtcUJFN2RBenRObXNYNjNIX3haa3J6cTgtd0t4ektHZWpVazc5RVFFV1JZNjBRMkg4NF9tbV9LVENMUFFTQlh2Q3o1d2s2enhtdzFlNEpOc2N2TGF3NUpSbDF4bXp3ei13UlRxd0xsRkF0aWpZN0t2NERVNmkwX2c1TWducm5nVXNBZVhNSTBvTEtaOFRhM3FUM05vbFR6b2FDVTFTYVE?oc=5",
      "source": "FilGoal",
      "time": "2026-12-09T19:21:00.000Z",
      "seen": "2026-12-09T20:59:26.609Z"
-    },
-    {
-     "title": "تعرف على مواعيد مباريات الأهلى والزمالك وبيراميدز بدور الـ16 لكأس مصر",
-     "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxPMVJEWURxYTBuVlk2VnNXZENGTFprR1VUMHdVQzQzZExLc2wtNjJqeF9rNXVXN1FaTjhBblZydVUzUHZjQ3lpVjBaODM1VmwtQ3lUYy1nLUI3VHA2WElHMWJPR0txNWVMS0w3X2hfVWE5Z0tVbk5NZ2FfM0FjZ0pkWGxyQ3ZCSTRtcWZzSTA0Y0l6dTg0MWJqb0E5am9MVTNubloyalpna2hyelZ5TDJSdjM4NjByd2JQV215RHlnbC12c3FSVWY3WENiZ0xXeFNnOTF4NjZFcFpJdzU0c1N4Znd1REdZbXZJdGNTWjlGMGZlaFh6M0tKZnFFTS01cGloLUZlcVQwX3ZNTmtoblJabTRYaERBYVdiZlJzS3hfSGpVMUZQZFA0SDl5SF9kN2p3WmVXQ1U2QlNPUldzbHhxYkwxODJSS3JjRHRyY1UtcmEwa0dzckZSRDRqUjhXd1AyUjlxUUtvTkdnSHp3VDVwN0dqd1U0YzJ0MmljZDluVlQ2VnFFelJCTUotOTVuRFRjSWJSb2V2ZWNjaU9OQ2tEbmZzYlpKX2JMZEl0LWJaZGVNckNadVhkb1Y0Z2U2M09NZURZMFpPbVVmVEI0WnI2MjJvdnVkT25QSDNTd21RekRSbnRHZjFxempxRFdGdTRPTzN6ejVzOXFBY3NzNzFtSW15TVc4VDAtZHhxeXBLRGNsakNhVlh5Rw?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-09T19:05:00.000Z",
-     "seen": "2026-12-09T20:39:26.376Z"
-    },
-    {
-     "title": "بالفيديو: بالميراس يخرج منتصرًا من صراع الأمريكتين.. ويضرب موعدًا ناريًا مع صن داونز",
-     "url": "https://news.google.com/rss/articles/CBMi8wVBVV95cUxNQVEycXdlUGkxYmM5Ty1qSVZYdGZjMzZyc2I2S0wzV3ctYl8tTWc4MmhKS181aE80UjV0V1BaS2pUUHBQMnprWXY1RmVSUHg3eksxME9NVzh2QnVaLVJfZGtSbzhrLXAzSS04YW9DNFJTUWI4YzNoVGVESkotcDdZTXVJQm5hZEdPeWUxX0Y3ckRINnJjVW1ja242QVhPbGZvRTRobDBHTUI2MnZlOUYwWGhBcWRUOXhVYzNMNERCNThtQ3E3THMwZGU2X2NyQjhSU2F2VHduUm40NmtzQ1FtbTh4MGRmUmlEd2R2WHJkUDM5NU5BQU5VY3FUWWlpRlNzcExIRVhQZmNRQndqcWpaNWN0MjlNcGVNSm4xYVM1R19vZmN3bzFnWDlhNmRoR0hVRDI3NGEwR1BKRkd2bWFkSHBRaEd6UU52Vkg4QVd2UHMyX3lDV1VlaDktajNzX2RIN3FFTUxtZGVNdURKZjNkdDdGT1JzYzJnUk9aNjM1NUlMcXBYdVBvdk5xaEQwTy1EenotNWRpQWJBdzFzcHpnVUxkX1dVdmN2NHBJTnJoaXRhV3lKaFhnRTNTLXpqZjA5eldFQkRQTGJoQklwdndNd3g3VkdreEwtR0JaNXpycWNudzhFYTdENk54LVBBbWFLZ254Vm5HN0dGaWN0QmNtbHhCTFFrRGk1ZFZsSTU5VjMtRmN2TFZfR3lSNWNkVzVlem1yX01KRWxmV3pnRFlZZ3JIYXJLUWp1RUtHVFhCV0V3OUducnFjT0xpWm55WlR6T0lvdUJCcmUyWHZFclFLNFl4M2NTa3YwNmd4MmJtVnNXb25xZGVQQ0JrVkhvQXJiakIxWlpTcUpzU3Z0RGtJaEs3YjJlQm4zRkZ2WVpJSkNoQm41OGRRQWFfdTVMNlAtUXA0dVR6a1hKN0NZWHY1MGVsNjFJbjR4YzYwb0c5Y1B3OTJCS04xbkI1UXRKVnlrZkYtSFNFODVRLUVaMGhrSTJKNA?oc=5",
-     "source": "Kooora",
-     "time": "2026-12-09T19:01:52.000Z",
-     "seen": "2026-12-09T20:19:26.518Z"
     }
    ],
    "ai": false
   }
  ],
- "failed": [
-  {
-   "section": "egypt",
-   "feed": "news.google.com",
-   "error": "fetch failed"
-  },
-  {
-   "section": "economy",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "citizen",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "citizen",
-   "feed": "www.bing.com",
-   "error": "no items"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
