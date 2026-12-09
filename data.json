@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:26:13.554Z",
+ "updated": "2026-12-09T04:36:13.248Z",
  "minute": [
   "سجلت أسعار شراء الدولار في البنوك المصرية مستويات قاربت 54 جنيهاً اليوم الأربعاء.",
   "شهدت الرياض حادث استهداف لبرج المملكة أسفر عن وقوع 13 إصابة وفقاً للتقارير.",
@@ -10,7 +10,9 @@
   "at": "2026-12-09T04:16:13.206Z",
   "model": "gemini-3.8-flash",
   "key": 2,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: The operation was aborted due to timeout; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-09T04:36:13.248Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5779,
-   "change": 0.23,
-   "asOf": "2026-12-09T04:16:11.000Z",
+   "value": 5774,
+   "change": 0.14,
+   "asOf": "2026-12-09T04:28:16.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6598,
-   "change": 0.23,
-   "asOf": "2026-12-09T04:16:11.000Z",
+   "value": 6592,
+   "change": 0.14,
+   "asOf": "2026-12-09T04:28:16.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4953,
-   "change": 0.23,
-   "asOf": "2026-12-09T04:16:11.000Z",
+   "value": 4949,
+   "change": 0.14,
+   "asOf": "2026-12-09T04:28:16.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46230,
-   "change": 0.23,
-   "asOf": "2026-12-09T04:16:11.000Z",
+   "value": 46191,
+   "change": 0.14,
+   "asOf": "2026-12-09T04:28:16.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3808,
-   "change": 0.29,
-   "asOf": "2026-12-09T04:16:11.000Z",
+   "value": 3805,
+   "change": 0.21,
+   "asOf": "2026-12-09T04:28:16.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -84,7 +86,7 @@
    "group": "fx",
    "value": 58.66,
    "change": -0.03,
-   "asOf": "2026-12-09T04:23:08.000Z",
+   "asOf": "2026-12-09T04:38:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -124,7 +126,7 @@
    "group": "fx",
    "value": 70.29,
    "change": 0.19,
-   "asOf": "2026-12-09T04:23:08.000Z",
+   "asOf": "2026-12-09T04:38:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0867,
-   "change": -0.04,
-   "asOf": "2026-12-09T04:26:08.000Z",
+   "value": 1.0868,
+   "change": -0.03,
+   "asOf": "2026-12-09T04:38:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.41,
-   "change": -2.58,
-   "asOf": "2026-12-09T04:12:04.000Z",
+   "value": 88.44,
+   "change": -2.55,
+   "asOf": "2026-12-09T04:27:17.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -166,7 +168,7 @@
    "group": "global",
    "value": 7257,
    "change": 0.48,
-   "asOf": "2026-12-08T21:00:00.000Z",
+   "asOf": "2026-12-08T21:27:48.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47349,
-   "change": -0.11,
-   "asOf": "2026-12-09T04:26:12.000Z",
+   "value": 47411,
+   "change": 0.02,
+   "asOf": "2026-12-09T04:38:15.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1171,17 +1173,24 @@
    "title": "مصر",
    "items": [
     {
+     "title": "4 جثامين داخل شقة مغلقة، القصة الكاملة لمأساة أسرة البيطاش بالإسكندرية",
+     "url": "https://www.vetogate.com/5787267",
+     "source": "فيتو",
+     "time": "2026-12-09T05:28:49.000Z",
+     "seen": "2026-12-09T04:36:13.248Z"
+    },
+    {
+     "title": "اعترافات عاطل حول صفحته على فيسبوك إلى سوق لبيع الأسلحة البيضاء في العمرانية",
+     "url": "https://www.vetogate.com/5787330",
+     "source": "فيتو",
+     "time": "2026-12-09T05:27:42.000Z",
+     "seen": "2026-12-09T04:36:13.248Z"
+    },
+    {
      "title": "ضربة جديدة لهيجسيث، الكونجرس الأمريكي يسقط تسمية \"وزارة الحرب\"",
      "url": "https://www.vetogate.com/5787395",
      "source": "فيتو",
      "time": "2026-12-09T05:25:04.000Z",
-     "seen": "2026-12-09T04:26:13.554Z"
-    },
-    {
-     "title": "أسعار الفاكهة اليوم، الرمان والفراولة بـ 35 جنيها وانخفاض العنب الأحمر وبلح زغلول 4 جنيهات",
-     "url": "https://www.vetogate.com/5786999",
-     "source": "فيتو",
-     "time": "2026-12-09T05:16:22.000Z",
      "seen": "2026-12-09T04:26:13.554Z"
     },
     {
@@ -1203,13 +1212,6 @@
      "url": "https://www.cairo24.com/2543305",
      "source": "القاهرة 24",
      "time": "2026-12-09T05:06:04.000Z",
-     "seen": "2026-12-09T04:06:13.809Z"
-    },
-    {
-     "title": "آرسنال والريال وليفربول وأتلتيكو مدريد والزمالك، مواعيد مباريات اليوم والقنوات الناقلة",
-     "url": "https://www.vetogate.com/5787390",
-     "source": "فيتو",
-     "time": "2026-12-09T05:04:06.000Z",
      "seen": "2026-12-09T04:06:13.809Z"
     },
     {
@@ -1258,7 +1260,7 @@
      "title": "لماذا أثارت صفقة «جبل الزيت» جدلاً واسعاً في مصر؟",
      "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxNd1dmX25CU0dJRGlYYVdBR1RXcnF2eHdfck1jTUxHZlgyYWgyY2VQM2VMbDdYUHMyeXhWd1l4X0VUYWpkb2p0WElhZU5ObnNEY3p6a1NmVGJWVnpsbjAxTDQyR2l6V2FmMDExTkUzbkQwSGpOc2MwRlhONzNEMU1IVXE0WVVDLXVoYWxncFA2SWxLNU14V0p5QzdLNGdKR2ZkS1lNamFFN242eE9HSVhZcUdrRFdEbGdlSmR6RGEwczdNaXlseFY5S296LUZ4NWxSZFRTSEttVy1aQ0RSZEZlUXFRMnQ0U2trNkVBQVZhbmlzdGZKb0ItNmpIcWRUUzR1UmpZQlE0cDVVOTV2T0txNENsX0F6QXc0NWNCR0c0NVg1NEVXeWxQLXhXLXhWUmFMcHUwbXhXRElaS2toOHY3VGRTZE9mQTVva0RGVmgydEtJSV95cnM5NzBPWEc1bi05bm9fa1FybllRczFEQWJOVV94MGlybnRNaUNpMkdoQ1BCX2Vva25HS2hvTS1TaDBDUFl1MW5hTF8wX3RmMEhNb3ZyeXB1X0c3a3R5RUdxaUdBNVdabmtQWWlVMGdLc2JoaWtsag?oc=5",
      "source": "الشرق الأوسط",
-     "time": "2026-12-09T01:18:45.000Z",
+     "time": "2026-12-09T01:58:07.000Z",
      "seen": "2026-12-08T18:43:37.324Z"
     },
     {
@@ -1710,6 +1712,27 @@
    "title": "العالم",
    "items": [
     {
+     "title": "إيران ترد على تدوينة لبعثة أمريكا بالأمم المتحدة وعملية \"العزل الاقتصادي\"",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/09/iran-responds-us-un-mession-post-x",
+     "source": "CNN بالعربية",
+     "time": "2026-12-09T04:28:36.000Z",
+     "seen": "2026-12-09T04:36:13.248Z"
+    },
+    {
+     "title": "حذف بنود تعزز التكامل بين أميركا وإسرائيل من \"قانون دفاعي\"",
+     "url": "https://www.skynewsarabia.com/world/1909958-%D8%AD%D8%B0%D9%81-%D8%A8%D9%86%D9%88%D8%AF-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%A7%D9%84%D8%AA%D9%83%D8%A7%D9%85%D9%84-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D9%88%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AF%D9%81%D8%A7%D8%B9%D9%8A",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-09T04:23:56.000Z",
+     "seen": "2026-12-09T04:36:13.248Z"
+    },
+    {
+     "title": "مباشر: السعودية تعلن إصابة 13 شخصا في هجوم حوثي على برج بالرياض",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261209-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-09T04:23:12.000Z",
+     "seen": "2026-12-09T04:36:13.248Z"
+    },
+    {
      "title": "13 محطة كشفت مخاطر الذكاء الاصطناعي وحدود السيطرة عليه عام 2026",
      "url": "https://arabic.euronews.com/2026/12/09/rogue-agents-shelved-models-and-calls-to-slow-down-what-happened-in-ai-safety-in-2026",
      "source": "يورونيوز",
@@ -1752,14 +1775,6 @@
      "seen": "2026-12-09T04:26:13.554Z"
     },
     {
-     "title": "13 مصابا في هجوم بمقذوف حوثي استهدف برجا في الرياض",
-     "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQZWZtaWJHRThTbGx4Sm5FZGxXRkVJTTdscEdyQWVkOXQ2ZG1fQmNPVmctRlozVkFzUGt3VzRnczZnTGV5Rmx0QmZlQ1hoME1xRkFUN0RvWU5iM2QwcXVCN3h4X3lVZUU2QnRDSlFleWg3ZzV5Z0l0U2I0cTd2UDlwSm8zdmpXTlE5SDFfclRhMDJWQ252T2s4ZzY0VlJVRnZWSS1mV0trTm13WndrdWV5ZTBkMHhCVklOVzl0ZHEtWllHWmRhVUFhUG9BTk4xbDMxcURfaXU3WWtnQXg3X19QWFM3Q0hGRlJnLVVOeE5Qb2s4NXVGeVhJbnR4Z0NwaThQWGlyN01BbWlOblktV085Vi1BM1djajJVeEY4RFRITmc1ZzljaEZyYTVDN0NUcFpWd24zNm1USFZGZXJWaVdraFcyWENqWWFpMkZDbk5Dc3F0eDZQbWNhYTEtUmY5WGVMWWk2LXJRMFlZYjRHeVRuVS1HMkI0WFJLMm9VQW02dE1NaDTSAZQDQVVfeXFMTmlRcnVhaWh2bzI1TFZyVmFOUmZQdGpNTjB3UEoyNlFmQUhySGgtRlhpR1l5Y3R3Qzg5QTQ2Vjd2V2VwQzhmSDRMRzlxQVZqSUJVOU9xNHZiUFl3TjlUelhJMGxsOWdzWUlYMkJndXY4dUU5QkpFazVfazVMeU1JdENzQlIyTldwclhkckQ0WDBaN2xJckk5LVE1ZWh4bDZlMEFTSW5YMVNGMmNGVU5ZcjhwVjlHREtxNlo2dzZFaHpUNURJMXBtUURMcTlDWlZ6Sm5MUmhoVXFFSnFXM2VYX3M5MUN1UThVaGJQVDdmRGs1MnI3Z1lLSnVYUk1lVU1GNElDSUtCNnRnbnJCZGVuLTFWcmdvNDc2MUZxNDMxV21EZGFscW1zWnZuMnpzZzR4WjA5LUdfT3RlMkl6cS0talFLYzE5Z3FuOHR6OElZM0VWYktfQUdIbnVrelMxYnl3RlZoOERvXzNtWHlyQzJtRjRnM2hoUFJUVnZTNG9jQXpkd0FwRVNDeEM2NmFUSS1GeGRiaDM?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-09T01:44:48.000Z",
-     "seen": "2026-12-09T03:06:13.798Z",
-     "impact": "يهم أسر العمالة المصرية في السعودية والمستثمرين المعنيين باستقرار الأوضاع الإقليمية وتأثيرها على بيئة العمل."
-    },
-    {
      "title": "\"الشيوخ\" الأمريكي يرفض مشروع قرار\"ديمقراطي\" يعارض الاتفاق النووي مع السعودية",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/09/senate-rejects-democratic-led-resolution-of-disapproval-of-us-saudi-nuclear-deal",
      "source": "CNN بالعربية",
@@ -1779,20 +1794,6 @@
      "source": "الجزيرة",
      "time": "2026-12-09T00:50:39.000Z",
      "seen": "2026-12-09T04:06:13.809Z"
-    },
-    {
-     "title": "بعد تحذير الحوثي.. \"التحالف\" يعلن \"تعرض برج في الرياض لأضرار\".. والوليد بن طلال يعلّق",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/09/kingdom-centre-in-riyadh-waleed-bin-talal-houthi",
-     "source": "CNN بالعربية",
-     "time": "2026-12-09T00:34:10.000Z",
-     "seen": "2026-12-09T00:44:00.305Z"
-    },
-    {
-     "title": "دوري أبطال أوروبا: باريس سان جرمان ينجو من الهزيمة أمام أستون فيلا وبرشلونة يحسم قمة مانشستر سيتي",
-     "url": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261209-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%B3%D8%A7%D9%86-%D8%AC%D8%B1%D9%85%D8%A7%D9%86-%D9%8A%D9%86%D8%AC%D9%88-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D8%B2%D9%8A%D9%85%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A3%D8%B3%D8%AA%D9%88%D9%86-%D9%81%D9%8A%D9%84%D8%A7-%D9%88%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%8A%D9%87%D8%B2%D9%85-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A",
-     "source": "فرانس 24",
-     "time": "2026-12-09T00:26:16.000Z",
-     "seen": "2026-12-09T00:34:00.750Z"
     },
     {
      "title": "البرهان: الحرب تنتهي بالقضاء على التمرد",
@@ -1951,6 +1952,13 @@
      "seen": "2026-12-09T01:54:00.840Z"
     },
     {
+     "title": "بصمة محمد صلاح.. طرابزون سبور يهز عرش كبار أوروبا ويتحدى باريس",
+     "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNZVF6dDhZeUgwaDlNRHV4a0lqR01GM3pSNnJ1VERzLWRuNmFGWGpYWXlXX2x5VWtZdWg0aGpRek5zUmFmM0tFMHcwOHZBcmVOTVVlcHBCUE5qcWJOUVhsWHdPSW1NQnhZN2poVDVCS29va0RrRUh4ZnB3clhHZTg0SExqUWpJbzFpR090QWhHNV9zYmJHMW1KdVpQSlFXd2s5bEhndTBfX1M5VE9lOVdqVm5RWXJvenBVaG4xajdyTkUwQV95d0VLWUhyUnd5Qnllb1RVVjUta2RacXdMaDJtSkZRT1p3YU5XalQtQy1rT0JEV0w4UmhibFlZeDZTeVZPbll4MWtFeE0yWVRjbHVjV2tLTVQ2VnlHSDVNZjZVbjFPX1A3X0JFaDl3QkZ6R2ZmZTJxcEJPejVkTEM5R3FFeW5Wam5fNlJvaGo2T1hJRzI3d3FWOGhhNE5yVHJab3hBUjc1LUJlN3lZTnJENEVQQ09PanBuZks1VlpkWGxQQkRJNXBneVk3bHZ1cGZYTXFrU0dUc0dBQ2F2U2JUUmhiRWJHc3ZtdUtTWEdleEFOb1lrQktpak9STDV2Q0dHY2UzRlplOWdiMTBNYk5wMFHSAcgDQVVfeXFMUG51Q1dkTTN3TGo1UFhmbEN4SFFlMnVrcGxMVkFDUkx1d0J0bzkzRlhUTWlWUWktNVQ1bkVNVS1zZEJmR052OGNCbWxERmhiOGJyWWRVbGgwSVM4a3lORGFoSmpWckR6Y3JfZUxpZG4telEwaUJLaFdhNHVpWHNva3RjNm9iZ2ZyeFRNYm1VbmlrRHZhSDdYVmxjdXpoSURBNW9nczA0anpyc2hSVWJLSWgwdzlEVWw5MzZnQTRSeGxKX2ZXdVhucEQ3RHZIMlFBSjZJT25Hc3RiNk9kM0QybmNqYXNzY05SOWFRdnVTendKZXJCMFVmQk5paENhMmI4NnFnOTdhUERjd0JhVHA3LW50elBRVVFZcGZoa09vMVRMaFJZNGt1UW1aOHMyV25kc2hERGpWNzlSV3Nzb2RYVFgzM0hjejFpQ0xGSzVZT21RU3g3NHBMcTZZU2hTcmdod1lmMVFJYm5EUGVrZEFKekJuU09wUUNlYkhxWHpQVTVYVFhCUGg1YkpwTEhxdjcxT1ZwUzRGR3BlZXJfRjBhaERreWxneDhmNkN4cjZjWFp2Nnp4T0liRW5xdEZobkVFc2dueUxacVE3?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-08T23:00:00.000Z",
+     "seen": "2026-12-09T04:36:13.248Z"
+    },
+    {
      "title": "فيرمين لوبيز ضاحكًا: عليك الركض كثيرًا وإلا سيلحق بك فليك",
      "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxPeWxYNVFPSjl1d3Jod29YOVRMbl83MVFhS3RoU0FRclpvU2lFSGZHNmVGcVN6U0hJb19TOXZSVC1KU3NUdXhPWm1VN3pDRFFTYjRsbXN6RDRKNVJtajBnLWRnbUZ6ZE9iZ1lYYmZvUE01d0FfdHBYeU9ISkVuNjBoOWxxVnFiMUxzZ3d5c2dtZzF0T1VGc2o0Y0I4MDg4SkRqLXBsVFJ4bFp3SjN5dDZjM1MtX0gzSUhUeGp6Vzk2OTBHNjNXNjIzQklQdkZrYWNsVURvLUMwVFIwb3k0UmMtaFJhbE90SG5CNVg2X0oyWlU3SzVhQnRGMERLM25YVVJIMnVOYm5LOW5DLV9yMF9OSGQ0dzBHOVVId0E1aU1qcHdBUV9sR3RkY0ZfbzB0c1JhbHBqN0syOEVBckYxQ19GSlZxZUVIblEtcHdta2tOcFZ1SlNjOHN1Ri1PZzBCMlVDcTdmN0hsLU1VUkJPQ213SUxIR1YySWlYNDJSWTVDMmM1VWw5YkVYcFc2eUdfdGpqejVNSUQtTTdTYk85N2FITGRhTEpPWXpweEtEZWxCN1dwOE5jRmExVVlrNmo1Sm9ZNVQxZ2hTS0xaS1lRSXNMLUFuLUtlemJUQkZ5WUM1MV83cDNZWEZIS0hndVdNa1ZWUFlWRkxsdHBXZXlUcHhFMDZLUHRsTUZmQ1VfQXV5WGVsRzBUcTNuMHp5Uy1EbFVOQ19uLW1LcllUcDFCU1lSUnlyNW1hRVg1SkgwaXZR?oc=5",
      "source": "Kooora",
@@ -2012,13 +2020,6 @@
      "source": "FilGoal",
      "time": "2026-12-08T21:56:00.000Z",
      "seen": "2026-12-09T03:06:13.798Z"
-    },
-    {
-     "title": "الأول منذ 1701 يوما.. ماونت يعود إلى التسجيل في دوري أبطال أوروبا",
-     "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxOVlh3Y1lfUTVnU01SZkM2VndzWGliTHd6NDVBR25kNmgwc0NFNGVsdUN0VnhXeWJTZ1hUbGZyaTU1SVRZc3JlY2hhSlY5R25GWV9uYWYtaW4xbDlIcGhobld0VlBfT2pXNjQtQjFwYk9XX2lGVmZqei1KUUlkY1Mwb3NSYkFmNWZVR3lrNHFFbTVBV1JpR3NsbzFZbWw1V3E5Ni02anNJcmVmdFpPU1FzRzEzanRkMFZWVXhqV0QzOGpYT18tZURFYlJTV1R3SnJvVmhoRjk2bjdnbDVxTGJlc2swTHdXbnhtUzZJUXNZdmg2cmpYVG5aSU9icVJiZVBEX2ZwTnh0Z2UxdDNlSVkyaDFHSGoyRmR2SGJCMlJ4bThSbDVaNFUtXzJtcUxEUjdIZFpYcmRPUmtiSXBlNGl2WlZJQkgwTTNqR21aZlA5SU85MHdyZGFmZEdzRGhnSm93LWNONkx5SlhRTUx1bkIzUWpCeFc5Y1pxTWllM1hrb0pOTkhfcF9MY08wRkwzWkdPUDFnVFFUNjVTLWtuaXE3T214RE1GTW9aOHZmSUMxVUhVYWF4c1lZNUJnczdaeG5LT0FIMkdpQjdaRU50RlJoQXFvSzI4UlBiSHJKaUN6YTR3ZVl2T2VkdS1vN0NHcDJ10gH2A0FVX3lxTE1QbTMydlZEWVJPLU1aekdWNkxzRnBib1lhOFdKOG5QakhKejNtMW5rTzR6ZGVWSlBTZkJyZThzWGxuWl9fN3l6T0kxblRQeUd4Z0hWMjczLU42Mkc5UG1xWXk5OXBsdVFZNlZ1S2pQNXZzblBUdEVmZ3NJdTVfNEU0M1ZvS2dNaHEzU0hyTjdUWmtldVVKWHloTW5jTUhhMXVsa3NBVEVOalZDTUFPbDNRVXVYYW9ZSlhtNFhubE90a1RKWnJRTThkSF9rQzI2cTZIYVByd3hrU1dvVVd3VTFTeHhyX0EzUC1wTDhwZl84RzBpV2poMkJ4blJNdmotcHRFeFBiQTVqaGFVcjdoc2xNLUtGZzh0RGxwUWU3Szd4cWd0RG9rVGwtby1IUUx5ekFtZ2hiY1lBY0tkUUN3Z193WHRZc3RNZG43c2ZPYmw0U3pYb2dsekpUU1ZnaDN6TnNUckJJYm9mMDlZN3QydHJlR0VMSXk1NEIzY1NhN3lwem8wM3JHaUc3d3dKdVFsMTNKMjI4RzVHaFc2SjlnS1FLU2huNzJUSG1XVnNxZVZJLWhlem9DM09fNGIyOHlieC1NczNHU3ltVEtYbHhVOXpuazlvVzE1TE8zZ1FkbUVQcWdCTERuM3VaUUIzNC1SOG9YbnY0N3c?oc=5",
-     "source": "يلاكورة",
-     "time": "2026-12-08T21:51:00.000Z",
-     "seen": "2026-12-09T00:14:00.963Z"
     }
    ],
    "ai": false
