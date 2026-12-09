@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:08:49.534Z",
+ "updated": "2026-12-09T18:18:50.040Z",
  "minute": [
   "تقرر تعطيل الدراسة في محافظة دمياط غداً لسوء الأحوال الجوية، فيما أُعلن عن ثبوت رؤية هلال شهر رجب بالسعودية ليكون الخميس أول أيامه.",
   "تترقب أسواق الذهب في مصر قرار الاحتياطي الفيدرالي وسط متابعة لتغيرات أسعار عيار 21 وسائر الأعيرة.",
@@ -9,7 +9,9 @@
   "at": "2026-12-09T17:58:49.997Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 6
+  "impacts": 6,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-09T18:18:50.040Z"
  },
  "markets": [
   {
@@ -29,9 +31,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5781,
-   "change": 0.26,
-   "asOf": "2026-12-09T17:58:48.000Z",
+   "value": 5773,
+   "change": 0.13,
+   "asOf": "2026-12-09T18:09:08.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -40,9 +42,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6600,
-   "change": 0.26,
-   "asOf": "2026-12-09T17:58:48.000Z",
+   "value": 6591,
+   "change": 0.13,
+   "asOf": "2026-12-09T18:09:08.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -50,9 +52,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4955,
-   "change": 0.26,
-   "asOf": "2026-12-09T17:58:48.000Z",
+   "value": 4948,
+   "change": 0.13,
+   "asOf": "2026-12-09T18:09:08.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -60,9 +62,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46244,
-   "change": 0.26,
-   "asOf": "2026-12-09T17:58:48.000Z",
+   "value": 46182,
+   "change": 0.13,
+   "asOf": "2026-12-09T18:09:08.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -71,9 +73,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3808,
-   "change": 0.29,
-   "asOf": "2026-12-09T17:58:48.000Z",
+   "value": 3803,
+   "change": 0.15,
+   "asOf": "2026-12-09T18:09:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -83,7 +85,7 @@
    "group": "fx",
    "value": 58.71,
    "change": 0.05,
-   "asOf": "2026-12-09T18:08:10.000Z",
+   "asOf": "2026-12-09T18:18:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -123,7 +125,7 @@
    "group": "fx",
    "value": 70.42,
    "change": 0.38,
-   "asOf": "2026-12-09T18:08:10.000Z",
+   "asOf": "2026-12-09T18:18:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -142,9 +144,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0873,
+   "value": 1.0872,
    "change": 0.01,
-   "asOf": "2026-12-09T18:08:10.000Z",
+   "asOf": "2026-12-09T18:19:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -153,9 +155,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 87.91,
-   "change": -3.13,
-   "asOf": "2026-12-09T17:58:46.000Z",
+   "value": 87.97,
+   "change": -3.06,
+   "asOf": "2026-12-09T18:08:24.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -164,8 +166,8 @@
    "unit": "نقطة",
    "group": "global",
    "value": 7238,
-   "change": -0.27,
-   "asOf": "2026-12-09T18:08:53.000Z",
+   "change": -0.26,
+   "asOf": "2026-12-09T18:19:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -174,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 50838,
-   "change": 7.49,
-   "asOf": "2026-12-09T18:08:49.000Z",
+   "value": 50812,
+   "change": 7.43,
+   "asOf": "2026-12-09T18:19:06.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1178,25 +1180,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "محمد صلاح يساهم في الترويج لمدينة طرابزون والبندق التركي بالأسواق المصرية والأفريقية",
-     "url": "https://www.elbalad.news/7211674",
+     "title": "الدوري يشتعل | القرموطي يحرز هدف تعادل المصري في شباك الزمالك",
+     "url": "https://www.elbalad.news/7211691",
      "source": "صدى البلد",
-     "time": "2026-12-09T18:08:08.000Z",
-     "seen": "2026-12-09T18:08:49.534Z"
+     "time": "2026-12-09T18:18:12.000Z",
+     "seen": "2026-12-09T18:18:50.040Z"
     },
     {
-     "title": "صحة الشرقية تحصد المركز الأول في منظومة العلاج على نفقة الدولة",
-     "url": "https://www.elbalad.news/7211680",
+     "title": "حصاد 2026.. البحوث الإسلاميَّة يصدر 620 ألف فتوى لدعم الوعي الدِّيني ومعالجة القضايا المجتمعيَّة",
+     "url": "https://www.elbalad.news/7211688",
      "source": "صدى البلد",
-     "time": "2026-12-09T18:07:40.000Z",
-     "seen": "2026-12-09T18:08:49.534Z"
+     "time": "2026-12-09T18:16:16.000Z",
+     "seen": "2026-12-09T18:18:50.040Z"
     },
     {
-     "title": "بسبب سوء الأحوال الجوية.. الأزهر يعطل الدراسة غدا في الإسكندرية ودمياط والبحيرة وشمال سيناء",
-     "url": "https://www.elbalad.news/7211681",
+     "title": "أول ليلة في رجب مستجابة الدعاء.. اغتنموها بــ8 كلمات و30 دعوة تحقق المُستحيل",
+     "url": "https://www.elbalad.news/7211689",
      "source": "صدى البلد",
-     "time": "2026-12-09T18:07:29.000Z",
-     "seen": "2026-12-09T18:08:49.534Z"
+     "time": "2026-12-09T18:14:43.000Z",
+     "seen": "2026-12-09T18:18:50.040Z"
+    },
+    {
+     "title": "جودة التعليم: الاستثمار في المهارات والتدريب ركيزتان لجذب الاستثمارات ودعم تنافسية الصناعة",
+     "url": "https://www.youm7.com/story/2026/12/9/جودة-التعليم-الاستثمار-في-المهارات-والتدريب-ركيزتان-لجذب-الاستثمارات-ودعم/7649599",
+     "source": "اليوم السابع",
+     "time": "2026-12-09T18:10:00.000Z",
+     "seen": "2026-12-09T18:18:50.040Z"
     },
     {
      "title": "تعطيل الدراسة فى محافظة دمياط غدا بجميع المدارس بسبب سوء الأحوال الجوية",
@@ -1211,13 +1220,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-09T17:48:00.000Z",
      "seen": "2026-12-09T17:58:49.997Z"
-    },
-    {
-     "title": "محافظ الجيزة يسلم 16 عقدا جديدا لتقنين أوضاع الأراضى أملاك الدولة",
-     "url": "https://www.youm7.com/story/2026/12/9/محافظ-الجيزة-يسلم-16-عقدا-جديدا-لتقنين-أوضاع-الأراضى-أملاك/7649570",
-     "source": "اليوم السابع",
-     "time": "2026-12-09T17:45:00.000Z",
-     "seen": "2026-12-09T17:48:50.366Z"
     },
     {
      "title": "\"الديار القطرية\" تحصل على الرخصة الذهبية لمشروع علم الروم في مصر باستثمارات 29.7 مليار دولار",
@@ -1281,6 +1283,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "تعرف على سعر الدولار مقابل الجنيه في البنك المركزى المصرى",
+     "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQQko4ZDZpeWw3N1RndUw2MUJ6Yl9obTNpZWtpS3ZwZTVVRVJzSGIydTFYdWVkdkhrcHZSU3lCaWNOa1ZEVXJsbENzem5xRERUajk0NWhYNHR3MlhWRXF2ZHVGT201NnpLZlpoUjBkWVRXRkZ5ZnVaSEwyYVdFNXlUSHZDU21wNXdzMlBIME5rTDUwUTUwTV8wUnpYdl8wZ3UwLWdaSGRPVng1RzFzeUtmcGRJdjF2c28wcS1QaG5XRGRxWWlPNE9BRHpEdzVJQUthdHhoQl91a19OQUpzTkJYLTRHWW1KcGZHQnZ1TzdSMlp2aHBnUzdZRkhjNUtKMm5iQU5LckRKeHVJTU9Kb3g3TjNsYU5qdWI1aVY2WXNiZzRYOWFfTU9mRF96OXh2ZmVwYTBJbmdNbmxIOU1raG85enF5aHB6a2pjSC1ONG1BRVI5MlFPOTBSbkZaRUNWWWMxLThXeHBLTXFWMU5uYWZrbVZfa2NHaWt5Z19RdGYtYXJ2d2dHYkE3TVJBZHF2cVBEWWhHWnkxeXN1dndmQ0hLUFZuczdFMzN3cDBLdVBFb21WUWVqOE1FVlluNWI4ajA5dzJncU5ObTQ2NnNMMjI5c2JCbFB5MEFaYTQ1VGJLVVJvZ29rMmfSAeADQVVfeXFMTjRVM0NYVEtWckRYUXEzV0FpaE8xQXdqZ01YUVd5WFRGS1AtNUV3TGt1cUxBVVIyOHhSZG5zMnF6ejk4YTVVVGdrU3N6dHpOUEFKZndPWmpGZHRKVElFRUNwWFAwaVhQOWg1YkhnQ09rMTJFTVJqS01sS25MeW5mVEgwVmFOSjhNWkJOQWFaYW1Qd2F0MFFfQVNYN1k4cjBzTkcwOEVWNU5tc25mMl9FN01vSnlrakNSWERIdGVvMV9tSXBIT2lUTDREcEMxMW9kd3RXMmNEcVdoa1lvS3NpSTFGRC10WUpOYnRyU1lkdkg2Rmp5VGVwLUd4TXZ2YmtCVzVpUGxtOUl1Nk5OV01zclcxQmRDemFKaW1UNFNCN1FpNE9uYjlCS2I4cWp1QWJnZXBXMnNzaGFCZVBLODZFdkhFeW1GRXdwRE9vRmR0aVNxOEoxRTFKRkxuVTFtS2JQNXZ0TUZGaHVCUU5ZRjZmUEpZa21Xd2xZMlYyajZDeHBoWWJjUHY5ZWNTRVZlZGdnX1U0Z0FxXzNlMUdkaVY1R3Z6OTM3OXd6Z1RnTl9JUmFzR0NkVTcxa3pQd2lscTNZMUQ0ZGwzYzdjSTZWLUNJNkh2T1kzQm1xU2JORVNDNE9n?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-09T18:00:00.000Z",
+     "seen": "2026-12-09T18:18:50.040Z"
+    },
     {
      "title": "سعر الذهب اليوم الأربعاء 9-12-2026 في مصر",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tLW0xRW5zckJKRVNjOFB0ZS1NVk9CaTRqeEFTVDBPS180RjVVcjhKeWRMZ3pGc1BreURYRloyWXdpelAxaG1BNk53ODFySVBsYUVQREp3?oc=5",
@@ -1376,13 +1385,6 @@
      "source": "البورصة",
      "time": "2026-12-09T16:19:00.000Z",
      "seen": "2026-12-09T16:58:49.646Z"
-    },
-    {
-     "title": "أسعار الذهب في مصر بختام تعاملات الأربعاء.. عيار 21 يسجل 5900 جنيه",
-     "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQQXhBamZVSkNjTzc5d3JRZExXVW1HYW44VERCdlVHbndCRUdSVi1qQXNrNnpNc0hGUVMzMkZ2ZG9XMWNESjJWNVptWi1peENLWVliRVFab1h3OGw5OURPaWNXZ2pmLUxsNHhaRmE1b1BOR3hCUXpwMHk0S2I0cUhLdnI1SnM4d3NSU3dIekhqdzRTU01OS09idlJGQnlPYXdzTnd5X1F6MHVFTTEwTF8ydHZUODdWb1F3SmlkMEVYQVRNWXBtZFhndTNUSnRhQjkwUW9RZTdaSmlxMV9HMEF1VnhxdTJDQl9OaXJYWTBFSGltbDhaUVoxc1k5N0lOVV81T2tTX2NBR29keHZLMGtvMl9xdEwwbjlNNHptdlRfNml1UFVSajNwVHpXb2Ywa0lkN3NFbG1GMk1WeUN0WXhtbXpBanRyM0F1MjNYVDRwZGhBRDAwX2p4Njd2eHhNY3NhOWdxRG11YkNZRkRscTZXNm91RHV6Ymk3VVNlYXB3VURzY3FsME4tb0NjMzc4eFA0Z0gtd3pSM3UwRjM5UXZXTDZlLTNzUUNTLV8tQWJGXzRXWmd4bnZFM3ZRSUU3bWkx0gG7A0FVX3lxTFByYVRPRDZ3aXBjUUJtV0hSYWt4VWdiTXFvTTVyNzNGYzUtWFQtMjcyb1ZUcXpYd1NSZTVaYURFVm04NDZTbHdsRjlHUllKaXd0T2dHV1ZpeHpITzJuY0FsbmcxaVBGTklUY214cXV2cWJuZXM3UnNPUVRUOE9YMTJfcGE4cXVXM1JaRjdGY1lGMVAwQ0paU3VsYjZEbmg4cXpMRkw2ZGE5eDR0ejBjVFRncDVNYW9TM2FQQi14RjNZRHlLLXFFZGpDT0VlX3hNQ2VTb0ktOG5VQVdtZTNXV0hmSVZHZmptRUVYRE82YThBdEsyRVhhRDhiNllOX3pkdS1ybUtNcGRRRmpMMWdTSG0weWV2NzVUYzZ6czBPX3RxN1B0Wm9lYnVMUWs2RklkbGlTQmN4c0Z2M25pMDc1VFRUZU1GLUFNVXZIalp5TFIza0lFcUVvUlFNdS1YdzJVeXBYalpiekR3aThIRWg3dXVjc0d3b1pJQ1MwX0wwbW9mUUkxNW1sX2RQc3hlbmVCUm5IWUthMzhHTlZ5Z0pyTHQzeHAxUXVOYmZ1cWF2VVRGN0FTLWxFcFlaUUhr?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-09T16:12:00.000Z",
-     "seen": "2026-12-09T16:28:49.810Z"
     }
    ]
   },
@@ -1399,10 +1401,10 @@
     },
     {
      "title": "شقق الإسكان الاجتماعي 2026.. طرح 1152 وحدة سكنية تسليم خلال 12 شهرا",
-     "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQQ05sYUEyTUE1c3BwUEMxZ2dHMGRxMTlUYXZLaG8xaFVRZno1bjF4elZ5LXhHeU1iazBBbWc3dDNfekJpZXRBdDBHdEM4Vkp5TjF1ZjZ3b1ZMTkhxZUtTWHlYNDNFai1lZUFzQUt2OEtuSFhwRG5zRFJudEJPUF92Z3ZWR2dXRXN0NDRyTlg5NnBoME4xOFVoQVJwLTExQWFjOVBjR1h0dTN0WEZSRTZYdnA0V0NNYjFudzUxVnkwM2xPd3cySUNWWm1VY2NIZUJ2XzZqN3FRVUhZM2NIYVQ1dHhnblV5VUt0MnZzSHVuMnliOFFJZVFmRllxNWhPeTNoSDg3UWc0QWRmUVJaUFEwUm5sY2V3TGFDNDBKWHFzV3I5UjNfaUdrSWJNZ1lCeHFCdzJIdEZqT20wU0RhN0VYMGxKRm1XSnFvVHpORUNhSXhEWjBwc3FIOEpPU1NKcXd2WEdhM0V6aVk0YzRQbkRxeFpjc05HR0J3eEtILXpXVi1xOC13NUFrbnlFMTVoQVlBMi1ueUdTdThLWE1aYXdrSy1hNmcwTU9hVWZQVkNpV1BOSzdCRDY3b0l3VmhvQ2x3UDNYQmxsT3E4X3hUMDlsOU5iZlEyUQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxOMzF6UE9iQVNDNFBnUWw5emlvV2x2UWZ4M1RxaE8tYVVjOHpKRFB1UzlkRHZVRUcwUmN2NnJqMjVpcEJSbWttQ2VjaUF2SUNjbHVVSXZmWmtPSWc2YnljZkZIRHlDQm02eVhWTjNwNC1tY3VPS29jSWpBVGFXeWM3bnVVWVY4RlVhQWM4eG9fUHpxVHk2c3B2WjFSbXNZOWtKVlFzLTM5eUJab3RYZTc0ajJjZXZ1Qm8zZEcxUTRSZS1oQ19ObUwyQVFsWHhteno4b0lZV0l3QlZSVnMtcUg2cVhVSzdEcDlnLVVqS21zeXQ3UDNzQWlHRUtDekI5VU56dDBuVThFbUlkaENvbjI0cElidlIxbVcwaUVEN2twSDVlQzRIaFU3TlRpZFlfWExSQ3E4UUlORnpYYkgtbzJLbjBPMFBwalNCU1J5clNNbnNicVZoWmxHV0RMSl9BOV83aUJMODNnb2JnYWNPcjUwdk5DTW04aEpYbkdVZlVsTEFmSjdRV1NDSm9OOUUxLThnX1I0Wnk5M1lMN2JwaFNQZ2Z1d3FhZWE1RW5oODRmSnUxQVFPeEZ4S2JTVFp5SnNWaUJQdVdNQ3prWkdmUnVTRFJ6Q1kwWlpBQmNN?oc=5",
      "source": "الجريدة العقارية",
      "time": "2026-12-09T14:32:27.000Z",
-     "seen": "2026-12-09T17:58:49.997Z"
+     "seen": "2026-12-09T18:18:50.040Z"
     },
     {
      "title": "الضرائب العقارية: حوافز ضريبية مستدامة مدى الحياة للمواطنين الملتزمين بتقديم الإقرارات العقارية",
@@ -1721,7 +1723,7 @@
      "seen": "2026-12-09T18:08:49.534Z"
     },
     {
-     "title": "لأمم المتحدة تحذر من تداعيات سياسة ترامب للترحيل",
+     "title": "الأمم المتحدة تحذر من تداعيات سياسة ترامب للترحيل",
      "url": "https://www.skynewsarabia.com/world/1910165-%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%84%D9%84%D8%AA%D8%B1%D8%AD%D9%8A%D9%84",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-09T17:52:49.000Z",
@@ -1818,6 +1820,13 @@
    "title": "تكنولوجيا",
    "items": [
     {
+     "title": "براءة اختراع جديدة تُبقي فكرة آيفون الزجاجي بالكامل حية لدى آبل",
+     "url": "https://www.tech-wd.com/wd/2026/12/09/%d8%a8%d8%b1%d8%a7%d8%a1%d8%a9-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d8%b9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d9%8f%d8%a8%d9%82%d9%8a-%d9%81%d9%83%d8%b1%d8%a9-%d8%a2%d9%8a%d9%81%d9%88%d9%86-%d8%a7%d9%84/",
+     "source": "عالم التقنية",
+     "time": "2026-12-09T18:15:10.000Z",
+     "seen": "2026-12-09T18:18:50.040Z"
+    },
+    {
      "title": "واتساب يطلق ميزة «تنبيه الاحتيال» لكشف الرسائل المشبوهة.. كيف تفعلها؟",
      "url": "https://www.tech-wd.com/wd/2026/12/09/%d9%88%d8%a7%d8%aa%d8%b3%d8%a7%d8%a8-%d9%8a%d8%b7%d9%84%d9%82-%d9%85%d9%8a%d8%b2%d8%a9-%d8%aa%d9%86%d8%a8%d9%8a%d9%87-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%8a%d8%a7%d9%84-%d9%84%d9%83%d8%b4/",
      "source": "عالم التقنية",
@@ -1829,13 +1838,6 @@
      "url": "https://www.tech-wd.com/wd/2026/12/09/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%87%d8%a7%d8%aa%d9%81-mate-air-%d8%b5%d8%ba%d9%8a%d8%b1-%d8%a7%d9%84%d8%ad%d8%ac%d9%85-%d9%81/",
      "source": "عالم التقنية",
      "time": "2026-12-09T17:45:00.000Z",
-     "seen": "2026-12-09T17:48:50.366Z"
-    },
-    {
-     "title": "هواوي تختبر شاشات بأحجام جديدة في سلسلة Mate 100 بمقاسات عريضة",
-     "url": "https://www.tech-wd.com/wd/2026/12/09/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%ae%d8%aa%d8%a8%d8%b1-%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-%d8%a8%d8%a3%d8%ad%d8%ac%d8%a7%d9%85-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%81%d9%8a-%d8%b3%d9%84%d8%b3%d9%84/",
-     "source": "عالم التقنية",
-     "time": "2026-12-09T17:40:02.000Z",
      "seen": "2026-12-09T17:48:50.366Z"
     },
     {
@@ -1851,6 +1853,13 @@
      "source": "عرب هاردوير",
      "time": "2026-12-09T16:21:00.000Z",
      "seen": "2026-12-09T17:58:49.997Z"
+    },
+    {
+     "title": "خسائر واسعة لمجموعة ترمب الإعلامية مع تراجع سعر بيتكوين",
+     "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxON241TlZEN1dzczlwZTVEbmVBUG0wb1JreFZ1ZGZSTFpuajdRTkhNY1RtN1NnOUloeENhMVRiUjl6N2ltOS1OSnNPWmpCb19Qc0Jqb212eGNCT1RhXzVKWk9uWDV6TjNJTEtmaUg3dmtmd21SWTA4bEsyTFpJZWhIc1RtOHdCdmx0NXppRHR0S084dkk4b1lRbnZMV204aUJ5VEVHQ2dabmhhWGJFQ0xzRW9OSmFLZnU2aV9lUlY4cG5PcE1ZYjBob3pRbnNGMWwyQ0xEX1FaWUYxMENUMnVqQ3paS1BJVnctVk5adEFjbXN4Mk4wR0pWTi1WeVppTU1IWGlySHFFTnJmWm9qZXJWTXRFaXpZQUoyLXc2Yk5rOHk1YzdMeWsyZjQzdUNqZnhBSk5KcUJfejFUQ3dkN1pzUWlOZ21MZTg3Tm03bUJGTG9OdGJLcWpqSDI0QlV6a1py?oc=5",
+     "source": "الجزيرة نت",
+     "time": "2026-12-09T15:49:45.000Z",
+     "seen": "2026-12-09T18:18:50.040Z"
     },
     {
      "title": "لماذا أثارت صفقة «جبل الزيت» جدلاً واسعاً في مصر؟",
@@ -1904,18 +1913,11 @@
      "seen": "2026-12-09T16:28:49.810Z"
     },
     {
-     "title": "في 5 ساعات.. الذكاء الاصطناعي يكشف عالما خفيا وراء نبتون",
-     "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOeHlMVHEyYVZHTnUyNXAzVEtWYVN5REdaYzNzTEZmU1E3WHp1MkF3ZXg4bXdMeWQ1MFpUUE02UGRJZ2JzRTJmNmlvVXV2bnlGMVYwWnBNRWZQRnlYOGd0M0prLTVwVlpFUTFpM1NJdVRDWFRrNW15OUpLOFZuWUF3SUZZdUQybVJib1NtY0ZUdVA4eG9HZkNoU2ZuMG1sQWVaRHlER3NCRGF1MnFsYjBHRkZyamVCRDFaQUtPYmxmT0VISFNIUHRCdlFjSmtkaXAyUHFlMkd0bzM4S0Fmam1KaF9rVHRrVk5xcnV1al9YVkZPeEdPV2JpZUVFU1VYOE43UW1zSWhzZXAxNU1EUzJaVzhpWVZVelJsMkItSEFvSDFvX3BtUngzLTRHTnJFMmFOQzJfRThxSDE2ajhjb0ZnSzl6bjJfSE5fRk4xS0MzWkthUU9JUDNCYQ?oc=5",
-     "source": "الجزيرة نت",
-     "time": "2026-12-09T13:45:30.000Z",
-     "seen": "2026-12-09T14:58:49.620Z"
-    },
-    {
-     "title": "ماذا بحث المصريون على جوجل في 2026؟ كرة القدم والذكاء الاصطناعي في الصدارة",
-     "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOMHYxSzZJakdGTS1SRFlLTDREWVlSbXo1WVlGdXdHRFgxS1VkRTBpRnFHaGIzNXNLajk1UGU1VXltS1pQd01CWlhtZWUwMUJPY1U3cThnNjQxTzIxM0d0X0R1eGk4NmFmNWo0YnBXZXZ6QW02MUI0dVJPcTZZUU53Ukx6M0wxejRtZGhRSXZ5dTV2aUhwZWJpNmNYamo1SUpwZ1N2MW5KVUZQeGZxMlNCSzRhemNlY0FaWm1NbE5XZWJDSTdIM25QblNFSkxKa2ZkcG1maDhPN0FGdm56NkZIczdnVnphM09TcXR0QzNHQkQxeFN3a29oeXhTVU9TUjhjemhsOTRDZXFWNW4ycFdjazN3azk4bVNxSG5zcWsyOV9FaDhuTnJ5bDZOTW5sM2tZU2o4MDdqTkR0LUVfYUNMNUZrZDBKRklsRkExWWlIQ2tzSTVJODVyV0xmakVTRmt5WTRXeklxRVlEVjl1bjV2M21JWjRBUlFoLVk0WEZyVDhKRlBJYjNVZzFucXFZYXplbndGb0hhenRjV1l5Q1Rqa1o0TdIBngNBVV95cUxNN0N5Z2RValZIeEtUV2ZRZjRMQ1MtdDJDaEpnb3U2WXZhLUZuM0lIaU1kZm1XOVdTQVJNVnFLZTRoREk0RXVCdTU3QWNFeGpmN1dtbG9Tb1lEQVN4ZWpxcnluT0xmbXVmb1RjWENBbU5kb0JZMnROSkNCTGhFVE5mdWFzbG9mMkdlSTNzVTA2N19PTFZMZVA1YTdNQWg0bl9wNW5EY3g3anVSTkg3eUxwYU13T3F4T3BZVEQ1dVlmQnFwV18xTFNFSUZVZHhXQ2ttbDdDaVlQcVcxR0xMSF9MSE5pWUpmMWR6b1NJQjBPS0RLQ2dlSmxYTjBVUjNHRTlwLVNoclFMZE5mRmZ0aTVCUHFkcGtJeUxOSE5QRWgxM1Q0N3pSNWwta3d6QV9rX1RWUFdhQkd5ZENic3Z2WGY3UjgyUG1mZ3ZRNndwSmw1MERDbXNUN3pnSnRHOWtEQlFwQUhxNTN3UmtUSDE4VEFfQXNseVdpRHY0aW9kUjN0cldMSXJIMF9EUnpPRXUwRTFSUjZMZzBiVW5BQnRGRkE?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-09T13:37:00.000Z",
-     "seen": "2026-12-09T15:28:49.909Z"
+     "title": "العراق.. حظر لعبة \"GTA 6\" وسط تحذير رسمي من تداولها",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVS15UmhxWUg5X3YyM3lXbjJHcDg2dDFoYnNEeXpzRXdLT3FSQ3dQNC1oc2tjOEJad3BvSmFQUy1naHhIeHZGY0dneXMzVkNDRVlLbWNJdkV0X29DM0cxa0RXWm9LTUljVE1oNzRDSUxXOVlwNjh4TGF0aWRjeEFiTkpETmZ3Z2ZSVG5GamtjWHBNVzcxSkE?oc=5",
+     "source": "CNN Arabic",
+     "time": "2026-12-09T14:04:38.000Z",
+     "seen": "2026-12-09T18:18:50.040Z"
     }
    ]
   },
@@ -1923,6 +1925,13 @@
    "id": "sports",
    "title": "رياضة",
    "items": [
+    {
+     "title": "عالية الخطورة.. إجراءات استثنائية قبل ديربي كتالونيا",
+     "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxNa212cFdFUG5TX1h6dEs5bjZadnJON1dkRDFOZ0t1X3dTbUVLT1gtRWxxTkxqYXRsRDVqYmwxeThvdkR6bHo4enU2ajNwbk85UTJnVlFuUjBxaHZxc05kUE9uUVZPMS12Nlh6SVIxRFRWOGlLQjRGYy1BOE5rMTUwR3RLT1JzSjhYaHZnSjl1RG1US0h4NHBvT1BPTkVuQmtKUGtWcTZScXpXd0pUQWVzZGVxQ3c3NGtzOE1CTzhJVk1TN3MwNl9qeGZYTlVPeW85bFZqX3liNjRTQmpxSmxWMlVMbXRFTU5vd0pmY0VOaUJkVHplNjhPVHhiRE0yTlhHQXdlMW5ZU1NHdGJOMmpkbW1FUFZOWU1qMTUxWEw4bWROUlhra25KOThpNkpIcm9RQjg2dkwxWnRtckZWa0xHME1HUWZrZ3gwaXRTZ1JIdE14dFVGN3ZwSTJVeWdZa2hfU0FWLWQ3TEZNRVZOZXVOTlVCU0xnXy03LWl3a2xKWWd2VEJuRjdlaVI4NGFQNmF5cTNkOE1kcnh0LWlXYk1KUFlvUmdMSHZZeGYtcFZyNWQyeVhrT25wbnRkbjVsVlVqU3M1OXY4WmZHdFJDQVIxTEx2eEp5N01DS3lKa2FvZXV4TDRmT3BacTNmeHZEN0pycnQta2RUOS1KZmlxcTZzUUU4SE1rdHF1bWQ0SmxVQnVBQnhud2dPYmhQbzRza0h0dmJ4QkxSZGF0ZDQ?oc=5",
+     "source": "Kooora",
+     "time": "2026-12-09T16:41:47.000Z",
+     "seen": "2026-12-09T18:18:50.040Z"
+    },
     {
      "title": "ما القنوات الناقلة لمباراة بالميراس وتولكا في كأس العالم للأندية الإنتركونتيننتال 2026؟ وكيف تشاهدها عبر الإنترنت؟",
      "url": "https://news.google.com/rss/articles/CBMiogdBVV95cUxOZWpjLWNNMjRGcXFHM3EyVE5RQ2IxX1l2UXFVX1hxWDVBdldMc01HcjZDeU5BT216V0JtNnlmUjF0TEZFQmg3c1lCR3RqcmY3N0piZGk0LTFXa094SzVmN0p6MlZqR1RkNlNJdnpVZzBPcFdjX1JkSUVOU3NCRGlBX3BkdkZXRTRaS0ZRTXhhdUotVDY2VU8wR0V4SDVNbUlZWHRhVGU4OHhMUWtJM1FXakFRc2k3cEphcFpOcEM5a3pqcUhwS1ZkakJVcVF0Slh3dy1GbVpGVlhpQ2Z2U2luYlNYWUhRV21odjA2OS1kYUFsNi14SEY3azN0QTdPYUdVNDUweEIwU2ljaXRCQ0kzMHNDXzJZRE9HQmROLS1haGNfajBtWnNhdURqUjczeGRQaUpMOFJQaS1WcHlObE1ZQlpvWklGa2VadVVBNndCbGJrUG5vVFVHQXBLTVk4allES0ZOVXgyMFMyUGgtclpKY0ZmYnlFeVZDeERtc005TVBTQ3lVaXhza0xtMjEwZ1hHT1ZqRkpQTnR2dlM4dE5wNWFiZzc0SWNKbnAyelRUTlYwaTBwNGs3VjVweV9WanBSZThUR3FKVWxYVVM5UHhWNEFQd2x5NUkxTUNOTjRybWhHOXRyZnR4TDNEbnNFbjlXOUZoMGlJYVQxZDdZbUg3dVhOVHZWeW1QUlRxRDdZSEk5TmxuVHdmWjBCYmJFb0JMa3FWT1FFeWpDT3RabFpma214UFd3NDdQMGZ3MVowNGNNMWRsakozbzUxTGFPNU94blI5LXJ4ZHZYcndnMllTRXNTSGtONk43ZFB6M0FIdHl3VEVzTnlXUnNpQUpTWmRJSGhZSUFGYkNmT1BmQTJZWTN6azdJTG1GLXNGSjUxTkl4dENwQ3ZOYXJ0NE1UbFhUODViSGQtRFJ1VUYtZGg4NEhzN3doT2w4aTUzMHA0TFlsbEMxV0NZZk9FN3VWamU4Ym4xZFJnMHJtWFJvUW9Va0ZsQlhJSDhPVks5RzdJOS1VMWtxTWtTSjNaMVFxRGhvYmJXRGUzclBqVU1WcnBSQnROT3pqWk03akRaS2lRLV9QbWNiYUJJbzFsQmdMQ1FJZ1BSUERnTk13UXY5MTR0MGQtMHhMQ1hXT24wemVNYzZueDdjY2hBM1RaY2xHSjVOeVRmVkFIRUlUakIwR0xSd0VFSlFfMm5uTG1Oc19RWHBLbE9XOWw2VlZBbWdFazUtMGc?oc=5",
@@ -2013,13 +2022,6 @@
      "source": "FilGoal",
      "time": "2026-12-09T13:41:00.000Z",
      "seen": "2026-12-09T14:38:49.829Z"
-    },
-    {
-     "title": "\"حان الوقت لأقول كفى\".. كريستيان إريكسن يعلن اعتزال كرة القدم",
-     "url": "https://arabic.cnn.com/sport/article/2026/12/09/christian-eriksen-retires-from-football",
-     "source": "CNN بالعربية",
-     "time": "2026-12-09T13:34:50.000Z",
-     "seen": "2026-12-09T13:36:34.101Z"
     }
    ],
    "ai": false
