@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:39:27.583Z",
+ "updated": "2026-12-09T21:49:27.953Z",
  "minute": [
   "شهدت أسواق المعادن تقلبات في أسعار الذهب والفضة محلياً وعالمياً بالتزامن مع قرارات الفيدرالي الأمريكي.",
   "توقعت مؤسسة فيتش سوليوشنز عدم زيادة أسعار الفائدة في مصر خلال شهر ديسمبر مع توقعات بخفضها مستقبلاً.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.8-flash",
   "key": 2,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: The operation was aborted due to timeout; gemini-3.8-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-09T21:39:27.583Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-09T21:49:27.953Z"
  },
  "markets": [
   {
@@ -32,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5858,
-   "change": 1.61,
-   "asOf": "2026-12-09T21:32:31.000Z",
+   "value": 5861,
+   "change": 1.65,
+   "asOf": "2026-12-09T21:39:56.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -43,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6689,
-   "change": 1.61,
-   "asOf": "2026-12-09T21:32:31.000Z",
+   "value": 6691,
+   "change": 1.65,
+   "asOf": "2026-12-09T21:39:56.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -53,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 5021,
-   "change": 1.61,
-   "asOf": "2026-12-09T21:32:31.000Z",
+   "value": 5023,
+   "change": 1.65,
+   "asOf": "2026-12-09T21:39:56.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -63,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46867,
-   "change": 1.61,
-   "asOf": "2026-12-09T21:32:31.000Z",
+   "value": 46885,
+   "change": 1.65,
+   "asOf": "2026-12-09T21:39:56.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3859,
-   "change": 1.64,
-   "asOf": "2026-12-09T21:32:31.000Z",
+   "value": 3861,
+   "change": 1.68,
+   "asOf": "2026-12-09T21:39:56.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -84,9 +84,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.81,
-   "change": 0.23,
-   "asOf": "2026-12-09T21:38:10.000Z",
+   "value": 58.83,
+   "change": 0.27,
+   "asOf": "2026-12-09T21:48:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -124,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 70.48,
-   "change": 0.46,
-   "asOf": "2026-12-09T21:38:10.000Z",
+   "value": 70.5,
+   "change": 0.49,
+   "asOf": "2026-12-09T21:48:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -145,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0891,
-   "change": 0.18,
-   "asOf": "2026-12-09T21:42:11.000Z",
+   "value": 1.0898,
+   "change": 0.24,
+   "asOf": "2026-12-09T21:49:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -177,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 50014,
-   "change": 5.74,
-   "asOf": "2026-12-09T21:42:32.000Z",
+   "value": 49915,
+   "change": 5.53,
+   "asOf": "2026-12-09T21:49:59.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -420,6 +420,9 @@
     20796,
     4
    ],
+   "g7n0iv": [
+    20796
+   ],
    "pltlzq": [
     20795
    ],
@@ -594,7 +597,7 @@
     "n": 1
    }
   ],
-  "total": 63,
+  "total": 64,
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
@@ -1191,46 +1194,46 @@
    "title": "مصر",
    "items": [
     {
-     "title": "محافظ قنا يبحث تقسيط ديون مستأجري شوادر قرية هو وتخفيض الفوائد المتراكمة",
-     "url": "https://www.cairo24.com/2544199",
+     "title": "نبيل الكوكي بعد التعادل أمام الزمالك: نقطة أفضل من لا شيء.. والهدف المبكر لشيكو بانزا أربك حساباتنا",
+     "url": "https://www.cairo24.com/2544198",
      "source": "القاهرة 24",
-     "time": "2026-12-09T22:38:02.000Z",
-     "seen": "2026-12-09T21:39:27.583Z"
+     "time": "2026-12-09T22:47:35.000Z",
+     "seen": "2026-12-09T21:49:27.953Z"
     },
     {
-     "title": "ضبط 3 أشخاص بتهمة تعاطي المواد المخدرة في أحد شوارع الدقهلية",
-     "url": "https://www.cairo24.com/2544197",
+     "title": "وزير الخارجية الأمريكي: هناك تعاون بين سوريا وإسرائيل.. ومن المنطقي التوصل إلى اتفاق أمني بينهما",
+     "url": "https://www.cairo24.com/2544203",
      "source": "القاهرة 24",
-     "time": "2026-12-09T22:29:57.000Z",
-     "seen": "2026-12-09T21:39:27.583Z"
+     "time": "2026-12-09T22:44:23.000Z",
+     "seen": "2026-12-09T21:49:27.953Z"
     },
     {
-     "title": "مباحث بنها تسقط موزع مخدرات محكوم عليه بالسجن 10 سنوات في ضربة أمنية لتجار السموم",
-     "url": "https://www.cairo24.com/2544196",
+     "title": "معتمد جمال: مش بقدر أغيّر أي لاعب لأني معنديش دكة ومش عايز أظلم اللاعبين الصغيرين",
+     "url": "https://www.cairo24.com/2544202",
      "source": "القاهرة 24",
-     "time": "2026-12-09T22:29:22.000Z",
-     "seen": "2026-12-09T21:29:27.230Z"
+     "time": "2026-12-09T22:42:18.000Z",
+     "seen": "2026-12-09T21:49:27.953Z"
     },
     {
-     "title": "نائب بالشيوخ يقترح خريطة وطنية للوظائف والمهارات المستقبلية حتى 2030",
-     "url": "https://www.elbalad.news/7211945",
+     "title": "الاستعلام عن شقق الإسكان الاجتماعي 2026 بالرقم القومي خطوة بخطوة",
+     "url": "https://www.elbalad.news/7211949",
      "source": "صدى البلد",
-     "time": "2026-12-09T21:39:17.000Z",
-     "seen": "2026-12-09T21:39:27.583Z"
+     "time": "2026-12-09T21:48:39.000Z",
+     "seen": "2026-12-09T21:49:27.953Z"
     },
     {
-     "title": "وكيل اتصالات النواب: حوار الرئيس السيسي مع الشباب تناول قضايا جوهرية ترتبط بمستقبل المجتمع",
-     "url": "https://www.elbalad.news/7211940",
+     "title": "تأكد غياب مصطفى العش لاعب المصري عن مباراة الفريق أمام غزل المحلة",
+     "url": "https://www.elbalad.news/7211956",
      "source": "صدى البلد",
-     "time": "2026-12-09T21:39:06.000Z",
-     "seen": "2026-12-09T21:39:27.583Z"
+     "time": "2026-12-09T21:48:04.000Z",
+     "seen": "2026-12-09T21:49:27.953Z"
     },
     {
-     "title": "أمطار ورياح تصل إلى 50 كم في الساعة.. المتنبئ الجوي يكشف خريطة التقلبات وتحسن الطقس الجمعة",
-     "url": "https://www.elbalad.news/7211937",
+     "title": "البطاطس تحت قبة البرلمان.. تحركات برلمانية وبشائر بشأن تراجع الأسعار بهذا الموعد",
+     "url": "https://www.elbalad.news/7211958",
      "source": "صدى البلد",
-     "time": "2026-12-09T21:37:56.000Z",
-     "seen": "2026-12-09T21:39:27.583Z"
+     "time": "2026-12-09T21:47:56.000Z",
+     "seen": "2026-12-09T21:49:27.953Z"
     },
     {
      "title": "الخارجية: اتفاقات مع ألمانيا لتوفير فرص عمل للشباب المصري المدرب",
@@ -1268,6 +1271,13 @@
      "seen": "2026-12-09T18:48:50.238Z"
     },
     {
+     "title": "وزير البترول الأسبق: أتوقع تثبيت أسعار الوقود في مصر حتى هذا الموعد",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1reDBRa0VVOWE4YUVnaVZESGRJWWtXdDVaNko2VndMcFV6OTRYZ1lTcXlWTDM2X1JMZmpTdkpsVVNMZ3B5M2xRaVdDdE9WeXJvWHUySzA0YmwxTy00Skdz?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-09T19:42:00.000Z",
+     "seen": "2026-12-09T21:49:27.953Z"
+    },
+    {
      "title": "حماية المستهلك: تلقينا 21,944 شكوى خلال نوفمبر وإحالة 1,043 محلا للنيابة العامة",
      "url": "https://www.vetogate.com/5787923",
      "source": "فيتو",
@@ -1281,13 +1291,6 @@
      "source": "الجزيرة نت",
      "time": "2026-12-09T17:15:28.000Z",
      "seen": "2026-12-09T17:18:49.475Z"
-    },
-    {
-     "title": "ما النصيحة التي قدمها الرئيس السيسي لطالبات الأكاديمية العسكرية؟ | مصراوي",
-     "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxQSEVKdEdLeGpLVzZ4NXR2M25rd2VxT0pveWk2QXA2ZTVPVnlqNmhlQkcyNG9mM0paalBKbnFCNk5OQ3MxTEt2czZJLThSTFoxTjBLSWpISjZWUXNlYjBwVXVwOEwzalQzQ2ZLVzlya0h1OWQ4RlBjZkp5UllrRjFtUUpwcjc3ZGVaSUswMmdsOFJnUUxfVE9kVGstTzRpODZKNUVuWnh6QUxYOXRvR05mcmxvN0hkRWszTHk4ZzlCYm43bHFQNldqNUxONktBQXVmNTRHQjNWTktMaldvSEpZY08wQWxGSWRjRzdPQ3JpN3VIbGtkYWxwcWNMOC1ia080LV96QVF4MUJOZlZObUFNY1ppSUlkWGhHMnNVVTBSRlVjR2NESHNRQUljYVhqNmhIN3J3THg0YzBZX2puRF92Si1vZWFWanpMYlZRN2llbVA0MjhQeHo1WFY1SnBEVENhRDZCU3VDR2tmX2VIZ0VEM20wbU94TVpMcmktcWVoSjFpdDhTREhoMnM2bXRCRGRvSjZfMFVDZVdXYkJTNjJjNDhDMFh3dGx5RGo1TGJHem9QQlp0eDZuQ05iNlJUZWktTjNaOTYyVHJjeVVFaVJDalVEZDI1c2hRVzYwRUpyRTgyamI2MXJWWWs4TXhwTnlIYlhMTkxmSllFY0dUSksyTnNNam5odUZoUDQyc1JUdDVoZw?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-09T17:13:00.000Z",
-     "seen": "2026-12-09T18:58:49.751Z"
     }
    ]
   },
@@ -1295,6 +1298,27 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "استقرار الأسهم الأمريكية في الختام بعد قرار الفيدرالي",
+     "url": "https://alborsaanews.com/2026/12/09/2012589",
+     "source": "البورصة",
+     "time": "2026-12-09T21:29:09.000Z",
+     "seen": "2026-12-09T21:49:27.953Z"
+    },
+    {
+     "title": "بنك الكويت المركزي يرفع سعر الفائدة 50 نقطة أساس ليصبح 4%",
+     "url": "https://alborsaanews.com/2026/12/09/2012586",
+     "source": "البورصة",
+     "time": "2026-12-09T21:25:25.000Z",
+     "seen": "2026-12-09T21:49:27.953Z"
+    },
+    {
+     "title": "سباق الطاقة النظيفة.. “شمس الصناعة” تشرق على 120 مصنعًا فى المرحلة الأولى",
+     "url": "https://alborsaanews.com/2026/12/09/2012486",
+     "source": "البورصة",
+     "time": "2026-12-09T21:23:37.000Z",
+     "seen": "2026-12-09T21:49:27.953Z"
+    },
     {
      "title": "ما مصير سعر الفائدة في مصر بعد قرار الفيدرالي الأمريكي بالرفع؟ خبراء يوضحون",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FNGNCYXJKRHh2cFhzY21CZDYwLUNBNXdrWnE0OThUX3JDSzdpVk9pNDJhRlNYb0JiaDZRWlItQ2xHQ25XdWxreXotR0NmcEwwVGQ0VU1YZlFoQ2x5VlV3?oc=5",
@@ -1374,29 +1398,6 @@
      "source": "العربية",
      "time": "2026-12-09T20:45:00.000Z",
      "seen": "2026-12-09T21:19:26.693Z"
-    },
-    {
-     "title": "“فراعنة” للتجارة الدولية ترفع صادرات الموالح 30% الموسم الحالى",
-     "url": "https://alborsaanews.com/2026/12/09/2012170",
-     "source": "البورصة",
-     "time": "2026-12-09T20:21:45.000Z",
-     "seen": "2026-12-09T20:49:26.585Z",
-     "impact": "يعكس فرص النمو للمستثمرين والعاملين في قطاع التصدير الزراعي وال حاصلات المصرية."
-    },
-    {
-     "title": "الدولار يرتفع عالميًا بدعم قرار الفيدرالي الأمريكي رفع أسعار الفائدة",
-     "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxQUTNnY0wxUUhPWWQtdnQxN3Y0ZHN6V3ZlY3h4U2VCbE5KWUp6MVR6alVUbmtHOFNSVUZtLURucWpGcEV3MW5tZWtEWjRFNTdXZVNTWnNiVWZVcG9VMzhoQy1HUmtrM3dfb2lDMGpSMlJSVEpwcVhFYnhDVHNoa2tXMTlNWnpFUGk5ZVE3NnRJWE9ySFZtcUFTc3NRS2NqeWIzSFJicVphbkVHOUM1MldqNlFFSGVPWHFESVVya1F2YkZRZGdtSjBla25FZ3Y4ZGl6UFBncHJXenRkUUFKS0hIeTBKRG1acHRPNkszQzdER3VrTXgtbVluVFZoZVI3ck1vU1pUZjBhTS0yby1SYzdESWZsUV9qQTVuQVhtUS16V05ScVVGYXJ0eTVTTjBfM01OQkNxbENoRkZXalRiTGdEekxvT2praURPc1RYRzFfcTEzYXF2ek5YWTA5M1Foc0JoWjJfUE1ZbFFIQVNpYldfekhNMWxGSlczSkYwWm55NjJtMnY5U25Sb1p2YTVkZ3Q3eW50bkM5REZDVEdiQW91UjZ0WGpUTmJxd015blRERHJDLTFLSUVBcW9hTjdGMkdnUnVIN3J3ckRHR1dNcUloSlhPYkJiNTZYYkZVRzJtMHFRRFFJbUFwcGtrWW1nbjhhR2xMLU8yZWV2UjdxM3Q5Uy1HTHJGaWtZZjRnSFg1dzNTaTdhT3k0aTdfUVNRY1Z6S0drSU03RVhyN1Y0S2xnNExiMUJxN1pVUmlhVmFrWUM2Sm00Wl9IV3ZlTG1TUG9HZFhqVNIB2gRBVV95cUxPNXBTbzJraDVXdXMzWXM0WnNpUjBlZGRwWG0wdXRhZmthT0VuVElieTdSOTlKRXJiRFM2a1hWTWd1cnVNd0kycGlhRHliMl85aVNEQ1N2SjJYZUIybVBIQlFaeDlqZkxmZGh6NzRRaV9YQ0t2cjFpMDFLaUJvNlVpY2NDVzlPdW9WM2VMX2xKM1RuN2xlN2FueURVMkRZYVlSWk9maDhLLTZMRzNmOE5TbHFGRERUNzF3ZDkwNUVHdmdVUWRCR05yRjJNdkVtMktrRUtCNnN6Zk5OMGItUkFyUmcwQ1Yxam11RTd5VmNEUmt1a3Q1SkpzcTFROGlsMWN3MHBNQXpPZ0gwb1N0OHRYRUd2bWxOalZvRmhfRHVqVXZpUS1Za1ozdlJUajJlNldoa1lGbFZqd2gzeGQ4YUtDbnhkOFMwbTdxNl9pTHFaN0FnZFR2LU5vZl9SNUdtYjVZMW1CdTY3cGFhNHdIMjd3dmRidDZOazhWWnRlWk9nRHI5bDhtVnlCWEo2OU9lMHRCLV8wV3VxcTVlbUpRWVdYOXNDc2taMmpTaFBuWDBNRUtScVNKaWxuQ0FWRzVyVG5uN1A4NHRyajhfUGpYWGN5Y3JSZVo5TzFhNUREc3FzcUFVdlNPeTlldlZNdGVTYk9vcUZzR2JOZzFlQjQzMlNQb2VOSldJRjQyb1AzNWhCQXJJbDBqSUl4OHN2OHJiRGRrVlZhNUY4Y2xDbWV1OUJCdEs3NnVjcm03aHRWSkVfSjBxRDRNVkk4SXZtSTl3Vi1zWnhzeThBenZIdw?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-09T20:01:00.000Z",
-     "seen": "2026-12-09T20:19:26.518Z",
-     "impact": "يهم المتعاملين والمستثمرين لمتابعة تأثير قوة الدولار عالمياً على حركة الأسواق والتجارة."
-    },
-    {
-     "title": "أسعار الذهب اليوم الأربعاء 9-12-2026 في مصر.. بكام عيار 21؟",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BUTZuSkxwc0FnMDB2VV93dTFodmxtQVBKdHAza0w5Q0lwc3ZqRm5EUXpzVmQtbzcwMU8tUE1Bc1BTSDZhNWYtZGliWXYxX3pORUJEMklR?oc=5",
-     "source": "بوابة الأهرام",
-     "time": "2026-12-09T20:00:00.000Z",
-     "seen": "2026-12-09T20:09:27.181Z"
     }
    ]
   },
@@ -1524,6 +1525,13 @@
      "seen": "2026-12-09T18:38:50.119Z"
     },
     {
+     "title": "أحمد خالد ممدوح: الذكاء الاصطناعي فرصة لخلق وظائف جديدة وتعزيز تنافسية الاقتصاد المصري",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9JeC1OQzFFbFBmS3VpbWlpUE5xRWFMZzI2NzFrS3VGek9Jbmg4NU51NzM4dlNtZ1U2bmZlVDZXX2FXTlV4?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-09T17:14:18.000Z",
+     "seen": "2026-12-09T21:49:27.953Z"
+    },
+    {
      "title": "خبير اقتصادي: توطين صناعة الأطراف الصناعية يدعم الاقتصاد المصري ويوفر فرص عمل",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WYll2czNmbUowQ2M2RGxEeDBFYVZKd0hfOUVVbXJFbmFCZnhjbUZfTEZpUl9kSjBmR1czQ0dXZzF6STRTRlhIUGk3ajdtUGgtaTdrQUlFcU9KOHhz?oc=5",
      "source": "الوطن",
@@ -1599,13 +1607,6 @@
      "source": "جريدة الدستور",
      "time": "2026-12-08T23:11:28.000Z",
      "seen": "2026-12-08T23:14:00.262Z"
-    },
-    {
-     "title": "«صندوق مصر السيادي» يفتح باب التوظيف لشغل 3 وظائف قيادية واستثمارية",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iSGlOb3AxVXMtd3h4ZmdyeGJaZjhiZWNmMW5Rci1ER09GV1B2eUJ4NTZ1eG9IMWZPTmdLUmZjM01aWnV2SUg5eTd3?oc=5",
-     "source": "بوابة التكنولوجيا المالية",
-     "time": "2026-12-08T20:03:03.000Z",
-     "seen": "2026-12-09T06:56:13.387Z"
     }
    ],
    "ai": false
@@ -1829,6 +1830,13 @@
    "title": "تكنولوجيا",
    "items": [
     {
+     "title": "ما هي لغة Neuralese التي يتحدث بها الذكاء الاصطناعي سراً؟.. مايكروسوفت تحذر",
+     "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPaHZzV0E0S09iNVU4N05vWGxvWF9EUWVwLU9mMkRlLWV5VlNmZFpiOW9JQTRIOF9OZ1Zpa3RmV3NwX19jSjdtbmNkMkU5VHdCeGRRRXhJamRMcUpZaHp2VkkwalpFYU5VVG9YeWZGbEhCckFjMnd3YXVkSXJwUDNSeDR6RkNyNzlSSVFMQ195SlhKXzBVaExGVjBvT1pwNTBJWUY1djBXM1EycEduMTVKMXlDVVdWQTVuWWR2U0tRMEhlaXpWeTllX2hMM0lWb1JOT0xVOFZ1dUEzOHlGMVRMT2xraG53ZUdWWEhvdVVpN2VQVUlmTW5xWDc2dDVJcFJ6Y1hqTnpVTF9ITXZMMWoxU3Mzbm1yR0N5RmpCUXpPbWVTc25Gcm1la2FORER5VTNvbHFsdksxakl1MEJZWFZNQXZSTXdJTFJwZE5Tek9GQ21LenctY3dORTl5T3lXbjZ4ZEI2UGtfSDA4LTUzd1V3RlA1d3d3TTRmWWN1bXNRUjZiMklpMDlhSUY0cWJCbXV1V0J6cERlMlBhcnlQUzZkR2hn0gGcA0FVX3lxTE9wbnVfYmdKcUFrZUtObWdWX0tXQzJtVlJidFU0NmxwcmVBbThJYXM2NE5wVmJjSm9kem1xRGZIUzdrcS1NbXdZVWVIdUw5YXZNSTlkVmttZ2lweXAxV3Q0dE9SWFNYMGdKTTQwV2g0U3Q0a1lmQS1PMVNLdFVFOXNNN0RkZmFDTjJxWXhmalllSlU0OU8xV0tGLU5UOTNsazMyV1RGTTlONGxxNHVpampjb0dXN0hXblNwMW1MM0Fhc0tuM1pta3RfazA4TEMwZjMyZmM4TGQyWV9YSnRWV3BZTGRhTUdGM2VfUDNHSC1SeGhYRUNNZkNXRWJtVmwwb0pUY05VUkVzbmRUVkRQZ0hZMWJqR3RienowYjhsQTlmS0RNblRUVFgyRjdBY01wTkxGTlA4LTVuSGM1R1NWa0V6bVVwUWJ0UTdMb2hyeW9PNWJvUkR2N2ozT2NRMmZPUTlyYm0yUXFfWXhxSWRXSWl2eWhCVkZSWk1GY0pmMVBxMTBpUlFyd2p0QVFYdVc1QUtyWjNoZU5ralRLX1E?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-09T21:00:00.000Z",
+     "seen": "2026-12-09T21:49:27.953Z"
+    },
+    {
      "title": "هيئة أبوظبي المالية تراجع حوكمة بينانس بعد اختراق بقيمة 6.3 مليار دولار",
      "url": "https://www.tech-wd.com/wd/2026/12/09/%d9%87%d9%8a%d8%a6%d8%a9-%d8%a3%d8%a8%d9%88%d8%b8%d8%a8%d9%8a-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%ad%d9%88%d9%83%d9%85%d8%a9-%d8%a8%d9%8a%d9%86%d8%a7%d9%86/",
      "source": "عالم التقنية",
@@ -1921,13 +1929,6 @@
      "time": "2026-12-09T14:55:00.000Z",
      "seen": "2026-12-09T15:28:49.909Z",
      "impact": "يهتم به المتداولون والمستثمرون لمتابعة تحركات العملات المشفرة والذهب قبل قرارات الفائدة العالمية."
-    },
-    {
-     "title": "العراق.. حظر لعبة \"GTA 6\" وسط تحذير رسمي من تداولها",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVS15UmhxWUg5X3YyM3lXbjJHcDg2dDFoYnNEeXpzRXdLT3FSQ3dQNC1oc2tjOEJad3BvSmFQUy1naHhIeHZGY0dneXMzVkNDRVlLbWNJdkV0X29DM0cxa0RXWm9LTUljVE1oNzRDSUxXOVlwNjh4TGF0aWRjeEFiTkpETmZ3Z2ZSVG5GamtjWHBNVzcxSkE?oc=5",
-     "source": "CNN Arabic",
-     "time": "2026-12-09T14:04:38.000Z",
-     "seen": "2026-12-09T18:18:50.040Z"
     }
    ]
   },
@@ -1935,6 +1936,13 @@
    "id": "sports",
    "title": "رياضة",
    "items": [
+    {
+     "title": "هدف شيكو بانزا.. أين موقعه بين الأسرع بتاريخ الدوري المصري؟",
+     "url": "https://www.skynewsarabia.com/sport/1910187-%D9%87%D8%AF%D9%81-%D8%B4%D9%8A%D9%83%D9%88-%D8%A8%D8%A7%D9%86%D8%B2%D8%A7-%D9%85%D9%88%D9%82%D8%B9%D9%87-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%B9-%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-09T21:36:30.000Z",
+     "seen": "2026-12-09T21:49:27.953Z"
+    },
     {
      "title": "شيكو بانزا يسجل واحدا من أسرع أهدف الدوري المصري",
      "url": "https://www.skynewsarabia.com/sport/1910187-%D8%B4%D9%8A%D9%83%D9%88-%D8%A8%D8%A7%D9%86%D8%B2%D8%A7-%D9%8A%D8%B3%D8%AC%D9%84-%D9%88%D8%A7%D8%AD%D8%AF%D8%A7-%D8%A3%D8%B3%D8%B1%D8%B9-%D8%A3%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
@@ -1985,6 +1993,13 @@
      "seen": "2026-12-09T19:08:50.090Z"
     },
     {
+     "title": "دون أي تأجيلات.. مواعيد مباريات الأهلي والزمالك وبيراميدز بدور الـ16 لكأس مصر",
+     "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxQbVZkeGx3ZVhWX1BJN2pmTjJTTVN3R2xUV2hRMHlJQ0hOUmdndmdPMDlVZlRFZ3dOS0VLdkJXaWZlWWpod0hKTFAzLUtXTW5fR0hxcEJjX0FTR25iMlZxSjMyU3J0RnhTcHBoNHVZZnRUbENfLVFsTlVlWTJuYU55eFI4eURoQVVRUXBRZkpHcFpjSVJoajhwXzJfWkktME8yTHZkMHpvcnQ4OGozMlhZNWZUNUdab2FQSTNoNWhwYm1uUU5sVk1IbWk3R1NHMG9RdWFnRU12UHhnQjYwSHVRVzJmRkM5MVk5Z1NOQmF1eXB0RVBPNVpWSlZjSmtqS1J1SkFkaUFkOFlEc0V0SXRzRWVxa25wYmVZMEFKNjczNnNRdndzQ3VvdzFEc05XdUpCOXlfVDVETnZTZTdVT2VOcjdzRk9VRXBjaFlLR3dHV2VmVldrQjFMWVRrR00xQmhpM3dMV3ZMemFadEZCcDFtdGtQTTJ0MFVRRFQ3d29iV0ROX0hiY1FwRHNhOGdlS2l0Z2JlR3hBTjFOTW1pbmxtQkZEQlBlYXRvVWJORTdiUEVub1VVNVZEbm4yVmFINTJqcFI1RkxZaGdWeG5nb1FiRkxmRVh1Nnd6bEtERjdtV0Vjbkt4dDZYR2o3Q1lnVVQ0ZXpEZVZrLWoxcjMzbjg3OEFUT1Rjclk4NnpPY3ZWSzJzZ2E1UjFBQldkeDExQ0lXalRnRzVmWnVBNkR0N1lRYmpBQmFjUVo5T0pYam1YM05CSmtnTE1tdUZ1Zm9OWXZLYmh5bTFFeVlJS0RXLUdWWV9OUmzSAeoEQVVfeXFMT3ZXZWprSTdyVlBSWDFjOHFMV2RheEhfbi1vQjZEcFRSY0NxWmtvUEpQTWRrbk1UNFMtc1E2NlVOUDQ3WkEtTmlkd2hmYmhGa04tdXhuSThlZGYyMGp6RW03ZzYteExWQ3JSbndpR0podTZSMnBrRUZSb0IxR1cxejY2U0J3U1R5bExPbnI1aFgyU3d3cG01TWFUeDBmNmlicnJjMW9GQzNJYTNjdVNoZVVRcFF3RUhKRVV0RFRJOWNheXhwTm9UYUVFdW9SdkEwRG15RXVCaGVqajY2M1BVNjdBdk1Wb0d2VHlvVFBIRTNoc0NZM2tQZmRsQk5HbGhmNnFWNjZpa1dFRVd5al9UOHc4OER1aVUyOHdPbDRkbUlUNW5obnl4S3Bjel8xdmNMWGpGbUhiYlhLRGVPVmFWRTF1SkFqTUNWYzBlYkNWekRnYjJwWXFiUml1RVYxTGozV3NGZ3c0d1ZQNkh3dWctbWpMTnBmNTdqc2Q2RkNGTm5Ia0VQVWdiVENNZXdCQXZuTW5xZk40SFRqS0ZWLUdqbHhqTWxIN1B2UXBWUWdGQUtiODRVc2dqc0xtaFAxWTk4cnRYbzFUbURjdHJHNjVSS25VRU9SS0lHNHZHaVI2UHZENEIxcHpuVzdsTlMtdG1LQ1lmNXJ4bG9yVWExV3RCZHFQbUc0X0xmVW1wRTd0ZEZmRDhBQ3lwQUY4VVFrNXNoS296dThteUZGYktWRUNhbXFGc21tZEFVYTUxS0JidEdBRVNVbUQ1OWVaUEFrV1htMlJvUTV6dEdkaHpRRWFPendHeUR0Y0xMek9R?oc=5",
+     "source": "يلاكورة",
+     "time": "2026-12-09T18:48:00.000Z",
+     "seen": "2026-12-09T21:49:27.953Z"
+    },
+    {
      "title": "الثاني قاريًا.. القادسية يهزم كبار السعودية في معركة آسيوية",
      "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxPY0pLUmZHUXluNnRSSnNjbm4tcWtUTTIySlVFN3ExVDdJYm5YLWk2VDJnbjVoQ0dtaXhqSkV1ZmVSMVcwY0FxUjVtT0JVaTBUUUpET0hkVXN5d1JDdXFvNDFJa2I4bEtBdU5YNFJCNVZ0SFhCZFN1VXhlQjBVeWxYNDVZa0MxZEpVMGd3dkpOS2d2UFhmTmdzdDFXWVdMYlc0UjhVTGtkQWg0aGY0RmtYTHE2QUtBYnh2THlFRHFXS1ZaWkRvRDdSVEJ4T3JsZjQ1SXVIV19fd3NObEFaMWdrd0E3ZFctWk5Yb3o0UFB1RTVrcWdOX0pBY1ZUbzZCTDdWMnA0d0ViSmJ1UWFyeVkzX2pIaXpkMy1TdU8zbGJTRF9nRVN6UDZhY2Rta2NzSllCcHdHX1F3bGhmWjU0S0kta3c1eGJITGR1eU5yUjliVG5Va1NhUTl5WEN0bF8yOTdLeGxZZWNSRE4zcVBsUGFHeEZtU1l1dlVISmlNMUJNc0c1TDUtN3JvenA2bThCVG5BMHp4Z2R3ZDFxOEVObHZ3TG1wM3BXdzNVZUJ1eDJpVnY3ZVVTYUtpbUs0VjBwLWs4cl9TWEZWS3ZCeWpMUlZQaWZQcmFkcVFuY3JBbXFoZGJSLU54ODZ6bnF2V0VUb2tRUC1PRjQtQ1hlNklBTzhJT2o0WG9QV3hwWDNLM29xU0FWS1BjTmpQYzU3NjdXdGxGd3p3QTMzZGprTGZXNEtQak1HYkdvWVEzU1ZzYnJCNTVmRjIyTktXN2QzQW1RZw?oc=5",
      "source": "Kooora",
@@ -2018,20 +2033,6 @@
      "source": "Goal.com",
      "time": "2026-12-09T17:00:00.000Z",
      "seen": "2026-12-09T17:28:50.007Z"
-    },
-    {
-     "title": "منها زيادة عدد اللاعبين الأجانب.. 5 قرارات هامة من اتحاد الكرة السعودي",
-     "url": "https://arabic.cnn.com/sport/article/2026/12/09/saudi-arabian-football-federation-increasing-the-number-of-foreign-players",
-     "source": "CNN بالعربية",
-     "time": "2026-12-09T15:59:02.000Z",
-     "seen": "2026-12-09T16:08:49.700Z"
-    },
-    {
-     "title": "الأهلي المصري يصعّد ضد كريم شحاتة بشكوى رسمية",
-     "url": "https://www.skynewsarabia.com/sport/1910160-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%B5%D8%B9%D8%AF-%D8%B6%D8%AF-%D9%83%D8%B1%D9%8A%D9%85-%D8%B4%D8%AD%D8%A7%D8%AA%D8%A9-%D8%A8%D8%B4%D9%83%D9%88%D9%89-%D8%B1%D8%B3%D9%85%D9%8A%D8%A9",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-09T15:57:18.000Z",
-     "seen": "2026-12-09T15:58:50.245Z"
     }
    ],
    "ai": false
