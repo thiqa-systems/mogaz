@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-09T16:58:49.646Z",
+ "updated": "2026-12-09T17:08:50.221Z",
  "minute": [
-  "تضمنت الأخبار الاقتصادية توقعات وكالة فيتش حول تحركات أسعار الوقود في مصر، مع تسجيل ارتفاعات وتغيرات في أسعار الذهب اليومية.",
-  "وفي قطاع العقارات، تستعد وزارة الإسكان لطرح 200 ألف وحدة سكنية مع بداية 2027، بالتوازي مع مراجعة لجنة عاجلة لمشروعات تطوير عقاري بالغردقة.",
-  "وعلى صعيد التكنولوجيا والشركات، أُعلنت شراكة مصرية لتوظيف الذكاء الاصطناعي في خدمة عملاء التجارة الإلكترونية."
+  "ارتفعت أسعار الذهب في الأسواق المحلية والعالمية ليصل عيار 21 في مصر إلى 5960 جنيهاً.",
+  "توقعت وكالة فيتش رفع أسعار الوقود في مصر مستقبلاً، بالتوازي مع تحديات تواجه المطورين العقاريين بسبب أزمة المقاولين.",
+  "تقرر تعطيل الدراسة في شمال سيناء لليوم الثاني نتيجة الأمطار الغزيرة، بينما أعلنت شركتا Flextock وVelents عن شراكة لتوظيف الذكاء الاصطناعي بمصر.",
+  "على الصعيد الدولي، شهدت إيران إغلاقاً عاماً بسبب أزمة الطاقة، وتواصلت التحقيقات والجدل حول قضايا تكنولوجية وسياسية متعددة."
  ],
  "ai": {
-  "at": "2026-12-09T16:48:50.326Z",
+  "at": "2026-12-09T17:08:50.221Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 7
+  "impacts": 9
  },
  "markets": [
   {
@@ -31,7 +32,7 @@
    "home": true,
    "value": 5787,
    "change": 0.37,
-   "asOf": "2026-12-09T16:48:51.000Z",
+   "asOf": "2026-12-09T16:59:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,7 +43,7 @@
    "home": true,
    "value": 6607,
    "change": 0.37,
-   "asOf": "2026-12-09T16:48:51.000Z",
+   "asOf": "2026-12-09T16:59:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,7 +53,7 @@
    "group": "gold",
    "value": 4960,
    "change": 0.37,
-   "asOf": "2026-12-09T16:48:51.000Z",
+   "asOf": "2026-12-09T16:59:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,7 +63,7 @@
    "group": "gold",
    "value": 46295,
    "change": 0.37,
-   "asOf": "2026-12-09T16:48:51.000Z",
+   "asOf": "2026-12-09T16:59:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,7 +74,7 @@
    "home": true,
    "value": 3812,
    "change": 0.4,
-   "asOf": "2026-12-09T16:48:51.000Z",
+   "asOf": "2026-12-09T16:59:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -142,9 +143,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0878,
-   "change": 0.06,
-   "asOf": "2026-12-09T16:58:09.000Z",
+   "value": 1.088,
+   "change": 0.08,
+   "asOf": "2026-12-09T17:09:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -153,9 +154,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.19,
-   "change": -2.82,
-   "asOf": "2026-12-09T16:47:50.000Z",
+   "value": 87.86,
+   "change": -3.18,
+   "asOf": "2026-12-09T16:58:57.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -163,9 +164,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7243,
-   "change": -0.2,
-   "asOf": "2026-12-09T16:58:53.000Z",
+   "value": 7239,
+   "change": -0.25,
+   "asOf": "2026-12-09T17:09:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -174,9 +175,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 50730,
-   "change": 7.26,
-   "asOf": "2026-12-09T16:58:52.000Z",
+   "value": 50804,
+   "change": 7.41,
+   "asOf": "2026-12-09T17:09:10.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1175,38 +1176,46 @@
    "title": "مصر",
    "items": [
     {
-     "title": "قانون تحليل المخدرات.. حالات قد تؤدي إلى إنهاء خدمة الموظف وغرامة 200 ألف جنيه",
-     "url": "https://www.elbalad.news/7211608",
+     "title": "شيماء سيف ترد على منتقدي زيادة وزنها: سيبوني في حالي.. أنا باكل من عندكم؟",
+     "url": "https://www.elbalad.news/7211616",
      "source": "صدى البلد",
-     "time": "2026-12-09T16:57:22.000Z",
-     "seen": "2026-12-09T16:58:49.646Z"
+     "time": "2026-12-09T17:08:08.000Z",
+     "seen": "2026-12-09T17:08:50.221Z"
     },
     {
-     "title": "تحركات برلمانية تفتح ملفات ساخنة تحت القبة.. تثبيت الرائدات الاجتماعيات ومواجهة إهدار دعم الوقود وضبط الأسواق على رأس الأولويات",
-     "url": "https://www.elbalad.news/7211593",
+     "title": "حملة إشغالات مكبرة بحي الهرم لرفع التعديات وتيسير الحركة المرورية بفيصل وكفر طهرمس",
+     "url": "https://www.elbalad.news/7211611",
      "source": "صدى البلد",
-     "time": "2026-12-09T16:56:05.000Z",
-     "seen": "2026-12-09T16:58:49.646Z"
+     "time": "2026-12-09T17:07:00.000Z",
+     "seen": "2026-12-09T17:08:50.221Z"
+    },
+    {
+     "title": "زيلينسكي يتهم إدارة ترامب بعدم الرغبة في انتصار أوكرانيا على روسيا",
+     "url": "https://www.elbalad.news/7211615",
+     "source": "صدى البلد",
+     "time": "2026-12-09T17:05:48.000Z",
+     "seen": "2026-12-09T17:08:50.221Z"
+    },
+    {
+     "title": "تعطيل الدراسة غدا بشمال سيناء لليوم الثاني بسبب الأمطار الغزيرة",
+     "url": "https://www.youm7.com/story/2026/12/9/تعطيل-الدراسة-غدا-بشمال-سيناء-لليوم-الثاني-بسبب-الأمطار-الغزيرة/7649511",
+     "source": "اليوم السابع",
+     "time": "2026-12-09T17:02:00.000Z",
+     "seen": "2026-12-09T17:08:50.221Z",
+     "impact": "يهتم به أولياء الأمور والطلاب في شمال سيناء لتنظيم جداولهم اليومية وتجنب مخاطر الطقس."
+    },
+    {
+     "title": "الدولة تعمل على خلق فرص عمل جديدة وتحسين جودة الوظائف والأجور.. أبرز عناوين اليوم السابع غدا",
+     "url": "https://www.youm7.com/story/2026/12/9/الدولة-تعمل-على-خلق-فرص-عمل-جديدة-وتحسين-جودة-الوظائف/7649489",
+     "source": "اليوم السابع",
+     "time": "2026-12-09T17:00:00.000Z",
+     "seen": "2026-12-09T17:08:50.221Z"
     },
     {
      "title": "تعطيل الدراسة غدا بالمدارس والمعاهد الأزهرية بالإسكندرية لسوء الأحوال الجوية",
      "url": "https://www.youm7.com/story/2026/12/9/تعطيل-الدراسة-غدا-بالمدارس-والمعاهد-الأزهرية-بالإسكندرية-لسوء-الأحوال-الجوية/7649500",
      "source": "اليوم السابع",
      "time": "2026-12-09T16:56:00.000Z",
-     "seen": "2026-12-09T16:58:49.646Z"
-    },
-    {
-     "title": "إطلاق نار إسرائيلي بالقرب من مصنع الدواء وسط قطاع غزة",
-     "url": "https://www.elbalad.news/7211605",
-     "source": "صدى البلد",
-     "time": "2026-12-09T16:55:48.000Z",
-     "seen": "2026-12-09T16:58:49.646Z"
-    },
-    {
-     "title": "تعطيل الدراسة غدا بجميع مدارس البحيرة لسوء الأحوال الجوية",
-     "url": "https://www.youm7.com/story/2026/12/9/تعطيل-الدراسة-غدا-بجميع-مدارس-البحيرة-لسوء-الأحوال-الجوية/7649498",
-     "source": "اليوم السابع",
-     "time": "2026-12-09T16:52:00.000Z",
      "seen": "2026-12-09T16:58:49.646Z"
     },
     {
@@ -1229,13 +1238,6 @@
      "source": "القاهرة 24",
      "time": "2026-12-09T16:45:35.000Z",
      "seen": "2026-12-09T15:48:49.879Z"
-    },
-    {
-     "title": "افتتاح فرع جديد للتأمين الصحي الشامل بالمنيا استعدادًا للتشغيل التجريبي",
-     "url": "https://www.youm7.com/story/2026/12/9/افتتاح-فرع-جديد-للتأمين-الصحي-الشامل-بالمنيا-استعدادًا-للتشغيل-التجريبي/7649463",
-     "source": "اليوم السابع",
-     "time": "2026-12-09T16:27:00.000Z",
-     "seen": "2026-12-09T16:28:49.810Z"
     },
     {
      "title": "برعاية مدبولي ومشاركة نائب رئيس الوزراء ووزيري الكهرباء والبترول الأهرام تطلق النسخة العاشرة من مؤتمرها السنوي للطاقة حول أمن الطاقة في عالم مضطرب الاثنين المقبل",
@@ -1291,7 +1293,7 @@
      "source": "العربية",
      "time": "2026-12-09T16:30:00.000Z",
      "seen": "2026-12-09T16:48:50.326Z",
-     "impact": "تساعد توقعات وكالة فيتش حول أسعار الوقود الأفراد والمستثمرين في مصر على التخطيط لتكاليف المعيشة والتشغيل."
+     "impact": "يهتم به المستهلكون والمستثمرون في مصر للتخطيط لميزانيات التنقل وتوقعات التضخم وتكاليف الإنتاج."
     },
     {
      "title": "بنك كندا يرفع الفائدة إلى 2.75% لمواجهة الضغوط التضخمية",
@@ -1306,7 +1308,7 @@
      "source": "صدى البلد",
      "time": "2026-12-09T16:25:00.000Z",
      "seen": "2026-12-09T16:28:49.810Z",
-     "impact": "تفيد أسعار الذهب وعيار 21 المدخرين والمستثمرين في مصر لمتابعة قيمة مدخراتهم والسوق المحلّي."
+     "impact": "يهتم به الراغبون في الادخار والاستثمار بمصر لمتابعة مستويات أسعار المعدن النفيس."
     },
     {
      "title": "سعر الذهب اليوم في مصر يرتفع بحلول التعاملات المسائية",
@@ -1395,10 +1397,10 @@
     },
     {
      "title": "شقق الإسكان الاجتماعي 2026.. طرح 1152 وحدة سكنية تسليم خلال 12 شهرا",
-     "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQQ05sYUEyTUE1c3BwUEMxZ2dHMGRxMTlUYXZLaG8xaFVRZno1bjF4elZ5LXhHeU1iazBBbWc3dDNfekJpZXRBdDBHdEM4Vkp5TjF1ZjZ3b1ZMTkhxZUtTWHlYNDNFai1lZUFzQUt2OEtuSFhwRG5zRFJudEJPUF92Z3ZWR2dXRXN0NDRyTlg5NnBoME4xOFVoQVJwLTExQWFjOVBjR1h0dTN0WEZSRTZYdnA0V0NNYjFudzUxVnkwM2xPd3cySUNWWm1VY2NIZUJ2XzZqN3FRVUhZM2NIYVQ1dHhnblV5VUt0MnZzSHVuMnliOFFJZVFmRllxNWhPeTNoSDg3UWc0QWRmUVJaUFEwUm5sY2V3TGFDNDBKWHFzV3I5UjNfaUdrSWJNZ1lCeHFCdzJIdEZqT20wU0RhN0VYMGxKRm1XSnFvVHpORUNhSXhEWjBwc3FIOEpPU1NKcXd2WEdhM0V6aVk0YzRQbkRxeFpjc05HR0J3eEtILXpXVi1xOC13NUFrbnlFMTVoQVlBMi1ueUdTdThLWE1aYXdrSy1hNmcwTU9hVWZQVkNpV1BOSzdCRDY3b0l3VmhvQ2x3UDNYQmxsT3E4X3hUMDlsOU5iZlEyUQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxOMzF6UE9iQVNDNFBnUWw5emlvV2x2UWZ4M1RxaE8tYVVjOHpKRFB1UzlkRHZVRUcwUmN2NnJqMjVpcEJSbWttQ2VjaUF2SUNjbHVVSXZmWmtPSWc2YnljZkZIRHlDQm02eVhWTjNwNC1tY3VPS29jSWpBVGFXeWM3bnVVWVY4RlVhQWM4eG9fUHpxVHk2c3B2WjFSbXNZOWtKVlFzLTM5eUJab3RYZTc0ajJjZXZ1Qm8zZEcxUTRSZS1oQ19ObUwyQVFsWHhteno4b0lZV0l3QlZSVnMtcUg2cVhVSzdEcDlnLVVqS21zeXQ3UDNzQWlHRUtDekI5VU56dDBuVThFbUlkaENvbjI0cElidlIxbVcwaUVEN2twSDVlQzRIaFU3TlRpZFlfWExSQ3E4UUlORnpYYkgtbzJLbjBPMFBwalNCU1J5clNNbnNicVZoWmxHV0RMSl9BOV83aUJMODNnb2JnYWNPcjUwdk5DTW04aEpYbkdVZlVsTEFmSjdRV1NDSm9OOUUxLThnX1I0Wnk5M1lMN2JwaFNQZ2Z1d3FhZWE1RW5oODRmSnUxQVFPeEZ4S2JTVFp5SnNWaUJQdVdNQ3prWkdmUnVTRFJ6Q1kwWlpBQmNN?oc=5",
      "source": "الجريدة العقارية",
      "time": "2026-12-09T14:32:27.000Z",
-     "seen": "2026-12-09T16:58:49.646Z"
+     "seen": "2026-12-09T17:08:50.221Z"
     },
     {
      "title": "الضرائب العقارية: حوافز ضريبية مستدامة مدى الحياة للمواطنين الملتزمين بتقديم الإقرارات العقارية",
@@ -1601,7 +1603,8 @@
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HVWJzRzk4UzFxU2hWRWNOUzNTdk1pbm9sYmRpT01vZU84cDh5LUpkcU5TNUJHM21mZk5PRXoyOG5zaHlfVUZBSjU0ZEcwbFlC?oc=5",
      "source": "ايكونومي بلس",
      "time": "2026-12-09T16:51:27.000Z",
-     "seen": "2026-12-09T16:58:49.646Z"
+     "seen": "2026-12-09T16:58:49.646Z",
+     "impact": "يهتم به مشترو العقارات والمستثمرون لمتابعة مدى التأخير المحتمل في مواعيد تسليم الوحدات."
     },
     {
      "title": "بعد شكاوى الأجانب المقيمين.. لجنة عاجلة لمراجعة الموقف القانوني والمرافق بمشروعات للتطوير العقاري بالغردقة",
@@ -1609,7 +1612,7 @@
      "source": "المصري اليوم",
      "time": "2026-12-09T16:02:00.000Z",
      "seen": "2026-12-09T16:08:49.700Z",
-     "impact": "تهم متابعة الموقف القانوني لمشروعات الغردقة المشترين والمستثمرين العقاريين لضمان حقوقهم والمرافق المتاحة."
+     "impact": "يهتم به المقيمون والمستثمرون العقاريون بالغردقة للتأكد من الموقف القانوني واكتمال مرافق المشروعات."
     },
     {
      "title": "لارز للتطوير العقاري تحصد جائزة أفضل مشروع تجاري قيد الإنشاء عن LARZ Business Hub",
@@ -1624,7 +1627,7 @@
      "source": "جريدة إسكان مصر",
      "time": "2026-12-09T15:48:21.000Z",
      "seen": "2026-12-09T15:58:50.245Z",
-     "impact": "توضح نتائج أرباح شركة المطورون العرب القابضة للمستثمرين أداء الشركة المالي ونمو أعمالها."
+     "impact": "يهتم به المستثمرون والمتعاملون في البورصة لتقييم النمو المالي والربحية لشركة المطورون العرب القابضة."
     },
     {
      "title": "«ساحل الخليج للتطوير العقاري» تطلق مشروع الخفجي بواجهة بحرية تمتد 10 كيلومترات",
@@ -1709,6 +1712,41 @@
    "title": "العالم",
    "items": [
     {
+     "title": "إغلاق عام في إيران بسبب أزمة الطاقة... هل يحقق الحصار الاقتصادي ضد طهران ما فشلت فيه الحرب؟",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/20261209-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%B9%D8%A7%D9%85-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A3%D8%B2%D9%85%D8%A9-%D8%B7%D8%A7%D9%82%D8%A9-%D8%BA%D8%A7%D8%B2-%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D9%88%D9%82%D9%88%D8%AF-%D9%86%D9%81%D8%B7-%D8%AD%D8%B5%D8%A7%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D8%A7%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
+     "source": "فرانس 24",
+     "time": "2026-12-09T17:06:15.000Z",
+     "seen": "2026-12-09T17:08:50.221Z"
+    },
+    {
+     "title": "هيئة المنافسة البريطانية تحقق في احتمال استغلال ميتا هيمنتها على وكلاء الذكاء الاصطناعي في واتساب",
+     "url": "https://arabic.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp",
+     "source": "يورونيوز",
+     "time": "2026-12-09T17:01:08.000Z",
+     "seen": "2026-12-09T17:08:50.221Z"
+    },
+    {
+     "title": "حزب الله ومعركة الشارع.. تصعيد محسوب أم هروب إلى الأمام؟",
+     "url": "https://arabic.euronews.com/2026/12/09/hezbollah-and-the-battle-for-the-streets-calculated-escalation-or-a-desperate-gamble",
+     "source": "يورونيوز",
+     "time": "2026-12-09T17:00:35.000Z",
+     "seen": "2026-12-09T17:08:50.221Z"
+    },
+    {
+     "title": "حرية الصحافة لعام 2026: تراجع عدد القتلى الصحفيين وطرق بديلة لتكميم الأفواه",
+     "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%B5%D8%AD%D8%A7%D9%81%D8%A9/20261209-%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A7%D9%81%D8%A9-%D9%84%D8%B9%D8%A7%D9%85-2026-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%B9%D8%AF%D8%AF-%D8%A7%D9%84%D9%82%D8%AA%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D8%AD%D9%81%D9%8A%D9%8A%D9%86-%D9%88%D8%B7%D8%B1%D9%82-%D8%A8%D8%AF%D9%8A%D9%84%D8%A9-%D9%84%D8%AA%D9%83%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%A3%D9%81%D9%88%D8%A7%D9%87",
+     "source": "فرانس 24",
+     "time": "2026-12-09T16:49:49.000Z",
+     "seen": "2026-12-09T17:08:50.221Z"
+    },
+    {
+     "title": "فرنسا: الكاتب الجزائري كمال داود أمام القضاء بتهمة \"سرقة\" روايته \"حوريات\"",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261209-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%A7%D9%84%D9%83%D8%A7%D8%AA%D8%A8-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D9%83%D9%85%D8%A7%D9%84-%D8%AF%D8%A7%D9%88%D8%AF-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D8%A8%D8%AA%D9%87%D9%85%D8%A9-%D8%B3%D8%B1%D9%82%D8%A9-%D8%B1%D9%88%D8%A7%D9%8A%D8%AA%D9%87-%D8%AD%D9%88%D8%B1%D9%8A%D8%A7%D8%AA",
+     "source": "فرانس 24",
+     "time": "2026-12-09T16:41:33.000Z",
+     "seen": "2026-12-09T17:08:50.221Z"
+    },
+    {
      "title": "مفتاح قد يوقف محرك إيرباص أثناء التحليق",
      "url": "https://www.skynewsarabia.com/world/1910158-%D9%85%D9%81%D8%AA%D8%A7%D8%AD-%D9%8A%D9%88%D9%82%D9%81-%D9%85%D8%AD%D8%B1%D9%83-%D8%A5%D9%8A%D8%B1%D8%A8%D8%A7%D8%B5-%D8%A3%D8%AB%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%82",
      "source": "سكاي نيوز عربية",
@@ -1730,39 +1768,11 @@
      "seen": "2026-12-09T16:38:49.436Z"
     },
     {
-     "title": "ذئاب روبوتية وطائرات شبحية.. الصين تكشف ملامح قوتها العسكرية القادمة",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261209-%D8%B0%D8%A6%D8%A7%D8%A8-%D8%B1%D9%88%D8%A8%D9%88%D8%AA%D9%8A%D8%A9-%D9%88%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D8%B4%D8%A8%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D9%84%D8%A7%D9%85%D8%AD-%D9%82%D9%88%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D9%85%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-12-09T16:03:36.000Z",
-     "seen": "2026-12-09T16:08:49.700Z"
-    },
-    {
-     "title": "بغداد تحظر لعبة \"جي تي أي 6\" بسبب محتواها العنيف والمخل بالآداب وتتوعد المخالفين بغرامات مالية",
-     "url": "https://arabic.euronews.com/2026/12/09/baghdad-bans-gta-vi-over-violent-and-indecent-content-threatens-violators-with-fines",
-     "source": "يورونيوز",
-     "time": "2026-12-09T16:00:30.000Z",
-     "seen": "2026-12-09T16:08:49.700Z"
-    },
-    {
-     "title": "غابة جيروند بعد 4 أشهر على الحريق الهائل.. سباق ضد الآفات وبوادر تجدد",
-     "url": "https://arabic.euronews.com/2026/12/09/four-months-after-the-mega-fire-the-gironde-forest-is-under-reconstruction-and-already-in",
-     "source": "يورونيوز",
-     "time": "2026-12-09T16:00:05.000Z",
-     "seen": "2026-12-09T16:08:49.700Z"
-    },
-    {
      "title": "حزب البديل من أجل ألمانيا يسعى للانقلاب على \"ثقافة التذكُّر\"",
      "url": "https://www.dw.com/ar/حزب-البديل-من-أجل-ألمانيا-يسعى-للانقلاب-على-ثقافة-التذكُّر/a-80161145?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
      "time": "2026-12-09T15:52:00.000Z",
      "seen": "2026-12-09T15:58:50.245Z"
-    },
-    {
-     "title": "عراقجي في بغداد لكسر العزلة.. العراق يطرح وساطة بين طهران وواشنطن",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261209-%D8%B9%D8%B1%D8%A7%D9%82%D8%AC%D9%8A-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%84%D9%83%D8%B3%D8%B1-%D8%A7%D9%84%D8%B9%D8%B2%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B7%D8%B1%D8%AD-%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%88%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86",
-     "source": "فرانس 24",
-     "time": "2026-12-09T15:38:54.000Z",
-     "seen": "2026-12-09T16:08:49.700Z"
     },
     {
      "title": "احتجاجات أنصار حزب الله.. الجيش يحذر من الشغب",
@@ -1798,13 +1808,6 @@
      "source": "العربية",
      "time": "2026-12-09T14:59:00.000Z",
      "seen": "2026-12-09T13:36:34.101Z"
-    },
-    {
-     "title": "إجبار هاجر المنصورى على خلع الحجاب أثناء قسم المحاماة يثير الجدل فى فرنسا",
-     "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQbmtKeXpXYVo1czNzcGtXZEI2cVByN21fZXdSeC1iVERIdTMtWG9QOEZvcWJtM3c0WXNGcTF5UWpFYzZWZjJpVTBaYXRFd2ttQzVUSkhlWkp1dGhtd21ycHk3WDdLazZCOW1lNkpqRXktdDlyQkpRYUh5RUFRUjNiMExxQVM3XzhSZVNzQUkxYUUwQjFzV183VjNJdV9EOWp5aXlPWFNBU3dLZ1RhNXdsVE13S0NFLTFuYlg0ZTZTNWRDNVR4Q2daU2JLd3ZocXByY0lvZG5keEtQdWhzRkxhcmtOTjY1TEc1NVB1c2M4Nkx1azJtUTVPdndOSkU3cEpzVEQxTVFrby1yWjNXdEEzYTkwN1lVckVIcHBDUXBTQThETDd2SFhSX3F0ZjVzLTQtY0dUa0Z0N0pMM1VSdl9DVXJDNEpCNlFRcENIUjFCdHR1OFlQeHV4Nm4wSVNwRXVEeEFYM1NfcGJ1R0Q1RkdJeFJJV09TVFhSclhnVjBIbkVtT2NUNTdWd3Fsc3JIZEdqeEJ2RmFEZ0gtdWVBYWVKNVNhQUVfaTFlejlLb2pfZXFMX2x3REJSYS1QSWxuQjVhOFJUcWZ0eUE0aUEwc3NYdHc0TmhhcWVxWE9sXzJJYzdtUlRIYUkzZ2FveEFNQdIB6ANBVV95cUxNRmkzczJRaDVhN0ZGT0ZFQXhDQURsM3JENHVXWTNiZzVBYnBzYjVOZm9nT2dHZG9CcnMtM3hvRENGRFBpTU5OTnVVVWZOYTNhWWlvNzBHRFg3RlA5NmFYcnhpdEptV3hhSHc1MExITkE0ZF9HaE8yUkZQaVpreVVXRmV3X2RrY3MzaDhGQ0FWWGtHbkFVaG9IRVhlbW1zLWZzeDdYd3lobDlBaERZU3pKMDVXTHFaUVVmeUZLN0JpUWw4QWliaHQ4MDFzeGtPbFFuS2ppWUprVS1EMFA4SkdvOWNpZGpTVDF2OTM3V2djUWRqbUt0MzQwZ2dTNloyNVd2YV9HcU1GSHVxb2pfc1NIS3B3Y2pmREFTaDJ3Z2ZyeFNaSkNaclRYankxVHozVGtBOVgxWVFRZDMyNWVSX0VWTlM5Z0pwWGltZWRYeWtIQVNydEVESFJKdXdDNnRyVkYzVk9jQjB5b01QdU04NkZWb01TREtaZGVPbkhCaTQxUkVjZklxYUtZNGpxOXl4T0FrQUlFSjBFcVRxVnJPQzBFamlUSFV4cDZyQnhDSEJsQ0pzZ20yd1FtZ0JiVk51djF0S2xiSEE5UjUwNWp3QnFfNFJZbUhkeFlsQVZUQVZOeHB0RU05eWFYMw?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-09T14:49:00.000Z",
-     "seen": "2026-12-09T15:38:49.381Z"
     }
    ]
   },
@@ -1812,6 +1815,13 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "هجرة تحير العلماء.. أفراس نهر تقطع 250 ميلا باتجاه \"مدغشقر\"",
+     "url": "https://www.skynewsarabia.com/technology/1910162-%D9%87%D8%AC%D8%B1%D8%A9-%D8%AA%D8%AD%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D8%A7%D8%A1-%D8%A3%D9%81%D8%B1%D8%A7%D8%B3-%D9%86%D9%87%D8%B1-%D8%AA%D9%82%D8%B7%D8%B9-250-%D9%85%D9%8A%D9%84%D8%A7-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%85%D8%AF%D8%BA%D8%B4%D9%82%D8%B1",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-09T17:05:02.000Z",
+     "seen": "2026-12-09T17:08:50.221Z"
+    },
     {
      "title": "تسريب جديد يكشف عن بطارية عملاقة لهاتف Huawei Nova Wide بسعة 7800 مللي أمبير",
      "url": "https://www.tech-wd.com/wd/2026/12/09/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-%d8%b9%d9%85%d9%84%d8%a7%d9%82%d8%a9-%d9%84%d9%87%d8%a7%d8%aa%d9%81-h/",
@@ -1825,7 +1835,7 @@
      "source": "عالم التقنية",
      "time": "2026-12-09T16:18:01.000Z",
      "seen": "2026-12-09T16:18:49.889Z",
-     "impact": "تفید الشراكة بين Flextock وVelents أصحاب شركات التجارة الإلكترونية والعملاء في مصر بتحسين تجربة خدمات الدعم عبر الذكاء الاصطناعي."
+     "impact": "يهتم به أصحاب متاجر التجارة الإلكترونية في مصر لتحسين خدمة العملاء وتقليل تكاليف التشغيل."
     },
     {
      "title": "لماذا أثارت صفقة «جبل الزيت» جدلاً واسعاً في مصر؟",
@@ -1833,7 +1843,7 @@
      "source": "الشرق الأوسط",
      "time": "2026-12-09T15:30:03.000Z",
      "seen": "2026-12-09T13:36:34.101Z",
-     "impact": "يثير متابعة الجدل حول صفقة 'جبل الزيت' اهتمام المستثمرين والأفراد بشأن شفافية ومسار صفقات الأصول ومشروعات الطاقة في مصر."
+     "impact": "يهتم به المهتمون بالقطاع الاقتصادي في مصر لمتابعة ملفات تخارج الدولة أو طرح الأصول للاستثمار."
     },
     {
      "title": "بيتكوين تقفز 22% من قاعها والذهب يرتفع.. 3 أسباب وراء الصعود قبل الفيدرالي",
@@ -1841,7 +1851,7 @@
      "source": "Investing.com",
      "time": "2026-12-09T14:55:00.000Z",
      "seen": "2026-12-09T15:28:49.909Z",
-     "impact": "ارتفاع البيتكوين والذهب قبل قرار الفيدرالي يهم المستثمرين المتابعين لحركة الأصول العالمية."
+     "impact": "يهتم به المتداولون والمستثمرون لمتابعة تحركات العملات المشفرة والذهب قبل قرارات الفائدة العالمية."
     },
     {
      "title": "هل تعرف ميزة وميض الإشعارات المخفية في iPhone؟ هكذا تستطيع تفعيلها",
@@ -1905,13 +1915,6 @@
      "source": "عرب هاردوير",
      "time": "2026-12-09T12:15:09.000Z",
      "seen": "2026-12-09T12:56:33.699Z"
-    },
-    {
-     "title": "عطل Amadeus يربك طيران العالم.. لماذا تعتمد شركات الطيران على تقنياتها؟",
-     "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPYk9fNnNBa0ZSN3E1NnpBV2hPSnJWSHFTUEx2ejZKVS1PdkEzVGo4QXdWNFNra2ZFREs0NEY3THhONmtRdDJQZlloZ1BQX2lRY2RJUE5HQ3FncnlmcWdWc2FkT1FiYUJqZ2NlSnQ0ZjJ2WW1YdjF6c21xOWNEUUlKYkZ0UTcyeWxTX1F5OTh3T21PZ0ZmY19ILVc0VzFUaTFiTl9EU0dLTlFSNkwwNlpWN2xHeXNuMUQ0eE1uM0FGckZiWVFaSTJkZDVZZEw5b3VlaHNibGhiYkVyLUNCd0hHUXlVOHBTUUdsb0tqTC1mOG9Ya1VRMngxX3dOUDVabVllWllWZHRJbXFFbHhMeHlqeno5c3VpQnJpclpWOS1vYS1SWGh1dmJIQUdpbG8zdHhzNzhNZnM4NXJHM2hIQ19tNGthaTlkWmdSTmh5aHJQOTgtYkhjTl9xQ09jTmc1VTNhUTZRNEp5endpbmg3NDJxYjVBTXVmTTRaN2xZcloxS1gxREFfdGxRNW80UVl6MllhNGRJMW8xWVk0TmtybmczYnpyUWtmZlpFNWtJUFI1dFRiWGt6NTRkQXdRQXQ2NzRaQ3MyWE9PZ9IBwgNBVV95cUxOMjlkTWVTcExaaWotSDJ3SlI0M2h1RzJhOEMtY0szd1pldmZyQWtaQUJKcnpoRTE3bUM0X21Qdkt3RmFDUWN1R0hFS0NhUzlRc3U3dE51ZS1zbUpodFdiSWpIZWJpSS1lSFVCNmpZVkdLRmJnNE1mdjQyRmY1OEJrWnZ0YVZiLWRhamZrd0RMSkx0T3RvQ1FpdkpoSm94NlN4cTJ2eGpPSDVVZ0JrVFdZSFJzYjVLOVZ0blRCcmVpNTY3WkZaeUl4eGg0SGQzUkNWTExjTW5RcG9SUHFMRmt3NExWSnJqUEZoSUQxRTVCQ0lWalJEVS1Qa1VHWGtNMlE4cTBleEFGM2hEOVpXblVISmtSSU9FeVY4SDREcmh5RjN0aHdNNXN2TlJrQ2FmZjdIVzE3ak5pdzBmUnJFUi12S2tQUlJxckFEM3NCRFVYRVE1YkhZVldYQlpyVms2U3lJV0w1TTZWd2FkMEtWQnNlWVlCdGhSa1ZrSWdHNExmdExNLXRIN3BCQXdpbE5scEdMc2VkemNMdnBHOXdVeUpJcWdkUnNaM0V0bEhQTFNERE5Rb0wwSjRiT2JKYWU5eHhJWFE?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-09T12:15:00.000Z",
-     "seen": "2026-12-09T14:18:49.974Z"
     }
    ]
   },
