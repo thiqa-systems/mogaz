@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:11:14.225Z",
+ "updated": "2026-12-10T14:21:13.881Z",
  "minute": [
   "تتناول الأخبار المحلية والاقتصادية في مصر تحركات أسعار الوقود والذهب وتوقعات قرارات البنك المركزي بشأن أسعار الفائدة.",
   "تضمنت الأحداث إعلانات عن استثمارات جديدة لشركات محلية وإعفاء هواتف القادمين من الخارج من الضرائب وفق شروط محددة.",
@@ -9,7 +9,9 @@
   "at": "2026-12-10T14:01:13.553Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-10T14:21:13.881Z"
  },
  "markets": [
   {
@@ -18,9 +20,9 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 54.19,
-   "change": 0.59,
-   "asOf": "2026-12-10T14:11:11.000Z",
+   "value": 54.25,
+   "change": 0.7,
+   "asOf": "2026-12-10T14:18:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -29,9 +31,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5802,
-   "change": 0.69,
-   "asOf": "2026-12-10T14:01:20.000Z",
+   "value": 5791,
+   "change": 0.5,
+   "asOf": "2026-12-10T14:12:18.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -40,9 +42,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6624,
-   "change": 0.69,
-   "asOf": "2026-12-10T14:01:20.000Z",
+   "value": 6611,
+   "change": 0.5,
+   "asOf": "2026-12-10T14:12:18.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -50,9 +52,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4973,
-   "change": 0.69,
-   "asOf": "2026-12-10T14:01:20.000Z",
+   "value": 4964,
+   "change": 0.5,
+   "asOf": "2026-12-10T14:12:18.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -60,9 +62,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 46412,
-   "change": 0.69,
-   "asOf": "2026-12-10T14:01:20.000Z",
+   "value": 46327,
+   "change": 0.5,
+   "asOf": "2026-12-10T14:12:18.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -71,9 +73,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3806,
-   "change": 0.1,
-   "asOf": "2026-12-10T14:01:20.000Z",
+   "value": 3794,
+   "change": -0.19,
+   "asOf": "2026-12-10T14:12:18.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -81,9 +83,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.73,
-   "change": 0.31,
-   "asOf": "2026-12-10T14:08:12.000Z",
+   "value": 58.75,
+   "change": 0.35,
+   "asOf": "2026-12-10T14:18:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -91,9 +93,9 @@
    "name": "الريال السعودي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.45,
-   "change": 0.59,
-   "asOf": "2026-12-10T14:11:11.000Z",
+   "value": 14.47,
+   "change": 0.7,
+   "asOf": "2026-12-10T14:18:43.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -101,9 +103,9 @@
    "name": "الدرهم الإماراتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.76,
-   "change": 0.59,
-   "asOf": "2026-12-10T14:11:11.000Z",
+   "value": 14.77,
+   "change": 0.7,
+   "asOf": "2026-12-10T14:18:43.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -111,9 +113,9 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 175.42,
-   "change": 0.59,
-   "asOf": "2026-12-10T14:11:11.000Z",
+   "value": 175.61,
+   "change": 0.7,
+   "asOf": "2026-12-10T14:18:43.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -121,9 +123,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 70.44,
-   "change": 0.47,
-   "asOf": "2026-12-10T14:08:12.000Z",
+   "value": 70.42,
+   "change": 0.42,
+   "asOf": "2026-12-10T14:18:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -142,9 +144,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0827,
-   "change": -0.36,
-   "asOf": "2026-12-10T14:11:07.000Z",
+   "value": 1.0837,
+   "change": -0.27,
+   "asOf": "2026-12-10T14:22:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -153,9 +155,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 90.46,
-   "change": 0.85,
-   "asOf": "2026-12-10T14:01:17.000Z",
+   "value": 90.38,
+   "change": 0.76,
+   "asOf": "2026-12-10T14:12:18.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -174,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48227,
-   "change": -4.35,
-   "asOf": "2026-12-10T14:11:14.000Z",
+   "value": 48360,
+   "change": -4.09,
+   "asOf": "2026-12-10T14:22:17.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1209,25 +1211,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "صعد 170 جنيها.. سعر الذهب في الصاغة الآن",
-     "url": "https://www.elbalad.news/7212685",
+     "title": "تلفزيون بريكس: تسهيلات ائتمانية بقيمة 175 مليون دولار أمريكي للبرازيل من بنك التنمية الجديد",
+     "url": "https://www.elbalad.news/7212706",
      "source": "صدى البلد",
-     "time": "2026-12-10T14:10:16.000Z",
-     "seen": "2026-12-10T14:11:14.225Z"
+     "time": "2026-12-10T14:20:57.000Z",
+     "seen": "2026-12-10T14:21:13.881Z"
     },
     {
-     "title": "وزير الري: إطلاق الموقف الأفريقي المشترك لحظة فارقة في قضايا المياه",
-     "url": "https://www.elbalad.news/7212682",
+     "title": "محافظ أسيوط يقود حملة تفتيشية على سيارات التاكسي والميكروباص بالشوارع",
+     "url": "https://www.elbalad.news/7212683",
      "source": "صدى البلد",
-     "time": "2026-12-10T14:09:49.000Z",
-     "seen": "2026-12-10T14:11:14.225Z"
+     "time": "2026-12-10T14:17:41.000Z",
+     "seen": "2026-12-10T14:21:13.881Z"
     },
     {
-     "title": "وزير الخارجية يلتقي الأمين العام لمجلس التعاون لدول الخليج العربية لبحث تعزيز العلاقات المصرية الخليجية",
-     "url": "https://www.elbalad.news/7212679",
+     "title": "د. صابر حارص يكتب: من رجب إلى رمضان.. كيف ترفع الظلم عن نفسك؟",
+     "url": "https://www.elbalad.news/7212703",
      "source": "صدى البلد",
-     "time": "2026-12-10T14:08:59.000Z",
-     "seen": "2026-12-10T14:11:14.225Z"
+     "time": "2026-12-10T14:17:29.000Z",
+     "seen": "2026-12-10T14:21:13.881Z"
+    },
+    {
+     "title": "رئيس فلسطين يشيد بدعم مصر التاريخى للقضية الفلسطينية ويوجه التحية لفخامة الرئيس السيسى",
+     "url": "https://www.youm7.com/story/2026/12/10/رئيس-فلسطين-يشيد-بدعم-مصر-التاريخى-للقضية-الفلسطينية-ويوجه-التحية/7650667",
+     "source": "اليوم السابع",
+     "time": "2026-12-10T14:13:00.000Z",
+     "seen": "2026-12-10T14:21:13.881Z"
+    },
+    {
+     "title": "نبيل فهمى: التجبر الإسرائيلى نتيجة الشعور بالفوقية على القانون",
+     "url": "https://www.youm7.com/story/2026/12/10/نبيل-فهمى-التجبر-الإسرائيلى-نتيجة-الشعور-بالفوقية-على-القانون/7650644",
+     "source": "اليوم السابع",
+     "time": "2026-12-10T14:13:00.000Z",
+     "seen": "2026-12-10T14:21:13.881Z"
     },
     {
      "title": "حصاد 8 سنوات من حكومة مدبولي.. زيادات تصل إلى 500% في الوقود والكهرباء والدولار",
@@ -1273,20 +1289,6 @@
      "seen": "2026-12-10T13:51:13.887Z"
     },
     {
-     "title": "الأكاديمية الوطنية لمكافحة الفساد تصدر العدد الحادى عشر من مجلة «ضمير الوطن»",
-     "url": "https://www.youm7.com/story/2026/12/10/الأكاديمية-الوطنية-لمكافحة-الفساد-تصدر-العدد-الحادى-عشر-من-مجلة/7650630",
-     "source": "اليوم السابع",
-     "time": "2026-12-10T13:42:00.000Z",
-     "seen": "2026-12-10T13:51:13.887Z"
-    },
-    {
-     "title": "الأزهر وإندونيسيا يوقعان بروتوكول تعاون لتعزيز التعليم والدعوة وتأهيل الأئمة",
-     "url": "https://www.youm7.com/story/2026/12/10/الأزهر-وإندونيسيا-يوقعان-بروتوكول-تعاون-لتعزيز-التعليم-والدعوة-وتأهيل-الأئمة/7650620",
-     "source": "اليوم السابع",
-     "time": "2026-12-10T13:37:00.000Z",
-     "seen": "2026-12-10T13:41:13.469Z"
-    },
-    {
      "title": "رئيس الوزراء يتابع جهود تحفيز الاستثمارات وتيسير الإجراءات أمام المستثمرين",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xVXVqZ1NhU2lCV3BYYVhsU1V0TG1BeUJwMXZUZGQ3SEFwbllsbk9LbkFwTXlpU2hHTGVpMWo0VlBFMWNyTkJEY2ZITTlfMElvaWFVenItay12TDQyakJF?oc=5",
      "source": "المصري اليوم",
@@ -1314,6 +1316,27 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "\"ستاندرد تشارترد\" يرجح تثبيت الفائدة في مصر رغم تسارع التضخم",
+     "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxPeTBacmtxU3JtSUdGd1FkUENFZ3hNYnFYRGQ0RmtJMDRMX3FuTVYxWWczV3VkUmdXR1ZCOVJEa3doUV91WTdzaDZuMVh0S0RzZ0NiMTdoY3E4Z292WVNvNm94ZFdUcGkwSFhiWUJzQ2FrX0VWUkxwV0NJV256dWotSjQySURzUzUwVnM0MzdReEVxWTdpMEZUVV9YejNId1Z0NjE5cEd1aDBTam5Peng4ak5ZU1FoNl9HeTBPVkVlQ0c1ai1mbVRYNWM5TzJpdHFEdHZqcUp4T3g4OHh2VDhJeDd1UEZtYWdla0ZMblNzbTdzR09XTlF2SFVIY0p3QUVTYzVVcGtkaTkxT3E5VXFZMXo5LWh0WVA5dzdvd18yZUllTktEQURUbmVIdHUxb3VJNW5wLUNLTnQ2enEwb1VmN0xPNE00QnVXNS1Cb2RTNElHaEJTLU9walBQbFlkbGRndExsSV9RLWU0T3AzQUs2a3ZvUTJJR1ZkTnhwcHo4ajM5dWEwaXBmQXFwaTFvcHBZSmczRnVzQ1h1TDFsR2JGRC1BT2R4TFpwWDE0QjVjSHdDTUFLcW1BOS1nRmU0UDFXaEhoQ0hmTFM2a0E0MU8yRVM5cjNaWG11UHNWNWIwUzVTbGxfc2djUnlIdUQ?oc=5",
+     "source": "الشرق بلومبرغ",
+     "time": "2026-12-10T14:17:21.000Z",
+     "seen": "2026-12-10T14:21:13.881Z"
+    },
+    {
+     "title": "ارتفاع سعر الذهب اليوم الخميس 10/12/2026 محليا.. كم بلغ سعر الجرام؟",
+     "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOOEh0TkI2bUswM2J2S1VqYWVWWDNpTXloNHQ3bGhCaHBxeklVbHRJNlg0RUl3TXRjZnJpT0ZuOElKZTlWaG0xM2VKMlpmbS1SS3JEMmd0VzhUeThFVVR1VVIxeUFnaFRUbmdSQ2pRTXE2OENsWmJmWS1TOC1VcXdqc2c2dVFhRUxfNWl0bVhPYlBER0FaOUxtRE1SMGRISU53T2todEdXd3QzekN3YW0zRnpSdmEwaFZMNlduTEVsWHBkelk3SkdzcUxTLTYyOFFRZjZneE41aENvTWJuNnpqT1IzRk0yX0lKVFltcUNVakxoZHMzNXhGTWQwZ1hEdEJzNjREVGhsRFJINjg4bmpPQ2VFbUtCVWllaG1kaXNVS0FXWUZVZE9xQmZtWmxWcmtIZ0lRUmhZd3J3ei1SOXd6QXZkdUVDWnBHZTFvRXA3eXpLUkt4T2FvWnRxcnItNjVEZkhxYlAxaVRoMjc2YldZVE1n0gHsAkFVX3lxTE12UEpULWxsYXdZanN4Y2VQYW5JOGFqaGVxMVUybmJ6LUpJQldleHZmQVk3cmRkZ2EwX0xSXzhLZUZjdEkzME5GeWdEa09IUW1vWkstN05kcDYtRTQ0ZGc4eUdEQTRaMVVxRGhJODluSHl3bEVSNXJHaEoyZjlRSjJUN0dtX0VicGVuSzBpWnA3UV9kdllCV0RHeW5mNkhKRDBSX2ZuclNoeURqcjV6bWVzY2pJOGJXR2p6R2ttdm9wV1hCQkpDZ1FWa2RyWlo5bGlOb1RWYnk3ZzdaZHoyZFZCcTZrdGJ5dVlJMmwyR0pRbWNfWHktZ0hYUl9Fd1FydmxMLVBocW1fZzdvc1Y1d0FkV3RFdFdCenZlOGROQ2Q3X29JTWlGMkhfM0swdGVoeDJQMS1vTnBGX0tSa3lFLVZVTXVXZTEzSDVydlRJYW01Q1RQdmdSQnBBNGxkWnE4Z3I1OWt2VFR3VXQ5TEE?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-10T14:12:00.000Z",
+     "seen": "2026-12-10T14:21:13.881Z"
+    },
+    {
+     "title": "صعد 170 جنيها.. سعر الذهب في الصاغة الآن",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5DTjl0MU5jYUh3bXBIdmVmU0gxVEdackxybjlYc2h2anBxMDAyTTgwMEtmNXk5VDcySGZUTjNKNkVzd2xwSS1V?oc=5",
+     "source": "صدى البلد",
+     "time": "2026-12-10T14:10:00.000Z",
+     "seen": "2026-12-10T14:21:13.881Z"
+    },
+    {
      "title": "سعر الدولار اليوم الخميس 10/12/2026أمام الجنيه المصرى فى ختام التعاملات",
      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOU1hCT0tkUVlhZDQ5OEhodzNWV2dqY1lkUnZ3bjV5WjFlYlQxYVlmaHhpOEJqV3psNlBIdnVPbWlZNTY1MENpbVp4RmFJc3BqSk5UVnNJc0dDNW4wNl9MTXllUGhjT3ptQzRVbGpOS2wycGt4Z09xV1ZBN2w3ektvcjNpb2VXZjNjME55eVN3WE5ySUdnUEZTcE5pSFNBVjBSM2lSQzBma3I0M1ZoeVFsbTVGZ3B3bjVFWmZ4Mk44eFB6MUM3d1ZGaEljem51c2k0REhvTDduMzBKTzlmS1BkNUo2ejdocWpqMlozS2hXXzAyVjlsR1k5SGpFMVRxREJ1bWlyZmhCWTFmNmdqeFV0aUllU3l3UzVzdTNpNkFJeUJNMTktemFjOUpOTG5Mc3lsVE9kN1kwYmlRYVRKZjZSbjRJLTBiblhGeW0tc0tBal9iM0tyYUhURXoyWndRUVR4d0dPVFZjNk1teTFoSVZZSG0teEQ0cEdXaUh0UGRRd0piaE54QnRrUnNzRHFrLUpHQWVIakM5ajI4ZU9pRUxtUnJyc3pXTUVkZXfSAaQDQVVfeXFMTmw0YTRvRWc0VlYxRmludDZ3aVEyaGwwQ09Oak9meWwxUzRmd2FXdlNScnhMR1NxZ1NScjFHc1lxLWhnYzJLUDdqTWhwWlBhZ3pCWmtad19iQXhGYjlXTndnUmRVU01HTFJsZ0JEUTNmOGVFSkhEUXhSNUVMNzhkTmxvYlNoUW9PODY0R0k0b05kUi1kRFBiRTBWMXc1LUxRYnRhYnQtNEFTWHIxS1Nha2k1RU5oQ3JzZWk0bXJERXhTRWJYT1FnNlluaGl3cUFMYTc5TEpJMEN0dDVnX0VZYWMtWVQtWUwwNFd4a09USEFwYVdpLUx3RTBXRk5LLXFza255eHlvSkE2UG9ISmlnRFl2ZFFYNDd0YUlJWkRDZUNHcDNQS2ZIRUxULVY0QXBrYzBDX0lVako1NVQ3bzRqNFFVeUJzMXItR1RmT082ZUZsNy13bVhWNWxxRDd4T1NVOXZLQkktN0tKdHB1cnVacUdpY0VtSERyMzRTX3JOdXpYQ0NJVkpWZjJJeW1hSWhpdkFHSkdETThWSXkzelNnc0pOQ01M?oc=5",
      "source": "اليوم السابع",
@@ -1335,6 +1358,13 @@
      "time": "2026-12-10T13:56:00.000Z",
      "seen": "2026-12-10T14:01:13.553Z",
      "impact": "تؤثر الارتفاعات في أسعار الذهب وتخطي عيار 21 لـ 6000 جنيه على خيارات الادخار والاستثمار لدى الأفراد."
+    },
+    {
+     "title": "قرار الفيدرالي يشعل الأسواق.. ماذا ينتظر الجنيه والذهب في مصر بعد رفع الفائدة الأمريكية للمرة الثانية؟ خبير يوضح",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14alFsdFNxQ3hmQU5OcV9yLUwzR0pfRllQSjh5SW9WX1EtazE5OGtBUU1LT3dhNXItNFBQU0VOZV9lcURqSm9UOTNmNlpTa3p4eUlJUm9iVTlGaW92Ykow?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-10T13:45:00.000Z",
+     "seen": "2026-12-10T14:21:13.881Z"
     },
     {
      "title": "هاني جنينة: تثبيت أسعار الفائدة هو السيناريو الأرجح في اجتماع البنك المركزي المقبل.. وخفضها مستبعد حاليًا (فيديو)",
@@ -1382,41 +1412,10 @@
     },
     {
      "title": "سعر الدولار في مصر اليوم الخميس 10/12/2026.. ختام التعاملات",
-     "url": "https://alborsaanews.com/2026/12/10/2012726",
-     "source": "البورصة",
-     "time": "2026-12-10T13:26:50.000Z",
-     "seen": "2026-12-10T13:51:13.887Z"
-    },
-    {
-     "title": "رغم التراجع العالمي.. مرصد الذهب يكشف أسباب ارتفاع الأسعار محليًا",
-     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOR2QtcUtSR21JVGhmUmpWanBEeU1ZWkZ4RDd3R0p6b0RDNWFkaXJ0ejJWaUM0bEdnMzdJVXloSzJJOGNOREpKcVFBSkp0QmJPcTRvcFdIalJpOXZMRTlMSk9xZlhPWVhkQ1lGVk1KdFhvQlBuOGx6S2JzOGxvczZrb3UzY1JNUUFEdHpBVHoxVEp1eXNTdldvdFdkMV9pUUI0WlZCQmxOVmZKVHc3V1ozQjByR2VDNE9UNUp3RDJ6RTdnUDEwbGhjR3JKeUtpaExQOFZOaDlybTRsVGpyYzVzWTBKVjFWejhKVkNrdnBuaGxhYjVpS29rWFpOYXp3T0ZCckU3YnB3dFNPRk4tcDhtREloanVyeVNPV2Fad0U4STh1MERuYVFGT1dzenZaWmtBeFVTLU9UdDJTZ0JhcVZDMFBIaXBGM0ZOalJNcFN3aVlhY2JmTHY1RVBzZzRhb3RsVHFwSUhzcXZDN2JTOEd6ZWdFWld6VTg?oc=5",
-     "source": "بوابة أخبار اليوم الإلكترونية",
-     "time": "2026-12-10T13:19:33.000Z",
-     "seen": "2026-12-10T13:31:14.151Z",
-     "impact": "توضيح أسباب ارتفاع الذهب محلياً رغم التراجع العالمي يساعد على فهم اتجاهات التسعير قبل اتخاذ قرارات الشراء أو البيع."
-    },
-    {
-     "title": "سعر الذهب اليوم الخميس 10/12/2026.. وعيار21 يسجل 6010 جنيهات",
-     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQTktnZXlyVVFzT29za3kwclRXcFVZMmtTdzJxSGNITnE3TmRwNm9abmJMa0dtX20xZXFQSE9NZzNkUG90NHJwLXpxTTBKNG94djdjOEtjYlEwcXBfb2Y4LWxodXZYZzVIMmtQZl9DRGVjWWlmWGdBY2xIc3A0OUxvVmQzOHJzRXNYbWRGWkVDRllKQ0h2ZTg4NVBXNjEtM0NydmtOcmloeHFuQmFyTF9OVDlRVEplaTF3a1lLWV9yaFRTZkhoZXBzVlJRN1FvdkpXU2tWb2ZoSFRkRFhOWmlXbXFGUlpFWmZUaGxHRi1tSHRpbXFVOHRZVkdZSVo1bTM2M0MwdWNrTXRtSHhPM2xrSnY4NW1UVGE0T0RjaU13V2I2eEk0WkZ6OW9rTmxkY2N1cnk1Zi01TXVEd3hQM2ZsUEJzTUNyNjlUT0JzYjZ2X3UyYjNnSTFEOGdn0gHUAkFVX3lxTE83ZHd4eG92b0ZpWmtTZmRlQmJFMGMzT1Fiek9zUjdkRkt4d3dzdGhFTU1YOHBFbjRWYTlGbS11UGlaY0NsQ2YyS3FoX0RpR0RJN1B5d08wakd1SnRIOVl4RGllTTI4NXFqX1NEMTRmUzNmak1ucXRuRnhBSGJDWEtLWjNiLVdNNFFBU1dlaENqTkROQ1FrMEF5NWpZQ3dLbHoxSGNhMzNxejB4Z3lfYXFkOUZKQTQzVU1USHBnd3dsdzZqbGFwYlNDbVNPUVExMXpWR0FZLXJRMU1nLUszTDVWMXVyX2JsVTdMdXZ0ZzFLU1RKZnhaT3pFQTV4bUZVWWtsODVRYS1kSXJSeGRQaGtMc3NaS1dkbWRPQXpTUXpnT2o3SXdndHlpWWhpbVhPQnRaLVBEWm1CQVVqMmY2UXlIcHNVc3p6VU9oNFNzckY2QlpGZ2w?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-10T13:13:00.000Z",
-     "seen": "2026-12-10T13:21:13.399Z",
-     "impact": "معرفة سعر عيار 21 تحدد التكلفة المباشرة للراغبين في شراء الذهب أو الادخار فيه في مصر."
-    },
-    {
-     "title": "آي صاغة: الفجوة السعرية في مصر تقفز 26% إلى 203 جنيهات وسط هدوء المبيعات",
-     "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxNak5abUhyRDZBVVEwWnEwVDJkaTVPNU1QM0VOc0JNYUppQVJwZEFpNTVGU0ZmX2lkYVMwZVZEdHlKc3NoVVFQQ0MxNkoybUxVczFlRE5LY0tva0dibDlFZkw5aUZsZ2w0OUNhMUdWS19SSTBzT3hsNTExQTl0ei12SHY4QlRQVmJfYy1OVmhkUTZKaWplOXl0ZVphVkw0QWVvV3pkNGFsYjVWU3NxQ01HZWxhNDVaSmdnd04tZXFhMXZlSDBDS2xxTXhhenFBbi01RG5fcENRbHo3dm5DdHVFWmROWE4weTlLUlZhSWIxSUcwME9ScVplWDV4MmpFOFZBSXJOZFkyR1R5NlREUFJuVUx4U2JuNV81MkE2UG1aTk9pYVNGREltVWhibmVxbGtMWjA4ZUhza29zSkRoMmVIZDg0M1VXMElpZXc3NXhXNG92bk15blNmdnhQWmt0cmNOTk92eFRyckNhalk3bEtaUV96NmUtVWdDY0xjaFhwOWo3STVJSkFNdm80ZnNhX3diZHl6M3phNmFlUGVvSnRRTVNRSnhBVUw0Y1N2VVRQbFl2NDlqSlpEOS1sTnY2aUEycG5YZnFmRU1OTkl1ZnEyNFNTZC1VVmNDbldqZnlrTFdfTFFlN2tZMktBSkdpN3JhR05mMUk1WW5uUjhrTllmeFVoekhJUXpPTVV3aUY4UTlvRmU2amNKdnBzY3F6bVoxVWtITVNEU0RnQU9EMkYtedIBtgRBVV95cUxQZVlKbUk4THE4Ty1icWZ5WmlqLXNIaHRhZ0d1Q0JfcUs4ZlEtaGREdnJqdnB1bFJEQ09ZV2lVZnpIelRhdEpvVWpQLXhPRjgyLWhySmpNdkk0akUyTkp6aGNkdnM5MFNYSWV2UGdCUmxhcnYxU3ozSTEzTXdYU01FY2tKV2FzV3JwUEhMSU1vX2lOY0lneTUwb0pLVW00RW1MRmZuQlZmMVRLQTRpZC1qNU1KYmxzZldTdW5tbmJjc0w4OWp4LXlrM004clVYTlhucnc4Q204Q3UxSTkzand0NnRsLVM1a3c3ZFhaX2JBTElrM01EaDU5bUxuRmtrbzhia1N0TTdKeWVYTUtaTXpMTmZPcVdpNWdkMUh1eWdJVklPMElla2FPZWNGNlJKdHVWRTM0enFjaWhJTDczSGxsUWlwSmx6M0Y3eEdueFlhMG40TTFZU3JQQzVPclNKZjMxTjkxOXZQemJhVXEtclZoNXJtc3pqQnkyLXN6MWkxRkVmZGNXWm9JcUNPdjZFZWFnbGF5QUxGNnMwbVpSeGZ2cjdZeHFNWTk2ZGU1V09neFZVdUdjT3Myb2VNcGpiLXM2Nks4blF4Q0Y3b0xPWnNhWTd5dmJLc0RlSXpYZ21zWDhERTR4NEN2TWp0TVE2ZzZDRVVoQ2FtejU3OWs3WmNZODBaVER3dXNLckJ1Y0xpWFNxRFVtNGU4Z2REbldfcXVheF9JYlJSNGQ1Y242MFlnakRWSFMyQQ?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-10T13:12:49.000Z",
-     "seen": "2026-12-10T13:31:14.151Z",
-     "impact": "ارتفاع الفجوة السعرية بنسبة 26% يوضح مدى تباين التسعير وهدوء المبيعات في سوق الذهب المحلي."
-    },
-    {
-     "title": "التوأم: نسخة واحدة أم شخصيتان مختلفتان؟",
-     "url": "https://www.bbc.com/arabic/watch/cxj05g91ezndo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-10T13:12:45.000Z",
-     "seen": "2026-12-10T13:21:13.399Z"
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtU2ppVDRKNF9aOHNhdVpLZ2tXakJrbF9oZk5xUmhNenZ0STZLOG1Lbk1SaWNpVGRVdHlXbzFCcTlWNmxJUHVwSkUtLTJsWTNTd3VIaFhn?oc=5",
+     "source": "جريدة البورصة",
+     "time": "2026-12-10T13:29:36.000Z",
+     "seen": "2026-12-10T14:21:13.881Z"
     }
    ]
   },
@@ -1748,6 +1747,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "هونغ كونغ تستضيف أول سباق بشر–روبوت وتعرض موسيقى ورقصاً وخطاً آلياً",
+     "url": "https://arabic.euronews.com/video/2026/12/10/hong-kong-from-running-races-to-calligraphy-robots-show-off-their-skills",
+     "source": "يورونيوز",
+     "time": "2026-12-10T14:14:12.000Z",
+     "seen": "2026-12-10T14:21:13.881Z"
+    },
+    {
+     "title": "دقلو: حققنا في انتهاكات الفاشر ونتسلح من مخازن الجيش",
+     "url": "https://www.skynewsarabia.com/middle-east/1910423-%D8%AF%D9%82%D9%84%D9%88-%D8%AD%D9%82%D9%82%D9%86%D8%A7-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%A7%D8%B4%D8%B1-%D9%88%D9%86%D8%AA%D8%B3%D9%84%D8%AD-%D9%85%D8%AE%D8%A7%D8%B2%D9%86-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-10T14:13:43.000Z",
+     "seen": "2026-12-10T14:21:13.881Z"
+    },
+    {
      "title": "من هم أبرز وزراء الحكومة الإسرائيلية المرتقبة برئاسة آيزنكوت؟",
      "url": "https://arabic.euronews.com/2026/12/10/israel-israel-government-eisenkot-lieberman",
      "source": "يورونيوز",
@@ -1791,13 +1804,6 @@
      "seen": "2026-12-10T13:41:13.469Z"
     },
     {
-     "title": "بشبهة تهريب حبوب الكبتاغون إلى غزة.. توقيف جندي احتياط إسرائيلي وإحالته إلى التحقيق",
-     "url": "https://arabic.euronews.com/2026/12/10/israeli-reserve-soldier-was-arrested-and-referred-for-investigation-on-suspicion-of-smuggl",
-     "source": "يورونيوز",
-     "time": "2026-12-10T13:30:44.000Z",
-     "seen": "2026-12-10T12:51:13.858Z"
-    },
-    {
      "title": "الفاشر السودانية.. مدينة تنبش جراحها بين المقابر الجماعية وذكريات الناجين",
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261210-%D8%A7%D9%84%D9%81%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AA%D9%86%D8%A8%D8%B4-%D8%AC%D8%B1%D8%A7%D8%AD%D9%87%D8%A7-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%A8%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%B0%D9%83%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D8%AC%D9%8A%D9%86",
      "source": "فرانس 24",
@@ -1812,11 +1818,11 @@
      "seen": "2026-12-10T13:51:13.887Z"
     },
     {
-     "title": "الإمارات تخصص 94 مليون دولار لمشاريع المياه في 12 دولة",
-     "url": "https://www.skynewsarabia.com/middle-east/1910415-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AE%D8%B5%D8%B5-94-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-12-%D8%AF%D9%88%D9%84%D8%A9",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-10T13:20:35.000Z",
-     "seen": "2026-12-10T13:31:14.151Z"
+     "title": "التوأم: نسخة واحدة أم شخصيتان مختلفتان؟",
+     "url": "https://www.bbc.com/arabic/watch/cxj05g91ezndo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-10T13:12:45.000Z",
+     "seen": "2026-12-10T13:21:13.399Z"
     },
     {
      "title": "السعودية.. الداخلية تعلن إعدام مواطن في الرياض وتكشف كيف قتل ابنته",
@@ -1838,13 +1844,6 @@
      "source": "CNN بالعربية",
      "time": "2026-12-10T12:13:17.000Z",
      "seen": "2026-12-10T12:21:13.998Z"
-    },
-    {
-     "title": "عمليات \"فجر اليمن\".. الحكومة تكثف ضرباتها على مواقع حوثية",
-     "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxONm1Oa2NDY200N2tKYXJod21Xb2dIX3RlTkZZTk5YVmlPSXVHU3Y3b1pHNm1SSlRNZmhVX3N1YTYtNF9jSGhIcjE0dEUyUlB1RDN1VWdQYW5yNE8zYlZLUE9haWNBekJHUEJPZHREY2RWUUIwc04wUVlWUlZtMVc4SXB6UEVRZmZ5bW1tYWE2c0pCNkhzQ2dRV29oVHBQcUFNRnpSeGFNUmRCWlpZeERFbDdwYzJOMUljZW1uUWZpTVBwdkE4WXpaMk8yR3ZKNmtSb243b09vYW8zQWFKRGg3UGNWVzV1WElzSm5nSW14am1ERmt0VzI1bGpCWXlSOWxaX2JsSXpINk5CLUxJQTZyTkxhQkRjRXl3ZkZtempwM08xOFFsdFo1TFZXWDB5ODZZcVBEY0xaSU5SVjZSeV95QWpCZ0g3Q0NLUkJZNHl1c3JiekMxaEhxZFREdncwczRoZm1GWUVHV3FKeGxwZGZ2aUp3Q2x1aUJZVGtfRGFjc0VZdVloSkZra3dfWjctWFhxT3N0TkM5Sy0wZ0RESDkydzZTLUVzeGRrdENzTXM1WTQwRS1KbTY4b0tkbUdCTVZ6TGRaZHpnYXEwa051T1E?oc=5",
-     "source": "العربية",
-     "time": "2026-12-10T11:00:00.000Z",
-     "seen": "2026-12-10T11:10:54.042Z"
     }
    ]
   },
@@ -1872,6 +1871,13 @@
      "source": "عرب هاردوير",
      "time": "2026-12-10T13:05:17.000Z",
      "seen": "2026-12-10T14:01:13.553Z"
+    },
+    {
+     "title": "ماكرون: الذكاء الاصطناعي يغيّر قواعد الحرب بعد السلاح النووي",
+     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQMmVBZDB6YjJYM01uQXpUWmpkZmZVQVZ0cFp1Y29KMkRLTkVOVlNWQTJkRjl1OVQtWnNvZERCOEV6Wll6ZFlnTVBVWi1Kd01NM1dTVU52bUxSUTc5UlFHRFlYMEx2enRMSmdpTzc2YWMzQzlHMnVhNk9UOVdJeDFRRW9lem5yN25Id3lydjh5cWlrcmg0eXRKSUhlcTlyQ1N2VFZ0d1V5RE10TGdsOWtfUVhjQ0ZrU1dfaGszbnNMMHlMeHlla0c3OEpiRnoydTBRdkctdVFiS3prcDNYXzdSTTA2bkRKRlgwQUYzZWFud2twc2tRM1hvU1pzWXRJSUVWNG9MZ2Z2cklYRk9SOEVFbTQwQkFmSUJ3elBDT1FBTTc3Z2lEbndzNE5CcWpnYXNoZE50bjR4SmM2c2JkaFdQU3dfVEVzaFdpZ0E?oc=5",
+     "source": "الجزيرة نت",
+     "time": "2026-12-10T12:36:20.000Z",
+     "seen": "2026-12-10T14:21:13.881Z"
     },
     {
      "title": "Cloudflare تفتح أداة Security Audit لمراجعة الشيفرة بالذكاء الاصطناعي",
@@ -1946,13 +1952,6 @@
      "source": "البوابة العربية للأخبار التقنية",
      "time": "2026-12-10T09:49:47.000Z",
      "seen": "2026-12-10T09:50:54.015Z"
-    },
-    {
-     "title": "ميتا تطلق Muse في الإمارات لإنجاز المهام بالذكاء الاصطناعي",
-     "url": "https://aitnews.com/2026/12/10/%d9%85%d9%8a%d8%aa%d8%a7-%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa/",
-     "source": "البوابة العربية للأخبار التقنية",
-     "time": "2026-12-10T09:35:37.000Z",
-     "seen": "2026-12-10T09:40:53.680Z"
     }
    ]
   },
@@ -2065,8 +2064,8 @@
  "failed": [
   {
    "section": "realestate",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
+   "feed": "www.bing.com",
+   "error": "no items"
   }
  ],
  "marketErrors": []
