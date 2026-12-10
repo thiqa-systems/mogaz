@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:31:14.094Z",
+ "updated": "2026-12-10T16:41:13.421Z",
  "minute": [
   "استعرضت وزارة الصحة المصرية تجربة البلاد في مكافحة السرطان أمام وزراء صحة مجموعة السبع.",
   "تابعت الأسواق المحلية حركة أسعار الدولار والذهب والفضة في ظل تغييرات السعر العالمي ومواصلة البنوك المركزية بالشراء.",
@@ -10,7 +10,9 @@
   "at": "2026-12-10T16:21:13.596Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-10T16:41:13.421Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5743,
-   "change": -0.33,
-   "asOf": "2026-12-10T16:21:19.000Z",
+   "value": 5734,
+   "change": -0.48,
+   "asOf": "2026-12-10T16:32:17.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6556,
-   "change": -0.33,
-   "asOf": "2026-12-10T16:21:19.000Z",
+   "value": 6547,
+   "change": -0.48,
+   "asOf": "2026-12-10T16:32:17.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4922,
-   "change": -0.33,
-   "asOf": "2026-12-10T16:21:19.000Z",
+   "value": 4915,
+   "change": -0.48,
+   "asOf": "2026-12-10T16:32:17.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45941,
-   "change": -0.33,
-   "asOf": "2026-12-10T16:21:19.000Z",
+   "value": 45876,
+   "change": -0.48,
+   "asOf": "2026-12-10T16:32:17.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3767,
-   "change": -0.92,
-   "asOf": "2026-12-10T16:21:19.000Z",
+   "value": 3762,
+   "change": -1.06,
+   "asOf": "2026-12-10T16:32:17.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -84,7 +86,7 @@
    "group": "fx",
    "value": 58.55,
    "change": 0.02,
-   "asOf": "2026-12-10T16:28:11.000Z",
+   "asOf": "2026-12-10T16:38:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -122,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 70.23,
-   "change": 0.16,
-   "asOf": "2026-12-10T16:28:11.000Z",
+   "value": 70.21,
+   "change": 0.14,
+   "asOf": "2026-12-10T16:38:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0796,
-   "change": -0.64,
-   "asOf": "2026-12-10T16:31:11.000Z",
+   "value": 1.0805,
+   "change": -0.56,
+   "asOf": "2026-12-10T16:42:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 89.59,
-   "change": -0.12,
-   "asOf": "2026-12-10T16:21:18.000Z",
+   "value": 89.46,
+   "change": -0.27,
+   "asOf": "2026-12-10T16:32:06.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -164,9 +166,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7129,
-   "change": -1.78,
-   "asOf": "2026-12-10T16:31:19.000Z",
+   "value": 7121,
+   "change": -1.89,
+   "asOf": "2026-12-10T16:42:18.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47548,
-   "change": -5.7,
-   "asOf": "2026-12-10T16:31:15.000Z",
+   "value": 47445,
+   "change": -5.9,
+   "asOf": "2026-12-10T16:42:18.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1223,46 +1225,46 @@
    "title": "مصر",
    "items": [
     {
-     "title": "من جهاز مهمل.. طرق عبقرية لإعادة تدوير هاتفك القديم",
-     "url": "https://www.elbalad.news/7212654",
+     "title": "فيليب نوفاك: محمد صلاح جعل طرابزون سبور محط أنظار الجميع",
+     "url": "https://www.elbalad.news/7212855",
      "source": "صدى البلد",
-     "time": "2026-12-10T16:30:00.000Z",
-     "seen": "2026-12-10T16:31:14.094Z"
+     "time": "2026-12-10T16:40:18.000Z",
+     "seen": "2026-12-10T16:41:13.421Z"
     },
     {
-     "title": "محافظ الغربية يترأس غرفة العمليات المركزية لمتابعة تطبيق التعريفة الجديدة للمواصلات",
-     "url": "https://www.elbalad.news/7212838",
+     "title": "وزير الخارجية يبحث مع نظيره الإماراتى العلاقات الثنائية وتطورات أوضاع الإقليم",
+     "url": "https://www.youm7.com/story/2026/12/10/وزير-الخارجية-يبحث-مع-نظيره-الإماراتى-العلاقات-الثنائية-وتطورات-أوضاع/7650838",
+     "source": "اليوم السابع",
+     "time": "2026-12-10T16:40:00.000Z",
+     "seen": "2026-12-10T16:41:13.421Z"
+    },
+    {
+     "title": "نبيل فهمي يلتقي وزير الدولة للشئون الخارجية بجمهورية الهند",
+     "url": "https://www.elbalad.news/7212851",
      "source": "صدى البلد",
-     "time": "2026-12-10T16:29:43.000Z",
-     "seen": "2026-12-10T16:31:14.094Z"
+     "time": "2026-12-10T16:39:51.000Z",
+     "seen": "2026-12-10T16:41:13.421Z"
     },
     {
-     "title": "إجهاد العضلة الخلفية وراء خروج محمود زلاكة مصابًا أمام بتروجت",
-     "url": "https://www.elbalad.news/7212840",
+     "title": "تموين القاهرة: جرد محطات الوقود فور تعديل الأسعار.. وتشديد الرقابة على أسطوانات البوتاجاز",
+     "url": "https://www.elbalad.news/7212849",
      "source": "صدى البلد",
-     "time": "2026-12-10T16:29:07.000Z",
-     "seen": "2026-12-10T16:31:14.094Z"
+     "time": "2026-12-10T16:39:29.000Z",
+     "seen": "2026-12-10T16:41:13.421Z"
     },
     {
-     "title": "​تعرف على أرقام الخطوط الساخنة للإبلاغ عن شكاوى ومخالفات تعريفة الركوب بالقاهرة",
-     "url": "https://www.youm7.com/story/2026/12/10/​تعرف-على-أرقام-الخطوط-الساخنة-للإبلاغ-عن-شكاوى-ومخالفات-تعريفة/7650009",
+     "title": "افتتاح 13 مسجدا غدا فى 8 محافظات.. والإجمالى يصل لـ 466 منذ يوليو",
+     "url": "https://www.youm7.com/story/2026/12/10/افتتاح-13-مسجدا-غدا-فى-8-محافظات-والإجمالى-يصل-لـ/7650834",
      "source": "اليوم السابع",
-     "time": "2026-12-10T16:29:00.000Z",
-     "seen": "2026-12-10T16:31:14.094Z"
+     "time": "2026-12-10T16:38:00.000Z",
+     "seen": "2026-12-10T16:41:13.421Z"
     },
     {
-     "title": "الصحة تستعرض تجربة مصر فى مكافحة السرطان أمام وزراء صحة مجموعة السبع",
-     "url": "https://www.youm7.com/story/2026/12/10/الصحة-تستعرض-تجربة-مصر-فى-مكافحة-السرطان-أمام-وزراء-صحة/7650806",
+     "title": "مصر واليونان تتفقان على ضرورة تغليب المسارات السياسية لتسوية الأزمات",
+     "url": "https://www.youm7.com/story/2026/12/10/مصر-واليونان-تتفقان-على-ضرورة-تغليب-المسارات-السياسية-لتسوية-الأزمات/7650832",
      "source": "اليوم السابع",
-     "time": "2026-12-10T16:20:00.000Z",
-     "seen": "2026-12-10T16:21:13.596Z"
-    },
-    {
-     "title": "آيزنكوت: إسرائيل تمر بأزمة دولية خطيرة وتواجه تصدعاً فى أسس الدولة",
-     "url": "https://www.youm7.com/story/2026/12/10/آيزنكوت-إسرائيل-تمر-بأزمة-دولية-خطيرة-وتواجه-تصدعاً-فى-أسس/7650788",
-     "source": "اليوم السابع",
-     "time": "2026-12-10T16:19:00.000Z",
-     "seen": "2026-12-10T16:21:13.596Z"
+     "time": "2026-12-10T16:38:00.000Z",
+     "seen": "2026-12-10T16:41:13.421Z"
     },
     {
      "title": "في اليوم العالمي لحقوق الإنسان.. وزيرة التضامن تشهد توقيع عقود منح لتعزيز الحقوق الاقتصادية لأسر تكافل وكرامة",
@@ -1329,6 +1331,13 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "600 جنيه.. قفزة كبيرة في سعر الذهب وعيار 21 الآن مفاجأة",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vN2xkUHNlRk14alVUZWk2anUwbE9LNW01dFJvblJHeVh0bG1fakR1aENFSWFsV0RxeUd5UFBUbUk3NWRKUHln?oc=5",
+     "source": "صدى البلد",
+     "time": "2026-12-10T16:37:00.000Z",
+     "seen": "2026-12-10T16:41:13.421Z"
+    },
+    {
      "title": "كم يبلغ سعر سبيكة الفضة اليوم في مصر؟",
      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPZW40RFAzT2U2RDdhaFJYVGdqMktzanFaQmo4cC1jWG9WN1pmWUt2UWVHU2otYVdFZmFJM01BSllJQ0RibExQb3pzTEtaLVp2Rnc4TlB1Z0tOdnBWeTJtdU5tOG1YY1BDTWprZ19vQ2hsVnBXckYxdkVuRWpXR1VvSkpIbWpCTUpER25ub0tMY1drckszeDJLV1hTUzFVdExQdm1kVWVkcFg4RmpmVi0xMFhndHBQQWFFdldxRFBfNnItX3dkbDJWM1p4M3dhYTBmTkppanV2cl9Tb0JTV2lPeVVTY0NMS1lKWnFDODd4cXJwMTdWSEM4YXh2NVE2UXZpY3VvSW9idmtQcDJpSl91VzVfX0tFV0c5Sy05MU1lZ1JRYWNJNmF4NnZxZktOR0Q1bDk5QjVNWmpzc05yaF8zQ0tOSEI4bXVRSHN2NDJCeXR5cGNvUmhvR0I3WGxiQXRnVVQyOHpmUllvYkHSAfACQVVfeXFMTWhxX3U3WFR0LTBLWmRjSXpnblpNZk1jbEdMYUk3bmgwVi1UNDdickJ1TXljTkwyZXJnUlNMUlhDZk80ZnY1OUItUl9nbWFFVDEyLW0yeEl4NlNQX044dzBhS0R1UjUzVUNBcHlmdU4yRDF3SkppbW13Z0NPRE1lcW5CRzhjUDNCa1AzbWhJbHRvNDFSYnBKek1JRnltTE82OWJDTGJicFpSMkJRSmtnZGZJdFljUkQ1ZnM4X0RRd2puQlc2U0FGVTBJVWx6M2FJbHlaU3RSV1oyQUcyaDVzcVdKN0IyQzBoeVFZcl9DMlhWZ2xqc1JILXQ2U0U3OG54UllXZzlvRTFURzViVlZIWnJFVkt3eFoyMEIxeEc3bmxXSkRnZjc0Nzc4UzRDV1RWcXFKbFcwUHJaRENPT1JmQ1N0UGhDNUVwLTdpczh3V3FaWHl6Sm8wNDNkbDdfVkhYZngwN0lndUhuZU5VUmNEYUk?oc=5",
      "source": "Masrawy",
@@ -1361,6 +1370,13 @@
      "impact": "يؤثر وصول سعر جرام الذهب عيار 21 لمستويات جديدة على القرارات الادخارية والقوة الشرائية للمواطنين في مصر."
     },
     {
+     "title": "رفع أسعار الوقود في مصر يعمِّق المخاوف من تفاقم الغلاء",
+     "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPN1JaMmpWUVBKU3NMMk5BYVp1d1laZzlZMVV6WWJQVjBnUDNqc0hPY0FFenBmTGxKR1VPRFptQThxY3pjRG8zSk56elZ2dEVXbHFzZ1l3V1hENDluYWtWMlNkSkdTalh6LWhOLTRxQ08zZFdDSTBVeXVUMXZXd2o0bTZrUWhlWWdRcDVXM09vQ05kZ0JZT3NIbzJtdWVpN3BOMlJHbl9YMVZlWUpxdThUaGxWYUtGbmtMVGJZTjQ5a05peUZGTk41aXdGdy0yQlpYUklkWkxJbXI4eEtLWVpveE05QnQ4MFdndlY3eWZCcDlOZTh4Z3c4WmRCa28zLURkanNFd24xaWFTZHFiTV9CVjdKQzVGWER4Rm5pdldYXy1zMnBMcHU1N194cmJJU1FIZEdCcmVMcE9OekstUUZCRXpMZnJ2SzZDUmp1N3pSRnlKb0M0Ymd6Qks1RWJWMWRhcmRHMXNITTdnQWxKU1hGb1B1SWR1S3NGZzR2YlJPMDJleFhKYkx5Yk1HLXBOSnBzMTA5Z2FrbHNNLXg5MEswSV9yeU16eVVzUmJwcUJ2N0NsaVZZWUtNTFZfMV9BTk5zVlJSV0dYcy14X19VYUN3S3ZQMHVDa05ET18zQ2JzVHpWOUR3eHVjUlRUQk1vWUFNaGdEUXF3?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-10T15:54:53.000Z",
+     "seen": "2026-12-10T16:41:13.421Z"
+    },
+    {
      "title": "الذهب يتراجع عالميًا والبنوك المركزية مستمرة في الشراء.. فماذا يحدث؟",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zZWlNRkhNMmtoQW5LM0txWGFyeF9uVHJDaEx5dFZ5anpuUGxmS0tLV3o3VjAtSTM4dENIQ1ZBdENxWmNDQU9GLVBzT2JjNlpKa0tKbmc1UHhoWFRCV1Jr?oc=5",
      "source": "المصري اليوم",
@@ -1379,7 +1395,7 @@
      "title": "تباين توقعات بنوك الاستثمار في مصر حول مصير الفائدة هذا الشهر",
      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQMC1Vemp4SlN2LWlLMmVmNlVXbjJUMm9sV1RqdERFemdPTWk2RGRXZnhPMHZ1aENWc0ktYmhLemFEZG53b2ZTcVlDMzdtSnFlbk9PRmlkZHpwazlRWE92bGt0alE5WEROTFF1R0NYWlNidGRScXZCZm5jUmhNQUp1WEg2c0tRVUV1NDlTa3ZVY3R5aTlsOEJ2VlVnX1lnRXgwdkowWG5LQlVISTRDU3o0bk9KdE9xdk9MZ2dFdk53MkVJSmNFY3NCZUtSVEtXUFJBZjNGVUlHVFhLZ1d6b3IzMW5ONDVkSk05QXZiNm11dG55LTZkRUxpaG5OLS0wUXJaLWVPYzk5YWNrbXM5TnQ2dzB1QVljWDZNc01TdFp6Z0s0ZDBpRHZ2bnozdURIdDBDX3ZLT3dwVWRlaUJmekQxaWdTenhISWZrY3k2VjBjTGI0Wl9KNTViYnJDZmlYcG5aMzlEOHQ1OXBuZHp5WE85Z1A2cWdsSTR0OE5VTWM1dXpJS3BjVGkxQUxBc2VNa0V1dC1VRWNVYjNreng2eWpoc29GX0cxcEZDZXVpdW5ka1pYTXpEcmRmSkplSjg3Y0NmTldxdTJKSGxoVllYYWlMXzdGTGJDamZqMmRvTw?oc=5",
      "source": "الشرق بلومبرغ",
-     "time": "2026-12-10T15:34:04.000Z",
+     "time": "2026-12-10T15:45:00.000Z",
      "seen": "2026-12-10T15:41:14.033Z",
      "impact": "تباين التوقعات بشأن أسعار الفائدة يؤثر على قرارات الأفراد والمستثمرين المتعلقة بالادخار والاقتراض."
     },
@@ -1419,21 +1435,6 @@
      "time": "2026-12-10T15:16:16.000Z",
      "seen": "2026-12-10T15:11:14.360Z",
      "impact": "زيادة التضخم الأساسي إلى 14.3% تعكس الضغوط على القوة الشرائية لأصحاب الدخول والمستثمرين."
-    },
-    {
-     "title": "بعد ارتفاع الذهب والوقود.. استقرار أسعار الفضة في مصر اليوم الخميس 10-12-2026 وعيار 999 يسجل 84 جنيهًا للجرام",
-     "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxON1U5d3k3Q2pKX1JWQWwwcHFjamk5VDdsVVk1LUlpRGVlNFd4NmJUMkc0d3dtRXFUdC05aXcxbl93WEhxeE4xd0Z3a2JzdExJWTlod1NUNDQ4Mm4xTEJyTkFfYUQwdVJRbVNScWVNV2VaalczRzhpckF0eVNkUHM4X2hEREZseHk0N0h1akYyVDdneWM2c3ZhWUpLMVBGbFBjTEc3WjRUZVh6NUR3OTE1bVdIdlZiNXA0UDNGc0JNM0hPRmxsX2tUV1c3ZVU0STJqeFdpVUZyeEpYandVMlhLS1R3Zlh2V1NIM1pvZmhCS3FHVFlURTNWSE5Bc1BYbFY4bVlVd241SV9JZDl1eVpaQnczVGR4VzVWU25Ia21HQnFxWjNXSWpLYlRhbmVxaUFwQzIwVVJ6S29YUG5GXy0yb1BLUE1RSnRtd3ZRVmFZeGRwSGJyTFdsNjRzYmlCMjV1UGpBbkxncnZpTFV6X2hhVzVkOTBhZlNScG5PRi1R?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-12-10T15:08:29.000Z",
-     "seen": "2026-12-10T15:11:14.360Z",
-     "impact": "استقرار أسعار الفضة يوفر مرجعية كلفة للراغبين في الاستثمار أو الادخار البديل."
-    },
-    {
-     "title": "سعر الذهب اليوم الخميس 10 ديسمبر 2026 في مصر والعالم.. كيف يؤثر قرار الفيدرالي على توقعات المعدن الأصفر خلال 2027؟",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsVERUMGFYQ0tiS01HNkNDek5fQmpMX3c4OUxUTzdOZkF4NHNibHNtQnJTajg1cHFNbzhRQVdjSDR1bklibk5uOFY5bjdIWUgyNDhnV2VYZzR5RGtTUFNz?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-10T15:02:00.000Z",
-     "seen": "2026-12-10T15:11:14.360Z"
     }
    ]
   },
@@ -1766,6 +1767,27 @@
    "title": "العالم",
    "items": [
     {
+     "title": "كيف تعزز الموسيقى صحة الدماغ؟",
+     "url": "https://www.dw.com/ar/كيف-تعزز-الموسيقى-صحة-الدماغ؟/a-80168325?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-10T16:34:00.000Z",
+     "seen": "2026-12-10T16:41:13.421Z"
+    },
+    {
+     "title": "إسرائيل: نتانياهو يدعو أنصاره إلى \"القتال\" مع اقتراب احتمالية إزاحته من السلطة",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261210-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%87-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%AA%D8%A7%D9%84-%D9%85%D8%B9-%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%A8-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A5%D8%B2%D8%A7%D8%AD%D8%AA%D9%87-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-10T16:30:46.000Z",
+     "seen": "2026-12-10T16:41:13.421Z"
+    },
+    {
+     "title": "إسرائيل على أعتاب مرحلة سياسية جديدة.. آيزنكوت يتعهد ببدء \"فصل جديد في تاريخ إسرائيل\"",
+     "url": "https://arabic.euronews.com/2026/12/10/israel-knesset-votes-on-confidence-in-eisenkots-government-netanyahu",
+     "source": "يورونيوز",
+     "time": "2026-12-10T16:30:45.000Z",
+     "seen": "2026-12-10T16:41:13.421Z"
+    },
+    {
      "title": "التحالف بقيادة السعودية يشن ضربات على مدن يمنية بينها صنعاء والحديدة وتعز بحسب إعلام حوثي",
      "url": "https://arabic.euronews.com/video/2026/12/10/the-saudi-led-coalition-has-launched-widespread-strikes-across-yemen",
      "source": "يورونيوز",
@@ -1801,13 +1823,6 @@
      "seen": "2026-12-10T16:11:13.863Z"
     },
     {
-     "title": "رئيس مجلس النواب الأميركي يلمّح إلى مغادرة الكونغرس قبل انتهاء ولايته",
-     "url": "https://arabic.euronews.com/2026/12/10/us-house-speaker-hints-at-leaving-congress-before-the-end-of-his-term",
-     "source": "يورونيوز",
-     "time": "2026-12-10T16:00:46.000Z",
-     "seen": "2026-12-10T16:11:13.863Z"
-    },
-    {
      "title": "المتحف الوطني العراقي يفتح أبوابه من جديد.. ذاكرة حضارات تنتصر على النهب والخراب",
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261210-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A3%D8%A8%D9%88%D8%A7%D8%A8%D9%87-%D9%85%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%AD%D8%B6%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D9%86%D8%AA%D8%B5%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%86%D9%87%D8%A8-%D9%88%D8%A7%D9%84%D8%AE%D8%B1%D8%A7%D8%A8",
      "source": "فرانس 24",
@@ -1836,13 +1851,6 @@
      "seen": "2026-12-10T15:01:13.497Z"
     },
     {
-     "title": "لبنان: تعيين محقق عدلي في قضية متفجرات حزب الله وسط احتجاجات حالت دون انعقاد جلسة حكومية",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261210-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D9%85%D8%AD%D9%82%D9%82-%D8%B9%D8%AF%D9%84%D9%8A-%D9%82%D8%B6%D9%8A%D8%A9-%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AD%D8%A7%D9%84%D8%AA-%D8%AF%D9%88%D9%86-%D8%A7%D9%86%D8%B9%D9%82%D8%A7%D8%AF-%D8%AC%D9%84%D8%B3%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-12-10T15:35:08.000Z",
-     "seen": "2026-12-10T15:41:14.033Z"
-    },
-    {
      "title": "الكونغرس الأميركي يسقط بنود التكامل العسكري مع إسرائيل من مشروع قانون الدفاع",
      "url": "https://news.google.com/rss/articles/CBMitAVBVV95cUxPLVNJMTd1U28xOWlra2liRHg5SXZmUXNKYk1KQ3BCWW45MHpndmZ6cURTcjctU2hBQ1lVMDVXYkJwV1hPZlRncktCVmlXeDhTbzJJTXFvMXVRbjdxYTJXdC01OVZURnRyVEJYWk5DeFNva1lQZTFVRUsyWmpHa0c3WXpsUUU5MzBTdFY0SWpOb3ZLX045M1JfM193REpoR2JVb2cwUGk1NXFkSVNQQUZaM2x1N3VGbW5VUTgtWkwzR2JhSE9DM3AyMnNjS0d2R2w1OE9TdDlFMW5RM0d2TnItbEVUVnBHR0hJLUdrMFFoTFVRNHNMbk4xYy1iWlBZa0FTOWlJaWM4bHJXLWM2bXFfaXU3b3E5dUlHb1g4YmE1X0dUREg4XzZnMmpTdGYyTVdVMkxrMGlFMVpnMENtYTZteXo0OVlpWEhVdmF1amVnVnQ3MUs3ZDRacFlMU1BTeXpaNnl3M3poMHJBS0lwT3ZRZE1iVUt3NlFzWGVsUHlIdHg3Q19Nb3JtRmJNUDNOOFktV2ZtZG93Y1dUYW5BVlJZeE1ldE50UFp0cWhmR2ZMb0toeEJZYnJsTnpRcTU3TWRHa040RlRXQlVVbENQY2ljVjZpS1dlbjhLLTgtQmJJaDhMcm9JX2xPT1JwaDNQWXUzTlFQMUlBZlJvWEE2dEZYaWxrZ0VNM1N3WThGaW12bTUxSFp2UlVSV3dHUms3S1B2QVZtSURZRVd1Vi1CZVVUUkR1WWVWRHAzZVJ0TXNuMVIzcE9BWXRRWFA0em9QRWRIMmFXR1FEZzgxLUpkMEkzandsbEtCU0lmLUloczZGSk5xZm41SWxTUHRtVDNtLWR2VXZKZDJma1lrVC1NT2FpT3ZsZFl0dUhCaG9sUUQxTFZUbElKeDh2MGJTZVpQT21KZkVldQ?oc=5",
      "source": "الشرق الأوسط",
@@ -1855,13 +1863,6 @@
      "source": "BBC",
      "time": "2026-12-10T15:03:14.000Z",
      "seen": "2026-12-10T16:21:13.596Z"
-    },
-    {
-     "title": "قبل تصويت الكنيست على حكومته.. ترامب يتحدث عن غادي آيزنكوت فماذا قال؟",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/10/trump-praises-israels-potential-new-prime-minister",
-     "source": "CNN بالعربية",
-     "time": "2026-12-10T14:59:24.000Z",
-     "seen": "2026-12-10T15:11:14.360Z"
     }
    ]
   },
@@ -2078,17 +2079,6 @@
    "ai": false
   }
  ],
- "failed": [
-  {
-   "section": "world",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
-  },
-  {
-   "section": "tech",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
