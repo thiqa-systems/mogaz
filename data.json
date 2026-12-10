@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:31:52.250Z",
+ "updated": "2026-12-10T21:41:52.564Z",
  "minute": [
   "شهدت الأسواق المحلية متابعة لأسعار الدولار واليوان وهبوط أسعار الذهب ووصول عيار 21 إلى 6010 جنيهات، وسط مخاوف من تأثير رفع أسعار الوقود على مستويات الغلاء.",
   "أعلنت هيئة الثروة المعدنية التوجه لاستكشاف كنوز الصحراء الشرقية لتوفير فرص عمل وصناعات ذات قيمة مضافة، إلى جانب طرح شقق جديدة لمحدودي الدخل بمقدم 100 ألف جنيه.",
@@ -10,8 +10,8 @@
   "model": "gemini-3.8-flash",
   "key": 1,
   "impacts": 9,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-10T21:31:52.250Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-10T21:41:52.564Z"
  },
  "markets": [
   {
@@ -31,9 +31,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5658,
-   "change": -1.8,
-   "asOf": "2026-12-10T21:21:54.000Z",
+   "value": 5653,
+   "change": -1.9,
+   "asOf": "2026-12-10T21:31:53.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +42,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6460,
-   "change": -1.8,
-   "asOf": "2026-12-10T21:21:54.000Z",
+   "value": 6454,
+   "change": -1.9,
+   "asOf": "2026-12-10T21:31:53.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +52,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4850,
-   "change": -1.8,
-   "asOf": "2026-12-10T21:21:54.000Z",
+   "value": 4845,
+   "change": -1.9,
+   "asOf": "2026-12-10T21:31:53.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +62,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45263,
-   "change": -1.8,
-   "asOf": "2026-12-10T21:21:54.000Z",
+   "value": 45221,
+   "change": -1.9,
+   "asOf": "2026-12-10T21:31:53.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +73,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3711,
-   "change": -2.38,
-   "asOf": "2026-12-10T21:21:54.000Z",
+   "value": 3708,
+   "change": -2.47,
+   "asOf": "2026-12-10T21:31:53.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +144,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0762,
-   "change": -0.96,
-   "asOf": "2026-12-10T21:31:07.000Z",
+   "value": 1.0764,
+   "change": -0.94,
+   "asOf": "2026-12-10T21:41:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +155,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 89.67,
-   "change": -0.03,
-   "asOf": "2026-12-10T21:20:56.000Z",
+   "value": 89.69,
+   "change": -0.01,
+   "asOf": "2026-12-10T21:31:35.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47344,
-   "change": -6.1,
-   "asOf": "2026-12-10T21:31:55.000Z",
+   "value": 47385,
+   "change": -6.02,
+   "asOf": "2026-12-10T21:42:02.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1227,67 +1227,74 @@
    "title": "مصر",
    "items": [
     {
-     "title": "محافظ القاهرة: زيادة أجرة السيرفيس تتراوح بين جنيه وجنيهين داخل المحافظة",
-     "url": "https://www.cairo24.com/2544804",
+     "title": "تكريم 1650 حافظًا للقرآن الكريم بجوائز مالية تتجاوز 2 مليون جنيه في قرية طفنيس بالأقصر| صور",
+     "url": "https://www.cairo24.com/2544806",
      "source": "القاهرة 24",
-     "time": "2026-12-10T22:30:38.000Z",
-     "seen": "2026-12-10T21:31:52.250Z"
+     "time": "2026-12-10T22:40:11.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
     },
     {
-     "title": "أخبار الحوادث اليوم: القبض على سائق تحرش بفتاة في أحد شوارع مدينة نصر.. 10 مشاهد تكشف مأساة فتاة الإسكندرية “ضحى”.. إحالة أعضاء \"متصدقش\" للمحاكمة",
-     "url": "https://www.vetogate.com/5788825",
+     "title": "نتنياهو يغادر الكنيست الإسرائيلي عقب منح الثقة لحكومة آيزنكوت",
+     "url": "https://www.vetogate.com/5788842",
      "source": "فيتو",
-     "time": "2026-12-10T22:30:15.000Z",
-     "seen": "2026-12-10T21:31:52.250Z"
+     "time": "2026-12-10T22:39:00.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
     },
     {
-     "title": "ماذا تفعل عند نزول المطر؟ تعرف على الآداب والأحكام الشرعية",
-     "url": "https://www.vetogate.com/5786490",
+     "title": "سامح حسين يساند صلاح من مدرجات طرابزون ضد يابلونك بدوري المؤتمر الأوروبي",
+     "url": "https://www.vetogate.com/5788841",
      "source": "فيتو",
-     "time": "2026-12-10T22:30:15.000Z",
-     "seen": "2026-12-10T21:31:52.250Z"
+     "time": "2026-12-10T22:38:48.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
     },
     {
-     "title": "جامعة القاهرة الأهلية تفتح باب القبول للفصل الدراسي الثاني 2026-2027، الكليات المتاحة ومواعيد التقديم والمصروفات",
-     "url": "https://www.vetogate.com/5788814",
-     "source": "فيتو",
-     "time": "2026-12-10T22:30:15.000Z",
-     "seen": "2026-12-10T21:31:52.250Z"
-    },
-    {
-     "title": "فيفا يدرس تغيير طبيعة جائزة السلام بعد الجدل حول منحها لترامب",
-     "url": "https://www.cairo24.com/2544802",
+     "title": "رابطة السيارات الكهربائية: زيادة البنزين فرصة لانتشار السيارات الكهربائية في مصر.. وتشغيلها يوفر 75% من التكلفة اليومية",
+     "url": "https://www.cairo24.com/2544807",
      "source": "القاهرة 24",
-     "time": "2026-12-10T22:28:09.000Z",
-     "seen": "2026-12-10T21:31:52.250Z"
+     "time": "2026-12-10T22:37:55.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
     },
     {
-     "title": "إسرائيل.. الكنيست يمنح الثقة لحكومة آيزنكوت وينهي حكم نتنياهو",
-     "url": "https://www.cairo24.com/2544803",
+     "title": "أحمد سعد والي: بدأنا تصوير مسلسل مصلحة الزواجات بطولة شيكو.. ونراعي مشاهدة الأسر والأطفال في رمضان 2027",
+     "url": "https://www.cairo24.com/2544805",
      "source": "القاهرة 24",
-     "time": "2026-12-10T22:27:31.000Z",
-     "seen": "2026-12-10T21:31:52.250Z"
+     "time": "2026-12-10T22:37:20.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
     },
     {
-     "title": "رئيس الشعبة العامة للمخابز: ننتظر قرار وزير التموين لتعويضهم عن زيادة أسعار السولار",
-     "url": "https://www.elbalad.news/7213155",
-     "source": "صدى البلد",
-     "time": "2026-12-10T21:30:31.000Z",
-     "seen": "2026-12-10T21:31:52.250Z"
+     "title": "بأغلبية 85 صوتًا في الكنيست، آيزنكوت رئيس الوزراء الخامس عشر لإسرائيل",
+     "url": "https://www.vetogate.com/5788833",
+     "source": "فيتو",
+     "time": "2026-12-10T22:32:44.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
     },
     {
-     "title": "هل يُحرم غير القادر على الصيام من الثواب في رجب؟.. أمين الفتوى يوضح أبواب الخير",
-     "url": "https://www.elbalad.news/7213150",
+     "title": "التعاون يحسم أولى صفقات الشتاء في الدوري السعودي بضم الغاني برنس أمبم",
+     "url": "https://www.elbalad.news/7213156",
      "source": "صدى البلد",
-     "time": "2026-12-10T21:30:22.000Z",
-     "seen": "2026-12-10T21:31:52.250Z"
+     "time": "2026-12-10T21:40:46.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
     },
     {
-     "title": "جيتور تقدم TX الكهربائية.. بهذا السعر",
-     "url": "https://www.elbalad.news/7212998",
+     "title": "أبو قير للأسمدة يهزم سموحة بهدف نظيف في الدوري الممتاز",
+     "url": "https://www.elbalad.news/7213162",
      "source": "صدى البلد",
-     "time": "2026-12-10T21:30:00.000Z",
-     "seen": "2026-12-10T21:31:52.250Z"
+     "time": "2026-12-10T21:40:15.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
+    },
+    {
+     "title": "وزير العدل يشهد مراسم حلف اليمين القانونية لدفعة جديدة من موثقي مصلحة الشهر العقاري",
+     "url": "https://www.youm7.com/story/2026/12/10/وزير-العدل-يشهد-مراسم-حلف-اليمين-القانونية-لدفعة-جديدة-من/7651059",
+     "source": "اليوم السابع",
+     "time": "2026-12-10T21:39:00.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
+    },
+    {
+     "title": "بعد إسقاط نتنياهو.. أول رسالة تهديد إيرانية ضد إسرائيل بشأن مضيق هرمز",
+     "url": "https://www.elbalad.news/7213167",
+     "source": "صدى البلد",
+     "time": "2026-12-10T21:38:51.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
     },
     {
      "title": "رئيس شعبة المخابز: تأجيل تعويض أصحاب المخابز عن فارق سعر السولار يضيع عليها 3 أيام",
@@ -1311,13 +1318,6 @@
      "seen": "2026-12-10T20:21:52.844Z"
     },
     {
-     "title": "متحدث الخارجية: سيادة مؤسسات السودان خط أحمر ويجب وقف إمدادات السلاح للميليشيات",
-     "url": "https://www.youm7.com/story/2026/12/10/متحدث-الخارجية-سيادة-مؤسسات-السودان-خط-أحمر-ويجب-وقف-إمدادات/7651010",
-     "source": "اليوم السابع",
-     "time": "2026-12-10T20:07:00.000Z",
-     "seen": "2026-12-10T20:11:53.190Z"
-    },
-    {
      "title": "بعد إعلان دراسة تطبيقه.. هل يصبح «العمل عن بعد» يومين في الأسبوع؟",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOaGlhMmotMzlLRDEtMFM4T1pmRmxwdzlma2VJMlpBRDZWRzBhQVVnMnAwM21sMmpBVjRJRkJ4bHd5X2dlXzZmZXNBbFhDa1ZHZU9lOFJyTEJWWmFSbEdV?oc=5",
      "source": "المصري اليوم",
@@ -1330,6 +1330,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "أسعار الذهب اليوم الخميس 10 ديسمبر 2026 بنهاية التعاملات المسائية",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PSVgzbDBCVlR6NWlZQ0R3dGUzbjdSdVRra0t0NGVNVWJHNXJCLXNlbHYwTkwwYkJiS0ZEdC1OZF8tU1Y3azg3bDh4VVhyZk9md0Voa05UWVk1MENT?oc=5",
+     "source": "الوطن",
+     "time": "2026-12-10T21:28:21.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
+    },
     {
      "title": "سعر الريال السعودي اليوم الخميس 10 ديسمبر 2026: استقرار أمام الدولار وارتفاع مقابل الجنيه المصري",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTU0pNZDB4THBmZHVKV0tpbEJ0UXNSOXdGVlAwaEc1NDJlSGhidGRMdnNZb1M5VjZxdTRmMHk3TkRsajFOLVp6c3VNQ3owclF0MEItNHVnT091NXZRc2VB?oc=5",
@@ -1366,12 +1373,26 @@
      "seen": "2026-12-10T21:11:52.288Z"
     },
     {
+     "title": "إنفيديا تتجه لمحو مكاسب ما بعد عودة هوانج البالغة 952 مليار دولار",
+     "url": "https://alborsaanews.com/2026/12/10/2012823",
+     "source": "البورصة",
+     "time": "2026-12-10T20:23:24.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
+    },
+    {
      "title": "أسعار الذهب اليوم الخميس في مصر.. السبيكة بكم بعد الهبوط؟",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QTUNmUDlnR2pmb0xQamlHTE1yZ1FSRWJ3RTJEdXVjTEpsTk9OeDdmTUdCQ2xpb1dsaS1jeGVYVkpMR21nQkN4UFhQU3c3Q1dyczBVVEdB?oc=5",
      "source": "بوابة الأهرام",
      "time": "2026-12-10T20:18:00.000Z",
      "seen": "2026-12-10T20:21:52.844Z",
      "impact": "يساعد الراغبين في الاستثمار أو الشراء في مصر على متابعة التغيرات في أسعار أسابك الذهب."
+    },
+    {
+     "title": "الأسهم الأمريكية تواصل التراجع.. وداو جونز يفقد 1400 نقطة",
+     "url": "https://alborsaanews.com/2026/12/10/2012819",
+     "source": "البورصة",
+     "time": "2026-12-10T20:16:30.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
     },
     {
      "title": "اعرف سعر الذهب اليوم الخميس 10/12/2026.. عيار 21 يسجل 6010 جنيهات",
@@ -1398,41 +1419,19 @@
      "impact": "ينعكس رفع أسعار الوقود مباشرة على تكاليف المواصلات ومصاريف المعيشة للأفراد وتكاليف الإنتاج والتشغيل للمستثمرين."
     },
     {
+     "title": "اتفاق تجارى بين الاتحاد الأوروبى والهند يوفر للمصدّرين 4 مليارات يورو سنويًا",
+     "url": "https://alborsaanews.com/2026/12/10/2012764",
+     "source": "البورصة",
+     "time": "2026-12-10T19:54:53.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
+    },
+    {
      "title": "ثابت دون تغيير..سعر الدولار في بنكي الأهلي ومصر الآن",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1Y1NGbEl6T0pkaFZnZzBLUk5VVmhBX2NqLVdreDliVkFIWXd4S05TSVYtcVNtQmxwWnpKOVdFQkRha3VxVzhB?oc=5",
      "source": "صدى البلد",
      "time": "2026-12-10T19:46:00.000Z",
      "seen": "2026-12-10T20:11:53.190Z",
      "impact": "يطمئن المتعاملين في السوق على استقرار سعر صرف الدولار مقابل الجنيه في أكبر بنكين حكوميين."
-    },
-    {
-     "title": "التضخم الأساسي في مصر يرتفع إلى 14.3% خلال نوفمبر",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41VzJtalVVSHJ6NjVwSTBaRW4yZE5kaE1VSllpSFFxRHdTQkRvM0ZXS2FURG5HOUxHUnJRZzF5YVhWTTJMZHR4WDB4TDRicVgyekdOVkRn?oc=5",
-     "source": "جريدة البورصة",
-     "time": "2026-12-10T19:43:49.000Z",
-     "seen": "2026-12-10T21:21:52.527Z"
-    },
-    {
-     "title": "سلام يدافع عن إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي بعد تأجيل جلسة الحكومة",
-     "url": "https://www.bbc.com/arabic/articles/cqp86r52dw38o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-10T19:40:07.000Z",
-     "seen": "2026-12-10T13:41:13.469Z"
-    },
-    {
-     "title": "سعر الذهب مساء اليوم الخميس 10 ديسمبر في مصر",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MRGJmODRCdzVPR3R1TDVnY1o0NG1Wek1yTTltTklnU0Q3LVlEUlU5RGxJdWdLV1Rnclo4eWc4TnRFWlJkMnlid2ZzRkRzTzR4VEFXU19B?oc=5",
-     "source": "بوابة الأهرام",
-     "time": "2026-12-10T19:29:00.000Z",
-     "seen": "2026-12-10T19:41:53.210Z",
-     "impact": "يهم المستهلكين والمشترين في مصر لمعرفة آخر مستويات أسعار الذهب في السوق المحلي خلال التعاملات المسائية."
-    },
-    {
-     "title": "تراجع سعر جرام 21 اليوم الخميس 10-12-2026 خلال التعاملات المسائية",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44VTduZi1ua25JMlhtbzhnUXlJNnBJbEo4dDZNeGhlbGhCUjdnZE15RFRNc1c5ZFBrbEwwVFRCTTJyV1dJNkRyZXR0UkNHaDJ3NWI5cFUtT3BybUM4?oc=5",
-     "source": "الوطن",
-     "time": "2026-12-10T19:21:04.000Z",
-     "seen": "2026-12-10T19:31:52.329Z"
     }
    ]
   },
@@ -1764,11 +1763,46 @@
    "title": "العالم",
    "items": [
     {
+     "title": "سيميون باركلي يفوز بجائزة تيرنر 2026 عن عمل يستكشف الهوية البريطانية",
+     "url": "https://arabic.euronews.com/2026/12/10/simeon-barclay-wins-turner-prize-2026-for-work-exploring-british-identity",
+     "source": "يورونيوز",
+     "time": "2026-12-10T21:37:07.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
+    },
+    {
+     "title": "غادي آيزنكوت يطوي صفحة نتنياهو.. من هو رئيس وزراء إسرائيل الجديد؟",
+     "url": "https://www.dw.com/ar/غادي-آيزنكوت-يطوي-صفحة-نتنياهو-من-هو-رئيس-وزراء-إسرائيل-الجديد؟/a-80155540?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-10T21:33:00.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
+    },
+    {
+     "title": "نائب الرئيس الفلسطيني عن آيزنكوت: نتطلع إلى شريك لصنع السلام",
+     "url": "https://www.skynewsarabia.com/middle-east/1910461-%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%86%D8%AA%D8%B7%D9%84%D8%B9-%D8%B4%D8%B1%D9%8A%D9%83-%D9%84%D8%B5%D9%86%D8%B9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-10T21:32:14.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
+    },
+    {
+     "title": "دراستان فرنسيتان تربطان ملوّنات الأغذية وملوّثاتها بزيادة مخاطر أمراض القلب والضغط والسكري",
+     "url": "https://arabic.euronews.com/2026/12/10/food-colorings-and-contaminants-two-french-studies-link-their-harmful-effects-to-increase",
+     "source": "يورونيوز",
+     "time": "2026-12-10T21:30:23.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
+    },
+    {
      "title": "\"فرصة للتغيير في المنطقة\".. تعرَّف على الزعماء الذين هنَّأوا رئيس وزراء إسرائيل الجديد",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/11/global-leaders-congratulate-eisenkot-after-he-was-sworn",
      "source": "CNN بالعربية",
      "time": "2026-12-10T21:29:35.000Z",
      "seen": "2026-12-10T21:31:52.250Z"
+    },
+    {
+     "title": "لبنان: سلام يتمسك بملف قضية متفجرات حزب الله والاحتجاجات تشل الحكومة",
+     "url": "https://www.dw.com/ar/لبنان-سلام-يتمسك-بملف-قضية-متفجرات-حزب-الله-والاحتجاجات-تشل-الحكومة/a-80195353?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-10T21:29:00.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
     },
     {
      "title": "ضباط إسرائيليون يكشفون: مستعدون لحرب ثالثة مع إيران ولا نستهين بقدراتها",
@@ -1806,32 +1840,11 @@
      "seen": "2026-12-10T20:31:52.613Z"
     },
     {
-     "title": "هل سلبت مواقع التواصل الاجتماعي سحر المفاجأة من رحلاتنا؟ إليك ثلاث طرق لاستعادة عفوية السفر",
-     "url": "https://arabic.euronews.com/2026/12/10/have-social-media-stripped-magic-surprise-travel-here-are-tips-to-reclaim-spontaneity",
-     "source": "يورونيوز",
-     "time": "2026-12-10T20:30:34.000Z",
-     "seen": "2026-12-10T20:41:53.202Z"
-    },
-    {
-     "title": "رسميا.. آيزنكوت رئيس وزراء إسرائيل بعد نيل ثقة الكنيست",
-     "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNQmhnWkl1QUhGMUZfQTZoX2lQY0N4SXR4QjAtWFJoY0tWNlA2SjdJVDIwMFpMbHJKMDA5M1B1bHBQUDN3RmhTVWxQRVhuVDdqdG5jSUZoQXlRNVdmeVBFZGx1cFFRRXNIVld0YmZrYi1OYXNkM0tRYnlMNXk4Y3pWSFMyRTBKQ3h1UmhhTy1PNWJ0Zm5fdUxsZVo3eTgwRzdMYkZGRldOc21QTWsxVnFLa3M4SGVfdGswWkI5QmdLMmRpM2ZvMEkzY0ZQLWlkci1HWHpUakJMYmZuSVFwanFGa2V4NTVvc0dkd2hnYVBWcmY2ZmtYRmtkTlhBZXFCZlFISWRFX1hGVG1mS09MUFNnWUtJT3NYZGloLUVOOG94d213NVRYcHZOTjVSY3FuNVF5VkR2MUNfTWJxdHdxZ3JOODN0VE1NMzJUSGdybXluRHotNjVHUDhJV0RteEt6eHh6akZjNF9tSTZTZHJ6dWhPQVA4Sklock4tRWxuLXV5aTJNakdrSWdvcHJFNWNORjFnOUQ2QUg3UmJVSm92c1ltX2ZXMmc0cG1YSXYxZzR0Q0nSAbYDQVVfeXFMTkJhQXZ3Q19SRTZTdXlBbm15YnBjTFdsbmplRzNYem5nbEVLNkQ5cjRxdnV4QWRvWEVpSHZmdGJrQVFYOHF6dU1WYTdGeUI2d0RVeEo5Q1d1TmFQNFlWdEJYaHJ0cm5nV1ktbVM1c2YyZEU0T1hDU19WUXBGRUVvLXVKRUNHWUVlMTAzamJ1ZHkwUXJxS3ZyMW1MUV9ySVlPdXQ1S3l3QkU1S3ZtM2Z3MG1nQVI5WjhOMHZoMkhpODdoV0NCSGFEa09sQVpTbzFfN0tVOXZxSDhEQXpSQW5tNHJmdzRnS3J6Wk45MFZWRm53QW1xSTdaVmZUOWdBTUdNMmh4cVRnWExnWjhNcC0tdUd1eTNaWk1KWUk5eXM0RXBGQmZaQTZUQWU2SXBSa19oM0xzSDlDc2d6OTk5TExnREFtZEM2YV94NWx2UDhkM1FRMjFJNTdEM2RqUVJGajJhMlo4bm1tRTFmZl9jYkZTeGdxQmJ5SXJEd2M1bldiV1Vnd1FXSmN2WkxlME9PNUZXSHRfby1ZekdnY2MzcW9qcWJXT1ZVRnlZNXZ4MkNPTTJqbmFOdC13?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-10T20:26:36.000Z",
-     "seen": "2026-12-10T21:21:52.527Z"
-    },
-    {
      "title": "🔴 غادي آيزنكوت يفوز بثقة الكنيست الإسرائيلي ويصبح رئيسا للوزراء",
      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261210-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D9%88%D9%84%D9%8A-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88",
      "source": "فرانس 24",
      "time": "2026-12-10T20:22:56.000Z",
      "seen": "2026-12-10T20:31:52.613Z"
-    },
-    {
-     "title": "الكنيست الإسرائيلي يبدأ التصويت على منح الثقة لحكومة آيزنكوت",
-     "url": "https://www.dw.com/ar/الكنيست-الإسرائيلي-يبدأ-التصويت-على-منح-الثقة-لحكومة-آيزنكوت/live-80193029?maca=ara-rss-ar-all-1125-rdf",
-     "source": "DW عربية",
-     "time": "2026-12-10T20:16:00.000Z",
-     "seen": "2026-12-10T20:21:52.844Z"
     },
     {
      "title": "إسـرائـيـل: أي تـغـيـيـرات سـيـحـمـلـهـا آيـزنـكـوت؟",
@@ -1846,21 +1859,6 @@
      "source": "فرانس 24",
      "time": "2026-12-10T20:10:52.000Z",
      "seen": "2026-12-10T20:21:52.844Z"
-    },
-    {
-     "title": "صادراتها النفطية باتت معدومة.. صندوق النقد الدولي يؤكد أن الحرب ألحقت \"أضرارًا جسيمة\" باقتصاد إيران",
-     "url": "https://arabic.euronews.com/2026/12/10/imf-war-has-taken-a-heavy-toll-irans-economy-as-seaborne-oil-exports-fall-to-zero",
-     "source": "يورونيوز",
-     "time": "2026-12-10T20:00:15.000Z",
-     "seen": "2026-12-10T20:01:52.989Z"
-    },
-    {
-     "title": "بـ5 كلمات.. ساويرس يعلّق على إجراءات إعفاء هواتف المصريين بالخارج والأجانب من الجمارك",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/10/sawiris-exempting-phones-egyptians-abroad-tax",
-     "source": "CNN بالعربية",
-     "time": "2026-12-10T19:29:55.000Z",
-     "seen": "2026-12-10T19:31:52.329Z",
-     "impact": "يهم المصريين بالخارج والقادمين لمصر المتابعين لقواعد الإعفاءات الجمركية الخاصة بالهواتف المحمولة."
     }
    ]
   },
@@ -1874,6 +1872,13 @@
      "source": "الشرق الأوسط",
      "time": "2026-12-10T20:00:18.000Z",
      "seen": "2026-12-10T21:11:52.288Z"
+    },
+    {
+     "title": "قضية متفجرات ضهر البيدر: الحكومة اللبنانية تؤكد أنها \"لا تستهدف أيّ مكوّن لبناني\"",
+     "url": "https://www.bbc.com/arabic/articles/cqp86r52dw38o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-10T19:40:07.000Z",
+     "seen": "2026-12-10T13:41:13.469Z"
     },
     {
      "title": "أبرز ما جاء في معرض GITEX 2026 من الروبوتات إلى الخدمات الذكية",
@@ -1927,13 +1932,6 @@
      "impact": "يلفت انتباه قطاع الأعمال والمستثمرين إلى تصاعد المخاطر السيبرانية وتكلفتها المالية على الشركات الكبرى."
     },
     {
-     "title": "تعيين محقق عدلي في قضية متفجرات ضهر البيدر… ماذا تعني إحالتها إلى المجلس العدلي؟",
-     "url": "https://www.bbc.com/arabic/articles/cr782qyw399eo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-10T14:58:23.000Z",
-     "seen": "2026-12-10T15:01:13.497Z"
-    },
-    {
      "title": "مفاجأة| تسريب عرض دعائي للعبة Knights of the Old Republic",
      "url": "https://arabhardware.net/news/knights-of-the-old-republic-trailer-leak",
      "source": "عرب هاردوير",
@@ -1974,6 +1972,13 @@
    "id": "sports",
    "title": "رياضة",
    "items": [
+    {
+     "title": "أحمد العش: أعتذر لجماهير الأهلي.. وهذه حقيقة ما دار مع بنشرقي",
+     "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQa2N0R0VQTC1LOGFVZi1mSldkRGdGeFNkMUFfZVlyRG5VZXdIZzExVnp1UUMwVTIzWHRNOURzVHFLMThfYVFjdVJPOEd3eFM1cVJJZUpTcWltb19kRmV4cTdxeUZycXhsb0xuYmRlVU1uby10bC1lVk1CbGNKQlhNWl9tMWFnS1ZjU1Uyd0FxRmJod0xBT0ljbzRPV3RPeEluNHFaVmlnbDd0bGY1MHF6RTFtNENaVDZIMzJqaWZHV2Jub3Q3RWRPN01IRHNLdkhHZGdmNVZ3eW5ZMjY5em5TMlBibWtZNEUyY21rUHBUUDRwYnFEQThOMkN0ZEdUeGNjWU8ybWFON09maXpicjIyOUJDRFcxQ2RoQmFlUWkwdGtCN2tQTHNEN0UxeUFaY2hIV05jMlhnd2poRFYxM2lGZl9lb240bVZGcW1oOUJXUU14NXFJOUJMcV9JR0NoQkNFQkNrZ0FjMXZZWFFHU0JBaGNoV0lNOUtlWkFJcmZISE5vSFMtSUgwMFp1djQzTUY1YmZUZDBRWWdqVkllV0dyVkhZNmRTUG1panNKbkZtb0xaS043OS1LSTd6UkZqWkNmX2g0eHFfWE9TWVVQSzBad05ZSUUxN1NwbUdWdkVya9IB5ANBVV95cUxOa1ZsZF9SeHJ5Z3VoSUdLNVduSXNXSEVFM1NEYVJPUk9PR19IQzBhQmNTVlNIWUZILUlmbVdVZlhsTS1ja01KQURUbkVyYkdMYS1HMVo1MTUwMVRQSXd6VkhsUzlqYWtueDRjdUtoZTMzZHBuajJFUUhOVGZSdnF4WUdMeTkwamZ0eE43UVlMTjgyNnZ6bktldFFLMnZUUDBGZkdyRlBtT3JXbnU1MmFwOUZuWjRuUy1jNE9Ld29hX3QxUTRodjNBNTJsb0kxTzZjdFZHZWc0d3NTU2dRMW9Ic1BSM3FhVEFIYkFvd2s0dzVDOERnSTluckdzdXRYa0ZyMHZZNW1jZmtRX1FZcDBFRGFGSzN0eHJ3RU50UkdFSDNSTlJTakZhNTQtUk9ENHBzdmhJWm84T3BBSllkTXJ2RWg2TkJTemVNeGRBZlR3NUd2Q3BQQS14SlVzd2Y2ZGVDVmNVRUh3LWxpYzJ1N0xwT2k5OVlBdmJoSTZ2NHh6NkhoS2xJcFAyQkNpaXVKSlp6OFYwM2hKY2NoemxTMmxrdEtHVEdjdmVZZU1BcEtJTnV0enI4UzVqSFdWRFNlNEF4NkdnWkNjeEI3YjdDOHEtSUluYjRaZUg2cUxDQW5sUzJyR1Vi?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-10T21:11:00.000Z",
+     "seen": "2026-12-10T21:41:52.564Z"
+    },
     {
      "title": "طرابزون سبور ضد يابلونك.. مدرب بطل تركيا يتحدث عن إصابة محمد صلاح",
      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPYW00Ynk1ZEVxTzBYTVBMejFycWhwSU13dWxZSEJNQ19kMlhoS19CVHZtT2V1ME5LczF4REhleExFMVdvZG55S2hmdmR4VnFzNXJ4YVEtYVhVWWZmQWhfTlB3ajZrcUdYYzNENXlvemh1cnJsNHZsdVV1bjBvM0pxQnAxZUdTOWhSSHdYR1l2bDV2bE9ET3NvM0xlWDRrSXNNTHB6NjhGdURDZ25WaVNqRnViWkRsMkd3Y0lfLWhrdEEwZHlXalhCdVkzS0tOdk1wdG5lX0tiNWR0RWZPMUM0Z3NDNDdrZDFMVUU2YV9wWGFUd0Fmci1MZkMyb3ZSZFFuVTFxVFdvZTJrX1lUMWFSVlRQNEZMQTkwYllMZk1Zem9vMGJGZWtMWE5valk1dWhDVUlrOUJDWTVmeTFqVDdBOWhFM0l0dnpGeGsxRmFaMVB3ZGo3RGlfWU9zTVBlWE56MTNwOHBnMDZVaF9TVzFiRVhBaC1qMC03d2Z3clpQM2gxbkxuLUFtaThqU2MwbXpUYnhHMDhOVnRPNEx5Q055OEM1Vnd1TDhwbzNMZVZ0VFIwZ0ctY3Z1Ynl0YkVQSzQzdkhKdVVMTdIBwgNBVV95cUxNRXg3amJNelhHN2RFUUpsdXZvckVHdkdZX0JIbHFleFlVZE1aczVELV9oVzN4VVhSTVNBX1JWdzRnRmxJYlBpWkdUeE9EVDVuLThqRVYyQW9NcU1Tb3J0MWhHT0xrR1p2Z1doNXBDYURTOTBOT2Q3SFZtdXhXOHJwVkU1aF96WDlxSGN1VWEzUXQya3pxSktNTldqbW1TeVJ0c3FTbHhWN25mcWZwSS1wQ29CbFl0cVFXR3dhRnktazBNejlyanktdE9KQWFJV0s5QkxuWU9WUjRDcXlyQWF0R1RkOHhrZ3BybmI3R29IckNVRWxWQlhfU0dJSXFTMTk5X0l4ekwyM3d5dFVNWHFwMVUtd2hlaG1zellqcC1HQlh3dFVPVFo5d2JTTkprSDM5enUtcjVid2pkdmZqNi1WbG55WFNBU2V6QjA0OFBjMUVwOGxLcHlJb0djX05DYVZvYUNBdW1BekFPWGIxQldubS1sUlhzUllob1pCdGhycW1UM1Fmb2F0b29sRmk4dEpubmw4UWZEd1l5WDE2WWlMRzFmV3B2YmJWTTBPbVg1YmZPYjZGaGFCWjgwNjJoSXI0MHc?oc=5",
@@ -2031,18 +2036,11 @@
      "seen": "2026-12-10T19:31:52.329Z"
     },
     {
-     "title": "أخبار | المنيري يكشف سبب استبدال زلاكة أمام منتخب السويس بتروجت",
-     "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPUXFldk5ZTjhCbUlmMTloNE9lRGZyX21uc2d5M0dSNmNqZ01BbWhITWJyblN4YjFvN3VvMk11czBROFVOeGxYRzQ3N21USXRkbUpsOS1qYUhrSEVVRzVPRFVpUnotRWZmeFNoRWd4U1ZnQzhjbnBqc3p1LTFxdmQwZHB5Y1M0MVE2YW9OUlJlUmxYR3Y1Z0Z5WGVaRUtnWkVjWW9TODl5OGFOamd4UVpmUE15aUtPWnYyYThmTmk2cGJzUjY0RkFvRlNKUHpFY0lGVzZqU0FuQmcwMmoyUWhUWE15Q0c1TEVYSi01NmtMMVR4MWJSYWtVWmVYS2x0VWplZThHZk85bHRhdm1VdjNJcFhmdHpzR2RrZVhTb0hVcW9EVW9yZFNLSkNmamNoOVlCek9iOThkT1dBbFRRZHNIeUh3S2swY0Iwa1lDejkzSUlXYzJTTHNQMTJDLTVRelVhbi1IbzB6a09qUE9WcmRPV1dIT1VpZ1RHQkpQUlBLQUptT1d6WjdRN1Q1UWxkVTRjWVRBVGN3NDNhczlBNWQ0emhQSDlRMnVEQndveF9wdmhaSHk3Y2pScy1JdW1fVlNRMi1WYTh4ZnVpZG9VMUNXZi1mZGM?oc=5",
+     "title": "المنيري يكشف سبب استبدال زلاكة أمام منتخب السويس بتروجت",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44T1A2ZU1lV1NtaVJDOVFGby1HZ09nQzFHdS1iTkpCMFA5S3FYVFQ1NzY4SHkxb2dWUVFFSndaOTBCaml1bkowNG1LcGRvTy010gHaA0FVX3lxTE9KdU5Gb1VhN1FJXzg3UnJteUtEcklLSmQ0cmhTZXdraDE5RW5WdVo0blAybS1ZTnlWaXAtNXRyMF9xa2NPektqWVctZzhVcUc0bXRmWHZhODVRdG5JTmxVOVQxb05zX3I1R25UUnBza3phbU1FcFBiMkZYLThxVTIwWlhhWmZEUnBnM08zTjA0aEhlcG1PQnRzWktQMVo0T3dHNTdtM21uRndBYXpTREd0dEZUclFCTUxSOXV2Z3c0ZHc4UGE0cUtuSkdteUdseUNYb2dneDU2M3lURkFkQXl1WVljYXNhbU9XRW9ySUY3NEswSXdwMFBFTjJwWUNQemxYWmxWOFlPY0MwaWxYSG9aM2ZxZy1DX1dHbjlvdGtDcDloYU1pUFlvVkJTcWMtYXpjMU1oZ0Q3eGdXTmFlbWkySkZiM1V5VFlMZ3BNMnRHU0JMdzlRcDk5VTBQalBSVS1NaG1MLTBubHM3U3pya2owbzZ5VkdIQXRRVG5LWTBpN3p3M2dINDlpRUxWUlkxOU50RlRtcjBGNjF1WmNyT3ZVRlRlS09uc0RtckhnWnpYN2JCMXQ1blhUOWVVUV9WRHVBaGdUb0xRYXNvYks4b0RiTzNIVjFuX1pmUQ?oc=5",
      "source": "FilGoal",
      "time": "2026-12-10T16:10:00.000Z",
-     "seen": "2026-12-10T19:01:52.963Z"
-    },
-    {
-     "title": "كأس العالم للناشئين - إسبانيا تطيح بالسنغال وتتأهل للنهائي للمرة الخامسة في التاريخ",
-     "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxPSnpxVWhjSjNjLVA3YWJyV3VOVElqaTNQbnVEM2ZJQ1NveWpfTldNZ01mMDFtVE9QbjRBZVVGS2RKdUpLN2szY0oyZ1hrdzVBVWlPOW1PMzR5UmpKcURLbGxtZF92YjdUX1ZFS0ptb01sU2xocXVYNVdsVTZnOWtPNWNzTm1ud3YtZTFlQWlldnFJd2p4cXI2bkNZMFhWODZXMkdhS293VVdFSURKUUtDNDdHb1hJZm1jRXEtZENIOGNQZ3FxLWt3WVdsS1JBWVVKajk4SmEybTdjVUEzbnktaGpWcFE4bFB0YnRBMXp6Rkl2QzF0a3FKQVFlMEt4RE1uRjRoSzlnX0tRQWdRWEdwTUpELVN6MEM3d2NTM2dDSlpvdUczYmJzZVBIS01LblpFMVk4NTJOUlpLbEd1VS1IVG5KdDVPSnlCRDAtVE5RMzBETXluSWZTeUdabnN6V3hXc3RuSG5XSlRLeFl6TC16YUsweGg1ODdiZklGU0hNVXZnRm4ycDJDYmVRZXdoUENNRk5QcERTMzNTa0lfUVVscWtucXhaYy1DUzhLemx5czBTV09wSjVHbFJKUi1hR2dKdnlkUVQzWTJKSlp4b08yMmZxWWY0R3oybEEwOG9HQTN3M2tIcFBRZllRQ1RyS3doWWlCMzJNSEVfaXE5WWFzNDJpbWl5Y3pyS3RuLXBjM3BKZ3M2WnZFNVNvS2p5ZTdVZVppczhMT2pEdEoySl9QTk5VWFJ1RG54czBLSzd5WFN5NlJnZHUxUXlXX3g5MV9nbmc5SnFORWltQ1BpRG5WN3daaGU2VmlBcXFZVVdOZ2tsMjNfZjZoRWVuN0FVTWpCNzN2alVyNUtVdXVYYnJKSNIBlgVBVV95cUxQZkRNYWJ0Um9QQkJkZUJhVkFESU5rV1lfMUJ3Mk1JeG5OOUNRN0tqN2wwRFJQNmRwOGlaMFo0Qy1NeFRlRjhRd0ROUDJadEM5aGNoRlpTS092RVVRb2dBeEhFQ1hfX0hxcmpUTm5kQVNNQkJObUhPaWtXdnEyWUxtZklCbkRaQ1BqNmxoSmtyN1JIdFFkSFRHeXNaSTBfdGFwRkZiQnJza2V4M3Rvdm56V3RDNUowQ1dLZU9ldldjc21nbmhGWG10MVNadW1pX2wwd1U2c1JxcndudU9SbWNObUtZWEZNdXpINC00cVZEb0Fsa0Zjb2dQUmJnS2RtZTR1ZkRxVmFxME1XZXJBakVkekFnNDQtZW9lYmtQTWxEbHF1YnExd1Zsd2ZLUjVlVFVnT1ZCOFlVSkx3MWNKSWJKeTZGcnQ0SktOUFNMS3RXZGkxT0FKMlJKY1o0MFJyaWRVMmUxckE3ZHFleDUxeldFQzRSSVZ1NzhVempSb3NYZWZCLWlBdllVSFdyM3A2Z1JZa1pBSHg2aHRBajcwZlo5RFFnMVhyc3lzQmJfRHlneWhLTmVCUGFyWGtQaXYxRXVKc0tCUTIyUHVuX1gtclAyRXVZUW40SE5MTUl5QV80WjBpeHVIc29ZMEIxNGx3ODNQamlEeUltcDlfUnJLbHgwak9xbzJSSFFUUjhHSUc5Tm9qNmd2NzdVRm9XVkNpaUhJRWVialVmMU12VHdCZDBCVDBpZzFwNWRKNHZqa0dpMVZWZTR3SnprT3h6OVpKVlpKWUczMGlJS2c4dkVkUTJwcXl3VkJfaTRqXzc5REFiQmh0Si1QSU51djlxS2loRHRWdi1wZTFkaDg5VVZKcnJtOWRveU5jdw?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-10T16:02:00.000Z",
-     "seen": "2026-12-10T19:01:52.963Z"
+     "seen": "2026-12-10T21:41:52.564Z"
     },
     {
      "title": "سيناريو درامي وحالة طرد.. إسبانيا تقصي السنغال بركلات الحظ وتبلغ نهائي مونديال الناشئين",
@@ -2059,29 +2057,23 @@
      "seen": "2026-12-10T20:01:52.989Z"
     },
     {
+     "title": "تعيين محقق عدلي في قضية متفجرات ضهر البيدر… ماذا تعني إحالتها إلى المجلس العدلي؟",
+     "url": "https://www.bbc.com/arabic/articles/cr782qyw399eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-10T14:58:23.000Z",
+     "seen": "2026-12-10T15:01:13.497Z"
+    },
+    {
      "title": "لماذا تثير قضية مصري اعتنق المسيحية اهتماماً أمريكياً؟",
      "url": "https://www.bbc.com/arabic/articles/c6wy4enm4nw3o?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
      "time": "2026-12-10T14:54:41.000Z",
      "seen": "2026-12-10T15:01:13.497Z"
-    },
-    {
-     "title": "من اليمين القومي إلى اليسار والحريديم: من يحكم إسرائيل مع آيزنكوت؟",
-     "url": "https://www.bbc.com/arabic/articles/crd61e26x1g6o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-10T14:35:24.000Z",
-     "seen": "2026-12-10T14:41:13.536Z"
     }
    ],
    "ai": false
   }
  ],
- "failed": [
-  {
-   "section": "egypt",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
