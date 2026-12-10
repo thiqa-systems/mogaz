@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:21:52.427Z",
+ "updated": "2026-12-10T22:31:52.346Z",
  "minute": [
   "تتابع الأوساط الاقتصادية والمحلية أسعار صرف العملات والذهب وتحركات أسواق المال الإقليمية.",
   "تبحث وزارة الإسكان تطوير منصة توفيق الأوضاع لتسهيل الخدمات العقارية في المدن الجديدة بالتزامن مع متابعات محلية لحوادث عقارية بعدة محافظات.",
@@ -10,7 +10,9 @@
   "at": "2026-12-10T22:11:52.780Z",
   "model": "gemini-3.8-flash",
   "key": 2,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-10T22:31:52.346Z"
  },
  "markets": [
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0777,
-   "change": -0.82,
-   "asOf": "2026-12-10T22:21:08.000Z",
+   "value": 1.0771,
+   "change": -0.87,
+   "asOf": "2026-12-10T22:31:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47360,
-   "change": -6.07,
-   "asOf": "2026-12-10T22:21:52.000Z",
+   "value": 47385,
+   "change": -6.02,
+   "asOf": "2026-12-10T22:32:04.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -363,7 +365,7 @@
    "prev": 13.1,
    "month": 10,
    "at": "2026-12-10T07:51:08.384Z",
-   "checked": "2026-12-10T20:21:58.908Z",
+   "checked": "2026-12-10T22:32:08.765Z",
    "sources": [
     "العربية",
     "معلومات مباشر",
@@ -375,7 +377,7 @@
    "prev": null,
    "month": 9,
    "at": "2026-12-10T16:02:24.402Z",
-   "checked": "2026-12-10T20:21:58.908Z",
+   "checked": "2026-12-10T22:32:08.765Z",
    "sources": [
     "الهيئة الوطنية للإعلام",
     "بوابة الشروق",
@@ -1209,7 +1211,7 @@
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-10T20:21:58.908Z",
+   "at": "2026-12-10T22:32:08.765Z",
    "headlines": 69
   },
   "aijobs": {
@@ -1226,6 +1228,41 @@
    "title": "مصر",
    "items": [
     {
+     "title": "ترتيب الدوري المصري بعد الجولة العاشرة",
+     "url": "https://www.vetogate.com/5788877",
+     "source": "فيتو",
+     "time": "2026-12-10T23:30:54.000Z",
+     "seen": "2026-12-10T22:31:52.346Z"
+    },
+    {
+     "title": "إصابة 6 أشخاص من أسرة واحدة بتسمم غذائي إثر تناول وجبات من مطعم بالفيوم",
+     "url": "https://www.cairo24.com/2544837",
+     "source": "القاهرة 24",
+     "time": "2026-12-10T23:30:42.000Z",
+     "seen": "2026-12-10T22:31:52.346Z"
+    },
+    {
+     "title": "ارتفاع سعر صرف الدولار في البنوك المصرية (آخر تحديث)",
+     "url": "https://www.vetogate.com/5788805",
+     "source": "فيتو",
+     "time": "2026-12-10T23:30:12.000Z",
+     "seen": "2026-12-10T22:31:52.346Z"
+    },
+    {
+     "title": "النواب يناقش الثلاثاء المقبل تعديلات قانون التعليم بشأن المدة البينية للترقي",
+     "url": "https://www.vetogate.com/5788789",
+     "source": "فيتو",
+     "time": "2026-12-10T23:30:12.000Z",
+     "seen": "2026-12-10T22:31:52.346Z"
+    },
+    {
+     "title": "جامعة القاهرة تنظم لقاءً مفتوحًا مع محمود محيي الدين بكلية الاقتصاد والعلوم السياسية 15 ديسمبر",
+     "url": "https://www.cairo24.com/2544834",
+     "source": "القاهرة 24",
+     "time": "2026-12-10T23:22:53.000Z",
+     "seen": "2026-12-10T22:31:52.346Z"
+    },
+    {
      "title": "رئيس جامعة أسيوط: الجامعات المصرية شهدت منذ عام 2014 تطورًا غير مسبوق بدعم ورعاية الرئيس السيسي",
      "url": "https://www.cairo24.com/2544833",
      "source": "القاهرة 24",
@@ -1233,59 +1270,24 @@
      "seen": "2026-12-10T22:21:52.427Z"
     },
     {
-     "title": "أطباء يحذرون من هوس تناول المغنيسيوم لتحسين النوم",
-     "url": "https://www.cairo24.com/2544832",
-     "source": "القاهرة 24",
-     "time": "2026-12-10T23:17:15.000Z",
-     "seen": "2026-12-10T22:21:52.427Z"
+     "title": "مصرع شخصين في حادث تصادم بالدقهلية",
+     "url": "https://www.elbalad.news/7213199",
+     "source": "صدى البلد",
+     "time": "2026-12-10T22:30:21.000Z",
+     "seen": "2026-12-10T22:31:52.346Z"
     },
     {
-     "title": "أحمد العش يوضح حقيقة حركته المثيرة للجدل أمام الأهلي ويعتذر لجماهير الأحمر",
-     "url": "https://www.cairo24.com/2544830",
-     "source": "القاهرة 24",
-     "time": "2026-12-10T23:16:04.000Z",
-     "seen": "2026-12-10T22:21:52.427Z"
-    },
-    {
-     "title": "أخبار مصر اليوم: رئيس الوزراء يصدر 14 قرارًا جديدًا.. البترول ترفع سعر طن المازوت لقمائن الطوب والأسمنت إلى 16.5 ألف جنيه.. الأرصاد تكشف موعد انتهاء الموجة الباردة",
-     "url": "https://www.vetogate.com/5788856",
-     "source": "فيتو",
-     "time": "2026-12-10T23:15:02.000Z",
-     "seen": "2026-12-10T22:21:52.427Z"
-    },
-    {
-     "title": "العربية الإسلامية للتنمية العمرانية تتصدر الأسهم الأكثر ارتفاعًا بالبورصة بنهاية الأسبوع",
-     "url": "https://www.vetogate.com/5788767",
-     "source": "فيتو",
-     "time": "2026-12-10T23:15:02.000Z",
-     "seen": "2026-12-10T22:21:52.427Z"
-    },
-    {
-     "title": "سامي قمصان: راضٍ عن أداء لاعبي الأهلي أمام غزل المحلة",
-     "url": "https://www.vetogate.com/5788860",
-     "source": "فيتو",
-     "time": "2026-12-10T23:13:24.000Z",
-     "seen": "2026-12-10T22:21:52.427Z"
+     "title": "الأهلي والزمالك يحققان الفوز في الجولة التاسعة من دوري المحترفين لكرة اليد",
+     "url": "https://www.elbalad.news/7213198",
+     "source": "صدى البلد",
+     "time": "2026-12-10T22:28:25.000Z",
+     "seen": "2026-12-10T22:31:52.346Z"
     },
     {
      "title": "هاجر السراج من أمام الكعبة: أمنيتي تحققت",
      "url": "https://www.elbalad.news/7213182",
      "source": "صدى البلد",
      "time": "2026-12-10T22:20:23.000Z",
-     "seen": "2026-12-10T22:21:52.427Z"
-    },
-    {
-     "title": "استشاري طرق: منظومة تشغيل وإدارة الطرق بعد إنشائها التحدي الأهم.. وتفعيل النقل الذكي ضرورة للحد من الحوادث والفوضى المرورية",
-     "url": "https://www.elbalad.news/7213183",
-     "source": "صدى البلد",
-     "time": "2026-12-10T22:18:51.000Z",
-     "seen": "2026-12-10T22:21:52.427Z"
-    },
-    {
-     "title": "استشاري طرق يطالب بتقنين التوك توك ومصادرة غير المرخص",
-     "url": "https://www.elbalad.news/7213185",
-     "source": "صدى البلد",
-     "time": "2026-12-10T22:14:32.000Z",
      "seen": "2026-12-10T22:21:52.427Z"
     },
     {
@@ -1361,6 +1363,13 @@
      "impact": "متابعة أسعار الذهب بنهاية التعاملات تفيد الأفراد والمستثمرين في مصر عند التخطيط للشراء أو الادخار."
     },
     {
+     "title": "النفط يغلق مرتفعًا فى ظل المخاوف بشأن حركة الملاحة",
+     "url": "https://alborsaanews.com/2026/12/10/2012826",
+     "source": "البورصة",
+     "time": "2026-12-10T21:26:54.000Z",
+     "seen": "2026-12-10T22:31:52.346Z"
+    },
+    {
      "title": "سعر الريال السعودي اليوم الخميس 10 ديسمبر 2026: استقرار أمام الدولار وارتفاع مقابل الجنيه المصري",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTU0pNZDB4THBmZHVKV0tpbEJ0UXNSOXdGVlAwaEc1NDJlSGhidGRMdnNZb1M5VjZxdTRmMHk3TkRsajFOLVp6c3VNQ3owclF0MEItNHVnT091NXZRc2VB?oc=5",
      "source": "المصري اليوم",
@@ -1392,6 +1401,13 @@
      "seen": "2026-12-10T22:21:52.427Z"
     },
     {
+     "title": "الذهب يتراجع للمرة الأولى في 7 جلسات والفضة تهبط 3.5%",
+     "url": "https://alborsaanews.com/2026/12/10/2012827",
+     "source": "البورصة",
+     "time": "2026-12-10T20:51:28.000Z",
+     "seen": "2026-12-10T22:31:52.346Z"
+    },
+    {
      "title": "إنفيديا تتجه لمحو مكاسب ما بعد عودة هوانج البالغة 952 مليار دولار",
      "url": "https://alborsaanews.com/2026/12/10/2012823",
      "source": "البورصة",
@@ -1407,26 +1423,12 @@
      "impact": "يساعد الراغبين في الاستثمار أو الشراء في مصر على متابعة التغيرات في أسعار أسابك الذهب."
     },
     {
-     "title": "الأسهم الأمريكية تواصل التراجع.. وداو جونز يفقد 1400 نقطة",
-     "url": "https://alborsaanews.com/2026/12/10/2012819",
-     "source": "البورصة",
-     "time": "2026-12-10T20:16:30.000Z",
-     "seen": "2026-12-10T21:41:52.564Z"
-    },
-    {
      "title": "رفع أسعار الوقود في مصر يعمِّق المخاوف من تفاقم الغلاء",
      "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPN1JaMmpWUVBKU3NMMk5BYVp1d1laZzlZMVV6WWJQVjBnUDNqc0hPY0FFenBmTGxKR1VPRFptQThxY3pjRG8zSk56elZ2dEVXbHFzZ1l3V1hENDluYWtWMlNkSkdTalh6LWhOLTRxQ08zZFdDSTBVeXVUMXZXd2o0bTZrUWhlWWdRcDVXM09vQ05kZ0JZT3NIbzJtdWVpN3BOMlJHbl9YMVZlWUpxdThUaGxWYUtGbmtMVGJZTjQ5a05peUZGTk41aXdGdy0yQlpYUklkWkxJbXI4eEtLWVpveE05QnQ4MFdndlY3eWZCcDlOZTh4Z3c4WmRCa28zLURkanNFd24xaWFTZHFiTV9CVjdKQzVGWER4Rm5pdldYXy1zMnBMcHU1N194cmJJU1FIZEdCcmVMcE9OekstUUZCRXpMZnJ2SzZDUmp1N3pSRnlKb0M0Ymd6Qks1RWJWMWRhcmRHMXNITTdnQWxKU1hGb1B1SWR1S3NGZzR2YlJPMDJleFhKYkx5Yk1HLXBOSnBzMTA5Z2FrbHNNLXg5MEswSV9yeU16eVVzUmJwcUJ2N0NsaVZZWUtNTFZfMV9BTk5zVlJSV0dYcy14X19VYUN3S3ZQMHVDa05ET18zQ2JzVHpWOUR3eHVjUlRUQk1vWUFNaGdEUXF3?oc=5",
      "source": "الشرق الأوسط",
      "time": "2026-12-10T19:57:42.000Z",
      "seen": "2026-12-10T19:41:53.210Z",
      "impact": "ينعكس رفع أسعار الوقود مباشرة على تكاليف المواصلات ومصاريف المعيشة للأفراد وتكاليف الإنتاج والتشغيل للمستثمرين."
-    },
-    {
-     "title": "اتفاق تجارى بين الاتحاد الأوروبى والهند يوفر للمصدّرين 4 مليارات يورو سنويًا",
-     "url": "https://alborsaanews.com/2026/12/10/2012764",
-     "source": "البورصة",
-     "time": "2026-12-10T19:54:53.000Z",
-     "seen": "2026-12-10T21:41:52.564Z"
     },
     {
      "title": "ثابت دون تغيير..سعر الدولار في بنكي الأهلي ومصر الآن",
@@ -1760,6 +1762,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "من هو غادي آيزنكوت الذي أطاح بنتانياهو وتولى رئاسة حكومة إسرائيل؟",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261210-%D8%BA%D8%A7%D8%AF%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A5%D8%B7%D8%A7%D8%AD%D8%A9-%D8%A8%D9%86%D9%8A%D8%A7%D9%85%D9%8A%D9%86-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%85%D8%B3%D9%8A%D8%B1%D8%AA%D9%87-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-10T22:28:34.000Z",
+     "seen": "2026-12-10T22:31:52.346Z"
+    },
+    {
+     "title": "أبرز وزراء حكومة آيزنكوت.. وجوه \"جديدة قديمة\"",
+     "url": "https://www.skynewsarabia.com/middle-east/1910467-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%AC%D9%88%D9%87-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%82%D8%AF%D9%8A%D9%85%D8%A9",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-10T22:21:23.000Z",
+     "seen": "2026-12-10T22:31:52.346Z"
+    },
+    {
      "title": "اتهامات وصور مضللة..كيف حاول نتنياهو شيطنة الأحزاب العربية؟",
      "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%A3%D9%85-%D9%81%D8%A8%D8%B1%D9%83%D8%A9/20261210-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D9%88%D8%B5%D9%88%D8%B1-%D9%85%D8%B6%D9%84%D9%84%D8%A9-%D9%83%D9%8A%D9%81-%D8%AD%D8%A7%D9%88%D9%84-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%B4%D9%8A%D8%B7%D9%86%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9",
      "source": "فرانس 24",
@@ -1816,13 +1832,6 @@
      "seen": "2026-12-10T21:41:52.564Z"
     },
     {
-     "title": "نائب الرئيس الفلسطيني عن آيزنكوت: نتطلع إلى شريك لصنع السلام",
-     "url": "https://www.skynewsarabia.com/middle-east/1910461-%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%86%D8%AA%D8%B7%D9%84%D8%B9-%D8%B4%D8%B1%D9%8A%D9%83-%D9%84%D8%B5%D9%86%D8%B9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-10T21:32:14.000Z",
-     "seen": "2026-12-10T21:41:52.564Z"
-    },
-    {
      "title": "دراستان فرنسيتان تربطان ملوّنات الأغذية وملوّثاتها بزيادة مخاطر أمراض القلب والضغط والسكري",
      "url": "https://arabic.euronews.com/2026/12/10/food-colorings-and-contaminants-two-french-studies-link-their-harmful-effects-to-increase",
      "source": "يورونيوز",
@@ -1849,13 +1858,6 @@
      "source": "CNN بالعربية",
      "time": "2026-12-10T20:57:55.000Z",
      "seen": "2026-12-10T21:01:52.304Z"
-    },
-    {
-     "title": "🔴 غادي آيزنكوت يفوز بثقة الكنيست الإسرائيلي ويصبح رئيسا للوزراء",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261210-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D9%88%D9%84%D9%8A-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88",
-     "source": "فرانس 24",
-     "time": "2026-12-10T20:22:56.000Z",
-     "seen": "2026-12-10T20:31:52.613Z"
     }
    ]
   },
@@ -1999,6 +2001,13 @@
      "seen": "2026-12-10T21:31:52.250Z"
     },
     {
+     "title": "إشارة لاعب غزل المحلة تجاه جماهير الأهلي تشعل فتيل أزمة (فيديو)",
+     "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxNaE44Uk00YkRTZ3J0ZFFYY0ljSHIwQ0I1Z3I4T1poSGY3VVhMcVhxRkhWUHpPS283ZWdnOVRrRW1kNzMzOE1ZWFZvU0lXRWVpbDh0em41TnQ3VHJuaW1nR2Q2RzNhRHYwc3A3dDVWLUV6bzVWekh2d0taQlNYT3U5SDdla1RVRllwVnZUajF3UTAwZm5aTnlaQkExSUNyTXU3bEw5dDhFNm5Kc255a1hrM09DbTZpR1RGNXo2UkpYT0I4UHJYZlZISTE4cVBtT1RPYVVFdFkyazctTnhPQlhoTVBVVlgtOUZEOTlWaEQ4dGttQ0FfNlBpRHRLTnVSd3p2bkdDaWoxT2JFMXFfbXNLZjUyNHY4MnNfejNpQmoyRUFYaXdSb194dTZFT1VMT2czajQ1MmJxMU5zSXJpMXhtdk1OSE9KRHZ3XzNnc01EOE1JbTQtNGpHNGpwRlF2T0FIbnNNZVhxaTlEcEZzZG81ejU2QjJWZXp3c2FJUG5GT3VHM1U1RERVMS13cjVrR1dwQzVNcmFidm1DZUFMSkczaXYxeGt1eDk1RGZOVmVNOU9OWXZURDl4cW1vLTdBaDFsd0ZSMDBOeFZYaHpUcHJJakFrQ0gzLVZpTWdQS1pmV1dneXpZbkxvNndyYXB2TjR5ZUY5aEgyYzBwUXpLeUVOd0lUZlR3dldNN0RzYzRvdnd3Z9IBlwRBVV95cUxORHZxNjVmWHJPQmxqeXU1el9CbDlJNWZVSEljWWJyOUpJazd2NlVMM3FEcW9RSERiOU5JWUlERy1XRDlxMVpJV0FHMUktVnh1OFJJZHFNR2pEMlRfeXVCMkVsYzd4ZzktaDVlWkJIVVdDbFR1MDFpajBOR2tmVUtpSkRTVFFnWXBLVHljdk9GV18xcEk4VUJ2SGlGSEs1NGFYMU5JWXdNRG1STW85TGdIVGpsS3lLV05waS1nd1h5emNERkszTjE2ODhKZHBmczVYQS1VRkh5d3RlRUFNRVF4VTFmRmlNNU44SGtZLWdvN3ZaY3RPS0hXVWVUbm9ibEotZk9CdkgwUGNSUDlEQU5PLXQzenZpTXVKVUZHT2VVcHR5Z3NIZmdldV9FOHd6V3ZxSXU4OHg4LVZRa2lkRXJCNDZwQ01GdEFTVXpWcGROU2lhVzc4SnhYOC10R1p3MnRSeFVPTHI2WEV1N1pSOTEybjZ6S25GbThQNWtrblpYVjhpSThyOE1UdDQ5Y3pYYlNkTExWTDRJbXpiLWgzUVU5N28tdlNzUUpaUVgxNExWMEZheUJfakJOVFNqR3NOb2tuTlpHTUhkODgzeWctbWpTa1l6SDJiNzA5bmxSODNXdXAwd2ZYN1VtZUx2Z2ltUlFWbGtJQ0pOc2dNYldYODVIQllMd0VITjFCaHg4V2hYT3FaQThrZ0pJ?oc=5",
+     "source": "يلاكورة",
+     "time": "2026-12-10T20:17:00.000Z",
+     "seen": "2026-12-10T22:31:52.346Z"
+    },
+    {
      "title": "طرابزون سبور يضرب يابلونك بثنائية فى دوري المؤتمر الأوروبي.. فيديو",
      "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxON2VGVzZwOThXSzN0TGEwa2lhS1JnbzJVY1BfcmdGWlhYNU9YZFJfM0N1VDV1VWFwUnRLNHd4aHQ5VEpEOVZBQnVQWW1TLXRWMEMxZWNNbTBIdVVQZFptajJaSnUxa29aa3BnZFBJd0ZMMFJKUF9Ua2VCZEg1YjFMMHY4M2YxWjRLMExHUU5NQVRadkxRVW1Sd3J6UDFsOEdMV1JmYkJyVDZEck1YY3VjaXZyTEZlY2JPMXVET1M1Ynp4bG4waTZvY3AzRWZQbTd5RllQbjhNM09VaTJzcGlkSDROVFd6T2NwRkI4Rk9tb3N4amJQbzdXQ3dYMXREcElCQWllZFNvOFRHdnkzU1NWVXJlU0g3eDBsN0RTcUlFTHlJQVpiS2RIb2tJaDF0UVZ4c2t3c1FUUm5abVBXRVdhdGtWdlVGNDQ1YVE4MDZ2ZFZjaHg2Ty1WTXhOMHVXd1JOSHFlUnhxOFpTRGJoTkxoSnFwcXV3WmZWM25rOEZpSDFyRWVRTTIwMERFT0pWMXpuUEtXTVRrVXdRR3ZzZlNtSHN2RnM2M1ZjYmN1dWpQb3RpRm1TNTFocUVPSFpiMkZHbWRvQ1RJVkNRQ2xQbXpSaUJKRGVWYTVpVWpvY21oMXE5cy1NNUp5eHNsb001aE5OYm1MUW1hOUlOTTQ3MVFmTG1EUXFEcWllOVhUTE5tVXlVNkxRcURURGViTFQ1S3PSAZoEQVVfeXFMTzdmTUxpcHJYemNPU2hUNVZreDJ1OVU0cXByUC1fNDJ1SHp4czgyZGpBSDYzUFdnRk01enFsYWw1SXFUMlIzSjhPSzdZMThkQ244VlFyaEIxU21ra2VRczhvUkpYWkJLb0VpNXlfcWladTBOV25QLTRQYXMyUHlwVVJVNU1YSEhEMjRGSFhRNW9ZVk1lYXYtTUlxY20xX3VnQmZIZC1mbXhrckNBRUVXbHBocHBFZjhuQWVBcjFOSThHMHR6QnJaZ2Q5aUltalUtVDBxaV9GU093aFNCbWE1eC1DRWx3RmtHNW1LYkNTUXdNTDRHeWpabFhsUTVZdG9WaWFYX0JpdWVFM0ZZaFRHVk5SeU9yYm5IR2lWYU9NejEwdEZobVplZy1kQUdHQ0tiNlItUnRJMDRfelFGWExQLWozWDNKeFhLRHQzUjZHeGdfa1phdS1Yc3UwTUVGSXktQ0tKQzRfWFM3NURSSDRHZFdKVXJrdVF2Mmd1REpTSWRFbFlFd2x0Q0tmUDU1SlV3alVBSkhRanlqZmEwaHVsb2tyRW5Xb0NnTTc0VkNwYUN6MlJtLXRtRDNVOHdwWW5uMXdjWkcwOENYbnhPd016UnZSVmpULTZZSlBua3o1US1WZHQxVnlSQ1ZOd09NMEdKUnM5dEhXeDdpMExrRmtMN1V3a1VMQXJsazBjMVBPNnk3VjVUeEJuT21idw?oc=5",
      "source": "اليوم السابع",
@@ -2055,13 +2064,6 @@
      "seen": "2026-12-10T20:31:52.613Z"
     },
     {
-     "title": "بالعلامة الكاملة.. بيراميدز يعبر منتخب السويس بتروجت ويحكم قبضته على صدارة الدوري",
-     "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxPSlFqU0VvM1Z3RVZaSHMwTFNkcFMzT3g0dzlZOG42Z201TDhidTBQazZHOEY0dEpmWkJUSmJ4UEszQzB3ck9ud20wbGluY0RSTkJvbHlwZ0FWVjQyUHhQc1dqYlVRMVljd3FHZnVUMENwX21maUFBbzZOeG8zdDcxdFRrX056bldGc0pqeGw0bTZXS0luMkhKTF9FSmR0cWF3ZHo0eFEzUS1HSXB1bmUyTHFkdmx2YzJlNzhYNGhxOVYtUGthcU10cVVJUE91czNMVHFRYjM3d2Yxbm9ITm54c3dBUWQtb3cxQlZBRS1XRnh5RjVrbjlyUlY4RGZWSDlvR0FCeVgtRkhXOWpXUG90VHdZZWUyYTFZMnJoZXpwc0FRLVROQjZFbnVCaExBc0wxakhJSFdyRlN3Z0dWNk5lajFBaG1iVkl6bFZGR2FGTnRXU3RmQ1hzZHUya2ZQUVZZTkxKTXZtbEUxRl9Ud21NcWNZMGNGTnF5aENHaXl6UU1iaXc0LTg4eDBxUzI3WU1wMVNSYUw0Tm50YjFKR1lrQTFNZmVmN0taZW42Rl9pUVlsSF9NOFVrZXg4VTJmdEtqTGZkTm92a05QOUgyT2NJQUpJVHNUbF9BWlN5aE0yS1NxaXByRE04SnVjT0JOeERzRVFweEFhZ0Q0TDhVMl9zSHJDaXBYSDhxSDJuaU14R0dVVEdSUnZHWVRrU0lvNngwaVRxeG53RHc1RXY2SmFmZFVPYUtEcjJQNm1uSGNKRXlfTURHNWpMVFppbHB3cHlSZUF0d2x6ZlB0RE5YWUNuN0V1UHgzVnFZSGYyUFhtT2FfRkVlZndsWXNQeW5naDRzd2U2QW5tZ3NGR0U0MzAzV0o4UE9SLVpJSGfSAZ8FQVVfeXFMTmxXdk1KdzItdDg4ZWNjX25nLXVYeUZWc201XzFXZmN0OVNYS1djdUIxNVdqWEdGS1lveFBPQVB0em9PQ21KTDNPZEFKN1AyNjNhRUxlbEFPSjczVTdHUzVyWmk4Z01iQlhEU2ZhTHFQNG9IWkUxUEt6S1pkR1QxamNYekVWVWRGR3o5VWxVOUVfdFRCMFZUMGd6T3lUUVFOODdLNVB1Qk0zUnlDeVpzZVNVQXpnTFFLeERvQndjdEt1R3NkV3NGXzBaX1diZ093LURENElqNFJiUXhOY3NPUEU1XzAtQ1NyUUwwN3Z3NDVic01uUnNkTjRZLWgyT0NMVjhxOWppLVJMQ1dLWVNrVVlER3Rld2VQb09vTzZnNWRLSDUwbWxhdC13S0tESmJvYkRnSWtKTmV6bE96aW5mWlJvMWp5YVVJbmE1dTJPOF9tcEl2VjFkMVpkdDBsaHlpTlpnaTNfc0ozNjZKY1BtMjhpclFiTUhXNUNSeVh1TjIxQXExR1JVLW03TnN6RXZwZVBnVFo0cTdfbnBxcXN1LW9iZEw3OGdKQzA2NjZJZlFBTVZTbkVyZFhGbmVNbVNOSVpYSzhOelhyNWltUDJic0p2Q3BwZTFPVWhWampUNmxGVjJWdWNaZ2NfV0ZQV1VzYnhOd29RbUg5cnNHaTZHdHptSGtoSTA0MW1nLTJuYzF5YlBuSm83S0VLWGt0eVhwcUJOUWt1MUU4Z3RVS1RwSlNpS1JWdGplc1JFcXU0UzBlZWduZXpJN2YzX3FsSTNNMlp0OUlqTDF1SFhyaUc2N3F5cVg2dkFMZWcwbnlEVDFHZThuaEl5YUlhTElBNGtFT2VEUkZjeWFtWmVDTWJ3UHNpRzExSmc2bmJSbm82dDA?oc=5",
-     "source": "يلاكورة",
-     "time": "2026-12-10T16:59:00.000Z",
-     "seen": "2026-12-10T22:11:52.780Z"
-    },
-    {
      "title": "المنيري يكشف سبب استبدال زلاكة أمام منتخب السويس بتروجت",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44T1A2ZU1lV1NtaVJDOVFGby1HZ09nQzFHdS1iTkpCMFA5S3FYVFQ1NzY4SHkxb2dWUVFFSndaOTBCaml1bkowNG1LcGRvTy010gHaA0FVX3lxTE9KdU5Gb1VhN1FJXzg3UnJteUtEcklLSmQ0cmhTZXdraDE5RW5WdVo0blAybS1ZTnlWaXAtNXRyMF9xa2NPektqWVctZzhVcUc0bXRmWHZhODVRdG5JTmxVOVQxb05zX3I1R25UUnBza3phbU1FcFBiMkZYLThxVTIwWlhhWmZEUnBnM08zTjA0aEhlcG1PQnRzWktQMVo0T3dHNTdtM21uRndBYXpTREd0dEZUclFCTUxSOXV2Z3c0ZHc4UGE0cUtuSkdteUdseUNYb2dneDU2M3lURkFkQXl1WVljYXNhbU9XRW9ySUY3NEswSXdwMFBFTjJwWUNQemxYWmxWOFlPY0MwaWxYSG9aM2ZxZy1DX1dHbjlvdGtDcDloYU1pUFlvVkJTcWMtYXpjMU1oZ0Q3eGdXTmFlbWkySkZiM1V5VFlMZ3BNMnRHU0JMdzlRcDk5VTBQalBSVS1NaG1MLTBubHM3U3pya2owbzZ5VkdIQXRRVG5LWTBpN3p3M2dINDlpRUxWUlkxOU50RlRtcjBGNjF1WmNyT3ZVRlRlS09uc0RtckhnWnpYN2JCMXQ1blhUOWVVUV9WRHVBaGdUb0xRYXNvYks4b0RiTzNIVjFuX1pmUQ?oc=5",
      "source": "FilGoal",
@@ -2072,6 +2074,12 @@
    "ai": false
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "world",
+   "feed": "news.google.com",
+   "error": "HTTP 429"
+  }
+ ],
  "marketErrors": []
 }
