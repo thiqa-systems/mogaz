@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:25:01.655Z",
+ "updated": "2026-12-11T22:35:02.190Z",
  "minute": [
   "شهدت الأسواق المصرية تحركات في أسعار الذهب والدولار مع تسجيل مستويات جديدة في البنوك ومحلات الصاغة.",
   "أعلنت محافظة الجيزة عن بدء انقطاع للمياه في مناطق فيصل والهرم ومحيطهما حتى صباح اليوم التالي.",
@@ -10,7 +10,9 @@
   "at": "2026-12-11T22:15:01.718Z",
   "model": "gemini-3.8-flash",
   "key": 2,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-11T22:35:02.190Z"
  },
  "markets": [
   {
@@ -84,7 +86,7 @@
    "group": "fx",
    "value": 58.49,
    "change": -0.52,
-   "asOf": "2026-12-11T22:23:09.000Z",
+   "asOf": "2026-12-11T22:28:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -124,7 +126,7 @@
    "group": "fx",
    "value": 70.09,
    "change": -0.53,
-   "asOf": "2026-12-11T22:23:09.000Z",
+   "asOf": "2026-12-11T22:28:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -145,7 +147,7 @@
    "group": "global",
    "value": 1.0791,
    "change": -0.93,
-   "asOf": "2026-12-11T22:24:09.000Z",
+   "asOf": "2026-12-11T22:29:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46701,
-   "change": -0.37,
-   "asOf": "2026-12-11T22:25:09.000Z",
+   "value": 46716,
+   "change": -0.34,
+   "asOf": "2026-12-11T22:35:16.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1293,11 +1295,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "أخبار الرياضة اليوم: سامي قمصان مديرًا فنيًا للأهلي حتى نهاية الموسم.. الاتحاد يخطف تعادلًا قاتلًا أمام الأهلي بالدوري السعودي.. تفاصيل إصابة محمد صلاح.. أحمد عبد الرؤوف مديرًا فنيًا لبتروجت",
-     "url": "https://www.vetogate.com/5789380",
+     "title": "الدوري الألماني، هامبورج يسقط على ملعبه بثلاثية أمام شالكة",
+     "url": "https://www.vetogate.com/5789405",
      "source": "فيتو",
-     "time": "2026-12-11T23:23:41.000Z",
-     "seen": "2026-12-11T22:25:01.655Z"
+     "time": "2026-12-11T23:33:56.000Z",
+     "seen": "2026-12-11T22:35:02.190Z"
+    },
+    {
+     "title": "يتضمن 10 أغنيات.. رامي جمال يطرح ألبومه الجديد \"آخر الليل\" (فيديو)",
+     "url": "https://www.vetogate.com/5789402",
+     "source": "فيتو",
+     "time": "2026-12-11T23:33:34.000Z",
+     "seen": "2026-12-11T22:35:02.190Z"
+    },
+    {
+     "title": "رغم عدم رصدها في تقرير الحكم.. مصادر: أحمد العش مهدد بالعقوبة بسبب إشارته لجماهير الأهلي",
+     "url": "https://www.cairo24.com/2545263",
+     "source": "القاهرة 24",
+     "time": "2026-12-11T23:33:02.000Z",
+     "seen": "2026-12-11T22:35:02.190Z"
+    },
+    {
+     "title": "تحالف دعم الشرعية: تدمير صاروخين باليستيين أطلقتهما الميليشيا الحوثية باتجاه الرياض",
+     "url": "https://www.vetogate.com/5789401",
+     "source": "فيتو",
+     "time": "2026-12-11T23:31:43.000Z",
+     "seen": "2026-12-11T22:35:02.190Z"
+    },
+    {
+     "title": "وزير الخارجية يؤكد لنظيره الإسرائيلي ضرورة نفاذ المساعدات لغزة ووقف الانتهاكات في الضفة الغربية",
+     "url": "https://www.cairo24.com/2545262",
+     "source": "القاهرة 24",
+     "time": "2026-12-11T23:30:02.000Z",
+     "seen": "2026-12-11T22:35:02.190Z"
     },
     {
      "title": "عشاق الموسيقى الكلاسيكية يحتفون بروائع موتسارت مع أوركسترا وتريات أوبرا الإسكندرية",
@@ -1307,39 +1337,25 @@
      "seen": "2026-12-11T22:25:01.655Z"
     },
     {
-     "title": "آخر موعد للتقدم لعضوية شُعبة محرري التعليم والبحث العلمي بالصحفيين، غدًا",
-     "url": "https://www.vetogate.com/5789397",
-     "source": "فيتو",
-     "time": "2026-12-11T23:21:25.000Z",
-     "seen": "2026-12-11T22:25:01.655Z"
-    },
-    {
-     "title": "شوبير ينتقد هجوم الجماهير على الشناوي وهاني في لقاء الأهلي وغزل المحلة",
-     "url": "https://www.cairo24.com/2545259",
-     "source": "القاهرة 24",
-     "time": "2026-12-11T23:21:06.000Z",
-     "seen": "2026-12-11T22:25:01.655Z"
-    },
-    {
-     "title": "رسميًا، النادي الإسماعيلي يوجه الشكر للمدير الفني أحمد كشري",
-     "url": "https://www.vetogate.com/5789396",
-     "source": "فيتو",
-     "time": "2026-12-11T23:20:20.000Z",
-     "seen": "2026-12-11T22:25:01.655Z"
-    },
-    {
-     "title": "ضبط 5 أشخاص بعد تداول فيديو مشاجرة وتعاطي مخدرات في الجيزة",
-     "url": "https://www.cairo24.com/2545256",
-     "source": "القاهرة 24",
-     "time": "2026-12-11T23:12:45.000Z",
-     "seen": "2026-12-11T22:15:01.718Z"
-    },
-    {
-     "title": "مها عبد الناصر تطالب بإعفاء الفوط الصحية من القيمة المضافة مثل الأدوية",
-     "url": "https://www.elbalad.news/7214141",
+     "title": "أحمد شوبير ينتقد هتافات جماهير الأهلي ضد الشناوي وهاني.. ماذا قال؟",
+     "url": "https://www.elbalad.news/7214149",
      "source": "صدى البلد",
-     "time": "2026-12-11T22:20:02.000Z",
-     "seen": "2026-12-11T22:25:01.655Z"
+     "time": "2026-12-11T22:34:01.000Z",
+     "seen": "2026-12-11T22:35:02.190Z"
+    },
+    {
+     "title": "ثروت الخرباوي يكشف الأهداف الخفية وراء حملات الصلاة على النبي وفرسان الفجر",
+     "url": "https://www.elbalad.news/7214146",
+     "source": "صدى البلد",
+     "time": "2026-12-11T22:33:29.000Z",
+     "seen": "2026-12-11T22:35:02.190Z"
+    },
+    {
+     "title": "قرار أمريكي بإغلاق إدارات ووكالات الحكومة الفيدرالية.. ما السبب؟",
+     "url": "https://www.elbalad.news/7214147",
+     "source": "صدى البلد",
+     "time": "2026-12-11T22:31:47.000Z",
+     "seen": "2026-12-11T22:35:02.190Z"
     },
     {
      "title": "الزميل محمد خيري يحصل على درجة الدكتوراه في الفلسفة السياسية بجامعة العاصمة",
@@ -1347,20 +1363,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-11T22:20:00.000Z",
      "seen": "2026-12-11T22:25:01.655Z"
-    },
-    {
-     "title": "كير : إطلاق النار على مركز الدعوة الإسلامي بـ ميلووكي كان متوقعا بشكل مأساوي",
-     "url": "https://www.elbalad.news/7214142",
-     "source": "صدى البلد",
-     "time": "2026-12-11T22:19:15.000Z",
-     "seen": "2026-12-11T22:25:01.655Z"
-    },
-    {
-     "title": "التعادل السلبي يحسم مواجهة إلتشي وإشبيلية بالدوري الإسباني",
-     "url": "https://www.elbalad.news/7214140",
-     "source": "صدى البلد",
-     "time": "2026-12-11T22:06:23.000Z",
-     "seen": "2026-12-11T22:15:01.718Z"
     },
     {
      "title": "أخبار × 24 ساعة.. هل تتعرض مصر لموجات صقيع خلال شتاء 2027؟",
@@ -1923,10 +1925,10 @@
     },
     {
      "title": "وفاة أكبر معمرة فى العالم عن عمر ناهز 117 عاما",
-     "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOZFVFYkJJcjkwVmM5a0hselpMU3AzS1VLY3NURzE4NURDdHRTR2QzQkRVV0tHeXJ0X3BUSUZ0bjFUQXpNdVVHZ2tSU1ppR3F2OU4wWndpY1Y4QXBRenlrYUdqcFktT05sSTJVNjVoNVE0QXU0b2Z0eTUwdXZ4YTRYNENQQWMwRzVqdWdQT0FZd3duMDBGMGRJWE1aeGZ3X2VXcWJSOWZBWFZGdmQweDdiSElBcDY1Q3NvZDY4R0pSeUV5SXRaVW16aTlFTkt4LUYzM01SMWNwYTVvN0w2SFloVTJpVGRoYmRyQ3ozZ1pJT1l2UnBvZ3BMa29kcUxOMlZaU25WT05aU3JnNmU2Nk1Mb2FjTGhnTWJNcjB6c0Nrb0U0R1RkazJ0ZE01eExMZEluXzNwc1owcU5zd19zU05DOWxtdWlOUHN1bksteDg3MHA0R0NNMUhJd1lXWmpIc0xoUHdDS29RMF9uR1Y4Z1d1VVRvMWVjMlQ3cU5r0gH2AkFVX3lxTE9sYkJhbk8yeEp4M0hPZFZwOXgtcjlWb0tJVURSMDFXSG9KMi12c1lCYklnSDNncWhYdV8zeGJpR2FMSDFhWE1nMkd5UU9DTE9HMWVoSjlPRHlfUHNURzk1bVdmSW0zS3F4YzN1cHZaQm9HZkFwN2ZVXzhQX3VUWVVfa2hGQ0Y4OWY3YXpSS1o3aDJKUFNPMXVvV1VMREVsbVI4NHZIQUh3QnAtaE9BcnB0U0R3dnZqTU1IREhKc3pyTTV5MkNzMFpyUkVpOWtlSHNBYmN1OTI2ZHc2WTVUN18zVjhKMTdqQnpqODlPVnE0ZWFwU1F1VTVydFdyU0R3RzQxUkQwMGFDWUprMG5oNjdQMm1xdVkwa2MtaXZJdHc0OTlBS0RoUHhuSHIzOGhIWXFzREVneUZ0c1BQSjQzc1RtWmtRTUxhSmF1eFhLOHFoLVV4Mm5yd0pyelA2d3JfTlFlb3llVExpd0UxbXZWVllidHNZWFhR?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOZFVFYkJJcjkwVmM5a0hselpMU3AzS1VLY3NURzE4NURDdHRTR2QzQkRVV0tHeXJ0X3BUSUZ0bjFUQXpNdVVHZ2tSU1ppR3F2OU4wWndpY1Y4QXBRenlrYUdqcFktT05sSTJVNjVoNVE0QXU0b2Z0eTUwdXZ4YTRYNENQQWMwRzVqdWdQT0FZd3duMDBGMGRJWE1aeGZ3X2VXcWJSOWZBWFZGdmQweDdiSElBcDY1Q3NvZDY4R0pSeUV5SXRaVW16aTlFTkt4LUYzM01SMWNwYTVvN0w2SFloVTJpVGRoYmRyQ3ozZ1pJT1l2UnBvZ3BMa29kcUxOMlZaU25WT05aU3JnNmU2Nk1Mb2FjTGhnTWJNcjB6c0Nrb0U0R1RkazJ0ZE01eExMZEluXzNwc1owcU5zd19zU05DOWxtdWlOUHN1bksteDg3MHA0R0NNMUhJd1lXWmpIc0xoUHdDS29RMF9uR1Y4Z1d1VVRvMWVjMlQ3cU5r?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-11T20:26:00.000Z",
-     "seen": "2026-12-11T21:45:01.248Z"
+     "seen": "2026-12-11T22:35:02.190Z"
     }
    ]
   },
