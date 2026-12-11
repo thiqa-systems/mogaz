@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:43:09.179Z",
+ "updated": "2026-12-11T11:53:08.275Z",
  "minute": [
   "شهدت أسواق الصاغة في مصر تذبذباً وتغيراً في أسعار الذهب خلال منتصف تعاملات يوم الجمعة.",
   "أُعلن عن تفاصيل جديدة لطروحات عقارية تشمل 4 آلاف وحدة للمصريين بالخارج ووحدات للمطلقات والأرامل.",
@@ -10,7 +10,9 @@
   "at": "2026-12-11T11:33:08.416Z",
   "model": "gemini-3.8-flash",
   "key": 2,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-11T11:53:08.275Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5724,
-   "change": 0.62,
-   "asOf": "2026-12-11T11:33:10.000Z",
+   "value": 5728,
+   "change": 0.7,
+   "asOf": "2026-12-11T11:43:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6535,
-   "change": 0.62,
-   "asOf": "2026-12-11T11:33:10.000Z",
+   "value": 6540,
+   "change": 0.7,
+   "asOf": "2026-12-11T11:43:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4906,
-   "change": 0.62,
-   "asOf": "2026-12-11T11:33:10.000Z",
+   "value": 4910,
+   "change": 0.7,
+   "asOf": "2026-12-11T11:43:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45791,
-   "change": 0.62,
-   "asOf": "2026-12-11T11:33:10.000Z",
+   "value": 45826,
+   "change": 0.7,
+   "asOf": "2026-12-11T11:43:29.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3755,
-   "change": 0.24,
-   "asOf": "2026-12-11T11:33:10.000Z",
+   "value": 3758,
+   "change": 0.31,
+   "asOf": "2026-12-11T11:43:29.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0832,
-   "change": -0.55,
-   "asOf": "2026-12-11T11:43:10.000Z",
+   "value": 1.0831,
+   "change": -0.56,
+   "asOf": "2026-12-11T11:53:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 83.66,
-   "change": -7.23,
-   "asOf": "2026-12-11T11:33:08.000Z",
+   "value": 83.35,
+   "change": -7.57,
+   "asOf": "2026-12-11T11:43:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46819,
-   "change": -0.12,
-   "asOf": "2026-12-11T11:43:09.000Z",
+   "value": 46834,
+   "change": -0.09,
+   "asOf": "2026-12-11T11:53:26.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -420,6 +422,9 @@
    "1sszy08": [
     20797
    ],
+   "qi98be": [
+    20797
+   ],
    "dth9oh": [
     20796,
     1
@@ -652,7 +657,7 @@
     "n": 1
    }
   ],
-  "total": 76,
+  "total": 77,
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
@@ -1293,18 +1298,39 @@
      "seen": "2026-12-11T11:13:08.962Z"
     },
     {
-     "title": "التليفزيون الإيراني: انفجارات واندلاع حرائق في ناقلتي نفط بمضيق هرمز بعد اصطدامهما بألغام بحرية",
-     "url": "https://www.elbalad.news/7213544",
+     "title": "700 ألف دولار تقرب مصطفى محمد من الانتقال إلى بيراميدز في يناير",
+     "url": "https://www.elbalad.news/7213556",
      "source": "صدى البلد",
-     "time": "2026-12-11T11:41:52.000Z",
-     "seen": "2026-12-11T11:43:09.179Z"
+     "time": "2026-12-11T11:51:34.000Z",
+     "seen": "2026-12-11T11:53:08.275Z"
     },
     {
-     "title": "مصدر: قرار أمين عمر بعدم طرد لاعب المصري أمام الزمالك صحيح",
-     "url": "https://www.elbalad.news/7213542",
+     "title": "صحة المنيا : تقديم 400 ألف خدمة طبية بالرعاية الأساسية خلال نوفمبر",
+     "url": "https://www.elbalad.news/7213540",
      "source": "صدى البلد",
-     "time": "2026-12-11T11:41:43.000Z",
-     "seen": "2026-12-11T11:43:09.179Z"
+     "time": "2026-12-11T11:51:15.000Z",
+     "seen": "2026-12-11T11:53:08.275Z"
+    },
+    {
+     "title": "التضامن تتعامل مع 7 بلاغات لحالات بلا مأوى وترصد منشورا على التواصل الاجتماعي",
+     "url": "https://www.elbalad.news/7213554",
+     "source": "صدى البلد",
+     "time": "2026-12-11T11:51:00.000Z",
+     "seen": "2026-12-11T11:53:08.275Z"
+    },
+    {
+     "title": "وزارة العمل تجدد تحذيرها من الصفحات الوهمية التي تنتحل صفتها وتروج لفرص عمل",
+     "url": "https://www.youm7.com/story/2026/12/11/وزارة-العمل-تجدد-تحذيرها-من-الصفحات-الوهمية-التي-تنتحل-صفتها/7651488",
+     "source": "اليوم السابع",
+     "time": "2026-12-11T11:48:00.000Z",
+     "seen": "2026-12-11T11:53:08.275Z"
+    },
+    {
+     "title": "انعقاد الجمعية العمومية العادية لنقابة العلاج الطبيعي بعد اكتمال النصاب القانونى",
+     "url": "https://www.youm7.com/story/2026/12/11/انعقاد-الجمعية-العمومية-العادية-لنقابة-العلاج-الطبيعي-بعد-اكتمال-النصاب/7651463",
+     "source": "اليوم السابع",
+     "time": "2026-12-11T11:43:00.000Z",
+     "seen": "2026-12-11T11:53:08.275Z"
     },
     {
      "title": "منصة رقمية بالنيابة الإدارية.. ماذا تقدم لأعضاء الهيئة في التحقيقات؟",
@@ -1312,27 +1338,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-11T11:41:00.000Z",
      "seen": "2026-12-11T11:43:09.179Z"
-    },
-    {
-     "title": "ترامب يكشف موعد ضرب إيران",
-     "url": "https://www.elbalad.news/7213543",
-     "source": "صدى البلد",
-     "time": "2026-12-11T11:40:39.000Z",
-     "seen": "2026-12-11T11:43:09.179Z"
-    },
-    {
-     "title": "التضامن تتعامل مع 7 بلاغات لحالات بلا مأوى وترصد منشورا على التواصل الاجتماعى",
-     "url": "https://www.youm7.com/story/2026/12/11/التضامن-تتعامل-مع-7-بلاغات-لحالات-بلا-مأوى-وترصد-منشورا/7651451",
-     "source": "اليوم السابع",
-     "time": "2026-12-11T11:32:00.000Z",
-     "seen": "2026-12-11T11:33:08.416Z"
-    },
-    {
-     "title": "وزير العدل يوجه موثقي الشهر العقاري الجدد بحسن معاملة المواطنين.. فيديو",
-     "url": "https://www.youm7.com/story/2026/12/11/وزير-العدل-يوجه-موثقي-الشهر-العقاري-الجدد-بحسن-معاملة-المواطنين/7651449",
-     "source": "اليوم السابع",
-     "time": "2026-12-11T11:30:00.000Z",
-     "seen": "2026-12-11T11:33:08.416Z"
     },
     {
      "title": "سيدة منقبة فى المنوفية تستدرج طفلة من مدرستها وتخدرها بالعصير لسرقة \"قرطها الذهبي\"",
@@ -1354,6 +1359,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "ولي العهد السعودي يتغيب عن قمة مجموعة الـ 20 \"للإشراف على الجهود الرامية إلى حماية أمن المملكة\"",
+     "url": "https://www.bbc.com/arabic/articles/cqwy4em90mp3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-11T11:52:37.000Z",
+     "seen": "2026-12-11T08:32:50.883Z"
+    },
     {
      "title": "الجابر: مصدر وديوا ترسيان معيارا عالميا جديدا للطاقة الشمسية",
      "url": "https://www.skynewsarabia.com/business/1910619-%D8%A7%D9%84%D8%AC%D8%A7%D8%A8%D8%B1-%D9%85%D8%B5%D8%AF%D8%B1-%D9%88%D8%AF%D9%8A%D9%88%D8%A7-%D8%AA%D8%B1%D8%B3%D9%8A%D8%A7%D9%86-%D9%85%D8%B9%D9%8A%D8%A7%D8%B1%D8%A7-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7-%D9%84%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%B4%D9%85%D8%B3%D9%8A%D8%A9",
@@ -1409,10 +1421,10 @@
     },
     {
      "title": "استقرار سعر الذهب اليوم الجمعة 11 ديسمبر 2026 في مصر",
-     "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOOWUxQk9lMXUycktCdkltZkdjTnNQZzY2ZUFsY1JWUWsxQXNVZm1fMXdXRDNkcmp4OVBCemhXM1JLcVl6S0JrUWNEUzNzNy1QQTlJRm53RzBtT3dwbFc4dUdoYXpNMkNtY25MN0hYSWdjSDhZdmJIaHdMUjZuTW5aSC1rekxETU1UZ3p4R3NnS0NCTXhJZTI4R25lRXpUT0h6Wm9ISFFkU3N6Vzc2dWFnd0lhQXhFNERETU9HYkc1bE8waUhtcGRCT3hncTJjUXFKWUNJbVliQVVmZDl4dnJtbHRVOWlKWmR0UU1IZUVvckhUVGNqd0IxMmxOYVB0WHpyUTRnQVpxOEVMRFRsUWpPSUd5cEIxNHBjc0dBLV8tUUNXZjNLcnJlM2g2TjlXeUhPeUowaHFsVElvUm1jRzZJRm4wMl9JclpHRzZGVklXcmdPQ01DRE1kSDVNUEhoR1RmV3NEbzZPcWFTSFZNVzlpOTNSY05jY3pnRWUwaTdsRGRoSU1remNRa2drTXdDT0xqRmVZWjBIZw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOOWUxQk9lMXUycktCdkltZkdjTnNQZzY2ZUFsY1JWUWsxQXNVZm1fMXdXRDNkcmp4OVBCemhXM1JLcVl6S0JrUWNEUzNzNy1QQTlJRm53RzBtT3dwbFc4dUdoYXpNMkNtY25MN0hYSWdjSDhZdmJIaHdMUjZuTW5aSC1rekxETU1UZ3p4R3NnS0NCTXhJZTI4R25lRXpUT0h6Wm9ISFFkU3N6Vzc2dWFnd0lhQXhFNERETU9HYkc1bE8waUhtcGRCT3hncTJjUXFKWUNJbVliQVVmZDl4dnJtbHRVOWlKWmR0UU1IZUVvckhUVGNqd0IxMmxOYVB0WHpyUTRnQVpxOEVMRFRsUWpPSUd5cEIxNHBjc0dBLV8tUUNXZjNLcnJlM2g2TjlXeUhPeUowaHFsVElvUm1jRzZJRm4wMl9JclpHRzZGVklXcmdPQ01DRE1kSDVNUEhoR1RmV3NEbzZPcWFTSFZNVzlpOTNSY05jY3pnRWUwaTdsRGRoSU1remNRa2drTXdDT0xqRmVZWjBIZ9IBkgNBVV95cUxNTWZWeDhpbmtybndKUUtIYnVndktIY09WQzI0UTZWY3pMN1RXUlJuNUJyWlc0ME5YOFVMcy0zNzF2ODg0LXFWTzRBMldvV2NzYkpxLXg0UFdZMmFrRzE2WHZMQmF1c2V5UEs1bUFwTTBpdERmNWRfdjNZM2h2cU0wMURPSlh3UFpoNmdIWHM5MWM5N1RfR214aDFpajdWSVE5TzNnc015TER1QlplMm5fX21SYmJuOVpvbWQ2RE1oeG11RGxPeHVqbEd6enVja2tDM2NHRTBISThPUTdKTXJYZ1V5MEtHYzBYNkotdTBTNnJ3bXg2Vi12cGhIdzFQX3BhdW93ZTJWTFJkYUVXMzVIY2JXNERVV2dfQzZMdFQ4VDFLNGZYdVlrQWFJZU9PR0hoeGh5dEJoTTdLS3ptay15YzJscmtMYmYxTlM3OEJva19DWjZtbk1aa1piMlhscG10cVdHUF9uY21oNFNzRHBDc29zYzBLZEVZRnZka25GeXo2WElBbVJBSnBickJsQkd2aWc?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-11T11:00:00.000Z",
-     "seen": "2026-12-11T11:33:08.416Z"
+     "seen": "2026-12-11T11:53:08.275Z"
     },
     {
      "title": "بعد الارتفاع الأسبوع.. سعر الدولار مقابل الجنيه المصري اليوم الجمعة 11 ديسمبر 2026",
@@ -1451,14 +1463,6 @@
      "time": "2026-12-11T10:03:59.000Z",
      "seen": "2026-12-11T10:13:09.215Z",
      "impact": "يتيح تحديث سعر صرف الدولار للمتعاملين في الأسواق التخطيط المالي وتحديد تكاليف المعاملات."
-    },
-    {
-     "title": "سعر الذهب اليوم في مصر الجمعة 11 ديسمبر 2026.. هبوط ملحوظ",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02Q09tZExpQmNQRl9yS2FDaGVCUDZ1YzBlNXhvV3dCV3FERnQyVXhQZUd2OXBEdnlBZnVfWWM5YWNhUTRSMGFUb1BoMDJQbnJ4OUs4YUc4ZE5TLXh4enpnSjJERmhheDc2djRoOWg4SElISFNSbWk5QTRGTQ?oc=5",
-     "source": "العين الإخبارية",
-     "time": "2026-12-11T09:49:58.000Z",
-     "seen": "2026-12-11T09:52:50.929Z",
-     "impact": "يهم المتابعين لأسعار الصاغة في مصر لمعرفة التغيرات في قيمة مدخراتهم الذهبية."
     }
    ]
   },
@@ -1621,6 +1625,13 @@
      "seen": "2026-12-11T01:02:20.346Z"
     },
     {
+     "title": "وظائف حكومية جديدة بالهيئة العامة للطرق والكباري.. التقديم مستمر حتى هذا الموعد",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VZmhLdnBUQjZxLV9PUWdPMGNtZ0lPQlRzMG5OcjJyVHluVHRPdXFSUmhZRVdxMzktbDJ6S2d4S1JxMEl6OHlGclAyemJBYXJVWFFJa0Z4Ul9SOVF5?oc=5",
+     "source": "الوطن",
+     "time": "2026-12-10T13:34:26.000Z",
+     "seen": "2026-12-11T11:53:08.275Z"
+    },
+    {
      "title": "البنك الدولي: النمو الموجه نحو التصدير يتيح لمصر توفير فرص عمل كثيرة",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA4RnNJZGRSNVNRYXZOcndGNjZLZng2QWtZSHBFU3FZUGVLU3FWY2F0ZkIxSkhqdm8wVUduSlRXVjlzWXl0?oc=5",
      "source": "جريدة الدستور",
@@ -1633,13 +1644,6 @@
      "source": "بوابة الوفد الإلكترونية",
      "time": "2026-12-10T11:43:38.000Z",
      "seen": "2026-12-10T11:50:53.596Z"
-    },
-    {
-     "title": "رابط التقديم على وظائف مصر للطيران في 2027.. التخصصات المطلوبة والشروط",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XUHZZMUxXMlN2UmRzV0N1OFhMVTlJTTkyY2tGOFRadTh5TldOWnBSQjVTdU40RDNVRTdsTk9EeE0xREJQdTBmWW9OR1kyYjkzTHdibkxFMW44cWFC?oc=5",
-     "source": "الوطن",
-     "time": "2026-12-10T09:14:40.000Z",
-     "seen": "2026-12-10T09:20:53.842Z"
     }
    ],
    "ai": false
@@ -1749,11 +1753,11 @@
      "impact": "توفير عروض تقسيط طويلة الأمد يتيح خيارات تمويلية متنوعة للراغبين في الشراء الاستثماري أو السكني."
     },
     {
-     "title": "رئيس صندوق الإسكان الاجتماعي: مستعدون لنقل خبراتنا في توفير السكن الملائم إلى لبنان",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9VOGc1Xy02Z2hxX2dFM2o2YUxiZThIUkdPWlRKXzVzU1JYZWdkSXlaMjhIeWdoNDc2ZlJVVEV6YzVCRHly?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-10T11:43:54.000Z",
-     "seen": "2026-12-10T12:11:13.986Z"
+     "title": "رئيس «الإسكان الاجتماعي» تؤكد حرص الصندوق على مشاركة خبراته إلى الأشقاء في لبنان",
+     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQenppSkQtRnEzZXE4VW5QZlBSQVFCT2Rsb29aaXdNRFh1ZWQ4LXMyWEY2aG1tMTlZTVNGMUllZ3JWWUZILTczaXR3MndlNHV2TExiTlJ2cDFtTEtwV2o2RDdtTDBlbVJsSk1QeThEWFdTdHZVMTRaWVRKYTJuYXpESWNkRUlIb1NxQ1UycFRxSG1zQjh0SDRaWE5PWE52ZDU0VUFmbWNTWkYzM0lqUXF0RHRpQVlHeldPV1I5Ni1DaDdhUlRKblNZQ2F4dHlQVk5WbHVJVUVpWklRMU1HWFh1Y05lcDhNOVVCZHBQdUFDU1lHajd4LWhwc2lqRFBmOUw0M2VSN0RQTmdiLU4zQjhqcEJsWmJacGlzLWxNdGlhMXhTMF81RTZzZEQwWXI3QndmMVRjVGdZc2MwVzQzc3lEU2NZLTdXeGtvTnNhYVRRWGgwdmIyX0tTV2YxTVlGREJPS2xoeUVKbXF6TXBQTEpEblFWd3JYSXc?oc=5",
+     "source": "بوابة أخبار اليوم الإلكترونية",
+     "time": "2026-12-10T13:42:28.000Z",
+     "seen": "2026-12-11T11:53:08.275Z"
     }
    ]
   },
@@ -1903,13 +1907,6 @@
      "seen": "2026-12-11T08:32:50.883Z"
     },
     {
-     "title": "السعودية تنفي استهداف مرافق تعليمية بجامعة صنعاء، واعتراض طائرتين مسيّرتين استهدفتا الرياض والجنوب",
-     "url": "https://www.bbc.com/arabic/articles/cqwy4em90mp3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-11T08:28:54.000Z",
-     "seen": "2026-12-11T08:32:50.883Z"
-    },
-    {
      "title": "ثلاث خدمات جديدة لوزارة العمل تصل إلى منصة مصر الرقمية",
      "url": "https://arabhardware.net/news/digital-egypt-labor-ministry-services",
      "source": "عرب هاردوير",
@@ -1965,6 +1962,13 @@
      "source": "BBC عربي",
      "time": "2026-12-11T05:54:04.000Z",
      "seen": "2026-12-11T06:02:50.380Z"
+    },
+    {
+     "title": "صفر للاقتصاد و1.1% لخدمات الذكاء الاصطناعي.. مفارقة النمو في بريطانيا",
+     "url": "https://www.aljazeera.net/ebusiness/2026/12/11/%d8%b5%d9%81%d8%b1-%d9%84%d9%84%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d9%881-1-%d9%84%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1",
+     "source": "الجزيرة نت",
+     "time": "2026-12-11T03:28:00.000Z",
+     "seen": "2026-12-11T11:53:08.275Z"
     }
    ]
   },
@@ -2074,6 +2078,17 @@
    "ai": false
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "citizen",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "realestate",
+   "feed": "www.bing.com",
+   "error": "no items"
+  }
+ ],
  "marketErrors": []
 }
