@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:15:01.270Z",
+ "updated": "2026-12-12T02:25:01.206Z",
  "minute": [
   "تتنوع الأخبار الاقتصادية في مصر بين متابعة أسعار الذهب وصرف الدولار وتقارير صندوق النقد الدولي حول الاقتصاد.",
   "شهد القطاع العقاري والمحلي حملات رقابية على المنشآت الطبية وتغطية لتطورات التسعير وحوادث العقارات.",
@@ -9,7 +9,9 @@
   "at": "2026-12-12T02:05:01.936Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-12T02:25:01.206Z"
  },
  "markets": [
   {
@@ -174,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47415,
-   "change": 1.15,
-   "asOf": "2026-12-12T02:15:01.000Z",
+   "value": 47357,
+   "change": 1.03,
+   "asOf": "2026-12-12T02:25:43.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1274,7 +1276,7 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-12T00:25:18.651Z",
+   "at": "2026-12-12T02:25:45.655Z",
    "articles": 1,
    "items": 5,
    "changed": 0
@@ -1298,6 +1300,20 @@
    "title": "مصر",
    "items": [
     {
+     "title": "عطل مفاجئ يضرب منصات التأمين الصحي في 9 ولايات أمريكية وسط مخاوف من هجوم إلكتروني",
+     "url": "https://www.cairo24.com/2545295",
+     "source": "القاهرة 24",
+     "time": "2026-12-12T03:25:01.000Z",
+     "seen": "2026-12-12T02:25:01.206Z"
+    },
+    {
+     "title": "تشييع جثامين 5 صغار ضحايا الغرق في مياه البحر اليوسفي ببني سويف",
+     "url": "https://www.cairo24.com/2545294",
+     "source": "القاهرة 24",
+     "time": "2026-12-12T03:16:39.000Z",
+     "seen": "2026-12-12T02:25:01.206Z"
+    },
+    {
      "title": "بمشروع إستراتيجي ضخم، الدار البيضاء تتحدى مدريد لاستقبال مركز بث كأس العالم 2030",
      "url": "https://www.vetogate.com/5789426",
      "source": "فيتو",
@@ -1309,13 +1325,6 @@
      "url": "https://www.cairo24.com/2545233",
      "source": "القاهرة 24",
      "time": "2026-12-12T03:11:22.000Z",
-     "seen": "2026-12-12T02:15:01.270Z"
-    },
-    {
-     "title": "38 رحلة طيران دولية تصل مرسى علم اليوم.. انتعاشة سياحية مع اقتراب احتفالات الكريسماس ورأس السنة",
-     "url": "https://www.cairo24.com/2544916",
-     "source": "القاهرة 24",
-     "time": "2026-12-12T03:09:12.000Z",
      "seen": "2026-12-12T02:15:01.270Z"
     },
     {
@@ -1333,11 +1342,25 @@
      "seen": "2026-12-12T02:15:01.270Z"
     },
     {
-     "title": "اليوم.. إعادة محاكمة متهم في أحداث عنف مصر القديمة",
-     "url": "https://www.cairo24.com/2545207",
-     "source": "القاهرة 24",
-     "time": "2026-12-12T03:01:23.000Z",
-     "seen": "2026-12-12T02:05:01.936Z"
+     "title": "مواعيد مباريات اليوم السبت 12-12-2026 والقنوات الناقلة.. مانشستر سيتي يصطدم بتشيلسي.. وبالميراس يواجه صن داونز",
+     "url": "https://www.elbalad.news/7214211",
+     "source": "صدى البلد",
+     "time": "2026-12-12T02:24:22.000Z",
+     "seen": "2026-12-12T02:25:01.206Z"
+    },
+    {
+     "title": "أمريكا.. ‏مجلس الشيوخ يقر مشروع قانون لتمويل الحكومة لتجنب الإغلاق",
+     "url": "https://www.elbalad.news/7214215",
+     "source": "صدى البلد",
+     "time": "2026-12-12T02:20:33.000Z",
+     "seen": "2026-12-12T02:25:01.206Z"
+    },
+    {
+     "title": "شريف رمزي يكشف كواليس زواجه من ريهام أيمن: عادل إمام كان السبب",
+     "url": "https://www.elbalad.news/7214213",
+     "source": "صدى البلد",
+     "time": "2026-12-12T02:17:56.000Z",
+     "seen": "2026-12-12T02:25:01.206Z"
     },
     {
      "title": "مواعيد القطارات على خط (أسوان / القاهرة) والعكس.. اليوم السبت 12 / 12/ 2026",
@@ -1350,27 +1373,6 @@
      "title": "من المخالفة للترخيص.. كيف تقنن وضع محلك التجارى؟",
      "url": "https://www.youm7.com/story/2026/12/12/من-المخالفة-للترخيص-كيف-تقنن-وضع-محلك-التجارى/7630789",
      "source": "اليوم السابع",
-     "time": "2026-12-12T02:00:00.000Z",
-     "seen": "2026-12-12T02:05:01.936Z"
-    },
-    {
-     "title": "أفضل حالة فنية.. تفاصيل جلسة سامي قمصان مع إمام عاشور في الأهلي",
-     "url": "https://www.elbalad.news/7214207",
-     "source": "صدى البلد",
-     "time": "2026-12-12T02:00:00.000Z",
-     "seen": "2026-12-12T02:05:01.936Z"
-    },
-    {
-     "title": "أحمد فؤاد: نتنياهو سيواجه المحاسبة داخليًا و يُستبعد من رئاسة الليكود",
-     "url": "https://www.elbalad.news/7214126",
-     "source": "صدى البلد",
-     "time": "2026-12-12T02:00:00.000Z",
-     "seen": "2026-12-12T02:05:01.936Z"
-    },
-    {
-     "title": "iOS 27.3 يصل الأسبوع المقبل إلى هواتف iPhone بـ3 ميزات أبرزها Siri",
-     "url": "https://www.elbalad.news/7214099",
-     "source": "صدى البلد",
      "time": "2026-12-12T02:00:00.000Z",
      "seen": "2026-12-12T02:05:01.936Z"
     },
@@ -1402,6 +1404,13 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "بكام الجنيه الذهب اليوم؟.. آخر تحديث لأسعار النصف والربع في مصر",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aSUNSX29DS0VNU3hSUjNCbk1RanBCdGFhQ1A4bjNRd0U3aGNrUEN6eTlXTkhfbENHU2R2TmMyNlVBTDNSYkNYZ0w2Sk1CYXNNTTBzNTRLaVVDamhx?oc=5",
+     "source": "الوطن",
+     "time": "2026-12-12T02:02:05.000Z",
+     "seen": "2026-12-12T02:25:01.206Z"
+    },
+    {
      "title": "قبل تحويل مدخراتك الدولارية.. قارن سعر الشراء فى البنوك",
      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNRjJvazJfRWxYOXM4VmpyYTFKTW9mR0tkNUxnQmR0Zmt4N0dSQnZUOUxFRjFCeXZrNjlfVks3SXdMbE1zMHlwM2NudzhsTWl5RXlmeVJTcmE3LXQ5VThleExrbnJNMGI5UHhVTXRiODBYVzRyUFpXSTNXVzhIdVpBYjV6bHRsTTE2bFhFcnJoaHppVVVqVzUzNTExZTlGQlBQMFl4R0l4TWJrTlVvZi1nZE1hZXNmTHZHaXV3LXhBM0JjYkhRNWluX2VQbG1IcHZOMFRyLUZsQXg1SEhmendxUmFSY3RyUnZfV3NRVnI2dXMtdHdhdjNxQjNETi1wbnR0bk5zUlZfcTFHVVRwSENHOUJNVFpjdU1RZDVRcUVLSlZIVTN1dXl0N2xyWEpUajNSaFBXRFZ5elR3TWQzWXdQeXpudzRFTUNObFI4bW9ranJnWkNfaURRMWhMT19ZN3ZCSWlYWWZERFQ1VzRpLWdSYTQ4bUJWOFp0ZzJXZ1E4a1VKNTF2ZThZbTI2TC1ZLVR5SVhZU2hmVXZBNm5VSXhCN1MyUEpOTWc2b1N5YjJBNkhKRGdJWUlxVnFTX0F4d18tMzV2b1pmc2wyWGZGUWfSAcgDQVVfeXFMTXhCdUhOdkZFLUVha1NVenVmcVY5TkM2QWlDVTg5Wk96QzdlMnFZU3c5NzhrZk1kSTQyS19VS0RFTmZJYnZVSTdMN1B0Qm03OVZGYXN3eEhBZHVxdDhXaVVfVFg5U3VmcTZmTzRDOFRMTFhwM3hWR3dYdXRRbmJCR2JNVXJqdzRTdnMzZlcweU5kSDU4Tm5iV1lVcUEtM3paZUFKNG1lMTgwbVZMMGpZTEJUWHdmbWo4YlAtU1AyaHpCcXJhd2tWNEhUR3hwQTJkTGQxNEw2Z3lRZmpjU2Rmb3kwSmVfV1hqeWNmZVFkUmJoRFdRX1FXQnBaN1gwZlV6dHFzZjNPVXdGY2hoMGhYbEJfYm84VEt6RV93bUE2YWZRbldrOWlsUzh2Ujl6X1p4NlN0aFNOQmZtV0QwLXoyRy1ITWdYRjhzYTM3NDVRWlo1LUg4ZUFvemhmNlpwcDVmQkxBbnY4V2VJR1o2aGx5anRDNDhZdXctU3BzY2NYby1PQXEzXzU1dVpwVDRRWXMxN2JHc3hhT291VnE0bUlKOXoxck5UTm5QRUZiZFBKakQ1YlBpblliOTl5cVNlUFlnLThMUXlUelpZ?oc=5",
      "source": "اليوم السابع",
@@ -1432,20 +1441,19 @@
      "impact": "يقدم للمستثمرين رؤية حول تقييمات صندوق النقد لمخاطر الدين العام وقطاع الطاقة في الاقتصاد المصري."
     },
     {
+     "title": "سعر الذهب اليوم فى مصر السبت 12 ديسمبر 2026.. عيار 21 يستقر عند 5940 جنيها",
+     "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxORE5vZ1hLR3dIZl9KNVhYZ0dJNzdGdUJuZTdRMTdZM25VQmdBWndJeXFMd3JKdWdfSGlpaTlZS1pac2JRaUxZMDJMemJfSW9YeHpnOWpwRjZyY25vWEZrR1V5NS04V1RnN2ZaQ1BhOGVhdUxwaGNIdS1GOEFja1FjWGVMVTM5YmxyczV4QU1kME1zem5tUEowdFJsUXU1aGk3Q0dOV0w2Nm5Dbm8xb2N6aWdoeTBaNlV2VENhZnlFTkRqYllrVTMwQjVPS1BDYzNnNVNrZDVLX0kxa3A4RUxfQWI5S0JoSHg1Zm43aHJjOEhBeDlpZThxV0NlLVdzekFLRS1CYnFSdnFSZllqTmY0SnJkUm9BMzV2YkUyTTIzRURITDloOTA3QmpQNmh6NDlTVzFMTE1TYWdaLV9zSUpkeTc4clhocGxUbGJfUXZpRjhMMmdSNldWM0xGTmEtV1pjQXM5YW1mRUQ0U2dLY2xGWmJR0gHyAkFVX3lxTE5ETm9nWEtHd0hmX0o1WFhnR0k3N0Z1Qm5lN1ExN1kzblVCZ0Fad0l5cUx3ckp1Z19IaWlpOVlLWlpzYlFpTFkwMkx6Yl9Jb1h4emc5anBGNnJjbm9YRmtHVXk1LThXVGc3ZlpDUGE4ZWF1THBoY0h1LUY4QWNrUWNYZUxVMzlibHJzNXhBTWQwTXN6bm1QSjB0UmxRdTVoaTdDR05XTDY2bkNubzFvY3ppZ2h5MFo2VXZUQ2FmeUVORGpiWWtVMzBCNU9LUENjM2c1U2tkNUtfSTFrcDhFTF9BYjlLQmhIeDVmbjdocmM4SEF4OWllOHFXQ2UtV3N6QUtFLUJicVJ2cVJmWWpOZjRKcmRSb0EzNXZiRTJNMjNFREhMOWg5MDdCalA2aHo0OVNXMUxMTVNhZ1otX3NJSmR5NzhyWGhwbFRsYl9RdmlGOEwyZ1I2V1YzTEZOYS1XWmNBczlhbWZFRDRTZ0tjbEZaYlE?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-12T01:02:54.000Z",
+     "seen": "2026-12-12T02:25:01.206Z"
+    },
+    {
      "title": "سعر الدولار في البنوك الآن",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8zXzRTYm05ZTByVmxzOXRVZkxsWWJGcU5BdGdGMWxlZWgxanB1eWV1T2MzXzViTTVVYlBTMm93NUxnZS0wUUpn?oc=5",
      "source": "صدى البلد",
      "time": "2026-12-12T01:00:00.000Z",
      "seen": "2026-12-12T01:05:02.204Z",
      "impact": "يهم المتعاملين في الأسواق والمستثمرين لمتابعة تحركات أسعار الصرف اللحظية بالبنوك."
-    },
-    {
-     "title": "سعر الذهب اليوم فى مصر السبت 12 ديسمبر 2026.. عيار 21 يستقر عند 5940 جنيها",
-     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQazg0d0JsSUtWNmFkOW5Sa1BiSlNqY3E2WUFGSlZWRkozZlhtZS1SNDhPWkVmWmhLTVJYcmdSRmZZblExajRBZXpfaVJ5T191bHZmR3NzcTk1YlI1RmFLemx4MmlSNEJDOGRsSDA2WjVBeHA3cHNKYWZOdnUzSEFfSXFvYjcwcThaX1ZVOUJHbFZzLUJVazlWNHRBZDNUVFAzTEs5WVp5bDhUSDVQM3AyOFhIczdWcEQzYU9HRmpwVHpteURIREo3bkxQczYzZzlmTzBmalFmSkRYUWx5cnNDRk9nM0RBUkJOUE81NzAzai1KZ2s3NDViS2JCOFdWOU9TRGNEcG5HVjhTckR2aUdJRkdJb0VJX0wxaWM2c0xWdWlYNmV6Y2VERm1CenhHcmpOQUFPckF1akV4U3pJaldiak1HTmVjMy1OUGdEX082RDNPaURhcDhySDBtQ1lBZUpCdmlhOU1sT3BTSHFnc3JyX0RnRWxZb1XSAfICQVVfeXFMTkROb2dYS0d3SGZfSjVYWGdHSTc3RnVCbmU3UTE3WTNuVUJnQVp3SXlxTHdySnVnX0hpaWk5WUtaWnNiUWlMWTAyTHpiX0lvWHh6ZzlqcEY2cmNub1hGa0dVeTUtOFdUZzdmWkNQYThlYXVMcGhjSHUtRjhBY2tRY1hlTFUzOWJscnM1eEFNZDBNc3pubVBKMHRSbFF1NWhpN0NHTldMNjZuQ25vMW9jemlnaHkwWjZVdlRDYWZ5RU5EamJZa1UzMEI1T0tQQ2MzZzVTa2Q1S19JMWtwOEVMX0FiOUtCaEh4NWZuN2hyYzhIQXg5aWU4cVdDZS1Xc3pBS0UtQmJxUnZxUmZZak5mNEpyZFJvQTM1dmJFMk0yM0VESEw5aDkwN0JqUDZoejQ5U1cxTExNU2FnWi1fc0lKZHk3OHJYaHBsVGxiX1F2aUY4TDJnUjZXVjNMRk5hLVdaY0FzOWFtZkVENFNnS2NsRlpiUQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-12T01:00:00.000Z",
-     "seen": "2026-12-12T01:05:02.204Z",
-     "impact": "يفيد الراغبين في الشراء أو الاستثمار في سوق الصاغة بمتابعة استقرار أسعار الذهب عيار 21."
     },
     {
      "title": "صندوق النقد يتيح 2.3 مليار دولار لمصر.. كيف يتأثر الجنيه والبورصة؟",
@@ -1502,14 +1510,6 @@
      "time": "2026-12-11T23:42:51.000Z",
      "seen": "2026-12-12T00:15:01.385Z",
      "impact": "موافقة صندوق النقد على المراجعة الأخيرة تؤثر على التقييم الاقتصادي وتدفقات التمويل في مصر."
-    },
-    {
-     "title": "سعر الذهب الآن وعيار 21 بمستهل تعاملات السبت 12 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fdU1aWVBWdHdUTFk1cXRoU2g1QlQ5WlNDYWJPcEZ0aVlKOHQzZTFRcElSdVlwWVhDOHpOZXhvaUtXMEVUVDZiQ0tXUEdJeVNpSWp0UmJ4d2ljMWt5RE9n?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-11T23:12:00.000Z",
-     "seen": "2026-12-11T23:15:01.354Z",
-     "impact": "معرفة أسعار الذهب عيار 21 تساعد الراغبين في الشراء أو البيع بالسوق المحلي على اتخاذ قراراتهم."
     }
    ]
   },
@@ -1551,6 +1551,13 @@
      "source": "بوابة أخبار اليوم الإلكترونية",
      "time": "2026-12-11T19:15:00.000Z",
      "seen": "2026-12-11T19:34:43.958Z"
+    },
+    {
+     "title": "ماذا يعني ظهور كود 700 في ملفات التصالح على مخالفات البناء بالقرى؟",
+     "url": "https://www.elwatannews.com/news/details/8415017",
+     "source": "الوطن",
+     "time": "2026-12-11T18:08:00.000Z",
+     "seen": "2026-12-12T02:25:01.206Z"
     },
     {
      "title": "تنفيذ 51,144 وحدة سكنية ضمن «سكن لكل المصريين»",
@@ -1607,13 +1614,6 @@
      "source": "صدى البلد",
      "time": "2026-12-11T15:00:00.000Z",
      "seen": "2026-12-11T15:03:08.505Z"
-    },
-    {
-     "title": "9 مدن تستقبل 51 ألف وحدة سكنية بمشروع «سكن لكل المصريين 8»",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBoRndDYkRGVU9ubXd1a0NJVmpwTzBrcHJTNG5UOFJES3NPS1VrenhXLVgxZXNuTXpjazdUSGtFa3kxRmpaLUE?oc=5",
-     "source": "بوابة الوفد الإلكترونية",
-     "time": "2026-12-11T13:48:55.000Z",
-     "seen": "2026-12-11T13:53:08.576Z"
     }
    ],
    "ai": false
@@ -1837,6 +1837,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "أوكرانيا تشتبه بتورط جندي متقاعد في تفجير كييف",
+     "url": "https://www.skynewsarabia.com/world/1910692-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B4%D8%AA%D8%A8%D9%87-%D8%A8%D8%AA%D9%88%D8%B1%D8%B7-%D8%AC%D9%86%D8%AF%D9%8A-%D9%85%D8%AA%D9%82%D8%A7%D8%B9%D8%AF-%D8%AA%D9%81%D8%AC%D9%8A%D8%B1-%D9%83%D9%8A%D9%8A%D9%81",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-12T02:16:16.000Z",
+     "seen": "2026-12-12T02:25:01.206Z"
+    },
+    {
      "title": "رغم دعمه لنتنياهو.. لماذا أشاد ترامب برئيس وزراء إسرائيل الجديد؟",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/12/trump-embraces-new-israeli-leadership-after-growing-tired-of-netanyahu",
      "source": "CNN بالعربية",
@@ -1879,13 +1886,6 @@
      "source": "BBC",
      "time": "2026-12-12T00:03:49.000Z",
      "seen": "2026-12-11T21:55:01.954Z"
-    },
-    {
-     "title": "طائرة أميركية ترصد الإشعاعات قرب موقع نووي روسي",
-     "url": "https://www.skynewsarabia.com/world/1910685-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D8%B1%D8%B5%D8%AF-%D8%A7%D9%84%D8%A5%D8%B4%D8%B9%D8%A7%D8%B9%D8%A7%D8%AA-%D9%82%D8%B1%D8%A8-%D9%85%D9%88%D9%82%D8%B9-%D9%86%D9%88%D9%88%D9%8A-%D8%B1%D9%88%D8%B3%D9%8A",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-11T23:38:24.000Z",
-     "seen": "2026-12-11T23:45:01.764Z"
     },
     {
      "title": "دون فقدان متعة تناول الطعام.. اكتشاف مركّب طبيعي في جسم الإنسان قد يكبح الشهية ويساعد على إنقاص الوزن",
