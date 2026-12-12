@@ -13,7 +13,7 @@ window.MOGAZ_SKIN_BAR = { classic: ["#0A4F52", "#0C1518"], modern: ["#0E1116", "
   if (l === "en") { r.lang = "en"; r.dir = "ltr"; }
   // قالب التصميم + خطوطه (قبل الرسم عشان مفيش وميض)
   var sk = "classic"; try { sk = JSON.parse(localStorage.getItem("mogaz.skin")) || "classic"; } catch(e){}
-  if (window.MOGAZ_SKIN_FONTS && MOGAZ_SKIN_FONTS[sk]) {
+  if (window.MOGAZ_SKIN_FONTS && Object.prototype.hasOwnProperty.call(MOGAZ_SKIN_FONTS, sk) && typeof MOGAZ_SKIN_FONTS[sk] === "string") {
     r.setAttribute("data-skin", sk);
     var ln = document.createElement("link"); ln.rel = "stylesheet"; ln.id = "skinFont"; ln.href = MOGAZ_SKIN_FONTS[sk]; document.head.appendChild(ln);
   } })();

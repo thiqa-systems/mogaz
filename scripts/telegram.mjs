@@ -50,7 +50,9 @@ export async function postTelegram(data, prev, env = process.env, now = new Date
   const posted = new Set(st.posted);
   const first = !st.init; // أول تشغيل: نعلّم الموجود كمنشور من غير ما نغرق القناة
   let sent = 0;
+  const okUrl = (u) => { try { return new URL(u).protocol === "https:"; } catch { return false; } };
   for (const j of jobs) {
+    if (!okUrl(j.url)) continue;
     const k = h36(j.url);
     if (posted.has(k)) continue;
     if (first && !j.featured) { posted.add(k); continue; }
@@ -65,5 +67,6 @@ export async function postTelegram(data, prev, env = process.env, now = new Date
   if (slot && st.slots[slot] !== day && data.markets?.length) {
     try { await send(token, chat, pricesMessage(data.markets)); st.slots[slot] = day; } catch (e) { st.error = e.message; }
   }
+  if (st.error) st.error = String(st.error).split(token).join("***").slice(0, 200);
   return { ...st, init: true, posted: [...posted].slice(-400), at: now.toISOString(), sent };
 }

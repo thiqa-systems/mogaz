@@ -89,7 +89,10 @@ export async function fetchAiJobs(log = console.log, prevItems = [], now = new D
   }
   // العربية أولاً ثم الأحدث، وحد أقصى للعدد حتى يبقى الملف صغيراً
   const seen = new Set();
-  const items = all.filter((x) => !seen.has(x.url) && seen.add(x.url))
+  // أي رابط من مصدر خارجي لازم يكون https عادي (مفيش javascript: أو data: أو http)
+  const okUrl = (u) => { try { return new URL(u).protocol === "https:"; } catch { return false; } };
+  const items = all.filter((x) => okUrl(x.url) && typeof x.title === "string" && x.title.length < 300)
+    .filter((x) => !seen.has(x.url) && seen.add(x.url))
     .sort((a, b) => (b.arabic - a.arabic) || (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
   // seen: أول مرة الوظيفة ظهرت عندنا، عشان علامة «جديد» في التطبيق
   const hadSeen = (prevItems || []).some((x) => x.seen), prevUrls = new Set((prevItems || []).map((x) => x.url));

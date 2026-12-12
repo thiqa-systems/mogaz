@@ -101,7 +101,8 @@ export async function buildPages(data, hist, root) {
   let featured = [];
   try { featured = JSON.parse(await readFile(new URL("jobs.json", root), "utf8")).aiTraining?.featured || []; } catch {}
   const ar = (data.aiJobs?.items || []).filter((x) => x.arabic);
-  const job = (j) => `<a class="job" href="${esc(j.url)}" rel="noopener" target="_blank"><b>${esc(j.title)}</b><span class="mu">${esc(j.company)}${j.loc ? " · " + esc(j.loc) : ""}${j.pay ? " · " + esc(j.pay) : ""}</span></a>`;
+  const okUrl = (u) => { try { return new URL(u).protocol === "https:"; } catch { return false; } };
+  const job = (j) => !okUrl(j.url) ? "" : `<a class="job" href="${esc(j.url)}" rel="noopener" target="_blank"><b>${esc(j.title)}</b><span class="mu">${esc(j.company)}${j.loc ? " · " + esc(j.loc) : ""}${j.pay ? " · " + esc(j.pay) : ""}</span></a>`;
   pages.push(["ai-jobs/", page({
     path: "ai-jobs/", hash: "jobs", updated: data.aiJobs?.at || up,
     title: `وظائف تدريب الذكاء الاصطناعي بالعربي عن بُعد (${ar.length + featured.length} وظيفة) | موجز`,
