@@ -1,8 +1,9 @@
 import { writeFile } from "node:fs/promises";
-const out = { logos: {}, links: {} };
-const UA={"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"};
-for (const [k,d] of [["appen","crowdgen.com"],["babel","babel.audio"],["lionbridge","lionbridge.com"],["dataforce","dataforce.ai"],["appen2","appen.com"]]) {
-  try { const r=await fetch(`https://www.google.com/s2/favicons?domain=${d}&sz=128`,{headers:UA,signal:AbortSignal.timeout(20000)}); const b=Buffer.from(await r.arrayBuffer()); out.logos[k]={s:r.status,type:r.headers.get("content-type"),b64:b.toString("base64")}; } catch(e){ out.logos[k]=String(e); } }
-for (const u of ["https://dataforce.recruitee.com/","https://dataforce.recruitee.com/o/video-library-project-tourmaline-egypt","https://crowdgen.com/","https://babel.audio/jobs","https://jobs.eu.lever.co/lionbridge"]) {
-  try { const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(30000),redirect:"follow"}); const b=await r.text(); out.links[u]={s:r.status,final:r.url,title:(b.match(/<title>([^<]+)/)||[])[1],eg:(b.match(/[^<>]{0,80}(Egypt|Arabic)[^<>]{0,80}/g)||[]).slice(0,12)}; } catch(e){ out.links[u]=String(e); } }
-await writeFile("tools/feed-check.json", JSON.stringify(out));
+const out = {};
+const UA={"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36","accept":"text/html,application/json"};
+async function T(u){ const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(40000),redirect:"follow"}); return [r.status,r.url,await r.text()]; }
+for (const u of ["https://ats.rippling.com/perle/jobs","https://api.rippling.com/platform/api/ats/v1/board/perle/jobs","https://ats.rippling.com/api/v2/board/perle/jobs","https://apps.apple.com/eg/app/atlas-capture/id6755671397","https://www.atlascapture.io/","https://ats.rippling.com/perle/jobs/52a3f5ca-3d2e-41ef-b407-9fdd16015f2c"]) {
+  try { const [s,f,b]=await T(u); const eg=(b.match(/.{0,160}Egypt.{0,160}/g)||[]).slice(0,8); const ids=[...new Set((b.match(/\/perle\/jobs\/[0-9a-f-]{36}/g)||[]))].slice(0,40);
+    let j=null; try { j=JSON.parse(b); } catch{}
+    out[u]={s,final:f,len:b.length,title:(b.match(/<title>([^<]+)/)||[])[1],eg,ids,json:j?JSON.stringify(j).slice(0,1500):null,next:(b.match(/<script id="__NEXT_DATA__"[^>]*>(.{0,3000})/)||[])[1]||null}; } catch(e){ out[u]=String(e); } }
+await writeFile("tools/feed-check.json", JSON.stringify(out,null,1));
