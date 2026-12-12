@@ -7,13 +7,20 @@
     gold24: ["ذهب عيار 24", "Gold 24K"], goldpound: ["الجنيه الذهب", "Gold pound"], gold: ["الذهب عالمياً", "Gold (global)"], egx30: ["البورصة EGX30", "EGX30"], btc: ["بيتكوين", "Bitcoin"], brent: ["برنت", "Brent"],
     gold18: ["ذهب عيار 18", "Gold 18K"], aedegp: ["الدرهم الإماراتي", "AED"], kwdegp: ["الدينار الكويتي", "KWD"], gbpegp: ["الإسترليني", "GBP"], eurusd: ["اليورو/دولار", "EUR/USD"], sp500: ["S&P 500", "S&P 500"] };
 
+  var LS = "mogaz.alertsFallback";
+  function lsGet() { try { return typeof localStorage !== "undefined" ? JSON.parse(localStorage.getItem(LS) || "null") : null; } catch (e) { return null; } }
+  function lsSet(s) { try { if (typeof localStorage !== "undefined") localStorage.setItem(LS, JSON.stringify(s)); } catch (e) {} }
+  function norm(s) { s = s || {}; s.cfg = s.cfg || { on: false, jobs: true, moves: true, lang: "ar" }; s.targets = s.targets || {}; s.st = s.st || {}; return s; }
   function read() {
+    if (typeof caches === "undefined") return Promise.resolve(norm(lsGet()));
     return caches.open(CACHE).then(function (c) { return c.match(KEY); })
-      .then(function (r) { return r ? r.json() : null; })
-      .catch(function () { return null; })
-      .then(function (s) { s = s || {}; s.cfg = s.cfg || { on: false, jobs: true, moves: true, lang: "ar" }; s.targets = s.targets || {}; s.st = s.st || {}; return s; });
+      .then(function (r) { return r ? r.json() : lsGet(); })
+      .catch(function () { return lsGet(); })
+      .then(norm);
   }
   function write(s) {
+    lsSet(s); // نسخة احتياطية في الصفحة
+    if (typeof caches === "undefined") return Promise.resolve();
     return caches.open(CACHE).then(function (c) { return c.put(KEY, new Response(JSON.stringify(s), { headers: { "content-type": "application/json" } })); }).catch(function () {});
   }
   function fmt(v) { return Number(v).toLocaleString("en-US", { maximumFractionDigits: v < 100 ? 2 : 0 }); }

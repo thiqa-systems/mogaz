@@ -112,7 +112,8 @@
       cg21:"ذهب عيار 21", cg24:"ذهب عيار 24", cgp:"الجنيه الذهب", cusd:"الدولار", ceur:"اليورو", csar:"الريال السعودي",
       cardJob:"وظيفة تدريب ذكاء اصطناعي", cCompany:"الشركة", cPay:"المرتب", cWhere:"المكان", cRemote:"عن بُعد", cardJobNote:"شغل من البيت بالدولار", cardJobCta:"قدّم من تطبيق موجز",
       aiSearch:"ابحث: Arabic، legal، medical، Mercor…", aiUpd:"القائمة اتحدّثت %s", learnH:"اتعلم الذكاء الاصطناعي ببلاش", learnSub:"كورسات مجانية تأهّلك لوظائف تدريب الذكاء الاصطناعي.",
-      lAr:"بالعربي", lEn:"بالإنجليزي", free:"مجاني", staleData:"آخر تحديث %s — ممكن يكون فيه تأخير", tapChart:"اضغط على أي سعر تشوف الرسم وتعمل تنبيه" },
+      lAr:"بالعربي", lEn:"بالإنجليزي", eg:"مثلاً", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
+      alertSetInApp:"اتحفظ ✓ هتشوف التنبيه جوه التطبيق لما تفتحه (الإشعارات مش متاحة هنا)", alertFail:"معرفناش نحفظ التنبيه، جرّب تاني", free:"مجاني", staleData:"آخر تحديث %s — ممكن يكون فيه تأخير", tapChart:"اضغط على أي سعر تشوف الرسم وتعمل تنبيه" },
     en: { headlines:"Top headlines now", chartNo:"The chart appears once there's enough data for this range.", hiLo:"High %s · Low %s", r1d:"Day", r7d:"Week", r30d:"Month", r1y:"Year",
       alertH:"Alert me when the price…", above:"Goes above", below:"Drops below", setAlert:"Set alert", alertSet:"Done, we'll alert you ✓", alertDel:"Remove alert", alertOn:"Your alert: %s",
       notifH:"Notifications", notifOn:"On", notifOff:"Off", notifJobs:"New Arabic AI-training roles", notifMoves:"Gold or USD moves 1% or more",
@@ -124,7 +125,8 @@
       cg21:"Gold 21K", cg24:"Gold 24K", cgp:"Gold pound", cusd:"US dollar", ceur:"Euro", csar:"Saudi riyal",
       cardJob:"AI-training job", cCompany:"Company", cPay:"Pay", cWhere:"Location", cRemote:"Remote", cardJobNote:"Work from home, paid in USD", cardJobCta:"Apply via the Mogaz app",
       aiSearch:"Search: Arabic, legal, medical, Mercor…", aiUpd:"List updated %s", learnH:"Learn AI for free", learnSub:"Free courses that prepare you for AI-training work.",
-      lAr:"Arabic", lEn:"English", free:"Free", staleData:"Updated %s — data may be delayed", tapChart:"Tap any price for its chart and alerts" }
+      lAr:"Arabic", lEn:"English", eg:"e.g.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
+      alertSetInApp:"Saved ✓ You'll see the alert in the app when you open it (notifications aren't available here)", alertFail:"Couldn't save the alert, try again", free:"Free", staleData:"Updated %s — data may be delayed", tapChart:"Tap any price for its chart and alerts" }
   };
   Object.keys(I18N_X).forEach(function(l){ Object.keys(I18N_X[l]).forEach(function(k){ I18N[l][k] = I18N_X[l][k]; }); });
   function t(k, a, b){ var s = I18N[lang][k] != null ? I18N[lang][k] : (I18N.ar[k] || ""); if (a != null) s = s.replace("%s", a); if (b != null) s = s.replace("%s", b); return s; }
@@ -876,7 +878,8 @@
   // ---------- لوحة السعر: رسم + تنبيه + مشاركة ----------
   var px = { id: null, range: "30d" };
   function digitsOf(m){ return m.value < 10 ? 4 : m.value < 1000 ? 2 : 0; }
-  function openPx(id){ px.id = id; $("pxWrap").hidden = false; renderPx(); loadHist().catch(function(){ hist = hist || { daily: {}, hourly: {} }; }).then(renderPx); track("price-sheet/" + id, "فتح سعر"); }
+  function openPx(id){ px.id = id; $("pxWrap").hidden = false; renderPx();
+    var m0 = markets().filter(function(x){ return x.id === id; })[0]; if (m0) renderPxAlert(m0); loadHist().catch(function(){ hist = hist || { daily: {}, hourly: {} }; }).then(renderPx); track("price-sheet/" + id, "فتح سعر"); }
   function closePx(){ $("pxWrap").hidden = true; }
   function renderPx(){
     var m = markets().filter(function(x){ return x.id === px.id; })[0]; if (!m || $("pxWrap").hidden) return;
@@ -886,29 +889,37 @@
     segPick("pxSeg", "data-r", px.range);
     var c = $("pxChart"); c.textContent = "";
     if (!hist) c.appendChild(el("p", "fine", t("loading"))); else c.appendChild(chartEl(seriesFor(m.id, px.range), digitsOf(m)));
-    renderPxAlert(m);
+  }
+  // يقبل الأرقام العربية والفواصل: «٥٥٫٥» أو «5,821» أو «55.5»
+  function toNum(v){
+    v = String(v || "").trim().replace(/[٠-٩]/g, function(d){ return d.charCodeAt(0) - 1632; }).replace(/[۰-۹]/g, function(d){ return d.charCodeAt(0) - 1776; })
+      .replace(/٫/g, ".").replace(/[٬,\s]/g, "");
+    return v && /^\d*\.?\d+$/.test(v) ? parseFloat(v) : NaN;
   }
   function renderPxAlert(m){
     var box = $("pxAlert"); box.textContent = "";
     var h = el("h3"); h.innerHTML = icon("bell"); h.appendChild(document.createTextNode(t("alertH"))); box.appendChild(h);
     var row = el("div", "px-in");
-    function inp(ph){ var i = el("input"); i.type = "number"; i.inputMode = "decimal"; i.step = "any"; i.placeholder = ph; return i; }
-    var a = inp(t("above") + " " + nf(m.value * 1.02, digitsOf(m))), bl = inp(t("below") + " " + nf(m.value * 0.98, digitsOf(m)));
+    function inp(ph){ var i = el("input"); i.type = "text"; i.inputMode = "decimal"; i.autocomplete = "off"; i.dir = "ltr"; i.placeholder = ph; return i; }
+    var eg = function(v){ return t("eg") + " " + Number(v).toLocaleString("en-US", { maximumFractionDigits: digitsOf(m) }); };
+    var a = inp(eg(m.value * 1.02)), bl = inp(eg(m.value * 0.98));
     var la = el("label"), lb = el("label"); la.appendChild(el("span", null, t("above"))); la.appendChild(a); lb.appendChild(el("span", null, t("below"))); lb.appendChild(bl);
     row.appendChild(la); row.appendChild(lb); box.appendChild(row);
     var go = el("button", "inst-go"); go.type = "button"; go.innerHTML = icon("bell"); go.appendChild(document.createTextNode(t("setAlert"))); box.appendChild(go);
     var cur = el("p", "fine"); box.appendChild(cur);
-    function showCur(){ if (!window.MogazAlerts || !window.caches) return; MogazAlerts.read().then(function(s){ var x = s.targets[m.id]; cur.textContent = "";
+    function showCur(){ if (!window.MogazAlerts) return; MogazAlerts.read().then(function(s){ var x = s.targets[m.id]; cur.textContent = "";
       if (!x) return; var parts = []; if (x.above != null) parts.push(t("above") + " " + nf(x.above)); if (x.below != null) parts.push(t("below") + " " + nf(x.below));
       cur.appendChild(document.createTextNode(t("alertOn", parts.join(" · ")) + " "));
       var del = el("button", "linkbtn", t("alertDel")); del.type = "button";
       del.addEventListener("click", function(){ alertsCfg(function(s2){ delete s2.targets[m.id]; }).then(showCur); }); cur.appendChild(del); }); }
     go.addEventListener("click", function(){
-      var A = parseFloat(a.value), B = parseFloat(bl.value);
-      if (!isFinite(A) && !isFinite(B)) { a.focus(); return; }
-      askPerm(true).then(function(){
+      var A = toNum(a.value), B = toNum(bl.value);
+      if (!isFinite(A) && !isFinite(B)) { toast(t(a.value || bl.value ? "alertBad" : "alertNeed")); a.focus(); return; }
+      var granted = false;
+      askPerm(true).then(function(ok){ granted = ok;
         return alertsCfg(function(s){ var x = s.targets[m.id] || {}; if (isFinite(A)) x.above = A; if (isFinite(B)) x.below = B; s.targets[m.id] = x; });
-      }).then(function(){ a.value = ""; bl.value = ""; toast(t("alertSet")); showCur(); regPeriodic(); track("alert-set/" + m.id, "تنبيه سعر"); });
+      }).then(function(){ a.value = ""; bl.value = ""; toast(t(granted ? "alertSet" : "alertSetInApp")); showCur(); regPeriodic(); track("alert-set/" + m.id, "تنبيه سعر"); })
+        .catch(function(){ toast(t("alertFail")); });
     });
     showCur();
   }
@@ -938,12 +949,12 @@
     }).catch(function(){});
   }
   function alertsCfg(fn){
-    if (!window.MogazAlerts || !window.caches) return Promise.resolve();
+    if (!window.MogazAlerts) return Promise.reject(new Error("no alerts"));
     return MogazAlerts.read().then(function(s){ fn(s); s.cfg.lang = lang; return MogazAlerts.write(s); });
   }
-  function runAlerts(d){ if (window.MogazAlerts && window.caches) MogazAlerts.run(d, showNote).catch(function(){}); }
+  function runAlerts(d){ if (window.MogazAlerts) MogazAlerts.run(d, showNote).catch(function(){}); }
   function renderNotif(){
-    if (!window.MogazAlerts || !window.caches) { $("notifBox").hidden = true; return; }
+    if (!window.MogazAlerts) { $("notifBox").hidden = true; return; }
     MogazAlerts.read().then(function(s){
       var on = s.cfg.on && canNotify && Notification.permission === "granted";
       segPick("notifSeg", "data-n", on ? "on" : "off");
