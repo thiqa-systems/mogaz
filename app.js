@@ -120,7 +120,8 @@
       hIosDen:"افتح «الإعدادات» في الآيفون ← «الإشعارات» ← «موجز» ← شغّل «السماح بالإشعارات»",
       hAndApp:"افتح «الإعدادات» في الموبايل ← «التطبيقات» ← «موجز» ← «الإشعارات» ← شغّلها",
       hAndWeb:"في كروم: اضغط على 🔒 أو ⚙️ جنب الرابط فوق ← «الأذونات» أو «إعدادات الموقع» ← «الإشعارات» ← «سماح»، وبعدين اعمل تحديث للصفحة",
-      alNotifApp:"التنبيهات: جوه التطبيق بس · اسمح بالإشعارات", notifAsking:"بنسأل الموبايل…",
+      hChrome:"لو مش لاقيها: افتح كروم ← ⋮ ← «الإعدادات» ← «إعدادات الموقع» ← «الإشعارات» ← شغّل «يمكن للمواقع أن تطلب…» واقفل «استخدام رسائل أكثر هدوءًا»، ولو لقيت thiqa-systems.github.io في «محظور» خليه «مسموح»",
+      alNotifApp:"التنبيهات: جوه التطبيق بس · اسمح بالإشعارات", notifAsking:"بنسأل الموبايل…", notifRetry:"خلصت الخطوات؟ جرّب تاني", diag:"حالة الإذن",
       notifQuiet:"الموبايل منع رسالة السماح ومظهرهاش. اسمح بالإشعارات بإيدك:", hAndApp2:"لو مش لاقيها: اضغط ضغطة طويلة على أيقونة موجز ← «معلومات التطبيق» ← «الإشعارات» ← شغّلها",
       notifTest:"🔔 جرّب إشعار دلوقتي", testTitle:"موجز: الإشعارات شغالة ✓", testBody:"هيوصلك تنبيه زي ده لما السعر يوصل للي حددته أو تنزل وظيفة AI عربية جديدة.", testSent:"اتبعت إشعار تجريبي، بص فوق في الموبايل", testFail:"الإشعار موصلش، اتأكد إن إشعارات موجز مسموحة", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
       alertSetInApp:"اتحفظ ✓ هتشوف التنبيه جوه التطبيق لما تفتحه (الإشعارات مش متاحة هنا)", alertFail:"معرفناش نحفظ التنبيه، جرّب تاني", free:"مجاني", staleData:"آخر تحديث %s — ممكن يكون فيه تأخير", tapChart:"اضغط على أي سعر تشوف الرسم وتعمل تنبيه" },
@@ -143,7 +144,8 @@
       hIosDen:"Open iPhone Settings → Notifications → Mogaz → turn on Allow Notifications",
       hAndApp:"Open phone Settings → Apps → Mogaz → Notifications → turn on",
       hAndWeb:"In Chrome: tap 🔒 or ⚙️ next to the address → Permissions / Site settings → Notifications → Allow, then reload",
-      alNotifApp:"Alerts: in-app only · allow notifications", notifAsking:"Asking your phone…",
+      hChrome:"Can't find it? Chrome → ⋮ → Settings → Site settings → Notifications → turn on “Sites can ask…”, turn off “Use quieter messaging”, and move thiqa-systems.github.io from Blocked to Allowed",
+      alNotifApp:"Alerts: in-app only · allow notifications", notifAsking:"Asking your phone…", notifRetry:"Done the steps? Try again", diag:"Permission",
       notifQuiet:"Your phone blocked the permission prompt. Allow notifications manually:", hAndApp2:"Can't find it? Long-press the Mogaz icon → App info → Notifications → turn on",
       notifTest:"🔔 Send a test notification", testTitle:"Mogaz: notifications work ✓", testBody:"You'll get alerts like this when a price hits your level or a new Arabic AI role appears.", testSent:"Test sent — check your notifications", testFail:"It didn't arrive; make sure Mogaz notifications are allowed", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
       alertSetInApp:"Saved ✓ You'll see the alert in the app when you open it (notifications aren't available here)", alertFail:"Couldn't save the alert, try again", free:"Free", staleData:"Updated %s — data may be delayed", tapChart:"Tap any price for its chart and alerts" }
@@ -1010,7 +1012,7 @@
     var steps = [], quiet = load("permQuiet", 0) > 0;
     if (ps === "ios-browser") steps = ["hIos1", "hIos2", "hIos3"];
     else if (ps === "unsupported") steps = [inApp ? "hInApp" : "hOld"];
-    else if (ps === "denied" || (ps === "default" && quiet)) steps = isIOS ? ["hIosDen"] : standalone ? ["hAndApp", "hAndApp2"] : ["hAndWeb"];
+    else if (ps === "denied" || (ps === "default" && quiet)) steps = isIOS ? ["hIosDen"] : standalone ? ["hAndApp", "hAndApp2", "hChrome"] : ["hAndWeb", "hChrome"];
     if (ps === "default" && !quiet) {
       var r = el("button", "pillbtn wide", t("notifAsk")); r.type = "button";
       r.addEventListener("click", function(){
@@ -1027,6 +1029,12 @@
     }
     box.appendChild(el("b", null, t(ps === "default" ? "notifQuiet" : "notifWhy")));
     var ol = el("ol"); steps.forEach(function(k){ ol.appendChild(el("li", null, t(k))); }); box.appendChild(ol);
+    if (ps === "default" || ps === "denied") {
+      var again = el("button", "pillbtn wide", t("notifRetry")); again.type = "button";
+      again.addEventListener("click", function(){ save("permQuiet", 0); again.disabled = true; again.textContent = t("notifAsking");
+        askPerm(true).then(function(ok){ if (ok) { regPeriodic(); toast(t("notifReady")); } else if (Notification.permission === "default") save("permQuiet", Date.now()); renderNotif(); renderAlerts(); }); });
+      box.appendChild(again);
+    }
     if (ps === "ios-browser" || (ps === "unsupported" && inApp)) { var ib = el("button", "pillbtn wide", t("instGo")); ib.type = "button"; ib.addEventListener("click", function(){ openSheet(false); doInstall(); }); box.appendChild(ib); }
   }
   function renderNotif(){
@@ -1039,6 +1047,9 @@
       $("notifNote").textContent = !on ? t("notifSub") : ps === "granted" ? t("notifBg") : t("notifInApp");
       if (on) notifHelp(ps); else $("notifHelp").hidden = true;
       $("notifTest").hidden = !(on && ps === "granted");
+      // سطر تشخيص صغير: يساعدنا نعرف المشكلة لو الإشعارات مش شغالة
+      $("notifDiag").textContent = t("diag") + ": " + ps + " · " + (standalone ? "app" : inApp ? "in-app-browser" : "browser") + " · " + (isIOS ? "iOS" : /Android/i.test(UA) ? "Android" : "desktop") +
+        " · sw:" + (navigator.serviceWorker && navigator.serviceWorker.controller ? "on" : "off") + " · ps:" + (("PushManager" in window) ? "y" : "n");
     });
   }
   // التشغيل بيتحفظ على طول. لو الجهاز سامح بالإشعارات بتوصل كإشعار، ولو لأ بتظهر جوه التطبيق مع خطوات السماح.
