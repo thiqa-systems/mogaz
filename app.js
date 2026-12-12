@@ -123,9 +123,10 @@
       hChrome:"لو مش لاقيها: افتح كروم ← ⋮ ← «الإعدادات» ← «إعدادات الموقع» ← «الإشعارات» ← شغّل «يمكن للمواقع أن تطلب…» واقفل «استخدام رسائل أكثر هدوءًا»، ولو لقيت thiqa-systems.github.io في «محظور» خليه «مسموح»",
       alNotifApp:"التنبيهات: جوه التطبيق بس · اسمح بالإشعارات", notifAsking:"بنسأل الموبايل…", notifRetry:"خلصت الخطوات؟ جرّب تاني", diag:"حالة الإذن",
       notifQuiet:"الموبايل منع رسالة السماح ومظهرهاش. اسمح بالإشعارات بإيدك:", hAndApp2:"لو مش لاقيها: اضغط ضغطة طويلة على أيقونة موجز ← «معلومات التطبيق» ← «الإشعارات» ← شغّلها",
-      notifTest:"🔔 جرّب إشعار دلوقتي", testTitle:"موجز: الإشعارات شغالة ✓", testBody:"هيوصلك تنبيه زي ده لما السعر يوصل للي حددته أو تنزل وظيفة AI عربية جديدة.", testSent:"اتبعت إشعار تجريبي، بص فوق في الموبايل", testFail:"الإشعار موصلش، اتأكد إن إشعارات موجز مسموحة", skin:"التصميم", catAll:"الكل", catVoice:"🎙️ صوت", catMedia:"📷 تصوير وفيديو", catEval:"✍️ تقييم وكتابة", catExpert:"🎓 خبراء",
+      notifTest:"🔔 جرّب إشعار دلوقتي", testTitle:"موجز: الإشعارات شغالة ✓", testBody:"هيوصلك تنبيه زي ده لما السعر يوصل للي حددته أو تنزل وظيفة AI عربية جديدة.", testSent:"اتبعت إشعار تجريبي، بص فوق في الموبايل", testFail:"الإشعار موصلش، اتأكد إن إشعارات موجز مسموحة", skin:"التصميم", catAll:"الكل", catPov:"🥽 تصوير من الرأس", catVoice:"🎙️ صوت", catMedia:"📷 تصوير وفيديو", catEval:"✍️ تقييم وكتابة", catExpert:"🎓 خبراء",
       catNote_voice:"تسجيل صوتك بلهجتك، وتفريغ تسجيلات، ومحادثات وأداء صوتي. محتاج مكان هادي وسماعة، وأغلبها من الموبايل.",
       catNote_media:"تصوير صور أو فيديوهات قصيرة بموبايلك لتدريب أنظمة الرؤية. اقرا الشروط كويس، ومتصوّرش حد من غير إذنه.",
+      catNote_pov:"بتثبّت موبايلك على حزام للرأس وتصوّر اللي بتعمله من منظورك (طبخ، تنضيف، شغل إيديك)، والفيديوهات بتعلّم الروبوتات إزاي البني آدم بيتحرك. محتاج موبايل حديث، وتصوّر بالعرض والإيدين باينة. وماتصوّرش وشوش ناس أو ورق شخصي.",
       catNote_expert:"لو عندك تخصص (طب، قانون، برمجة، مالية…) الأجر بيبقى أعلى بكتير.", orbH:"✨ روح فين؟", skClassic:"الأصلي", skModern:"عالمي حديث", skEgypt:"مصري أصيل", skFantasy:"خيالي", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
       alertSetInApp:"اتحفظ ✓ هتشوف التنبيه جوه التطبيق لما تفتحه (الإشعارات مش متاحة هنا)", alertFail:"معرفناش نحفظ التنبيه، جرّب تاني", free:"مجاني", staleData:"آخر تحديث %s — ممكن يكون فيه تأخير", tapChart:"اضغط على أي سعر تشوف الرسم وتعمل تنبيه" },
     en: { headlines:"Top headlines now", chartNo:"The chart appears once there's enough data for this range.", hiLo:"High %s · Low %s", r1d:"Day", r7d:"Week", r30d:"Month", r1y:"Year",
@@ -150,9 +151,10 @@
       hChrome:"Can't find it? Chrome → ⋮ → Settings → Site settings → Notifications → turn on “Sites can ask…”, turn off “Use quieter messaging”, and move thiqa-systems.github.io from Blocked to Allowed",
       alNotifApp:"Alerts: in-app only · allow notifications", notifAsking:"Asking your phone…", notifRetry:"Done the steps? Try again", diag:"Permission",
       notifQuiet:"Your phone blocked the permission prompt. Allow notifications manually:", hAndApp2:"Can't find it? Long-press the Mogaz icon → App info → Notifications → turn on",
-      notifTest:"🔔 Send a test notification", testTitle:"Mogaz: notifications work ✓", testBody:"You'll get alerts like this when a price hits your level or a new Arabic AI role appears.", testSent:"Test sent — check your notifications", testFail:"It didn't arrive; make sure Mogaz notifications are allowed", skin:"Design", catAll:"All", catVoice:"🎙️ Voice", catMedia:"📷 Photo & video", catEval:"✍️ Evaluation & writing", catExpert:"🎓 Experts",
+      notifTest:"🔔 Send a test notification", testTitle:"Mogaz: notifications work ✓", testBody:"You'll get alerts like this when a price hits your level or a new Arabic AI role appears.", testSent:"Test sent — check your notifications", testFail:"It didn't arrive; make sure Mogaz notifications are allowed", skin:"Design", catAll:"All", catPov:"🥽 Head-mounted video", catVoice:"🎙️ Voice", catMedia:"📷 Photo & video", catEval:"✍️ Evaluation & writing", catExpert:"🎓 Experts",
       catNote_voice:"Record your voice in your dialect, transcribe recordings, conversations and voice acting. You need a quiet place and headphones; most work runs on your phone.",
       catNote_media:"Take photos or short videos with your phone to train vision systems. Read the terms carefully and never film anyone without consent.",
+      catNote_pov:"Mount your phone on a head strap and film what you do from your own point of view (cooking, cleaning, hands-on work); the videos teach robots how people move. You need a recent phone, landscape framing with your hands in view, and never film other people's faces or private papers.",
       catNote_expert:"If you have a specialty (medicine, law, coding, finance…) the pay is much higher.", orbH:"✨ Where to?", skClassic:"Classic", skModern:"Modern", skEgypt:"Egyptian", skFantasy:"Fantasy", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
       alertSetInApp:"Saved ✓ You'll see the alert in the app when you open it (notifications aren't available here)", alertFail:"Couldn't save the alert, try again", free:"Free", staleData:"Updated %s — data may be delayed", tapChart:"Tap any price for its chart and alerts" }
   };
@@ -592,12 +594,12 @@
     // تصنيف الوظايف: صوت / تصوير وفيديو / تقييم وكتابة / خبراء
     var cat = state.aiCat || "all";
     var cats = el("div", "chips aicats"); cats.setAttribute("role", "group");
-    [["all", "catAll"], ["voice", "catVoice"], ["media", "catMedia"], ["eval", "catEval"], ["expert", "catExpert"]].forEach(function(p){
+    [["all", "catAll"], ["pov", "catPov"], ["voice", "catVoice"], ["media", "catMedia"], ["eval", "catEval"], ["expert", "catExpert"]].forEach(function(p){
       var b = el("button", "chip", t(p[1])); b.type = "button"; b.setAttribute("aria-pressed", cat === p[0] ? "true" : "false");
       b.addEventListener("click", function(){ state.aiCat = p[0]; renderAiJobs(J); track("ai-cat/" + p[0], "تصنيف وظايف AI"); }); cats.appendChild(b); });
     box.appendChild(cats);
     var inCat = function(x){ return cat === "all" || (x.cat || "eval") === cat; };
-    var CATL = { voice: "catVoice", media: "catMedia", expert: "catExpert" };
+    var CATL = { pov: "catPov", voice: "catVoice", media: "catMedia", expert: "catExpert" };
     if (cat !== "all" && t("catNote_" + cat) !== "catNote_" + cat) box.appendChild(el("p", "fine cat-note", t("catNote_" + cat)));
 
     // وظائف مختارة (روابط إحالة)
@@ -608,6 +610,7 @@
       b.addEventListener("click", function(e){ e.preventDefault(); e.stopPropagation(); shareJob(x); }); return b; }
     function jobRow(a, x){ var w = el("div", "ajw"); w.appendChild(a); w.appendChild(shareBtn(x)); return w; }
     var F = (A.featured || []).filter(function(x){ return safe(x.url) && hit(x) && inCat(x); }), Fh = [];
+    var featUrls = {}; (A.featured || []).forEach(function(x){ featUrls[x.url] = 1; });
     if (F.length){
       var fc = el("div", "card group"), fh = el("h2", "h2"); fh.innerHTML = icon("spark"); fh.appendChild(document.createTextNode(t("aiFeatH"))); fc.appendChild(fh);
       Fh = JOBS_LOCKED ? F.slice(PREVIEW) : []; if (JOBS_LOCKED) F = F.slice(0, PREVIEW);
@@ -627,7 +630,7 @@
       b.addEventListener("click", function(){ state.aiF = p[0]; renderAiJobs(J); }); sg.appendChild(b); });
     c.appendChild(sg);
     // مع البحث: بندوّر في كل الوظائف (عربي وعالمي)
-    var list = items.filter(function(x){ return aq || (state.aiF === "ar" ? x.arabic : !x.arabic); }).filter(function(x){ return safe(x.url) && hit(x) && inCat(x); });
+    var list = items.filter(function(x){ return aq || (state.aiF === "ar" ? x.arabic : !x.arabic); }).filter(function(x){ return safe(x.url) && hit(x) && inCat(x) && !featUrls[x.url]; });
     sg.hidden = !!aq;
     c.appendChild(el("p", "sub gsub", (list.length ? t("aiCount", nf(list.length)) : aq ? t("noResults", state.aiQ.trim()) : t("aiEmpty")) + (AJ && AJ.at ? " · " + t("aiUpd", ago(AJ.at)) : "")));
     var hiddenAi = JOBS_LOCKED ? list.slice(PREVIEW) : [];

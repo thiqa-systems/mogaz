@@ -6,7 +6,8 @@ const UA = { "user-agent": "Mozilla/5.0 (compatible; mogaz-bot; +https://thiqa-s
 // تصنيف الوظيفة من عنوانها: تصوير وفيديو / صوت / خبراء / تقييم وكتابة
 export function jobCat(title = "") {
   const t = title.toLowerCase();
-  if (/video|photo|image|camera|selfie|egocentric|pov|filming|picture/.test(t)) return "media";
+  if (/egocentric|first.?person|\bpov\b|head.?mount|headstrap|head strap|wearable|smart glasses/.test(t)) return "pov";
+  if (/video|photo|image|camera|selfie|filming|picture|face motion/.test(t)) return "media";
   if (/voice|audio|speech|recording|transcri|pronunciation|accent|conversation partner|podcast|call/.test(t)) return "voice";
   if (/attorney|lawyer|legal|law\b|medical|doctor|physician|nurse|pharma|finance|accountant|engineer|software|coding|developer|physics|chemistry|biology|math|phd|expert/.test(t)) return "expert";
   return "eval";
@@ -25,12 +26,13 @@ export const BOARDS = [
   ["lever", "rws", "RWS TrainAI", false],
   ["ashby", "cohere", "Cohere", false],
   ["levereu", "lionbridge", "Lionbridge AI", false],
+  ["rippling", "perle", "Perle", true],
 ];
 const AI_RE = /trainer|annotat|evaluat|rlhf|label(?:l)?ing|linguist|language (?:expert|specialist)|red.?team|rater|contributor|freelance|transcri|dialect|tutor|ai (?:expert|specialist|data)|data (?:specialist|contributor|collection)|expert\b|voice|audio|speech|recording|conversation partner|voice actor|video|photo|image collection|selfie|egocentric/i;
 const STAFF_RE = /\b(?:technical staff|manager|director|head of|recruit|account executive|engineering manager|vp|chief|counsel|sales|marketing|finance|people|talent|operations lead)\b/i;
 // وظائف «للجميع»: عن بُعد عالمياً وبدون لغة أخرى غير الإنجليزية أو العربية
 const REMOTE_RE = /remote|world ?wide|anywhere|global/i;
-const OTHER_LANG_RE = /japanese|korean|chinese|mandarin|cantonese|spanish|portuguese|brazil|latin america|mexic|french|german|italian|dutch|russian|turkish|hindi|urdu|bengali|bangla|indonesian|thai|vietnamese|polish|serbian|swedish|norwegian|danish|finnish|greek|hebrew|persian|farsi|malay|tagalog|filipino|swahili|ukrainian|czech|romanian|hungarian|tamil|telugu|marathi|gujarati|punjabi|kannada|malayalam|catalan|croatian|slovak|bulgarian|lithuanian|latvian|estonian|slovenian|amharic|yoruba|hausa|zulu|afrikaans|assamese|bosnian|icelandic|kyrgyz|kazakh|uzbek|azerbaijani|armenian|georgian|albanian|macedonian|mongolian|nepali|sinhala|khmer|lao\b|burmese|pashto|somali|igbo|xhosa|maltese|welsh|irish|basque|galician|luxembourgish|belarusian|tajik|turkmen|uyghur|kurdish|odia|oriya|sindhi|cebuano|javanese|sundanese|quechua|tigrinya|oromo|kinyarwanda|lingala|wolof|shona|malagasy|yiddish|faroese|frisian|bulgarian|slovene/i;
+const OTHER_LANG_RE = /japanese|korean|chinese|mandarin|cantonese|spanish|portuguese|brazil|latin america|mexic|french|german|italian|dutch|russian|turkish|hindi|urdu|bengali|bangla|indonesian|thai|vietnamese|polish|serbian|swedish|norwegian|danish|finnish|greek|hebrew|persian|farsi|malay|tagalog|filipino|swahili|ukrainian|czech|romanian|hungarian|tamil|telugu|marathi|gujarati|punjabi|kannada|malayalam|catalan|croatian|slovak|bulgarian|lithuanian|latvian|estonian|slovenian|amharic|yoruba|hausa|zulu|afrikaans|assamese|bosnian|icelandic|kyrgyz|kazakh|uzbek|azerbaijani|armenian|georgian|albanian|macedonian|mongolian|nepali|sinhala|sinhalese|khmer|lao\b|burmese|pashto|somali|igbo|xhosa|maltese|welsh|irish|basque|galician|luxembourgish|belarusian|tajik|turkmen|uyghur|kurdish|odia|oriya|sindhi|cebuano|javanese|sundanese|quechua|tigrinya|oromo|kinyarwanda|lingala|wolof|shona|malagasy|yiddish|faroese|frisian|bulgarian|slovene/i;
 // arabic = وظيفة عربية أو مفتوحة لمن في مصر
 const AR_RE = /arab|egypt|عرب|مصر|cairo|alexandria|levant|gulf|khaleeji|hijazi|maghreb|mena|middle east/i;
 
@@ -38,11 +40,13 @@ function boardUrl(kind, org) {
   if (kind === "gh") return `https://boards-api.greenhouse.io/v1/boards/${org}/jobs`;
   if (kind === "lever") return `https://api.lever.co/v0/postings/${org}?mode=json`;
   if (kind === "levereu") return `https://api.eu.lever.co/v0/postings/${org}?mode=json`;
+  if (kind === "rippling") return `https://api.rippling.com/platform/api/ats/v1/board/${org}/jobs`;
   return `https://api.ashbyhq.com/posting-api/job-board/${org}`;
 }
 function normalize(kind, j) {
   if (kind === "gh") return { title: j.title, loc: j.location?.name || "", url: j.absolute_url, date: j.updated_at };
   if (kind === "lever" || kind === "levereu") return { title: j.text, loc: j.categories?.location || (j.workplaceType === "remote" ? "Remote" : ""), url: j.hostedUrl, date: j.createdAt ? new Date(j.createdAt).toISOString() : null };
+  if (kind === "rippling") return { title: j.name, loc: j.workLocation?.label || "", url: j.url, date: null };
   return { title: j.title, loc: j.location || (j.isRemote ? "Remote" : ""), url: j.jobUrl, date: j.publishedAt };
 }
 
@@ -54,13 +58,19 @@ export async function fetchAiJobs(log = console.log, prevItems = [], now = new D
       const r = await fetch(boardUrl(kind, org), { headers: UA, signal: AbortSignal.timeout(20000) });
       if (!r.ok) throw new Error("HTTP " + r.status);
       const j = await r.json();
-      const list = kind === "lever" || kind === "levereu" ? j : j.jobs || [];
+      let list = kind === "lever" || kind === "levereu" ? j : kind === "rippling" ? (Array.isArray(j) ? j : j.items || []) : j.jobs || [];
+      // Rippling بيكرر نفس الوظيفة لكل بلد: نخلي نسخة واحدة، ونفضّل نسخة مصر لو موجودة
+      if (kind === "rippling") {
+        const byUrl = new Map();
+        for (const x of list) { const loc = x.workLocation?.label || ""; const cur = byUrl.get(x.url); if (!cur || (/egypt/i.test(loc) && !/egypt/i.test(cur.workLocation?.label || ""))) byUrl.set(x.url, x); }
+        list = [...byUrl.values()];
+      }
       let n = 0;
       for (const x of list) {
         const it = normalize(kind, x);
         if (!it.title || !/^https:\/\//.test(it.url || "")) continue;
         const text = it.title + " " + it.loc;
-        const arabic = AR_RE.test(text);
+        const arabic = AR_RE.test(text) && !(OTHER_LANG_RE.test(it.title) && !AR_RE.test(it.title));
         const ai = allAi ? !STAFF_RE.test(it.title) : AI_RE.test(it.title) && !STAFF_RE.test(it.title);
         if (!ai) continue;
         if (!arabic && !(REMOTE_RE.test(it.loc) && !OTHER_LANG_RE.test(it.title + " " + it.loc))) continue; // الموقع نفسه لازم يكون عن بُعد عالمياً
