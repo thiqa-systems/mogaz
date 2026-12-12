@@ -1,13 +1,8 @@
 import { writeFile } from "node:fs/promises";
-const out = {};
+const out = { logos: {}, links: {} };
 const UA={"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"};
-async function J(u,o={}){ const r=await fetch(u,{signal:AbortSignal.timeout(40000),headers:UA,...o}); return [r.status, r.ok? await r.json().catch(()=>null):null]; }
-const AR=/arab|egypt|مصر/i;
-try { const [s,j]=await J("https://dataforce.recruitee.com/api/offers/"); const l=j?.offers||[]; out.dataforce={s,n:l.length,eg:l.filter(o=>AR.test(o.title+" "+(o.location||"")+" "+(o.country||""))).map(o=>o.title+" @ "+o.location+" | "+o.careers_url).slice(0,30), keys:l[0]?Object.keys(l[0]).slice(0,40):[]}; } catch(e){ out.dataforce=String(e); }
-for (const [k,u] of [["perle-ashby","https://api.ashbyhq.com/posting-api/job-board/perle"],["perle-gh","https://boards-api.greenhouse.io/v1/boards/perle/jobs"],["perle-lever","https://api.lever.co/v0/postings/perle?mode=json"],["perleai-ashby","https://api.ashbyhq.com/posting-api/job-board/perleai"],["micro1-lever","https://api.lever.co/v0/postings/micro1?mode=json"],["lionbridge-eu","https://api.eu.lever.co/v0/postings/lionbridge?mode=json"]]) {
-  try { const [s,j]=await J(u); const l=Array.isArray(j)?j:(j?.jobs||[]); out[k]={s,n:l.length,eg:l.filter(x=>AR.test((x.title||x.text)+" "+JSON.stringify(x.location||x.categories?.location||""))).map(x=>(x.title||x.text)+" @ "+(x.location?.name||x.categories?.location||x.location||"")+" | "+(x.hostedUrl||x.jobUrl||x.absolute_url||"")).slice(0,20)}; } catch(e){ out[k]=String(e); } }
-try { const [s,j]=await J("https://api.lever.co/v0/postings/weloglobal?mode=json"); out.welo={s,n:j.length,eg:j.filter(x=>AR.test(x.text+" "+x.categories?.location)).map(x=>x.text+" @ "+x.categories?.location+" | "+x.hostedUrl).slice(0,40)}; } catch(e){ out.welo=String(e); }
-for (const id of ["3d2acf23-96bc-473a-9869-e69b4c71e5c3","99ed2830-52e9-4494-81c4-e0b4ca184251","d9385038-20c0-4b3a-bb16-4c17a3d4ad49","ee14ddc7-72b8-4268-8db3-fb3a4ea03598"]) {
-  try { const r=await fetch("https://jobs.lever.co/appen/"+id,{headers:UA,signal:AbortSignal.timeout(30000)}); const b=await r.text(); out["appen-"+id]={s:r.status,title:(b.match(/<title>([^<]+)/)||[])[1],pay:(b.match(/\$[0-9][^<]{0,40}/)||[])[0]}; } catch(e){ out["appen-"+id]=String(e); } }
-for (const u of ["https://crowdgen.com/12070-egyptian-arabic/","https://babel.audio/jobs"]) { try { const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(30000)}); const b=await r.text(); out[u]={s:r.status,title:(b.match(/<title>([^<]+)/)||[])[1]}; } catch(e){ out[u]=String(e); } }
-await writeFile("tools/feed-check.json", JSON.stringify(out,null,1));
+for (const [k,d] of [["appen","crowdgen.com"],["babel","babel.audio"],["lionbridge","lionbridge.com"],["dataforce","dataforce.ai"],["appen2","appen.com"]]) {
+  try { const r=await fetch(`https://www.google.com/s2/favicons?domain=${d}&sz=128`,{headers:UA,signal:AbortSignal.timeout(20000)}); const b=Buffer.from(await r.arrayBuffer()); out.logos[k]={s:r.status,type:r.headers.get("content-type"),b64:b.toString("base64")}; } catch(e){ out.logos[k]=String(e); } }
+for (const u of ["https://dataforce.recruitee.com/","https://dataforce.recruitee.com/o/video-library-project-tourmaline-egypt","https://crowdgen.com/","https://babel.audio/jobs","https://jobs.eu.lever.co/lionbridge"]) {
+  try { const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(30000),redirect:"follow"}); const b=await r.text(); out.links[u]={s:r.status,final:r.url,title:(b.match(/<title>([^<]+)/)||[])[1],eg:(b.match(/[^<>]{0,80}(Egypt|Arabic)[^<>]{0,80}/g)||[]).slice(0,12)}; } catch(e){ out.links[u]=String(e); } }
+await writeFile("tools/feed-check.json", JSON.stringify(out));
