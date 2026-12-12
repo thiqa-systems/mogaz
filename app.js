@@ -123,7 +123,7 @@
       hChrome:"لو مش لاقيها: افتح كروم ← ⋮ ← «الإعدادات» ← «إعدادات الموقع» ← «الإشعارات» ← شغّل «يمكن للمواقع أن تطلب…» واقفل «استخدام رسائل أكثر هدوءًا»، ولو لقيت thiqa-systems.github.io في «محظور» خليه «مسموح»",
       alNotifApp:"التنبيهات: جوه التطبيق بس · اسمح بالإشعارات", notifAsking:"بنسأل الموبايل…", notifRetry:"خلصت الخطوات؟ جرّب تاني", diag:"حالة الإذن",
       notifQuiet:"الموبايل منع رسالة السماح ومظهرهاش. اسمح بالإشعارات بإيدك:", hAndApp2:"لو مش لاقيها: اضغط ضغطة طويلة على أيقونة موجز ← «معلومات التطبيق» ← «الإشعارات» ← شغّلها",
-      notifTest:"🔔 جرّب إشعار دلوقتي", testTitle:"موجز: الإشعارات شغالة ✓", testBody:"هيوصلك تنبيه زي ده لما السعر يوصل للي حددته أو تنزل وظيفة AI عربية جديدة.", testSent:"اتبعت إشعار تجريبي، بص فوق في الموبايل", testFail:"الإشعار موصلش، اتأكد إن إشعارات موجز مسموحة", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
+      notifTest:"🔔 جرّب إشعار دلوقتي", testTitle:"موجز: الإشعارات شغالة ✓", testBody:"هيوصلك تنبيه زي ده لما السعر يوصل للي حددته أو تنزل وظيفة AI عربية جديدة.", testSent:"اتبعت إشعار تجريبي، بص فوق في الموبايل", testFail:"الإشعار موصلش، اتأكد إن إشعارات موجز مسموحة", skin:"التصميم", skClassic:"الأصلي", skModern:"عالمي حديث", skEgypt:"مصري أصيل", skFantasy:"خيالي", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
       alertSetInApp:"اتحفظ ✓ هتشوف التنبيه جوه التطبيق لما تفتحه (الإشعارات مش متاحة هنا)", alertFail:"معرفناش نحفظ التنبيه، جرّب تاني", free:"مجاني", staleData:"آخر تحديث %s — ممكن يكون فيه تأخير", tapChart:"اضغط على أي سعر تشوف الرسم وتعمل تنبيه" },
     en: { headlines:"Top headlines now", chartNo:"The chart appears once there's enough data for this range.", hiLo:"High %s · Low %s", r1d:"Day", r7d:"Week", r30d:"Month", r1y:"Year",
       alertH:"Alert me when the price…", above:"Goes above", below:"Drops below", setAlert:"Set alert", alertSet:"Done, we'll alert you ✓", alertDel:"Remove alert", alertOn:"Your alert: %s",
@@ -147,7 +147,7 @@
       hChrome:"Can't find it? Chrome → ⋮ → Settings → Site settings → Notifications → turn on “Sites can ask…”, turn off “Use quieter messaging”, and move thiqa-systems.github.io from Blocked to Allowed",
       alNotifApp:"Alerts: in-app only · allow notifications", notifAsking:"Asking your phone…", notifRetry:"Done the steps? Try again", diag:"Permission",
       notifQuiet:"Your phone blocked the permission prompt. Allow notifications manually:", hAndApp2:"Can't find it? Long-press the Mogaz icon → App info → Notifications → turn on",
-      notifTest:"🔔 Send a test notification", testTitle:"Mogaz: notifications work ✓", testBody:"You'll get alerts like this when a price hits your level or a new Arabic AI role appears.", testSent:"Test sent — check your notifications", testFail:"It didn't arrive; make sure Mogaz notifications are allowed", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
+      notifTest:"🔔 Send a test notification", testTitle:"Mogaz: notifications work ✓", testBody:"You'll get alerts like this when a price hits your level or a new Arabic AI role appears.", testSent:"Test sent — check your notifications", testFail:"It didn't arrive; make sure Mogaz notifications are allowed", skin:"Design", skClassic:"Classic", skModern:"Modern", skEgypt:"Egyptian", skFantasy:"Fantasy", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
       alertSetInApp:"Saved ✓ You'll see the alert in the app when you open it (notifications aren't available here)", alertFail:"Couldn't save the alert, try again", free:"Free", staleData:"Updated %s — data may be delayed", tapChart:"Tap any price for its chart and alerts" }
   };
   Object.keys(I18N_X).forEach(function(l){ Object.keys(I18N_X[l]).forEach(function(k){ I18N[l][k] = I18N_X[l][k]; }); });
@@ -259,14 +259,30 @@
 
   // ---------- الإعدادات ----------
   function themeNow(){ var th = load("theme", "auto"); return th === "dark" || (th === "auto" && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches); }
-  function applyTheme(){ document.documentElement.setAttribute("data-theme", themeNow() ? "dark" : "light"); }
+  function applyTheme(){ document.documentElement.setAttribute("data-theme", themeNow() ? "dark" : "light"); skinBar(); }
+  // ---------- قوالب التصميم ----------
+  var SKINS = ["classic", "modern", "egypt", "fantasy"];
+  function skinNow(){ var k = load("skin", "classic"); return SKINS.indexOf(k) >= 0 ? k : "classic"; }
+  function skinBar(){
+    var bars = (window.MOGAZ_SKIN_BAR || {})[skinNow()]; if (!bars) return;
+    qsa('meta[name="theme-color"]').forEach(function(m){ m.setAttribute("content", bars[themeNow() ? 1 : 0]); m.removeAttribute("media"); });
+  }
+  function applySkin(k){
+    var r = document.documentElement, fonts = window.MOGAZ_SKIN_FONTS || {};
+    if (k === "classic") r.removeAttribute("data-skin"); else r.setAttribute("data-skin", k);
+    var old = $("skinFont"); if (old) old.remove();
+    if (fonts[k]) { var ln = document.createElement("link"); ln.rel = "stylesheet"; ln.id = "skinFont"; ln.href = fonts[k]; document.head.appendChild(ln); }
+    skinBar();
+  }
   function segPick(boxId, attr, cur){ qsa("#" + boxId + " button").forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute(attr)) === String(cur) ? "true" : "false"); }); }
-  function renderSheet(){ segPick("langSeg", "data-l", lang); segPick("themeSeg", "data-th", load("theme", "auto")); segPick("fsSeg", "data-fs", load("fs", 16)); renderNotif(); }
+  function renderSheet(){ segPick("langSeg", "data-l", lang); segPick("themeSeg", "data-th", load("theme", "auto")); segPick("skinSeg", "data-sk", skinNow()); segPick("fsSeg", "data-fs", load("fs", 16)); renderNotif(); }
   function openSheet(open){ $("sheetWrap").hidden = !open; if (open) renderSheet(); }
   $("btnSettings").addEventListener("click", function(){ openSheet(true); });
   $("sheetBg").addEventListener("click", function(){ openSheet(false); });
   document.addEventListener("keydown", function(e){ if (e.key === "Escape") openSheet(false); });
   qsa("#langSeg button").forEach(function(b){ b.addEventListener("click", function(){ lang = b.getAttribute("data-l"); save("lang", lang); applyLang(); renderSheet(); render(); if (!$("instWrap").hidden) renderInst(); }); });
+  qsa("#skinSeg button").forEach(function(b){ b.addEventListener("click", function(){
+    var k = b.getAttribute("data-sk"); save("skin", k); applySkin(k); renderSheet(); track("skin/" + k, "تغيير التصميم"); }); });
   qsa("#themeSeg button").forEach(function(b){ b.addEventListener("click", function(){ save("theme", b.getAttribute("data-th")); applyTheme(); renderSheet(); }); });
   qsa("#fsSeg button").forEach(function(b){ b.addEventListener("click", function(){ var f = +b.getAttribute("data-fs"); save("fs", f); document.documentElement.style.setProperty("--fs", f + "px"); renderSheet(); }); });
   $("btnSaved").addEventListener("click", function(){ go("saved"); });

@@ -371,6 +371,7 @@ footer p{margin:0 0 6px}
 @media (min-width:640px){.fields{grid-template-columns:repeat(3,1fr)} .stats{grid-template-columns:repeat(4,1fr)}}
 @media (max-width:360px){nav.bottom button{font-size:10px}}
 </style>
+<link rel="stylesheet" href="skins.css?v=22">
 <script src="boot.js"></script>
 </head>
 <body>
@@ -564,6 +565,12 @@ footer p{margin:0 0 6px}
     <div class="grab"></div>
     <h2 id="sheetH" data-t="settings"></h2>
     <div><label data-t="language"></label><div class="seg" id="langSeg"><button type="button" data-l="ar">العربية</button><button type="button" data-l="en">English</button></div></div>
+    <div><label data-t="skin"></label><div class="skins" id="skinSeg">
+      <button type="button" data-sk="classic"><span class="sk-prev sk-classic"><i></i><b></b><b></b></span><span data-t="skClassic"></span></button>
+      <button type="button" data-sk="modern"><span class="sk-prev sk-modern"><i></i><b></b><b></b></span><span data-t="skModern"></span></button>
+      <button type="button" data-sk="egypt"><span class="sk-prev sk-egypt"><i></i><b></b><b></b></span><span data-t="skEgypt"></span></button>
+      <button type="button" data-sk="fantasy"><span class="sk-prev sk-fantasy"><i></i><b></b><b></b></span><span data-t="skFantasy"></span></button>
+    </div></div>
     <div><label data-t="theme"></label><div class="seg" id="themeSeg"><button type="button" data-th="auto" data-t="thAuto"></button><button type="button" data-th="light" data-t="thLight"></button><button type="button" data-th="dark" data-t="thDark"></button></div></div>
     <div><label data-t="textSize"></label><div class="seg" id="fsSeg"><button type="button" data-fs="15">A−</button><button type="button" data-fs="16">A</button><button type="button" data-fs="17.5">A+</button><button type="button" data-fs="19">A++</button></div></div>
     <div id="notifBox"><label data-t="notifH"></label><div class="seg" id="notifSeg"><button type="button" data-n="on" data-t="notifOn"></button><button type="button" data-n="off" data-t="notifOff"></button></div>
@@ -573,7 +580,7 @@ footer p{margin:0 0 6px}
       <button class="pillbtn wide" id="notifTest" type="button" data-t="notifTest" hidden style="margin-top:10px"></button>
       <p class="fine" id="notifDiag" style="margin:8px 0 0;opacity:.6;direction:ltr;text-align:start;font-size:11.5px"></p></div>
     <p class="fine" data-t="langNote"></p>
-    <p class="fine" style="margin:0;opacity:.6">v21</p>
+    <p class="fine" style="margin:0;opacity:.6">v22</p>
   </div>
 </div>
 <div id="pxWrap" hidden>
@@ -608,8 +615,8 @@ footer p{margin:0 0 6px}
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="alerts.js?v=21" defer></script>
-<script src="app.js?v=21" defer></script>
+<script src="alerts.js?v=22" defer></script>
+<script src="app.js?v=22" defer></script>
 <script data-goatcounter="https://mogaz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
