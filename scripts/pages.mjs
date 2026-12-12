@@ -33,9 +33,9 @@ function page({ path, title, desc, h1, updated, body, hash }) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
-<meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}icons/mogaz-512-v2.png"><meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}icons/mogaz-512-v3.png"><meta property="og:locale" content="ar_EG">
 <meta name="theme-color" content="#0A4F52">
-<link rel="icon" href="../icons/favicon-v2.png"><link rel="apple-touch-icon" href="../icons/apple-touch-icon-v2.png">
+<link rel="icon" href="../icons/favicon-v3.png"><link rel="apple-touch-icon" href="../icons/apple-touch-icon-v3.png">
 <link rel="manifest" href="../manifest.webmanifest">
 <style>
 :root{--bg:#F3F1EC;--s:#fff;--ink:#14232A;--mu:#5F6E75;--ln:#E4DFD6;--ac:#0F6B6B;--up:#0F6B6B;--dn:#B4452F}

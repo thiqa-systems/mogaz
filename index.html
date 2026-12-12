@@ -10,8 +10,8 @@
 <meta name="theme-color" content="#0A4F52" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0C1518" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="icons/favicon-v2.png">
-<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon-v2.png">
+<link rel="icon" type="image/png" href="icons/favicon-v3.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon-v3.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="موجز">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -57,11 +57,12 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .hero .wrap{gap:10px;padding-bottom:0}
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
-.brand img{width:40px;height:40px;border-radius:11px;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.mlogo{display:block;--lg1:#12807F;--lg2:#0A4F52;--lgfg:#FFFFFF;--lgbar:#0F6B6B;--lgacc:#F3C45C;--lgring:transparent}
+.brand .mlogo{width:40px;height:40px;border-radius:11px;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .brand h1{font-family:var(--display);font-weight:700;font-size:23px;line-height:1.2;margin:0;white-space:nowrap}
 .icons{display:flex;gap:6px;flex:none}
 .brand h1{overflow:hidden;text-overflow:ellipsis}
-@media (max-width:420px){.ibtn{width:36px;height:36px;border-radius:11px}.icons{gap:5px}.brand{gap:8px}.brand img{width:34px;height:34px;border-radius:10px}.brand h1{font-size:19px}}
+@media (max-width:420px){.ibtn{width:36px;height:36px;border-radius:11px}.icons{gap:5px}.brand{gap:8px}.brand .mlogo{width:34px;height:34px;border-radius:10px}.brand h1{font-size:19px}}
 @media (max-width:340px){.brand h1{display:none}}
 .ibtn{width:40px;height:40px;border-radius:12px;border:0;background:rgba(255,255,255,.12);color:#fff;display:grid;place-items:center;cursor:pointer;position:relative}
 .ibtn:active{transform:scale(.95)}
@@ -78,7 +79,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .inst{position:fixed;inset:auto 12px calc(var(--nav-h) + 12px + env(safe-area-inset-bottom)) 12px;z-index:25;max-width:520px;margin:0 auto;background:var(--surface);color:var(--ink);
   border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 50px -10px rgba(0,0,0,.45);padding:16px;display:flex;flex-direction:column;gap:12px;animation:up .3s ease}
 .inst-top{display:flex;gap:12px;align-items:center;padding-inline-end:28px}
-.inst-top img{width:56px;height:56px;border-radius:14px;flex:none;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.inst-top .mlogo{width:56px;height:56px;border-radius:14px;flex:none;box-shadow:0 4px 12px rgba(0,0,0,.2)}
 .inst h2{margin:0;font-family:var(--display);font-size:18px;line-height:1.35}
 .inst p{margin:2px 0 0;font-size:13.5px;color:var(--muted);line-height:1.5}
 .inst-x{position:absolute;top:10px;inset-inline-end:10px;width:32px;height:32px;border:0;border-radius:50%;background:var(--surface-2);color:var(--muted);display:grid;place-items:center;cursor:pointer}
@@ -386,14 +387,14 @@ footer p{margin:0 0 6px}
 @media (min-width:640px){.fields{grid-template-columns:repeat(3,1fr)} .stats{grid-template-columns:repeat(4,1fr)}}
 @media (max-width:360px){nav.bottom button{font-size:10px}}
 </style>
-<link rel="stylesheet" href="skins.css?v=27">
+<link rel="stylesheet" href="skins.css?v=28">
 <script src="boot.js"></script>
 </head>
 <body>
 <header class="hero">
   <div class="wrap">
     <div class="topbar">
-      <div class="brand"><img src="icons/mogaz-192-v2.png" alt="" width="40" height="40"><h1 data-t="app"></h1></div>
+      <div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="mlogo" aria-hidden="true" focusable="false"><defs><linearGradient id="lgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--lg1)"/><stop offset="1" style="stop-color:var(--lg2)"/></linearGradient></defs><rect width="512" height="512" rx="120" fill="url(#lgg)"/><rect x="22" y="22" width="468" height="468" rx="98" style="fill:none;stroke:var(--lgring);stroke-width:12"/><g><path d="M166 120H346A70 70 0 0 1 416 190V274A70 70 0 0 1 346 344H340L378 406L290 344H166A70 70 0 0 1 96 274V190A70 70 0 0 1 166 120Z" style="fill:var(--lgfg)"/><rect x="170" y="166" width="192" height="34" rx="17" style="fill:var(--lgbar)"/><rect x="218" y="215" width="144" height="34" rx="17" style="fill:var(--lgbar)"/><rect x="266" y="264" width="96" height="34" rx="17" style="fill:var(--lgbar)"/><circle cx="134" cy="183" r="19" style="fill:var(--lgacc)"/></g></svg><h1 data-t="app"></h1></div>
       <div class="icons">
         <button class="ibtn" id="btnAlerts" type="button"></button>
         <button class="ibtn" id="btnSaved" type="button"></button>
@@ -576,7 +577,7 @@ footer p{margin:0 0 6px}
 <div id="instWrap" hidden>
   <div class="inst" role="dialog" aria-modal="false" aria-labelledby="instH">
     <button class="inst-x" id="instX" type="button"></button>
-    <div class="inst-top"><img src="icons/mogaz-192-v2.png" alt="" width="56" height="56"><div><h2 id="instH" data-t="instH"></h2><p data-t="instSub"></p></div></div>
+    <div class="inst-top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="mlogo" aria-hidden="true" focusable="false"><defs><linearGradient id="lgg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--lg1)"/><stop offset="1" style="stop-color:var(--lg2)"/></linearGradient></defs><rect width="512" height="512" rx="120" fill="url(#lgg2)"/><rect x="22" y="22" width="468" height="468" rx="98" style="fill:none;stroke:var(--lgring);stroke-width:12"/><g><path d="M166 120H346A70 70 0 0 1 416 190V274A70 70 0 0 1 346 344H340L378 406L290 344H166A70 70 0 0 1 96 274V190A70 70 0 0 1 166 120Z" style="fill:var(--lgfg)"/><rect x="170" y="166" width="192" height="34" rx="17" style="fill:var(--lgbar)"/><rect x="218" y="215" width="144" height="34" rx="17" style="fill:var(--lgbar)"/><rect x="266" y="264" width="96" height="34" rx="17" style="fill:var(--lgbar)"/><circle cx="134" cy="183" r="19" style="fill:var(--lgacc)"/></g></svg><div><h2 id="instH" data-t="instH"></h2><p data-t="instSub"></p></div></div>
     <div id="instBody"></div>
     <button class="inst-later" id="instLater" type="button" data-t="instLater"></button>
   </div>
@@ -602,7 +603,7 @@ footer p{margin:0 0 6px}
       <button class="pillbtn wide" id="notifTest" type="button" data-t="notifTest" hidden style="margin-top:10px"></button>
       <p class="fine" id="notifDiag" style="margin:8px 0 0;opacity:.6;direction:ltr;text-align:start;font-size:11.5px"></p></div>
     <p class="fine" data-t="langNote"></p>
-    <p class="fine" style="margin:0;opacity:.6">v27</p>
+    <p class="fine" style="margin:0;opacity:.6">v28</p>
   </div>
 </div>
 <div id="pxWrap" hidden>
@@ -637,8 +638,8 @@ footer p{margin:0 0 6px}
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="alerts.js?v=27" defer></script>
-<script src="app.js?v=27" defer></script>
+<script src="alerts.js?v=28" defer></script>
+<script src="app.js?v=28" defer></script>
 <script data-goatcounter="https://mogaz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

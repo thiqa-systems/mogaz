@@ -283,12 +283,22 @@
     var bars = (window.MOGAZ_SKIN_BAR || {})[skinNow()]; if (!bars) return;
     qsa('meta[name="theme-color"]').forEach(function(m){ m.setAttribute("content", bars[themeNow() ? 1 : 0]); m.removeAttribute("media"); });
   }
+  // أيقونة التبويب بألوان التصميم الحالي
+  var LOGO_C = {"classic": {"g1": "#12807F", "g2": "#0A4F52", "fg": "#FFFFFF", "bar": "#0F6B6B", "acc": "#F3C45C"}, "modern": {"g1": "#6366F1", "g2": "#0EA5E9", "fg": "#FFFFFF", "bar": "#4F46E5", "acc": "#22D3EE"}, "egypt": {"g1": "#1D4E89", "g2": "#0C2244", "fg": "#F3D58A", "bar": "#163A72", "acc": "#C0533A", "ring": "#E2B857"}, "fantasy": {"g1": "#7C3AED", "g2": "#DB2777", "fg": "#FFFFFF", "bar": "#6D28D9", "acc": "#FDE68A"}};
+  function skinFavicon(){
+    var c = LOGO_C[skinNow()] || LOGO_C.classic, ln = document.querySelector('link[rel="icon"]'); if (!ln) return;
+    var bars = [[170,166,192],[218,215,144],[266,264,96]].map(function(b){ return '<rect x="'+b[0]+'" y="'+b[1]+'" width="'+b[2]+'" height="34" rx="17" fill="'+c.bar+'"/>'; }).join("");
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+c.g1+'"/><stop offset="1" stop-color="'+c.g2+'"/></linearGradient></defs><rect width="512" height="512" rx="120" fill="url(#g)"/>' +
+      (c.ring ? '<rect x="22" y="22" width="468" height="468" rx="98" fill="none" stroke="'+c.ring+'" stroke-width="12"/>' : '') +
+      '<path d="M166 120H346A70 70 0 0 1 416 190V274A70 70 0 0 1 346 344H340L378 406L290 344H166A70 70 0 0 1 96 274V190A70 70 0 0 1 166 120Z" fill="'+c.fg+'"/>' + bars + '<circle cx="134" cy="183" r="19" fill="'+c.acc+'"/></svg>';
+    ln.type = "image/svg+xml"; ln.href = "data:image/svg+xml," + encodeURIComponent(svg);
+  }
   function applySkin(k){
     var r = document.documentElement, fonts = window.MOGAZ_SKIN_FONTS || {};
     if (k === "classic") r.removeAttribute("data-skin"); else r.setAttribute("data-skin", k);
     var old = $("skinFont"); if (old) old.remove();
     if (fonts[k]) { var ln = document.createElement("link"); ln.rel = "stylesheet"; ln.id = "skinFont"; ln.href = fonts[k]; document.head.appendChild(ln); }
-    skinBar(); skinLayout();
+    skinBar(); skinLayout(); skinFavicon();
   }
   // التخطيط: المصري بينقل شريط الأقسام لفوق، والخيالي بيستبدله بالكرة السحرية
   function skinLayout(){
@@ -978,7 +988,7 @@
   $("navBar").addEventListener("click", function(e){ if (e.target === $("navBar")) { orbClose(); orbIcon(); } });
   qsa("#navActs button").forEach(function(b){ b.addEventListener("click", function(){ orbClose(); orbIcon(); var x = $(b.getAttribute("data-act")); if (x) x.click(); }); });
   document.addEventListener("keydown", function(e){ if (e.key === "Escape" && $("navBar").classList.contains("open")) { orbClose(); orbIcon(); } });
-  skinLayout();
+  skinLayout(); skinFavicon();
   window.addEventListener("hashchange", function(){ go(location.hash.slice(1), true); });
 
   function render(){
@@ -1212,7 +1222,7 @@
       .catch(function(){ toast(t("alertFail")); renderNotif(); });
   }); });
   $("notifTest").addEventListener("click", function(){
-    swReg().then(function(r){ return r.showNotification(t("testTitle"), { body: t("testBody"), icon: "icons/mogaz-192-v2.png", badge: "icons/mogaz-192-v2.png", tag: "test", data: { url: "./" }, dir: lang === "en" ? "ltr" : "rtl", lang: lang }); })
+    swReg().then(function(r){ return r.showNotification(t("testTitle"), { body: t("testBody"), icon: "icons/mogaz-192-v3.png", badge: "icons/mogaz-192-v3.png", tag: "test", data: { url: "./" }, dir: lang === "en" ? "ltr" : "rtl", lang: lang }); })
       .then(function(){ toast(t("testSent")); }, function(){ toast(t("testFail"), 4000); });
   });
   // لما يرجع للتطبيق بعد ما يغيّر الإذن من إعدادات الموبايل، نحدّث الحالة
@@ -1234,7 +1244,7 @@
     var W = 1080, H = 1350, c = document.createElement("canvas"); c.width = W; c.height = H;
     var x = c.getContext("2d"), rtl = lang !== "en", R = W - 80, Lx = 80;
     var fontsReady = document.fonts && document.fonts.load ? Promise.all([document.fonts.load("700 60px 'Reem Kufi'"), document.fonts.load("700 40px 'IBM Plex Sans Arabic'"), document.fonts.load("500 30px 'IBM Plex Sans Arabic'")]).catch(function(){}) : Promise.resolve();
-    var logo = new Image(); var logoReady = new Promise(function(res){ logo.onload = res; logo.onerror = res; logo.src = "icons/mogaz-192-v2.png"; });
+    var logo = new Image(); var logoReady = new Promise(function(res){ logo.onload = res; logo.onerror = res; logo.src = "icons/mogaz-192-v3.png"; });
     return Promise.all([fontsReady, logoReady]).then(function(){
       x.fillStyle = "#F3F1EC"; x.fillRect(0, 0, W, H);
       var g = x.createLinearGradient(0, 0, W, 420); g.addColorStop(0, "#083E41"); g.addColorStop(1, "#0F6B6B"); x.fillStyle = g; x.fillRect(0, 0, W, 430);

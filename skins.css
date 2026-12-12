@@ -32,7 +32,7 @@
   background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);
   background-size:28px 28px;-webkit-mask-image:linear-gradient(180deg,#000 10%,transparent 85%);mask-image:linear-gradient(180deg,#000 10%,transparent 85%)}
 [data-skin="modern"] .brand h1{letter-spacing:-.02em;font-weight:600}
-[data-skin="modern"] .brand img{border-radius:12px;box-shadow:0 0 0 1px rgba(255,255,255,.15),0 6px 18px rgba(79,70,229,.45)}
+[data-skin="modern"] .brand .mlogo{border-radius:12px;box-shadow:0 0 0 1px rgba(255,255,255,.15),0 6px 18px rgba(79,70,229,.45)}
 [data-skin="modern"] .ibtn{background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 [data-skin="modern"] .ibtn .badge{background:#A5B4FC;color:#1E1B4B}
 [data-skin="modern"] .card{border-color:transparent;box-shadow:0 0 0 1px var(--line),var(--shadow)}
@@ -83,7 +83,7 @@
              linear-gradient(0deg,#C8962E 0 3px,transparent 3px);opacity:.95}
 [data-skin="egypt"] .hero .wrap{position:relative;z-index:1}
 [data-skin="egypt"] .brand h1{font-weight:700;font-size:24px;color:#F6E2AE;text-shadow:0 1px 0 rgba(0,0,0,.35)}
-[data-skin="egypt"] .brand img{border-radius:50%;box-shadow:0 0 0 2px #E2B857,0 0 0 5px rgba(226,184,87,.25)}
+[data-skin="egypt"] .brand .mlogo{border-radius:23%;box-shadow:0 0 0 3px rgba(226,184,87,.25),0 4px 14px rgba(0,0,0,.35)}
 [data-skin="egypt"] .ibtn{background:rgba(226,184,87,.12);box-shadow:inset 0 0 0 1px rgba(226,184,87,.45);border-radius:10px;color:#F6E2AE}
 [data-skin="egypt"] .ibtn .badge{background:#E2B857;color:#2B1B0E}
 [data-skin="egypt"] .ticker{margin-top:-30px}
@@ -149,7 +149,7 @@
 @keyframes twinkle{from{opacity:.55}to{opacity:1}}
 [data-skin="fantasy"] .hero .wrap{position:relative;z-index:1}
 [data-skin="fantasy"] .brand h1{font-weight:700;font-size:25px;background:linear-gradient(90deg,#FFFFFF,#FDE68A 60%,#A5F3FC);-webkit-background-clip:text;background-clip:text;color:transparent}
-[data-skin="fantasy"] .brand img{border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.5),0 0 24px rgba(253,230,138,.7)}
+[data-skin="fantasy"] .brand .mlogo{border-radius:23%;box-shadow:0 0 0 2px rgba(255,255,255,.5),0 0 24px rgba(253,230,138,.7)}
 [data-skin="fantasy"] .ibtn{border-radius:50%;background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25),0 0 18px rgba(167,139,250,.35)}
 [data-skin="fantasy"] .ibtn .badge{background:linear-gradient(135deg,#F472B6,#FBBF24);color:#2A0A3A}
 [data-skin="fantasy"] .card,[data-skin="fantasy"] .tile{border-color:color-mix(in srgb,var(--accent) 22%,var(--line))}
@@ -237,7 +237,7 @@
 /* ---------- مصري أصيل: جرنال ---------- */
 [data-skin="egypt"] .topbar{flex-direction:column;gap:10px}
 [data-skin="egypt"] .brand{flex-direction:column;gap:6px;text-align:center}
-[data-skin="egypt"] .brand img{width:52px;height:52px}
+[data-skin="egypt"] .brand .mlogo{width:52px;height:52px}
 [data-skin="egypt"] .brand h1{font-size:34px;line-height:1.1}
 [data-skin="egypt"] .greet{text-align:center;font-size:19px}
 [data-skin="egypt"] .dates{justify-content:center;text-align:center;border-top:1px solid rgba(226,184,87,.5);border-bottom:1px solid rgba(226,184,87,.5);padding:5px 0;font-size:12.5px}
@@ -332,3 +332,8 @@
 [data-skin="fantasy"] .ajw .jshare{border-radius:50%}
 
 @media (max-width:420px){[data-skin="egypt"] .brand h1{font-size:30px}}
+
+/* ألوان الشعار في كل تصميم */
+[data-skin="modern"] .mlogo{--lg1:#6366F1;--lg2:#0EA5E9;--lgfg:#FFFFFF;--lgbar:#4F46E5;--lgacc:#22D3EE;--lgring:transparent}
+[data-skin="egypt"] .mlogo{--lg1:#1D4E89;--lg2:#0C2244;--lgfg:#F3D58A;--lgbar:#163A72;--lgacc:#C0533A;--lgring:#E2B857}
+[data-skin="fantasy"] .mlogo{--lg1:#7C3AED;--lg2:#DB2777;--lgfg:#FFFFFF;--lgbar:#6D28D9;--lgacc:#FDE68A;--lgring:transparent}

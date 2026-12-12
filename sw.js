@@ -1,7 +1,7 @@
 // الواجهة تُحفظ للعمل بدون إنترنت. البيانات: الشبكة أولاً، وآخر نسخة محفوظة عند انقطاعها.
 importScripts("alerts.js");
-const CACHE = "mogaz-v27";
-const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/mogaz-192-v2.png", "icons/favicon-v2.png", "icons/apple-touch-icon-v2.png", "boot.js", "app.js", "alerts.js", "skins.css"];
+const CACHE = "mogaz-v28";
+const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/mogaz-192-v3.png", "icons/favicon-v3.png", "icons/apple-touch-icon-v3.png", "boot.js", "app.js", "alerts.js", "skins.css"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

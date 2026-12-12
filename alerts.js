@@ -80,7 +80,7 @@
     return read().then(function (s) {
       var notes = evaluate(data, s);
       return write(s).then(function () {
-        notes.forEach(function (n) { show(n.title, { body: n.body, tag: n.tag, icon: "icons/mogaz-192-v2.png", badge: "icons/mogaz-192-v2.png", data: { url: n.url }, lang: s.cfg.lang, dir: s.cfg.lang === "en" ? "ltr" : "rtl" }); });
+        notes.forEach(function (n) { show(n.title, { body: n.body, tag: n.tag, icon: "icons/mogaz-192-v3.png", badge: "icons/mogaz-192-v3.png", data: { url: n.url }, lang: s.cfg.lang, dir: s.cfg.lang === "en" ? "ltr" : "rtl" }); });
         return notes.length;
       });
     });
