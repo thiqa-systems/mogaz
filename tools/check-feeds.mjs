@@ -1,16 +1,8 @@
 import { writeFile } from "node:fs/promises";
-const cands = [
- ["lever","appen"],["lever","babelaudio"],["ashby","babelaudio"],["ashby","babel-audio"],["ashby","babel"],["gh","babelaudio"],["lever","babel-audio"],
- ["levereu","lionbridge"],["lever","lionbridge"],["lever","oneforma"],["ashby","oneforma"],["gh","definedai"],["lever","definedai"],["lever","defined"],
- ["gh","twine"],["ashby","twine"],["lever","twine"],["gh","shaip"],["lever","telusdigital"],["gh","telusinternational"],["lever","telusinternational"],
- ["lever","clickworker"],["gh","clickworker"],["ashby","alignerr"],["gh","labelbox"],["ashby","labelbox"],["lever","toloka"],["ashby","toloka"],["gh","datacurve"],
- ["ashby","outlier"],["gh","outlierai"],["lever","pactera"],["lever","summa-linguae"],["levereu","summalinguae"],["lever","welocalize"],["gh","sigmaai"],["lever","sigma"],
- ["ashby","sepalai"],["ashby","micro1"],["lever","andovor"],["lever","datatang"],["lever","e2f"],["lever","yandex"],["ashby","protege"],["ashby","wirestock"],["lever","wirestock"]
-];
-const url = { gh: s=>`https://boards-api.greenhouse.io/v1/boards/${s}/jobs`, lever: s=>`https://api.lever.co/v0/postings/${s}?mode=json`, levereu: s=>`https://api.eu.lever.co/v0/postings/${s}?mode=json`, ashby: s=>`https://api.ashbyhq.com/posting-api/job-board/${s}` };
-const AR=/arab|egypt/i, AV=/voice|audio|speech|record|transcri|video|photo|image|camera|selfie/i;
-const out=[];
-for (const [k,s] of cands) { try { const r=await fetch(url[k](s),{signal:AbortSignal.timeout(20000)}); if(!r.ok){continue;} const j=await r.json(); const l=k.startsWith("lever")?j:(j.jobs||[]); if(!l.length) continue;
-  const rows=l.map(x=>({t:x.title||x.text||"",loc:(x.location?.name||x.categories?.location||x.location||"")+""}));
-  out.push({k,s,n:l.length,ar:rows.filter(x=>AR.test(x.t+" "+x.loc)).length,av:rows.filter(x=>AV.test(x.t)).length,arav:rows.filter(x=>AR.test(x.t+" "+x.loc)&&AV.test(x.t)).map(x=>x.t+" @ "+x.loc).slice(0,8),sample:rows.filter(x=>AR.test(x.t+" "+x.loc)).map(x=>x.t+" @ "+x.loc).slice(0,10)}); } catch(e){} }
+const out = {};
+async function get(u, t=60000){ const r = await fetch(u,{signal:AbortSignal.timeout(t),headers:{"user-agent":"Mozilla/5.0 (compatible; MogazBot/1.0)"}}); return [r.status, await r.text()]; }
+try { const [s,b]=await get("https://api.lever.co/v0/postings/appen?mode=json&location=Egypt"); const j=JSON.parse(b); out.appenEgypt={s,n:j.length,t:j.map(x=>x.text+" @ "+(x.categories?.location||"")+" | "+(x.categories?.team||"")).slice(0,60)}; } catch(e){ out.appenEgypt=String(e); }
+try { const [s,b]=await get("https://api.lever.co/v0/postings/appen?mode=json&limit=50"); const j=JSON.parse(b); out.appenAny={s,n:j.length}; } catch(e){ out.appenAny=String(e); }
+try { const [s,b]=await get("https://api.lever.co/v0/postings/appen?mode=json&location=Any"); const j=JSON.parse(b); out.appenAnyLoc={s,n:j.length,t:j.filter(x=>/arab/i.test(x.text)).map(x=>x.text).slice(0,30)}; } catch(e){ out.appenAnyLoc=String(e); }
+for (const u of ["https://babel.audio/jobs","https://www.babel.audio/jobs","https://babel.audio/api/jobs"]) { try { const [s,b]=await get(u,30000); out[u]={s,len:b.length,head:b.slice(0,300),arabic:(b.match(/.{0,200}Arabic.{0,300}/g)||[]).slice(0,4),links:[...new Set((b.match(/https?:\/\/[^"' )]+/g)||[]).filter(x=>/job|apply|ashby|lever|greenhouse|api|workable|forms|typeform/i.test(x)))].slice(0,30),nextData:/__NEXT_DATA__/.test(b)}; } catch(e){ out[u]=String(e); } }
 await writeFile("tools/feed-check.json", JSON.stringify(out,null,1));
