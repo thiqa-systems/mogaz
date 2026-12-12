@@ -113,7 +113,14 @@
       cardJob:"وظيفة تدريب ذكاء اصطناعي", cCompany:"الشركة", cPay:"المرتب", cWhere:"المكان", cRemote:"عن بُعد", cardJobNote:"شغل من البيت بالدولار", cardJobCta:"قدّم من تطبيق موجز",
       aiSearch:"ابحث: Arabic، legal، medical، Mercor…", aiUpd:"القائمة اتحدّثت %s", learnH:"اتعلم الذكاء الاصطناعي ببلاش", learnSub:"كورسات مجانية تأهّلك لوظائف تدريب الذكاء الاصطناعي.",
       lAr:"بالعربي", lEn:"بالإنجليزي", myAlerts:"تنبيهاتي", alNone:"مفيش تنبيهات لسه", alNoneSub:"اضغط على أي سعر في صفحة الأسعار، واكتب السعر اللي عاوز تتنبّه عنده.", alAdd:"ضيف تنبيه جديد", alCount:"%s تنبيه شغال",
-      alNotifOn:"الإشعارات: شغالة", alNotifOff:"الإشعارات: مقفولة · فعّلها", alNow:"دلوقتي %s", alLeft:"فاضل %s", alHit:"اتحقق", alHits:"اتحققت مؤخراً", alDeleted:"اتشال التنبيه", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
+      alNotifOn:"الإشعارات: شغالة", alNotifOff:"الإشعارات: مقفولة · فعّلها", alNow:"دلوقتي %s", alLeft:"فاضل %s", alHit:"اتحقق", alHits:"اتحققت مؤخراً", alDeleted:"اتشال التنبيه", notifInApp:"التنبيهات شغالة جوه التطبيق: هتظهرلك رسالة أول ما تفتحه. عشان توصلك كإشعار على الموبايل وهو مقفول، لازم تسمح بالإشعارات:",
+      notifReadyInApp:"التنبيهات اشتغلت ✓ جوه التطبيق", notifAsk:"اسمح بالإشعارات", notifWhy:"الموبايل مش سامح بالإشعارات لموجز. اعمل كده:",
+      hIos1:"اضغط زرار المشاركة ⬆️ تحت في سفاري", hIos2:"اختار «إضافة إلى الشاشة الرئيسية»", hIos3:"افتح موجز من أيقونته، وشغّل التنبيهات من هنا تاني واختار «سماح»",
+      hInApp:"انت فاتح الرابط من جوه تطبيق تاني (فيسبوك/إنستجرام). اضغط ⋮ واختار «فتح في المتصفح»، أو نزّل التطبيق", hOld:"المتصفح ده مبيدعمش الإشعارات. افتح موجز من كروم أو سفاري، أو نزّل التطبيق",
+      hIosDen:"افتح «الإعدادات» في الآيفون ← «الإشعارات» ← «موجز» ← شغّل «السماح بالإشعارات»",
+      hAndApp:"افتح «الإعدادات» في الموبايل ← «التطبيقات» ← «موجز» ← «الإشعارات» ← شغّلها",
+      hAndWeb:"في كروم: اضغط على 🔒 أو ⚙️ جنب الرابط فوق ← «الأذونات» أو «إعدادات الموقع» ← «الإشعارات» ← «سماح»، وبعدين اعمل تحديث للصفحة",
+      alNotifApp:"التنبيهات: جوه التطبيق بس · اسمح بالإشعارات", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
       alertSetInApp:"اتحفظ ✓ هتشوف التنبيه جوه التطبيق لما تفتحه (الإشعارات مش متاحة هنا)", alertFail:"معرفناش نحفظ التنبيه، جرّب تاني", free:"مجاني", staleData:"آخر تحديث %s — ممكن يكون فيه تأخير", tapChart:"اضغط على أي سعر تشوف الرسم وتعمل تنبيه" },
     en: { headlines:"Top headlines now", chartNo:"The chart appears once there's enough data for this range.", hiLo:"High %s · Low %s", r1d:"Day", r7d:"Week", r30d:"Month", r1y:"Year",
       alertH:"Alert me when the price…", above:"Goes above", below:"Drops below", setAlert:"Set alert", alertSet:"Done, we'll alert you ✓", alertDel:"Remove alert", alertOn:"Your alert: %s",
@@ -127,7 +134,14 @@
       cardJob:"AI-training job", cCompany:"Company", cPay:"Pay", cWhere:"Location", cRemote:"Remote", cardJobNote:"Work from home, paid in USD", cardJobCta:"Apply via the Mogaz app",
       aiSearch:"Search: Arabic, legal, medical, Mercor…", aiUpd:"List updated %s", learnH:"Learn AI for free", learnSub:"Free courses that prepare you for AI-training work.",
       lAr:"Arabic", lEn:"English", myAlerts:"My alerts", alNone:"No alerts yet", alNoneSub:"Tap any price on the Prices page and enter the level you want to be alerted at.", alAdd:"Add a new alert", alCount:"%s active alert(s)",
-      alNotifOn:"Notifications: on", alNotifOff:"Notifications: off · turn on", alNow:"Now %s", alLeft:"%s away", alHit:"Reached", alHits:"Recently triggered", alDeleted:"Alert removed", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
+      alNotifOn:"Notifications: on", alNotifOff:"Notifications: off · turn on", alNow:"Now %s", alLeft:"%s away", alHit:"Reached", alHits:"Recently triggered", alDeleted:"Alert removed", notifInApp:"Alerts are on inside the app: you'll see them when you open it. To get them as phone notifications while it's closed, allow notifications:",
+      notifReadyInApp:"Alerts on ✓ inside the app", notifAsk:"Allow notifications", notifWhy:"Your phone isn't allowing notifications for Mogaz. Do this:",
+      hIos1:"Tap the Share button ⬆️ at the bottom of Safari", hIos2:"Choose “Add to Home Screen”", hIos3:"Open Mogaz from its icon, turn alerts on here again and tap “Allow”",
+      hInApp:"You opened the link inside another app (Facebook/Instagram). Tap ⋮ and choose “Open in browser”, or install the app", hOld:"This browser doesn't support notifications. Open Mogaz in Chrome or Safari, or install the app",
+      hIosDen:"Open iPhone Settings → Notifications → Mogaz → turn on Allow Notifications",
+      hAndApp:"Open phone Settings → Apps → Mogaz → Notifications → turn on",
+      hAndWeb:"In Chrome: tap 🔒 or ⚙️ next to the address → Permissions / Site settings → Notifications → Allow, then reload",
+      alNotifApp:"Alerts: in-app only · allow notifications", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
       alertSetInApp:"Saved ✓ You'll see the alert in the app when you open it (notifications aren't available here)", alertFail:"Couldn't save the alert, try again", free:"Free", staleData:"Updated %s — data may be delayed", tapChart:"Tap any price for its chart and alerts" }
   };
   Object.keys(I18N_X).forEach(function(l){ Object.keys(I18N_X[l]).forEach(function(k){ I18N[l][k] = I18N_X[l][k]; }); });
@@ -980,26 +994,48 @@
     return MogazAlerts.read().then(function(s){ fn(s); s.cfg.lang = lang; return MogazAlerts.write(s); });
   }
   function runAlerts(d){ if (window.MogazAlerts) MogazAlerts.run(d, showNote).then(function(){ alertsBadge(); renderAlerts(); }).catch(function(){}); }
+  // حالة إذن الإشعارات على الجهاز: granted / default / denied / ios-browser / unsupported
+  function permState(){
+    if (!canNotify) return isIOS && !standalone ? "ios-browser" : "unsupported";
+    return Notification.permission;
+  }
+  // خطوات فتح الإشعارات حسب نوع الجهاز
+  function notifHelp(ps){
+    var box = $("notifHelp"); box.textContent = ""; box.hidden = ps === "granted";
+    if (ps === "granted") return;
+    var steps = [];
+    if (ps === "ios-browser") steps = ["hIos1", "hIos2", "hIos3"];
+    else if (ps === "unsupported") steps = [inApp ? "hInApp" : "hOld"];
+    else if (ps === "denied") steps = isIOS ? ["hIosDen"] : standalone ? ["hAndApp"] : ["hAndWeb"];
+    if (ps === "default") { var r = el("button", "pillbtn wide", t("notifAsk")); r.type = "button";
+      r.addEventListener("click", function(){ askPerm().then(function(){ renderNotif(); }); }); box.appendChild(r); return; }
+    box.appendChild(el("b", null, t("notifWhy")));
+    var ol = el("ol"); steps.forEach(function(k){ ol.appendChild(el("li", null, t(k))); }); box.appendChild(ol);
+    if (ps === "ios-browser" || (ps === "unsupported" && inApp)) { var ib = el("button", "pillbtn wide", t("instGo")); ib.type = "button"; ib.addEventListener("click", function(){ openSheet(false); doInstall(); }); box.appendChild(ib); }
+  }
   function renderNotif(){
     if (!window.MogazAlerts) { $("notifBox").hidden = true; return; }
     MogazAlerts.read().then(function(s){
-      var on = s.cfg.on && canNotify && Notification.permission === "granted";
+      var on = !!s.cfg.on, ps = permState();
       segPick("notifSeg", "data-n", on ? "on" : "off");
       $("nJobs").checked = s.cfg.jobs !== false; $("nMoves").checked = s.cfg.moves !== false; $("notifOpts").hidden = !on;
-      $("notifNote").textContent = !canNotify ? t(isIOS && !standalone ? "notifNeedInstall" : "notifDenied") : on ? t("notifBg") : t("notifSub");
+      $("notifNote").textContent = !on ? t("notifSub") : ps === "granted" ? t("notifBg") : t("notifInApp");
+      if (on) notifHelp(ps); else $("notifHelp").hidden = true;
     });
   }
+  // التشغيل بيتحفظ على طول. لو الجهاز سامح بالإشعارات بتوصل كإشعار، ولو لأ بتظهر جوه التطبيق مع خطوات السماح.
   qsa("#notifSeg button").forEach(function(b){ b.addEventListener("click", function(){
     if (b.getAttribute("data-n") === "off") { alertsCfg(function(s){ s.cfg.on = false; }).then(renderNotif); return; }
-    askPerm().then(function(ok){
-      if (!ok) return renderNotif();
-      return alertsCfg(function(s){
-        s.cfg.on = true; var d = state.data || {};
-        // نقطة البداية: الموجود دلوقتي ميتبعتش عنه إشعار
-        s.st.jobs = ((d.aiJobs && d.aiJobs.items) || []).filter(function(x){ return x.arabic; }).map(function(x){ return x.url; });
-        s.st.base = {}; ["usdegp", "gold21"].forEach(function(id){ var v = mk(id); if (v != null) s.st.base[id] = v; });
-      }).then(function(){ regPeriodic(); toast(t("notifReady")); track("notif-on", "تشغيل الإشعارات"); renderNotif(); });
-    });
+    segPick("notifSeg", "data-n", "on");
+    var ask = permState() === "default" ? askPerm(true) : Promise.resolve(permState() === "granted");
+    alertsCfg(function(s){
+      s.cfg.on = true; var d = state.data || {};
+      // نقطة البداية: الموجود دلوقتي ميتبعتش عنه إشعار
+      s.st.jobs = ((d.aiJobs && d.aiJobs.items) || []).filter(function(x){ return x.arabic; }).map(function(x){ return x.url; });
+      s.st.base = {}; ["usdegp", "gold21"].forEach(function(id){ var v = mk(id); if (v != null) s.st.base[id] = v; });
+    }).then(function(){ renderNotif(); track("notif-on", "تشغيل الإشعارات"); return ask; })
+      .then(function(ok){ if (ok) regPeriodic(); toast(t(ok ? "notifReady" : "notifReadyInApp")); renderNotif(); renderAlerts(); })
+      .catch(function(){ toast(t("alertFail")); renderNotif(); });
   }); });
   ["nJobs", "nMoves"].forEach(function(id){ $(id).addEventListener("change", function(){ var v = $(id).checked; alertsCfg(function(s){ s.cfg[id === "nJobs" ? "jobs" : "moves"] = v; }); }); });
 
@@ -1136,8 +1172,7 @@
           var r = el("div", "al-hit"); r.appendChild(el("span", null, "✓ " + (m ? mName(m).replace(EST, "") : h.id) + " · " + t(h.k) + " " + nf(h.target)));
           r.appendChild(el("span", null, ago(h.at))); hb.appendChild(r); });
       }
-      var on = s.cfg.on && canNotify && Notification.permission === "granted";
-      $("alNotif").textContent = t(on ? "alNotifOn" : "alNotifOff");
+      $("alNotif").textContent = t(!s.cfg.on ? "alNotifOff" : permState() === "granted" ? "alNotifOn" : "alNotifApp");
       $("alAdd").textContent = "＋ " + t("alAdd");
     });
   }

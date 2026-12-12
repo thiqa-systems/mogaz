@@ -151,6 +151,9 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .al-h{font-size:14px;color:var(--muted);font-weight:700;margin:6px 0 8px}
 .al-hit{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;padding:8px 2px;border-top:1px solid var(--line)}.al-hit span:last-child{color:var(--muted);white-space:nowrap}
 .al-foot{display:flex;flex-direction:column;gap:8px}
+.notif-help{margin-top:10px;padding:12px 14px;border-radius:14px;background:var(--gold-soft,#FBF3E2);display:flex;flex-direction:column;gap:8px;font-size:14px}
+.notif-help ol{margin:0;padding-inline-start:20px;display:flex;flex-direction:column;gap:6px}
+.sheet{max-height:92vh;overflow:auto;overscroll-behavior:contain}
 .linkbtn{border:0;background:none;color:var(--accent);font-weight:700;cursor:pointer;padding:0;font:inherit;text-decoration:underline}
 .checks{display:flex;flex-direction:column;gap:8px;margin-top:10px}
 .sheet label.chk{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:500;font-size:14.5px;margin:0}
@@ -565,9 +568,10 @@ footer p{margin:0 0 6px}
     <div><label data-t="textSize"></label><div class="seg" id="fsSeg"><button type="button" data-fs="15">A−</button><button type="button" data-fs="16">A</button><button type="button" data-fs="17.5">A+</button><button type="button" data-fs="19">A++</button></div></div>
     <div id="notifBox"><label data-t="notifH"></label><div class="seg" id="notifSeg"><button type="button" data-n="on" data-t="notifOn"></button><button type="button" data-n="off" data-t="notifOff"></button></div>
       <div class="checks" id="notifOpts" hidden><label class="chk"><input type="checkbox" id="nJobs"><span data-t="notifJobs"></span></label><label class="chk"><input type="checkbox" id="nMoves"><span data-t="notifMoves"></span></label></div>
-      <p class="fine" id="notifNote" style="margin:8px 0 0"></p></div>
+      <p class="fine" id="notifNote" style="margin:8px 0 0"></p>
+      <div class="notif-help" id="notifHelp" hidden></div></div>
     <p class="fine" data-t="langNote"></p>
-    <p class="fine" style="margin:0;opacity:.6">v18</p>
+    <p class="fine" style="margin:0;opacity:.6">v19</p>
   </div>
 </div>
 <div id="pxWrap" hidden>
@@ -602,8 +606,8 @@ footer p{margin:0 0 6px}
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="alerts.js?v=18" defer></script>
-<script src="app.js?v=18" defer></script>
+<script src="alerts.js?v=19" defer></script>
+<script src="app.js?v=19" defer></script>
 <script data-goatcounter="https://mogaz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
