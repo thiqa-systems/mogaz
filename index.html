@@ -112,7 +112,8 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .pillbtn{display:inline-flex;align-items:center;gap:8px;margin-top:10px;border:1px solid var(--line);background:var(--surface);color:var(--accent);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;cursor:pointer}
 .pillbtn.wide{width:100%;justify-content:center;margin:0;padding:12px}
 .pillbtn svg.i{width:18px;height:18px}
-.sheet.px,.sheet.img{max-height:92vh;overflow:auto}
+.sheet.px,.sheet.img{max-height:92vh;overflow:auto;overscroll-behavior:contain}
+.sheet > *{flex-shrink:0}
 .px-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.px-top .sub{margin:2px 0 0}
 .xbtn{width:36px;height:36px;border-radius:50%;border:0;background:var(--surface-2);color:var(--muted);font-size:22px;line-height:1;cursor:pointer;flex:none}
 .px-val{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.px-val b{font-size:30px;font-variant-numeric:tabular-nums}.px-val small{font-size:14px;color:var(--muted);font-weight:500}
@@ -124,6 +125,13 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .px-in{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
 .px-in label{margin:0}.px-in span{display:block;font-size:13px;color:var(--muted);font-weight:600;margin-bottom:4px}
 .px-in input{width:100%;box-sizing:border-box;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:11px 12px;font:inherit;direction:ltr;text-align:start}
+.px-alert .inst-go{transition:transform .08s ease,background .2s ease;-webkit-tap-highlight-color:transparent}
+.px-alert .inst-go:active{transform:scale(.97);filter:brightness(.9)}
+.px-alert .inst-go.busy{opacity:.85}.px-alert .inst-go.ok{background:#1F8A5B}
+.spin-dot{width:16px;height:16px;border-radius:50%;border:2.5px solid rgba(255,255,255,.4);border-top-color:#fff;animation:spin .8s linear infinite}
+.alert-on{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--accent-soft);color:var(--ink);font-size:14px;font-weight:600}
+.alert-on .ai svg.i{width:18px;height:18px;color:var(--accent)}.alert-on .at{flex:1}
+.alert-on.flash{animation:pop .5s ease}@keyframes pop{0%{transform:scale(.96);opacity:.4}60%{transform:scale(1.02)}100%{transform:none;opacity:1}}
 .linkbtn{border:0;background:none;color:var(--accent);font-weight:700;cursor:pointer;padding:0;font:inherit;text-decoration:underline}
 .checks{display:flex;flex-direction:column;gap:8px;margin-top:10px}
 .sheet label.chk{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:500;font-size:14.5px;margin:0}
@@ -539,7 +547,7 @@ footer p{margin:0 0 6px}
       <div class="checks" id="notifOpts" hidden><label class="chk"><input type="checkbox" id="nJobs"><span data-t="notifJobs"></span></label><label class="chk"><input type="checkbox" id="nMoves"><span data-t="notifMoves"></span></label></div>
       <p class="fine" id="notifNote" style="margin:8px 0 0"></p></div>
     <p class="fine" data-t="langNote"></p>
-    <p class="fine" style="margin:0;opacity:.6">v16</p>
+    <p class="fine" style="margin:0;opacity:.6">v17</p>
   </div>
 </div>
 <div id="pxWrap" hidden>
@@ -564,8 +572,8 @@ footer p{margin:0 0 6px}
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="alerts.js?v=16" defer></script>
-<script src="app.js?v=16" defer></script>
+<script src="alerts.js?v=17" defer></script>
+<script src="app.js?v=17" defer></script>
 <script data-goatcounter="https://mogaz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

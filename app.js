@@ -112,7 +112,7 @@
       cg21:"ذهب عيار 21", cg24:"ذهب عيار 24", cgp:"الجنيه الذهب", cusd:"الدولار", ceur:"اليورو", csar:"الريال السعودي",
       cardJob:"وظيفة تدريب ذكاء اصطناعي", cCompany:"الشركة", cPay:"المرتب", cWhere:"المكان", cRemote:"عن بُعد", cardJobNote:"شغل من البيت بالدولار", cardJobCta:"قدّم من تطبيق موجز",
       aiSearch:"ابحث: Arabic، legal، medical، Mercor…", aiUpd:"القائمة اتحدّثت %s", learnH:"اتعلم الذكاء الاصطناعي ببلاش", learnSub:"كورسات مجانية تأهّلك لوظائف تدريب الذكاء الاصطناعي.",
-      lAr:"بالعربي", lEn:"بالإنجليزي", eg:"مثلاً", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
+      lAr:"بالعربي", lEn:"بالإنجليزي", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
       alertSetInApp:"اتحفظ ✓ هتشوف التنبيه جوه التطبيق لما تفتحه (الإشعارات مش متاحة هنا)", alertFail:"معرفناش نحفظ التنبيه، جرّب تاني", free:"مجاني", staleData:"آخر تحديث %s — ممكن يكون فيه تأخير", tapChart:"اضغط على أي سعر تشوف الرسم وتعمل تنبيه" },
     en: { headlines:"Top headlines now", chartNo:"The chart appears once there's enough data for this range.", hiLo:"High %s · Low %s", r1d:"Day", r7d:"Week", r30d:"Month", r1y:"Year",
       alertH:"Alert me when the price…", above:"Goes above", below:"Drops below", setAlert:"Set alert", alertSet:"Done, we'll alert you ✓", alertDel:"Remove alert", alertOn:"Your alert: %s",
@@ -125,7 +125,7 @@
       cg21:"Gold 21K", cg24:"Gold 24K", cgp:"Gold pound", cusd:"US dollar", ceur:"Euro", csar:"Saudi riyal",
       cardJob:"AI-training job", cCompany:"Company", cPay:"Pay", cWhere:"Location", cRemote:"Remote", cardJobNote:"Work from home, paid in USD", cardJobCta:"Apply via the Mogaz app",
       aiSearch:"Search: Arabic, legal, medical, Mercor…", aiUpd:"List updated %s", learnH:"Learn AI for free", learnSub:"Free courses that prepare you for AI-training work.",
-      lAr:"Arabic", lEn:"English", eg:"e.g.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
+      lAr:"Arabic", lEn:"English", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
       alertSetInApp:"Saved ✓ You'll see the alert in the app when you open it (notifications aren't available here)", alertFail:"Couldn't save the alert, try again", free:"Free", staleData:"Updated %s — data may be delayed", tapChart:"Tap any price for its chart and alerts" }
   };
   Object.keys(I18N_X).forEach(function(l){ Object.keys(I18N_X[l]).forEach(function(k){ I18N[l][k] = I18N_X[l][k]; }); });
@@ -218,7 +218,7 @@
       .replace(/[۰-۹]/g, function(c){ return c.charCodeAt(0) - 0x6F0; }).replace(/[٬,\s]/g, "").replace(/٫/g, ".");
     var n = parseFloat(s); return isFinite(n) ? n : 0;
   }
-  var toastT; function toast(msg){ var e = $("toast"); e.textContent = msg; e.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(function(){ e.classList.remove("show"); }, 2000); }
+  var toastT; function toast(msg, ms){ var e = $("toast"); e.textContent = msg; e.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(function(){ e.classList.remove("show"); }, ms || Math.max(2200, Math.min(5000, String(msg).length * 70))); }
   function norm(s){ return String(s || "").replace(/[ً-ْـ]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").toLowerCase(); }
   function link(url, cls, text){ var a = el("a", cls, text); if (safe(url)){ a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer"; } return a; }
 
@@ -907,26 +907,39 @@
     var la = el("label"), lb = el("label"); la.appendChild(el("span", null, t("above"))); la.appendChild(a); lb.appendChild(el("span", null, t("below"))); lb.appendChild(bl);
     row.appendChild(la); row.appendChild(lb); box.appendChild(row);
     var go = el("button", "inst-go"); go.type = "button"; go.innerHTML = icon("bell"); go.appendChild(document.createTextNode(t("setAlert"))); box.appendChild(go);
-    var cur = el("p", "fine"); box.appendChild(cur);
-    function showCur(){ if (!window.MogazAlerts) return; MogazAlerts.read().then(function(s){ var x = s.targets[m.id]; cur.textContent = "";
-      if (!x) return; var parts = []; if (x.above != null) parts.push(t("above") + " " + nf(x.above)); if (x.below != null) parts.push(t("below") + " " + nf(x.below));
-      cur.appendChild(document.createTextNode(t("alertOn", parts.join(" · ")) + " "));
+    var cur = el("div", "alert-on"); cur.hidden = true; box.appendChild(cur);
+    var note = el("p", "fine", t("alertInAppNote")); note.hidden = true; box.appendChild(note);
+    function showCur(flash){ if (!window.MogazAlerts) return; MogazAlerts.read().then(function(s){ var x = s.targets[m.id]; cur.textContent = "";
+      cur.hidden = !x; if (!x) return; var parts = []; if (x.above != null) parts.push(t("above") + " " + nf(x.above)); if (x.below != null) parts.push(t("below") + " " + nf(x.below));
+      if (flash) { cur.classList.remove("flash"); void cur.offsetWidth; cur.classList.add("flash"); }
+      var ic = el("span", "ai"); ic.innerHTML = icon("bell"); cur.appendChild(ic);
+      cur.appendChild(el("span", "at", t("alertOn", parts.join(" · "))));
       var del = el("button", "linkbtn", t("alertDel")); del.type = "button";
       del.addEventListener("click", function(){ alertsCfg(function(s2){ delete s2.targets[m.id]; }).then(showCur); }); cur.appendChild(del); }); }
     // الضغط على الزرار مبيقفلش الكيبورد الأول، عشان الشاشة متتحركش والضغطة متضيعش
     go.addEventListener("mousedown", function(e){ e.preventDefault(); });
     go.addEventListener("click", function(){ save(); });
     var busy = false;
+    function setBtn(state){
+      go.classList.remove("busy", "ok"); go.disabled = state === "busy";
+      if (state === "busy") { go.classList.add("busy"); go.innerHTML = '<span class="spin-dot"></span>'; go.appendChild(document.createTextNode(t("alertSaving"))); }
+      else if (state === "ok") { go.classList.add("ok"); go.textContent = "✓ " + t("alertSaved"); }
+      else { go.innerHTML = icon("bell"); go.appendChild(document.createTextNode(t("setAlert"))); }
+    }
+    // الحفظ الأول وعلى طول، وبعدين نطلب إذن الإشعارات من غير ما نستناه
     function save(){
       if (busy) return;
       var A = toNum(a.value), B = toNum(bl.value);
-      if (!isFinite(A) && !isFinite(B)) { toast(t(a.value || bl.value ? "alertBad" : "alertNeed")); a.focus(); return; }
-      var granted = false; busy = true;
-      askPerm(true).then(function(ok){ granted = ok;
-        return alertsCfg(function(s){ var x = s.targets[m.id] || {}; if (isFinite(A)) x.above = A; if (isFinite(B)) x.below = B; s.targets[m.id] = x; });
-      }).then(function(){ a.value = ""; bl.value = ""; a.blur(); bl.blur(); toast(t(granted ? "alertSet" : "alertSetInApp")); showCur(); regPeriodic(); track("alert-set/" + m.id, "تنبيه سعر"); })
-        .catch(function(){ toast(t("alertFail")); })
-        .then(function(){ busy = false; });
+      if (!isFinite(A) && !isFinite(B)) { toast(t(a.value || bl.value ? "alertBad" : "alertNeed"), 4000); a.focus(); return; }
+      busy = true; setBtn("busy");
+      alertsCfg(function(s){ var x = s.targets[m.id] || {}; if (isFinite(A)) x.above = A; if (isFinite(B)) x.below = B; s.targets[m.id] = x; })
+        .then(function(){
+          a.value = ""; bl.value = ""; a.blur(); bl.blur(); setBtn("ok"); showCur(true); track("alert-set/" + m.id, "تنبيه سعر");
+          setTimeout(function(){ setBtn(); busy = false; }, 2500);
+          if (canNotify && Notification.permission === "granted") { regPeriodic(); return; }
+          askPerm(true).then(function(ok){ if (ok) regPeriodic(); else note.hidden = false; });
+        })
+        .catch(function(){ setBtn(); busy = false; toast(t("alertFail"), 4000); });
     }
     showCur();
   }
