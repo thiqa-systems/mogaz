@@ -112,7 +112,8 @@
       cg21:"ذهب عيار 21", cg24:"ذهب عيار 24", cgp:"الجنيه الذهب", cusd:"الدولار", ceur:"اليورو", csar:"الريال السعودي",
       cardJob:"وظيفة تدريب ذكاء اصطناعي", cCompany:"الشركة", cPay:"المرتب", cWhere:"المكان", cRemote:"عن بُعد", cardJobNote:"شغل من البيت بالدولار", cardJobCta:"قدّم من تطبيق موجز",
       aiSearch:"ابحث: Arabic، legal، medical، Mercor…", aiUpd:"القائمة اتحدّثت %s", learnH:"اتعلم الذكاء الاصطناعي ببلاش", learnSub:"كورسات مجانية تأهّلك لوظائف تدريب الذكاء الاصطناعي.",
-      lAr:"بالعربي", lEn:"بالإنجليزي", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
+      lAr:"بالعربي", lEn:"بالإنجليزي", myAlerts:"تنبيهاتي", alNone:"مفيش تنبيهات لسه", alNoneSub:"اضغط على أي سعر في صفحة الأسعار، واكتب السعر اللي عاوز تتنبّه عنده.", alAdd:"ضيف تنبيه جديد", alCount:"%s تنبيه شغال",
+      alNotifOn:"الإشعارات: شغالة", alNotifOff:"الإشعارات: مقفولة · فعّلها", alNow:"دلوقتي %s", alLeft:"فاضل %s", alHit:"اتحقق", alHits:"اتحققت مؤخراً", alDeleted:"اتشال التنبيه", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
       alertSetInApp:"اتحفظ ✓ هتشوف التنبيه جوه التطبيق لما تفتحه (الإشعارات مش متاحة هنا)", alertFail:"معرفناش نحفظ التنبيه، جرّب تاني", free:"مجاني", staleData:"آخر تحديث %s — ممكن يكون فيه تأخير", tapChart:"اضغط على أي سعر تشوف الرسم وتعمل تنبيه" },
     en: { headlines:"Top headlines now", chartNo:"The chart appears once there's enough data for this range.", hiLo:"High %s · Low %s", r1d:"Day", r7d:"Week", r30d:"Month", r1y:"Year",
       alertH:"Alert me when the price…", above:"Goes above", below:"Drops below", setAlert:"Set alert", alertSet:"Done, we'll alert you ✓", alertDel:"Remove alert", alertOn:"Your alert: %s",
@@ -125,7 +126,8 @@
       cg21:"Gold 21K", cg24:"Gold 24K", cgp:"Gold pound", cusd:"US dollar", ceur:"Euro", csar:"Saudi riyal",
       cardJob:"AI-training job", cCompany:"Company", cPay:"Pay", cWhere:"Location", cRemote:"Remote", cardJobNote:"Work from home, paid in USD", cardJobCta:"Apply via the Mogaz app",
       aiSearch:"Search: Arabic, legal, medical, Mercor…", aiUpd:"List updated %s", learnH:"Learn AI for free", learnSub:"Free courses that prepare you for AI-training work.",
-      lAr:"Arabic", lEn:"English", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
+      lAr:"Arabic", lEn:"English", myAlerts:"My alerts", alNone:"No alerts yet", alNoneSub:"Tap any price on the Prices page and enter the level you want to be alerted at.", alAdd:"Add a new alert", alCount:"%s active alert(s)",
+      alNotifOn:"Notifications: on", alNotifOff:"Notifications: off · turn on", alNow:"Now %s", alLeft:"%s away", alHit:"Reached", alHits:"Recently triggered", alDeleted:"Alert removed", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
       alertSetInApp:"Saved ✓ You'll see the alert in the app when you open it (notifications aren't available here)", alertFail:"Couldn't save the alert, try again", free:"Free", staleData:"Updated %s — data may be delayed", tapChart:"Tap any price for its chart and alerts" }
   };
   Object.keys(I18N_X).forEach(function(l){ Object.keys(I18N_X[l]).forEach(function(k){ I18N[l][k] = I18N_X[l][k]; }); });
@@ -173,6 +175,7 @@
   qsa("[data-ico]").forEach(function(e){ e.insertAdjacentHTML("afterbegin", icon(e.getAttribute("data-ico"))); });
   $("btnRefresh").innerHTML = icon("refresh"); $("btnSettings").innerHTML = icon("gear");
   $("btnSaved").innerHTML = icon("bookmark") + '<i class="badge" id="savedBadge" hidden></i>';
+  $("btnAlerts").innerHTML = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg><i class="badge" id="alertsBadge" hidden></i>';
   qsa(".sico").forEach(function(e){ e.innerHTML = icon("search"); }); qsa(".qclr").forEach(function(e){ e.innerHTML = icon("x"); });
   $("fxSwap").innerHTML = icon("swap");
 
@@ -183,7 +186,7 @@
     qsa("[data-tp]").forEach(function(e){ e.placeholder = t(e.getAttribute("data-tp")); });
     qsa("[data-only]").forEach(function(e){ e.hidden = e.getAttribute("data-only") !== lang; });
     $("minuteH").innerHTML = icon("spark"); $("minuteH").appendChild(document.createTextNode(t("inMinute")));
-    [["btnSaved", "savedBtn"], ["btnSettings", "settingsBtn"], ["btnRefresh", "refreshBtn"], ["fxSwap", "swapCur"]].forEach(function(p){ $(p[0]).setAttribute("aria-label", t(p[1])); $(p[0]).title = t(p[1]); });
+    [["btnAlerts", "myAlerts"], ["btnSaved", "savedBtn"], ["btnSettings", "settingsBtn"], ["btnRefresh", "refreshBtn"], ["fxSwap", "swapCur"]].forEach(function(p){ $(p[0]).setAttribute("aria-label", t(p[1])); $(p[0]).title = t(p[1]); });
     $("navBar").setAttribute("aria-label", t("nav"));
   }
 
@@ -915,7 +918,7 @@
       var ic = el("span", "ai"); ic.innerHTML = icon("bell"); cur.appendChild(ic);
       cur.appendChild(el("span", "at", t("alertOn", parts.join(" · "))));
       var del = el("button", "linkbtn", t("alertDel")); del.type = "button";
-      del.addEventListener("click", function(){ alertsCfg(function(s2){ delete s2.targets[m.id]; }).then(showCur); }); cur.appendChild(del); }); }
+      del.addEventListener("click", function(){ alertsCfg(function(s2){ delete s2.targets[m.id]; }).then(function(){ showCur(); alertsBadge(); }); }); cur.appendChild(del); }); }
     // الضغط على الزرار مبيقفلش الكيبورد الأول، عشان الشاشة متتحركش والضغطة متضيعش
     go.addEventListener("mousedown", function(e){ e.preventDefault(); });
     go.addEventListener("click", function(){ save(); });
@@ -934,7 +937,7 @@
       busy = true; setBtn("busy");
       alertsCfg(function(s){ var x = s.targets[m.id] || {}; if (isFinite(A)) x.above = A; if (isFinite(B)) x.below = B; s.targets[m.id] = x; })
         .then(function(){
-          a.value = ""; bl.value = ""; a.blur(); bl.blur(); setBtn("ok"); showCur(true); track("alert-set/" + m.id, "تنبيه سعر");
+          a.value = ""; bl.value = ""; a.blur(); bl.blur(); setBtn("ok"); showCur(true); alertsBadge(); track("alert-set/" + m.id, "تنبيه سعر");
           setTimeout(function(){ setBtn(); busy = false; }, 2500);
           if (canNotify && Notification.permission === "granted") { regPeriodic(); return; }
           askPerm(true).then(function(ok){ if (ok) regPeriodic(); else note.hidden = false; });
@@ -976,7 +979,7 @@
     if (!window.MogazAlerts) return Promise.reject(new Error("no alerts"));
     return MogazAlerts.read().then(function(s){ fn(s); s.cfg.lang = lang; return MogazAlerts.write(s); });
   }
-  function runAlerts(d){ if (window.MogazAlerts) MogazAlerts.run(d, showNote).catch(function(){}); }
+  function runAlerts(d){ if (window.MogazAlerts) MogazAlerts.run(d, showNote).then(function(){ alertsBadge(); renderAlerts(); }).catch(function(){}); }
   function renderNotif(){
     if (!window.MogazAlerts) { $("notifBox").hidden = true; return; }
     MogazAlerts.read().then(function(s){
@@ -1086,6 +1089,64 @@
       .then(function(b){ showImg(b, x.title + " – " + (x.company || ""), x.ref && safe(x.url) ? x.url : "https://thiqa-systems.github.io/mogaz/?utm_source=share&utm_medium=job#jobs", "mogaz-job"); });
   }
   $("btnSharePrices").addEventListener("click", sharePrices);
+
+
+  // ---------- تنبيهاتي: كل التنبيهات المحفوظة في مكان واحد ----------
+  function alertsBadge(){
+    if (!window.MogazAlerts) return;
+    MogazAlerts.read().then(function(s){ var n = 0; Object.keys(s.targets).forEach(function(id){ var x = s.targets[id]; if (x.above != null) n++; if (x.below != null) n++; });
+      var b = $("alertsBadge"); b.hidden = !n; b.textContent = nf(n); }).catch(function(){});
+  }
+  function openAlerts(){ $("alWrap").hidden = false; renderAlerts(); track("my-alerts", "تنبيهاتي"); }
+  function closeAlerts(){ $("alWrap").hidden = true; }
+  function renderAlerts(){
+    if (!window.MogazAlerts || $("alWrap").hidden) return;
+    MogazAlerts.read().then(function(s){
+      var list = $("alList"), rows = []; list.textContent = "";
+      Object.keys(s.targets).forEach(function(id){ var x = s.targets[id]; ["above", "below"].forEach(function(k){ if (x[k] != null) rows.push({ id: id, k: k, v: x[k] }); }); });
+      $("alSub").textContent = rows.length ? t("alCount", nf(rows.length)) : "";
+      if (!rows.length){
+        var e = el("div", "al-empty"); e.innerHTML = icon("bell"); e.appendChild(el("b", null, t("alNone"))); e.appendChild(el("span", null, t("alNoneSub"))); list.appendChild(e);
+      }
+      rows.forEach(function(r){
+        var m = markets().filter(function(x){ return x.id === r.id; })[0];
+        var row = el("div", "al-row"); row.tabIndex = 0; row.setAttribute("role", "button");
+        var ic = el("span", "al-ic " + (r.k === "above" ? "up" : "dn"), r.k === "above" ? "▲" : "▼"); row.appendChild(ic);
+        var tt = el("span", "al-tt"); tt.appendChild(el("b", null, m ? mName(m).replace(EST, "") : r.id));
+        var c = el("span", "c", t(r.k) + " "); var bd = el("bdi", null, nf(r.v)); c.appendChild(bd); if (m) c.appendChild(document.createTextNode(" " + mUnit(m))); tt.appendChild(c);
+        if (m && isFinite(m.value)){
+          var gap = Math.abs(r.v - m.value) / m.value * 100;
+          tt.appendChild(el("small", null, t("alNow", nf(m.value)) + " · " + t("alLeft", gap.toFixed(1) + "%")));
+          var bar = el("div", "al-bar"), fill = el("i"); fill.style.width = Math.max(4, Math.min(100, 100 - gap * 10)) + "%"; bar.appendChild(fill); tt.appendChild(bar);
+        }
+        row.appendChild(tt);
+        var del = el("button", "al-del", "×"); del.type = "button"; del.setAttribute("aria-label", t("alertDel"));
+        del.addEventListener("click", function(e){ e.stopPropagation();
+          alertsCfg(function(s2){ var x = s2.targets[r.id]; if (x) { delete x[r.k]; if (x.above == null && x.below == null) delete s2.targets[r.id]; } })
+            .then(function(){ toast(t("alDeleted")); renderAlerts(); alertsBadge(); }); });
+        row.appendChild(del);
+        var open = function(){ closeAlerts(); openPx(r.id); };
+        row.addEventListener("click", open); row.addEventListener("keydown", function(e){ if (e.key === "Enter") open(); });
+        list.appendChild(row);
+      });
+      var hb = $("alHits"); hb.textContent = "";
+      if (s.hits && s.hits.length){
+        hb.appendChild(el("div", "al-h", t("alHits")));
+        s.hits.slice(0, 5).forEach(function(h){ var m = markets().filter(function(x){ return x.id === h.id; })[0];
+          var r = el("div", "al-hit"); r.appendChild(el("span", null, "✓ " + (m ? mName(m).replace(EST, "") : h.id) + " · " + t(h.k) + " " + nf(h.target)));
+          r.appendChild(el("span", null, ago(h.at))); hb.appendChild(r); });
+      }
+      var on = s.cfg.on && canNotify && Notification.permission === "granted";
+      $("alNotif").textContent = t(on ? "alNotifOn" : "alNotifOff");
+      $("alAdd").textContent = "＋ " + t("alAdd");
+    });
+  }
+  $("btnAlerts").addEventListener("click", openAlerts);
+  $("alBg").addEventListener("click", closeAlerts); $("alClose").addEventListener("click", closeAlerts);
+  $("alAdd").addEventListener("click", function(){ closeAlerts(); state.pt = "markets"; go("prices"); toast(t("tapChart"), 3500); });
+  $("alNotif").addEventListener("click", function(){ closeAlerts(); openSheet(true); setTimeout(function(){ var n = $("notifBox"); if (n) n.scrollIntoView({ block: "center", behavior: "smooth" }); }, 150); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeAlerts(); });
+  alertsBadge();
 
   function getJSON(f){ return fetch(f + "?t=" + Math.floor(Date.now() / 3600000), { cache: "no-cache" }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }); }
   function fetchData(manual){

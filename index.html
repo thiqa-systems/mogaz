@@ -59,7 +59,10 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
 .brand img{width:40px;height:40px;border-radius:11px;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .brand h1{font-family:var(--display);font-weight:700;font-size:23px;line-height:1.2;margin:0;white-space:nowrap}
-.icons{display:flex;gap:6px}
+.icons{display:flex;gap:6px;flex:none}
+.brand h1{overflow:hidden;text-overflow:ellipsis}
+@media (max-width:420px){.ibtn{width:36px;height:36px;border-radius:11px}.icons{gap:5px}.brand{gap:8px}.brand img{width:34px;height:34px;border-radius:10px}.brand h1{font-size:19px}}
+@media (max-width:340px){.brand h1{display:none}}
 .ibtn{width:40px;height:40px;border-radius:12px;border:0;background:rgba(255,255,255,.12);color:#fff;display:grid;place-items:center;cursor:pointer;position:relative}
 .ibtn:active{transform:scale(.95)}
 .ibtn.spin svg{animation:spin 1s linear infinite}
@@ -132,6 +135,22 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .alert-on{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--accent-soft);color:var(--ink);font-size:14px;font-weight:600}
 .alert-on .ai svg.i{width:18px;height:18px;color:var(--accent)}.alert-on .at{flex:1}
 .alert-on.flash{animation:pop .5s ease}@keyframes pop{0%{transform:scale(.96);opacity:.4}60%{transform:scale(1.02)}100%{transform:none;opacity:1}}
+.sheet.al{max-height:88vh;overflow:auto;overscroll-behavior:contain}
+.al-row{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);margin-bottom:10px;cursor:pointer}
+.al-row:active{background:var(--surface-2)}
+.al-ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none;font-size:18px;font-weight:700}
+.al-ic.up{background:var(--accent-soft);color:var(--accent)}.al-ic.dn{background:#F6E3DD;color:#B4452F}
+[data-theme="dark"] .al-ic.dn{background:#3A2320;color:#F08A6E}
+.al-tt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.al-tt b{font-size:15.5px}
+.al-tt .c{font-size:14px;font-weight:600}.al-tt .c bdi{font-variant-numeric:tabular-nums}
+.al-tt small{color:var(--muted);font-size:12.5px}
+.al-bar{height:5px;border-radius:3px;background:var(--surface-2);overflow:hidden;margin-top:4px}.al-bar i{display:block;height:100%;background:var(--accent);border-radius:3px}
+.al-del{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:20px;line-height:1;cursor:pointer;flex:none}
+.al-empty{text-align:center;padding:22px 10px;color:var(--muted)}.al-empty svg.i{width:44px;height:44px;color:var(--accent);opacity:.7}
+.al-empty b{display:block;color:var(--ink);font-size:16px;margin:8px 0 4px}
+.al-h{font-size:14px;color:var(--muted);font-weight:700;margin:6px 0 8px}
+.al-hit{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;padding:8px 2px;border-top:1px solid var(--line)}.al-hit span:last-child{color:var(--muted);white-space:nowrap}
+.al-foot{display:flex;flex-direction:column;gap:8px}
 .linkbtn{border:0;background:none;color:var(--accent);font-weight:700;cursor:pointer;padding:0;font:inherit;text-decoration:underline}
 .checks{display:flex;flex-direction:column;gap:8px;margin-top:10px}
 .sheet label.chk{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:500;font-size:14.5px;margin:0}
@@ -357,6 +376,7 @@ footer p{margin:0 0 6px}
     <div class="topbar">
       <div class="brand"><img src="icons/mogaz-192-v2.png" alt="" width="40" height="40"><h1 data-t="app"></h1></div>
       <div class="icons">
+        <button class="ibtn" id="btnAlerts" type="button"></button>
         <button class="ibtn" id="btnSaved" type="button"></button>
         <button class="ibtn" id="btnSettings" type="button"></button>
         <button class="ibtn" id="btnRefresh" type="button"></button>
@@ -547,7 +567,7 @@ footer p{margin:0 0 6px}
       <div class="checks" id="notifOpts" hidden><label class="chk"><input type="checkbox" id="nJobs"><span data-t="notifJobs"></span></label><label class="chk"><input type="checkbox" id="nMoves"><span data-t="notifMoves"></span></label></div>
       <p class="fine" id="notifNote" style="margin:8px 0 0"></p></div>
     <p class="fine" data-t="langNote"></p>
-    <p class="fine" style="margin:0;opacity:.6">v17</p>
+    <p class="fine" style="margin:0;opacity:.6">v18</p>
   </div>
 </div>
 <div id="pxWrap" hidden>
@@ -562,6 +582,16 @@ footer p{margin:0 0 6px}
     <button class="pillbtn wide" id="pxShare" type="button"><span data-t="sharePrices"></span></button>
   </div>
 </div>
+<div id="alWrap" hidden>
+  <div class="sheet-bg" id="alBg"></div>
+  <div class="sheet al" role="dialog" aria-modal="true" aria-labelledby="alH">
+    <div class="grab"></div>
+    <div class="px-top"><div><h2 id="alH" data-t="myAlerts"></h2><p class="sub" id="alSub"></p></div><button class="xbtn" id="alClose" type="button" aria-label="×">×</button></div>
+    <div id="alList"></div>
+    <div id="alHits"></div>
+    <div class="al-foot"><button class="pillbtn wide" id="alAdd" type="button"></button><button class="pillbtn wide" id="alNotif" type="button"></button></div>
+  </div>
+</div>
 <div id="imgWrap" hidden>
   <div class="sheet-bg" id="imgBg"></div>
   <div class="sheet img" role="dialog" aria-modal="true">
@@ -572,8 +602,8 @@ footer p{margin:0 0 6px}
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="alerts.js?v=17" defer></script>
-<script src="app.js?v=17" defer></script>
+<script src="alerts.js?v=18" defer></script>
+<script src="app.js?v=18" defer></script>
 <script data-goatcounter="https://mogaz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

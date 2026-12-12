@@ -40,6 +40,7 @@
         if (hit) {
           out.push({ tag: "t-" + id + k, url: "./#prices", title: en ? nm(id) + (k === "above" ? " reached " : " fell to ") + fmt(v) : nm(id) + (k === "above" ? " وصل " : " نزل لـ ") + fmt(v),
             body: en ? "Your alert at " + fmt(t[k]) + " was hit. Open Mogaz for details." : "التنبيه اللي حطيته عند " + fmt(t[k]) + " اتحقق. افتح موجز للتفاصيل." });
+          s.hits = [{ id: id, k: k, target: t[k], value: v, at: new Date().toISOString() }].concat(s.hits || []).slice(0, 15);
           delete t[k]; // تنبيه لمرة واحدة
         }
       });
