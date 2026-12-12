@@ -324,7 +324,7 @@ async function main() {
   try {
     if (dueAuto("aijobs", 0.45)) {
       const r = await fetchAiJobs(console.log, prev.aiJobs?.items, nowIso);
-      if (r.items.length) aiJobs = { at: nowIso, items: r.items, counts: r.counts };
+      if (r.items.length) aiJobs = { at: nowIso, items: r.items, companies: r.companies, counts: r.counts };
       autoStatus.aijobs = { ok: !!r.items.length, at: nowIso, ...r.counts, errors: r.errors };
     }
   } catch (e) { autoStatus.aijobs = { ok: false, at: nowIso, error: String(e.message || e) }; console.warn("AI jobs failed:", e.message); }

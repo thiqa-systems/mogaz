@@ -123,7 +123,10 @@
       hChrome:"لو مش لاقيها: افتح كروم ← ⋮ ← «الإعدادات» ← «إعدادات الموقع» ← «الإشعارات» ← شغّل «يمكن للمواقع أن تطلب…» واقفل «استخدام رسائل أكثر هدوءًا»، ولو لقيت thiqa-systems.github.io في «محظور» خليه «مسموح»",
       alNotifApp:"التنبيهات: جوه التطبيق بس · اسمح بالإشعارات", notifAsking:"بنسأل الموبايل…", notifRetry:"خلصت الخطوات؟ جرّب تاني", diag:"حالة الإذن",
       notifQuiet:"الموبايل منع رسالة السماح ومظهرهاش. اسمح بالإشعارات بإيدك:", hAndApp2:"لو مش لاقيها: اضغط ضغطة طويلة على أيقونة موجز ← «معلومات التطبيق» ← «الإشعارات» ← شغّلها",
-      notifTest:"🔔 جرّب إشعار دلوقتي", testTitle:"موجز: الإشعارات شغالة ✓", testBody:"هيوصلك تنبيه زي ده لما السعر يوصل للي حددته أو تنزل وظيفة AI عربية جديدة.", testSent:"اتبعت إشعار تجريبي، بص فوق في الموبايل", testFail:"الإشعار موصلش، اتأكد إن إشعارات موجز مسموحة", skin:"التصميم", catAll:"الكل", catPov:"🥽 تصوير من الرأس", catVoice:"🎙️ صوت", catMedia:"📷 تصوير وفيديو", catEval:"✍️ تقييم وكتابة", catExpert:"🎓 خبراء",
+      notifTest:"🔔 جرّب إشعار دلوقتي", testTitle:"موجز: الإشعارات شغالة ✓", testBody:"هيوصلك تنبيه زي ده لما السعر يوصل للي حددته أو تنزل وظيفة AI عربية جديدة.", testSent:"اتبعت إشعار تجريبي، بص فوق في الموبايل", testFail:"الإشعار موصلش، اتأكد إن إشعارات موجز مسموحة", skin:"التصميم", aiSubJobs:"الوظايف", aiSubCos:"الشركات", aiSubLearn:"اتعلم", fltBtn:"فلاتر", fltClear:"مسح الفلاتر", fltWhere:"المكان", whereAr:"بالعربي أو متاحة في مصر", whereEg:"مصر بس", whereRemote:"عن بُعد للجميع", whereAll:"الكل",
+      fltWhen:"اتنشرت", whenAll:"أي وقت", when1:"آخر 24 ساعة", when7:"آخر أسبوع", fltSort:"الترتيب", sortNew:"الأحدث", sortCo:"حسب الشركة", fltCo:"الشركة", coAll:"كل الشركات",
+      fltNone:"مفيش وظايف بالفلاتر دي دلوقتي. جرّب تشيل فلتر.", coJobs:"%s وظيفة مفتوحة", coJobsAr:"%s بالعربي", cosSub:"%s شركة لتدريب الذكاء الاصطناعي. اضغط على أي شركة تفتح موقعها، أو على عدد الوظايف تشوف المفتوح عندها.",
+      coAuto:"وظايفها المفتوحة بتظهر في التطبيق لوحدها كل نص ساعة.", coSearch:"ابحث عن شركة: Mercor، Appen، Perle…", seeCos:"شوف كل شركات التدريب ←", catAll:"الكل", catPov:"🥽 تصوير من الرأس", catVoice:"🎙️ صوت", catMedia:"📷 تصوير وفيديو", catEval:"✍️ تقييم وكتابة", catExpert:"🎓 خبراء",
       catNote_voice:"تسجيل صوتك بلهجتك، وتفريغ تسجيلات، ومحادثات وأداء صوتي. محتاج مكان هادي وسماعة، وأغلبها من الموبايل.",
       catNote_media:"تصوير صور أو فيديوهات قصيرة بموبايلك لتدريب أنظمة الرؤية. اقرا الشروط كويس، ومتصوّرش حد من غير إذنه.",
       catNote_pov:"بتثبّت موبايلك على حزام للرأس وتصوّر اللي بتعمله من منظورك (طبخ، تنضيف، شغل إيديك)، والفيديوهات بتعلّم الروبوتات إزاي البني آدم بيتحرك. محتاج موبايل حديث، وتصوّر بالعرض والإيدين باينة. وماتصوّرش وشوش ناس أو ورق شخصي.",
@@ -151,7 +154,10 @@
       hChrome:"Can't find it? Chrome → ⋮ → Settings → Site settings → Notifications → turn on “Sites can ask…”, turn off “Use quieter messaging”, and move thiqa-systems.github.io from Blocked to Allowed",
       alNotifApp:"Alerts: in-app only · allow notifications", notifAsking:"Asking your phone…", notifRetry:"Done the steps? Try again", diag:"Permission",
       notifQuiet:"Your phone blocked the permission prompt. Allow notifications manually:", hAndApp2:"Can't find it? Long-press the Mogaz icon → App info → Notifications → turn on",
-      notifTest:"🔔 Send a test notification", testTitle:"Mogaz: notifications work ✓", testBody:"You'll get alerts like this when a price hits your level or a new Arabic AI role appears.", testSent:"Test sent — check your notifications", testFail:"It didn't arrive; make sure Mogaz notifications are allowed", skin:"Design", catAll:"All", catPov:"🥽 Head-mounted video", catVoice:"🎙️ Voice", catMedia:"📷 Photo & video", catEval:"✍️ Evaluation & writing", catExpert:"🎓 Experts",
+      notifTest:"🔔 Send a test notification", testTitle:"Mogaz: notifications work ✓", testBody:"You'll get alerts like this when a price hits your level or a new Arabic AI role appears.", testSent:"Test sent — check your notifications", testFail:"It didn't arrive; make sure Mogaz notifications are allowed", skin:"Design", aiSubJobs:"Jobs", aiSubCos:"Companies", aiSubLearn:"Learn", fltBtn:"Filters", fltClear:"Clear filters", fltWhere:"Location", whereAr:"Arabic or open in Egypt", whereEg:"Egypt only", whereRemote:"Global remote", whereAll:"All",
+      fltWhen:"Posted", whenAll:"Any time", when1:"Last 24 hours", when7:"Last week", fltSort:"Sort", sortNew:"Newest", sortCo:"By company", fltCo:"Company", coAll:"All companies",
+      fltNone:"No roles match these filters right now. Try removing one.", coJobs:"%s open roles", coJobsAr:"%s in Arabic", cosSub:"%s AI-training companies. Tap a company to open its site, or the role count to see its openings.",
+      coAuto:"Its open roles appear in the app automatically every 30 minutes.", coSearch:"Search companies: Mercor, Appen, Perle…", seeCos:"See all training companies →", catAll:"All", catPov:"🥽 Head-mounted video", catVoice:"🎙️ Voice", catMedia:"📷 Photo & video", catEval:"✍️ Evaluation & writing", catExpert:"🎓 Experts",
       catNote_voice:"Record your voice in your dialect, transcribe recordings, conversations and voice acting. You need a quiet place and headphones; most work runs on your phone.",
       catNote_media:"Take photos or short videos with your phone to train vision systems. Read the terms carefully and never film anyone without consent.",
       catNote_pov:"Mount your phone on a head strap and film what you do from your own point of view (cooking, cleaning, hands-on work); the videos teach robots how people move. You need a recent phone, landscape framing with your hands in view, and never film other people's faces or private papers.",
@@ -575,7 +581,6 @@
   bindSearch($("aiq"), "aiQ", function(){ if (state.jobs) renderAiJobs(state.jobs); });
 
   // ---------- وظائف تدريب الذكاء الاصطناعي ----------
-  state.aiF = "ar";
   var LOGO = { "Meridial (Invisible)": "meridial", "Welo Data": "welo", "Mercor": "mercor", "Scale AI": "scale", "Prolific": "prolific", "Toloka": "toloka",
     "Invisible": "invisible", "Turing": "turing", "Handshake AI": "handshake", "micro1": "micro1", "Begun": "begun", "Outlier": "outlier", "DataAnnotation": "dataannotation", "OpenTrain AI": "opentrain", "Appen (CrowdGen)": "appen", "Babel Audio": "babel" };
   function logoEl(key, name, cls){
@@ -586,31 +591,95 @@
     return w;
   }
   function refBadge(){ var b = el("i", "refb", t("refTag")); b.dir = lang === "en" ? "ltr" : "rtl"; return b; }
+  // ---------- تدريب AI: 3 أقسام (الوظايف / الشركات / اتعلم) + فلاتر ----------
+  var AIF_DEF = { where: "ar", co: "", when: "all", sort: "new" };
+  state.aiFlt = state.aiFlt || JSON.parse(JSON.stringify(AIF_DEF));
+  var EG_RE = /egypt|cairo|alexandria|مصر|egyptian|sa'?idi/i;
+  function aiFltCount(){ var f = state.aiFlt, n = 0; Object.keys(AIF_DEF).forEach(function(k){ if (f[k] !== AIF_DEF[k]) n++; }); return n; }
   function renderAiJobs(J){
     var box = $("jobsAi"); box.textContent = "";
-    var A = J.aiTraining || {};
-    var intro = el("div", "card intro"), ip = el("p", null, L(A.intro)); ip.style.margin = "0"; intro.appendChild(ip); box.appendChild(intro);
+    var A = J.aiTraining || {}, f = state.aiFlt, sub = state.aiSub || "jobs";
+    var AJ = state.data && state.data.aiJobs, items = (AJ && AJ.items) || [];
+    var plats = A.platforms || [];
+    var platNames = {}; plats.forEach(function(p){ platNames[p.name] = 1; });
+    var autoCos = ((AJ && AJ.companies) || []).filter(function(c){ return !platNames[c.name]; });
+    $("aiq").closest("label").hidden = sub === "learn";
+    $("aiq").placeholder = t(sub === "cos" ? "coSearch" : "aiSearch");
 
-    // تصنيف الوظايف: صوت / تصوير وفيديو / تقييم وكتابة / خبراء
+    // الأقسام
+    var tabs = el("div", "seg aisub");
+    [["jobs", t("aiSubJobs")], ["cos", t("aiSubCos") + " (" + nf(plats.length + autoCos.length) + ")"], ["learn", t("aiSubLearn")]].forEach(function(p){
+      var b = el("button", null, p[1]); b.type = "button"; b.setAttribute("aria-pressed", sub === p[0] ? "true" : "false");
+      b.addEventListener("click", function(){ state.aiSub = p[0]; renderAiJobs(J); window.scrollTo(0, Math.min(window.scrollY, $("jobsAi").getBoundingClientRect().top + window.scrollY - 140)); track("ai-sub/" + p[0], "قسم تدريب AI"); });
+      tabs.appendChild(b); });
+    box.appendChild(tabs);
+
+    var aq = norm((state.aiQ || "").trim());
     var cat = state.aiCat || "all";
-    var cats = el("div", "chips aicats"); cats.setAttribute("role", "group");
-    [["all", "catAll"], ["pov", "catPov"], ["voice", "catVoice"], ["media", "catMedia"], ["eval", "catEval"], ["expert", "catExpert"]].forEach(function(p){
-      var b = el("button", "chip", t(p[1])); b.type = "button"; b.setAttribute("aria-pressed", cat === p[0] ? "true" : "false");
-      b.addEventListener("click", function(){ state.aiCat = p[0]; renderAiJobs(J); track("ai-cat/" + p[0], "تصنيف وظايف AI"); }); cats.appendChild(b); });
-    box.appendChild(cats);
     var inCat = function(x){ return cat === "all" || (x.cat || "eval") === cat; };
     var CATL = { pov: "catPov", voice: "catVoice", media: "catMedia", expert: "catExpert" };
-    if (cat !== "all" && t("catNote_" + cat) !== "catNote_" + cat) box.appendChild(el("p", "fine cat-note", t("catNote_" + cat)));
+    function catChips(){
+      var cats = el("div", "chips aicats"); cats.setAttribute("role", "group");
+      [["all", "catAll"], ["pov", "catPov"], ["voice", "catVoice"], ["media", "catMedia"], ["eval", "catEval"], ["expert", "catExpert"]].forEach(function(p){
+        var b = el("button", "chip", t(p[1])); b.type = "button"; b.setAttribute("aria-pressed", cat === p[0] ? "true" : "false");
+        b.addEventListener("click", function(){ state.aiCat = p[0]; renderAiJobs(J); track("ai-cat/" + p[0], "تصنيف وظايف AI"); }); cats.appendChild(b); });
+      box.appendChild(cats);
+      if (cat !== "all" && t("catNote_" + cat) !== "catNote_" + cat) box.appendChild(el("p", "fine cat-note", t("catNote_" + cat)));
+    }
 
-    // وظائف مختارة (روابط إحالة)
-    var aq = norm((state.aiQ || "").trim());
-    var hit = function(x){ return !aq || norm(x.title + " " + (x.company || "") + " " + (x.loc || "") + " " + (x.pay || "")).indexOf(aq) >= 0; };
+    if (sub === "learn"){ renderLearn(A, box); aiFooter(A, box); return; }
+    if (sub === "cos"){ catChips(); renderCos(J, A, plats, autoCos, items, aq, cat, box); aiFooter(A, box); return; }
+
+    // ===== الوظايف =====
+    var intro = el("div", "card intro"), ip = el("p", null, L(A.intro)); ip.style.margin = "0"; intro.appendChild(ip); box.appendChild(intro);
+    catChips();
+
+    // شريط الفلاتر
+    var fb = el("div", "fltbar"), fbtn = el("button", "pillbtn fltbtn"); fbtn.type = "button";
+    var nF = aiFltCount(); fbtn.innerHTML = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>';
+    fbtn.appendChild(document.createTextNode(t("fltBtn") + (nF ? " (" + nf(nF) + ")" : ""))); fbtn.setAttribute("aria-expanded", state.aiFltOpen ? "true" : "false");
+    fbtn.addEventListener("click", function(){ state.aiFltOpen = !state.aiFltOpen; renderAiJobs(J); });
+    fb.appendChild(fbtn);
+    if (nF){ var clr = el("button", "linkbtn", t("fltClear")); clr.type = "button"; clr.addEventListener("click", function(){ state.aiFlt = JSON.parse(JSON.stringify(AIF_DEF)); renderAiJobs(J); }); fb.appendChild(clr); }
+    box.appendChild(fb);
+
+    var allCos = {}; items.forEach(function(x){ allCos[x.company] = (allCos[x.company] || 0) + 1; }); (A.featured || []).forEach(function(x){ allCos[x.company] = (allCos[x.company] || 0) + 1; });
+    if (state.aiFltOpen){
+      var pn = el("div", "card fltpanel");
+      function grp(label, key, opts){
+        var g = el("div", "fltg"); g.appendChild(el("b", null, t(label))); var ch = el("div", "chips wrapc");
+        opts.forEach(function(o){ var b = el("button", "chip", o[1]); b.type = "button"; b.setAttribute("aria-pressed", f[key] === o[0] ? "true" : "false");
+          b.addEventListener("click", function(){ f[key] = o[0]; renderAiJobs(J); track("ai-flt/" + key, "فلتر وظايف AI"); }); ch.appendChild(b); });
+        g.appendChild(ch); pn.appendChild(g);
+      }
+      grp("fltWhere", "where", [["ar", t("whereAr")], ["eg", t("whereEg")], ["remote", t("whereRemote")], ["all", t("whereAll")]]);
+      grp("fltWhen", "when", [["all", t("whenAll")], ["1", t("when1")], ["7", t("when7")]]);
+      grp("fltSort", "sort", [["new", t("sortNew")], ["co", t("sortCo")]]);
+      grp("fltCo", "co", [["", t("coAll")]].concat(Object.keys(allCos).sort().map(function(c){ return [c, c + " · " + nf(allCos[c])]; })));
+      box.appendChild(pn);
+    }
+
     var isNewJob = function(x){ return x.seen && Date.now() - Date.parse(x.seen) < 24 * 3600e3; };
+    function pass(x, featured){
+      if (aq && norm(x.title + " " + (x.company || "") + " " + (x.loc || "") + " " + (x.pay || "")).indexOf(aq) < 0) return false;
+      if (!inCat(x)) return false;
+      if (f.co && x.company !== f.co) return false;
+      var ar = featured ? x.arabic !== false : x.arabic;
+      if (f.where === "ar" && !ar && !aq) return false;
+      if (f.where === "remote" && ar) return false;
+      if (f.where === "eg" && !(EG_RE.test((x.title || "") + " " + (x.loc || "")) || (featured && ar))) return false;
+      if (f.when !== "all"){ var ts = Date.parse(x.seen || x.date || ""); if (!ts || Date.now() - ts > (+f.when) * 86400e3) return false; }
+      return true;
+    }
+    function sorter(a, b){ return f.sort === "co" ? String(a.company).localeCompare(String(b.company)) : (Date.parse(b.seen || b.date || 0) || 0) - (Date.parse(a.seen || a.date || 0) || 0); }
     function shareBtn(x){ var b = el("button", "jshare"); b.type = "button"; b.innerHTML = icon("image"); b.setAttribute("aria-label", t("shareImg")); b.title = t("shareImg");
       b.addEventListener("click", function(e){ e.preventDefault(); e.stopPropagation(); shareJob(x); }); return b; }
     function jobRow(a, x){ var w = el("div", "ajw"); w.appendChild(a); w.appendChild(shareBtn(x)); return w; }
-    var F = (A.featured || []).filter(function(x){ return safe(x.url) && hit(x) && inCat(x); }), Fh = [];
+
+    var F = (A.featured || []).filter(function(x){ return safe(x.url) && pass(x, true); }), Fh = [];
+    if (f.when !== "all") F = [];
     var featUrls = {}; (A.featured || []).forEach(function(x){ featUrls[x.url] = 1; });
+    if (f.sort === "co") F.sort(sorter);
     if (F.length){
       var fc = el("div", "card group"), fh = el("h2", "h2"); fh.innerHTML = icon("spark"); fh.appendChild(document.createTextNode(t("aiFeatH"))); fc.appendChild(fh);
       Fh = JOBS_LOCKED ? F.slice(PREVIEW) : []; if (JOBS_LOCKED) F = F.slice(0, PREVIEW);
@@ -623,16 +692,11 @@
       box.appendChild(fc);
     }
 
-    var AJ = state.data && state.data.aiJobs, items = (AJ && AJ.items) || [];
     var c = el("div", "card group"), h = el("h2", "h2"); h.innerHTML = icon("brief"); h.appendChild(document.createTextNode(t("aiOpenH"))); c.appendChild(h);
-    var sg = el("div", "seg"); sg.style.margin = "4px 16px 8px";
-    [["ar", "aiAr"], ["all", "aiAll"]].forEach(function(p){ var b = el("button", null, t(p[1])); b.type = "button"; b.setAttribute("aria-pressed", state.aiF === p[0] ? "true" : "false");
-      b.addEventListener("click", function(){ state.aiF = p[0]; renderAiJobs(J); }); sg.appendChild(b); });
-    c.appendChild(sg);
-    // مع البحث: بندوّر في كل الوظائف (عربي وعالمي)
-    var list = items.filter(function(x){ return aq || (state.aiF === "ar" ? x.arabic : !x.arabic); }).filter(function(x){ return safe(x.url) && hit(x) && inCat(x) && !featUrls[x.url]; });
-    sg.hidden = !!aq;
-    c.appendChild(el("p", "sub gsub", (list.length ? t("aiCount", nf(list.length)) : aq ? t("noResults", state.aiQ.trim()) : t("aiEmpty")) + (AJ && AJ.at ? " · " + t("aiUpd", ago(AJ.at)) : "")));
+    var list = items.filter(function(x){ return safe(x.url) && !featUrls[x.url] && pass(x, false); }).sort(sorter);
+    if (f.sort === "new") list.sort(function(a, b){ return (b.arabic - a.arabic) || sorter(a, b); });
+    var total = list.length;
+    c.appendChild(el("p", "sub gsub", (total ? t("aiCount", nf(total)) : aq ? t("noResults", state.aiQ.trim()) : t(aiFltCount() || cat !== "all" ? "fltNone" : "aiEmpty")) + (AJ && AJ.at ? " · " + t("aiUpd", ago(AJ.at)) : "")));
     var hiddenAi = JOBS_LOCKED ? list.slice(PREVIEW) : [];
     if (JOBS_LOCKED) list = list.slice(0, PREVIEW);
     list.forEach(function(x){
@@ -644,31 +708,57 @@
     box.appendChild(c);
     var lockedN = hiddenAi.length + Fh.length;
     if (lockedN){ box.appendChild(blurRows(hiddenAi)); box.appendChild(lockCard(lockedN)); }
+    var more = el("button", "pillbtn wide"); more.type = "button"; more.textContent = t("seeCos");
+    more.addEventListener("click", function(){ state.aiSub = "cos"; renderAiJobs(J); }); box.appendChild(more);
+    aiFooter(A, box);
+  }
 
-    if (A.platforms){
-      var pc = el("div", "card group"); pc.appendChild(el("h2", "h2", t("aiPlatH")));
-      A.platforms.filter(function(p){ return cat === "all" || !p.tags || p.tags.indexOf(cat) >= 0; }).forEach(function(p){
-        var wrap = el("div", "platw"), a = link(p.url, "plat"), tt = el("span", "tt"), nm = el("b", null, p.name);
-        if (p.ref) nm.appendChild(refBadge());
-        tt.appendChild(nm); tt.appendChild(el("span", null, L(p))); var g = el("span", "go"); g.innerHTML = icon("link");
-        a.appendChild(logoEl(p.logo, p.name, "ico logo")); a.appendChild(tt); a.appendChild(g); wrap.appendChild(a);
-        if (p.domains && p.domains.length){ var ds = el("div", "pills doms");
-          p.domains.forEach(function(d){ if (safe(d.url)) ds.appendChild(link(d.url, "pill", L(d))); }); wrap.appendChild(ds); }
-        pc.appendChild(wrap);
-      });
-      box.appendChild(pc);
-    }
-    if (A.learn && A.learn.length){
-      var lc = el("div", "card group"), lh = el("h2", "h2"); lh.innerHTML = icon("spark"); lh.appendChild(document.createTextNode(t("learnH"))); lc.appendChild(lh);
-      lc.appendChild(el("p", "sub gsub", t("learnSub")));
-      A.learn.forEach(function(p){ if (!safe(p.url)) return;
-        var a = link(p.url, "plat"), ic = el("span", "ico"); ic.innerHTML = icon("spark");
-        var tt = el("span", "tt"), nm = el("b", null, lang === "en" ? p.en_name || p.name : p.name);
-        nm.appendChild(el("i", "lang-tag", t(p.lang === "ar" ? "lAr" : "lEn"))); if (p.ref) nm.appendChild(refBadge());
-        tt.appendChild(nm); tt.appendChild(el("span", null, L(p))); var g = el("span", "go"); g.innerHTML = icon("link");
-        a.appendChild(ic); a.appendChild(tt); a.appendChild(g); lc.appendChild(a); });
-      box.appendChild(lc);
-    }
+  // كل شركات التدريب في قسم واحد
+  function renderCos(J, A, plats, autoCos, items, aq, cat, box){
+    var counts = {}, countsAr = {};
+    items.forEach(function(x){ counts[x.company] = (counts[x.company] || 0) + 1; if (x.arabic) countsAr[x.company] = (countsAr[x.company] || 0) + 1; });
+    (((state.data && state.data.aiJobs) || {}).companies || []).forEach(function(c){ counts[c.name] = Math.max(counts[c.name] || 0, c.n); countsAr[c.name] = Math.max(countsAr[c.name] || 0, c.ar); });
+    var TAGL = { pov: "catPov", voice: "catVoice", media: "catMedia", eval: "catEval", expert: "catExpert" };
+    var rows = plats.map(function(p){ return p; }).concat(autoCos.map(function(c){ return { name: c.name, url: c.url, auto: true }; }));
+    rows = rows.filter(function(p){ return (cat === "all" || !p.tags || p.tags.indexOf(cat) >= 0 || (p.auto && cat === "all")) && (!aq || norm(p.name + " " + L(p) || "").indexOf(aq) >= 0); });
+    if (cat !== "all") rows = rows.filter(function(p){ return !p.auto; });
+    var pc = el("div", "card group"), hh = el("h2", "h2"); hh.innerHTML = icon("brief"); hh.appendChild(document.createTextNode(t("aiPlatH"))); pc.appendChild(hh);
+    pc.appendChild(el("p", "sub gsub", t("cosSub", nf(rows.length))));
+    rows.forEach(function(p){
+      if (!safe(p.url)) return;
+      var wrap = el("div", "platw coc"), a = link(p.url, "plat"), tt = el("span", "tt"), nm = el("b", null, p.name);
+      if (p.ref) nm.appendChild(refBadge());
+      tt.appendChild(nm);
+      tt.appendChild(el("span", null, p.auto ? t("coAuto") : L(p)));
+      if (p.tags && p.tags.length){ var tg = el("span", "cotags"); p.tags.forEach(function(x){ if (TAGL[x]) tg.appendChild(el("i", "cat-tag", t(TAGL[x]))); }); tt.appendChild(tg); }
+      var g = el("span", "go"); g.innerHTML = icon("link");
+      a.appendChild(logoEl(p.logo, p.name, "ico logo")); a.appendChild(tt); a.appendChild(g); wrap.appendChild(a);
+      if (p.domains && p.domains.length){ var ds = el("div", "pills doms");
+        p.domains.forEach(function(d){ if (safe(d.url)) ds.appendChild(link(d.url, "pill", L(d))); }); wrap.appendChild(ds); }
+      var n = counts[p.name] || 0, nar = countsAr[p.name] || 0;
+      if (n){
+        var jb = el("button", "cojobs"); jb.type = "button";
+        jb.textContent = t("coJobs", nf(n)) + (nar ? " · " + t("coJobsAr", nf(nar)) : "") + " ←";
+        jb.addEventListener("click", function(){ state.aiSub = "jobs"; state.aiFlt.co = p.name; state.aiFlt.where = nar ? "ar" : "all"; state.aiCat = "all"; state.aiQ = ""; $("aiq").value = ""; renderAiJobs(J); track("co-jobs", "وظايف شركة"); });
+        wrap.appendChild(jb);
+      }
+      pc.appendChild(wrap);
+    });
+    box.appendChild(pc);
+  }
+  function renderLearn(A, box){
+    if (!A.learn || !A.learn.length) return;
+    var lc = el("div", "card group"), lh = el("h2", "h2"); lh.innerHTML = icon("spark"); lh.appendChild(document.createTextNode(t("learnH"))); lc.appendChild(lh);
+    lc.appendChild(el("p", "sub gsub", t("learnSub")));
+    A.learn.forEach(function(p){ if (!safe(p.url)) return;
+      var a = link(p.url, "plat"), ic = el("span", "ico"); ic.innerHTML = icon("spark");
+      var tt = el("span", "tt"), nm = el("b", null, lang === "en" ? p.en_name || p.name : p.name);
+      nm.appendChild(el("i", "lang-tag", t(p.lang === "ar" ? "lAr" : "lEn"))); if (p.ref) nm.appendChild(refBadge());
+      tt.appendChild(nm); tt.appendChild(el("span", null, L(p))); var g = el("span", "go"); g.innerHTML = icon("link");
+      a.appendChild(ic); a.appendChild(tt); a.appendChild(g); lc.appendChild(a); });
+    box.appendChild(lc);
+  }
+  function aiFooter(A, box){
     if (A.disclosure) box.appendChild(el("p", "fine", L(A.disclosure)));
     if (A.tips){ var tc = el("div", "card calc"), th = el("h3"); th.innerHTML = icon("shield"); th.appendChild(document.createTextNode(t("aiTipsH"))); tc.appendChild(th);
       var ul = el("ul", "tips"); L(A.tips).forEach(function(x){ ul.appendChild(el("li", null, x)); }); tc.appendChild(ul); box.appendChild(tc); }

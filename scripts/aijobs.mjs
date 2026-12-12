@@ -43,6 +43,13 @@ function boardUrl(kind, org) {
   if (kind === "rippling") return `https://api.rippling.com/platform/api/ats/v1/board/${org}/jobs`;
   return `https://api.ashbyhq.com/posting-api/job-board/${org}`;
 }
+export function boardPage(kind, org) {
+  if (kind === "gh") return `https://job-boards.greenhouse.io/${org}`;
+  if (kind === "lever") return `https://jobs.lever.co/${org}`;
+  if (kind === "levereu") return `https://jobs.eu.lever.co/${org}`;
+  if (kind === "rippling") return `https://ats.rippling.com/${org}/jobs`;
+  return `https://jobs.ashbyhq.com/${org}`;
+}
 function normalize(kind, j) {
   if (kind === "gh") return { title: j.title, loc: j.location?.name || "", url: j.absolute_url, date: j.updated_at };
   if (kind === "lever" || kind === "levereu") return { title: j.text, loc: j.categories?.location || (j.workplaceType === "remote" ? "Remote" : ""), url: j.hostedUrl, date: j.createdAt ? new Date(j.createdAt).toISOString() : null };
@@ -88,5 +95,9 @@ export async function fetchAiJobs(log = console.log, prevItems = [], now = new D
   const hadSeen = (prevItems || []).some((x) => x.seen), prevUrls = new Set((prevItems || []).map((x) => x.url));
   items.forEach((x) => { x.cat = jobCat(x.title); x.seen = seenBefore.get(x.url) || (hadSeen && !prevUrls.has(x.url) ? now : x.date || now); });
   const arabic = items.filter((x) => x.arabic).slice(0, 40), other = items.filter((x) => !x.arabic).slice(0, 40);
-  return { items: [...arabic, ...other], counts: { arabic: items.filter((x) => x.arabic).length, total: items.length }, errors };
+  // قائمة الشركات: رابط صفحة وظايفها وعدد المفتوح عندها (كله، والعربي)
+  const companies = BOARDS.map(([kind, org, company]) => ({ name: company, url: boardPage(kind, org),
+    n: items.filter((x) => x.company === company).length, ar: items.filter((x) => x.company === company && x.arabic).length }))
+    .filter((c) => !errors.includes(c.name));
+  return { items: [...arabic, ...other], companies, counts: { arabic: items.filter((x) => x.arabic).length, total: items.length }, errors };
 }
