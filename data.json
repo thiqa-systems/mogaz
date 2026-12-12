@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:15:31.091Z",
+ "updated": "2026-12-12T03:25:30.630Z",
  "minute": [
   "تشهد الأسواق المحلية في مصر متابعة لتطورات أسعار الذهب والدولار وأسعار بعض السلع الأساسية مثل البطاطس، إلى جانب ترقب أحداث البورصة المصرية.",
   "وعلى الصعيد الدولي، أقر مجلس الشيوخ الأمريكي تمويلاً مؤقتاً لتجنب الإغلاق الحكومي، فيما تلقت ناقلة ضربة بمقذوف قرب مضيق هرمز.",
@@ -9,7 +9,9 @@
   "at": "2026-12-12T03:05:30.860Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-12T03:25:30.630Z"
  },
  "markets": [
   {
@@ -174,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47426,
-   "change": 1.17,
-   "asOf": "2026-12-12T03:15:30.000Z",
+   "value": 47385,
+   "change": 1.08,
+   "asOf": "2026-12-12T03:25:36.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -362,7 +364,7 @@
    "prev": 13.1,
    "month": 10,
    "at": "2026-12-10T07:51:08.384Z",
-   "checked": "2026-12-12T01:25:14.459Z",
+   "checked": "2026-12-12T03:25:38.809Z",
    "sources": [
     "العربية",
     "معلومات مباشر",
@@ -374,7 +376,7 @@
    "prev": null,
    "month": 9,
    "at": "2026-12-10T16:02:24.402Z",
-   "checked": "2026-12-12T01:25:14.459Z",
+   "checked": "2026-12-12T03:25:38.809Z",
    "sources": [
     "الهيئة الوطنية للإعلام",
     "بوابة الشروق",
@@ -703,7 +705,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-12T01:25:01.644Z",
+  "at": "2026-12-12T03:25:30.630Z",
   "items": [
    {
     "title": "Language Alignment & Resource Partner (Arabic) - Freelance AI Trainer Project",
@@ -1125,7 +1127,7 @@
     "title": "Video Collection (LATAM) - Freelance AI Trainer Project",
     "company": "Meridial (Invisible)",
     "loc": "LATAM - Remote",
-    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4916925101",
+    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4916927101",
     "date": "2026-11-09T13:14:40-05:00",
     "arabic": false
    },
@@ -1133,7 +1135,7 @@
     "title": "Video Collection (LATAM) - Freelance AI Trainer Project",
     "company": "Meridial (Invisible)",
     "loc": "LATAM - Remote",
-    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4916927101",
+    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4916925101",
     "date": "2026-11-09T13:14:40-05:00",
     "arabic": false
    },
@@ -1281,12 +1283,12 @@
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-12T01:25:14.459Z",
-   "headlines": 61
+   "at": "2026-12-12T03:25:38.809Z",
+   "headlines": 63
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-12T01:25:01.644Z",
+   "at": "2026-12-12T03:25:30.630Z",
    "arabic": 30,
    "total": 141,
    "errors": []
@@ -1297,6 +1299,27 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "هجوم سيبراني يعطل منصات التأمين الصحي في 9 ولايات أمريكية",
+     "url": "https://www.vetogate.com/5789445",
+     "source": "فيتو",
+     "time": "2026-12-12T04:25:18.000Z",
+     "seen": "2026-12-12T03:25:30.630Z"
+    },
+    {
+     "title": "انطلاق القافلة الدولية لجراحات التجميل والإصلاح بمستشفيات جامعة أسوان",
+     "url": "https://www.cairo24.com/2545286",
+     "source": "القاهرة 24",
+     "time": "2026-12-12T04:21:23.000Z",
+     "seen": "2026-12-12T03:25:30.630Z"
+    },
+    {
+     "title": "هيونداي توسان × نيسان قشقاي.. مقارنة بين SUV الكورية واليابانية في المحركات والتجهيزات والثبات",
+     "url": "https://www.cairo24.com/2545071",
+     "source": "القاهرة 24",
+     "time": "2026-12-12T04:20:22.000Z",
+     "seen": "2026-12-12T03:25:30.630Z"
+    },
     {
      "title": "2.3 مليار دولار من صندوق النقد، مكاسب وخسائر تنتظر الاقتصاد المصري",
      "url": "https://www.vetogate.com/5789443",
@@ -1317,27 +1340,6 @@
      "source": "القاهرة 24",
      "time": "2026-12-12T04:09:22.000Z",
      "seen": "2026-12-12T03:15:31.091Z"
-    },
-    {
-     "title": "طريقة عمل بودر الكابتشينو في المنزل بمذاق غني وأحلى من الجاهز",
-     "url": "https://www.vetogate.com/5789355",
-     "source": "فيتو",
-     "time": "2026-12-12T04:08:35.000Z",
-     "seen": "2026-12-12T03:15:31.091Z"
-    },
-    {
-     "title": "استكمال محاكمة 10 متهمين في قضية خلية التجمع بتهمة تأسيس جماعة إرهابية",
-     "url": "https://www.cairo24.com/2545198",
-     "source": "القاهرة 24",
-     "time": "2026-12-12T04:07:24.000Z",
-     "seen": "2026-12-12T03:15:31.091Z"
-    },
-    {
-     "title": "موعد نهائي سوبر السلة بين الأهلي والزمالك",
-     "url": "https://www.cairo24.com/2545269",
-     "source": "القاهرة 24",
-     "time": "2026-12-12T04:02:23.000Z",
-     "seen": "2026-12-12T03:05:30.860Z"
     },
     {
      "title": "الحالة خطيرة جدًا تختتم عرضها غدًا على مسرح بيرم التونسي بالإسكندرية",
