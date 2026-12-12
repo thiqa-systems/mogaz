@@ -1,6 +1,6 @@
 // الواجهة تُحفظ للعمل بدون إنترنت. البيانات: الشبكة أولاً، وآخر نسخة محفوظة عند انقطاعها.
 importScripts("alerts.js");
-const CACHE = "mogaz-v15";
+const CACHE = "mogaz-v16";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/mogaz-192-v2.png", "icons/favicon-v2.png", "icons/apple-touch-icon-v2.png", "boot.js", "app.js", "alerts.js"];
 
 self.addEventListener("install", (e) => {
@@ -18,7 +18,8 @@ self.addEventListener("fetch", (e) => {
   const path = new URL(req.url).pathname;
   const key = path.endsWith(".json") ? path.split("/").pop() : req;
   e.respondWith(
-    fetch(req)
+    // no-cache: يتأكد من السيرفر كل مرة (بيستخدم ETag فمبيحمّلش الملف تاني لو متغيرش)، عشان التحديثات توصل فوراً
+    fetch(req.mode === "navigate" ? new Request(req.url, { cache: "no-cache", credentials: "same-origin" }) : new Request(req, { cache: "no-cache" }))
       .then((res) => {
         if (res.ok) {
           const copy = res.clone();

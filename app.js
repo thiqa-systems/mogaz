@@ -900,7 +900,8 @@
     var box = $("pxAlert"); box.textContent = "";
     var h = el("h3"); h.innerHTML = icon("bell"); h.appendChild(document.createTextNode(t("alertH"))); box.appendChild(h);
     var row = el("div", "px-in");
-    function inp(ph){ var i = el("input"); i.type = "text"; i.inputMode = "decimal"; i.autocomplete = "off"; i.dir = "ltr"; i.placeholder = ph; return i; }
+    function inp(ph){ var i = el("input"); i.type = "text"; i.inputMode = "decimal"; i.autocomplete = "off"; i.dir = "ltr"; i.placeholder = ph; i.setAttribute("enterkeyhint", "done");
+      i.addEventListener("keydown", function(e){ if (e.key === "Enter") { e.preventDefault(); save(); } }); return i; }
     var eg = function(v){ return t("eg") + " " + Number(v).toLocaleString("en-US", { maximumFractionDigits: digitsOf(m) }); };
     var a = inp(eg(m.value * 1.02)), bl = inp(eg(m.value * 0.98));
     var la = el("label"), lb = el("label"); la.appendChild(el("span", null, t("above"))); la.appendChild(a); lb.appendChild(el("span", null, t("below"))); lb.appendChild(bl);
@@ -912,15 +913,21 @@
       cur.appendChild(document.createTextNode(t("alertOn", parts.join(" · ")) + " "));
       var del = el("button", "linkbtn", t("alertDel")); del.type = "button";
       del.addEventListener("click", function(){ alertsCfg(function(s2){ delete s2.targets[m.id]; }).then(showCur); }); cur.appendChild(del); }); }
-    go.addEventListener("click", function(){
+    // الضغط على الزرار مبيقفلش الكيبورد الأول، عشان الشاشة متتحركش والضغطة متضيعش
+    go.addEventListener("mousedown", function(e){ e.preventDefault(); });
+    go.addEventListener("click", function(){ save(); });
+    var busy = false;
+    function save(){
+      if (busy) return;
       var A = toNum(a.value), B = toNum(bl.value);
       if (!isFinite(A) && !isFinite(B)) { toast(t(a.value || bl.value ? "alertBad" : "alertNeed")); a.focus(); return; }
-      var granted = false;
+      var granted = false; busy = true;
       askPerm(true).then(function(ok){ granted = ok;
         return alertsCfg(function(s){ var x = s.targets[m.id] || {}; if (isFinite(A)) x.above = A; if (isFinite(B)) x.below = B; s.targets[m.id] = x; });
-      }).then(function(){ a.value = ""; bl.value = ""; toast(t(granted ? "alertSet" : "alertSetInApp")); showCur(); regPeriodic(); track("alert-set/" + m.id, "تنبيه سعر"); })
-        .catch(function(){ toast(t("alertFail")); });
-    });
+      }).then(function(){ a.value = ""; bl.value = ""; a.blur(); bl.blur(); toast(t(granted ? "alertSet" : "alertSetInApp")); showCur(); regPeriodic(); track("alert-set/" + m.id, "تنبيه سعر"); })
+        .catch(function(){ toast(t("alertFail")); })
+        .then(function(){ busy = false; });
+    }
     showCur();
   }
   qsa("#pxSeg button").forEach(function(b){ b.addEventListener("click", function(){ px.range = b.getAttribute("data-r"); renderPx(); }); });
@@ -940,7 +947,11 @@
     if (!canNotify) { toast(t(isIOS && !standalone ? "notifNeedInstall" : "notifDenied")); return Promise.resolve(false); }
     if (Notification.permission === "granted") return Promise.resolve(true);
     if (Notification.permission === "denied") { if (!quiet) toast(t("notifDenied")); return Promise.resolve(false); }
-    return Promise.resolve(Notification.requestPermission()).then(function(p){ if (p !== "granted" && !quiet) toast(t("notifDenied")); return p === "granted"; });
+    return new Promise(function(res){
+      var done = function(p){ res(p || Notification.permission); };
+      try { var r = Notification.requestPermission(done); if (r && r.then) r.then(done, function(){ done("denied"); }); } catch(e){ done("denied"); }
+      setTimeout(function(){ done(Notification.permission); }, 15000); // لو المتصفح مردّش، نكمّل
+    }).then(function(p){ if (p !== "granted" && !quiet) toast(t("notifDenied")); return p === "granted"; });
   }
   function regPeriodic(){
     swReg().then(function(r){
