@@ -855,6 +855,8 @@
   function go(v, noHash){
     if (VIEWS.indexOf(v) < 0) v = "news";
     state.view = v; openSheet(false);
+    // شريط الأسعار والتحية في الرئيسية بس؛ باقي الأقسام رأسها مختصر
+    VIEWS.forEach(function(x){ document.body.classList.toggle("v-" + x, x === v); });
     VIEWS.forEach(function(x){ $("v-" + x).hidden = x !== v; });
     qsa("#nav button").forEach(function(b){ if (b.getAttribute("data-v") === v) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
     if (!noHash && location.hash !== "#" + v) history.replaceState(null, "", v === "news" ? location.pathname + location.search : "#" + v);
