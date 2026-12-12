@@ -1,7 +1,13 @@
 import { writeFile } from "node:fs/promises";
 const out = {};
-async function get(u, t=60000){ const r = await fetch(u,{signal:AbortSignal.timeout(t),headers:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}}); return [r.status, await r.text()]; }
-for (const u of ["https://jobs.lever.co/appen?location=Egypt","https://jobs.lever.co/appen?location=Any","https://jobs.lever.co/appen","https://api.lever.co/v0/postings/appen?mode=json&skip=0&limit=10","https://api.lever.co/v0/postings/appen"]) {
-  try { const [s,b]=await get(u); const titles=[...b.matchAll(/data-qa="posting-name">([^<]+)</g)].map(m=>m[1]); const links=[...b.matchAll(/href="(https:\/\/jobs\.lever\.co\/appen\/[0-9a-f-]{36})"/g)].map(m=>m[1]);
-    out[u]={s,len:b.length,n:titles.length,links:links.length,ar:titles.filter(t=>/arab|egypt/i.test(t)).slice(0,40),head:b.slice(0,200)}; } catch(e){ out[u]=String(e); } }
+const UA={"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"};
+async function J(u,o={}){ const r=await fetch(u,{signal:AbortSignal.timeout(40000),headers:UA,...o}); return [r.status, r.ok? await r.json().catch(()=>null):null]; }
+const AR=/arab|egypt|مصر/i;
+try { const [s,j]=await J("https://dataforce.recruitee.com/api/offers/"); const l=j?.offers||[]; out.dataforce={s,n:l.length,eg:l.filter(o=>AR.test(o.title+" "+(o.location||"")+" "+(o.country||""))).map(o=>o.title+" @ "+o.location+" | "+o.careers_url).slice(0,30), keys:l[0]?Object.keys(l[0]).slice(0,40):[]}; } catch(e){ out.dataforce=String(e); }
+for (const [k,u] of [["perle-ashby","https://api.ashbyhq.com/posting-api/job-board/perle"],["perle-gh","https://boards-api.greenhouse.io/v1/boards/perle/jobs"],["perle-lever","https://api.lever.co/v0/postings/perle?mode=json"],["perleai-ashby","https://api.ashbyhq.com/posting-api/job-board/perleai"],["micro1-lever","https://api.lever.co/v0/postings/micro1?mode=json"],["lionbridge-eu","https://api.eu.lever.co/v0/postings/lionbridge?mode=json"]]) {
+  try { const [s,j]=await J(u); const l=Array.isArray(j)?j:(j?.jobs||[]); out[k]={s,n:l.length,eg:l.filter(x=>AR.test((x.title||x.text)+" "+JSON.stringify(x.location||x.categories?.location||""))).map(x=>(x.title||x.text)+" @ "+(x.location?.name||x.categories?.location||x.location||"")+" | "+(x.hostedUrl||x.jobUrl||x.absolute_url||"")).slice(0,20)}; } catch(e){ out[k]=String(e); } }
+try { const [s,j]=await J("https://api.lever.co/v0/postings/weloglobal?mode=json"); out.welo={s,n:j.length,eg:j.filter(x=>AR.test(x.text+" "+x.categories?.location)).map(x=>x.text+" @ "+x.categories?.location+" | "+x.hostedUrl).slice(0,40)}; } catch(e){ out.welo=String(e); }
+for (const id of ["3d2acf23-96bc-473a-9869-e69b4c71e5c3","99ed2830-52e9-4494-81c4-e0b4ca184251","d9385038-20c0-4b3a-bb16-4c17a3d4ad49","ee14ddc7-72b8-4268-8db3-fb3a4ea03598"]) {
+  try { const r=await fetch("https://jobs.lever.co/appen/"+id,{headers:UA,signal:AbortSignal.timeout(30000)}); const b=await r.text(); out["appen-"+id]={s:r.status,title:(b.match(/<title>([^<]+)/)||[])[1],pay:(b.match(/\$[0-9][^<]{0,40}/)||[])[0]}; } catch(e){ out["appen-"+id]=String(e); } }
+for (const u of ["https://crowdgen.com/12070-egyptian-arabic/","https://babel.audio/jobs"]) { try { const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(30000)}); const b=await r.text(); out[u]={s:r.status,title:(b.match(/<title>([^<]+)/)||[])[1]}; } catch(e){ out[u]=String(e); } }
 await writeFile("tools/feed-check.json", JSON.stringify(out,null,1));
