@@ -120,7 +120,9 @@
       hIosDen:"افتح «الإعدادات» في الآيفون ← «الإشعارات» ← «موجز» ← شغّل «السماح بالإشعارات»",
       hAndApp:"افتح «الإعدادات» في الموبايل ← «التطبيقات» ← «موجز» ← «الإشعارات» ← شغّلها",
       hAndWeb:"في كروم: اضغط على 🔒 أو ⚙️ جنب الرابط فوق ← «الأذونات» أو «إعدادات الموقع» ← «الإشعارات» ← «سماح»، وبعدين اعمل تحديث للصفحة",
-      alNotifApp:"التنبيهات: جوه التطبيق بس · اسمح بالإشعارات", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
+      alNotifApp:"التنبيهات: جوه التطبيق بس · اسمح بالإشعارات", notifAsking:"بنسأل الموبايل…",
+      notifQuiet:"الموبايل منع رسالة السماح ومظهرهاش. اسمح بالإشعارات بإيدك:", hAndApp2:"لو مش لاقيها: اضغط ضغطة طويلة على أيقونة موجز ← «معلومات التطبيق» ← «الإشعارات» ← شغّلها",
+      notifTest:"🔔 جرّب إشعار دلوقتي", testTitle:"موجز: الإشعارات شغالة ✓", testBody:"هيوصلك تنبيه زي ده لما السعر يوصل للي حددته أو تنزل وظيفة AI عربية جديدة.", testSent:"اتبعت إشعار تجريبي، بص فوق في الموبايل", testFail:"الإشعار موصلش، اتأكد إن إشعارات موجز مسموحة", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
       alertSetInApp:"اتحفظ ✓ هتشوف التنبيه جوه التطبيق لما تفتحه (الإشعارات مش متاحة هنا)", alertFail:"معرفناش نحفظ التنبيه، جرّب تاني", free:"مجاني", staleData:"آخر تحديث %s — ممكن يكون فيه تأخير", tapChart:"اضغط على أي سعر تشوف الرسم وتعمل تنبيه" },
     en: { headlines:"Top headlines now", chartNo:"The chart appears once there's enough data for this range.", hiLo:"High %s · Low %s", r1d:"Day", r7d:"Week", r30d:"Month", r1y:"Year",
       alertH:"Alert me when the price…", above:"Goes above", below:"Drops below", setAlert:"Set alert", alertSet:"Done, we'll alert you ✓", alertDel:"Remove alert", alertOn:"Your alert: %s",
@@ -141,7 +143,9 @@
       hIosDen:"Open iPhone Settings → Notifications → Mogaz → turn on Allow Notifications",
       hAndApp:"Open phone Settings → Apps → Mogaz → Notifications → turn on",
       hAndWeb:"In Chrome: tap 🔒 or ⚙️ next to the address → Permissions / Site settings → Notifications → Allow, then reload",
-      alNotifApp:"Alerts: in-app only · allow notifications", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
+      alNotifApp:"Alerts: in-app only · allow notifications", notifAsking:"Asking your phone…",
+      notifQuiet:"Your phone blocked the permission prompt. Allow notifications manually:", hAndApp2:"Can't find it? Long-press the Mogaz icon → App info → Notifications → turn on",
+      notifTest:"🔔 Send a test notification", testTitle:"Mogaz: notifications work ✓", testBody:"You'll get alerts like this when a price hits your level or a new Arabic AI role appears.", testSent:"Test sent — check your notifications", testFail:"It didn't arrive; make sure Mogaz notifications are allowed", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
       alertSetInApp:"Saved ✓ You'll see the alert in the app when you open it (notifications aren't available here)", alertFail:"Couldn't save the alert, try again", free:"Free", staleData:"Updated %s — data may be delayed", tapChart:"Tap any price for its chart and alerts" }
   };
   Object.keys(I18N_X).forEach(function(l){ Object.keys(I18N_X[l]).forEach(function(k){ I18N[l][k] = I18N_X[l][k]; }); });
@@ -1003,24 +1007,38 @@
   function notifHelp(ps){
     var box = $("notifHelp"); box.textContent = ""; box.hidden = ps === "granted";
     if (ps === "granted") return;
-    var steps = [];
+    var steps = [], quiet = load("permQuiet", 0) > 0;
     if (ps === "ios-browser") steps = ["hIos1", "hIos2", "hIos3"];
     else if (ps === "unsupported") steps = [inApp ? "hInApp" : "hOld"];
-    else if (ps === "denied") steps = isIOS ? ["hIosDen"] : standalone ? ["hAndApp"] : ["hAndWeb"];
-    if (ps === "default") { var r = el("button", "pillbtn wide", t("notifAsk")); r.type = "button";
-      r.addEventListener("click", function(){ askPerm().then(function(){ renderNotif(); }); }); box.appendChild(r); return; }
-    box.appendChild(el("b", null, t("notifWhy")));
+    else if (ps === "denied" || (ps === "default" && quiet)) steps = isIOS ? ["hIosDen"] : standalone ? ["hAndApp", "hAndApp2"] : ["hAndWeb"];
+    if (ps === "default" && !quiet) {
+      var r = el("button", "pillbtn wide", t("notifAsk")); r.type = "button";
+      r.addEventListener("click", function(){
+        r.disabled = true; r.textContent = t("notifAsking");
+        var t0 = Date.now();
+        askPerm(true).then(function(ok){
+          // لو رجع من غير ما يسأل (أقل من ثانية ونص) يبقى الموبايل منع رسالة السماح
+          if (!ok && Notification.permission === "default" && Date.now() - t0 < 1500) save("permQuiet", Date.now());
+          if (ok) { regPeriodic(); toast(t("notifReady")); }
+          renderNotif(); renderAlerts();
+        });
+      });
+      box.appendChild(r); return;
+    }
+    box.appendChild(el("b", null, t(ps === "default" ? "notifQuiet" : "notifWhy")));
     var ol = el("ol"); steps.forEach(function(k){ ol.appendChild(el("li", null, t(k))); }); box.appendChild(ol);
     if (ps === "ios-browser" || (ps === "unsupported" && inApp)) { var ib = el("button", "pillbtn wide", t("instGo")); ib.type = "button"; ib.addEventListener("click", function(){ openSheet(false); doInstall(); }); box.appendChild(ib); }
   }
   function renderNotif(){
     if (!window.MogazAlerts) { $("notifBox").hidden = true; return; }
+    if (permState() === "granted") save("permQuiet", 0);
     MogazAlerts.read().then(function(s){
       var on = !!s.cfg.on, ps = permState();
       segPick("notifSeg", "data-n", on ? "on" : "off");
       $("nJobs").checked = s.cfg.jobs !== false; $("nMoves").checked = s.cfg.moves !== false; $("notifOpts").hidden = !on;
       $("notifNote").textContent = !on ? t("notifSub") : ps === "granted" ? t("notifBg") : t("notifInApp");
       if (on) notifHelp(ps); else $("notifHelp").hidden = true;
+      $("notifTest").hidden = !(on && ps === "granted");
     });
   }
   // التشغيل بيتحفظ على طول. لو الجهاز سامح بالإشعارات بتوصل كإشعار، ولو لأ بتظهر جوه التطبيق مع خطوات السماح.
@@ -1037,6 +1055,12 @@
       .then(function(ok){ if (ok) regPeriodic(); toast(t(ok ? "notifReady" : "notifReadyInApp")); renderNotif(); renderAlerts(); })
       .catch(function(){ toast(t("alertFail")); renderNotif(); });
   }); });
+  $("notifTest").addEventListener("click", function(){
+    swReg().then(function(r){ return r.showNotification(t("testTitle"), { body: t("testBody"), icon: "icons/mogaz-192-v2.png", badge: "icons/mogaz-192-v2.png", tag: "test", data: { url: "./" }, dir: lang === "en" ? "ltr" : "rtl", lang: lang }); })
+      .then(function(){ toast(t("testSent")); }, function(){ toast(t("testFail"), 4000); });
+  });
+  // لما يرجع للتطبيق بعد ما يغيّر الإذن من إعدادات الموبايل، نحدّث الحالة
+  document.addEventListener("visibilitychange", function(){ if (!document.hidden && !$("sheetWrap").hidden) renderNotif(); });
   ["nJobs", "nMoves"].forEach(function(id){ $(id).addEventListener("change", function(){ var v = $(id).checked; alertsCfg(function(s){ s.cfg[id === "nJobs" ? "jobs" : "moves"] = v; }); }); });
 
   // ---------- المشاركة كصورة ----------
