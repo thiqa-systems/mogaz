@@ -123,7 +123,10 @@
       hChrome:"لو مش لاقيها: افتح كروم ← ⋮ ← «الإعدادات» ← «إعدادات الموقع» ← «الإشعارات» ← شغّل «يمكن للمواقع أن تطلب…» واقفل «استخدام رسائل أكثر هدوءًا»، ولو لقيت thiqa-systems.github.io في «محظور» خليه «مسموح»",
       alNotifApp:"التنبيهات: جوه التطبيق بس · اسمح بالإشعارات", notifAsking:"بنسأل الموبايل…", notifRetry:"خلصت الخطوات؟ جرّب تاني", diag:"حالة الإذن",
       notifQuiet:"الموبايل منع رسالة السماح ومظهرهاش. اسمح بالإشعارات بإيدك:", hAndApp2:"لو مش لاقيها: اضغط ضغطة طويلة على أيقونة موجز ← «معلومات التطبيق» ← «الإشعارات» ← شغّلها",
-      notifTest:"🔔 جرّب إشعار دلوقتي", testTitle:"موجز: الإشعارات شغالة ✓", testBody:"هيوصلك تنبيه زي ده لما السعر يوصل للي حددته أو تنزل وظيفة AI عربية جديدة.", testSent:"اتبعت إشعار تجريبي، بص فوق في الموبايل", testFail:"الإشعار موصلش، اتأكد إن إشعارات موجز مسموحة", skin:"التصميم", orbH:"✨ روح فين؟", skClassic:"الأصلي", skModern:"عالمي حديث", skEgypt:"مصري أصيل", skFantasy:"خيالي", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
+      notifTest:"🔔 جرّب إشعار دلوقتي", testTitle:"موجز: الإشعارات شغالة ✓", testBody:"هيوصلك تنبيه زي ده لما السعر يوصل للي حددته أو تنزل وظيفة AI عربية جديدة.", testSent:"اتبعت إشعار تجريبي، بص فوق في الموبايل", testFail:"الإشعار موصلش، اتأكد إن إشعارات موجز مسموحة", skin:"التصميم", catAll:"الكل", catVoice:"🎙️ صوت", catMedia:"📷 تصوير وفيديو", catEval:"✍️ تقييم وكتابة", catExpert:"🎓 خبراء",
+      catNote_voice:"تسجيل صوتك بلهجتك، وتفريغ تسجيلات، ومحادثات وأداء صوتي. محتاج مكان هادي وسماعة، وأغلبها من الموبايل.",
+      catNote_media:"تصوير صور أو فيديوهات قصيرة بموبايلك لتدريب أنظمة الرؤية. اقرا الشروط كويس، ومتصوّرش حد من غير إذنه.",
+      catNote_expert:"لو عندك تخصص (طب، قانون، برمجة، مالية…) الأجر بيبقى أعلى بكتير.", orbH:"✨ روح فين؟", skClassic:"الأصلي", skModern:"عالمي حديث", skEgypt:"مصري أصيل", skFantasy:"خيالي", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
       alertSetInApp:"اتحفظ ✓ هتشوف التنبيه جوه التطبيق لما تفتحه (الإشعارات مش متاحة هنا)", alertFail:"معرفناش نحفظ التنبيه، جرّب تاني", free:"مجاني", staleData:"آخر تحديث %s — ممكن يكون فيه تأخير", tapChart:"اضغط على أي سعر تشوف الرسم وتعمل تنبيه" },
     en: { headlines:"Top headlines now", chartNo:"The chart appears once there's enough data for this range.", hiLo:"High %s · Low %s", r1d:"Day", r7d:"Week", r30d:"Month", r1y:"Year",
       alertH:"Alert me when the price…", above:"Goes above", below:"Drops below", setAlert:"Set alert", alertSet:"Done, we'll alert you ✓", alertDel:"Remove alert", alertOn:"Your alert: %s",
@@ -147,7 +150,10 @@
       hChrome:"Can't find it? Chrome → ⋮ → Settings → Site settings → Notifications → turn on “Sites can ask…”, turn off “Use quieter messaging”, and move thiqa-systems.github.io from Blocked to Allowed",
       alNotifApp:"Alerts: in-app only · allow notifications", notifAsking:"Asking your phone…", notifRetry:"Done the steps? Try again", diag:"Permission",
       notifQuiet:"Your phone blocked the permission prompt. Allow notifications manually:", hAndApp2:"Can't find it? Long-press the Mogaz icon → App info → Notifications → turn on",
-      notifTest:"🔔 Send a test notification", testTitle:"Mogaz: notifications work ✓", testBody:"You'll get alerts like this when a price hits your level or a new Arabic AI role appears.", testSent:"Test sent — check your notifications", testFail:"It didn't arrive; make sure Mogaz notifications are allowed", skin:"Design", orbH:"✨ Where to?", skClassic:"Classic", skModern:"Modern", skEgypt:"Egyptian", skFantasy:"Fantasy", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
+      notifTest:"🔔 Send a test notification", testTitle:"Mogaz: notifications work ✓", testBody:"You'll get alerts like this when a price hits your level or a new Arabic AI role appears.", testSent:"Test sent — check your notifications", testFail:"It didn't arrive; make sure Mogaz notifications are allowed", skin:"Design", catAll:"All", catVoice:"🎙️ Voice", catMedia:"📷 Photo & video", catEval:"✍️ Evaluation & writing", catExpert:"🎓 Experts",
+      catNote_voice:"Record your voice in your dialect, transcribe recordings, conversations and voice acting. You need a quiet place and headphones; most work runs on your phone.",
+      catNote_media:"Take photos or short videos with your phone to train vision systems. Read the terms carefully and never film anyone without consent.",
+      catNote_expert:"If you have a specialty (medicine, law, coding, finance…) the pay is much higher.", orbH:"✨ Where to?", skClassic:"Classic", skModern:"Modern", skEgypt:"Egyptian", skFantasy:"Fantasy", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
       alertSetInApp:"Saved ✓ You'll see the alert in the app when you open it (notifications aren't available here)", alertFail:"Couldn't save the alert, try again", free:"Free", staleData:"Updated %s — data may be delayed", tapChart:"Tap any price for its chart and alerts" }
   };
   Object.keys(I18N_X).forEach(function(l){ Object.keys(I18N_X[l]).forEach(function(k){ I18N[l][k] = I18N_X[l][k]; }); });
@@ -569,7 +575,7 @@
   // ---------- وظائف تدريب الذكاء الاصطناعي ----------
   state.aiF = "ar";
   var LOGO = { "Meridial (Invisible)": "meridial", "Welo Data": "welo", "Mercor": "mercor", "Scale AI": "scale", "Prolific": "prolific", "Toloka": "toloka",
-    "Invisible": "invisible", "Turing": "turing", "Handshake AI": "handshake", "micro1": "micro1", "Begun": "begun", "Outlier": "outlier", "DataAnnotation": "dataannotation", "OpenTrain AI": "opentrain" };
+    "Invisible": "invisible", "Turing": "turing", "Handshake AI": "handshake", "micro1": "micro1", "Begun": "begun", "Outlier": "outlier", "DataAnnotation": "dataannotation", "OpenTrain AI": "opentrain", "Appen (CrowdGen)": "appen", "Babel Audio": "babel" };
   function logoEl(key, name, cls){
     var w = el("span", cls || "logo"); key = key || LOGO[name];
     if (key && /^[a-z0-9]+$/.test(key)){ var im = el("img"); im.src = "icons/logos/" + key + ".png"; im.alt = ""; im.loading = "lazy"; im.width = 40; im.height = 40;
@@ -583,6 +589,17 @@
     var A = J.aiTraining || {};
     var intro = el("div", "card intro"), ip = el("p", null, L(A.intro)); ip.style.margin = "0"; intro.appendChild(ip); box.appendChild(intro);
 
+    // تصنيف الوظايف: صوت / تصوير وفيديو / تقييم وكتابة / خبراء
+    var cat = state.aiCat || "all";
+    var cats = el("div", "chips aicats"); cats.setAttribute("role", "group");
+    [["all", "catAll"], ["voice", "catVoice"], ["media", "catMedia"], ["eval", "catEval"], ["expert", "catExpert"]].forEach(function(p){
+      var b = el("button", "chip", t(p[1])); b.type = "button"; b.setAttribute("aria-pressed", cat === p[0] ? "true" : "false");
+      b.addEventListener("click", function(){ state.aiCat = p[0]; renderAiJobs(J); track("ai-cat/" + p[0], "تصنيف وظايف AI"); }); cats.appendChild(b); });
+    box.appendChild(cats);
+    var inCat = function(x){ return cat === "all" || (x.cat || "eval") === cat; };
+    var CATL = { voice: "catVoice", media: "catMedia", expert: "catExpert" };
+    if (cat !== "all" && t("catNote_" + cat) !== "catNote_" + cat) box.appendChild(el("p", "fine cat-note", t("catNote_" + cat)));
+
     // وظائف مختارة (روابط إحالة)
     var aq = norm((state.aiQ || "").trim());
     var hit = function(x){ return !aq || norm(x.title + " " + (x.company || "") + " " + (x.loc || "") + " " + (x.pay || "")).indexOf(aq) >= 0; };
@@ -590,15 +607,15 @@
     function shareBtn(x){ var b = el("button", "jshare"); b.type = "button"; b.innerHTML = icon("image"); b.setAttribute("aria-label", t("shareImg")); b.title = t("shareImg");
       b.addEventListener("click", function(e){ e.preventDefault(); e.stopPropagation(); shareJob(x); }); return b; }
     function jobRow(a, x){ var w = el("div", "ajw"); w.appendChild(a); w.appendChild(shareBtn(x)); return w; }
-    var F = (A.featured || []).filter(function(x){ return safe(x.url) && hit(x); }), Fh = [];
+    var F = (A.featured || []).filter(function(x){ return safe(x.url) && hit(x) && inCat(x); }), Fh = [];
     if (F.length){
       var fc = el("div", "card group"), fh = el("h2", "h2"); fh.innerHTML = icon("spark"); fh.appendChild(document.createTextNode(t("aiFeatH"))); fc.appendChild(fh);
       Fh = JOBS_LOCKED ? F.slice(PREVIEW) : []; if (JOBS_LOCKED) F = F.slice(0, PREVIEW);
       F.forEach(function(x){
         var a = link(x.url, "ajob row"); a.appendChild(logoEl(x.logo, x.company));
         var tt = el("span", "tt"); tt.appendChild(el("b", null, x.title));
-        var m = el("span", "m"); m.appendChild(el("span", "src", x.company)); if (x.pay) m.appendChild(el("span", "pay", x.pay)); m.appendChild(refBadge());
-        tt.appendChild(m); a.appendChild(tt); fc.appendChild(jobRow(a, { title: x.title, company: x.company, pay: x.pay, loc: x.loc, url: x.url, ref: true }));
+        var m = el("span", "m"); if (CATL[x.cat]) m.appendChild(el("i", "cat-tag", t(CATL[x.cat]))); m.appendChild(el("span", "src", x.company)); if (x.pay) m.appendChild(el("span", "pay", x.pay)); if (!x.noRef) m.appendChild(refBadge());
+        tt.appendChild(m); a.appendChild(tt); fc.appendChild(jobRow(a, { title: x.title, company: x.company, pay: x.pay, loc: x.loc, url: x.url, ref: !x.noRef }));
       });
       box.appendChild(fc);
     }
@@ -610,7 +627,7 @@
       b.addEventListener("click", function(){ state.aiF = p[0]; renderAiJobs(J); }); sg.appendChild(b); });
     c.appendChild(sg);
     // مع البحث: بندوّر في كل الوظائف (عربي وعالمي)
-    var list = items.filter(function(x){ return aq || (state.aiF === "ar" ? x.arabic : !x.arabic); }).filter(function(x){ return safe(x.url) && hit(x); });
+    var list = items.filter(function(x){ return aq || (state.aiF === "ar" ? x.arabic : !x.arabic); }).filter(function(x){ return safe(x.url) && hit(x) && inCat(x); });
     sg.hidden = !!aq;
     c.appendChild(el("p", "sub gsub", (list.length ? t("aiCount", nf(list.length)) : aq ? t("noResults", state.aiQ.trim()) : t("aiEmpty")) + (AJ && AJ.at ? " · " + t("aiUpd", ago(AJ.at)) : "")));
     var hiddenAi = JOBS_LOCKED ? list.slice(PREVIEW) : [];
@@ -618,7 +635,7 @@
     list.forEach(function(x){
       var a = link(x.url, "ajob row"); a.appendChild(logoEl(null, x.company));
       var tt = el("span", "tt"); tt.appendChild(el("b", null, x.title));
-      var m = el("span", "m"); if (isNewJob(x)) m.appendChild(el("i", "new", t("isNew"))); m.appendChild(el("span", "src", x.company)); if (x.loc) m.appendChild(el("span", null, x.loc)); if (x.date) m.appendChild(el("span", null, ago(x.date)));
+      var m = el("span", "m"); if (isNewJob(x)) m.appendChild(el("i", "new", t("isNew"))); if (CATL[x.cat]) m.appendChild(el("i", "cat-tag", t(CATL[x.cat]))); m.appendChild(el("span", "src", x.company)); if (x.loc) m.appendChild(el("span", null, x.loc)); if (x.date) m.appendChild(el("span", null, ago(x.date)));
       tt.appendChild(m); a.appendChild(tt); c.appendChild(jobRow(a, x));
     });
     box.appendChild(c);
@@ -627,7 +644,7 @@
 
     if (A.platforms){
       var pc = el("div", "card group"); pc.appendChild(el("h2", "h2", t("aiPlatH")));
-      A.platforms.forEach(function(p){
+      A.platforms.filter(function(p){ return cat === "all" || !p.tags || p.tags.indexOf(cat) >= 0; }).forEach(function(p){
         var wrap = el("div", "platw"), a = link(p.url, "plat"), tt = el("span", "tt"), nm = el("b", null, p.name);
         if (p.ref) nm.appendChild(refBadge());
         tt.appendChild(nm); tt.appendChild(el("span", null, L(p))); var g = el("span", "go"); g.innerHTML = icon("link");

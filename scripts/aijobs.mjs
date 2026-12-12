@@ -3,6 +3,15 @@
 const UA = { "user-agent": "Mozilla/5.0 (compatible; mogaz-bot; +https://thiqa-systems.github.io/mogaz/)", accept: "application/json" };
 
 // [نوع اللوحة، اسمها، الاسم الظاهر، كل الوظائف تدريب ذكاء اصطناعي؟]
+// تصنيف الوظيفة من عنوانها: تصوير وفيديو / صوت / خبراء / تقييم وكتابة
+export function jobCat(title = "") {
+  const t = title.toLowerCase();
+  if (/video|photo|image|camera|selfie|egocentric|pov|filming|picture/.test(t)) return "media";
+  if (/voice|audio|speech|recording|transcri|pronunciation|accent|conversation partner|podcast|call/.test(t)) return "voice";
+  if (/attorney|lawyer|legal|law\b|medical|doctor|physician|nurse|pharma|finance|accountant|engineer|software|coding|developer|physics|chemistry|biology|math|phd|expert/.test(t)) return "expert";
+  return "eval";
+}
+
 export const BOARDS = [
   ["gh", "agency", "Meridial (Invisible)", true],
   ["lever", "weloglobal", "Welo Data", true],
@@ -15,8 +24,9 @@ export const BOARDS = [
   ["ashby", "handshake", "Handshake AI", false],
   ["lever", "rws", "RWS TrainAI", false],
   ["ashby", "cohere", "Cohere", false],
+  ["levereu", "lionbridge", "Lionbridge AI", false],
 ];
-const AI_RE = /trainer|annotat|evaluat|rlhf|label(?:l)?ing|linguist|language (?:expert|specialist)|red.?team|rater|contributor|freelance|transcri|dialect|tutor|ai (?:expert|specialist|data)|data (?:specialist|contributor)|expert\b/i;
+const AI_RE = /trainer|annotat|evaluat|rlhf|label(?:l)?ing|linguist|language (?:expert|specialist)|red.?team|rater|contributor|freelance|transcri|dialect|tutor|ai (?:expert|specialist|data)|data (?:specialist|contributor|collection)|expert\b|voice|audio|speech|recording|conversation partner|voice actor|video|photo|image collection|selfie|egocentric/i;
 const STAFF_RE = /\b(?:technical staff|manager|director|head of|recruit|account executive|engineering manager|vp|chief|counsel|sales|marketing|finance|people|talent|operations lead)\b/i;
 // وظائف «للجميع»: عن بُعد عالمياً وبدون لغة أخرى غير الإنجليزية أو العربية
 const REMOTE_RE = /remote|world ?wide|anywhere|global/i;
@@ -27,11 +37,12 @@ const AR_RE = /arab|egypt|عرب|مصر|cairo|alexandria|levant|gulf|khaleeji|hi
 function boardUrl(kind, org) {
   if (kind === "gh") return `https://boards-api.greenhouse.io/v1/boards/${org}/jobs`;
   if (kind === "lever") return `https://api.lever.co/v0/postings/${org}?mode=json`;
+  if (kind === "levereu") return `https://api.eu.lever.co/v0/postings/${org}?mode=json`;
   return `https://api.ashbyhq.com/posting-api/job-board/${org}`;
 }
 function normalize(kind, j) {
   if (kind === "gh") return { title: j.title, loc: j.location?.name || "", url: j.absolute_url, date: j.updated_at };
-  if (kind === "lever") return { title: j.text, loc: j.categories?.location || (j.workplaceType === "remote" ? "Remote" : ""), url: j.hostedUrl, date: j.createdAt ? new Date(j.createdAt).toISOString() : null };
+  if (kind === "lever" || kind === "levereu") return { title: j.text, loc: j.categories?.location || (j.workplaceType === "remote" ? "Remote" : ""), url: j.hostedUrl, date: j.createdAt ? new Date(j.createdAt).toISOString() : null };
   return { title: j.title, loc: j.location || (j.isRemote ? "Remote" : ""), url: j.jobUrl, date: j.publishedAt };
 }
 
@@ -43,7 +54,7 @@ export async function fetchAiJobs(log = console.log, prevItems = [], now = new D
       const r = await fetch(boardUrl(kind, org), { headers: UA, signal: AbortSignal.timeout(20000) });
       if (!r.ok) throw new Error("HTTP " + r.status);
       const j = await r.json();
-      const list = kind === "lever" ? j : j.jobs || [];
+      const list = kind === "lever" || kind === "levereu" ? j : j.jobs || [];
       let n = 0;
       for (const x of list) {
         const it = normalize(kind, x);
@@ -65,7 +76,7 @@ export async function fetchAiJobs(log = console.log, prevItems = [], now = new D
     .sort((a, b) => (b.arabic - a.arabic) || (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
   // seen: أول مرة الوظيفة ظهرت عندنا، عشان علامة «جديد» في التطبيق
   const hadSeen = (prevItems || []).some((x) => x.seen), prevUrls = new Set((prevItems || []).map((x) => x.url));
-  items.forEach((x) => { x.seen = seenBefore.get(x.url) || (hadSeen && !prevUrls.has(x.url) ? now : x.date || now); });
+  items.forEach((x) => { x.cat = jobCat(x.title); x.seen = seenBefore.get(x.url) || (hadSeen && !prevUrls.has(x.url) ? now : x.date || now); });
   const arabic = items.filter((x) => x.arabic).slice(0, 40), other = items.filter((x) => !x.arabic).slice(0, 40);
   return { items: [...arabic, ...other], counts: { arabic: items.filter((x) => x.arabic).length, total: items.length }, errors };
 }

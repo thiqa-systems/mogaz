@@ -154,6 +154,9 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .notif-help{margin-top:10px;padding:12px 14px;border-radius:14px;background:var(--gold-soft,#FBF3E2);display:flex;flex-direction:column;gap:8px;font-size:14px}
 .notif-help ol{margin:0;padding-inline-start:20px;display:flex;flex-direction:column;gap:6px}
 .sheet{max-height:92vh;overflow:auto;overscroll-behavior:contain}
+.aicats{margin:2px 0 2px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.aicats::-webkit-scrollbar{display:none}
+.cat-tag{font-style:normal;font-size:11px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--gold-soft);color:var(--ink)}
+.cat-note{margin:0 2px}
 .linkbtn{border:0;background:none;color:var(--accent);font-weight:700;cursor:pointer;padding:0;font:inherit;text-decoration:underline}
 .checks{display:flex;flex-direction:column;gap:8px;margin-top:10px}
 .sheet label.chk{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:500;font-size:14.5px;margin:0}
@@ -376,7 +379,7 @@ footer p{margin:0 0 6px}
 @media (min-width:640px){.fields{grid-template-columns:repeat(3,1fr)} .stats{grid-template-columns:repeat(4,1fr)}}
 @media (max-width:360px){nav.bottom button{font-size:10px}}
 </style>
-<link rel="stylesheet" href="skins.css?v=24">
+<link rel="stylesheet" href="skins.css?v=25">
 <script src="boot.js"></script>
 </head>
 <body>
@@ -592,7 +595,7 @@ footer p{margin:0 0 6px}
       <button class="pillbtn wide" id="notifTest" type="button" data-t="notifTest" hidden style="margin-top:10px"></button>
       <p class="fine" id="notifDiag" style="margin:8px 0 0;opacity:.6;direction:ltr;text-align:start;font-size:11.5px"></p></div>
     <p class="fine" data-t="langNote"></p>
-    <p class="fine" style="margin:0;opacity:.6">v24</p>
+    <p class="fine" style="margin:0;opacity:.6">v25</p>
   </div>
 </div>
 <div id="pxWrap" hidden>
@@ -627,8 +630,8 @@ footer p{margin:0 0 6px}
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="alerts.js?v=24" defer></script>
-<script src="app.js?v=24" defer></script>
+<script src="alerts.js?v=25" defer></script>
+<script src="app.js?v=25" defer></script>
 <script data-goatcounter="https://mogaz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
