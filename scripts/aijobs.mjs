@@ -13,12 +13,14 @@ export const BOARDS = [
   ["gh", "invisibletech", "Invisible", false],
   ["gh", "turing", "Turing", false],
   ["ashby", "handshake", "Handshake AI", false],
+  ["lever", "rws", "RWS TrainAI", false],
+  ["ashby", "cohere", "Cohere", false],
 ];
 const AI_RE = /trainer|annotat|evaluat|rlhf|label(?:l)?ing|linguist|language (?:expert|specialist)|red.?team|rater|contributor|freelance|transcri|dialect|tutor|ai (?:expert|specialist|data)|data (?:specialist|contributor)|expert\b/i;
 const STAFF_RE = /\b(?:technical staff|manager|director|head of|recruit|account executive|engineering manager|vp|chief|counsel|sales|marketing|finance|people|talent|operations lead)\b/i;
 // وظائف «للجميع»: عن بُعد عالمياً وبدون لغة أخرى غير الإنجليزية أو العربية
 const REMOTE_RE = /remote|world ?wide|anywhere|global/i;
-const OTHER_LANG_RE = /japanese|korean|chinese|mandarin|cantonese|spanish|portuguese|brazil|latin america|mexic|french|german|italian|dutch|russian|turkish|hindi|urdu|bengali|bangla|indonesian|thai|vietnamese|polish|serbian|swedish|norwegian|danish|finnish|greek|hebrew|persian|farsi|malay|tagalog|filipino|swahili|ukrainian|czech|romanian|hungarian|tamil|telugu|marathi|gujarati|punjabi|kannada|malayalam|catalan|croatian|slovak|bulgarian|lithuanian|latvian|estonian|slovenian|amharic|yoruba|hausa|zulu|afrikaans/i;
+const OTHER_LANG_RE = /japanese|korean|chinese|mandarin|cantonese|spanish|portuguese|brazil|latin america|mexic|french|german|italian|dutch|russian|turkish|hindi|urdu|bengali|bangla|indonesian|thai|vietnamese|polish|serbian|swedish|norwegian|danish|finnish|greek|hebrew|persian|farsi|malay|tagalog|filipino|swahili|ukrainian|czech|romanian|hungarian|tamil|telugu|marathi|gujarati|punjabi|kannada|malayalam|catalan|croatian|slovak|bulgarian|lithuanian|latvian|estonian|slovenian|amharic|yoruba|hausa|zulu|afrikaans|assamese|bosnian|icelandic|kyrgyz|kazakh|uzbek|azerbaijani|armenian|georgian|albanian|macedonian|mongolian|nepali|sinhala|khmer|lao\b|burmese|pashto|somali|igbo|xhosa|maltese|welsh|irish|basque|galician|luxembourgish|belarusian|tajik|turkmen|uyghur|kurdish|odia|oriya|sindhi|cebuano|javanese|sundanese|quechua|tigrinya|oromo|kinyarwanda|lingala|wolof|shona|malagasy|yiddish|faroese|frisian|bulgarian|slovene/i;
 // arabic = وظيفة عربية أو مفتوحة لمن في مصر
 const AR_RE = /arab|egypt|عرب|مصر|cairo|alexandria|levant|gulf|khaleeji|hijazi|maghreb|mena|middle east/i;
 
@@ -33,7 +35,8 @@ function normalize(kind, j) {
   return { title: j.title, loc: j.location || (j.isRemote ? "Remote" : ""), url: j.jobUrl, date: j.publishedAt };
 }
 
-export async function fetchAiJobs(log = console.log) {
+export async function fetchAiJobs(log = console.log, prevItems = [], now = new Date().toISOString()) {
+  const seenBefore = new Map((prevItems || []).map((x) => [x.url, x.seen]));
   const all = [], errors = [];
   for (const [kind, org, company, allAi] of BOARDS) {
     try {
@@ -60,6 +63,9 @@ export async function fetchAiJobs(log = console.log) {
   const seen = new Set();
   const items = all.filter((x) => !seen.has(x.url) && seen.add(x.url))
     .sort((a, b) => (b.arabic - a.arabic) || (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
+  // seen: أول مرة الوظيفة ظهرت عندنا، عشان علامة «جديد» في التطبيق
+  const hadSeen = (prevItems || []).some((x) => x.seen), prevUrls = new Set((prevItems || []).map((x) => x.url));
+  items.forEach((x) => { x.seen = seenBefore.get(x.url) || (hadSeen && !prevUrls.has(x.url) ? now : x.date || now); });
   const arabic = items.filter((x) => x.arabic).slice(0, 40), other = items.filter((x) => !x.arabic).slice(0, 40);
   return { items: [...arabic, ...other], counts: { arabic: items.filter((x) => x.arabic).length, total: items.length }, errors };
 }

@@ -1,13 +1,14 @@
 // الواجهة تُحفظ للعمل بدون إنترنت. البيانات: الشبكة أولاً، وآخر نسخة محفوظة عند انقطاعها.
-const CACHE = "mogaz-v13";
-const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/mogaz-192-v2.png", "icons/favicon-v2.png", "icons/apple-touch-icon-v2.png", "boot.js", "app.js"];
+importScripts("alerts.js");
+const CACHE = "mogaz-v14";
+const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/mogaz-192-v2.png", "icons/favicon-v2.png", "icons/apple-touch-icon-v2.png", "boot.js", "app.js", "alerts.js"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", (e) => {
   e.waitUntil(
-    caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())
+    caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE && k !== "mogaz-state").map((k) => caches.delete(k)))).then(() => self.clients.claim())
   );
 });
 self.addEventListener("fetch", (e) => {
@@ -26,5 +27,25 @@ self.addEventListener("fetch", (e) => {
         return res;
       })
       .catch(() => caches.match(key).then((r) => r || (req.mode === "navigate" ? caches.match("index.html") : Response.error())))
+  );
+});
+
+// فحص في الخلفية (أندرويد/كروم للتطبيق المتثبّت): أسعار التنبيهات + تحركات الذهب والدولار + وظائف AI الجديدة
+self.addEventListener("periodicsync", (e) => {
+  if (e.tag !== "mogaz-check") return;
+  e.waitUntil(
+    fetch("data.json?t=" + Date.now(), { cache: "no-store" }).then((r) => r.json())
+      .then((d) => self.MogazAlerts.run(d, (title, opt) => self.registration.showNotification(title, opt)))
+      .catch(() => {})
+  );
+});
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  const url = new URL((e.notification.data && e.notification.data.url) || "./", self.registration.scope).href;
+  e.waitUntil(
+    self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((cs) => {
+      for (const c of cs) if (c.url.startsWith(self.registration.scope) && "focus" in c) { c.navigate(url).catch(() => {}); return c.focus(); }
+      return self.clients.openWindow(url);
+    })
   );
 });

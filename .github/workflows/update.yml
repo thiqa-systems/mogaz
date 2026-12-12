@@ -30,6 +30,11 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           INTERVAL: 600
           RUN_FOR: 20400
@@ -41,15 +46,7 @@ jobs:
             start=$SECONDS
             # أحدث نسخة من المستودع، فأي تعديل في الكود يُطبَّق من الدورة التالية
             git fetch -q origin main && git reset -q --hard origin/main
-            if node scripts/update.mjs; then
-              git add data.json
-              if ! git diff --cached --quiet; then
-                git commit -q -m "تحديث الأخبار"
-                git push -q origin HEAD:main || echo "push failed; will retry next cycle"
-              fi
-            else
-              echo "update failed; will retry next cycle"
-            fi
+            bash scripts/cycle.sh || echo "cycle failed; will retry next cycle"
             left=$((INTERVAL - (SECONDS - start)))
             [ $((SECONDS + left)) -ge $end ] && break
             [ $left -gt 0 ] && sleep $left

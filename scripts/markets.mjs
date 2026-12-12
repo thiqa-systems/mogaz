@@ -70,6 +70,9 @@ export const ITEMS = [
 
 const pct = (p, prev) => (typeof prev === "number" && prev ? ((p - prev) / prev) * 100 : null);
 
+// أقصى تغير مقبول في دورة واحدة لكل أصل (الباقي 12%)
+export const JUMP = { usdegp: 0.06, euregp: 0.08, gbpegp: 0.08, gold: 0.08, eurusd: 0.05, brent: 0.15, btc: 0.25, egx30: 0.1, sp500: 0.1 };
+
 export async function fetchMarkets(prevList = []) {
   const prevById = new Map(prevList.map((m) => [m.id, m]));
   const raw = {};
@@ -86,6 +89,23 @@ export async function fetchMarkets(prevList = []) {
       }
     })
   );
+
+  // حماية من الأرقام الغلط: لو مصدر رجّع قفزة غير منطقية عن آخر قيمة مقبولة، نرفضها ونفضل على القيمة السابقة.
+  // لو نفس المستوى الجديد اتكرر 3 دورات ورا بعض (نص ساعة) نقبله، عشان تعويم حقيقي للجنيه مثلاً ميتحجبش.
+  const jumps = {};
+  for (const id of Object.keys(raw)) {
+    const r = raw[id], old = prevById.get(id), lim = JUMP[id] ?? 0.12;
+    if (!(typeof r?.price === "number" && isFinite(r.price) && r.price > 0)) { delete raw[id]; errors.push(`${id}: invalid price`); continue; }
+    if (old && typeof old.value === "number" && old.value > 0) {
+      const j = Math.abs(r.price / old.value - 1);
+      if (j > lim) {
+        const seen = old.jump && Math.abs(r.price / old.jump.price - 1) < 0.02 ? old.jump.n + 1 : 1;
+        if (seen >= 3) { errors.push(`${id}: accepted confirmed jump ${(j * 100).toFixed(1)}%`); continue; }
+        jumps[id] = { price: r.price, n: seen };
+        delete raw[id]; errors.push(`${id}: rejected jump ${(j * 100).toFixed(1)}% (${old.value} → ${r.price}), seen ${seen}/3`);
+      }
+    }
+  }
 
   // الريال والدرهم مربوطان بالدولار، فسعرهما بالجنيه = سعر الدولار ÷ سعر الربط، ويتحدّث مع الدولار كل دورة.
   // الدينار الكويتي: سعره مقابل الدولار من ExchangeRate-API (يتغير ببطء) × سعر الدولار اللحظي.
@@ -119,7 +139,9 @@ export async function fetchMarkets(prevList = []) {
       return { id: it.id, name: it.name, unit: it.unit, group: it.group, ...(it.home ? { home: true } : {}), value: +r.price.toFixed(it.digits), change: (c => c === null ? null : +c.toFixed(2))(pct(r.price, r.prev)), asOf: r.asOf, source: r.source };
     }
     const old = prevById.get(it.id);
-    return old ? { ...old, name: it.name, group: it.group, ...(it.home ? { home: true } : {}), stale: true } : null;
+    if (!old) return null;
+    const { jump, ...rest } = old;
+    return { ...rest, name: it.name, group: it.group, ...(it.home ? { home: true } : {}), stale: true, ...(jumps[it.id] ? { jump: jumps[it.id] } : {}) };
   }).filter(Boolean);
   return { markets: out, errors };
 }

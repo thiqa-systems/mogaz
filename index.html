@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://mogaz.goatcounter.com; connect-src 'self' https://mogaz.goatcounter.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://mogaz.goatcounter.com; connect-src 'self' https://mogaz.goatcounter.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>موجز الصباح</title>
@@ -106,6 +106,37 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .sheet .grab{width:42px;height:5px;border-radius:3px;background:var(--line);align-self:center}
 .sheet h2{margin:0;font-family:var(--display);font-size:20px}
 .sheet label{font-size:13.5px;color:var(--muted);font-weight:600;display:block;margin-bottom:6px}
+
+/* لوحة السعر والرسم والتنبيهات والمشاركة */
+.rows li.tap{cursor:pointer}.rows li.tap:active{background:var(--surface-2)}
+.pillbtn{display:inline-flex;align-items:center;gap:8px;margin-top:10px;border:1px solid var(--line);background:var(--surface);color:var(--accent);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;cursor:pointer}
+.pillbtn.wide{width:100%;justify-content:center;margin:0;padding:12px}
+.pillbtn svg.i{width:18px;height:18px}
+.sheet.px,.sheet.img{max-height:92vh;overflow:auto}
+.px-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.px-top .sub{margin:2px 0 0}
+.xbtn{width:36px;height:36px;border-radius:50%;border:0;background:var(--surface-2);color:var(--muted);font-size:22px;line-height:1;cursor:pointer;flex:none}
+.px-val{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.px-val b{font-size:30px;font-variant-numeric:tabular-nums}.px-val small{font-size:14px;color:var(--muted);font-weight:500}
+.px-chart{background:var(--surface-2);border:1px solid var(--line);border-radius:16px;padding:10px 12px}
+.px-chart svg{width:100%;height:170px;display:block;touch-action:pan-y;direction:ltr}
+.px-lab{font-size:13.5px;font-weight:600;color:var(--ink);min-height:22px;font-variant-numeric:tabular-nums}
+.px-ax{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);direction:ltr}
+.px-alert h3{display:flex;align-items:center;gap:8px;font-size:16px;margin:4px 0 8px}.px-alert h3 svg.i{width:20px;height:20px;color:var(--accent)}
+.px-in{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.px-in label{margin:0}.px-in span{display:block;font-size:13px;color:var(--muted);font-weight:600;margin-bottom:4px}
+.px-in input{width:100%;box-sizing:border-box;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:11px 12px;font:inherit;direction:ltr;text-align:start}
+.linkbtn{border:0;background:none;color:var(--accent);font-weight:700;cursor:pointer;padding:0;font:inherit;text-decoration:underline}
+.checks{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.sheet label.chk{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:500;font-size:14.5px;margin:0}
+.chk input{width:20px;height:20px;accent-color:var(--accent)}
+.sheet.img img{width:100%;max-width:420px;align-self:center;border-radius:14px;box-shadow:var(--shadow);aspect-ratio:4/5;background:var(--surface-2)}
+.img-acts{display:flex;flex-direction:column;gap:10px}
+.ajw{position:relative;border-top:1px solid var(--line)}.ajw .ajob{border-top:0;padding-inline-end:56px}
+.ajw:first-of-type{border-top:0}
+.group > h2 + .ajw,.group > .h2 + .ajw{border-top:0}
+.jshare{position:absolute;inset-inline-end:10px;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--accent);display:grid;place-items:center;cursor:pointer}
+.jshare svg.i{width:19px;height:19px}
+.lang-tag{font-style:normal;font-size:11px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:1px 8px;border-radius:999px;margin-inline-start:6px;vertical-align:middle}
+#updated.warn{color:#F3D08A}
 
 /* شريط الأسعار */
 .ticker{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;margin:-34px -16px 0;padding:0 16px 4px;position:relative;z-index:1;scrollbar-width:none}
@@ -346,7 +377,8 @@ footer p{margin:0 0 6px}
 
   <!-- الأسعار -->
   <section class="view" id="v-prices" hidden>
-    <div><h2 class="h2" data-t="pricesToday"></h2><p class="sub" id="pricesUpd"></p></div>
+    <div><h2 class="h2" data-t="pricesToday"></h2><p class="sub" id="pricesUpd"></p>
+      <button class="pillbtn" id="btnSharePrices" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="M5 17l4.5-4.5 3 3 2.5-2.5 4 4"/></svg><span data-t="sharePrices"></span></button></div>
     <div class="seg" id="priceSeg"><button type="button" data-p="markets" data-t="pMarkets"></button><button type="button" data-p="food" data-t="pFood"></button><button type="button" data-p="ind" data-t="pInd"></button></div>
     <div data-pp="markets"><div id="groups" class="feed" style="gap:18px"></div><p class="fine" data-t="marketsNote" style="margin-top:12px"></p></div>
     <div data-pp="food" hidden>
@@ -452,7 +484,10 @@ footer p{margin:0 0 6px}
       <div class="feed" id="jobsFeed"></div>
     </div>
     <div data-jj="demand" hidden><div class="feed" id="jobsDemand" style="gap:14px"></div></div>
-    <div data-jj="ai" hidden><div class="feed" id="jobsAi" style="gap:14px"></div></div>
+    <div data-jj="ai" hidden>
+      <label class="search" style="margin-bottom:12px"><span class="sico"></span><input id="aiq" type="search" data-tp="aiSearch" autocomplete="off" enterkeyhint="search" dir="auto"><button class="qclr" type="button" hidden></button></label>
+      <div class="feed" id="jobsAi" style="gap:14px"></div>
+    </div>
     <div data-jj="apply" hidden><div class="feed" id="jobsApply" style="gap:14px"></div></div>
   </section>
 
@@ -500,11 +535,35 @@ footer p{margin:0 0 6px}
     <div><label data-t="language"></label><div class="seg" id="langSeg"><button type="button" data-l="ar">العربية</button><button type="button" data-l="en">English</button></div></div>
     <div><label data-t="theme"></label><div class="seg" id="themeSeg"><button type="button" data-th="auto" data-t="thAuto"></button><button type="button" data-th="light" data-t="thLight"></button><button type="button" data-th="dark" data-t="thDark"></button></div></div>
     <div><label data-t="textSize"></label><div class="seg" id="fsSeg"><button type="button" data-fs="15">A−</button><button type="button" data-fs="16">A</button><button type="button" data-fs="17.5">A+</button><button type="button" data-fs="19">A++</button></div></div>
+    <div id="notifBox"><label data-t="notifH"></label><div class="seg" id="notifSeg"><button type="button" data-n="on" data-t="notifOn"></button><button type="button" data-n="off" data-t="notifOff"></button></div>
+      <div class="checks" id="notifOpts" hidden><label class="chk"><input type="checkbox" id="nJobs"><span data-t="notifJobs"></span></label><label class="chk"><input type="checkbox" id="nMoves"><span data-t="notifMoves"></span></label></div>
+      <p class="fine" id="notifNote" style="margin:8px 0 0"></p></div>
     <p class="fine" data-t="langNote"></p>
+  </div>
+</div>
+<div id="pxWrap" hidden>
+  <div class="sheet-bg" id="pxBg"></div>
+  <div class="sheet px" role="dialog" aria-modal="true" aria-labelledby="pxH">
+    <div class="grab"></div>
+    <div class="px-top"><div><h2 id="pxH"></h2><p class="sub" id="pxSub"></p></div><button class="xbtn" id="pxClose" type="button" aria-label="×">×</button></div>
+    <div class="px-val" id="pxVal"></div>
+    <div class="seg" id="pxSeg"><button type="button" data-r="1d" data-t="r1d"></button><button type="button" data-r="7d" data-t="r7d"></button><button type="button" data-r="30d" data-t="r30d"></button><button type="button" data-r="1y" data-t="r1y"></button></div>
+    <div id="pxChart"></div>
+    <div class="px-alert" id="pxAlert"></div>
+    <button class="pillbtn wide" id="pxShare" type="button"><span data-t="sharePrices"></span></button>
+  </div>
+</div>
+<div id="imgWrap" hidden>
+  <div class="sheet-bg" id="imgBg"></div>
+  <div class="sheet img" role="dialog" aria-modal="true">
+    <div class="px-top"><div class="grab" style="margin:0 auto"></div><button class="xbtn" id="imgClose" type="button" aria-label="×">×</button></div>
+    <img id="imgPrev" alt="">
+    <div class="img-acts"><button class="inst-go" id="imgShare" type="button" data-t="imgShare"></button><button class="pillbtn wide" id="imgSave" type="button" data-t="imgSave"></button></div>
   </div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<script src="alerts.js" defer></script>
 <script src="app.js" defer></script>
 <script data-goatcounter="https://mogaz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

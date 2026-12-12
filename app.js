@@ -41,7 +41,7 @@
       needRent:"اكتب السعر والإيجار.", netYield:"صافي العائد السنوي", grossYield:"العائد الإجمالي", netRent:"صافي الإيجار في السنة", payback:"سنين استرداد الثمن", vsDep:"مقابل فائدة الإيداع (%s%)", higher:"أعلى بـ ", lower:"أقل بـ ", pts:" نقطة",
       yieldNote:"المقارنة مع فائدة الإيداع للإيضاح فقط؛ العقار له أيضاً عائد من ارتفاع السعر ومخاطر سيولة مختلفة. ليست نصيحة استثمارية.",
       jobsTitle:"الوظائف", jobsSub:"أحدث الوظائف والمسابقات، والمطلوب في السوق، ومنين تقدّم.", jLatest:"الأحدث", latestJobsH:"أحدث الوظائف", jDemand:"المطلوب", jApply:"قدّم منين", jAi:"تدريب AI",
-      aiOpenH:"وظائف مفتوحة الآن", aiAr:"عربي أو متاحة في مصر", aiAll:"عن بُعد للجميع", aiCount:"%s وظيفة · تتحدّث كل ساعتين من مواقع الشركات الرسمية", aiEmpty:"الوظائف هتظهر هنا مع التحديث الجاي.", aiPlatH:"منصات تدريب الذكاء الاصطناعي", aiFeatH:"وظائف مختارة", refTag:"إحالة", aiTipsH:"قبل ما تبدأ", searchJobs:"ابحث: محاسب، سائق، مهندس…",
+      aiOpenH:"وظائف مفتوحة الآن", aiAr:"عربي أو متاحة في مصر", aiAll:"عن بُعد للجميع", aiCount:"%s وظيفة · بتتحدّث كل نص ساعة من مواقع الشركات الرسمية", aiEmpty:"الوظائف هتظهر هنا مع التحديث الجاي.", aiPlatH:"منصات تدريب الذكاء الاصطناعي", aiFeatH:"وظائف مختارة", refTag:"إحالة", aiTipsH:"قبل ما تبدأ", searchJobs:"ابحث: محاسب، سائق، مهندس…",
       jobsEmpty:"أخبار الوظائف هتظهر هنا مع التحديث الجاي.", jobsDemandH:"سوق العمل في أرقام (المركز المصري للدراسات الاقتصادية، الربع الأول 2026)", trendsH:"الأكثر طلباً في إعلانات الوظائف الآن", trendsSub:"محسوب آلياً من %s إعلان وخبر وظائف في آخر 30 يوم، ويتحدّث باستمرار.", autoTag:"تحديث آلي", whiteH:"الأكثر طلباً في الوظائف المكتبية", blueH:"الأكثر طلباً في الوظائف الفنية والحرفية", officialH:"منصات رسمية (مجانية)", privateH:"مواقع التوظيف الخاصة", tipsH:"قبل ما تقدّم", srcL:"المصدر: ",
       svcTitle:"خدماتك", svcSub:"أرقام وخطوات لمشاكل البناء والكهرباء والمياه والغاز والضرائب والإسكان الاجتماعي.", emergency:"أرقام الطوارئ", latestFor:"آخر الأخبار", svcNewsH:"أخبار تهم المواطن", noteH:"مهم: ", reviewed:"آخر مراجعة للمعلومات: %s. الأرقام والروابط رسمية، لكن المواعيد والشروط بتتغير، فتأكد من الجهة قبل أي إجراء.",
       savedTitle:"الأخبار المحفوظة", clearAll:"مسح الكل", savedEmpty:"لسه ما حفظتش أخبار. اضغط علامة الحفظ جنب أي خبر عشان ترجعله بعدين.", cleared:"اتمسح المحفوظ",
@@ -82,7 +82,7 @@
       needRent:"Enter the price and rent.", netYield:"Net annual yield", grossYield:"Gross yield", netRent:"Net rent per year", payback:"Years to recover the price", vsDep:"vs. deposit rate (%s%)", higher:"Higher by ", lower:"Lower by ", pts:" pts",
       yieldNote:"The deposit-rate comparison is illustrative only; property also earns from price growth and carries different liquidity risks. Not investment advice.",
       jobsTitle:"Jobs", jobsSub:"Latest jobs and competitions, what the market wants, and where to apply.", jLatest:"Latest", latestJobsH:"Latest jobs", jDemand:"In demand", jApply:"Apply", jAi:"AI training",
-      aiOpenH:"Open roles now", aiAr:"Arabic or open in Egypt", aiAll:"Global remote", aiCount:"%s roles · refreshed every 2 hours from companies' official job boards", aiEmpty:"Roles will appear here with the next update.", aiPlatH:"AI training platforms", aiFeatH:"Featured roles", refTag:"Referral", aiTipsH:"Before you start", searchJobs:"Search (Arabic): محاسب، سائق، مهندس…",
+      aiOpenH:"Open roles now", aiAr:"Arabic or open in Egypt", aiAll:"Global remote", aiCount:"%s roles · refreshed every 30 minutes from companies' official job boards", aiEmpty:"Roles will appear here with the next update.", aiPlatH:"AI training platforms", aiFeatH:"Featured roles", refTag:"Referral", aiTipsH:"Before you start", searchJobs:"Search (Arabic): محاسب، سائق، مهندس…",
       jobsEmpty:"Job news will appear here with the next update.", jobsDemandH:"The job market in numbers (ECES, Q1 2026)", trendsH:"Most-wanted roles in job ads right now", trendsSub:"Computed automatically from %s job ads and news over the last 30 days, updated continuously.", autoTag:"Auto-updated", whiteH:"Most-wanted white-collar jobs", blueH:"Most-wanted blue-collar jobs", officialH:"Official platforms (free)", privateH:"Private job sites", tipsH:"Before you apply", srcL:"Source: ",
       svcTitle:"Citizen services", svcSub:"Hotlines and steps for building, electricity, water, gas, taxes and social housing.", emergency:"Emergency numbers", latestFor:"Latest news", svcNewsH:"News for citizens", noteH:"Important: ", reviewed:"Information last reviewed: %s. Numbers and links are official, but deadlines and conditions change, so confirm with the authority before acting.",
       savedTitle:"Saved news", clearAll:"Clear all", savedEmpty:"No saved news yet. Tap the bookmark next to any story to come back to it later.", cleared:"Saved list cleared",
@@ -100,6 +100,33 @@
     gold:["Gold (global)","$/oz"], euregp:["EUR / EGP","EGP"], saregp:["SAR / EGP","EGP"], aedegp:["AED / EGP","EGP"], kwdegp:["KWD / EGP","EGP"], gbpegp:["GBP / EGP","EGP"],
     egx30:["EGX30","pts"], eurusd:["EUR / USD","$"], brent:["Brent crude","$/bbl"], sp500:["S&P 500","pts"], btc:["Bitcoin","$"] };
   var lang = load("lang", "ar") === "en" ? "en" : "ar";
+  var I18N_X = {
+    ar: { headlines:"أهم العناوين دلوقتي", chartNo:"الرسم هيظهر لما نجمع بيانات كفاية للفترة دي.", hiLo:"أعلى %s · أقل %s", r1d:"يوم", r7d:"أسبوع", r30d:"شهر", r1y:"سنة",
+      alertH:"نبّهني لما السعر…", above:"يطلع فوق", below:"ينزل تحت", setAlert:"فعّل التنبيه", alertSet:"تمام، هنبّهك ✓", alertDel:"شيل التنبيه", alertOn:"تنبيهك: %s",
+      notifH:"الإشعارات", notifOn:"شغّالة", notifOff:"مقفولة", notifJobs:"وظائف تدريب AI عربية جديدة", notifMoves:"الدهب أو الدولار اتحرك 1% أو أكتر",
+      notifSub:"إشعار لما تنزل وظيفة تدريب AI عربية جديدة أو الدهب والدولار يتحركوا جامد.", notifDenied:"الإشعارات مقفولة من إعدادات المتصفح أو الموبايل.",
+      notifNeedInstall:"على الآيفون الإشعارات بتشتغل من التطبيق المتثبّت بس. ثبّت موجز الأول.", notifReady:"الإشعارات اشتغلت ✓",
+      notifBg:"على أندرويد بنفحص في الخلفية كل ساعة تقريباً. على الآيفون والكمبيوتر الإشعار بيوصل لما التطبيق يكون مفتوح أو تفتحه.",
+      sharePrices:"شارك أسعار النهارده كصورة", shareImg:"شارك كصورة", shareMaking:"بنجهز الصورة…", shareDone:"الصورة اتحفظت ✓", imgShare:"مشاركة", imgSave:"حفظ الصورة",
+      cardKick:"أسعار لحظة بلحظة", cardTitle:"أسعار النهارده في مصر", cardEst:"الذهب تقديري من غير مصنعية", cardCta:"نزّل تطبيق موجز ببلاش",
+      cg21:"ذهب عيار 21", cg24:"ذهب عيار 24", cgp:"الجنيه الذهب", cusd:"الدولار", ceur:"اليورو", csar:"الريال السعودي",
+      cardJob:"وظيفة تدريب ذكاء اصطناعي", cCompany:"الشركة", cPay:"المرتب", cWhere:"المكان", cRemote:"عن بُعد", cardJobNote:"شغل من البيت بالدولار", cardJobCta:"قدّم من تطبيق موجز",
+      aiSearch:"ابحث: Arabic، legal، medical، Mercor…", aiUpd:"القائمة اتحدّثت %s", learnH:"اتعلم الذكاء الاصطناعي ببلاش", learnSub:"كورسات مجانية تأهّلك لوظائف تدريب الذكاء الاصطناعي.",
+      lAr:"بالعربي", lEn:"بالإنجليزي", free:"مجاني", staleData:"آخر تحديث %s — ممكن يكون فيه تأخير", tapChart:"اضغط على أي سعر تشوف الرسم وتعمل تنبيه" },
+    en: { headlines:"Top headlines now", chartNo:"The chart appears once there's enough data for this range.", hiLo:"High %s · Low %s", r1d:"Day", r7d:"Week", r30d:"Month", r1y:"Year",
+      alertH:"Alert me when the price…", above:"Goes above", below:"Drops below", setAlert:"Set alert", alertSet:"Done, we'll alert you ✓", alertDel:"Remove alert", alertOn:"Your alert: %s",
+      notifH:"Notifications", notifOn:"On", notifOff:"Off", notifJobs:"New Arabic AI-training roles", notifMoves:"Gold or USD moves 1% or more",
+      notifSub:"Get notified about new Arabic AI-training roles and big gold/USD moves.", notifDenied:"Notifications are blocked in your browser or phone settings.",
+      notifNeedInstall:"On iPhone, notifications only work from the installed app. Install Mogaz first.", notifReady:"Notifications on ✓",
+      notifBg:"On Android we check in the background about hourly. On iPhone and desktop, alerts arrive while the app is open or when you open it.",
+      sharePrices:"Share today's prices as an image", shareImg:"Share as image", shareMaking:"Preparing the image…", shareDone:"Image saved ✓", imgShare:"Share", imgSave:"Save image",
+      cardKick:"Live prices", cardTitle:"Today's prices in Egypt", cardEst:"Gold is estimated, excluding workmanship", cardCta:"Get the free Mogaz app",
+      cg21:"Gold 21K", cg24:"Gold 24K", cgp:"Gold pound", cusd:"US dollar", ceur:"Euro", csar:"Saudi riyal",
+      cardJob:"AI-training job", cCompany:"Company", cPay:"Pay", cWhere:"Location", cRemote:"Remote", cardJobNote:"Work from home, paid in USD", cardJobCta:"Apply via the Mogaz app",
+      aiSearch:"Search: Arabic, legal, medical, Mercor…", aiUpd:"List updated %s", learnH:"Learn AI for free", learnSub:"Free courses that prepare you for AI-training work.",
+      lAr:"Arabic", lEn:"English", free:"Free", staleData:"Updated %s — data may be delayed", tapChart:"Tap any price for its chart and alerts" }
+  };
+  Object.keys(I18N_X).forEach(function(l){ Object.keys(I18N_X[l]).forEach(function(k){ I18N[l][k] = I18N_X[l][k]; }); });
   function t(k, a, b){ var s = I18N[lang][k] != null ? I18N[lang][k] : (I18N.ar[k] || ""); if (a != null) s = s.replace("%s", a); if (b != null) s = s.replace("%s", b); return s; }
   function L(o){ return o ? (o[lang] != null ? o[lang] : o.ar) : ""; } // حقل ثنائي اللغة
   function LOC(){ return lang === "en" ? "en-US" : "ar-EG"; }
@@ -200,14 +227,16 @@
     var d = new Date(), txt = d.toLocaleDateString(LOC(), { weekday: "long", day: "numeric", month: "long", year: "numeric" });
     try { txt += " · " + d.toLocaleDateString(LOC() + "-u-ca-islamic-umalqura", { day: "numeric", month: "long", year: "numeric" }); } catch(e){}
     $("today").textContent = txt;
-    $("updated").textContent = state.data ? t("updated") + ago(state.data.updated) : t("loading");
+    var age = state.data ? (Date.now() - Date.parse(state.data.updated)) / 60000 : 0;
+    $("updated").textContent = state.data ? (age > 45 ? t("staleData", ago(state.data.updated)) : t("updated") + ago(state.data.updated)) : t("loading");
+    $("updated").classList.toggle("warn", age > 45);
   }
 
   // ---------- الإعدادات ----------
   function themeNow(){ var th = load("theme", "auto"); return th === "dark" || (th === "auto" && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches); }
   function applyTheme(){ document.documentElement.setAttribute("data-theme", themeNow() ? "dark" : "light"); }
   function segPick(boxId, attr, cur){ qsa("#" + boxId + " button").forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute(attr)) === String(cur) ? "true" : "false"); }); }
-  function renderSheet(){ segPick("langSeg", "data-l", lang); segPick("themeSeg", "data-th", load("theme", "auto")); segPick("fsSeg", "data-fs", load("fs", 16)); }
+  function renderSheet(){ segPick("langSeg", "data-l", lang); segPick("themeSeg", "data-th", load("theme", "auto")); segPick("fsSeg", "data-fs", load("fs", 16)); renderNotif(); }
   function openSheet(open){ $("sheetWrap").hidden = !open; if (open) renderSheet(); }
   $("btnSettings").addEventListener("click", function(){ openSheet(true); });
   $("sheetBg").addEventListener("click", function(){ openSheet(false); });
@@ -249,14 +278,14 @@
       b.appendChild(el("span", "n", mName(x).replace(" (تقديري)", "").replace(" (est.)", "")));
       var v = el("span", "v", nf(x.value)); v.appendChild(el("span", "u", mUnit(x))); b.appendChild(v);
       b.appendChild(chg(x));
-      b.addEventListener("click", function(){ if (GROUP_OF[x.id] === "gold") { state.calc = "gold"; go("calc"); } else go("prices"); });
+      b.addEventListener("click", function(){ openPx(x.id); });
       tk.appendChild(b);
     });
     tk.hidden = !tk.children.length;
   }
   function renderPrices(){
     seg("priceSeg", "data-p", state.pt, "[data-pp]", function(v){ state.pt = v; renderPrices(); });
-    $("pricesUpd").textContent = state.data ? t("updated") + ago(state.data.updated) : "";
+    $("pricesUpd").textContent = state.data ? t("updated") + ago(state.data.updated) + " · " + t("tapChart") : "";
     var box = $("groups"); box.textContent = "";
     [["gold", "gGold", "coin"], ["fx", "gFx", "swap"], ["global", "gGlobal", "chart"]].forEach(function(g){
       var items = markets().filter(function(x){ return (x.group || GROUP_OF[x.id] || "global") === g[0]; });
@@ -265,7 +294,10 @@
       c.appendChild(h);
       var ul = el("ul", "rows");
       items.forEach(function(x){
-        var li = el("li", x.stale ? "stale" : ""), nm = el("span", "nm", mName(x));
+        var li = el("li", "tap" + (x.stale ? " stale" : "")), nm = el("span", "nm", mName(x));
+        li.tabIndex = 0; li.setAttribute("role", "button");
+        li.addEventListener("click", function(){ openPx(x.id); });
+        li.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openPx(x.id); } });
         nm.appendChild(el("small", null, mSrc(x) + (x.asOf ? " · " + ago(x.asOf) : ""))); li.appendChild(nm);
         var vl = el("span", "vl"), b = el("b", null, nf(x.value)); b.appendChild(el("small", null, mUnit(x))); vl.appendChild(b); vl.appendChild(chg(x));
         li.appendChild(vl); ul.appendChild(li);
@@ -365,6 +397,7 @@
   function matchQ(i, q){ return !q || norm(i.title).indexOf(q) >= 0 || norm(i.source).indexOf(q) >= 0; }
   function renderNews(){
     var d = state.data, feed = $("feed"); if (!d) return;
+    $("minuteH").innerHTML = icon("spark"); $("minuteH").appendChild(document.createTextNode(t(d.minuteFallback ? "headlines" : "inMinute")));
     var m = $("minute"); m.textContent = "";
     (d.minute || []).forEach(function(x){ m.appendChild(el("li", null, x)); });
     $("minuteBox").hidden = !(d.minute || []).length || !!state.q;
@@ -477,6 +510,7 @@
     var ol = el("ul", "tips"); L(J.tips).forEach(function(x){ ol.appendChild(el("li", null, x)); }); tc.appendChild(ol); ap.appendChild(tc);
   }
   bindSearch($("jq"), "jq", renderJobs);
+  bindSearch($("aiq"), "aiQ", function(){ if (state.jobs) renderAiJobs(state.jobs); });
 
   // ---------- وظائف تدريب الذكاء الاصطناعي ----------
   state.aiF = "ar";
@@ -496,7 +530,13 @@
     var intro = el("div", "card intro"), ip = el("p", null, L(A.intro)); ip.style.margin = "0"; intro.appendChild(ip); box.appendChild(intro);
 
     // وظائف مختارة (روابط إحالة)
-    var F = (A.featured || []).filter(function(x){ return safe(x.url); }), Fh = [];
+    var aq = norm((state.aiQ || "").trim());
+    var hit = function(x){ return !aq || norm(x.title + " " + (x.company || "") + " " + (x.loc || "") + " " + (x.pay || "")).indexOf(aq) >= 0; };
+    var isNewJob = function(x){ return x.seen && Date.now() - Date.parse(x.seen) < 24 * 3600e3; };
+    function shareBtn(x){ var b = el("button", "jshare"); b.type = "button"; b.innerHTML = icon("image"); b.setAttribute("aria-label", t("shareImg")); b.title = t("shareImg");
+      b.addEventListener("click", function(e){ e.preventDefault(); e.stopPropagation(); shareJob(x); }); return b; }
+    function jobRow(a, x){ var w = el("div", "ajw"); w.appendChild(a); w.appendChild(shareBtn(x)); return w; }
+    var F = (A.featured || []).filter(function(x){ return safe(x.url) && hit(x); }), Fh = [];
     if (F.length){
       var fc = el("div", "card group"), fh = el("h2", "h2"); fh.innerHTML = icon("spark"); fh.appendChild(document.createTextNode(t("aiFeatH"))); fc.appendChild(fh);
       Fh = JOBS_LOCKED ? F.slice(PREVIEW) : []; if (JOBS_LOCKED) F = F.slice(0, PREVIEW);
@@ -504,7 +544,7 @@
         var a = link(x.url, "ajob row"); a.appendChild(logoEl(x.logo, x.company));
         var tt = el("span", "tt"); tt.appendChild(el("b", null, x.title));
         var m = el("span", "m"); m.appendChild(el("span", "src", x.company)); if (x.pay) m.appendChild(el("span", "pay", x.pay)); m.appendChild(refBadge());
-        tt.appendChild(m); a.appendChild(tt); fc.appendChild(a);
+        tt.appendChild(m); a.appendChild(tt); fc.appendChild(jobRow(a, { title: x.title, company: x.company, pay: x.pay, loc: x.loc, url: x.url, ref: true }));
       });
       box.appendChild(fc);
     }
@@ -515,15 +555,17 @@
     [["ar", "aiAr"], ["all", "aiAll"]].forEach(function(p){ var b = el("button", null, t(p[1])); b.type = "button"; b.setAttribute("aria-pressed", state.aiF === p[0] ? "true" : "false");
       b.addEventListener("click", function(){ state.aiF = p[0]; renderAiJobs(J); }); sg.appendChild(b); });
     c.appendChild(sg);
-    var list = items.filter(function(x){ return state.aiF === "ar" ? x.arabic : !x.arabic; }).filter(function(x){ return safe(x.url); });
-    c.appendChild(el("p", "sub gsub", list.length ? t("aiCount", nf(list.length)) : t("aiEmpty")));
+    // مع البحث: بندوّر في كل الوظائف (عربي وعالمي)
+    var list = items.filter(function(x){ return aq || (state.aiF === "ar" ? x.arabic : !x.arabic); }).filter(function(x){ return safe(x.url) && hit(x); });
+    sg.hidden = !!aq;
+    c.appendChild(el("p", "sub gsub", (list.length ? t("aiCount", nf(list.length)) : aq ? t("noResults", state.aiQ.trim()) : t("aiEmpty")) + (AJ && AJ.at ? " · " + t("aiUpd", ago(AJ.at)) : "")));
     var hiddenAi = JOBS_LOCKED ? list.slice(PREVIEW) : [];
     if (JOBS_LOCKED) list = list.slice(0, PREVIEW);
     list.forEach(function(x){
       var a = link(x.url, "ajob row"); a.appendChild(logoEl(null, x.company));
       var tt = el("span", "tt"); tt.appendChild(el("b", null, x.title));
-      var m = el("span", "m"); m.appendChild(el("span", "src", x.company)); if (x.loc) m.appendChild(el("span", null, x.loc)); if (x.date) m.appendChild(el("span", null, ago(x.date)));
-      tt.appendChild(m); a.appendChild(tt); c.appendChild(a);
+      var m = el("span", "m"); if (isNewJob(x)) m.appendChild(el("i", "new", t("isNew"))); m.appendChild(el("span", "src", x.company)); if (x.loc) m.appendChild(el("span", null, x.loc)); if (x.date) m.appendChild(el("span", null, ago(x.date)));
+      tt.appendChild(m); a.appendChild(tt); c.appendChild(jobRow(a, x));
     });
     box.appendChild(c);
     var lockedN = hiddenAi.length + Fh.length;
@@ -541,6 +583,17 @@
         pc.appendChild(wrap);
       });
       box.appendChild(pc);
+    }
+    if (A.learn && A.learn.length){
+      var lc = el("div", "card group"), lh = el("h2", "h2"); lh.innerHTML = icon("spark"); lh.appendChild(document.createTextNode(t("learnH"))); lc.appendChild(lh);
+      lc.appendChild(el("p", "sub gsub", t("learnSub")));
+      A.learn.forEach(function(p){ if (!safe(p.url)) return;
+        var a = link(p.url, "plat"), ic = el("span", "ico"); ic.innerHTML = icon("spark");
+        var tt = el("span", "tt"), nm = el("b", null, lang === "en" ? p.en_name || p.name : p.name);
+        nm.appendChild(el("i", "lang-tag", t(p.lang === "ar" ? "lAr" : "lEn"))); if (p.ref) nm.appendChild(refBadge());
+        tt.appendChild(nm); tt.appendChild(el("span", null, L(p))); var g = el("span", "go"); g.innerHTML = icon("link");
+        a.appendChild(ic); a.appendChild(tt); a.appendChild(g); lc.appendChild(a); });
+      box.appendChild(lc);
     }
     if (A.disclosure) box.appendChild(el("p", "fine", L(A.disclosure)));
     if (A.tips){ var tc = el("div", "card calc"), th = el("h3"); th.innerHTML = icon("shield"); th.appendChild(document.createTextNode(t("aiTipsH"))); tc.appendChild(th);
@@ -769,6 +822,236 @@
     else if (v === "saved") renderSaved();
   }
 
+  // ===================== رسوم الأسعار + التنبيهات + المشاركة بصورة =====================
+  P.bell = '<path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>';
+  P.image = '<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="M5 17l4.5-4.5 3 3 2.5-2.5 4 4"/>';
+  var EST = /\s*\((?:تقديري|est\.)\)/;
+
+  // ---------- تاريخ الأسعار ----------
+  var hist = null, histAt = 0;
+  function loadHist(){
+    if (hist && Date.now() - histAt < 10 * 60e3) return Promise.resolve(hist);
+    return fetch("history.json?t=" + Math.floor(Date.now() / 600000), { cache: "no-cache" })
+      .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(h){ hist = h; histAt = Date.now(); return h; });
+  }
+  function seriesFor(id, range){
+    var H = hist || {}, d = (H.daily && H.daily[id]) || [], h = (H.hourly && H.hourly[id]) || [], s;
+    if (range === "1d") s = h.slice(-24).map(function(p){ return [p[0] + ":00:00Z", p[1]]; });
+    else if (range === "7d") s = h.map(function(p){ return [p[0] + ":00:00Z", p[1]]; });
+    else s = d.slice(range === "30d" ? -30 : -366).map(function(p){ return [p[0] + "T12:00:00", p[1]]; });
+    var m = markets().filter(function(x){ return x.id === id; })[0];
+    if (m && !m.stale && isFinite(m.value)) s.push([m.asOf || new Date().toISOString(), m.value]);
+    return s.filter(function(p){ return isFinite(p[1]); });
+  }
+  function chartEl(s, digits){
+    var box = el("div", "px-chart");
+    if (s.length < 3){ box.appendChild(el("p", "fine", t("chartNo"))); return box; }
+    var W = 600, Hh = 170, v = s.map(function(p){ return p[1]; }), lo = Math.min.apply(null, v), hi = Math.max.apply(null, v), r = hi - lo || 1;
+    var X = function(i){ return i / (s.length - 1) * W; }, Y = function(y){ return Hh - 10 - (y - lo) / r * (Hh - 20); };
+    var d = s.map(function(p, i){ return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(p[1]).toFixed(1); }).join(" ");
+    var up = v[v.length - 1] >= v[0], col = up ? "var(--up,#0F6B6B)" : "var(--down,#B4452F)";
+    var lab = el("div", "px-lab"), first = s[0], last = s[s.length - 1];
+    var ch = (last[1] - first[1]) / first[1] * 100;
+    function setLab(i){ var p = s[i]; lab.textContent = nf(p[1], digits) + " · " + new Date(p[0]).toLocaleString(LOC(), { day: "numeric", month: "short", hour: s.length > 40 && /T\d\d:00:00Z$/.test(p[0]) ? "numeric" : undefined }); }
+    lab.textContent = (ch >= 0 ? "▲ +" : "▼ ") + ch.toFixed(2) + "% · " + t("hiLo", nf(hi, digits), nf(lo, digits));
+    box.appendChild(lab);
+    var ns = "http://www.w3.org/2000/svg", svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 " + W + " " + Hh); svg.setAttribute("preserveAspectRatio", "none"); svg.setAttribute("role", "img");
+    svg.innerHTML = '<path d="' + d + ' L' + W + ' ' + Hh + ' L0 ' + Hh + 'Z" fill="' + col + '" opacity=".12"/><path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>' +
+      '<line class="cur" x1="0" x2="0" y1="0" y2="' + Hh + '" stroke="var(--muted)" stroke-width="1" vector-effect="non-scaling-stroke" opacity="0"/>';
+    var cur = svg.querySelector(".cur");
+    function scrub(e){
+      var b = svg.getBoundingClientRect(), fx = (e.clientX - b.left) / b.width;
+      var i = Math.max(0, Math.min(s.length - 1, Math.round(fx * (s.length - 1))));
+      cur.setAttribute("x1", X(i)); cur.setAttribute("x2", X(i)); cur.setAttribute("opacity", ".6"); setLab(i);
+    }
+    svg.addEventListener("pointermove", scrub); svg.addEventListener("pointerdown", scrub);
+    box.appendChild(svg);
+    var ax = el("div", "px-ax"); ax.appendChild(el("span", null, new Date(first[0]).toLocaleDateString(LOC(), { day: "numeric", month: "short" })));
+    ax.appendChild(el("span", null, new Date(last[0]).toLocaleDateString(LOC(), { day: "numeric", month: "short" }))); box.appendChild(ax);
+    return box;
+  }
+
+  // ---------- لوحة السعر: رسم + تنبيه + مشاركة ----------
+  var px = { id: null, range: "30d" };
+  function digitsOf(m){ return m.value < 10 ? 4 : m.value < 1000 ? 2 : 0; }
+  function openPx(id){ px.id = id; $("pxWrap").hidden = false; renderPx(); loadHist().then(renderPx).catch(function(){}); track("price-sheet/" + id, "فتح سعر"); }
+  function closePx(){ $("pxWrap").hidden = true; }
+  function renderPx(){
+    var m = markets().filter(function(x){ return x.id === px.id; })[0]; if (!m || $("pxWrap").hidden) return;
+    $("pxH").textContent = mName(m).replace(EST, "");
+    $("pxSub").textContent = mSrc(m) + (m.asOf ? " · " + ago(m.asOf) : "");
+    var v = $("pxVal"); v.textContent = ""; var b = el("b", null, nf(m.value)); b.appendChild(el("small", null, " " + mUnit(m))); v.appendChild(b); v.appendChild(chg(m));
+    segPick("pxSeg", "data-r", px.range);
+    var c = $("pxChart"); c.textContent = "";
+    if (!hist) c.appendChild(el("p", "fine", t("loading"))); else c.appendChild(chartEl(seriesFor(m.id, px.range), digitsOf(m)));
+    renderPxAlert(m);
+  }
+  function renderPxAlert(m){
+    var box = $("pxAlert"); box.textContent = "";
+    var h = el("h3"); h.innerHTML = icon("bell"); h.appendChild(document.createTextNode(t("alertH"))); box.appendChild(h);
+    var row = el("div", "px-in");
+    function inp(ph){ var i = el("input"); i.type = "number"; i.inputMode = "decimal"; i.step = "any"; i.placeholder = ph; return i; }
+    var a = inp(t("above") + " " + nf(m.value * 1.02, digitsOf(m))), bl = inp(t("below") + " " + nf(m.value * 0.98, digitsOf(m)));
+    var la = el("label"), lb = el("label"); la.appendChild(el("span", null, t("above"))); la.appendChild(a); lb.appendChild(el("span", null, t("below"))); lb.appendChild(bl);
+    row.appendChild(la); row.appendChild(lb); box.appendChild(row);
+    var go = el("button", "inst-go"); go.type = "button"; go.innerHTML = icon("bell"); go.appendChild(document.createTextNode(t("setAlert"))); box.appendChild(go);
+    var cur = el("p", "fine"); box.appendChild(cur);
+    function showCur(){ if (!window.MogazAlerts || !window.caches) return; MogazAlerts.read().then(function(s){ var x = s.targets[m.id]; cur.textContent = "";
+      if (!x) return; var parts = []; if (x.above != null) parts.push(t("above") + " " + nf(x.above)); if (x.below != null) parts.push(t("below") + " " + nf(x.below));
+      cur.appendChild(document.createTextNode(t("alertOn", parts.join(" · ")) + " "));
+      var del = el("button", "linkbtn", t("alertDel")); del.type = "button";
+      del.addEventListener("click", function(){ alertsCfg(function(s2){ delete s2.targets[m.id]; }).then(showCur); }); cur.appendChild(del); }); }
+    go.addEventListener("click", function(){
+      var A = parseFloat(a.value), B = parseFloat(bl.value);
+      if (!isFinite(A) && !isFinite(B)) { a.focus(); return; }
+      askPerm(true).then(function(){
+        return alertsCfg(function(s){ var x = s.targets[m.id] || {}; if (isFinite(A)) x.above = A; if (isFinite(B)) x.below = B; s.targets[m.id] = x; });
+      }).then(function(){ a.value = ""; bl.value = ""; toast(t("alertSet")); showCur(); regPeriodic(); track("alert-set/" + m.id, "تنبيه سعر"); });
+    });
+    showCur();
+  }
+  qsa("#pxSeg button").forEach(function(b){ b.addEventListener("click", function(){ px.range = b.getAttribute("data-r"); renderPx(); }); });
+  $("pxBg").addEventListener("click", closePx); $("pxClose").addEventListener("click", closePx);
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") { closePx(); closeImg(); } });
+  $("pxShare").addEventListener("click", function(){ sharePrices(); });
+
+  // ---------- الإشعارات ----------
+  var canNotify = "Notification" in window && "serviceWorker" in navigator;
+  function swReg(){ return navigator.serviceWorker ? navigator.serviceWorker.ready : Promise.reject(new Error("no sw")); }
+  function showNote(title, opt){
+    if (canNotify && Notification.permission === "granted") return swReg().then(function(r){ return r.showNotification(title, opt); }).catch(function(){ toast(title); });
+    toast(title + (opt && opt.body ? " — " + opt.body.split("\n")[0] : ""));
+  }
+  // quiet: لو الإذن مش متاح نكمّل برضه (التنبيه هيظهر جوه التطبيق وهو مفتوح)
+  function askPerm(quiet){
+    if (!canNotify) { toast(t(isIOS && !standalone ? "notifNeedInstall" : "notifDenied")); return Promise.resolve(false); }
+    if (Notification.permission === "granted") return Promise.resolve(true);
+    if (Notification.permission === "denied") { if (!quiet) toast(t("notifDenied")); return Promise.resolve(false); }
+    return Promise.resolve(Notification.requestPermission()).then(function(p){ if (p !== "granted" && !quiet) toast(t("notifDenied")); return p === "granted"; });
+  }
+  function regPeriodic(){
+    swReg().then(function(r){
+      if (!r.periodicSync || !navigator.permissions) return;
+      return navigator.permissions.query({ name: "periodic-background-sync" }).then(function(s){ if (s.state === "granted") return r.periodicSync.register("mogaz-check", { minInterval: 60 * 60 * 1000 }); });
+    }).catch(function(){});
+  }
+  function alertsCfg(fn){
+    if (!window.MogazAlerts || !window.caches) return Promise.resolve();
+    return MogazAlerts.read().then(function(s){ fn(s); s.cfg.lang = lang; return MogazAlerts.write(s); });
+  }
+  function runAlerts(d){ if (window.MogazAlerts && window.caches) MogazAlerts.run(d, showNote).catch(function(){}); }
+  function renderNotif(){
+    if (!window.MogazAlerts || !window.caches) { $("notifBox").hidden = true; return; }
+    MogazAlerts.read().then(function(s){
+      var on = s.cfg.on && canNotify && Notification.permission === "granted";
+      segPick("notifSeg", "data-n", on ? "on" : "off");
+      $("nJobs").checked = s.cfg.jobs !== false; $("nMoves").checked = s.cfg.moves !== false; $("notifOpts").hidden = !on;
+      $("notifNote").textContent = !canNotify ? t(isIOS && !standalone ? "notifNeedInstall" : "notifDenied") : on ? t("notifBg") : t("notifSub");
+    });
+  }
+  qsa("#notifSeg button").forEach(function(b){ b.addEventListener("click", function(){
+    if (b.getAttribute("data-n") === "off") { alertsCfg(function(s){ s.cfg.on = false; }).then(renderNotif); return; }
+    askPerm().then(function(ok){
+      if (!ok) return renderNotif();
+      return alertsCfg(function(s){
+        s.cfg.on = true; var d = state.data || {};
+        // نقطة البداية: الموجود دلوقتي ميتبعتش عنه إشعار
+        s.st.jobs = ((d.aiJobs && d.aiJobs.items) || []).filter(function(x){ return x.arabic; }).map(function(x){ return x.url; });
+        s.st.base = {}; ["usdegp", "gold21"].forEach(function(id){ var v = mk(id); if (v != null) s.st.base[id] = v; });
+      }).then(function(){ regPeriodic(); toast(t("notifReady")); track("notif-on", "تشغيل الإشعارات"); renderNotif(); });
+    });
+  }); });
+  ["nJobs", "nMoves"].forEach(function(id){ $(id).addEventListener("change", function(){ var v = $(id).checked; alertsCfg(function(s){ s.cfg[id === "nJobs" ? "jobs" : "moves"] = v; }); }); });
+
+  // ---------- المشاركة كصورة ----------
+  var FONT = "'IBM Plex Sans Arabic', system-ui, sans-serif", DISPLAY = "'Reem Kufi', 'IBM Plex Sans Arabic', sans-serif";
+  var hasAr = function(s){ return /[؀-ۿ]/.test(s); };
+  function wrapLines(x, text, maxW, maxLines){
+    var words = String(text).split(/\s+/), lines = [], cur = "";
+    words.forEach(function(w){ var tt = cur ? cur + " " + w : w; if (x.measureText(tt).width > maxW && cur) { lines.push(cur); cur = w; } else cur = tt; });
+    if (cur) lines.push(cur);
+    if (lines.length > maxLines) { lines = lines.slice(0, maxLines); lines[maxLines - 1] += "…"; }
+    return lines;
+  }
+  function rr(x, X, Y, w, h, r){ x.beginPath(); x.moveTo(X + r, Y); x.arcTo(X + w, Y, X + w, Y + h, r); x.arcTo(X + w, Y + h, X, Y + h, r); x.arcTo(X, Y + h, X, Y, r); x.arcTo(X, Y, X + w, Y, r); x.closePath(); }
+  function drawCard(o){
+    var W = 1080, H = 1350, c = document.createElement("canvas"); c.width = W; c.height = H;
+    var x = c.getContext("2d"), rtl = lang !== "en", R = W - 80, Lx = 80;
+    var fontsReady = document.fonts && document.fonts.load ? Promise.all([document.fonts.load("700 60px 'Reem Kufi'"), document.fonts.load("700 40px 'IBM Plex Sans Arabic'"), document.fonts.load("500 30px 'IBM Plex Sans Arabic'")]).catch(function(){}) : Promise.resolve();
+    var logo = new Image(); var logoReady = new Promise(function(res){ logo.onload = res; logo.onerror = res; logo.src = "icons/mogaz-192-v2.png"; });
+    return Promise.all([fontsReady, logoReady]).then(function(){
+      x.fillStyle = "#F3F1EC"; x.fillRect(0, 0, W, H);
+      var g = x.createLinearGradient(0, 0, W, 420); g.addColorStop(0, "#083E41"); g.addColorStop(1, "#0F6B6B"); x.fillStyle = g; x.fillRect(0, 0, W, 430);
+      x.fillStyle = "rgba(255,255,255,.06)"; x.beginPath(); x.arc(rtl ? 120 : W - 120, 90, 210, 0, 7); x.fill();
+      if (logo.naturalWidth) { x.save(); rr(x, rtl ? Lx : R - 96, 62, 96, 96, 24); x.clip(); x.drawImage(logo, rtl ? Lx : R - 96, 62, 96, 96); x.restore(); }
+      x.direction = rtl ? "rtl" : "ltr"; x.textAlign = rtl ? "right" : "left"; var X0 = rtl ? R : Lx;
+      x.fillStyle = "#fff"; x.font = "700 66px " + DISPLAY; x.fillText(rtl ? "موجز" : "Mogaz", X0, 135);
+      x.font = "500 34px " + FONT; x.fillStyle = "#BFE3DF"; x.fillText(o.kicker, X0, 200);
+      x.fillStyle = "#fff"; x.font = "700 " + (o.titleSize || 52) + "px " + FONT;
+      var tl = hasAr(o.title); x.direction = tl ? "rtl" : "ltr"; x.textAlign = tl ? "right" : "left";
+      wrapLines(x, o.title, W - 160, 2).forEach(function(l, i){ x.fillText(l, tl ? R : Lx, 290 + i * 66); });
+      var y = 458, rowH = o.rows.length > 4 ? 118 : 150;
+      o.rows.forEach(function(r){
+        x.fillStyle = "#fff"; rr(x, Lx, y, W - 160, rowH - 18, 26); x.fill();
+        x.direction = rtl ? "rtl" : "ltr"; x.textAlign = rtl ? "right" : "left"; x.fillStyle = "#5F6E75"; x.font = "600 34px " + FONT;
+        x.fillText(r[0], rtl ? R - 36 : Lx + 36, y + (rowH - 18) / 2 + 12);
+        var val = String(r[1]), va = hasAr(val); x.direction = va ? "rtl" : "ltr"; x.textAlign = rtl ? "left" : "right";
+        x.fillStyle = "#14232A"; x.font = "700 " + (val.length > 18 ? 34 : r[2] ? 40 : 46) + "px " + FONT;
+        var vx = rtl ? Lx + 36 : R - 36; x.fillText(val, vx, y + (rowH - 18) / 2 + (r[2] ? -6 : 15));
+        if (r[2]) { x.font = "600 24px " + FONT; x.fillStyle = r[3] > 0 ? "#0F6B6B" : r[3] < 0 ? "#B4452F" : "#5F6E75"; x.direction = "ltr"; x.fillText(r[2], vx, y + (rowH - 18) / 2 + 36); }
+        y += rowH;
+      });
+      x.direction = rtl ? "rtl" : "ltr"; x.textAlign = rtl ? "right" : "left";
+      if (o.note) { x.fillStyle = "#5F6E75"; x.font = "500 28px " + FONT; x.fillText(o.note, X0, y + 30); }
+      x.fillStyle = "#0A4F52"; x.fillRect(0, H - 130, W, 130);
+      x.fillStyle = "#fff"; x.font = "700 34px " + FONT; x.fillText(o.cta, X0, H - 72);
+      x.direction = "ltr"; x.textAlign = rtl ? "left" : "right"; x.font = "500 26px " + FONT; x.fillStyle = "#BFE3DF";
+      x.fillText(new Date().toLocaleDateString(LOC(), { day: "numeric", month: "long", year: "numeric" }), rtl ? Lx : R, H - 72);
+      x.textAlign = rtl ? "right" : "left"; x.font = "500 26px " + FONT; x.fillText("thiqa-systems.github.io/mogaz", rtl ? R : Lx, H - 30);
+      return new Promise(function(res){ c.toBlob(res, "image/png"); });
+    });
+  }
+  var imgState = null;
+  function closeImg(){ $("imgWrap").hidden = true; if (imgState && imgState.url) URL.revokeObjectURL(imgState.url); imgState = null; }
+  function showImg(blob, text, link, name){
+    if (!blob) { toast(t("copyFail")); return; }
+    if (imgState && imgState.url) URL.revokeObjectURL(imgState.url);
+    imgState = { blob: blob, text: text, link: link, name: name, url: URL.createObjectURL(blob) };
+    $("imgPrev").src = imgState.url; $("imgWrap").hidden = false;
+  }
+  $("imgBg").addEventListener("click", closeImg); $("imgClose").addEventListener("click", closeImg);
+  $("imgShare").addEventListener("click", function(){
+    if (!imgState) return; var f = null;
+    try { f = new File([imgState.blob], imgState.name + ".png", { type: "image/png" }); } catch(e){}
+    var msg = imgState.text + "\n" + imgState.link;
+    if (f && navigator.canShare && navigator.canShare({ files: [f] })) navigator.share({ files: [f], text: msg }).then(function(){ track("share-img/" + imgState.name, "مشاركة صورة"); }).catch(function(){});
+    else if (navigator.share) navigator.share({ text: msg, url: imgState.link }).catch(function(){});
+    else $("imgSave").click();
+  });
+  $("imgSave").addEventListener("click", function(){
+    if (!imgState) return; var a = document.createElement("a"); a.href = imgState.url; a.download = imgState.name + ".png"; document.body.appendChild(a); a.click(); a.remove(); toast(t("shareDone"));
+  });
+  function rowFor(id, label){
+    var m = markets().filter(function(x){ return x.id === id; })[0]; if (!m) return null;
+    var c = typeof m.change === "number" ? (m.change > 0 ? "▲ +" : m.change < 0 ? "▼ " : "") + m.change.toFixed(2) + "%" : "";
+    return [label, nf(m.value) + " " + mUnit(m), c, m.change || 0];
+  }
+  function sharePrices(){
+    if (!state.data) return; toast(t("shareMaking"));
+    var rows = [rowFor("gold21", t("cg21")), rowFor("gold24", t("cg24")), rowFor("goldpound", t("cgp")), rowFor("usdegp", t("cusd")), rowFor("euregp", t("ceur")), rowFor("saregp", t("csar"))].filter(Boolean);
+    drawCard({ kicker: t("cardKick"), title: t("cardTitle"), titleSize: 58, rows: rows, note: t("cardEst"), cta: t("cardCta") })
+      .then(function(b){ showImg(b, t("cardTitle"), "https://thiqa-systems.github.io/mogaz/?utm_source=share&utm_medium=prices#prices", "mogaz-prices"); });
+  }
+  function shareJob(x){
+    toast(t("shareMaking"));
+    var rows = [[t("cCompany"), x.company || "—"]]; if (x.pay) rows.push([t("cPay"), x.pay]); rows.push([t("cWhere"), x.loc || t("cRemote")]);
+    drawCard({ kicker: t("cardJob"), title: x.title, titleSize: x.title.length > 50 ? 44 : 52, rows: rows, note: t("cardJobNote"), cta: t("cardJobCta") })
+      .then(function(b){ showImg(b, x.title + " – " + (x.company || ""), x.ref && safe(x.url) ? x.url : "https://thiqa-systems.github.io/mogaz/?utm_source=share&utm_medium=job#jobs", "mogaz-job"); });
+  }
+  $("btnSharePrices").addEventListener("click", sharePrices);
+
   function getJSON(f){ return fetch(f + "?t=" + Math.floor(Date.now() / 3600000), { cache: "no-cache" }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }); }
   function fetchData(manual){
     var btn = $("btnRefresh"); btn.classList.add("spin");
@@ -777,7 +1060,9 @@
       .then(function(d){ var first = !state.data; state.data = d;
         // في الحاسبات لا نعيد رسم الصفحة أثناء الكتابة، فقط الشريط والوقت
         if (first || manual || ["news", "prices", "jobs", "svc"].indexOf(state.view) >= 0) render(); else { renderTicker(); header(); }
-        if (manual) toast(t("refreshed")); })
+        if (manual) toast(t("refreshed"));
+        if (!$("pxWrap").hidden) renderPx();
+        runAlerts(d); })
       .catch(function(){
         if (manual) toast(t("offline"));
         if (state.data) return;

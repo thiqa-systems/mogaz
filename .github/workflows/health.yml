@@ -1,0 +1,43 @@
+name: فحص صحة التحديث
+
+# كل نص ساعة: لو البيانات معدّتش اتحدّثت بقالها أكتر من 40 دقيقة، يعيد تشغيل التحديث لوحده،
+# ويفتح Issue في المستودع (GitHub بيبعت إيميل لصاحب المستودع). لما يرجع يشتغل، يقفل الـ Issue.
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: فحص عمر البيانات وإصلاح التوقف
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          updated=$(node -e 'console.log(JSON.parse(require("fs").readFileSync("data.json","utf8")).updated)')
+          age=$(( ( $(date +%s) - $(date -d "$updated" +%s) ) / 60 ))
+          echo "data.json updated $updated ($age min ago)"
+          title="⚠️ تحديث موجز واقف"
+          open=$(gh issue list --repo "$REPO" --state open --search "in:title $title" --json number --jq '.[0].number // empty')
+          if [ "$age" -gt 40 ]; then
+            running=$(gh run list --repo "$REPO" --workflow update.yml --json databaseId,status --jq '[.[] | select(.status=="in_progress" or .status=="queued")] | .[0].databaseId // empty')
+            if [ -n "$running" ] && [ "$age" -gt 70 ]; then
+              echo "run $running looks stuck; cancelling"; gh run cancel "$running" --repo "$REPO" || true; sleep 20; running=""
+            fi
+            [ -z "$running" ] && gh workflow run update.yml --repo "$REPO" --ref main && echo "restarted update.yml"
+            msg="آخر تحديث للبيانات كان من $age دقيقة ($updated). تمت إعادة تشغيل التحديث تلقائياً. لو الرسالة اتكررت راجع تبويب Actions."
+            if [ -z "$open" ]; then gh issue create --repo "$REPO" --title "$title" --body "$msg"; else gh issue comment "$open" --repo "$REPO" --body "$msg"; fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --repo "$REPO" --comment "✅ التحديث رجع يشتغل. آخر تحديث من $age دقيقة."
+          fi

@@ -1,347 +1,413 @@
 {
-  "_comment": "قسم الوظائف: ملخص سوق العمل ومنصات التقديم. الأخبار اليومية للوظائف تأتي آلياً من قسم jobs في feeds.json. حدّث insights يدوياً عند صدور تقارير جديدة. aiTraining.platforms[].ref=true يعني رابط إحالة (تظهر علامة «إحالة»)، وlogo اسم ملف في icons/logos. featured وظائف مختارة بروابط إحالة.",
-  "reviewed": "2026-12-07",
-  "insights": {
-    "source": {
-      "ar": "المركز المصري للدراسات الاقتصادية، تحليل إعلانات الوظائف للربع الأول 2026",
-      "en": "Egyptian Center for Economic Studies (ECES), job-ad analysis for Q1 2026",
-      "url": "https://eces.org.eg/"
-    },
-    "stats": [
-      {
-        "value": "65.5%",
-        "ar": "من الوظائف المعلنة في محافظة القاهرة",
-        "en": "of advertised jobs are in Cairo governorate"
-      },
-      {
-        "value": "−20.6%",
-        "ar": "تراجع الطلب على الوظائف المكتبية عن الربع السابق",
-        "en": "drop in white-collar demand vs. the previous quarter"
-      },
-      {
-        "value": "+66%",
-        "ar": "نمو الوظائف التي تطلب مهارات ذكاء اصطناعي (722 وظيفة)",
-        "en": "growth in jobs requiring AI skills (722 jobs)"
-      },
-      {
-        "value": "2.3",
-        "ar": "سنة خبرة في المتوسط مطلوبة حتى من حديثي التخرج",
-        "en": "years of experience asked even of fresh graduates, on average"
-      }
-    ],
-    "white": {
-      "ar": [
-        "المبيعات والتجزئة",
-        "تكنولوجيا المعلومات والبرمجيات",
-        "الهندسة",
-        "تطوير الأعمال",
-        "المحاسبة والمالية",
-        "خدمة العملاء",
-        "التسويق والإعلان"
-      ],
-      "en": [
-        "Sales & retail",
-        "IT & software",
-        "Engineering",
-        "Business development",
-        "Accounting & finance",
-        "Customer service",
-        "Marketing & advertising"
-      ]
-    },
-    "blue": {
-      "ar": [
-        "المبيعات الخارجية والتوزيع",
-        "سائقو النقل الثقيل",
-        "عمال وفنيو الإنتاج",
-        "خدمات الطعام والمشروبات",
-        "الأمن",
-        "إدارة المخازن"
-      ],
-      "en": [
-        "Field sales & distribution",
-        "Heavy-vehicle drivers",
-        "Production workers & technicians",
-        "Food & beverage service",
-        "Security",
-        "Warehouse management"
-      ]
-    }
+ "_comment": "قسم الوظائف: ملخص سوق العمل ومنصات التقديم. الأخبار اليومية للوظائف تأتي آلياً من قسم jobs في feeds.json. حدّث insights يدوياً عند صدور تقارير جديدة. aiTraining.platforms[].ref=true يعني رابط إحالة (تظهر علامة «إحالة»)، وlogo اسم ملف في icons/logos. featured وظائف مختارة بروابط إحالة.",
+ "reviewed": "2026-12-07",
+ "insights": {
+  "source": {
+   "ar": "المركز المصري للدراسات الاقتصادية، تحليل إعلانات الوظائف للربع الأول 2026",
+   "en": "Egyptian Center for Economic Studies (ECES), job-ad analysis for Q1 2026",
+   "url": "https://eces.org.eg/"
   },
-  "official": [
-    {
-      "url": "https://egywork.labour.gov.eg/",
-      "ar": {
-        "name": "منصة العمل المصرية",
-        "desc": "منصة وزارة العمل: سجّل ملفك وقدّم على وظائف القطاع الخاص اللي بتعلنها الوزارة، مجاناً."
-      },
-      "en": {
-        "name": "Egyptian Work Platform",
-        "desc": "Ministry of Labour platform: create a profile and apply to private-sector jobs the ministry announces, free."
-      }
-    },
-    {
-      "url": "https://www.manpower.gov.eg/",
-      "ar": {
-        "name": "وزارة العمل",
-        "desc": "النشرة القومية للتشغيل بآلاف الوظائف في المحافظات، وتقدر تقدم كمان في مديرية العمل بمحافظتك."
-      },
-      "en": {
-        "name": "Ministry of Labour",
-        "desc": "The national employment bulletin with thousands of jobs across governorates. You can also apply at your governorate's labour directorate."
-      }
-    },
-    {
-      "url": "https://jobs.caoa.gov.eg/",
-      "ar": {
-        "name": "بوابة الوظائف الحكومية",
-        "desc": "مسابقات الوظائف الحكومية من الجهاز المركزي للتنظيم والإدارة، والتقديم بالرقم القومي."
-      },
-      "en": {
-        "name": "Government Jobs Portal",
-        "desc": "Government job competitions from CAOA. Apply with your national ID."
-      }
-    }
+  "stats": [
+   {
+    "value": "65.5%",
+    "ar": "من الوظائف المعلنة في محافظة القاهرة",
+    "en": "of advertised jobs are in Cairo governorate"
+   },
+   {
+    "value": "−20.6%",
+    "ar": "تراجع الطلب على الوظائف المكتبية عن الربع السابق",
+    "en": "drop in white-collar demand vs. the previous quarter"
+   },
+   {
+    "value": "+66%",
+    "ar": "نمو الوظائف التي تطلب مهارات ذكاء اصطناعي (722 وظيفة)",
+    "en": "growth in jobs requiring AI skills (722 jobs)"
+   },
+   {
+    "value": "2.3",
+    "ar": "سنة خبرة في المتوسط مطلوبة حتى من حديثي التخرج",
+    "en": "years of experience asked even of fresh graduates, on average"
+   }
   ],
-  "private": [
-    {
-      "url": "https://wuzzuf.net/",
-      "name": "Wuzzuf",
-      "ar": "أكبر منصة وظائف مكتبية في مصر",
-      "en": "Egypt's largest white-collar job board"
-    },
-    {
-      "url": "https://forasna.com/",
-      "name": "Forasna",
-      "ar": "وظائف فنية وحرفية وخدمية",
-      "en": "Skilled, blue-collar and service jobs"
-    },
-    {
-      "url": "https://www.bayt.com/",
-      "name": "Bayt",
-      "ar": "وظائف مصر والخليج",
-      "en": "Egypt and Gulf jobs"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/",
-      "name": "LinkedIn",
-      "ar": "الشركات الكبرى والوظائف المتخصصة",
-      "en": "Large employers and specialist roles"
-    }
+  "white": {
+   "ar": [
+    "المبيعات والتجزئة",
+    "تكنولوجيا المعلومات والبرمجيات",
+    "الهندسة",
+    "تطوير الأعمال",
+    "المحاسبة والمالية",
+    "خدمة العملاء",
+    "التسويق والإعلان"
+   ],
+   "en": [
+    "Sales & retail",
+    "IT & software",
+    "Engineering",
+    "Business development",
+    "Accounting & finance",
+    "Customer service",
+    "Marketing & advertising"
+   ]
+  },
+  "blue": {
+   "ar": [
+    "المبيعات الخارجية والتوزيع",
+    "سائقو النقل الثقيل",
+    "عمال وفنيو الإنتاج",
+    "خدمات الطعام والمشروبات",
+    "الأمن",
+    "إدارة المخازن"
+   ],
+   "en": [
+    "Field sales & distribution",
+    "Heavy-vehicle drivers",
+    "Production workers & technicians",
+    "Food & beverage service",
+    "Security",
+    "Warehouse management"
+   ]
+  }
+ },
+ "official": [
+  {
+   "url": "https://egywork.labour.gov.eg/",
+   "ar": {
+    "name": "منصة العمل المصرية",
+    "desc": "منصة وزارة العمل: سجّل ملفك وقدّم على وظائف القطاع الخاص اللي بتعلنها الوزارة، مجاناً."
+   },
+   "en": {
+    "name": "Egyptian Work Platform",
+    "desc": "Ministry of Labour platform: create a profile and apply to private-sector jobs the ministry announces, free."
+   }
+  },
+  {
+   "url": "https://www.manpower.gov.eg/",
+   "ar": {
+    "name": "وزارة العمل",
+    "desc": "النشرة القومية للتشغيل بآلاف الوظائف في المحافظات، وتقدر تقدم كمان في مديرية العمل بمحافظتك."
+   },
+   "en": {
+    "name": "Ministry of Labour",
+    "desc": "The national employment bulletin with thousands of jobs across governorates. You can also apply at your governorate's labour directorate."
+   }
+  },
+  {
+   "url": "https://jobs.caoa.gov.eg/",
+   "ar": {
+    "name": "بوابة الوظائف الحكومية",
+    "desc": "مسابقات الوظائف الحكومية من الجهاز المركزي للتنظيم والإدارة، والتقديم بالرقم القومي."
+   },
+   "en": {
+    "name": "Government Jobs Portal",
+    "desc": "Government job competitions from CAOA. Apply with your national ID."
+   }
+  }
+ ],
+ "private": [
+  {
+   "url": "https://wuzzuf.net/",
+   "name": "Wuzzuf",
+   "ar": "أكبر منصة وظائف مكتبية في مصر",
+   "en": "Egypt's largest white-collar job board"
+  },
+  {
+   "url": "https://forasna.com/",
+   "name": "Forasna",
+   "ar": "وظائف فنية وحرفية وخدمية",
+   "en": "Skilled, blue-collar and service jobs"
+  },
+  {
+   "url": "https://www.bayt.com/",
+   "name": "Bayt",
+   "ar": "وظائف مصر والخليج",
+   "en": "Egypt and Gulf jobs"
+  },
+  {
+   "url": "https://www.linkedin.com/jobs/",
+   "name": "LinkedIn",
+   "ar": "الشركات الكبرى والوظائف المتخصصة",
+   "en": "Large employers and specialist roles"
+  }
+ ],
+ "tips": {
+  "ar": [
+   "التقديم على وظائف وزارة العمل والوظائف الحكومية مجاني وبدون وسطاء، فأي حد يطلب فلوس عشان يوظفك غالباً نصّاب.",
+   "افتح روابط التقديم بنفسك من هنا أو من المواقع الرسمية، مش من رسالة جاتلك على واتساب.",
+   "الشركات بتطلب خبرة حتى للخريجين، فالتدريب والمشاريع العملية والشهادات القصيرة بتفرق.",
+   "استفسارات وزارة العمل على واتساب: 01035358685."
+  ],
+  "en": [
+   "Applying to Ministry of Labour and government jobs is free, with no middlemen. Anyone asking for money to get you hired is most likely a scam.",
+   "Open application links yourself, from here or official sites, not from a WhatsApp message.",
+   "Employers ask for experience even from graduates, so internships, hands-on projects and short certificates make a difference.",
+   "Ministry of Labour inquiries on WhatsApp: 01035358685."
+  ]
+ },
+ "aiTraining": {
+  "intro": {
+   "ar": "شغل من البيت بتدرّب فيه نماذج الذكاء الاصطناعي: تكتب وتقيّم وتصحح ردودها بالعربي أو بتخصصك (طب، قانون، برمجة، محاسبة…). غالباً بالساعة وبالدولار ومواعيده مرنة.",
+   "en": "Remote work training AI models: you write, rate and correct their answers in Arabic or in your field (medicine, law, coding, accounting…). Usually hourly, paid in USD, with flexible hours."
+  },
+  "platforms": [
+   {
+    "name": "Mercor",
+    "logo": "mercor",
+    "ref": true,
+    "url": "https://work.mercor.com/explore?referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral",
+    "ar": "مشاريع لخبراء التخصصات والمراجعين، بالساعة. اختار مجالك:",
+    "en": "Projects for domain experts and reviewers, hourly. Pick your field:",
+    "domains": [
+     {
+      "ar": "الطب",
+      "en": "Medicine",
+      "url": "https://work.mercor.com/explore?domain=medicine&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+     },
+     {
+      "ar": "القانون",
+      "en": "Law",
+      "url": "https://work.mercor.com/explore?domain=law&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+     },
+     {
+      "ar": "البرمجة",
+      "en": "Software engineering",
+      "url": "https://work.mercor.com/explore?domain=software-engineering&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+     },
+     {
+      "ar": "تحليل البيانات",
+      "en": "Data analysis",
+      "url": "https://work.mercor.com/explore?domain=data-analysis&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+     },
+     {
+      "ar": "المالية",
+      "en": "Finance",
+      "url": "https://work.mercor.com/explore?domain=finance&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+     },
+     {
+      "ar": "إدارة الأعمال",
+      "en": "Business operations",
+      "url": "https://work.mercor.com/explore?domain=business-operations&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+     },
+     {
+      "ar": "العلوم",
+      "en": "Life, physical & social science",
+      "url": "https://work.mercor.com/explore?domain=life-physical-and-social-science&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+     },
+     {
+      "ar": "الفنون والتصميم",
+      "en": "Arts & design",
+      "url": "https://work.mercor.com/explore?domain=arts-design&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+     },
+     {
+      "ar": "اللغة والصوت",
+      "en": "Language & audio",
+      "url": "https://work.mercor.com/explore?domain=language-and-audio&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
+     }
+    ]
+   },
+   {
+    "name": "Begun",
+    "logo": "begun",
+    "ref": true,
+    "url": "https://app.begun.com/refer/yhubmba4430f",
+    "ar": "شبكة خبراء: تدريب ذكاء اصطناعي ومكالمات استشارية مدفوعة وأبحاث، بملف واحد",
+    "en": "Expert network: AI training, paid expert calls and research, from one profile"
+   },
+   {
+    "name": "micro1",
+    "logo": "micro1",
+    "ref": true,
+    "url": "https://refer.micro1.ai/referral/jobs?referralCode=c3960f51-eb9e-4db8-a8c1-5282d232c426&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+    "ar": "مقابلة بالذكاء الاصطناعي ثم مشاريع تخصصية",
+    "en": "AI interview, then specialist projects"
+   },
+   {
+    "name": "Turing",
+    "logo": "turing",
+    "ref": true,
+    "url": "https://work.turing.com/r/edtuTLFHom",
+    "ar": "مشاريع تقييم وصوت ونص بالعربي، وبرمجة",
+    "en": "Arabic evaluation, voice and text projects, plus coding"
+   },
+   {
+    "name": "Outlier",
+    "url": "https://outlier.ai/languages/ar-eg-us",
+    "ar": "مشاريع بالعامية المصرية والفصحى، ودفع أسبوعي",
+    "en": "Egyptian Arabic and MSA projects, weekly pay",
+    "logo": "outlier"
+   },
+   {
+    "name": "Meridial (Invisible)",
+    "url": "https://marketplace.inv.tech/invi/opportunity/oppo_invi_VpHua2QiSsr3HUXLg4W8kb?ref=2HKwRVI3&utm_medium=referral",
+    "ar": "مشاريع كثيرة للهجات العربية والمصرية",
+    "en": "Many Arabic and Egyptian dialect projects",
+    "logo": "meridial",
+    "ref": true
+   },
+   {
+    "name": "Welo Data",
+    "url": "https://jobs.lever.co/weloglobal",
+    "ar": "شبكة مدربين عرب ومقرها القاهرة",
+    "en": "Arabic AI trainers network, Cairo-based",
+    "logo": "welo"
+   },
+   {
+    "name": "DataAnnotation",
+    "url": "https://www.dataannotation.tech/",
+    "ar": "محادثة الشات بوتات بالعربي والإنجليزي وتقييمها",
+    "en": "Chat with and rate chatbots in Arabic and English",
+    "logo": "dataannotation"
+   },
+   {
+    "name": "OpenTrain AI",
+    "url": "https://www.opentrain.ai/ar/jobs/",
+    "ar": "سوق وظائف تدريب ذكاء اصطناعي بواجهة عربية",
+    "en": "AI training job marketplace with an Arabic interface",
+    "logo": "opentrain"
+   }
   ],
   "tips": {
-    "ar": [
-      "التقديم على وظائف وزارة العمل والوظائف الحكومية مجاني وبدون وسطاء، فأي حد يطلب فلوس عشان يوظفك غالباً نصّاب.",
-      "افتح روابط التقديم بنفسك من هنا أو من المواقع الرسمية، مش من رسالة جاتلك على واتساب.",
-      "الشركات بتطلب خبرة حتى للخريجين، فالتدريب والمشاريع العملية والشهادات القصيرة بتفرق.",
-      "استفسارات وزارة العمل على واتساب: 01035358685."
-    ],
-    "en": [
-      "Applying to Ministry of Labour and government jobs is free, with no middlemen. Anyone asking for money to get you hired is most likely a scam.",
-      "Open application links yourself, from here or official sites, not from a WhatsApp message.",
-      "Employers ask for experience even from graduates, so internships, hands-on projects and short certificates make a difference.",
-      "Ministry of Labour inquiries on WhatsApp: 01035358685."
-    ]
+   "ar": [
+    "التقديم على المنصات دي مجاني. أي حد يطلب منك رسوم تسجيل أو «كورس إجباري» قبل الشغل غالباً نصّاب.",
+    "الدفع بالدولار، فاتأكد إن المنصة بتدعم وسيلة دفع شغالة في مصر (زي PayPal أو Payoneer أو التحويل البنكي) قبل ما تبدأ.",
+    "قدّم من موقع الشركة الرسمي بنفسك، مش من رابط على تليجرام أو واتساب.",
+    "تقدر تشتغل على أكتر من منصة في نفس الوقت، والمشاريع بتفتح وتقفل حسب الطلب."
+   ],
+   "en": [
+    "Applying to these platforms is free. Anyone asking for a sign-up fee or a 'mandatory course' before work is most likely a scam.",
+    "Pay is in USD, so check the platform supports a payout method that works in Egypt (e.g. PayPal, Payoneer or bank transfer) before you start.",
+    "Apply yourself on the company's official site, not via a Telegram or WhatsApp link.",
+    "You can work on several platforms at once; projects open and close with demand."
+   ]
   },
-  "aiTraining": {
-    "intro": {
-      "ar": "شغل من البيت بتدرّب فيه نماذج الذكاء الاصطناعي: تكتب وتقيّم وتصحح ردودها بالعربي أو بتخصصك (طب، قانون، برمجة، محاسبة…). غالباً بالساعة وبالدولار ومواعيده مرنة.",
-      "en": "Remote work training AI models: you write, rate and correct their answers in Arabic or in your field (medicine, law, coding, accounting…). Usually hourly, paid in USD, with flexible hours."
-    },
-    "platforms": [
-      {
-        "name": "Mercor",
-        "logo": "mercor",
-        "ref": true,
-        "url": "https://work.mercor.com/explore?referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral",
-        "ar": "مشاريع لخبراء التخصصات والمراجعين، بالساعة. اختار مجالك:",
-        "en": "Projects for domain experts and reviewers, hourly. Pick your field:",
-        "domains": [
-          {
-            "ar": "الطب",
-            "en": "Medicine",
-            "url": "https://work.mercor.com/explore?domain=medicine&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
-          },
-          {
-            "ar": "القانون",
-            "en": "Law",
-            "url": "https://work.mercor.com/explore?domain=law&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
-          },
-          {
-            "ar": "البرمجة",
-            "en": "Software engineering",
-            "url": "https://work.mercor.com/explore?domain=software-engineering&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
-          },
-          {
-            "ar": "تحليل البيانات",
-            "en": "Data analysis",
-            "url": "https://work.mercor.com/explore?domain=data-analysis&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
-          },
-          {
-            "ar": "المالية",
-            "en": "Finance",
-            "url": "https://work.mercor.com/explore?domain=finance&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
-          },
-          {
-            "ar": "إدارة الأعمال",
-            "en": "Business operations",
-            "url": "https://work.mercor.com/explore?domain=business-operations&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
-          },
-          {
-            "ar": "العلوم",
-            "en": "Life, physical & social science",
-            "url": "https://work.mercor.com/explore?domain=life-physical-and-social-science&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
-          },
-          {
-            "ar": "الفنون والتصميم",
-            "en": "Arts & design",
-            "url": "https://work.mercor.com/explore?domain=arts-design&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
-          },
-          {
-            "ar": "اللغة والصوت",
-            "en": "Language & audio",
-            "url": "https://work.mercor.com/explore?domain=language-and-audio&referralCode=d2e02028-60b4-7379-0987-254e7232ca3e&utm_campaign=platform&utm_medium=direct&utm_source=referral"
-          }
-        ]
-      },
-      {
-        "name": "Begun",
-        "logo": "begun",
-        "ref": true,
-        "url": "https://app.begun.com/refer/yhubmba4430f",
-        "ar": "شبكة خبراء: تدريب ذكاء اصطناعي ومكالمات استشارية مدفوعة وأبحاث، بملف واحد",
-        "en": "Expert network: AI training, paid expert calls and research, from one profile"
-      },
-      {
-        "name": "micro1",
-        "logo": "micro1",
-        "ref": true,
-        "url": "https://refer.micro1.ai/referral/jobs?referralCode=c3960f51-eb9e-4db8-a8c1-5282d232c426&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
-        "ar": "مقابلة بالذكاء الاصطناعي ثم مشاريع تخصصية",
-        "en": "AI interview, then specialist projects"
-      },
-      {
-        "name": "Turing",
-        "logo": "turing",
-        "ref": true,
-        "url": "https://work.turing.com/r/edtuTLFHom",
-        "ar": "مشاريع تقييم وصوت ونص بالعربي، وبرمجة",
-        "en": "Arabic evaluation, voice and text projects, plus coding"
-      },
-      {
-        "name": "Outlier",
-        "url": "https://outlier.ai/languages/ar-eg-us",
-        "ar": "مشاريع بالعامية المصرية والفصحى، ودفع أسبوعي",
-        "en": "Egyptian Arabic and MSA projects, weekly pay",
-        "logo": "outlier"
-      },
-      {
-        "name": "Meridial (Invisible)",
-        "url": "https://marketplace.inv.tech/invi/opportunity/oppo_invi_VpHua2QiSsr3HUXLg4W8kb?ref=2HKwRVI3&utm_medium=referral",
-        "ar": "مشاريع كثيرة للهجات العربية والمصرية",
-        "en": "Many Arabic and Egyptian dialect projects",
-        "logo": "meridial",
-        "ref": true
-      },
-      {
-        "name": "Welo Data",
-        "url": "https://jobs.lever.co/weloglobal",
-        "ar": "شبكة مدربين عرب ومقرها القاهرة",
-        "en": "Arabic AI trainers network, Cairo-based",
-        "logo": "welo"
-      },
-      {
-        "name": "DataAnnotation",
-        "url": "https://www.dataannotation.tech/",
-        "ar": "محادثة الشات بوتات بالعربي والإنجليزي وتقييمها",
-        "en": "Chat with and rate chatbots in Arabic and English",
-        "logo": "dataannotation"
-      },
-      {
-        "name": "OpenTrain AI",
-        "url": "https://www.opentrain.ai/ar/jobs/",
-        "ar": "سوق وظائف تدريب ذكاء اصطناعي بواجهة عربية",
-        "en": "AI training job marketplace with an Arabic interface",
-        "logo": "opentrain"
-      }
-    ],
-    "tips": {
-      "ar": [
-        "التقديم على المنصات دي مجاني. أي حد يطلب منك رسوم تسجيل أو «كورس إجباري» قبل الشغل غالباً نصّاب.",
-        "الدفع بالدولار، فاتأكد إن المنصة بتدعم وسيلة دفع شغالة في مصر (زي PayPal أو Payoneer أو التحويل البنكي) قبل ما تبدأ.",
-        "قدّم من موقع الشركة الرسمي بنفسك، مش من رابط على تليجرام أو واتساب.",
-        "تقدر تشتغل على أكتر من منصة في نفس الوقت، والمشاريع بتفتح وتقفل حسب الطلب."
-      ],
-      "en": [
-        "Applying to these platforms is free. Anyone asking for a sign-up fee or a 'mandatory course' before work is most likely a scam.",
-        "Pay is in USD, so check the platform supports a payout method that works in Egypt (e.g. PayPal, Payoneer or bank transfer) before you start.",
-        "Apply yourself on the company's official site, not via a Telegram or WhatsApp link.",
-        "You can work on several platforms at once; projects open and close with demand."
-      ]
-    },
-    "featured": [
-      {
-        "title": "AI Quality Analyst (Personalization) - Arabic",
-        "company": "Turing",
-        "logo": "turing",
-        "pay": "$15/hr",
-        "url": "https://work.turing.com/r/edtuTLFHom",
-        "arabic": true
-      },
-      {
-        "title": "Audio/Voice/Annotation Trainer - Arabic Language",
-        "company": "Turing",
-        "logo": "turing",
-        "url": "https://work.turing.com/r/hTpoyo_9__",
-        "arabic": true
-      },
-      {
-        "title": "Business Analyst (Arabic Language)",
-        "company": "Turing",
-        "logo": "turing",
-        "url": "https://work.turing.com/r/AUocn8orPE",
-        "arabic": true
-      },
-      {
-        "title": "AI Trainer Opportunity #1",
-        "company": "Meridial (Invisible)",
-        "logo": "meridial",
-        "url": "https://marketplace.inv.tech/invi/opportunity/oppo_invi_VpHua2QiSsr3HUXLg4W8kb?ref=2HKwRVI3&utm_medium=referral",
-        "arabic": true
-      },
-      {
-        "title": "AI Trainer Opportunity #2",
-        "company": "Meridial (Invisible)",
-        "logo": "meridial",
-        "url": "https://marketplace.inv.tech/invi/opportunity/oppo_invi_BvgoJpA8a8WnfK4eQFrMyz?ref=2HKwRVI3&utm_medium=referral",
-        "arabic": true
-      },
-      {
-        "title": "AI Trainer Opportunity #3",
-        "company": "Meridial (Invisible)",
-        "logo": "meridial",
-        "url": "https://marketplace.inv.tech/invi/opportunity/oppo_invi_K38DhDkxWNHoh6uStmYAKQ?ref=2HKwRVI3&utm_medium=referral",
-        "arabic": true
-      },
-      {
-        "title": "Attorney, Legal Research and Analysis Expert",
-        "company": "micro1",
-        "logo": "micro1",
-        "url": "https://jobs.micro1.ai/post/4eaceca8-77fd-4953-bab2-4f046c6f8f47?referralCode=c3960f51-eb9e-4db8-a8c1-5282d232c426&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
-        "arabic": false
-      },
-      {
-        "title": "AI Quality Analyst (Personalization) - Japanese",
-        "company": "Turing",
-        "logo": "turing",
-        "pay": "$15/hr",
-        "url": "https://work.turing.com/r/Rd4-3C-CrX",
-        "arabic": false
-      }
-    ],
-    "disclosure": {
-      "ar": "بعض الروابط هنا روابط إحالة: التسجيل منها مجاني ومش بيغيّر حاجة عندك، وبيدعم استمرار التطبيق.",
-      "en": "Some links here are referral links: signing up through them is free, changes nothing for you, and supports the app."
-    }
-  }
+  "featured": [
+   {
+    "title": "AI Quality Analyst (Personalization) - Arabic",
+    "company": "Turing",
+    "logo": "turing",
+    "pay": "$15/hr",
+    "url": "https://work.turing.com/r/edtuTLFHom",
+    "arabic": true
+   },
+   {
+    "title": "Audio/Voice/Annotation Trainer - Arabic Language",
+    "company": "Turing",
+    "logo": "turing",
+    "url": "https://work.turing.com/r/hTpoyo_9__",
+    "arabic": true
+   },
+   {
+    "title": "Business Analyst (Arabic Language)",
+    "company": "Turing",
+    "logo": "turing",
+    "url": "https://work.turing.com/r/AUocn8orPE",
+    "arabic": true
+   },
+   {
+    "title": "AI Trainer Opportunity #1",
+    "company": "Meridial (Invisible)",
+    "logo": "meridial",
+    "url": "https://marketplace.inv.tech/invi/opportunity/oppo_invi_VpHua2QiSsr3HUXLg4W8kb?ref=2HKwRVI3&utm_medium=referral",
+    "arabic": true
+   },
+   {
+    "title": "AI Trainer Opportunity #2",
+    "company": "Meridial (Invisible)",
+    "logo": "meridial",
+    "url": "https://marketplace.inv.tech/invi/opportunity/oppo_invi_BvgoJpA8a8WnfK4eQFrMyz?ref=2HKwRVI3&utm_medium=referral",
+    "arabic": true
+   },
+   {
+    "title": "AI Trainer Opportunity #3",
+    "company": "Meridial (Invisible)",
+    "logo": "meridial",
+    "url": "https://marketplace.inv.tech/invi/opportunity/oppo_invi_K38DhDkxWNHoh6uStmYAKQ?ref=2HKwRVI3&utm_medium=referral",
+    "arabic": true
+   },
+   {
+    "title": "Attorney, Legal Research and Analysis Expert",
+    "company": "micro1",
+    "logo": "micro1",
+    "url": "https://jobs.micro1.ai/post/4eaceca8-77fd-4953-bab2-4f046c6f8f47?referralCode=c3960f51-eb9e-4db8-a8c1-5282d232c426&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+    "arabic": false
+   },
+   {
+    "title": "AI Quality Analyst (Personalization) - Japanese",
+    "company": "Turing",
+    "logo": "turing",
+    "pay": "$15/hr",
+    "url": "https://work.turing.com/r/Rd4-3C-CrX",
+    "arabic": false
+   }
+  ],
+  "disclosure": {
+   "ar": "بعض الروابط هنا روابط إحالة: التسجيل منها مجاني ومش بيغيّر حاجة عندك، وبيدعم استمرار التطبيق.",
+   "en": "Some links here are referral links: signing up through them is free, changes nothing for you, and supports the app."
+  },
+  "learn": [
+   {
+    "name": "أكاديمية الذكاء الاصطناعي للجميع – ITI",
+    "en_name": "ITI AI Academy for Everyone",
+    "url": "https://maharatech.gov.eg/mod/page/view.php?id=14155",
+    "lang": "ar",
+    "ar": "من معهد تكنولوجيا المعلومات على منصة مهارة تك: تفهم الذكاء الاصطناعي وتستخدمه في شغلك. مجاني وبالعربي.",
+    "en": "ITI on Mahara-Tech: understand AI and use it at work. Free, in Arabic."
+   },
+   {
+    "name": "أكاديمية الذكاء الاصطناعي للمحترفين – ITI",
+    "en_name": "ITI AI Academy for Professionals",
+    "url": "https://maharatech.gov.eg/mod/page/view.php?id=14090",
+    "lang": "ar",
+    "ar": "مسارات مهنية من الأساسيات للمتقدم مع جلسات أسبوعية وشهادة من ITI. مجاني.",
+    "en": "Career paths from basics to advanced, weekly mentor sessions and an ITI certificate. Free."
+   },
+   {
+    "name": "مبادرة رواد مصر الرقمية DEPI",
+    "en_name": "Digital Egypt Pioneers (DEPI)",
+    "url": "https://depi.gov.eg",
+    "lang": "ar",
+    "ar": "منحة وزارة الاتصالات المجانية بالكامل في الذكاء الاصطناعي والبرمجة والبيانات، بشهادات من شركات عالمية.",
+    "en": "Fully free MCIT scholarship in AI, software and data with global vendor certificates."
+   },
+   {
+    "name": "أكاديمية Arabic.AI",
+    "en_name": "Arabic.AI Academy",
+    "url": "https://academy.arabic.ai/programs/1",
+    "lang": "ar",
+    "ar": "كورسات برمجة بالذكاء الاصطناعي بالعربي مع Replit. مجانية.",
+    "en": "Free Arabic AI-assisted coding courses with Replit."
+   },
+   {
+    "name": "Machine Learning Crash Course – Google",
+    "en_name": "Machine Learning Crash Course – Google",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "lang": "en",
+    "ar": "كورس جوجل العملي لأساسيات تعلم الآلة. مجاني وبالإنجليزي.",
+    "en": "Google's hands-on ML fundamentals. Free."
+   },
+   {
+    "name": "Kaggle Learn",
+    "en_name": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn",
+    "lang": "en",
+    "ar": "كورسات قصيرة جداً في بايثون وتحليل البيانات وتعلم الآلة، بتطبيق عملي في المتصفح. مجانية.",
+    "en": "Bite-size Python, data and ML courses with in-browser practice. Free."
+   },
+   {
+    "name": "DeepLearning.AI – Short Courses",
+    "en_name": "DeepLearning.AI – Short Courses",
+    "url": "https://www.deeplearning.ai/short-courses/",
+    "lang": "en",
+    "ar": "كورسات ساعة أو ساعتين عن البرومبت والوكلاء ونماذج اللغة. مجانية.",
+    "en": "1–2 hour courses on prompting, agents and LLMs. Free."
+   },
+   {
+    "name": "Hugging Face Learn",
+    "en_name": "Hugging Face Learn",
+    "url": "https://huggingface.co/learn",
+    "lang": "en",
+    "ar": "كورسات نماذج اللغة والوكلاء من Hugging Face. مجانية.",
+    "en": "LLM and agents courses from Hugging Face. Free."
+   }
+  ]
+ }
 }

@@ -4,6 +4,9 @@ import { readFile, writeFile } from "node:fs/promises";
 import { fetchMarkets } from "./markets.mjs";
 import { updateFood, updateIndicators, applyIndicators, jobTrends } from "./auto.mjs";
 import { fetchAiJobs } from "./aijobs.mjs";
+import { backfill, addPoint } from "./history.mjs";
+import { postTelegram } from "./telegram.mjs";
+import { buildPages } from "./pages.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 const MAX_AGE_H = 36;      // تجاهل ما هو أقدم من ذلك
@@ -112,7 +115,7 @@ async function fetchText(url) {
 }
 
 // ---------- الذكاء الاصطناعي (Gemini) ----------
-// المفاتيح من أسرار GitHub: GEMINI_API_KEY و GEMINI_API_KEY_2 (الثاني احتياطي عند نفاد الحصة).
+// المفاتيح من أسرار GitHub: GEMINI_API_KEY ثم GEMINI_API_KEY_2 … GEMINI_API_KEY_5 (كل واحد احتياطي للي قبله عند نفاد الحصة).
 // النموذج: GEMINI_MODEL إن وُجد، وإلا يجرّب القائمة بالترتيب حتى يجد نموذجاً متاحاً.
 const DEFAULT_MODELS = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-2.5-flash"];
 const AI_MIN_GAP_MIN = 20; // أقل فاصل بين طلبين للذكاء الاصطناعي، لتوفير الحصة المجانية
@@ -138,8 +141,23 @@ export function parseAI(text, list) {
   return { minute, n };
 }
 
+export function geminiKeys(env = process.env) {
+  const ks = ["", "_2", "_3", "_4", "_5"].map((x) => (env["GEMINI_API_KEY" + x] || "").trim()).filter(Boolean);
+  return [...new Set(ks)];
+}
+
+// ملخص احتياطي بدون ذكاء اصطناعي: أول خبر من كل قسم رئيسي، يظهر فقط لو الذكاء الاصطناعي متوقف أكتر من ساعتين
+export function fallbackMinute(sections) {
+  const out = [];
+  for (const id of ["egypt", "economy", "world", "tech"]) {
+    const it = (sections.find((s) => s.id === id)?.items || []).find((i) => !/رونالدو|الأهلي|الزمالك|كرة القدم|مباراة|الدوري|منتخب|سعر الدولار اليوم|سعر الذهب اليوم/.test(i.title));
+    if (it) out.push(it.title.replace(/\s+[-–|]\s+[^-–|]{2,40}$/, "").trim());
+  }
+  return out.slice(0, 4);
+}
+
 async function callGemini(prompt) {
-  const keys = [process.env.GEMINI_API_KEY, process.env.GEMINI_API_KEY_2].filter(Boolean);
+  const keys = geminiKeys();
   if (!keys.length) return { error: "no keys" };
   const models = process.env.GEMINI_MODEL ? [process.env.GEMINI_MODEL] : DEFAULT_MODELS;
   const errors = [];
@@ -239,7 +257,7 @@ async function main() {
   const needs = list.some((x) => !x.it.impact);
   const lastAt = ai?.at ? Date.parse(ai.at) : 0;
   const due = Date.now() - lastAt > AI_MIN_GAP_MIN * 60e3;
-  if (needs && due && (process.env.GEMINI_API_KEY || process.env.GEMINI_API_KEY_2)) {
+  if (needs && due && geminiKeys().length) {
     const r = await callGemini(buildPrompt(list));
     if (r.text) {
       try {
@@ -257,6 +275,14 @@ async function main() {
     }
   } else {
     console.log(`AI skipped (new items: ${needs}, gap ok: ${due})`);
+  }
+
+  // لو آخر ملخص ناجح أقدم من ساعتين: ملخص احتياطي من العناوين، ويرجع ملخص الذكاء الاصطناعي أول ما يشتغل
+  let minuteFallback = false;
+  const aiDown = !ai?.at || (ai.errorAt && ai.errorAt > ai.at);
+  if (aiDown && (!ai?.at || Date.now() - Date.parse(ai.at) > 2 * 3600e3)) {
+    const fb = fallbackMinute(sections);
+    if (fb.length >= 2) { minute = fb; minuteFallback = true; }
   }
 
   const { markets, errors: marketErrors } = await fetchMarkets(prev.markets || []);
@@ -291,19 +317,34 @@ async function main() {
   try { trends = jobTrends(prev.jobTrends, sections.find((s) => s.id === "jobs")?.items || []); console.log(`Job trends: ${trends.total} ads, top ${trends.top.slice(0, 3).map((x) => x.ar + ":" + x.n).join(" ")}`); }
   catch (e) { console.warn("Job trends failed:", e.message); }
 
-  // وظائف تدريب الذكاء الاصطناعي: كل ساعتين من واجهات الوظائف العامة للشركات
+  // وظائف تدريب الذكاء الاصطناعي: كل نص ساعة من واجهات الوظائف العامة للشركات
   let aiJobs = prev.aiJobs || null;
   try {
-    if (dueAuto("aijobs", 2)) {
-      const r = await fetchAiJobs();
+    if (dueAuto("aijobs", 0.45)) {
+      const r = await fetchAiJobs(console.log, prev.aiJobs?.items, nowIso);
       if (r.items.length) aiJobs = { at: nowIso, items: r.items, counts: r.counts };
       autoStatus.aijobs = { ok: !!r.items.length, at: nowIso, ...r.counts, errors: r.errors };
     }
   } catch (e) { autoStatus.aijobs = { ok: false, at: nowIso, error: String(e.message || e) }; console.warn("AI jobs failed:", e.message); }
 
-  const data = { updated: nowIso, minute, ai, markets, indicators, food, autoInd, jobTrends: trends, aiJobs, autoStatus, sections, failed, marketErrors };
+  const data = { updated: nowIso, minute, minuteFallback, ai, markets, indicators, food, autoInd, jobTrends: trends, aiJobs, autoStatus, sections, failed, marketErrors };
+  // تاريخ الأسعار للرسوم البيانية
+  let hist = null;
+  try {
+    try { hist = JSON.parse(await readFile(new URL("history.json", ROOT), "utf8")); } catch {}
+    if (!hist?.daily?.usdegp?.length) hist = { daily: await backfill(), hourly: {} };
+    addPoint(hist, markets);
+    await writeFile(new URL("history.json", ROOT), JSON.stringify(hist) + "\n");
+  } catch (e) { console.warn("History failed:", e.message); }
+
+  // قناة تليجرام (لو أسرارها موجودة): وظائف AI العربية الجديدة + ملخص الأسعار مرتين في اليوم
+  try { data.telegram = await postTelegram(data, prev); } catch (e) { console.warn("Telegram failed:", e.message); data.telegram = prev.telegram; }
+
   await writeFile(new URL("data.json", ROOT), JSON.stringify(data, null, 1) + "\n");
   console.log(`Wrote data.json with ${total} items.`);
+
+  // صفحات ثابتة لمحركات البحث (سعر الدهب، الدولار، وظائف AI) + sitemap
+  try { await buildPages(data, hist, ROOT); } catch (e) { console.warn("Pages failed:", e.message); }
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) main();
