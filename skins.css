@@ -143,9 +143,9 @@
 [data-skin="fantasy"] .hero{border-radius:0 0 40px 40px}
 [data-skin="fantasy"] .hero::before{content:"";position:absolute;inset:0;background-image:var(--stars);background-size:260px 260px;opacity:.9;pointer-events:none;animation:twinkle 6s ease-in-out infinite alternate}
 /* القمر */
-[data-skin="fantasy"] .hero::after{inset:82px auto auto 26px;width:58px;height:58px;border-radius:50%;
-  background:radial-gradient(circle at 35% 35%,#FFF7E0 0 30%,#FDE68A 55%,rgba(253,230,138,0) 72%);box-shadow:0 0 60px 18px rgba(253,230,138,.35);opacity:.85}
-:root[dir="ltr"][data-skin="fantasy"] .hero::after{inset:82px 26px auto auto}
+[data-skin="fantasy"] .hero::after{inset:calc(58px + env(safe-area-inset-top)) auto auto 50%;transform:translateX(-50%);width:130px;height:130px;border-radius:50%;
+  background:radial-gradient(circle at 38% 36%,#FFF7E0 0 26%,#FDE68A 50%,rgba(253,230,138,0) 70%);box-shadow:0 0 80px 26px rgba(253,230,138,.25);opacity:.3}
+
 @keyframes twinkle{from{opacity:.55}to{opacity:1}}
 [data-skin="fantasy"] .hero .wrap{position:relative;z-index:1}
 [data-skin="fantasy"] .brand h1{font-weight:700;font-size:25px;background:linear-gradient(90deg,#FFFFFF,#FDE68A 60%,#A5F3FC);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -197,4 +197,138 @@
 .sk-fantasy{background:#140F2E}.sk-fantasy i{height:28px;background:radial-gradient(circle at 18% 45%,#FDE68A 0 4px,transparent 5px),radial-gradient(60% 90% at 85% 10%,#F472B6,transparent 60%),linear-gradient(135deg,#3B0B8C,#6D28D9)}
 .sk-fantasy b{background:#231B4D;box-shadow:0 0 0 1px rgba(167,139,250,.5),0 0 8px rgba(167,139,250,.4)}
 @media (max-width:360px){.skins{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:420px){[data-skin="egypt"] .brand h1{font-size:21px}[data-skin="fantasy"] .brand h1{font-size:21px}}
+@media (max-width:420px){[data-skin="egypt"] .brand h1{font-size:30px}[data-skin="fantasy"] .brand h1{font-size:21px}}
+
+/* =====================================================================
+   التخطيط: كل قالب بيغيّر مكان الأزرار وطريقة التنقل وعرض الأخبار والوظائف
+   ===================================================================== */
+
+/* ---------- عالمي حديث: داشبورد ---------- */
+[data-skin="modern"] .greet{font-size:18px}
+[data-skin="modern"] nav.bottom .in{display:flex;align-items:center;justify-content:space-between;padding:0 10px}
+[data-skin="modern"] nav.bottom button{flex:0 0 auto;width:46px;height:46px;border-radius:16px;flex-direction:row;gap:6px;font-size:13.5px;transition:all .25s ease}
+[data-skin="modern"] nav.bottom button span[data-t]{display:none}
+[data-skin="modern"] nav.bottom button[aria-current="page"]{width:auto;padding:0 16px;background:var(--accent);color:#fff;box-shadow:0 6px 16px -6px var(--accent)}
+[data-skin="modern"][data-theme="dark"] nav.bottom button[aria-current="page"]{color:#0A0B0F}
+[data-skin="modern"] nav.bottom button[aria-current="page"] span[data-t]{display:inline}
+[data-skin="modern"] nav.bottom button[aria-current="page"]::before{display:none}
+/* الأسعار: شبكة مربعات بدل الشريط */
+[data-skin="modern"] .ticker{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;margin:-34px 0 0;padding:0;gap:10px}
+[data-skin="modern"] .tile{min-width:0}
+[data-skin="modern"] .tile:last-child:nth-child(odd){grid-column:1/-1}
+@media (min-width:560px){[data-skin="modern"] .ticker{grid-template-columns:repeat(3,minmax(0,1fr))}[data-skin="modern"] .tile:last-child:nth-child(odd){grid-column:auto}}
+/* الأخبار: كل خبر كارت، والمانشيت كارت ملوّن */
+[data-skin="modern"] .list.card{background:none;border:0;box-shadow:none;border-radius:0;display:flex;flex-direction:column;gap:10px;overflow:visible}
+[data-skin="modern"] .list>li{background:var(--surface);border:0;border-radius:18px;box-shadow:0 0 0 1px var(--line),var(--shadow);padding:14px 16px}
+[data-skin="modern"] .list>li .m{order:-1}
+[data-skin="modern"] .list>li.lead{background:linear-gradient(135deg,#4F46E5,#6366F1 45%,#0EA5E9);color:#fff;padding:20px 18px;box-shadow:0 14px 30px -14px rgba(79,70,229,.7)}
+[data-skin="modern"] .list>li.lead .t{font-family:var(--display);font-size:1.32em;font-weight:600}
+[data-skin="modern"] .list>li.lead .m{color:rgba(255,255,255,.8)}
+[data-skin="modern"] .list>li.lead .m .src{background:rgba(255,255,255,.18);color:#fff}
+[data-skin="modern"] .list>li.lead .act{color:#fff}
+[data-skin="modern"] .list>li.lead .impact{background:rgba(255,255,255,.14);color:#fff}
+[data-skin="modern"] .list>li.lead .impact b{color:#FDE68A}
+/* الوظائف: كروت منفصلة */
+[data-skin="modern"] #jobsAi .group{background:none;border:0;box-shadow:none}
+[data-skin="modern"] #jobsAi .group > .h2{padding:4px 2px 8px}
+[data-skin="modern"] .ajw,[data-skin="modern"] .platw{background:var(--surface);border-top:0;border-radius:18px;box-shadow:0 0 0 1px var(--line),var(--shadow);margin-bottom:10px}
+[data-skin="modern"] #jobsAi .gsub{padding:0 2px 8px}
+
+/* ---------- مصري أصيل: جرنال ---------- */
+[data-skin="egypt"] .topbar{flex-direction:column;gap:10px}
+[data-skin="egypt"] .brand{flex-direction:column;gap:6px;text-align:center}
+[data-skin="egypt"] .brand img{width:52px;height:52px}
+[data-skin="egypt"] .brand h1{font-size:34px;line-height:1.1}
+[data-skin="egypt"] .greet{text-align:center;font-size:19px}
+[data-skin="egypt"] .dates{justify-content:center;text-align:center;border-top:1px solid rgba(226,184,87,.5);border-bottom:1px solid rgba(226,184,87,.5);padding:5px 0;font-size:12.5px}
+[data-skin="egypt"] .hero .wrap > div:last-child{height:10px!important}
+/* شريط الأقسام فوق تحت الترويسة */
+[data-skin="egypt"] nav.bottom{position:sticky;top:0;inset:auto;z-index:20;margin:0;padding:3px 0 0;border-radius:0;background:var(--surface);
+  backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 1px 0 rgba(176,125,34,.5),0 3px 0 var(--surface),0 4px 0 rgba(176,125,34,.5)}
+[data-skin="egypt"] nav.bottom .in{height:46px;display:flex;overflow-x:auto;scrollbar-width:none;padding:0 6px;gap:0}
+[data-skin="egypt"] nav.bottom .in::-webkit-scrollbar{display:none}
+[data-skin="egypt"] nav.bottom button{flex:1 0 auto;flex-direction:row;gap:5px;padding:0 11px;font-size:14.5px;font-weight:700;border-inline-end:1px solid rgba(176,125,34,.25)}
+[data-skin="egypt"] nav.bottom button:last-child{border-inline-end:0}
+[data-skin="egypt"] nav.bottom button svg.i{width:17px;height:17px}
+[data-skin="egypt"] nav.bottom button[aria-current="page"]{color:var(--accent);background:var(--gold-soft)}
+[data-skin="egypt"] nav.bottom button[aria-current="page"]::before{top:auto;bottom:0;width:100%;height:3px;border-radius:0;transform:none;background:var(--gold)}
+[data-skin="egypt"] body{padding-bottom:calc(20px + env(safe-area-inset-bottom))}
+[data-skin="egypt"] .toolbar{top:50px}
+/* الأسعار: شريط بورصة */
+[data-skin="egypt"] .ticker{margin:14px 0 0;padding:0;gap:0;border-top:3px double var(--gold);border-bottom:3px double var(--gold);background:var(--surface)}
+[data-skin="egypt"] .tile{min-width:auto;border:0;border-inline-end:1px solid var(--line);border-radius:0;box-shadow:none;background:none;padding:8px 14px}
+/* الأخبار: أعمدة جرنال */
+[data-skin="egypt"] .list.card{background:transparent;box-shadow:none;border:0;border-radius:0;overflow:visible}
+[data-skin="egypt"] .list>li{padding:12px 2px;border-bottom:1px solid rgba(176,125,34,.35);break-inside:avoid}
+[data-skin="egypt"] .list>li.lead{padding:4px 2px 16px;border-bottom:3px double var(--gold)}
+[data-skin="egypt"] .list>li.lead .t{font-family:"Aref Ruqaa","Cairo",serif;font-size:1.75em;line-height:1.45;font-weight:700}
+[data-skin="egypt"] .t{font-weight:700}
+[data-skin="egypt"] .m .src{background:none;padding:0;border-radius:0;color:var(--accent);font-weight:800}
+[data-skin="egypt"] .m .src::before{content:"— "}
+[data-skin="egypt"] .sec-h{border-bottom:2px solid var(--ink);padding-bottom:4px}
+[data-skin="egypt"] .sec-h > .h2::after{display:none}
+[data-skin="egypt"] .impact{border-radius:0;border-inline-start:3px solid var(--gold);background:var(--gold-soft)}
+@media (min-width:640px){
+  [data-skin="egypt"] .list.card{column-count:2;column-gap:28px;column-rule:1px solid rgba(176,125,34,.35)}
+  [data-skin="egypt"] .list>li.lead{column-span:all}
+}
+/* الوظائف: إعلانات مبوبة في عمودين */
+[data-skin="egypt"] #jobsAi .group{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:8px}
+[data-skin="egypt"] #jobsAi .group > :not(.ajw){grid-column:1/-1}
+[data-skin="egypt"] .ajw{border:1px solid rgba(176,125,34,.6);outline:1px solid rgba(176,125,34,.35);outline-offset:2px;background:var(--surface-2);margin:3px}
+[data-skin="egypt"] .ajw .ajob{flex-direction:column;align-items:flex-start;gap:6px;padding:10px;padding-inline-end:10px;height:100%}
+[data-skin="egypt"] .ajw .ajob b{font-size:13.5px}
+[data-skin="egypt"] .ajw .jshare{top:8px;transform:none;width:30px;height:30px;border-radius:2px}
+[data-skin="egypt"] .ajw .logo{width:30px;height:30px}
+
+/* ---------- خيالي: الكرة السحرية ---------- */
+#orb,.nav-acts{display:none}
+[data-skin="fantasy"] #btnSaved,[data-skin="fantasy"] #btnSettings{display:none}
+[data-skin="fantasy"] .topbar{flex-direction:row-reverse}
+[data-skin="fantasy"] .greet{font-size:24px;text-align:center;margin-top:12px}
+[data-skin="fantasy"] .dates{justify-content:center;text-align:center}
+[data-skin="fantasy"] nav.bottom{display:none}
+[data-skin="fantasy"] nav.bottom.open{display:flex;position:fixed;inset:0;margin:0;border-radius:0;border:0;z-index:40;padding:24px 16px calc(110px + env(safe-area-inset-bottom));
+  background:radial-gradient(circle at 50% 70%,rgba(124,58,237,.45),rgba(10,6,30,.92) 70%);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  flex-direction:column;align-items:center;justify-content:flex-end;gap:22px;animation:fade .2s ease}
+[data-skin="fantasy"] nav.bottom.open .in{display:grid;grid-template-columns:repeat(3,92px);gap:18px 20px;height:auto;max-width:none;margin:0}
+[data-skin="fantasy"] nav.bottom.open button{width:92px;height:92px;border-radius:50%;color:#fff;font-size:12.5px;gap:4px;animation:orbIn .35s ease both;
+  background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.3),rgba(124,58,237,.45) 55%,rgba(20,10,60,.75));box-shadow:0 0 0 1px rgba(196,181,253,.45),0 0 26px rgba(124,58,237,.6)}
+[data-skin="fantasy"] nav.bottom.open button:nth-child(2){animation-delay:.04s}[data-skin="fantasy"] nav.bottom.open button:nth-child(3){animation-delay:.08s}
+[data-skin="fantasy"] nav.bottom.open button:nth-child(4){animation-delay:.12s}[data-skin="fantasy"] nav.bottom.open button:nth-child(5){animation-delay:.16s}
+[data-skin="fantasy"] nav.bottom.open button:nth-child(6){animation-delay:.2s}
+[data-skin="fantasy"] nav.bottom.open button svg.i{width:26px;height:26px}
+[data-skin="fantasy"] nav.bottom.open button[aria-current="page"]{background:radial-gradient(circle at 30% 28%,#fff,#5EEAD4 40%,#0E7490);color:#062a2f;box-shadow:0 0 0 2px #A5F3FC,0 0 34px rgba(94,234,212,.8)}
+[data-skin="fantasy"] nav.bottom.open button::before{display:none}
+@keyframes orbIn{from{transform:scale(.4) translateY(40px);opacity:0}to{transform:none;opacity:1}}
+[data-skin="fantasy"] nav.bottom.open .nav-acts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.nav-acts button{border:0;border-radius:999px;padding:9px 16px;display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:14px;color:#fff;cursor:pointer;
+  background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.nav-acts svg.i{width:18px;height:18px}
+.orb-h{display:none;color:#E9D5FF;font-family:var(--display);font-size:22px;margin:0}
+[data-skin="fantasy"] nav.bottom.open .orb-h{display:block}
+[data-skin="fantasy"] #orb{display:grid;place-items:center;position:fixed;z-index:41;bottom:calc(16px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);
+  width:68px;height:68px;border-radius:50%;border:0;cursor:pointer;color:#fff;
+  background:radial-gradient(circle at 30% 28%,#fff 0,#C4B5FD 18%,#7C3AED 55%,#3B0B8C 100%);box-shadow:0 0 0 3px rgba(255,255,255,.25),0 0 30px 6px rgba(124,58,237,.65);animation:orbGlow 3s ease-in-out infinite}
+[data-skin="fantasy"] #orb svg.i{width:28px;height:28px}
+[data-skin="fantasy"] #orb.on{background:radial-gradient(circle at 30% 28%,#fff,#5EEAD4 40%,#0E7490)}
+@keyframes orbGlow{50%{box-shadow:0 0 0 6px rgba(255,255,255,.12),0 0 44px 12px rgba(236,72,153,.55)}}
+[data-skin="fantasy"] body{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+/* الأخبار: كروت بتتسحب بالعرض */
+[data-skin="fantasy"] .list.card{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;background:none;border:0;box-shadow:none;border-radius:0;margin:0 -16px;padding:6px 16px 16px;scrollbar-width:none}
+[data-skin="fantasy"] .list.card::-webkit-scrollbar{display:none}
+[data-skin="fantasy"] .list>li{flex:0 0 80%;max-width:340px;scroll-snap-align:center;min-height:210px;justify-content:space-between;padding:18px;border:1px solid color-mix(in srgb,var(--accent) 25%,var(--line));
+  border-radius:24px;background:var(--surface);box-shadow:var(--shadow)}
+[data-skin="fantasy"][data-theme="dark"] .list>li{background:linear-gradient(165deg,#2A1F5C,#171233)}
+[data-skin="fantasy"] .list>li.lead{background:linear-gradient(160deg,#6D28D9,#DB2777 70%,#F59E0B);color:#fff;border-color:transparent}
+[data-skin="fantasy"] .list>li.lead .t{font-family:var(--display);font-size:1.3em}
+[data-skin="fantasy"] .list>li.lead .m{color:rgba(255,255,255,.85)}
+[data-skin="fantasy"] .list>li.lead .m .src{background:rgba(255,255,255,.2);color:#fff}
+[data-skin="fantasy"] .list>li.lead .act{color:#fff}
+[data-skin="fantasy"] .list>li.lead .impact{background:rgba(0,0,0,.18);color:#fff}
+[data-skin="fantasy"] .list>li .impact{max-height:7.5em;overflow:hidden}
+/* الوظائف: كروت منوّرة */
+[data-skin="fantasy"] .ajw{margin:8px 12px;border-top:0;border-radius:20px;background:linear-gradient(135deg,rgba(124,58,237,.14),rgba(94,234,212,.08));box-shadow:0 0 0 1px rgba(167,139,250,.35),0 0 22px -8px rgba(124,58,237,.6)}
+[data-skin="fantasy"] .ajw .jshare{border-radius:50%}
+
+@media (max-width:420px){[data-skin="egypt"] .brand h1{font-size:30px}}

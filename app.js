@@ -123,7 +123,7 @@
       hChrome:"لو مش لاقيها: افتح كروم ← ⋮ ← «الإعدادات» ← «إعدادات الموقع» ← «الإشعارات» ← شغّل «يمكن للمواقع أن تطلب…» واقفل «استخدام رسائل أكثر هدوءًا»، ولو لقيت thiqa-systems.github.io في «محظور» خليه «مسموح»",
       alNotifApp:"التنبيهات: جوه التطبيق بس · اسمح بالإشعارات", notifAsking:"بنسأل الموبايل…", notifRetry:"خلصت الخطوات؟ جرّب تاني", diag:"حالة الإذن",
       notifQuiet:"الموبايل منع رسالة السماح ومظهرهاش. اسمح بالإشعارات بإيدك:", hAndApp2:"لو مش لاقيها: اضغط ضغطة طويلة على أيقونة موجز ← «معلومات التطبيق» ← «الإشعارات» ← شغّلها",
-      notifTest:"🔔 جرّب إشعار دلوقتي", testTitle:"موجز: الإشعارات شغالة ✓", testBody:"هيوصلك تنبيه زي ده لما السعر يوصل للي حددته أو تنزل وظيفة AI عربية جديدة.", testSent:"اتبعت إشعار تجريبي، بص فوق في الموبايل", testFail:"الإشعار موصلش، اتأكد إن إشعارات موجز مسموحة", skin:"التصميم", skClassic:"الأصلي", skModern:"عالمي حديث", skEgypt:"مصري أصيل", skFantasy:"خيالي", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
+      notifTest:"🔔 جرّب إشعار دلوقتي", testTitle:"موجز: الإشعارات شغالة ✓", testBody:"هيوصلك تنبيه زي ده لما السعر يوصل للي حددته أو تنزل وظيفة AI عربية جديدة.", testSent:"اتبعت إشعار تجريبي، بص فوق في الموبايل", testFail:"الإشعار موصلش، اتأكد إن إشعارات موجز مسموحة", skin:"التصميم", orbH:"✨ روح فين؟", skClassic:"الأصلي", skModern:"عالمي حديث", skEgypt:"مصري أصيل", skFantasy:"خيالي", eg:"مثلاً", alertSaving:"بنحفظ…", alertSaved:"اتحفظ التنبيه", alertInAppNote:"الإشعارات مش مسموحة على الموبايل ده، فهتشوف التنبيه جوه التطبيق لما تفتحه. تقدر تسمح بيها من إعدادات الموبايل.", alertNeed:"اكتب السعر اللي عاوز تتنبّه عنده الأول", alertBad:"اكتب السعر بالأرقام بس، زي 55.5",
       alertSetInApp:"اتحفظ ✓ هتشوف التنبيه جوه التطبيق لما تفتحه (الإشعارات مش متاحة هنا)", alertFail:"معرفناش نحفظ التنبيه، جرّب تاني", free:"مجاني", staleData:"آخر تحديث %s — ممكن يكون فيه تأخير", tapChart:"اضغط على أي سعر تشوف الرسم وتعمل تنبيه" },
     en: { headlines:"Top headlines now", chartNo:"The chart appears once there's enough data for this range.", hiLo:"High %s · Low %s", r1d:"Day", r7d:"Week", r30d:"Month", r1y:"Year",
       alertH:"Alert me when the price…", above:"Goes above", below:"Drops below", setAlert:"Set alert", alertSet:"Done, we'll alert you ✓", alertDel:"Remove alert", alertOn:"Your alert: %s",
@@ -147,7 +147,7 @@
       hChrome:"Can't find it? Chrome → ⋮ → Settings → Site settings → Notifications → turn on “Sites can ask…”, turn off “Use quieter messaging”, and move thiqa-systems.github.io from Blocked to Allowed",
       alNotifApp:"Alerts: in-app only · allow notifications", notifAsking:"Asking your phone…", notifRetry:"Done the steps? Try again", diag:"Permission",
       notifQuiet:"Your phone blocked the permission prompt. Allow notifications manually:", hAndApp2:"Can't find it? Long-press the Mogaz icon → App info → Notifications → turn on",
-      notifTest:"🔔 Send a test notification", testTitle:"Mogaz: notifications work ✓", testBody:"You'll get alerts like this when a price hits your level or a new Arabic AI role appears.", testSent:"Test sent — check your notifications", testFail:"It didn't arrive; make sure Mogaz notifications are allowed", skin:"Design", skClassic:"Classic", skModern:"Modern", skEgypt:"Egyptian", skFantasy:"Fantasy", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
+      notifTest:"🔔 Send a test notification", testTitle:"Mogaz: notifications work ✓", testBody:"You'll get alerts like this when a price hits your level or a new Arabic AI role appears.", testSent:"Test sent — check your notifications", testFail:"It didn't arrive; make sure Mogaz notifications are allowed", skin:"Design", orbH:"✨ Where to?", skClassic:"Classic", skModern:"Modern", skEgypt:"Egyptian", skFantasy:"Fantasy", eg:"e.g.", alertSaving:"Saving…", alertSaved:"Alert saved", alertInAppNote:"Notifications aren't allowed on this device, so you'll see the alert inside the app when you open it. You can allow them in your phone settings.", alertNeed:"Type the price you want to be alerted at first", alertBad:"Use numbers only, e.g. 55.5",
       alertSetInApp:"Saved ✓ You'll see the alert in the app when you open it (notifications aren't available here)", alertFail:"Couldn't save the alert, try again", free:"Free", staleData:"Updated %s — data may be delayed", tapChart:"Tap any price for its chart and alerts" }
   };
   Object.keys(I18N_X).forEach(function(l){ Object.keys(I18N_X[l]).forEach(function(k){ I18N[l][k] = I18N_X[l][k]; }); });
@@ -191,6 +191,8 @@
     globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/>',
     chev:'<path d="M6 9l6 6 6-6"/>'
   };
+  P.bell = '<path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>';
+  P.image = '<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="M5 17l4.5-4.5 3 3 2.5-2.5 4 4"/>';
   function icon(n){ return '<svg class="i" viewBox="0 0 24 24" aria-hidden="true">' + (P[n] || "") + "</svg>"; }
   qsa("[data-ico]").forEach(function(e){ e.insertAdjacentHTML("afterbegin", icon(e.getAttribute("data-ico"))); });
   $("btnRefresh").innerHTML = icon("refresh"); $("btnSettings").innerHTML = icon("gear");
@@ -272,8 +274,19 @@
     if (k === "classic") r.removeAttribute("data-skin"); else r.setAttribute("data-skin", k);
     var old = $("skinFont"); if (old) old.remove();
     if (fonts[k]) { var ln = document.createElement("link"); ln.rel = "stylesheet"; ln.id = "skinFont"; ln.href = fonts[k]; document.head.appendChild(ln); }
-    skinBar();
+    skinBar(); skinLayout();
   }
+  // التخطيط: المصري بينقل شريط الأقسام لفوق، والخيالي بيستبدله بالكرة السحرية
+  function skinLayout(){
+    var k = skinNow(), nav = $("navBar"), hero = document.querySelector("header.hero");
+    if (!nav || !hero) return;
+    if (k === "egypt") { if (hero.nextElementSibling !== nav) hero.insertAdjacentElement("afterend", nav); }
+    else if (nav.nextElementSibling !== $("instWrap")) document.body.insertBefore(nav, $("instWrap"));
+    orbClose(); orbIcon();
+  }
+  function orbIcon(){ var o = $("orb"); if (!o) return; var b = document.querySelector('#nav button[aria-current="page"] [data-ico]');
+    o.innerHTML = icon(b ? b.getAttribute("data-ico") : "spark"); o.setAttribute("aria-label", t("orbH")); }
+  function orbClose(){ var n = $("navBar"); if (n) n.classList.remove("open"); var o = $("orb"); if (o) o.classList.remove("on"); }
   function segPick(boxId, attr, cur){ qsa("#" + boxId + " button").forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute(attr)) === String(cur) ? "true" : "false"); }); }
   function renderSheet(){ segPick("langSeg", "data-l", lang); segPick("themeSeg", "data-th", load("theme", "auto")); segPick("skinSeg", "data-sk", skinNow()); segPick("fsSeg", "data-fs", load("fs", 16)); renderNotif(); }
   function openSheet(open){ $("sheetWrap").hidden = !open; if (open) renderSheet(); }
@@ -845,9 +858,15 @@
     VIEWS.forEach(function(x){ $("v-" + x).hidden = x !== v; });
     qsa("#nav button").forEach(function(b){ if (b.getAttribute("data-v") === v) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
     if (!noHash && location.hash !== "#" + v) history.replaceState(null, "", v === "news" ? location.pathname + location.search : "#" + v);
-    render(); window.scrollTo(0, 0);
+    render(); window.scrollTo(0, 0); orbClose(); orbIcon();
   }
   qsa("#nav button").forEach(function(b){ b.addEventListener("click", function(){ go(b.getAttribute("data-v")); }); });
+  $("orb").addEventListener("click", function(){ var n = $("navBar"), open = !n.classList.contains("open"); n.classList.toggle("open", open); $("orb").classList.toggle("on", open);
+    $("orb").innerHTML = open ? '<span style="font-size:30px;line-height:1">×</span>' : ""; if (!open) orbIcon(); });
+  $("navBar").addEventListener("click", function(e){ if (e.target === $("navBar")) { orbClose(); orbIcon(); } });
+  qsa("#navActs button").forEach(function(b){ b.addEventListener("click", function(){ orbClose(); orbIcon(); var x = $(b.getAttribute("data-act")); if (x) x.click(); }); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && $("navBar").classList.contains("open")) { orbClose(); orbIcon(); } });
+  skinLayout();
   window.addEventListener("hashchange", function(){ go(location.hash.slice(1), true); });
 
   function render(){
@@ -864,8 +883,6 @@
   }
 
   // ===================== رسوم الأسعار + التنبيهات + المشاركة بصورة =====================
-  P.bell = '<path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>';
-  P.image = '<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="M5 17l4.5-4.5 3 3 2.5-2.5 4 4"/>';
   var EST = /\s*\((?:تقديري|est\.)\)/;
 
   // ---------- تاريخ الأسعار ----------

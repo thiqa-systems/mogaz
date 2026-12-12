@@ -371,7 +371,7 @@ footer p{margin:0 0 6px}
 @media (min-width:640px){.fields{grid-template-columns:repeat(3,1fr)} .stats{grid-template-columns:repeat(4,1fr)}}
 @media (max-width:360px){nav.bottom button{font-size:10px}}
 </style>
-<link rel="stylesheet" href="skins.css?v=22">
+<link rel="stylesheet" href="skins.css?v=23">
 <script src="boot.js"></script>
 </head>
 <body>
@@ -541,6 +541,7 @@ footer p{margin:0 0 6px}
   <footer><p data-t="foot1"></p><p data-t="foot2"></p></footer>
 </div>
 
+<button class="orb" id="orb" type="button"></button>
 <nav class="bottom" id="navBar">
   <div class="in" id="nav">
     <button type="button" data-v="news"><span data-ico="news"></span><span data-t="nNews"></span></button>
@@ -549,6 +550,12 @@ footer p{margin:0 0 6px}
     <button type="button" data-v="re"><span data-ico="building"></span><span data-t="nRe"></span></button>
     <button type="button" data-v="jobs"><span data-ico="brief"></span><span data-t="nJobs"></span></button>
     <button type="button" data-v="svc"><span data-ico="shield"></span><span data-t="nSvc"></span></button>
+  </div>
+  <p class="orb-h" data-t="orbH"></p>
+  <div class="nav-acts" id="navActs">
+    <button type="button" data-act="btnAlerts"><span data-ico="bell"></span><span data-t="myAlerts"></span></button>
+    <button type="button" data-act="btnSaved"><span data-ico="bookmark"></span><span data-t="savedBtn"></span></button>
+    <button type="button" data-act="btnSettings"><span data-ico="gear"></span><span data-t="settingsBtn"></span></button>
   </div>
 </nav>
 <div id="instWrap" hidden>
@@ -580,7 +587,7 @@ footer p{margin:0 0 6px}
       <button class="pillbtn wide" id="notifTest" type="button" data-t="notifTest" hidden style="margin-top:10px"></button>
       <p class="fine" id="notifDiag" style="margin:8px 0 0;opacity:.6;direction:ltr;text-align:start;font-size:11.5px"></p></div>
     <p class="fine" data-t="langNote"></p>
-    <p class="fine" style="margin:0;opacity:.6">v22</p>
+    <p class="fine" style="margin:0;opacity:.6">v23</p>
   </div>
 </div>
 <div id="pxWrap" hidden>
@@ -615,8 +622,8 @@ footer p{margin:0 0 6px}
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="alerts.js?v=22" defer></script>
-<script src="app.js?v=22" defer></script>
+<script src="alerts.js?v=23" defer></script>
+<script src="app.js?v=23" defer></script>
 <script data-goatcounter="https://mogaz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
