@@ -5,6 +5,8 @@ import { fetchMarkets } from "./markets.mjs";
 import { updateFood, updateIndicators, applyIndicators, jobTrends } from "./auto.mjs";
 import { fetchAiJobs } from "./aijobs.mjs";
 import { backfill, addPoint } from "./history.mjs";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import { postTelegram } from "./telegram.mjs";
 import { buildPages } from "./pages.mjs";
 
@@ -345,6 +347,10 @@ async function main() {
 
   // صفحات ثابتة لمحركات البحث (سعر الدهب، الدولار، وظائف AI) + sitemap
   try { await buildPages(data, hist, ROOT); } catch (e) { console.warn("Pages failed:", e.message); }
+  // على GitHub Actions: نجهّز الملفات الجديدة للـ commit (الحلقة بتضيف data.json وبتعمل commit لكل اللي متجهّز)
+  if (process.env.GITHUB_ACTIONS) {
+    try { execFileSync("git", ["add", "history.json", "sitemap.xml", "gold", "dollar", "ai-jobs"], { cwd: fileURLToPath(ROOT), stdio: "ignore" }); } catch (e) { console.warn("git add failed:", e.message); }
+  }
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) main();

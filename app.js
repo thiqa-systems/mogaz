@@ -876,7 +876,7 @@
   // ---------- لوحة السعر: رسم + تنبيه + مشاركة ----------
   var px = { id: null, range: "30d" };
   function digitsOf(m){ return m.value < 10 ? 4 : m.value < 1000 ? 2 : 0; }
-  function openPx(id){ px.id = id; $("pxWrap").hidden = false; renderPx(); loadHist().then(renderPx).catch(function(){}); track("price-sheet/" + id, "فتح سعر"); }
+  function openPx(id){ px.id = id; $("pxWrap").hidden = false; renderPx(); loadHist().catch(function(){ hist = hist || { daily: {}, hourly: {} }; }).then(renderPx); track("price-sheet/" + id, "فتح سعر"); }
   function closePx(){ $("pxWrap").hidden = true; }
   function renderPx(){
     var m = markets().filter(function(x){ return x.id === px.id; })[0]; if (!m || $("pxWrap").hidden) return;
