@@ -1,8 +1,7 @@
 import { writeFile } from "node:fs/promises";
 const out = {};
-async function get(u, t=60000){ const r = await fetch(u,{signal:AbortSignal.timeout(t),headers:{"user-agent":"Mozilla/5.0 (compatible; MogazBot/1.0)"}}); return [r.status, await r.text()]; }
-try { const [s,b]=await get("https://api.lever.co/v0/postings/appen?mode=json&location=Egypt"); const j=JSON.parse(b); out.appenEgypt={s,n:j.length,t:j.map(x=>x.text+" @ "+(x.categories?.location||"")+" | "+(x.categories?.team||"")).slice(0,60)}; } catch(e){ out.appenEgypt=String(e); }
-try { const [s,b]=await get("https://api.lever.co/v0/postings/appen?mode=json&limit=50"); const j=JSON.parse(b); out.appenAny={s,n:j.length}; } catch(e){ out.appenAny=String(e); }
-try { const [s,b]=await get("https://api.lever.co/v0/postings/appen?mode=json&location=Any"); const j=JSON.parse(b); out.appenAnyLoc={s,n:j.length,t:j.filter(x=>/arab/i.test(x.text)).map(x=>x.text).slice(0,30)}; } catch(e){ out.appenAnyLoc=String(e); }
-for (const u of ["https://babel.audio/jobs","https://www.babel.audio/jobs","https://babel.audio/api/jobs"]) { try { const [s,b]=await get(u,30000); out[u]={s,len:b.length,head:b.slice(0,300),arabic:(b.match(/.{0,200}Arabic.{0,300}/g)||[]).slice(0,4),links:[...new Set((b.match(/https?:\/\/[^"' )]+/g)||[]).filter(x=>/job|apply|ashby|lever|greenhouse|api|workable|forms|typeform/i.test(x)))].slice(0,30),nextData:/__NEXT_DATA__/.test(b)}; } catch(e){ out[u]=String(e); } }
+async function get(u, t=60000){ const r = await fetch(u,{signal:AbortSignal.timeout(t),headers:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}}); return [r.status, await r.text()]; }
+for (const u of ["https://jobs.lever.co/appen?location=Egypt","https://jobs.lever.co/appen?location=Any","https://jobs.lever.co/appen","https://api.lever.co/v0/postings/appen?mode=json&skip=0&limit=10","https://api.lever.co/v0/postings/appen"]) {
+  try { const [s,b]=await get(u); const titles=[...b.matchAll(/data-qa="posting-name">([^<]+)</g)].map(m=>m[1]); const links=[...b.matchAll(/href="(https:\/\/jobs\.lever\.co\/appen\/[0-9a-f-]{36})"/g)].map(m=>m[1]);
+    out[u]={s,len:b.length,n:titles.length,links:links.length,ar:titles.filter(t=>/arab|egypt/i.test(t)).slice(0,40),head:b.slice(0,200)}; } catch(e){ out[u]=String(e); } }
 await writeFile("tools/feed-check.json", JSON.stringify(out,null,1));
