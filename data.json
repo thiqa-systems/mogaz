@@ -1,17 +1,16 @@
 {
- "updated": "2026-12-14T05:03:48.561Z",
+ "updated": "2026-12-14T05:13:48.629Z",
  "minute": [
-  "تداولت الأخبار المحلية أسعار صرف العملات والذهب، حيث سجل سعر شراء الدولار 53.95 جنيه في بنك مصر، وعيار 21 للذهب 5900 جنيه.",
-  "شهد القطاع العقاري تصريحات حول توقعات وصول الطلب السكني في مصر إلى مليون وحدة سنويًا وأهمية التمويل العقاري طويل الأجل.",
-  "محليًا، نُفذت جولات ميدانية في سوهاج لضبط تعريفة الركوب والأسعار، إلى جانب تسجيل 33 عقارًا ضمن التراث المعماري بالقاهرة.",
-  "دوليًا، تصاعدت التوترات الأمنية بعد إصابة ناقلة نفط بمقذوف في مضيق هرمز وإعلان الجيش الكويتي التصدي لطائرات مسيرة."
+  "استقرت أسعار الدولار في البنوك المصرية دون مستوى 55 جنيهاً، بينما سجل اليورو نحو 58.50 جنيه لأعلى سعر شراء.",
+  "سجل الذهب عيار 21 في السوق المصري نحو 5900 جنيه، في حين واصلت أسعار بعض السلع كالفواكه تحركاتها ليسجل سعر الكمثرى 150 جنيهاً.",
+  "أكد مطورون عقاريون على أهمية التمويل طويل الأجل مع توقعات بوصول الطلب إلى مليون وحدة سكنية سنوياً في مصر، بالتزامن مع إدراج 33 عقاراً في سجلات التراث المعماري بالقاهرة."
  ],
  "minuteFallback": false,
  "ai": {
-  "at": "2026-12-14T04:53:49.086Z",
+  "at": "2026-12-14T05:13:48.629Z",
   "model": "gemini-3.8-flash",
   "key": 1,
-  "impacts": 9
+  "impacts": 8
  },
  "markets": [
   {
@@ -20,10 +19,10 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 54.09,
-   "change": null,
-   "asOf": "2026-12-14T00:02:31.000Z",
-   "source": "ExchangeRate-API"
+   "value": 53.98,
+   "change": -0.44,
+   "asOf": "2026-12-14T04:46:35.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
@@ -31,9 +30,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5637,
-   "change": null,
-   "asOf": "2026-12-14T05:03:30Z",
+   "value": 5656,
+   "change": -0.94,
+   "asOf": "2026-12-14T05:04:06.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +41,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6436,
-   "change": null,
-   "asOf": "2026-12-14T05:03:30Z",
+   "value": 6458,
+   "change": -0.94,
+   "asOf": "2026-12-14T05:04:06.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +51,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4832,
-   "change": null,
-   "asOf": "2026-12-14T05:03:30Z",
+   "value": 4848,
+   "change": -0.94,
+   "asOf": "2026-12-14T05:04:06.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +61,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45098,
-   "change": null,
-   "asOf": "2026-12-14T05:03:30Z",
+   "value": 45249,
+   "change": -0.94,
+   "asOf": "2026-12-14T05:04:06.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,29 +72,29 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3705,
-   "change": null,
-   "asOf": "2026-12-14T05:03:30Z",
-   "source": "gold-api.com"
+   "value": 3725,
+   "change": -0.51,
+   "asOf": "2026-12-14T05:04:06.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "euregp",
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.36,
-   "change": null,
-   "asOf": "2026-12-14T00:02:31.000Z",
-   "source": "ExchangeRate-API"
+   "value": 58.28,
+   "change": -0.13,
+   "asOf": "2026-12-14T05:10:45.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "saregp",
    "name": "الريال السعودي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.42,
-   "change": null,
-   "asOf": "2026-12-14T00:02:31.000Z",
+   "value": 14.39,
+   "change": -0.44,
+   "asOf": "2026-12-14T04:46:35.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -103,9 +102,9 @@
    "name": "الدرهم الإماراتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.73,
-   "change": null,
-   "asOf": "2026-12-14T00:02:31.000Z",
+   "value": 14.7,
+   "change": -0.44,
+   "asOf": "2026-12-14T04:46:35.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -113,9 +112,9 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 173.51,
-   "change": null,
-   "asOf": "2026-12-14T00:02:31.000Z",
+   "value": 173.15,
+   "change": -0.44,
+   "asOf": "2026-12-14T04:46:35.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -123,10 +122,10 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 69.89,
-   "change": null,
-   "asOf": "2026-12-14T00:02:31.000Z",
-   "source": "ExchangeRate-API"
+   "value": 69.81,
+   "change": -0.25,
+   "asOf": "2026-12-14T05:10:45.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "egx30",
@@ -137,8 +136,7 @@
    "value": 50117,
    "change": -1.63,
    "asOf": "2026-12-13T12:25:05.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "source": "Yahoo Finance"
   },
   {
    "id": "eurusd",
@@ -147,9 +145,8 @@
    "group": "global",
    "value": 1.0789,
    "change": 0.25,
-   "asOf": "2026-12-14T04:53:45.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "asOf": "2026-12-14T05:13:45.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "brent",
@@ -159,9 +156,8 @@
    "home": true,
    "value": 83.97,
    "change": -0.94,
-   "asOf": "2026-12-14T04:43:04.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "asOf": "2026-12-14T05:02:43.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
@@ -171,8 +167,7 @@
    "value": 7066,
    "change": 0.28,
    "asOf": "2026-12-11T21:39:52.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "source": "Yahoo Finance"
   },
   {
    "id": "btc",
@@ -180,10 +175,10 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47336,
-   "change": -2.32,
-   "asOf": "2026-12-14T05:03:53.062Z",
-   "source": "CoinGecko"
+   "value": 47266,
+   "change": -0.71,
+   "asOf": "2026-12-14T05:14:17.000Z",
+   "source": "Yahoo Finance"
   }
  ],
  "indicators": [
@@ -1793,7 +1788,7 @@
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-14T03:13:56.796Z",
+   "at": "2026-12-14T05:14:21.124Z",
    "headlines": 32
   },
   "aijobs": {
@@ -1810,18 +1805,41 @@
    "title": "مصر",
    "items": [
     {
-     "title": "الرئيس السيسي يصل إلى ميامي للمشاركة في أعمال قمة مجموعة العشرين",
-     "url": "https://www.cairo24.com/2546471",
+     "title": "ارتفاع عدد ضحايا زلزال الصين إلى 39 شخصًا و88 مصابًا في مقاطعة قانسو",
+     "url": "https://www.cairo24.com/2546472",
      "source": "القاهرة 24",
-     "time": "2026-12-14T06:02:00.000Z",
-     "seen": "2026-12-14T05:03:48.561Z"
+     "time": "2026-12-14T06:12:24.000Z",
+     "seen": "2026-12-14T05:13:48.629Z"
+    },
+    {
+     "title": "سعر اليورو اليوم الإثنين 14 ديسمبر 2026 في البنوك.. بنك نكست الأعلى شراءً عند 58.50 جنيه",
+     "url": "https://www.cairo24.com/2546434",
+     "source": "القاهرة 24",
+     "time": "2026-12-14T06:10:12.000Z",
+     "seen": "2026-12-14T05:13:48.629Z",
+     "impact": "يهم الفرد والمستثمر لتحديد تكلفة المعاملات والتحويلات المالية باليورو في البنوك المصرية."
+    },
+    {
+     "title": "اليوم.. محاكمة 4 متهمين بقضية فض اعتصام النهضة",
+     "url": "https://www.cairo24.com/2546393",
+     "source": "القاهرة 24",
+     "time": "2026-12-14T06:09:14.000Z",
+     "seen": "2026-12-14T05:13:48.629Z"
+    },
+    {
+     "title": "ارتفاع عدد ضحايا زلزال الصين إلى 39 قتيلا و88 مصابا",
+     "url": "https://www.vetogate.com/5790848",
+     "source": "فيتو",
+     "time": "2026-12-14T06:05:49.000Z",
+     "seen": "2026-12-14T05:13:48.629Z"
     },
     {
      "title": "الكمثرى تسجل 150 جنيهًا، أسعار الفاكهة اليوم الإثنين 14-12-2026",
      "url": "https://www.vetogate.com/5790623",
      "source": "فيتو",
      "time": "2026-12-14T06:00:04.000Z",
-     "seen": "2026-12-14T05:03:48.561Z"
+     "seen": "2026-12-14T05:03:48.561Z",
+     "impact": "يفيد المستهلك في متابعة تطورات أسعار السلع الغذائية والفاكهة لتنظيم ميزانية الإنفاق اليومي."
     },
     {
      "title": "أفضل طرق إنقاص الوزن قبل السنة الجديدة دون حرمان",
@@ -1829,28 +1847,6 @@
      "source": "فيتو",
      "time": "2026-12-14T06:00:04.000Z",
      "seen": "2026-12-14T05:03:48.561Z"
-    },
-    {
-     "title": "تفاصيل زيارة وزير الحرب الأمريكي فنزويلا سرا بسبب مخاوف من تهديدات إيرانية",
-     "url": "https://www.vetogate.com/5790847",
-     "source": "فيتو",
-     "time": "2026-12-14T05:48:15.000Z",
-     "seen": "2026-12-14T04:53:49.086Z"
-    },
-    {
-     "title": "موعد مباراة زد والسويس بتروجيت في الدوري الممتاز والقنوات الناقلة",
-     "url": "https://www.cairo24.com/2546163",
-     "source": "القاهرة 24",
-     "time": "2026-12-14T05:40:56.000Z",
-     "seen": "2026-12-14T04:43:49.176Z"
-    },
-    {
-     "title": "جولات ميدانية بطما لمواجهة التلاعب بالأسعار وضبط تعريفة الركوب في سوهاج",
-     "url": "https://www.cairo24.com/2546425",
-     "source": "القاهرة 24",
-     "time": "2026-12-14T05:40:31.000Z",
-     "seen": "2026-12-14T04:43:49.176Z",
-     "impact": "تساعد متابعة ضبط تعريفة الركوب والأسعار المواطنين في سوهاج على تجنب دفع مبالغ إضافية في تنقلاتهم اليومية."
     },
     {
      "title": "التعليم تستعد لطرح النماذج الاسترشادية لطلاب شهادة البكالوريا المصرية",
@@ -1915,18 +1911,28 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "أسعار الدولار اليوم في البنوك صباح الإثنين 14 ديسمبر 2026.. استقرار دون 55 جنيهًا",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNbGtZRG9EbG1LN0FQWEIzZTNobklTVzdJVWtVaUdUdHJMTkZibElmMzJwMmJzTXV5ZzNJdzBFQWxEcm5Hd0RkMFBZWWpCWW5CTDVFVE1hQjFNdnVwRWM4?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-14T05:05:00.000Z",
+     "seen": "2026-12-14T05:13:48.629Z",
+     "impact": "يساعد المستثمرين والأفراد في تسعير السلع وتقدير الالتزامات المالية المرتبطة بالعملة الأمريكية."
+    },
+    {
      "title": "سعر الدولار اليوم الإثنين 14 ديسمبر 2026.. 54.31 جنيه أعلى سعر للبيع في البنوك",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pdU5CX3NRWXRFLS1vcnFGVUo5V1RoS0ROaUJONUs4QlVURmxfYmo1bFJBTkxZOTlCdDRkQV9BWHhkNjJaMkhn?oc=5",
      "source": "صدى البلد",
      "time": "2026-12-14T05:00:00.000Z",
-     "seen": "2026-12-14T05:03:48.561Z"
+     "seen": "2026-12-14T05:03:48.561Z",
+     "impact": "يوضح للمتعاملين أعلى سقف رسمي لبيع الدولار في البنوك لإتمام التداولات النقدية."
     },
     {
      "title": "سعر جرام الذهب اليوم في مصر الاثنين 14 ديسمبر 2026.. عيار 21 يسجل 5900 جنيه",
      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNOEJiaERpMng4Z0NSSzlZOUxnRVRuY0psVUFqbFpyVnlxR0dBQzN4bnVZTEdkZDdTQ19IVGh5TkJtRkIxeGpWM25xWThEQ3N1UjlTby0zQ1dqX3gtbkZTc3VVR1o5MjlfNmZ6bk8xa1RSXzZSR3NXZi1pR1JIRUV3N09KNDFVa0hnR3RoQnpDZS1laFRMam13VWNETWpxOFRnQ1hXSkN5eGtwdVZoQV9oZUJoSXBPRVhpa1hXeFgxbWtJWVFIQjZRR1lfa0hmVXZGMlZUSnYzN3Uyd29jRmdDY1BsNlRTb202YU00VGxyZnR2S3doQjIwd3Q1TGRnREdPeFRyZk1oUnJhUkkyblprUW1nNzcwQmttMC1YbUxLY0xrQ2ZmSzhqRkxZVFI0cWM4RUNyVDFudEIwOUFfdEFYZ2NrdlFIRkg3LTQ4ZWtYbEZRNVBuU2dhX2lfYzhVcFFHa1B1b1hDcHN5STJFZWFaTk9kY2FmN1htTEFCYzdmanI2bmhZT2Fn0gGCA0FVX3lxTE14QWtSbDZVeThQaDFvZ1VrNEo2SEkwY3htUE9PcElYVzVuU0VlTjVmaC00U0o5SWY5TndHUHZwRUZYQUU1cl9kY2VYRVVkcDBhakVmYXN1ZnUtNk1lbDcxN0lrR0dqVG1Oc2JFZDA4d0hiRGlvTlpVVFFpWFpjZ2Y0WlRaNTg3VU0zTkRiZjV1aHJDbDR5WVdFNUZPLXA5RFFsNVRPNm5rTlBhLWdURXJ5VGFhbG1ZNkNpX0RmU0k2a0ZtaVpLUnA0NTdOZzhwX000MV96OWRDYnFPOW1tNElieXV1czZ3eTY3aC1QQVBkeDlYYllEeEYwVmxTTzFZek8taGdKOE81c1ZOdTdvSXY2RWdTOXZoTlppUll4SGxfbnNyeFdaOEd5VG90ekNkbncwSHQ1RVAzVXlRekFQb0cwdWxaMUJJa3oxMWdBcmNWZkxTakFzYzhGUy13T2lxcVhRUWs4V2I4bWVoeWdPS2V6ZmFRY3JvNkZFcklfWGFCWF93?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-14T05:00:00.000Z",
-     "seen": "2026-12-14T05:03:48.561Z"
+     "seen": "2026-12-14T05:03:48.561Z",
+     "impact": "يهم الراغبين في الادخار أو الاستثمار لمتابعة أحدث مستويات أسعار الذهب وتكلفة الشراء في مصر."
     },
     {
      "title": "ماذا حدث لـ سعر الذهب اليوم الاثنين في بداية التعاملات الفورية؟",
@@ -1981,13 +1987,6 @@
      "time": "2026-12-14T01:20:00.000Z",
      "seen": "2026-12-14T01:23:15.875Z",
      "impact": "هبوط الذهب لأدنى مستوياته يعطي مؤشراً للمتعاملين والمدخرين لمراجعة خطط الشراء والتحوط المالي."
-    },
-    {
-     "title": "بعد آخر تراجع .. سعر الذهب الآن وعيار 21 اليوم الإثنين 14 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmY2JyOFRoT0VvbmpvaW40dzNfWDdXQV9jMVBHZzRwUktCcm9sX1hzRlFCUjdnUnB5T2JMZTluN3dVcnFNb1lwZUt6S0ppeHNkUnFDeGJxOThIMWtpUHBj?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-13T23:24:00.000Z",
-     "seen": "2026-12-13T23:43:15.956Z"
     },
     {
      "title": "عاجل.. سعر جرام الذهب عيار 21 اليوم الاثنين 14-12-2026 قبل التعاملات الصباحية.. آخر تحديث",
@@ -2241,14 +2240,15 @@
      "source": "الجريدة العقارية",
      "time": "2026-12-14T01:53:54.000Z",
      "seen": "2026-12-14T03:03:15.728Z",
-     "impact": "تعد مناقشة التمويل العقاري طويل الأجل مهمة للراغبين في شراء مساكن بتسهيلات أو للمطورين لدعم المبيعات."
+     "impact": "يعكس للمواطنين والمستثمرين التوجهات نحو تسهيل قروض الإسكان طويلة الأجل لتملك العقارات."
     },
     {
      "title": "هشام طلعت مصطفى: الطلب العقاري في مصر مرشح للوصول إلى مليون وحدة سكنية سنويًا (فيديو)",
-     "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxQWnVLaHhaamV2YW5OaFRlN2J4Qlc0cHh5aG1oVUlMVm5ab2xVbHIwUGlKYVFnc0xiTC1SV2JZYkxrM0t0bjEwaC15b1dYdlloSFl4QUdfcWJ4LUUwUUhOT1FBZDhacUNQM3ZUaEJxODU4cXlmVGRvckpMZU1nTkV6WVREeEVzTUJneHlMNk5kOHd1RF9aTnFyaDVVWjBCYm9rZy12a1BPZVNST05DbkdvUXRxTm1qZlhDbG9vbXJfTl9yQy0wUEZpZmRabTFWUnQxZlBIclpiRU5RUFN1QkQ5YVpPQjdfTGhwSlAyWVlvSnhmbXdPUWFyZVk2SGw5MmRRU0x4YkVaV2hIdHpsN1FtYjBMV1VjNXpKSTFpOGJzaktZQk02VjcyLXlzSjZ4UTFfcUxkQjhLWWY3bmlvbnFheHo3QlFyUEpyaVhzMkVzbXhNZFE3UEtkTmVVdDFRTlRiWnNJU2U3eHNMOVg2UVUxX1lUMXZwLXItU01uSlo0MkVvWUt0ckRwZzg1VjhWRWk5WWx5cG5qRUJkcDV3dndpU2ZEQVBaZFlmMlctSU5xbmZjdlh5Q0ctRDQtMmZvR1h0WmtSbUVHbU5ER0ZZTWY3ZnRfREZ2YkhqWjhFbDV0M2R0X3hEMjg3bzBXT2JSM05pNkJfOEx6dDJuNUFCVXFIekhzaGI2MEVKQTB2RzlMb3BLR2Vyd3djYWNLN09LMldoZEdaeFAxb0pERGJuaEVxdno5N2ZRSU1kVDdqZlJZeWlNSkswQmxPTjR6US1pQ1Vacnpvanlwc0t4QldsNnlfZk5HVEZVOWZjcmx2LVliMmVHS2gzZXRfMWxhSVBHSkNOYzU0azNjaS1veDJNZ3RJ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxPOVpxanlJSlZXaTM1a2wxNDJNdldPakw2VWtpWV8wUUtvTkV3VnJ3Y09kRnp6WlQ1eFltM2d6ZnMyTXhfZ1ZKMWtVRGRSUVF6QXJ1QjVndXZGQmY4SXl4ZE5OSDhIWDU5OThzRHJXX3prSUNNRkpoamxyNGVYLXg2VHYtak5VM3J2NkxUNHpXU3RYWlRySW1PUDMyVi1ORGpYZVhxWGhOa1A0UHE0YlY3MW85TFlLZnVYSmRkUTQtTDhXdll1X3kxNmItNEt4NmNwVy1panVuSzNzZmRXejA3VVpSc3hhNnFoT1RneUd1ZGJaQU5kYXlZX0xNTTBYNjdBQ2FKZi1sa0FuZjNOb3cxd0lnSnFsV2VyOUVOWEp5TlVuaFNoWHJ3NFRFZVZKeGJHTFZidWN1eUJQR2hOOGktUklmNC1mbmgtUkJ6NV9ZR1pPZjlocGtaZFJwV0M2SkVJdGk4dkRXbUtVdzNXSVhVcVpYWFIzcG1XQmdNZ3RWVFFLUnhBY2ExMllCeXRlX0gwUG96WjZIZUhaWFBRYThua2RXQ3Y5Q2FXSjNGVlF5dHdRWFFUN3k3RHd4MnFjOUxCZ3FMWlNtWElPUUxCY1hkRG45dWFmYS1KWFY2UDNNdTBManJOUWFrTjhuckJUY3owWmpJT1NOOE51aE5sOEVmckdfZ3J2X2psQmhBZ3ZXTWo0dDQ3VkJfb1ZmZHNpR0VkaElGSFhtcjFoX3ZJNU04TGxxdFlNcWlXR1lhMW5NVWw4d1lCU2xQVG91RW52QW1pQTFlcnZ2TlJ3Z0pQa3pRRkFXaHFkdjJuY3BHbEZLa0Q5dlItQVZ6ZnN6eDRQNFdFMEVHNkQyNk51Zw?oc=5",
      "source": "الجريدة العقارية",
      "time": "2026-12-14T00:14:23.000Z",
-     "seen": "2026-12-14T05:03:48.561Z"
+     "seen": "2026-12-14T05:13:48.629Z",
+     "impact": "يعطي مؤشراً للمستثمرين في قطاع الإسكان حول حجم الاحتياج والطلب المستقبلي على الوحدات السكنية."
     },
     {
      "title": "هشام طلعت مصطفى: إنشاء المدن المتكاملة هو النشاط الرئيسي للمجموعة ونقدم منتجًا عقاريًا بمواصفات عالمية",
@@ -2264,7 +2264,7 @@
      "source": "المصري اليوم",
      "time": "2026-12-13T22:45:00.000Z",
      "seen": "2026-12-13T22:53:15.815Z",
-     "impact": "يؤثر إدراج العقارات في سجلات التراث المعماري بالقاهرة على ملاكها فيما يخص شروط الصيانة وقواعد التعامل معها."
+     "impact": "يهم ملاك العقارات والمستثمرين لمعرفة المباني الخاضعة لقيود وشروط الحفاظ على التراث المعماري بالقاهرة."
     },
     {
      "title": "تسجيل 33 عقارًا بالقاهرة فى «التراث المعمارى»",
@@ -2348,6 +2348,13 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "ترامب: قرار استئناف الضربات على إيران يعود لإسرائيل.. ويتحدث عن \"نوايا\" آيزنكوت",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/14/trump-its-going-to-be-up-to-israel-to-decide-whether-to-resume-strikes-on-iran",
+     "source": "CNN بالعربية",
+     "time": "2026-12-14T05:03:41.000Z",
+     "seen": "2026-12-14T05:13:48.629Z"
+    },
     {
      "title": "إيفانكا ترفض ترشيح والدها لتكون سفيرة أميركا بالأمم المتحدة",
      "url": "https://www.skynewsarabia.com/world/1911035-%D8%A5%D9%8A%D9%81%D8%A7%D9%86%D9%83%D8%A7-%D8%AA%D8%B1%D9%81%D8%B6-%D8%AA%D8%B1%D8%B4%D9%8A%D8%AD-%D9%88%D8%A7%D9%84%D8%AF%D9%87%D8%A7-%D9%84%D8%AA%D9%83%D9%88%D9%86-%D8%B3%D9%81%D9%8A%D8%B1%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%A8%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
@@ -2440,13 +2447,6 @@
      "source": "الجزيرة",
      "time": "2026-12-13T23:13:08.000Z",
      "seen": "2026-12-14T02:23:15.412Z"
-    },
-    {
-     "title": "دخلت في غيبوبة.. شرطة أوكلاهوما تصعق امرأة سبعينية بسبب مخالفة مرور",
-     "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNVTJ6TWVLN2NLSUJrSWtNUGFha05LeERrY3lKODRReTZhR2tLRlBhNFNZQW9yWVNjUEJXNWxrR1NMR3dud3BUWWl4N1NwS2dIVlhEUzZONmNqa01PaGJqVHJKVmtEbzNLWUl4NE1DdWs5aUZtYVhBckhUelhIQ0IwQ2NQTHBuckhjS1BuNUZkd1d5RFotNEZQU2xFMHJORTZUcmFVcmdUZTMwcXJjSExBbDJqZVEtSlc2X2RZLVR3ZThxb3pUV05wdG5RZHVpTjgzX1RIMmh0aVVheTVaQkp1cDE1N0JacDhaVTJSLWFYSUJLcjlnby1HczlLdHNUWTgxWm1RaWpNUXNvZDFDX3VuaU5rcEk4VlRYelQtaUpsOWZiOW9XQWx6WDdDT2U3bmpVMUZvMXNZVEZQSkRveTJ5Njg2ckZuYlZ5eUR4akp3M0VxZTdKd1ZiWC1UX1FpSk5ubXdXNUt0c3dJRmd5dmNZRHFLUXByamx0dlFsUXBsYUZ4QmRQWWpKNDRHQjFLTnh2SjJvWmFYQVMyZDZjRUtNZm1Sdl9ZSDRpTHlFaVdhUTJLRjUzNy1rd1Zpa2hrX3c2SGtyaE5NUFhDNXdfX2ZjU3dXYzYwNnFqWU1GZks4U1JQSk44Sm5tWmlZR01OMGlxdFR5Ti1UeDZseVpIcEdn0gH6A0FVX3lxTE5SSzgtbUJmdlpJRHdHcExDT25ENmRKZnRGa2dQUmc0WWZOMDVTUThyY2JaSlpWTmhzSDdHSkNXdGV3RU5EbDgzMXJWNjRCSGNxSzdJWW5BcGUzcE1paFVaeWZUQ2ZQT0d0R0FscXBxcGdRMTgwc3ZDLUhsMjNZZk9BXy1TakE3VlFZRjJwNUl2Zkx6SkRZS2Z1TkdmVm45S2tfUnNISHBHMG5sTEpMcHVGNkNkZW9xZHBsNW9meVJud0N4VjZYdEEyc3BOODNrdEJib0U4U2RuYzRiRmtTVUpJZlh5QVlfWnJ0NDQ2X1pKTEdRZVVraWVqSHNxV1hOWGdkMWZjV0FJaFRKV2U4ajl6bTNCX01BdVEtYUhXUzRzNDhzLXUycUdvSjZIX1VlTVJ4bkY2UkNmM1JRbjJjeG45ZkpvZ250RHNhS0d3bzRJQ3ZoN0htbnJNWDRydjlfWE5heVJBR2tCUmdiU3ZrZEJVSTRPZ0NQaThVY0pDNjZKT2pneEtwNTRvcEVLUmduS3NjXzhqdWNSUVBuYUhuNkQwS1JsRGItTXM3Y1J1QTVxSlByLUwzMFJMR29hZTRxLUxlNXY0R000a1JTRWZ5STZTVmdvUXpyYmVPaEk3djFOS05BdlN0N3FFWGEwODFZSDVHWjFjZkNObkd3?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-13T23:11:00.000Z",
-     "seen": "2026-12-14T01:13:15.800Z"
     }
    ]
   },
@@ -2475,6 +2475,13 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-13T20:59:34.000Z",
      "seen": "2026-12-14T03:03:15.728Z"
+    },
+    {
+     "title": "الأسهم الآسيوية تنتعش مع ترقب قرارات الفائدة واختبار جديد لقطاع الذكاء الاصطناعي",
+     "url": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5352380-%D8%A7%D9%84%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%A2%D8%B3%D9%8A%D9%88%D9%8A%D8%A9-%D8%AA%D9%86%D8%AA%D8%B9%D8%B4-%D9%85%D8%B9-%D8%AA%D8%B1%D9%82%D8%A8-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%88%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-13T20:56:00.000Z",
+     "seen": "2026-12-14T05:13:48.629Z"
     },
     {
      "title": "فحص الكاميرات وفتح تحقيق عاجل.. تفاصيل مصرع الطبيب حسام طه بالغربية",
@@ -2549,14 +2556,6 @@
      "source": "عرب هاردوير",
      "time": "2026-12-13T16:43:42.000Z",
      "seen": "2026-12-13T18:43:01.028Z"
-    },
-    {
-     "title": "6 طرق غير متوقعة تجمع بها الشركات والمؤسسات بياناتك… وكيف تحد من ذلك",
-     "url": "https://www.tech-wd.com/wd/2026/12/13/6-%d8%b7%d8%b1%d9%82-%d8%ba%d9%8a%d8%b1-%d9%85%d8%aa%d9%88%d9%82%d8%b9%d8%a9-%d8%aa%d8%ac%d9%85%d8%b9-%d8%a8%d9%87%d8%a7-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d9%85%d8%a4%d8%b3/",
-     "source": "عالم التقنية",
-     "time": "2026-12-13T16:04:24.000Z",
-     "seen": "2026-12-13T16:11:52.487Z",
-     "impact": "يرشد مستخدمي الأجهزة الذكية في مصر لطرق حماية خصوصيتهم وتقليل تتبع بياناتهم الشخصية."
     }
    ]
   },
@@ -2570,6 +2569,13 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-14T03:23:10.000Z",
      "seen": "2026-12-14T03:33:15.570Z"
+    },
+    {
+     "title": "تفاصيل مفاوضات الأهلي مع مصطفى محمد",
+     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNc2IxU294V0dILWZZSjRMWTVUb1pVa1luTGw3NUVfMGVBaEo1eGJDTmEtQlRJUDdkMmQwZVg3LU9lXzR0VzlTVUpRU09xTktkbFpxUWRZdjJBYmJET0phcWF1WmFiU256Ry1RakV2M1NVNHo0cVJTS2YzLU00ZjdHcElSYzMxdG9jcHBGcEVtZW1kYnRvQmd4VmthN1lPT2FFU1VGeVphZ2t6SHFmRVY2enpCYnB3Qm5BOXA0M3JvNllGOHY2WHRmb0xXU2k1c0toZDBNcV9RSUxIUFlHUXp5bkdjRU5VeUl6TXVza1Q3eS1rWVpzSklqT2lVcTNlY3VlQ0ZRZkhSMkk2bi05Vm5YSlI3VzRWd004Qmx3OTBaNkVDOTdvcE0xdTZaS1pSOU16RTFsYy1VcloxZVoySk5Fa1JXV2hCaFVUMUtCUXlyV1VqUDJfXzNoN3h3ajZVQWhlYm9xX2hpdjh5WnJ2RDJueNIB9gJBVV95cUxOMlROU2hVSEpMTk92aGFnc1NhNTdYVUctMm5tV1J4eDRlU3ZEQ2dtOTdDSXUyY2hRVVlZdnl4Z3VaV21zcVNPcVY2T2lpSWVDNXVIYWVmWi1xOHFsTHl1OW56QzV2TFZBaDUzN2FXX05LdzNnOERaQWhaUFI4TVlvc05oWExvV1hkOHdBRW9udnVTV1ljSUNUT0t2ckt1S2pmVGtzN1V4VzlKU2s4OERMV3doaU5FU25RelZfMk1rb3NJVk44SHF2WVNnNXZvV3JlOE9EaTV4UXdFU3BKaFFtQzk4aXMxbkoxODRyQ0x6MTgtNW16Z3dwTmtISHNHNk9IT3RjRVZyaDRMSEFodlRKRktFWFhoc0ZEQWdyWmcxUXJ3SWtoQ3BJdWNaaXoxcTF0R3ZYR3FsZGhUMlpSNURCbjFLQXZ1WmN1SVphUU01OGc3VnFmdldrMFEwZC1QTWZOc3JINlNTd29IeE9KdkNFU1NnT0dPZw?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-14T00:07:23.000Z",
+     "seen": "2026-12-14T05:13:48.629Z"
     },
     {
      "title": "إنصاف الزمالك وتأييد إلغاء هدفي الأهلي.. لجنة الحكام تكشف حالات الجولة الـ10 من الدوري",
@@ -2654,23 +2660,11 @@
      "source": "FilGoal",
      "time": "2026-12-13T21:51:00.000Z",
      "seen": "2026-12-13T22:33:00.751Z"
-    },
-    {
-     "title": "خبر في الجول – آدم كايد يتقدم بإنذار رسمي ضد الزمالك",
-     "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNckFzTGV5NHZnTGhHRWhZOWVKOURaQzhEbXU0NW5JTHRaYWJKdFZFVjBJRUpXNGg0YXVMOFZQWndzY2pxdmYyaUhrejJqazIwa0QwbU5uRVo2ZGRlWUVrSDFrSTdCTzBBd1dabHU5ejJzaHBzMnMxQmZYbEZHOWFPU3VkWF9OMERTdXpib3FkbnV1YXlRUUxqbG50MF80TUVvcVRNT2xxUlhLYW5DWEEtZFd1dzZvWDVlbThVTzBOcU5zVzJKZnZueWdfYVB6VmF6MGh2UGpVSzZ0T1ZaaWppTUc3TDhPMFU4YkE0OE5ZanY1ZXdoNzRyWWo0WXp2Y1A3VkJqZVFrNW1FTldMTFFUSjdMaXFCM2NIajdWOTZTeTFCSHhPYUxENENkZFRTOWU1bzZETlc2MjVXR25MaFZWbXJpWm4tQ0hKTmt2OWpFLXFfTHl4YU4weWotNE40UmlqSFJWdkE0TkVfbW5ldE9RcTMzYzlXdi1GcmtWTGNDZ0ZCejI4WDVqMG1tVnJJcTAyQ0VmVjhUdTBGZHZOMXJkUm1hSnppQdIBqwNBVV95cUxPazB5NDQwNnRmUFdFUnBoOVlDX0FZbC0tcmh1TmRzdV9RQk41VXNHY0tZVHA5MVhvU2tmMXIwellMaGtZLVdmUmJENHJETUtiZWM1UFNFRDVrSi1salppdzhsTFduRGxpbHRnV1BUYUo2S2t1dHh1V0FZN2V3bE5mcWNoeTE3U3puR1FxYzlUMERMOW0zT1JWMzlUcjBzX0pMUHFuWWdvZzVTR3l3dTY5cDFoXy01aHpjNkZWalltTkhCWTdxVW1BUE9nOWRUZmxWX3NpRGJvNjFsemp4aEJWTzNINVRoOTJYMDFhMmE0eGEzcWh5Q2VlX2JfcWJoNWZHdDV2M205T25qaWNkS2kyanN6YnNxYXRiUjREdG5RM09ZQVNQTTZtRzgyRVpFNlRWRmxDeVNTd3pGcS1wRG42WG5hdUh1dGRwd2dzMlF5RWctdTdDUUVWeklFOXUzZlZ6TFNzUHZFbEZMYlVFbXdFMHZqRU5hRl9RU3l2c2loS0E5S1oxOVNiYzh6eGhCaTQzS0dBRUc5VE5FaGcyZ3JOQXMwNC11Wi1wMUpv?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-13T21:51:00.000Z",
-     "seen": "2026-12-13T22:23:00.525Z"
     }
    ],
    "ai": false
   }
  ],
  "failed": [],
- "marketErrors": [
-  "eurusd: HTTP 429",
-  "egx30: HTTP 429",
-  "brent: HTTP 429",
-  "sp500: HTTP 429"
- ]
+ "marketErrors": []
 }
