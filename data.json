@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:24:11.657Z",
+ "updated": "2026-12-15T14:34:12.211Z",
  "minute": [
   "شهدت الأسواق المحلية تحديثات جديدة في أسعار الذهب والدولار مع الإعلان عن تراجع سعر صرف الدولار مقابل الجنيه في ختام التعاملات.",
   "وعلى الصعيد العقاري والتنموي، أُعلن عن مشروعات جديدة بالعاصمة الإدارية وشراكات لتطوير مدارس للتكنولوجيا التطبيقية.",
@@ -10,7 +10,9 @@
   "at": "2026-12-15T14:14:12.120Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: The operation was aborted due to timeout; gemini-3.8-flash key4: HTTP 503; gemini-3.8-flash key5: The operation was aborted due to timeout; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-15T14:34:12.211Z"
  },
  "markets": [
   {
@@ -19,9 +21,9 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 54.19,
-   "change": 2.7,
-   "asOf": "2026-12-15T14:11:14.000Z",
+   "value": 54.2,
+   "change": 2.71,
+   "asOf": "2026-12-15T14:25:55.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5641,
-   "change": 3,
-   "asOf": "2026-12-15T14:14:12.000Z",
+   "value": 5645,
+   "change": 3.07,
+   "asOf": "2026-12-15T14:29:32.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6441,
-   "change": 3,
-   "asOf": "2026-12-15T14:14:12.000Z",
+   "value": 6445,
+   "change": 3.07,
+   "asOf": "2026-12-15T14:29:32.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4836,
-   "change": 3,
-   "asOf": "2026-12-15T14:14:12.000Z",
+   "value": 4839,
+   "change": 3.07,
+   "asOf": "2026-12-15T14:29:32.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45132,
-   "change": 3,
-   "asOf": "2026-12-15T14:14:12.000Z",
+   "value": 45162,
+   "change": 3.07,
+   "asOf": "2026-12-15T14:29:32.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3701,
-   "change": 0.3,
-   "asOf": "2026-12-15T14:14:12.000Z",
+   "value": 3702,
+   "change": 0.35,
+   "asOf": "2026-12-15T14:29:32.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -82,9 +84,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.25,
-   "change": 2.35,
-   "asOf": "2026-12-15T14:20:41.000Z",
+   "value": 58.32,
+   "change": 2.48,
+   "asOf": "2026-12-15T14:35:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -93,8 +95,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 14.45,
-   "change": 2.7,
-   "asOf": "2026-12-15T14:11:14.000Z",
+   "change": 2.71,
+   "asOf": "2026-12-15T14:25:55.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -103,8 +105,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 14.76,
-   "change": 2.7,
-   "asOf": "2026-12-15T14:11:14.000Z",
+   "change": 2.71,
+   "asOf": "2026-12-15T14:25:55.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -112,9 +114,9 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 172.59,
-   "change": 2.7,
-   "asOf": "2026-12-15T14:11:14.000Z",
+   "value": 172.62,
+   "change": 2.71,
+   "asOf": "2026-12-15T14:25:55.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -122,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 69.55,
-   "change": 2.04,
-   "asOf": "2026-12-15T14:20:41.000Z",
+   "value": 69.62,
+   "change": 2.14,
+   "asOf": "2026-12-15T14:35:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0743,
-   "change": -0.39,
-   "asOf": "2026-12-15T14:23:41.000Z",
+   "value": 1.0758,
+   "change": -0.25,
+   "asOf": "2026-12-15T14:38:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 82.51,
-   "change": -2.68,
-   "asOf": "2026-12-15T14:13:14.000Z",
+   "value": 82.42,
+   "change": -2.78,
+   "asOf": "2026-12-15T14:28:13.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -164,9 +166,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 6985,
-   "change": -1.15,
-   "asOf": "2026-12-14T21:53:31.000Z",
+   "value": 7008,
+   "change": 0.34,
+   "asOf": "2026-12-15T14:39:37.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45181,
-   "change": -1.13,
-   "asOf": "2026-12-15T14:24:10.000Z",
+   "value": 44873,
+   "change": -1.8,
+   "asOf": "2026-12-15T14:39:34.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1842,8 +1844,8 @@
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-15T12:38:03.971Z",
-   "headlines": 23
+   "at": "2026-12-15T14:39:40.011Z",
+   "headlines": 29
   },
   "aijobs": {
    "ok": true,
@@ -1859,11 +1861,25 @@
    "title": "مصر",
    "items": [
     {
-     "title": "التموين: بدء تجربة الدعم النقدى بالبحيرة مطلع 2027 وتقسيم المستفيدين لـ3 شرائح",
-     "url": "https://www.youm7.com/story/2026/12/15/التموين-بدء-تجربة-الدعم-النقدى-بالبحيرة-مطلع-2027-وتقسيم-المستفيدين/7656627",
+     "title": "الانتهاء من تسليم كافة أوجه التبرعات لأسر ومصابي ومتضرري حادث الوراق (صور)",
+     "url": "https://www.youm7.com/story/2026/12/15/الانتهاء-من-تسليم-كافة-أوجه-التبرعات-لأسر-ومصابي-ومتضرري-حادث/7656637",
      "source": "اليوم السابع",
-     "time": "2026-12-15T14:23:00.000Z",
-     "seen": "2026-12-15T14:24:11.657Z"
+     "time": "2026-12-15T14:31:00.000Z",
+     "seen": "2026-12-15T14:34:12.211Z"
+    },
+    {
+     "title": "هناك قلة لا أحترمهم على الإطلاق.. تصريح صادم من ترامب لقادة العشرين.. فيديو",
+     "url": "https://www.youm7.com/story/2026/12/15/هناك-قلة-لا-أحترمهم-على-الإطلاق-تصريح-صادم-من-ترامب/7656628",
+     "source": "اليوم السابع",
+     "time": "2026-12-15T14:28:00.000Z",
+     "seen": "2026-12-15T14:34:12.211Z"
+    },
+    {
+     "title": "وزير التموين: المبالغ الموفرة نتيجة تنقية منظومة الدعم يعاد توجيهها للمستحقين",
+     "url": "https://www.youm7.com/story/2026/12/15/وزير-التموين-المبالغ-الموفرة-نتيجة-تنقية-منظومة-الدعم-يعاد-توجيهها/7656624",
+     "source": "اليوم السابع",
+     "time": "2026-12-15T14:27:00.000Z",
+     "seen": "2026-12-15T14:34:12.211Z"
     },
     {
      "title": "رئيس مياه القناة: تسخير جميع الإمكانات المتاحة استعدادا للتقلبات الجوية",
@@ -1884,20 +1900,6 @@
      "url": "https://www.elbalad.news/7218606",
      "source": "صدى البلد",
      "time": "2026-12-15T14:21:25.000Z",
-     "seen": "2026-12-15T14:24:11.657Z"
-    },
-    {
-     "title": "وزير التموين يجتمع غدا مع غرفة القاهرة التجارية لبحث استعدادات رمضان 2027",
-     "url": "https://www.youm7.com/story/2026/12/15/وزير-التموين-يجتمع-غدا-مع-غرفة-القاهرة-التجارية-لبحث-استعدادات/7656620",
-     "source": "اليوم السابع",
-     "time": "2026-12-15T14:21:00.000Z",
-     "seen": "2026-12-15T14:24:11.657Z"
-    },
-    {
-     "title": "وفاة المستشار المحمدي قنصوة رئيس محكمة جنايات القاهرة الأسبق",
-     "url": "https://www.youm7.com/story/2026/12/15/وفاة-المستشار-المحمدي-قنصوة-رئيس-محكمة-جنايات-القاهرة-الأسبق/7656622",
-     "source": "اليوم السابع",
-     "time": "2026-12-15T14:20:00.000Z",
      "seen": "2026-12-15T14:24:11.657Z"
     },
     {
@@ -1967,7 +1969,7 @@
      "title": "سعر الدولار في مصر اليوم الثلاثاء 15/12/2026.. ختام التعاملات",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhVVJaUjBBc3JGQVpuZlhHbnVGQjd3Qmp5UlFpR25QOENQODVMeFFrRjQtR2FOOE9kUDFZeWtYUlM0TkJMb0dVVHR0SUk3NE1ia2hVS0VB?oc=5",
      "source": "جريدة البورصة",
-     "time": "2026-12-15T14:12:16.000Z",
+     "time": "2026-12-15T14:12:04.000Z",
      "seen": "2026-12-15T14:14:12.120Z"
     },
     {
@@ -2077,6 +2079,13 @@
      "seen": "2026-12-15T14:24:11.657Z"
     },
     {
+     "title": "شل تبحث إضافة مناطق جديدة للبحث والاستكشاف وإنتاج الغاز في مصر",
+     "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQWFEyS3ZRYmhyaDlKdnNjcVltTTJ2UlRrQTBQTm8zeDFrT2gyOUV1dFFHTmJCYXJ1V3dtM1ZCY1Uya0dKdmh4eHFjcVV6Tnc1aUpzaDVMZElrYWZhSnNoQmdpY0wwbVBrMEhRc01JX09uQ05DLWpjR0hiSGZZb2JuM0JHSU5HVzIyeXJaNFJ6cENienBDYjBjQkh6VDNLaHp2Qm5LVDZfNnhWdDlVVUJKb1Uta0lzOUVjOF9VM3VmdjZQVjNBWUtzTjJWeW53cWhTcVVTVU14SkRiWG1sWjR2dnJEZHd5VUl2bWZaaGlWeS0zMi1iWmRqRTRMNVd4emdIN1BpdjhzUmdZcFdsemd0akdjYnZUMHVuWFdESkY1eHR2dlFjMHlzc0JNNUZCSjREV0F1cURKeGZzV3A5LThOVjNoUkRlRUVXTm9ic1UwcC1iTTI1?oc=5",
+     "source": "جريدة حابي",
+     "time": "2026-12-15T13:02:34.000Z",
+     "seen": "2026-12-15T14:34:12.211Z"
+    },
+    {
      "title": "وزير البترول يبحث مع الرئيس التنفيذي لشل تعزيز الاستثمارات وتسريع تنمية وإنتاج الغاز",
      "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPX2IwMVlRR2VCdm1hTks5UU9LYzgwbjdJN3hlZDlQNGlDMWYxa0hQRFU0MzFaWDhiU3BuYUlGcDZ4OEJFR0l4MHVYUm4wNFlvbHRQcmZrWlc0RVk1clAtSEtKeTVWSFlEcjBNTGlXNHd3ZDRwQThPcFdreVI5S1p1WkdvWGdhNm1tY3VvajZaMzdXM01FclFrZldPcm93REFnUy04SGQ0Um01Mzhha0I2c3pNby1OeTdpakxGRkdJRERWc0I1bVp1dkthMzhKcGJMaE9sdkwtSkJ0T0ZhanhYeHRKMWtEVEhwTEVOLXdJMmtHRXZ3ZTZsNEFqMnZWU3YzLWNzNHVTbGMya2E3RDlXS0hKVXhuaWZmSXAzUURidm5sRTZXLS1ZX01pbzJQQUtzZll1Q0ZLeEtzUUx5eU80NFN1TkNWaXEyUU91WW5FYnZFQmd6T0RFSHF2SkVHM0p6VlBuMjlnUkJOUGRiZWJMSmNlV3pQM2RKazFfN1A0TXJ3OUpCVldna3hXYkhtcmFya3RmYzh5Z0RIX09uNktScDd2T21MRC16YnBydWJaa1Z1ay1wMkVWaTZMZnNsWjFjVEw2ek5rMDFMSlpHSG5pV0RZelh2d2Y5SUxTTThVb0p5MVdkWXpjRjhwSHJXSzg1ZldNZUY5WEdWOUhUN0o4VE5UM2tIbWtWMU9adHVodTJMVkdBajNpV3NFQ0JRWFRQQVVxbUxXSdIBogRBVV95cUxQX3p5TDVBc3RKVnNfSGgtdWR4aS1DQ1hJTFdERnp5YThpd1l2NWVjOTBsRlVpTzZrdnNRVUphbkI3YmVMZmpDTVlLOExzNGhvbGpzdzkxeXRGV016NC0xWHVJN2VzZ1lkSFRiMlRsTEV1ZjZ6WFRTVWdvRVpOQ0xGcDZUMmhxVzd3WHRLTHVuR1l6NFBJV3g2RFNQclRLaWVTUEx5LV9jRlhJTHlKMzNHVkU0UmFsTUNjTko0Mk1idlNROTdmalhyUVZFSC0zVWxkWjFlZ0w0bW5XMS1xMnBBWEFLQ1FfeVlIRlI2STRoQ3NnZkUyN2l1MDdBbHpZMmk1Q0NMV2ppc2lDUkNYZDJ3V1lFVjE2Y0tVel90RzYtUzBQMjhiSzFWSmQ2ZlltVjlqcnptVVlBdkNWU3czWERkU1NKVUdaUEhaZlY4a1NKT2FxYTdJNDIyMFZqUlV4OXYwTktkbFFlVFpuSVBVY2dpMld6dlhDR0xHX1BaMDl1aVB2bV9td29HdmlWVEo4ZTN2U2xnQ0hfcFFUMHRDRVVvc3I2bThKOGhEZjVNNUlLTG1JMGV5aHNURHNtcC04RU4tajVTNVZPeUhwREVKWjdEN0RnNmpNRGVuSXRZUHhtUG96Q0lCNldtcDRYR1NIeW5aY2l2eFVHMVNLTWNUbUlmMWQ3TG1sTUgzc2xJTmxjVjJ2dTluVHpPOUMxRVMxd2Z1ckE?oc=5",
      "source": "اليوم السابع",
@@ -2133,6 +2142,13 @@
      "seen": "2026-12-15T11:23:16.685Z"
     },
     {
+     "title": "حجز شقق سكن لكل المصريين 2027.. الأماكن والأسعار وموعد التسليم",
+     "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxOV3dkOFFXZlJBeDZZOXo0RVRzbExTd09ISVZHdnh6MEJ0dGphLXg1aTBJYThnSGVnNGd5T2ZqRVdCMHRmM3laQWdPaHVyY1RDeXlXLTdudC1CTzlvREtNUzRPaXBuSFhaaGZCR0REbDdRVV9vblhvVlJwVTN3OUxSOVhYWXQ4d3pHMVBqMVdWNWhUOTVkcE1yblBsZXROWlhyNXp5cmtuRHdubjRoaDRLUG1FT2l3aENDTXVOWF9qUlVGSk5mYzdJRU82cGhCbndXOWo5TjRwUnJYUTdyX1ZwQUthZW9NV3lIS1FJMGloUkZoZkNwdWRCSkRRcDJzb2Z1NEtpb3ZsWFNZU0JhQmJhcGRzbzlXcV9lcENSUWxocHYxeV9SRmxPZTJVcThBdVhYZ2hnb3BZNkJvRVJleVNWemZUYlgxT1BzRWtkTXBkRnpPMjJCdlRyekZ3VXFiVnFXQ3RBRlppVVZjLXdHLUdKdVIzZnMxZFdaYm1ESk1JMW1PS1AtU1ZDeGRHdk1wSTlMcE8xZjVlVDVzZC1BQTB0Q3hocXU4eTdRZTdVaWtOWHRNb0JkTURVS044NDVrQ2FmNzVfbVB5UTBFVEhJQVNsNm9Id0hZTFZ5eEE3NXBqWmt0cDFldWZxLUZfMzRZZ1NCQzNsM01HNERKQlhxMXdKR0h6N2w3aElpak91RTNlRnZ5Nmw1MWE4czRMV2RmdFprY0Zuajg0bEnSAYwEQVVfeXFMTjg5OFdyWElod044UUxtMVFtdENwZlBpdTA3V0ZVRHY0aFpJUTFENEZRVE10MEJxWXdCY1RKS01KbXA3dFFmdXBnRWszOWRoalNRLWlvSGVsLXJGYWhscHJ5clhDcHhOSXZ1SmxIc0NNLXg3a2JFVTNZWHZhMHF5dzFNaWdENVgxdXV4UURYTi1kekpQMjF6aWRlekI1Q0V4VTktanNSZEgwZ2ZYQzdSaXFuVllTUkhnWFZnZlowclR3Ui1pWkFOMEVCUmhsY2U3SXdfM1ZnLXJwWEtJSWFMbi1ROFdCX1FXRDFXQ25meHdoNEM5Wk91RnZKMDRCQjJ6REpPWGl4cHZLN2ViZnFuaC1KVHFYOVFvMVBoZC14dzBZWnZuNG5HWmx3Z2ZPVm5yUmF6MTNwaEdYLWJpZ05zczZtVjhLU01HTkJta2pWU1Z1dWMtU2ZudVJkTXRXYjE1dHp1OVRBemZxeHVpb1VxN09lS3dqaXJNMVFXU05WUUktWjl5alhSRC1ta0VXRDVQTzFmbnZfRzF3OW9DcERjS25md3lMVGhfYlN2MHljQ1hEVU1ybFpqSmRrcWx1WTI4WGdEYjFfd0huakNJOTJOSGhabml2Rmg5UlZvVmFMTDV4eG5ZRExCRjFCNkFIaWtKVVVkdWNibDBjbkxMVTdLVlpLcV9SUU1Kb1Jfbms?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-15T11:03:00.000Z",
+     "seen": "2026-12-15T14:34:12.211Z"
+    },
+    {
      "title": "رابط الاستعلام عن شقق الإسكان الاجتماعي 2026 بالرقم القومي.. خطوات معرفة حالة الطلب",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1nSjA2aHE2U1JHTnFkNXZwTkVOYUdHZ1FqTDFZOE5iZk42RkNKczRBTVh6U1ZaNzRndldwWTVsZ1FydlB1?oc=5",
      "source": "جريدة الدستور",
@@ -2152,20 +2168,6 @@
      "source": "الجريدة العقارية",
      "time": "2026-12-15T10:20:03.000Z",
      "seen": "2026-12-15T10:33:16.756Z"
-    },
-    {
-     "title": "انتهاء إصلاح كسر خط المياه بشارع مسطرد القديم وبدء عودة الخدمة للنزهة والمطرية",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OdFpPLUFkRUJ3cEhFZnRLdnBYSkxlWWU0Und6eDEzeF9IM3hBeUt4bTJXajhLdWpKazB2OHpnbjZJeVl0?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-15T08:33:06.000Z",
-     "seen": "2026-12-15T08:43:17.139Z"
-    },
-    {
-     "title": "صندوق الإسكان الاجتماعي يطرح محلات تجارية للبيع بالمزاد العلني",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5jek9qNVNDMDcwdUZfUl9Gcm9PU2ptUlREdHcxTXJWc094M1VNSTVxM0JBNm1peXlESkJwQlZnMF9YOHJLMkg0?oc=5",
-     "source": "فيتو",
-     "time": "2026-12-15T08:21:00.000Z",
-     "seen": "2026-12-15T08:33:17.177Z"
     }
    ],
    "ai": false
@@ -2392,6 +2394,27 @@
    "title": "العالم",
    "items": [
     {
+     "title": "وفاة أسير فلسطيني سابق بعد اعتقاله في نابلس.. عائلته تطالب بتحقيق دولي مستقل",
+     "url": "https://arabic.euronews.com/2026/12/15/palestinian-dies-hours-after-arrest-nablus-israeli-army-investigation",
+     "source": "يورونيوز",
+     "time": "2026-12-15T14:30:54.000Z",
+     "seen": "2026-12-15T14:34:12.211Z"
+    },
+    {
+     "title": "مسيرة حافلة.. من هي زينب بنتهيلة أول سفيرة للمغرب في إسرائيل؟",
+     "url": "https://www.dw.com/ar/مسيرة-حافلة-من-هي-زينب-بنتهيلة-أول-سفيرة-للمغرب-في-إسرائيل؟/a-80230452?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-15T14:23:00.000Z",
+     "seen": "2026-12-15T14:34:12.211Z"
+    },
+    {
+     "title": "مراجعة علمية جديدة.. عقم الرجال يرتبط بزيادة خطر السرطان وأمراض القلب والسكري",
+     "url": "https://arabic.euronews.com/2026/12/15/male-infertility-could-be-an-early-warning-sign-of-other-diseases",
+     "source": "يورونيوز",
+     "time": "2026-12-15T14:22:22.000Z",
+     "seen": "2026-12-15T14:34:12.211Z"
+    },
+    {
      "title": "العراق.. كتائب حزب الله ترفض مغادرة جرف الصخر",
      "url": "https://www.skynewsarabia.com/middle-east/1911433-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%B1%D9%81%D8%B6-%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1",
      "source": "سكاي نيوز عربية",
@@ -2403,20 +2426,6 @@
      "url": "https://arabic.euronews.com/2026/12/15/qatar-sets-the-stage-for-footballs-next-generation",
      "source": "يورونيوز",
      "time": "2026-12-15T14:00:46.000Z",
-     "seen": "2026-12-15T14:04:11.438Z"
-    },
-    {
-     "title": "آسيا الوسطى تواجه تغير المناخ بجليد اصطناعي وغابات على قاع بحر آرال الجاف",
-     "url": "https://arabic.euronews.com/2026/12/15/forests-on-a-dry-seabed-how-central-asia-is-adapting-to-climate-change",
-     "source": "يورونيوز",
-     "time": "2026-12-15T14:00:37.000Z",
-     "seen": "2026-12-15T14:04:11.438Z"
-    },
-    {
-     "title": "أطباق تتجاوز السوشي: رحلة في سياحة الطعام اليابانية عبر ثلاث وجهات استثنائية",
-     "url": "https://arabic.euronews.com/2026/12/15/beyond-sushi-exploring-japans-gastronomy-tourism-through-three-culinary-destinations",
-     "source": "يورونيوز",
-     "time": "2026-12-15T14:00:07.000Z",
      "seen": "2026-12-15T14:04:11.438Z"
     },
     {
@@ -2481,13 +2490,6 @@
      "source": "فرانس 24",
      "time": "2026-12-15T12:36:43.000Z",
      "seen": "2026-12-15T12:43:16.480Z"
-    },
-    {
-     "title": "هجوم جديد على خفر السواحل في عدن، والسعودية تعلن اعتراض صاروخ وست مسيّرات",
-     "url": "https://www.bbc.com/arabic/articles/c61wrvegrq7vo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-15T12:03:22.000Z",
-     "seen": "2026-12-15T12:13:16.769Z"
     }
    ]
   },
@@ -2516,6 +2518,13 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-15T12:03:51.000Z",
      "seen": "2026-12-15T13:03:16.848Z"
+    },
+    {
+     "title": "هجوم جديد على خفر السواحل في عدن، والسعودية تعلن اعتراض صاروخ وست مسيّرات",
+     "url": "https://www.bbc.com/arabic/articles/c61wrvegrq7vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-15T12:03:22.000Z",
+     "seen": "2026-12-15T12:13:16.769Z"
     },
     {
      "title": "سوق الهواتف الذكية على موعد مع صدمة.. أسعار قياسية وشحنات متراجعة",
@@ -2590,13 +2599,6 @@
      "source": "عرب هاردوير",
      "time": "2026-12-15T09:24:01.000Z",
      "seen": "2026-12-15T10:43:17.097Z"
-    },
-    {
-     "title": "رئيس «أنثروبيك»: لا نعرف كيف تعمل نماذج الذكاء الاصطناعي",
-     "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxOZGhZMDZjRHBMaXlXNFZIc1h1M3lWYXJGV29XS1pZVmMweXFrdmdRejVISVNzUW5BanJKOERqeVVIRTJhMERLbmtCU1paeXFmaW1BcG8yT1dUS3NDMXZobjkxR3dmMEZ2c2lxdi1Rekgxbm5nR1pTcHBrV096c1VoN280SVlIYXEwWGtsV1hucFFVYm9jaUVrb1ZDMTdtXzkzYmFjSlFNbmtmSi1vTDNTX0N0RWY1ZUN3cHExQk81Q0l1MTRZbjhTYzZqbHZBb3YtV2NoblhJZ3l5Z3hrcnkwYzVkcHo0Z0Zic081NmZCVDdPaElieFBmVGEzVGJINllPdGYzWS11SWNGdFlOUW80YndiUVlLbGtfaG1WZnlNQy1VUkZwd2FyZXdVQ2tTTXB6Q1diNlJZNUxKVGlUckI4YnhOZF8tdDFOUFBxQ05sN1Jzd2FuODZ3LThEek9PcEo2TFVPdFJyeU1uMG1jblAxZlBvSmFlTmY2OE11ak5lZzJqWWpNaEZEclF6bEJGbTJvWHBLQlJtRmk1T25VYm9UOUtDX2xpTFJEalA2dFBINDZKcDJsYkczTkJsdnluX3JsN19tS3pDT1BWd2dudWc1NmwtVWd0Q0I1dmc1VEcyb1h1TGYwTVFGUFp6QjZZUS1VNXlLRy1TZXJOekt0?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-15T09:00:39.000Z",
-     "seen": "2026-12-15T11:03:17.170Z"
     }
    ]
   },
@@ -2707,6 +2709,11 @@
   }
  ],
  "failed": [
+  {
+   "section": "egypt",
+   "feed": "صدى البلد",
+   "error": "The operation was aborted due to timeout"
+  },
   {
    "section": "tech",
    "feed": "البوابة العربية للأخبار التقنية",
