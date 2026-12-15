@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:02:55.332Z",
+ "updated": "2026-12-15T04:12:55.869Z",
  "minute": [
   "شهدت الأسواق المصرية تحركات جديدة في أسعار الذهب والدولار، حيث سجل سعر شراء الدولار 54.27 جنيه في بنك مصر بالتزامن مع انخفاض أسعار الذهب.",
   "أعلنت وزارة الإسكان المصرية عن بدائل وتسهيلات جديدة لحاجزي مشروع \"بيت الوطن\" للحصول على الأراضي الاستثمارية.",
@@ -10,7 +10,9 @@
   "at": "2026-12-15T03:52:56.274Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 7
+  "impacts": 7,
+  "error": "gemini-3.8-flash key1: The operation was aborted due to timeout; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-15T04:12:55.869Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5659,
-   "change": 3.31,
-   "asOf": "2026-12-15T03:52:52.000Z",
+   "value": 5661,
+   "change": 3.35,
+   "asOf": "2026-12-15T04:03:53.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6460,
-   "change": 3.31,
-   "asOf": "2026-12-15T03:52:52.000Z",
+   "value": 6463,
+   "change": 3.35,
+   "asOf": "2026-12-15T04:03:53.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4850,
-   "change": 3.31,
-   "asOf": "2026-12-15T03:52:52.000Z",
+   "value": 4852,
+   "change": 3.35,
+   "asOf": "2026-12-15T04:03:53.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45269,
-   "change": 3.31,
-   "asOf": "2026-12-15T03:52:52.000Z",
+   "value": 45284,
+   "change": 3.35,
+   "asOf": "2026-12-15T04:03:53.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3713,
-   "change": 0.64,
-   "asOf": "2026-12-15T03:52:52.000Z",
+   "value": 3715,
+   "change": 0.67,
+   "asOf": "2026-12-15T04:03:53.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -82,9 +84,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.21,
-   "change": 2.28,
-   "asOf": "2026-12-15T04:00:43.000Z",
+   "value": 58.22,
+   "change": 2.3,
+   "asOf": "2026-12-15T04:10:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -122,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 69.62,
-   "change": 2.14,
-   "asOf": "2026-12-15T04:00:43.000Z",
+   "value": 69.63,
+   "change": 2.15,
+   "asOf": "2026-12-15T04:10:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0739,
-   "change": -0.43,
-   "asOf": "2026-12-15T04:02:43.000Z",
+   "value": 1.0741,
+   "change": -0.41,
+   "asOf": "2026-12-15T04:13:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 84.59,
-   "change": -0.22,
-   "asOf": "2026-12-15T03:52:31.000Z",
+   "value": 84.65,
+   "change": -0.15,
+   "asOf": "2026-12-15T04:00:58.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -166,7 +168,7 @@
    "group": "global",
    "value": 6985,
    "change": -1.15,
-   "asOf": "2026-12-14T21:53:31.000Z",
+   "asOf": "2026-12-14T21:00:00.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45010,
-   "change": -5.41,
-   "asOf": "2026-12-15T04:02:55.000Z",
+   "value": 44712,
+   "change": -6.04,
+   "asOf": "2026-12-15T04:13:57.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -932,7 +934,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-15T03:42:55.694Z",
+  "at": "2026-12-15T04:12:55.869Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -1830,12 +1832,12 @@
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-15T02:12:15.421Z",
+   "at": "2026-12-15T04:14:03.688Z",
    "headlines": 20
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-15T03:42:55.694Z",
+   "at": "2026-12-15T04:12:55.869Z",
    "arabic": 48,
    "total": 203,
    "errors": []
@@ -1847,53 +1849,45 @@
    "title": "مصر",
    "items": [
     {
-     "title": "ضبط 125 كيلو زبدة مجهولة المصدر وغير صالحة للاستهلاك الآدمي بأسيوط",
-     "url": "https://www.cairo24.com/2548019",
+     "title": "تجديد حبس سيدة متهمة بطعن زوجها في الهرم",
+     "url": "https://www.vetogate.com/5791468",
+     "source": "فيتو",
+     "time": "2026-12-15T05:12:20.000Z",
+     "seen": "2026-12-15T04:12:55.869Z"
+    },
+    {
+     "title": "كولومبيا تقطع علاقاتها الدبلوماسية مع كوبا ونيكاراجوا وتمهل دبلوماسييهما 24 ساعة للمغادرة",
+     "url": "https://www.vetogate.com/5791526",
+     "source": "فيتو",
+     "time": "2026-12-15T05:07:29.000Z",
+     "seen": "2026-12-15T04:12:55.869Z"
+    },
+    {
+     "title": "أوروبا تسعى لكسر الهيمنة الأمريكية في دافوس",
+     "url": "https://www.cairo24.com/2546579",
      "source": "القاهرة 24",
-     "time": "2026-12-15T04:58:06.000Z",
-     "seen": "2026-12-15T04:02:55.332Z"
+     "time": "2026-12-15T05:06:03.000Z",
+     "seen": "2026-12-15T04:12:55.869Z"
+    },
+    {
+     "title": "ضعف المياه لمدة 10 ساعات عن المحلة في الغربية لوجود أعمال صيانة",
+     "url": "https://www.cairo24.com/2548004",
+     "source": "القاهرة 24",
+     "time": "2026-12-15T05:05:46.000Z",
+     "seen": "2026-12-15T04:12:55.869Z"
+    },
+    {
+     "title": "كل ما تريد معرفته عن انطلاق منافسات الدوري السوبر الممتاز للكرة الطائرة رجال",
+     "url": "https://www.cairo24.com/2548077",
+     "source": "القاهرة 24",
+     "time": "2026-12-15T05:03:09.000Z",
+     "seen": "2026-12-15T04:12:55.869Z"
     },
     {
      "title": "\"مياه القاهرة\" تعلن انتهاء أعمال الإصلاح بخط مسطرد وجار إعادة الخدمة إلى المناطق المتأثرة",
      "url": "https://www.vetogate.com/5791525",
      "source": "فيتو",
      "time": "2026-12-15T04:57:40.000Z",
-     "seen": "2026-12-15T04:02:55.332Z"
-    },
-    {
-     "title": "أسعار الذهب اليوم الثلاثاء في مصر، انخفاض جديد في عياري 24 و21 والجنيه الأصفر يتهاوى",
-     "url": "https://www.vetogate.com/5791523",
-     "source": "فيتو",
-     "time": "2026-12-15T04:45:09.000Z",
-     "seen": "2026-12-15T03:52:56.274Z",
-     "impact": "يساعد انخفاض أسعار الذهب في مصر الأفراد والمستثمرين على إعادة تقييم قرارات الشراء والإدخار."
-    },
-    {
-     "title": "الإكوادور وبيرو تعلنان حالة الطوارئ 90 يوما لمواجهة آثار \"النينيو\"",
-     "url": "https://www.vetogate.com/5791524",
-     "source": "فيتو",
-     "time": "2026-12-15T04:29:44.000Z",
-     "seen": "2026-12-15T03:32:56.245Z"
-    },
-    {
-     "title": "المنيا تتحول إلى منصة وطنية للإبداع الطلابي.. قيادات الأنشطة الطلابية بوزارة التعليم تشهد يومًا استثنائيًا يجمع المواهب والإنجازات وصناعة المستقبل",
-     "url": "https://www.cairo24.com/2548044",
-     "source": "القاهرة 24",
-     "time": "2026-12-15T04:22:40.000Z",
-     "seen": "2026-12-15T03:22:55.707Z"
-    },
-    {
-     "title": "اليوم ولمدة يومين.. انطلاق قافلة طبية مجانية في 7 تخصصات بقرية ششت الأنعام بالبحيرة",
-     "url": "https://www.cairo24.com/2547915",
-     "source": "القاهرة 24",
-     "time": "2026-12-15T04:20:51.000Z",
-     "seen": "2026-12-15T03:22:55.707Z"
-    },
-    {
-     "title": "الأوقاف تحذر من التجمهر حول الحوادث: تعطيل الإسعاف قد يهدد حياة المصابين",
-     "url": "https://www.youm7.com/story/2026/12/15/الأوقاف-تحذر-من-التجمهر-حول-الحوادث-تعطيل-الإسعاف-قد-يهدد/7654442",
-     "source": "اليوم السابع",
-     "time": "2026-12-15T04:00:00.000Z",
      "seen": "2026-12-15T04:02:55.332Z"
     },
     {
@@ -1925,11 +1919,18 @@
      "seen": "2026-12-15T04:02:55.332Z"
     },
     {
-     "title": "الصحة: لقاح الإنفلونزا لازال فعالًا حتى بعد بداية موسم انتشار الفيروس",
-     "url": "https://www.youm7.com/story/2026/12/15/الصحة-لقاح-الإنفلونزا-لازال-فعالًا-حتى-بعد-بداية-موسم-انتشار/7653714",
+     "title": "الأوقاف تحذر من التجمهر حول الحوادث: تعطيل الإسعاف قد يهدد حياة المصابين",
+     "url": "https://www.youm7.com/story/2026/12/15/الأوقاف-تحذر-من-التجمهر-حول-الحوادث-تعطيل-الإسعاف-قد-يهدد/7654442",
+     "source": "اليوم السابع",
+     "time": "2026-12-15T04:00:00.000Z",
+     "seen": "2026-12-15T04:02:55.332Z"
+    },
+    {
+     "title": "هل تؤجل رية التشتية بسبب الأمطار والبرودة؟.. «مركز المناخ» يوضح للمزارعين",
+     "url": "https://www.youm7.com/story/2026/12/15/هل-تؤجل-رية-التشتية-بسبب-الأمطار-والبرودة-«مركز-المناخ»-يوضح/7654700",
      "source": "اليوم السابع",
      "time": "2026-12-15T03:00:00.000Z",
-     "seen": "2026-12-15T03:02:55.967Z"
+     "seen": "2026-12-15T04:12:55.869Z"
     },
     {
      "title": "مدير \"بيطري الإسكندرية\" يكشف لـ\"مصراوي\" تفاصيل التعدي على طبيب حملة الكلاب الضالة - صور",
@@ -1951,6 +1952,20 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الذهب في مصر اليوم الثلاثاء مع بداية التعاملات الصباحية",
+     "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxNNXFQcnJiLV8wdklRd0xJSnY3RUxqVF9EWWJLQ3hOdzdOX2NSSk1CZ29rbXg4VEpmdERWLTA0aXEzNEMycHBvYzhidkR0UEppZXZjU05JV3NJQk51eWFwNUEwMTgxQTAyanRZTzJTY01SbGRHWUxVdy0tNDZzMWhmQVc1bDVZc1JmRDhHd3FGQ0xyUXdyVmoyYVJIMFBnaHBvTzRSR0FvNVJOM0xXcGJKM0pPbHhmQktRX1QtT3gyZXVkejlPU2NCSWVIVmVJOW9KVkZqYW01akZ0TUZqOGNZYzhiNlU1amR6M25rWEtSa3BrcUtJdzZiY0hXZHBLcEdvTDBDMHB1Y1BtYzdqenhkVHlmMTFuYVFDTXVNYUR3MXpqeURTU1AzRF8zUE03MHNvbjIydTBsalNmZGlvSVZNcWs3SEljR2J5OXB6Ri1nUUgtNm1ncVN2ODBFZ0lzdTJzTTNzTlQ5WS1YQnR3UWtJeEFsYk4xU2xFdy1TUkJGcnY2QVU5NXFVUUZSVWRWdWlDd2Z0RW1xVVVvbVlkZlBnWGh0bV9ib2JKbmVveVB3ejRBX3BXb2lsMEF1RmZVSzNucmVtZFBndkRKLWxSdE5VeThqcGJVaVp2MG1IQkRnYmtaVVZwWWd5ZDZSYUJ0RjFRNGNwMTJ5S1Z5a3FiWnBoQ3BpWC1PY3lQU01XRXQxaWQ0OF9G0gGaBEFVX3lxTE8taTVjNVB5dXZmbzhrYURFSXFUcF80TnlLakQ0bUs4LXFndWh5WWM5WkRHdXpteDJRbHNSb2JfWnF2blJlbU9keEJUOUg1QTlSS1FLRENlZHBuUkY4SXphbElUSVBtZDBkeFlQeFJSRzd6QnRWMi0xM2o5dG9VQ25QSWt0MGxxcTZrN0tlVVNpRl9ZdEZMa0dPM1lHWE5uc2NDeUxEaFR5cGhGdDhzVzVtTTBIODRwZnpEanRzZ0tRT3BUMnN1Q3FaVWcyUVpxYnYtbVRVWWI0VjZjSzVJOThoLUFaS3EtZ01IUWZjekYwU2JkMnFyeEltMkdvQ1Z5WjM1LU51YzJndWR6OUx2eXFpeE9MR2g3ekZMbFEyU2ZxUHVRVDhScVJDVEp5ZGloSUNKOFJMMklTcWc5QmRhRVktU21MaUhFeUVOMDV6c0NZdmtzWVRxeTEyQXZPS1lqblF5ajhwZi1VSFN3QmVnVzFzNHp0dFpaVDBiUkNaUXhQMnlxM0ppZlhKak50bGlmWUlOT3p3YWlYX3VVYUNKcFVNQWRWdkRoQTBPTTF3LTdKcWFYWTM5b1QxQXF4ZW16VXFoT0RJSnJiSzVqdDNiRjlPbWxYY0xuMzVSSEJNYzZ2MC1xWlo3V3BRZkNaVk1xV191MzJNYjQxajRZLWZXWFVjS3REVjRlV0pRcW5iQVUtMjdKQnhMeHhyVUE?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-15T04:01:01.000Z",
+     "seen": "2026-12-15T04:12:55.869Z"
+    },
+    {
+     "title": "تعرف على سعر الدولار مقابل الجنيه فى البنوك اليوم الثلاثاء",
+     "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQaHUxRy1pTW5uczRuTEIyWGN4bDBqQTdrZzZob3gyenpvTklNMGZUaFVJTjFYZmVJOGZrNm9tdi10NlZhRmFwWWZyNTlyR0dwb2J0VFJ4cTdWVjV4VTJXMW1uYlBMVEllSzRTOExhd2drWTZ1WWxOOEMxQVdFX3h6Mm9GQVZTeFNQcUxvLXhMVElUV3BaRS1xNkE1MHEyZkdBX1BoOFRnMlZqbjVhV05Ybnc5WDJGdEFuVGRjY3hQd1phTVlCMmQ2OFAwV0ZDQ3B4QjNROG1WM3hHN1d6UFJId2V0T2JwekxaWGthY1V1NjFYcHIwYmtUSVdWZEhqVTA5V3hBQnRKVUV4R1FWVmJmZXJWbC03YWlWN21oOTBWNjE4NFZETUhwX0xaSFJtbTg3RXdnX01xWjh1SFkxb1hPMGhVd0U3dHdTYXJDdWNBSDFJV3pnWWMzUFVJd0dPRnY0d3lFS3VBSlEyVWFRTURIYVZPeTdkT1d1TVJpOVNYcXhZVXowNktJVXp4Wk40RGlYdGJHZEY5WWw2NHZxekw0eEo1T1pIdnYxa1FKcjJPUEMxcVluaWxnamdPblE5SDdsRmVCVGxNZVJGMmpmQlNRVjRQR1kyUmM4emZJd1ZVU2RwaUhnRC0wbExnbXlvMkHSAeoDQVVfeXFMTmJUWmlpaTF1N1d3bUhlNDY1Q3lOakNSVnotMU9BR25Sbk02ZHV2M013YWVPYjBNTzdVbzltWHNZc3VvWEhISE9wdzl2ODBGbzktVDZTX21paGhQRTBWTDVMaXhOaDVJQ0t1UlpUZXpjVkxiRHhEbG1qb0ZJUlE3bTFYbk96VF9YQ2llQndQSGt1dkY5OENyaHJ6M3BLSnBKLTg0eHpLZVExc1MxMm9FTzdPUGZfMllEVV82cWpTeFFCaEZwUXJBLU5ONWhDZ2paYnBvUExfNVZiUnhwT0N4eVpQcmVrQ0RnSmJOa1BBVnlnRlRjdHFsT2c2U295Nm54UEZBYV9rcWJhbXVDUzlrbW1GR0pRVUlhcmJ4aFliMUFkY3JaZEFXV3BVRWJtazZXV2hUSkZZY2YzNjZQNVZfdHZHU0xJOFZIcTBYN0liX3FaM2tLZUxwOEZPd05WenZpa2wycXY5a1JsZWNYZ094T0l4Nl9hbk9PcENSYXJyWDBfSGtmZVRSTER4UUlPeVNiLVdKZWJxWG91RDJibjJyaFE2d2VnajBsMjZUQUJMdnJLOHpnbFAwZTBSM1ZmNFlXYk9kWWlMNy02UV9UeEdITXNVeGhyc0s1T2tLcWs4eWhSbjVjY1NzUnJJZw?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-15T04:00:00.000Z",
+     "seen": "2026-12-15T04:12:55.869Z"
+    },
     {
      "title": "عقب هبوطه.. سعر أغلى جرام ذهب في مصر اليوم الثلاثاء",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vNDl2V0lqZDFUZFdRdnBRN0xKSDVkN3oxMzU5bndyVmdPODJ3LU16dlNFanhBZkRtei1jN3FwOTNUNG5wU1dZ?oc=5",
@@ -2011,14 +2026,6 @@
      "seen": "2026-12-15T02:12:09.422Z"
     },
     {
-     "title": "سعر الذهب اليوم فى مصر الثلاثاء 15 ديسمبر 2026.. عيار 21 يسجل 5880 جنيها",
-     "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQc2RuZ2lDeHotanphYk5PUE9aUmxsUGtqVFJaelpzU1lFSFpjX0NZc2g4bG9rakZrSEY1NzNpa0w0VlpPQmxHTU5PVkRMaktYTXo0YU5HelNXamRTTGZSS294M0NLVG9peFFlRzlVcjhoZXNFSTk4UWxBTGVfSm1KcFV6M0E3dXhtdTBwYloydktKdG1vNGdudUwwbEhzNVE5NFhvMlRQTHBXRTZYNXRFNE5FUnVNVmNEalZsVTd2UVJNWnlEcXhwMHA2YlBDRHAtQkc0Q2pVcmhzWjV4aWlxSFB6dS10Zlo2MkRaVTZtQ25iNUdrb2RJZTNZRFpKeV9WdWxONjF3YjBvMmJjdmpJdU5iRzQ2RTZjZ0gxSTZhOUVQZ2lFODhBbE5ibGY1MFVJNU85aWJLUl9vZmVpM1BJZHhfTHlJRDlpZk94VjRVaExrZXRqc1dwbGJNTHZ2UHV5WDRuSkhUbFZPUlV6ODJIdjVqUTY2dkFxUUs2bEJXRG1QUUwyUFNMUDdR0gGKA0FVX3lxTFBzZG5naUN4ei1qemFiTk9QT1pSbGxQa2pUUlp6WnNTWUVIWmNfQ1lzaDhsb2tqRmtIRjU3M2lrTDRWWk9CbEdNTk9WRExqS1hNejRhTkd6U1dqZFNMZlJLb3gzQ0tUb2l4UWVHOVVyOGhlc0VJOThRbEFMZV9KbUpwVXozQTd1eG11MHBiWjJ2S0p0bW80Z251TDBsSHM1UTk0WG8yVFBMcFdFNlg1dEU0TkVSdU1WY0RqVmxVN3ZRUk1aeURxeHAwcDZiUENEcC1CRzRDalVyaHNaNXhpaXFIUHp1LXRmWjYyRFpVNm1DbmI1R2tvZEllM1lEWkp5X1Z1bE42MXdiMG8yYmN2akl1TmJHNDZFNmNnSDFJNmE5RVBnaUU4OEFsTmJsZjUwVUk1TzlpYktSX29mZWkzUElkeF9MeUlEOWlmT3hWNFVoTGtldGpzV3BsYk1MdnZQdXlYNG5KSFRsVk9SVXo4Mkh2NWpRNjZ2QXFRSzZsQldEbVBRTDJQU0xQN1E?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-15T01:03:30.000Z",
-     "seen": "2026-12-15T02:02:09.359Z",
-     "impact": "يساعد الراغبين في شراء أو استثمار الذهب في مصر على معرفة السعر الجديد لعيار 21 بعد الانخفاض."
-    },
-    {
      "title": "الجنيه يهبط 920.. مفاجأه في أسعار الذهب اليوم الثلاثاء بمصر",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRUE9TUVV2dlloSV9SclliY1R3bWN1VTFzVHYzdUFackNJOGo3M1U0bnhJMjhyajAxOWRWRzF2aG43NExJZHpV?oc=5",
      "source": "صدى البلد",
@@ -2048,14 +2055,6 @@
      "time": "2026-12-14T23:40:00.000Z",
      "seen": "2026-12-14T23:42:09.443Z",
      "impact": "يهم المستهلكين والمقبلين على الشراء لمتابعة الارتفاع الجديد في سعر جرام الذهب عيار 21 بالصاغة."
-    },
-    {
-     "title": "رسميًا بعد الزيادة الجديدة.. سعر الدولار مقابل الجنيه المصري اليوم الثلاثاء 15 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4taUZVNXVQbHhRQU9jdVNXMU9wZ2FVSERnd3g3ZUYzaG8tVjJFOEsySlBNM0FhN1JWeWN1QTFmNDJGMnJTaW5DT3pxc3ZrYXFhRDdsZVQyRVJxckowd01V?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-14T22:00:00.000Z",
-     "seen": "2026-12-14T22:02:09.829Z",
-     "impact": "يمس تكاليف المعيشة وأسعار السلع المستوردة للمواطنين والمستثمرين في مصر نتيجة تسجيل زيادة في سعر الدولار."
     }
    ]
   },
@@ -2274,6 +2273,13 @@
    "title": "عقارات",
    "items": [
     {
+     "title": "أزمة الطرح الـ11 من بيت الوطن.. اعتراضات الحاجزين ورد الإسكان بشأن البدائل واسترداد الأموال",
+     "url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxPb0tlVFdnaTJremlFRVNoUVItcm9KSGlmT0lzaDVMSE9NNEZWckZIMUhpWGNYc0RBR3J6dmtsNmRiM2kycXpuTUFkNmZ6a19RbkdXdWtveU1GNTAyQ2pUVDBMMENPZGZNd0NRZnBxTWNHcEcwLTZXSjZBR0g5ZmdFTzdRZXYtT0N4QUpJV2xXU2tQOUFKSGFhdlVCUlpvX2piSG5vYWgtaTFOR1JBSHY0SERUSGVSNTNTTV9DMmJ4OS1iV0R4VHY3blYtZnJqclFXTnlqYVp2V2NISEEzZE9TZ19BbkpmS0wxYXppdkJTREk2QmhHZkhYT0pQbExxQlpXcUt1Zm9WdkR0Q0FYS0VYcGRtazZYeGZITktmY2lvaDhnaXFQVi0xYXN5Rk5NNk9RT251eHdQdHcxeUhzZkxTTHpfN25XNWdxa3J3cDNRUTNGZkg4Ml9fMUVnTWhRQUR0aUFuTHpjcDlYbGtrMHljVFRwd3VVZ296T0VYMUF1MmM0QWtlb1JwcVdLOFE3UzJlbXgzWWN4VmRGVVBfeDgzMDlzMzF4UzJLa0pjZkhzNXlGQ3hPRGh1TXFRVlFOZG5jYlRfcVhucGM2SXJLN2lsU0RIR0FWNUs5aGVTTGhOcE1oZDJrYk5yRFQ5eUFjZ0pfQXEtNk9RSjl0ZkJEbXZsbm4zU2VNdDhRWURRTnZ4N09oc1E3Mlg4Ym5JemxzSTBVNUVwS1RxUlhtMGFEU2RhZUc3eWViTnJYWlM0bnZFT1ktWldVUi1LeTI4T1RIdlhzQjBZQWZqb2Fvb2NxcUJ6Z0UwS285QdIB5gVBVV95cUxPa0NHamdPWGdaV2IydFprYzcxbk5FZ1BGRTJxM1dDbFk4Q1VzWUQ2bVRRbW5BOFpzblhLalJFUkRjNkxXMVgxOHltcnRORzJWdU9VWGtXNzB2cmJkdHdTOC1xaGhyaFhTeXhDZjUxd3V5V1FjaC1kZThKazJlTFA1UDhDeERPeVY5X1I3MVNhMjZSei1WQkVxZWs0RkNNcTZCaG9LcEhOM0tQMU1IUkRTZUtCMWxPanRORmtLTjJldlRBWm9odncyODM4b1VEZzFhZVR1OEpmV1hEOWVlNWgzVlFzY1pZUHoxdE1SMFlTVkhnQWp0dTFVTXJVbUlWdVE3YjNfRGhYdzBOVDVJdzktcjRFZDR5ZjBqbEV4UnJLSjhUc3RhOVJqT3p1LUppcEpzWHg0UWxiUER1TTlqMVcwYndtcVRUdkNkbW5Zc09KbnBaeEp5T2puQUVjclFHczBBc19GYlh5dk9oZHd3RGdVcTFKdV9fRGFCakdrVUNPLWNaNklFUDBsUEQwci1SNXJVMU9QdDhBcll6ZEI1TnNWRWgzanF0STc5bmVFS2dVVEtpbFpXbm1tX08yaW9lb1d1TmtyUlBrRFpEUExDak5oeFV6aGdTZ2VMNDNZYjZ0SHBRSDF3WU14ZHh3R2RrbmktZFY5OEdFNFF0Vk1iODRFbVlyVnZRQXdNS0xMUWczNENwdlBJeHYzcG9yZ3ZuSTRyYnk1R2pnZG56T3VCT0Y3ZV81RDJ6dDduS080S3V0X25wUEtSbUtwZkdUWkdIckNoM0l0ZDlKZUlUOExla2dvckZCcldxdURYM0dNUEhZZXAtRkg0bkhZM1NpVEFJb1B0ckc0a04zczJvY0ljYzVQeUJEQWRKY1lDN3ZwNm5rc1UwdDZaeW9USDlyTVlLY3NlQ3Bwd0U5aHFHOGpMT1V2QkNqUmc0cEt4dXJzSFBDS0U1Vnp0Qk5lT3lfMW5sQzdmcmNZYzJB?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-15T04:00:00.000Z",
+     "seen": "2026-12-15T04:12:55.869Z"
+    },
+    {
      "title": "تحفة معمارية تنضم لسجلات التراث.. عدسة \"الوفد\" تكشف ملامح عقار هدى شعراوي",
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE91VFN6WkFCeGEwNWRWaFFieG1wNjF6N1BjWHEyQV8tdHBrR0xzU2ZfN1FFa256a0N4cm0ycFFoT1U1djRqNXc?oc=5",
      "source": "بوابة الوفد الإلكترونية",
@@ -2368,13 +2374,6 @@
      "source": "Masrawy",
      "time": "2026-12-14T13:32:37.000Z",
      "seen": "2026-12-14T13:50:46.939Z"
-    },
-    {
-     "title": "«التوفيقية للإنشاء والتعمير» تضخ 3 مليارات جنيه في أول مشروعاتها بصعيد مصر بمدينة ملوي",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8xUEJYY1JfcGZGa1NDaW40aVg2TmJENi1KQXFCNWZUaC03UE5sZmtta2FLcDR4SUpLZ21wZHYwVFpRd0RW?oc=5",
-     "source": "بوابة التكنولوجيا المالية",
-     "time": "2026-12-14T13:31:55.000Z",
-     "seen": "2026-12-14T20:01:50.039Z"
     }
    ]
   },
@@ -2382,6 +2381,20 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "كولومبيا تقطع العلاقات الدبلوماسية مع كوبا ونيكاراغوا",
+     "url": "https://www.skynewsarabia.com/world/1911260-%D9%83%D9%88%D9%84%D9%88%D9%85%D8%A8%D9%8A%D8%A7-%D8%AA%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D9%83%D9%88%D8%A8%D8%A7-%D9%88%D9%86%D9%8A%D9%83%D8%A7%D8%B1%D8%A7%D8%BA%D9%88%D8%A7",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-15T04:10:19.000Z",
+     "seen": "2026-12-15T04:12:55.869Z"
+    },
+    {
+     "title": "قمة العشرين: القادة الأوروبيون يتوحدون في مواجهة موقف بوتين من حرب أوكرانيا",
+     "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261215-%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D9%86-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D8%AD%D8%B1%D8%A8-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%85%D9%88%D9%82%D9%81-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%85%D9%88%D8%AD%D8%AF-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%85%D9%8A%D8%A7%D9%85%D9%8A",
+     "source": "فرانس 24",
+     "time": "2026-12-15T04:02:17.000Z",
+     "seen": "2026-12-15T04:12:55.869Z"
+    },
     {
      "title": "غوتيريش يغادر منصبه بـ\"قلب مثقل\" في وقت \"تتزايد النزاعات\"",
      "url": "https://www.skynewsarabia.com/world/1911259-%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B4-%D9%8A%D8%BA%D8%A7%D8%AF%D8%B1-%D9%85%D9%86%D8%B5%D8%A8%D9%87-%D8%A8-%D9%82%D9%84%D8%A8-%D9%85%D8%AB%D9%82%D9%84-%D9%88%D9%82%D8%AA-%D8%AA%D8%AA%D8%B2%D8%A7%D9%8A%D8%AF-%D8%A7%D9%84%D9%86%D8%B2%D8%A7%D8%B9%D8%A7%D8%AA",
@@ -2397,7 +2410,7 @@
      "seen": "2026-12-15T03:42:55.694Z"
     },
     {
-     "title": "إحباط محاولة هجوم بمسيّرة في الرياض، واتهامات بين الحوثيين والحكومة اليمنية باستهداف مستشفيات",
+     "title": "التحالف يعترض صاروخاً باتجاه الرياض، واتهامات بين الحوثيين والحكومة اليمنية باستهداف المستشفيات",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aRTh5dXhlVDlfR2hKY3ctQ3ZxbHJFQmlFaVJWN0hvZVlaV241OEJrVWU3VzFfSGVnWDlobHg3OXY4eVVtVGcwVGk2YzYzclhhUHVmSFN6VjhXRTk5c1HSAWNBVV95cUxNeExqbnVSLVF4TUU2YlpFaFo4ZkVpYzdZNllNNFBycjBQTFZwbXF3bFpjdmpMUXQ5Z0lVb2ZUV2ZGZnRUejByMmVTcDVtMWpHZzViQzNIV3BMWERFbmU2Vi1xSmM?oc=5",
      "source": "BBC",
      "time": "2026-12-15T03:18:56.000Z",
@@ -2409,13 +2422,6 @@
      "source": "BBC",
      "time": "2026-12-15T03:12:45.000Z",
      "seen": "2026-12-15T03:52:56.274Z"
-    },
-    {
-     "title": "السعودية تعلن اعتراض صاروخ بالستي حوثي باتجاه الرياض",
-     "url": "https://www.skynewsarabia.com/middle-east/1911257-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D8%A8%D8%A7%D9%84%D8%B3%D8%AA%D9%8A-%D8%AD%D9%88%D8%AB%D9%8A-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-15T03:12:15.000Z",
-     "seen": "2026-12-15T03:22:55.707Z"
     },
     {
      "title": "السعودية تعلن إحباط هجوم حوثي على الرياض وإيران تهدد باستهداف السفن الأمريكية",
@@ -2472,13 +2478,6 @@
      "url": "https://www.aljazeera.net/news/2026/12/15/%d8%b3%d9%86%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%b3%d9%81%d9%86%d9%87%d9%85-%d8%af%d9%88%d9%86-%d8%b4%d9%83-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d8%a3%d9%85%d8%b1-%d8%a8%d9%83%d8%b3%d8%b1?traffic_source=rss",
      "source": "الجزيرة",
      "time": "2026-12-14T23:34:47.000Z",
-     "seen": "2026-12-15T02:52:56.123Z"
-    },
-    {
-     "title": "مشروعات ترمب تتهاوى.. هل تنتهي حقبة \"الهدم أولاً\" بواشنطن؟",
-     "url": "https://www.aljazeera.net/politics/2026/12/15/%d9%85%d8%b4%d8%b1%d9%88%d8%b9%d8%a7%d8%aa-%d8%aa%d8%b1%d9%85%d8%a8-%d8%aa%d8%aa%d9%87%d8%a7%d9%88%d9%89-%d9%87%d9%84-%d8%aa%d9%86%d8%aa%d9%87%d9%8a-%d8%ad%d9%82%d8%a8%d8%a9?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-14T23:34:39.000Z",
      "seen": "2026-12-15T02:52:56.123Z"
     }
    ]
@@ -2699,24 +2698,9 @@
  ],
  "failed": [
   {
-   "section": "citizen",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "jobs",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "realestate",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "tech",
-   "feed": "www.bing.com",
-   "error": "no items"
+   "section": "egypt",
+   "feed": "اليوم السابع",
+   "error": "fetch failed"
   }
  ],
  "marketErrors": []
