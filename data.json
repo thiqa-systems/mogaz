@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:04:30.692Z",
+ "updated": "2026-12-15T23:14:31.025Z",
  "minute": [
   "تضمنت الأخبار المصرية موافقة البنك المركزي على شروط تمويلات الطاقة الشمسية للقطاع الصناعي، مع استمرار متابعة أسعار الذهب والدولار والنحاس.",
   "ناقش قطاع العقارات اقتراحات تشريعية لإنشاء حسابات ضمان لحماية المشترين من النصب، وتأثير رفع الفائدة والخصومات على الطلب العقاري.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 3,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-15T23:04:30.692Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-15T23:14:31.025Z"
  },
  "markets": [
   {
@@ -32,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5678,
-   "change": 3.68,
-   "asOf": "2026-12-15T21:59:59.000Z",
+   "value": 5676,
+   "change": 3.62,
+   "asOf": "2026-12-15T23:05:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -43,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6483,
-   "change": 3.68,
-   "asOf": "2026-12-15T21:59:59.000Z",
+   "value": 6480,
+   "change": 3.62,
+   "asOf": "2026-12-15T23:05:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -53,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4867,
-   "change": 3.68,
-   "asOf": "2026-12-15T21:59:59.000Z",
+   "value": 4865,
+   "change": 3.62,
+   "asOf": "2026-12-15T23:05:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -63,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45428,
-   "change": 3.68,
-   "asOf": "2026-12-15T21:59:59.000Z",
+   "value": 45405,
+   "change": 3.62,
+   "asOf": "2026-12-15T23:05:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3725,
-   "change": 0.96,
-   "asOf": "2026-12-15T21:59:59.000Z",
+   "value": 3723,
+   "change": 0.91,
+   "asOf": "2026-12-15T23:05:03.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -147,7 +147,7 @@
    "group": "global",
    "value": 1.0767,
    "change": -0.17,
-   "asOf": "2026-12-15T23:03:42.000Z",
+   "asOf": "2026-12-15T23:14:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -177,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44930,
-   "change": -1.68,
-   "asOf": "2026-12-15T23:04:30.000Z",
+   "value": 44699,
+   "change": -2.18,
+   "asOf": "2026-12-15T23:15:02.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -966,7 +966,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-15T22:44:30.597Z",
+  "at": "2026-12-15T23:14:31.025Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -1869,7 +1869,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-15T22:44:30.597Z",
+   "at": "2026-12-15T23:14:31.025Z",
    "arabic": 51,
    "total": 205,
    "errors": []
@@ -1881,11 +1881,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "بعثة يانج أفريكانز تصل إلى القاهرة اليوم استعدادًا لمواجهة الزمالك في دوري أبطال إفريقيا",
-     "url": "https://www.cairo24.com/2548663",
+     "title": "رجب عشماوي يعلن عن خلاف مع محمد رمضان: فوجئت بتطورات لم أتوقعها وسأطرح فيديو أكشف فيه جميع التفاصيل",
+     "url": "https://www.cairo24.com/2548669",
      "source": "القاهرة 24",
-     "time": "2026-12-16T00:02:28.000Z",
-     "seen": "2026-12-15T23:04:30.692Z"
+     "time": "2026-12-16T00:13:27.000Z",
+     "seen": "2026-12-15T23:14:31.025Z"
+    },
+    {
+     "title": "بعد وقوع حريق، الكهرباء تنجح في إعادة التغذية لمنطقة شبرا الخيمة",
+     "url": "https://www.vetogate.com/5792232",
+     "source": "فيتو",
+     "time": "2026-12-16T00:13:05.000Z",
+     "seen": "2026-12-15T23:14:31.025Z"
+    },
+    {
+     "title": "كارتاخينا وإشبيلية إلى الوقت الإضافي بعد التعادل 1-1 في كأس ملك إسبانيا",
+     "url": "https://www.vetogate.com/5792234",
+     "source": "فيتو",
+     "time": "2026-12-16T00:11:37.000Z",
+     "seen": "2026-12-15T23:14:31.025Z"
+    },
+    {
+     "title": "يضم 5 أغانٍ.. الشامي يطرح باقي أغاني ألبوم هوية",
+     "url": "https://www.cairo24.com/2548664",
+     "source": "القاهرة 24",
+     "time": "2026-12-16T00:10:19.000Z",
+     "seen": "2026-12-15T23:14:31.025Z"
+    },
+    {
+     "title": "جهاز 6 أكتوبر يزيل الإشغالات ويتصدي لبؤر الفرز والأنشطة المخالفة بالمنطقة الصناعية والقطاع الشمالي",
+     "url": "https://www.cairo24.com/2548668",
+     "source": "القاهرة 24",
+     "time": "2026-12-16T00:08:22.000Z",
+     "seen": "2026-12-15T23:14:31.025Z"
     },
     {
      "title": "المنتخب الأولمبي يدخل معسكراً في فبراير للاعبي دوري المحترفين",
@@ -1895,39 +1923,25 @@
      "seen": "2026-12-15T23:04:30.692Z"
     },
     {
-     "title": "توقعات بسقوط أمطار.. محافظ أسيوط يوجه بمراجعة جاهزية معدات الوحدات المحلية",
-     "url": "https://www.cairo24.com/2548635",
-     "source": "القاهرة 24",
-     "time": "2026-12-16T00:00:59.000Z",
-     "seen": "2026-12-15T23:04:30.692Z"
-    },
-    {
-     "title": "أخبار مصر: تنسيق بين السيسي وترامب.. رحلة طيران يومية للدمام.. 21 موقعاً لإيواء الكلاب.. إنهاء الفترات المسائية بالمدارس الابتدائية.. أمطار غزيرة ورعدية تضرب غرب البلاد",
-     "url": "https://www.vetogate.com/5792229",
-     "source": "فيتو",
-     "time": "2026-12-16T00:00:22.000Z",
-     "seen": "2026-12-15T23:04:30.692Z"
-    },
-    {
-     "title": "مانشستر سيتي يكتسح برادفورد بخماسية نظيفة في كأس كاراباو",
-     "url": "https://www.vetogate.com/5792225",
-     "source": "فيتو",
-     "time": "2026-12-15T23:59:37.000Z",
-     "seen": "2026-12-15T23:04:30.692Z"
-    },
-    {
-     "title": "بريد إلكتروني يعود إلى 2006 يزعم استعادة الولايات المتحدة جثة كائن فضائي في الستينيات.. ما القصة؟",
-     "url": "https://www.cairo24.com/2548655",
-     "source": "القاهرة 24",
-     "time": "2026-12-15T23:58:57.000Z",
-     "seen": "2026-12-15T23:04:30.692Z"
-    },
-    {
-     "title": "المخابرات العراقية: مُلتزمون بتوجيهات «الزيدي» وملاحقة كل من يُحاول المساس بأمن البلاد",
-     "url": "https://www.elbalad.news/7219201",
+     "title": "تغييرات جديدة في قطارات الجيزة والفيوم.. ما البدائل المتاحة للركاب بعد تعديل مواعيد ومسارات القطارات؟",
+     "url": "https://www.elbalad.news/7219246",
      "source": "صدى البلد",
-     "time": "2026-12-15T23:00:42.000Z",
-     "seen": "2026-12-15T23:04:30.692Z"
+     "time": "2026-12-15T23:14:19.000Z",
+     "seen": "2026-12-15T23:14:31.025Z"
+    },
+    {
+     "title": "موعد وصول بعثة يانج أفريكانز لمواجهة الزمالك في دوري أبطال أفريقيا",
+     "url": "https://www.elbalad.news/7219268",
+     "source": "صدى البلد",
+     "time": "2026-12-15T23:13:19.000Z",
+     "seen": "2026-12-15T23:14:31.025Z"
+    },
+    {
+     "title": "تحذير عاجل في لندن .. 876 أسرة مُطالبة بغلي مياه الصنبور قبل الشرب والطهي بسبب بكتيريا خطيرة",
+     "url": "https://www.elbalad.news/7219214",
+     "source": "صدى البلد",
+     "time": "2026-12-15T23:12:37.000Z",
+     "seen": "2026-12-15T23:14:31.025Z"
     },
     {
      "title": "وزارة العمل تعلن عن 8 فرص عمل جديدة بقنا برواتب تصل لـ 20 ألف جنيه",
@@ -1940,20 +1954,6 @@
      "title": "الخدمات البيطرية: حتى مع التأخير الوقاية من السعار ممكنة بعد عقر الكلب",
      "url": "https://www.youm7.com/story/2026/12/16/الخدمات-البيطرية-حتى-مع-التأخير-الوقاية-من-السعار-ممكنة-بعد/7617595",
      "source": "اليوم السابع",
-     "time": "2026-12-15T23:00:00.000Z",
-     "seen": "2026-12-15T23:04:30.692Z"
-    },
-    {
-     "title": "بيت الفيل 15 ألف متر.. والباندا على قائمة المفاجآت| ماذا ينتظر زوار جنينة الحيوان بالجيزة؟",
-     "url": "https://www.elbalad.news/7219146",
-     "source": "صدى البلد",
-     "time": "2026-12-15T23:00:00.000Z",
-     "seen": "2026-12-15T23:04:30.692Z"
-    },
-    {
-     "title": "لغز مخطوطة فوينيتش يعود.. ما سر أشهر كتاب غامض في العالم؟",
-     "url": "https://www.elbalad.news/7218953",
-     "source": "صدى البلد",
      "time": "2026-12-15T23:00:00.000Z",
      "seen": "2026-12-15T23:04:30.692Z"
     },
@@ -2006,6 +2006,13 @@
      "seen": "2026-12-15T22:24:31.184Z"
     },
     {
+     "title": "خريطة الطاقة العالمية ترسم ملامح تحولات جديدة خلال 2027",
+     "url": "https://alborsaanews.com/2026/12/16/2013776",
+     "source": "البورصة",
+     "time": "2026-12-15T22:20:54.000Z",
+     "seen": "2026-12-15T23:14:31.025Z"
+    },
+    {
      "title": "الحوثيون ينفذون ست هجمات على السعودية، والمملكة تعلن اعتراض صاروخ وست مسيّرات",
      "url": "https://www.bbc.com/arabic/articles/c61wrvegrq7vo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -2027,6 +2034,13 @@
      "time": "2026-12-15T22:06:00.000Z",
      "seen": "2026-12-15T22:14:30.478Z",
      "impact": "يفيد متابعة سعر الذهب عيار 21 الأفراد الراغبين في الادخار أو الشراء في تحديد التوقيت المناسب لمعاملاتهم."
+    },
+    {
+     "title": "«التضخم» يعيد رسم خريطة التمويل غير المصرفى",
+     "url": "https://alborsaanews.com/2026/12/16/2013441",
+     "source": "البورصة",
+     "time": "2026-12-15T22:05:05.000Z",
+     "seen": "2026-12-15T23:14:31.025Z"
     },
     {
      "title": "ثبات سعر الدولار مقابل الجنيه فى البنوك اليوم الأربعاء 16 ديسمبر 2026",
@@ -2051,25 +2065,11 @@
      "impact": "تؤثر حركة أسعار الذهب المباشرة على قرارات الشراء والادخار لدى الأفراد والمستثمرين."
     },
     {
-     "title": "«الكريسماس الاقتصادى».. هدايا على مقاس “الجيب” تنقذ مبيعات التجار",
-     "url": "https://alborsaanews.com/2026/12/15/2013743",
+     "title": "الشركات تلجأ إلى «الكاش المسبق» لتأمين السيولة وتخفيف أعباء الاقتراض",
+     "url": "https://alborsaanews.com/2026/12/15/2013813",
      "source": "البورصة",
-     "time": "2026-12-15T21:43:52.000Z",
-     "seen": "2026-12-15T22:14:30.478Z"
-    },
-    {
-     "title": "«انطلاق»: سوق المدفوعات عبر الهواتف فى مصر يرتفع إلى 137.2 مليار دولار بحلول 2031",
-     "url": "https://alborsaanews.com/2026/12/15/2013853",
-     "source": "البورصة",
-     "time": "2026-12-15T21:37:21.000Z",
-     "seen": "2026-12-15T22:14:30.478Z"
-    },
-    {
-     "title": "مرارة الاستيراد تعود مع انحسار فائض السكر المحلى",
-     "url": "https://alborsaanews.com/2026/12/15/2013779",
-     "source": "البورصة",
-     "time": "2026-12-15T21:33:26.000Z",
-     "seen": "2026-12-15T22:14:30.478Z"
+     "time": "2026-12-15T21:57:43.000Z",
+     "seen": "2026-12-15T23:14:31.025Z"
     },
     {
      "title": "«انطلاق»: 44 مليار دولار فجوة تمويل المشروعات الصغيرة والمتوسطة في مصر",
@@ -2430,6 +2430,13 @@
      "seen": "2026-12-15T23:04:30.692Z"
     },
     {
+     "title": "قمة العشرين تختتم أعمالها دون ذكر أوكرانيا في بيانها الختامي وخلافات بشأن الذكاء الاصطناعي",
+     "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261215-%D9%82%D9%85%D8%A9-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D9%86-%D9%85%D9%8A%D8%A7%D9%85%D9%8A-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%AE%D8%AA%D8%A7%D9%85%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+     "source": "فرانس 24",
+     "time": "2026-12-15T22:50:39.000Z",
+     "seen": "2026-12-15T23:14:31.025Z"
+    },
+    {
      "title": "البيان الختامي لمجموعة الـ20 يخلو من قضية تغير المناخ وحرب أوكرانيا",
      "url": "https://www.dw.com/ar/البيان-الختامي-لمجموعة-الـ20-يخلو-من-قضية-تغير-المناخ-وحرب-أوكرانيا/live-80215797?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
@@ -2442,6 +2449,13 @@
      "source": "CNN بالعربية",
      "time": "2026-12-15T22:40:02.000Z",
      "seen": "2026-12-15T22:44:30.597Z"
+    },
+    {
+     "title": "ما الذي تعكسه التحركات الاجتماعية في ولايات تونسية؟",
+     "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%88%D8%AC%D9%87%D8%A7-%D9%84%D9%88%D8%AC%D9%87/20261215-%D9%85%D8%A7-%D8%A7%D9%84%D8%B0%D9%8A-%D8%AA%D8%B9%D9%83%D8%B3%D9%87-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D9%81%D9%8A-%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-15T22:37:27.000Z",
+     "seen": "2026-12-15T23:14:31.025Z"
     },
     {
      "title": "بريطانيا تفرض عقوبات على أربعة مسؤولين في جنوب السودان بسبب أعمال العنف",
@@ -2498,20 +2512,6 @@
      "source": "الشرق الأوسط",
      "time": "2026-12-15T20:09:15.000Z",
      "seen": "2026-12-15T22:04:30.620Z"
-    },
-    {
-     "title": "تركيا تخلع الدرع الروسي لتشتري \"الشبح\" الأميركي.. ترامب لأردوغان: مقاتلات إف-35 بالطريق",
-     "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxPb2VBMWdRQXA0ZWdDTld0bWY4aWJJRDZkaTlUWUJDQzY0ckxKa3o3RF9pNC1IZ1hCejhneHJBeTR4TXNmVEhsX2pidGpVVnZ6Szk1TUVVVTZMNHVabUpmb0xKQ2VDYnhDLXdqQWtYUmJLdXNvSzQ0NzZBWFM4dTRJRXVxU0QyRmZJa3EzeW1heTg1SnE4SVQ3UWFIbW9OOGxkY25EQkd1N25XUTVkZkdXTDN3V2VnNktIMFdaWm1aSnU0NTB4aXFicWI4Z2dFWm5yd0xjMmwxeTFaN3Jza2JIZXlHUktmMkdqbjAtX1JkMXRCNnEyV0tOcnhOZXU1bFRyemxfMkJOZTNhZGwxM2FZWk5DbFN6VVpQRmI1U0w0S0U3TWRuSGo0VWRFZUg0YVg0OF83ZjRGTGN3b1cxMm9ZVDVmajhBdElOV0Rkalhua00tNU1LM0NWbHhtVEY0TUwwUV94ZHVJQU15NUhIU3VDY0F4WGhBZXR0NVZoZ0VaTU5RRHBjNTdsSjY2Yk9iZ0diS2p3VmRpRjdkby1LTmJ2YzQ2X2FqNFVKOWM3bDREdC10ZzJndmZiYzQ3VDhyLS1sZTJmWEYyMHl5Q2w3c0FtbU1OT0JpUjNkdmdHb2pEalI3REFBcTVDSTUzdDB4VFFtVDdqWHFXNWZKR3c2Z3lzQjZFNXZVQmdOT3F1UlJSSFJIZHhrQktZdnV0c1ZmSi16Q3hLTUtiY1RXeFF3WTlCYUxpNy1LUTZKUDA4b3U1VVA0eHh6bjVWd2d5RElyaWRiZHBfVktB0gHbBEFVX3lxTE9scWRNaEpnZ3gxNXB0SWxqVmtRY3AzQzNITlFxMzZBcUo2R0JjamlNOGhvMVVpU3dnRlk3UkRsRE05bXd1R1A3SWN6YlZfeWc4X3dfWjBnUko3OGFHNm13aDFoYWg1dGhVTEdEbGhtOG9fLXhFVU02WjduMW5EeWpCd0lNdjBoZUtoS05ZclZNeGJlRWhvMWRkMXhFZTdkZFQ5YmExWUxQMHIwUWNsVEVWbWZvakVFMERrcGNIa2dENjFNVnhrVUlXUFZDc0hsNFZMRXFGdkhUbjRkU0Jwd2ptNzhFVWd0SjB3NGQ5N0ZlamYtbW5hNGpJTjlSUDBlVmdHSUM4WDVWT3hab2tMY2tiR1VEci0xUDNOb3Y5RFd6TWlRbzNjN1RBelMyM0FBdjhSb0tZMmV0VlNFMEFWLVVkNUxsbjdPcjc1SDVaY0xicng1X0U5UlpJVHBtdzF4SHhnNTdSaDZkTm9EOElDT3loUXVOa0VTbnVUZ19Lbm9tRVFUNmF4RDVudGphTE0xT3ByRmdJUm14cFdCQWZKZlNGZko2dWRTU2RsTEFCVXItLXc1Tk9wX0VhdlVwZ2pSbFpFR2pMX0JpeEw1TnV6UzZsblM3TlZ1dUx4bTd1SV90R0RrbXRKU0NQZ0R1ZEdCMHVValQ5X2ZZQnVkemtYSVZ2a0FqQ0Fhbld2OWlGc0Fna0dsNTFWaVEzM3Q3X0g1OVJMYkFGaVk0bk9fVk41NWw0ek93SktqYm9hTXVsQUI4aklBMndydkI3TjZBWUladmVJQm1wOWZTdm8yZw?oc=5",
-     "source": "العربية",
-     "time": "2026-12-15T19:56:00.000Z",
-     "seen": "2026-12-15T22:54:31.154Z"
-    },
-    {
-     "title": "قمة العشرين: جهود أمريكية لإنهاء الحرب في أوكرانيا، وترامب يقول إنّ \"الأمر يستغرق عشر دقائق فقط\"",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hR2Z5cmpQVlIwNjh3X0JpUnQ2MkY1V2tuUlc5YjFYUEVGX1VhN1lnTWotQW4zelMxZlJjdzJNNmxVdWFjVkdfT3BVaWtSSWNkRjFrMGVYaUZpdUVfZkHSAWNBVV95cUxNOFg3VDQxNDE1eFE0YUVQXzdXUnh3YzhXbmp5OVoxcjNnZkRoWmxZU3B0M19FdV9jelJTYTlqNWFZRlpvNDhaMTd3ZzhKa01iV3JIY083WXAtWkpyRGY0dWtpaDQ?oc=5",
-     "source": "BBC",
-     "time": "2026-12-15T19:47:41.000Z",
-     "seen": "2026-12-15T22:44:30.597Z"
     }
    ]
   },
