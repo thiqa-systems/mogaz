@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:25:08.301Z",
+ "updated": "2026-12-16T01:35:07.744Z",
  "minute": [
   "شهدت الأسواق المصرية استقراراً في أسعار الذهب والريال السعودي، وسجل سعر شراء الدولار 54.19 جنيهاً في بنك مصر.",
   "أحال مجلس النواب مشروع قانون تنظيم نشاط التطوير العقاري إلى اللجان النوعية، مع مناقشة آليات تشمل حسابات الضمان لحماية أموال العملاء.",
@@ -11,7 +11,9 @@
   "at": "2026-12-16T01:15:08.033Z",
   "model": "gemini-3.8-flash",
   "key": 2,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-16T01:35:07.744Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5664,
-   "change": 3.41,
-   "asOf": "2026-12-16T01:15:15.000Z",
+   "value": 5656,
+   "change": 3.26,
+   "asOf": "2026-12-16T01:25:12.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6467,
-   "change": 3.41,
-   "asOf": "2026-12-16T01:15:15.000Z",
+   "value": 6457,
+   "change": 3.26,
+   "asOf": "2026-12-16T01:25:12.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4855,
-   "change": 3.41,
-   "asOf": "2026-12-16T01:15:15.000Z",
+   "value": 4848,
+   "change": 3.26,
+   "asOf": "2026-12-16T01:25:12.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45312,
-   "change": 3.41,
-   "asOf": "2026-12-16T01:15:15.000Z",
+   "value": 45245,
+   "change": 3.26,
+   "asOf": "2026-12-16T01:25:12.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3715,
-   "change": 0.7,
-   "asOf": "2026-12-16T01:15:15.000Z",
+   "value": 3710,
+   "change": 0.55,
+   "asOf": "2026-12-16T01:25:12.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0764,
-   "change": 0.19,
-   "asOf": "2026-12-16T01:24:45.000Z",
+   "value": 1.0762,
+   "change": 0.17,
+   "asOf": "2026-12-16T01:34:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 81.82,
-   "change": -3.49,
-   "asOf": "2026-12-16T01:15:02.000Z",
+   "value": 81.89,
+   "change": -3.41,
+   "asOf": "2026-12-16T01:24:55.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44520,
-   "change": -2.57,
-   "asOf": "2026-12-16T01:25:09.000Z",
+   "value": 44542,
+   "change": -2.53,
+   "asOf": "2026-12-16T01:35:11.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1883,6 +1885,27 @@
    "title": "مصر",
    "items": [
     {
+     "title": "خوفا من تكرار الأزمة المالية لعام 2008، ترامب يكشف سبب دعمه لرئيس \"إنفيديا\"",
+     "url": "https://www.vetogate.com/5792265",
+     "source": "فيتو",
+     "time": "2026-12-16T02:34:44.000Z",
+     "seen": "2026-12-16T01:35:07.744Z"
+    },
+    {
+     "title": "تحصين 186 ألف رأس أبقار وجاموس و169 ألف رأس أغنام وماعز بمحافظة البحيرة",
+     "url": "https://www.cairo24.com/2548645",
+     "source": "القاهرة 24",
+     "time": "2026-12-16T02:32:37.000Z",
+     "seen": "2026-12-16T01:35:07.744Z"
+    },
+    {
+     "title": "مفاجأة فرق الدرجة الثانية والثالثة، الأندية المتأهلة رسميا إلى ثمن نهائي كأس ملك إسبانيا",
+     "url": "https://www.vetogate.com/5792264",
+     "source": "فيتو",
+     "time": "2026-12-16T02:25:43.000Z",
+     "seen": "2026-12-16T01:35:07.744Z"
+    },
+    {
      "title": "أسعار الفضة اليوم الأربعاء في مصر، انخفاض مفاجئ يضرب جميع العيارات",
      "url": "https://www.vetogate.com/5792167",
      "source": "فيتو",
@@ -1905,58 +1928,36 @@
      "seen": "2026-12-16T01:15:08.033Z"
     },
     {
-     "title": "المتهم من الأعيان وزوجته معها 2.5 مليون جنيه، ماذا دار في كواليس محاكمة مرتكب جريمة النرجس بالتجمع؟",
-     "url": "https://www.vetogate.com/5792210",
-     "source": "فيتو",
-     "time": "2026-12-16T02:10:41.000Z",
-     "seen": "2026-12-16T01:15:08.033Z"
-    },
-    {
-     "title": "القائمة الكاملة لأبطال فيلم فلان الفلاني بطولة مصطفى غريب",
-     "url": "https://www.cairo24.com/2548680",
-     "source": "القاهرة 24",
-     "time": "2026-12-16T02:10:23.000Z",
-     "seen": "2026-12-16T01:15:08.033Z"
-    },
-    {
-     "title": "3.5 مليون عملية جراحية مجانا، حصاد مبادرة القضاء على قوائم الانتظار",
-     "url": "https://www.vetogate.com/5792230",
-     "source": "فيتو",
-     "time": "2026-12-16T02:00:24.000Z",
-     "seen": "2026-12-16T01:05:07.380Z",
-     "impact": "يطمئن الأفراد المستحقين للرعاية الصحية بتوفر العمليات الجراحية بالمجان وتقليل فترات انتظارها."
-    },
-    {
-     "title": "رامي رضوان يستشهد بـ«شيخ الأزهر» لحسم الجدل حول مصافحة النساء: مسألة خلافية وليست حراماً دائماً",
-     "url": "https://www.elbalad.news/7219267",
+     "title": "مواقيت الصلاة في أسوان اليوم الأربعاء 16-12-2026",
+     "url": "https://www.elbalad.news/7219241",
      "source": "صدى البلد",
-     "time": "2026-12-16T01:09:00.000Z",
-     "seen": "2026-12-16T01:15:08.033Z"
+     "time": "2026-12-16T01:31:56.000Z",
+     "seen": "2026-12-16T01:35:07.744Z"
     },
     {
-     "title": "انطلاق مُعدات «مياه الجيزة» لبدء الانتشار الميداني استعدادًا لسقوط الأمطار",
-     "url": "https://www.elbalad.news/7219303",
+     "title": "بعد جراحة استمرت 8 ساعات في ألمانيا.. «شبانة» يكشف آخر تطورات الحالة الصحية لـ «الخطيب»",
+     "url": "https://www.elbalad.news/7219239",
      "source": "صدى البلد",
-     "time": "2026-12-16T01:06:44.000Z",
-     "seen": "2026-12-16T01:15:08.033Z"
+     "time": "2026-12-16T01:31:40.000Z",
+     "seen": "2026-12-16T01:35:07.744Z"
     },
     {
-     "title": "ترامب: سنضرب «جبل الفأس» مُجددًا إذا استأنفت إيران أنشطتها النووية",
-     "url": "https://www.elbalad.news/7219306",
+     "title": "محافظ الوادي الجديد تُدشّن مبادرة الأورمان لتوفير 1000 بطانية دعمًا للأسر الأولى بالرعاية",
+     "url": "https://www.elbalad.news/7219298",
      "source": "صدى البلد",
-     "time": "2026-12-16T01:05:37.000Z",
-     "seen": "2026-12-16T01:15:08.033Z"
+     "time": "2026-12-16T01:30:00.000Z",
+     "seen": "2026-12-16T01:35:07.744Z"
     },
     {
-     "title": "وزير الزراعة: تفعيل الإنذار المبكر لإخطار المزارعين بتغيرات المناخ ومواعيد الرى",
-     "url": "https://www.youm7.com/story/2026/12/16/وزير-الزراعة-تفعيل-الإنذار-المبكر-لإخطار-المزارعين-بتغيرات-المناخ-ومواعيد/7650175",
+     "title": "التموين: 600 منفذ لمبادرة تخفيض الأسعار واستمرارها حتى نهاية رمضان",
+     "url": "https://www.youm7.com/story/2026/12/16/التموين-600-منفذ-لمبادرة-تخفيض-الأسعار-واستمرارها-حتى-نهاية-رمضان/7656023",
      "source": "اليوم السابع",
      "time": "2026-12-16T01:00:00.000Z",
      "seen": "2026-12-16T01:05:07.380Z"
     },
     {
-     "title": "التموين: 600 منفذ لمبادرة تخفيض الأسعار واستمرارها حتى نهاية رمضان",
-     "url": "https://www.youm7.com/story/2026/12/16/التموين-600-منفذ-لمبادرة-تخفيض-الأسعار-واستمرارها-حتى-نهاية-رمضان/7656023",
+     "title": "وزير الزراعة: تفعيل الإنذار المبكر لإخطار المزارعين بتغيرات المناخ ومواعيد الرى",
+     "url": "https://www.youm7.com/story/2026/12/16/وزير-الزراعة-تفعيل-الإنذار-المبكر-لإخطار-المزارعين-بتغيرات-المناخ-ومواعيد/7650175",
      "source": "اليوم السابع",
      "time": "2026-12-16T01:00:00.000Z",
      "seen": "2026-12-16T01:05:07.380Z"
@@ -2613,19 +2614,18 @@
      "seen": "2026-12-15T16:24:11.531Z"
     },
     {
+     "title": "أوكرانيا تعلن قدرتها على إنتاج أكثر من 10 ملايين طائرة مسيرة سنوياً",
+     "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxNT3JGeGd1MEZIZURYU1BVa1FRaXE5VVpIUHc2bmk4Ul9LTFVtbG1fSkh5bHNxZXd2T1VLQWhzVkxqaHk0akNRaWFid2VEUWlHMXY4eEZHSnJuemVpQTA3a3JIVkpmVW0xLW5ScTFsTk92cmxmRGtNa2xwblZVcVUweXlwM3diZXlnZjV0RG1wcTkxRE9pcjBxUWdKaGY1anU5VzNZbUpGYlhoclZSd3hnejJRcHM0enJXd0JOUjFOSV8wWkhMbVJsU2lkSGxwdFZLT1g2U1lzSXRBb2QyQjhmQ2lfdnQ0Z01jZzctdWpHV0IybFljRDRJZWdQMTIwZXVNRXJZWlNWYWJNQXFXbHpMZnVXdHNLM2FZc19MUXdTRmFNSXpic2ZQMks0T1loRTBNbGdMOVR4Vkdfb0ZqanBQX0VjbVFxTjlJV2pHbzR3cTNnWHN0bWk1NlN2WnNoVDNpdnlXX0hDZm1adjkyQlgxT2lMbnJkVVctcnFoTTUyLWZZNmpzM2VINHhad3pmWVR6akNqV3hsYWdmY2d2S2FWQnNaUFJuNWRLUUVoaW9pZWE4UjFycjNCQkF2MC1KS2xPcTdPU2RSdWdOcXFacmowMVJkcTVGUnBwa3IzRXdQV0d3WVhJcXc1eEZkWEE2QUZEd0M3Vlh6MDVma0ZITWwwbjBFLUNheVFfU3JoWk55TWVPdlRkTFZWMUpjdjXSAaIEQVVfeXFMTnZKX2Z4Nkpad3VIck5UZVNjemlZNVJOWnFHeXdBWGxZNXdxOEtMd2gyc19fZEhjU2tfWkNiV0M5TnpjaGllMVAwVTNfNDUxRno0dVR1R0tSNHY5Yjc1amhlSF9HeVdCcjg5NDBjbTllRmF1cnVSX3ZiWXhZT2REOEZuczhmeEhicU5rMmt5RG5mLUVDcHBCcm0zWk1sTGJpMVY3RUJjV1huR3RnbkhBZ28tMURiUVV6bGZfb0JlVFVad1FfdS0yck9wU0FrZndQM1hJXy1FQ0pmYzB2MFdGUzZTMGFGTlo4MGZ0dEt3eFhsQTZoSUFQQ2IxeDdidURWd0p4VXQ2ZXdpR2lDN293ZnROWGpyNFhKaFhoOHYzSk4tMU5tbzZERXpvbWtvMFFnVzFWOUVaQ1cxR0dkaTN1WEdONmR5UFVCNGJkcXVhOTk4ZGhGMHV5amt2VGlyc0pxMTZmQ1lRR3lrcDE3a3NBWWdsekd4SHZualJuRW5yM1Y1aDRlZTRKeXdTTjVIY3hyMWVCWTdERUpxeWNkeWpFSFl0Wl9XQ3BCVHVSMktTY3g3bEcyS3hKYmJUQlRHbVZCNktYTS0wWmdhdTBHZGZEM3cyRzlnWHBRY252U09wTk52emgyV0tfMXpSb0dfSm5fRUhTdG8xVXdfZzd2cHdreGEwYm5OSkVXNzBtSHZrcXNrOE04Zk1uNGRxSkZqUlFfYmhR?oc=5",
+     "source": "العربية",
+     "time": "2026-12-15T15:59:00.000Z",
+     "seen": "2026-12-16T01:35:07.744Z"
+    },
+    {
      "title": "ما افضل شبكة محمول في مصر؟.. تقرير حكومي يجيب",
      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPTDA1dndDWDZEWUFYVTdYZ3NOclNVc0dETWZpUlN6dUtOZGR3ZXlhR1VKTjV6a3NJUEFGWkdJRGdTdXptanhJRzVxWi1fM3VxaE1jUmVtTklNeVRmM3NTdDNmbjlQVV91a2VGN2FfVGl6T0g2QUIyODdoVVR0NWstSG42QXM2WjY3ZnNWWFo1bkU3SkE4SU55ZXRGWnJKTDBzNzl0MzA0ZEZLZWRjNHBXV2tWVHh3UllWQ2JZOVg1Ulc4SXFValRwOFN6TzF1NFg2RjVqQ3p4d0QwVXdiVUFPQTVua1V6OFhPeWZMdk1ZTU5tV3hRZTNFUk1zb2ZlMmRLZE9WREpGbW1TS2ZLZnJxWEs4LWJIaWhnSWwxMFprUHl2U25oVEVXVHZQWWI0QkdSZElhTnQ4RHQ5czMtZFBVXzVIQkdSQVAtNHZ3SVN5eExabkNrOG1GS3hXcWhieFJpSExLckRwOHUxdXVhd2Q0WUhLbjJNM0RYXzZ2RmVfdDVWc2vSAYgDQVVfeXFMT3lFdkpydndVbGZLVXRtb08xaWZSdS03N3RSZUxhSDVpLVhVSHRVTm4ybUVCM3lCR2oyUDNCVTlXVWt1MmtYMC1adW12cGJFQzBwQ3dCUjJlanBEWnNQOEFIbVBwbGJ4N19xd3lWNTNnMElwc2tQSjdOT2xTekxfeU85UDlqNUNkeVM4SU43RC1pSVF1b3BTc0VqUjlFOXhtU09KX3JobjlDUy0zc0pkd1dldjJ1Z2VEU0NUMVJoeW1BMDF1cmRFMy0yWWNXQ1VsOFZPSmFaSUVhQWh3WDBQdk5OQzdyYm9Wc2dwWDVpX0doYndJSElmRzd2MXJWUTVQZEJ3YmwtUW9JOFZsZVhPTjNKOFRfUVRYU28yYmlMYVN1TGVRaG1ELWZlRmFhcXFRUG9aTk5wYUZLSzlIQlpLQnJsQkRnWkJfRkx3UDRfSjVlV2JsbU8wYS13aEhITHFXMEczVUJGQ3lPVm9RVFZIXzlqQzJYUVRsS0Y1UmpfSHluNlR3Vk1Fbk4?oc=5",
      "source": "العربية",
      "time": "2026-12-15T15:22:00.000Z",
      "seen": "2026-12-15T19:34:30.563Z"
-    },
-    {
-     "title": "تنظيم الاتصالات يوضح شروط وخطوات نقل خط المحمول بين الشركات بنفس الرقم",
-     "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxOWFZiUjBsSkJMbHZtVU1Sc203dzVqcmc0RHB4Z2FiVUh5eXRxVDhaUTlRWUdHVnZxbUU3NFQyYlJkVWYzdFF3V1Z4eGlLMmVKcXpuSlRDM29oLXFBazk1Q0M2RmV5Z0NiRl9hQnNVS1lSN1V4ME4wR1p3TElNSGdGNkJfMGFpYy1rVUFrSGNsQWtDckxyVHI3WU9IYmFUWlVmcU14NVZ0MTY1OThGV0k1R1c4eGlyRTh0MkFtUmNibW1WUU5mNjFYUGRpRFpFRHFMRzhYNzRIRVZXSmg5NThNMVdISW84Vzdha1VSRURxTUlNZDdKVUtZVkRka0wwakVoN1VTVi1BWnU3TTlGZE50NXlzZGFlajI4TW15RzlpdjRvMzlyZTdRczc3S0t2S0JLWkFNeUhOdnBFUnU2YUJjN2YtWU9jZ3lLOXlHZ2pxb2M4UzM4MXB4TXpPcExsY3JnOHZ4dWpjUVY1UEFvOVdpVktRc3VySlNPei1yNXltQmtFaGhmVHNsWUN0TW1KTkxYeTVGa1VQZEZmdDNldmVLUTJZa1RfY3lJYndhbHQ3UVpoVEF3XzFFb3paMTJpRWJJNWlOQ3I0blpjTjdTYzZMS1NiVDFTWWRyWVY2WDhacjc0NEowYW9qclo1OWpQNzV6Sml2bjFLWdIB8gNBVV95cUxNQy1Ya0JqX2JqOEhjQjBzRTBrN29lWS0zVUdlTzdENWozRHJBWUEyQUpMSndTamJMLTNST1NabFppSEluYXNWRlkxNzhXSE1oX09YM1RseXgya0VzV0w0OVRGOTN4R2hxU2h1el9iRE0tcU9sR0NmY0xSU2p6eDJ6N1M4R1JNWUZFRVoxRFFERHpwOVJteGYzWDJHVlpQRDF1cG1wNDNVdUhwdUxTd2VLVDZSU09pc3JvM2R5RDlxeUJudkMwYm9sQld3dUJnSlFCd2hDMEc0V3hidzBnc1NoblFtcS1XMEtmUXRzcVYtVFlWajlYd0xIMDNySWZJMkJhVE1tWWxwLUFzTUgtX3hvNGhvUGpHNURFcjA5eTh1WFRxNlBDMWt1Ny0yN3ZPWDQ2YVlpNk9lb1VGUmlUdHpVaUxaclRyMWxWLUVhdVpNal9SbWlEdU8xV2RWNnduNHUtR2h6YllPVXhpOXMwSFFLYUxVSmpyWE1DVl9OMGZaNC1fUEJnZ1dwNEM2V2dhbDdlUzlTUDRSU3dCMWtqLUlZazRJOWJJSXhTdVVyTlFOdlJ2WVNUY09RN1BERXd5M1Q5aHBmY2tlcnhJMkpCcHlFTE1fcDlLTEYyYkpsRnU4ZjE2bHJmTGNuY1ExUFNIOUtadWc?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-15T15:08:00.000Z",
-     "seen": "2026-12-15T15:44:11.610Z",
-     "impact": "يسهل على أفراد المجتمع تغيير شركة المحمول الخاصة بهم والحفاظ على أرقامهم وفق شروط واضحة."
     }
    ]
   },
@@ -2735,17 +2735,6 @@
    "ai": false
   }
  ],
- "failed": [
-  {
-   "section": "egypt",
-   "feed": "اليوم السابع",
-   "error": "fetch failed"
-  },
-  {
-   "section": "citizen",
-   "feed": "www.bing.com",
-   "error": "no items"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
