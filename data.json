@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:35:07.600Z",
+ "updated": "2026-12-16T00:45:07.458Z",
  "minute": [
   "تشهد مصر تحذيرات من منخفض جوي جديد يحمل أمطاراً رعدية وسيولاً تستمر لمدة 48 ساعة.",
   "سجلت الأسواق هبوطاً في أسعار النفط عالمياً، وتداول الدولار عند 54.19 جنيه للشراء في بنك مصر مع استقرار في أسعار الذهب.",
@@ -11,7 +11,9 @@
   "at": "2026-12-16T00:24:30.360Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-16T00:45:07.458Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5663,
-   "change": 3.39,
-   "asOf": "2026-12-16T00:25:04.000Z",
+   "value": 5667,
+   "change": 3.47,
+   "asOf": "2026-12-16T00:35:07.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6465,
-   "change": 3.39,
-   "asOf": "2026-12-16T00:25:04.000Z",
+   "value": 6471,
+   "change": 3.47,
+   "asOf": "2026-12-16T00:35:07.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4854,
-   "change": 3.39,
-   "asOf": "2026-12-16T00:25:04.000Z",
+   "value": 4858,
+   "change": 3.47,
+   "asOf": "2026-12-16T00:35:07.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45302,
-   "change": 3.39,
-   "asOf": "2026-12-16T00:25:04.000Z",
+   "value": 45339,
+   "change": 3.47,
+   "asOf": "2026-12-16T00:35:07.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3715,
-   "change": 0.68,
-   "asOf": "2026-12-16T00:25:04.000Z",
+   "value": 3718,
+   "change": 0.76,
+   "asOf": "2026-12-16T00:35:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0765,
-   "change": 0.2,
-   "asOf": "2026-12-16T00:34:44.000Z",
+   "value": 1.0764,
+   "change": 0.19,
+   "asOf": "2026-12-16T00:44:44.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 81.77,
-   "change": -3.55,
-   "asOf": "2026-12-16T00:24:36.000Z",
+   "value": 81.75,
+   "change": -3.57,
+   "asOf": "2026-12-16T00:33:30.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44592,
-   "change": -2.42,
-   "asOf": "2026-12-16T00:35:12.000Z",
+   "value": 44555,
+   "change": -2.5,
+   "asOf": "2026-12-16T00:45:10.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -968,7 +970,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-16T00:14:30.566Z",
+  "at": "2026-12-16T00:45:07.458Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -1859,7 +1861,7 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-15T22:44:58.973Z",
+   "at": "2026-12-16T00:45:14.741Z",
    "articles": 2,
    "items": 9,
    "changed": 0
@@ -1871,7 +1873,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-16T00:14:30.566Z",
+   "at": "2026-12-16T00:45:07.458Z",
    "arabic": 51,
    "total": 205,
    "errors": []
@@ -1883,26 +1885,25 @@
    "title": "مصر",
    "items": [
     {
+     "title": "ترامب: ربما نهاجم جبل الفأس في إيران",
+     "url": "https://www.vetogate.com/5792263",
+     "source": "فيتو",
+     "time": "2026-12-16T01:44:49.000Z",
+     "seen": "2026-12-16T00:45:07.458Z"
+    },
+    {
+     "title": "وفاة طبيب في ظروف غامضة ببني سويف، وشقيقه: قال لوالدته إنه هيسحب فلوس وما رجعش (فيديو)",
+     "url": "https://www.vetogate.com/5792260",
+     "source": "فيتو",
+     "time": "2026-12-16T01:37:14.000Z",
+     "seen": "2026-12-16T00:45:07.458Z"
+    },
+    {
      "title": "الحكم أوقف النزال، الجزائرية إيمان خليف تسحق منافستها الفرنسية إلسا هيمات (فيديو)",
      "url": "https://www.vetogate.com/5792250",
      "source": "فيتو",
      "time": "2026-12-16T01:30:20.000Z",
      "seen": "2026-12-16T00:35:07.600Z"
-    },
-    {
-     "title": "أمطار رعدية وسيول، تغير المناخ يحذر من منخفض جوي جديد يضرب مصر لمدة 48 ساعة",
-     "url": "https://www.vetogate.com/5792218",
-     "source": "فيتو",
-     "time": "2026-12-16T01:21:16.000Z",
-     "seen": "2026-12-16T00:24:30.360Z",
-     "impact": "تفيد التحذيرات من الأمطار الرعدية والسيول لمدة 48 ساعة الأفراد في اتخاذ الاحتياطات اللازمة أثناء التنقل والأنشطة اليومية."
-    },
-    {
-     "title": "مواقيت الصلاة، موعد أذان الفجر اليوم الأربعاء في القاهرة والمحافظات",
-     "url": "https://www.vetogate.com/5785329",
-     "source": "فيتو",
-     "time": "2026-12-16T01:16:17.000Z",
-     "seen": "2026-12-16T00:24:30.360Z"
     },
     {
      "title": "النفط يهبط إلى أدنى مستوى في 4 أشهر.. وبرنت يسجل 83.17 دولار",
@@ -1927,6 +1928,20 @@
      "seen": "2026-12-15T23:44:31.117Z"
     },
     {
+     "title": "النفط يهبط لأدنى مستوى في 4 أشهر رغم اضطرابات الشحن بالشرق الأوسط",
+     "url": "https://www.elbalad.news/7219301",
+     "source": "صدى البلد",
+     "time": "2026-12-16T00:36:10.000Z",
+     "seen": "2026-12-16T00:45:07.458Z"
+    },
+    {
+     "title": "الجوع يضرب كوبا .. حصار النفط الأمريكي يشل الزراعة ويُهدّد ملايين السكان",
+     "url": "https://www.elbalad.news/7219296",
+     "source": "صدى البلد",
+     "time": "2026-12-16T00:35:46.000Z",
+     "seen": "2026-12-16T00:45:07.458Z"
+    },
+    {
      "title": "«شبانة» يحتفي بإنجاز نائل نصار في سويسرا : رفع اسم مصر عاليًا على منصة التتويج",
      "url": "https://www.elbalad.news/7219236",
      "source": "صدى البلد",
@@ -1934,24 +1949,10 @@
      "seen": "2026-12-16T00:35:07.600Z"
     },
     {
-     "title": "عامر حسين يؤيد إبعاد أمين عمر عن مباريات الزمالك لفترة.. ويؤكد: هناك حكّام «غير مُوفقين»",
-     "url": "https://www.elbalad.news/7219235",
-     "source": "صدى البلد",
-     "time": "2026-12-16T00:30:18.000Z",
-     "seen": "2026-12-16T00:35:07.600Z"
-    },
-    {
      "title": "مطروح ترسم خريطة جديدة للتنمية والاستثمار.. العلمين ورأس الحكمة فى المقدمة",
      "url": "https://www.youm7.com/story/2026/12/16/مطروح-ترسم-خريطة-جديدة-للتنمية-والاستثمار-العلمين-ورأس-الحكمة-فى/7653106",
      "source": "اليوم السابع",
      "time": "2026-12-16T00:30:00.000Z",
-     "seen": "2026-12-16T00:35:07.600Z"
-    },
-    {
-     "title": "طارق مصطفى يكشف الفارق بين سامي قمصان و«عموتة» في تدريب الأهلي",
-     "url": "https://www.elbalad.news/7219231",
-     "source": "صدى البلد",
-     "time": "2026-12-16T00:27:54.000Z",
      "seen": "2026-12-16T00:35:07.600Z"
     },
     {
@@ -2423,6 +2424,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "ترامب بشأن إنفيديا: لا أريد أن أكون رئيسا لفترة كساد",
+     "url": "https://www.skynewsarabia.com/world/1911490-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A5%D9%86%D9%81%D9%8A%D8%AF%D9%8A%D8%A7-%D8%A3%D8%B1%D9%8A%D8%AF-%D8%A3%D9%83%D9%88%D9%86-%D8%B1%D8%A6%D9%8A%D8%B3%D8%A7-%D9%84%D9%81%D8%AA%D8%B1%D8%A9-%D9%83%D8%B3%D8%A7%D8%AF",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-16T00:38:41.000Z",
+     "seen": "2026-12-16T00:45:07.458Z"
+    },
+    {
      "title": "ترامب: ربما نهاجم جبل الفأس في إيران",
      "url": "https://www.skynewsarabia.com/world/1911486-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B1%D8%A8%D9%85%D8%A7-%D9%86%D9%87%D8%A7%D8%AC%D9%85-%D8%AC%D8%A8%D9%84-%D8%A7%D9%84%D9%81%D8%A3%D8%B3-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
      "source": "سكاي نيوز عربية",
@@ -2442,13 +2450,6 @@
      "source": "BBC",
      "time": "2026-12-15T23:17:56.000Z",
      "seen": "2026-12-16T00:04:30.437Z"
-    },
-    {
-     "title": "مجلس السلام: نزع سلاح حماس \"التزام لا يتزعزع\"",
-     "url": "https://www.skynewsarabia.com/middle-east/1911482-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%86%D8%B2%D8%B9-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D9%85%D8%A7%D8%B3-%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85-%D9%8A%D8%AA%D8%B2%D8%B9%D8%B2%D8%B9",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-15T23:14:33.000Z",
-     "seen": "2026-12-15T23:24:31.091Z"
     },
     {
      "title": "ماذا يحدث لجسمك عندما تقلّل من تناول اللحوم الحمراء؟",
@@ -2527,6 +2528,20 @@
    "title": "تكنولوجيا",
    "items": [
     {
+     "title": "Perplexity تغلق جولة تمويلية عند تقييم 35 مليار دولار بدعم من NVIDIA",
+     "url": "https://arabhardware.net/news/perplexity-35b-valuation-nvidia",
+     "source": "عرب هاردوير",
+     "time": "2026-12-15T23:48:35.000Z",
+     "seen": "2026-12-16T00:45:07.458Z"
+    },
+    {
+     "title": "Xbox تضيف Elden Ring وسلسلة Dark Souls إلى ميزة Disc-to-Digital!",
+     "url": "https://arabhardware.net/news/xbox-disc-to-digital-bandai-namco",
+     "source": "عرب هاردوير",
+     "time": "2026-12-15T22:48:36.000Z",
+     "seen": "2026-12-16T00:45:07.458Z"
+    },
+    {
      "title": "العضلات تفتح بابا جديدا لعلاج السكري \"من دون إنسولين\"",
      "url": "https://www.skynewsarabia.com/technology/1911477-%D8%A7%D9%84%D8%B9%D8%B6%D9%84%D8%A7%D8%AA-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7-%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D8%A7%D9%84%D8%B3%D9%83%D8%B1%D9%8A-%D9%85%D9%86-%D8%A5%D9%86%D8%B3%D9%88%D9%84%D9%8A%D9%86",
      "source": "سكاي نيوز عربية",
@@ -2540,22 +2555,6 @@
      "source": "عرب هاردوير",
      "time": "2026-12-15T21:55:38.000Z",
      "seen": "2026-12-15T22:44:30.597Z"
-    },
-    {
-     "title": "سامسونج وجوجل تبدآن بيع نظاراتهما الذكية بسعر يبدأ من 395 دولارًا",
-     "url": "https://arabhardware.net/news/samsung-google-intelligent-eyewear-sale",
-     "source": "عرب هاردوير",
-     "time": "2026-12-15T21:48:06.000Z",
-     "seen": "2026-12-15T22:44:30.597Z",
-     "impact": "يوفر إطلاق النظارات الذكية بسعر يبدأ من 395 دولاراً خيارات جديدة لعشاق التكنولوجيا والمهتمين بالأجهزة الأحدث."
-    },
-    {
-     "title": "Sapphire تلمّح لارتفاع جديد في أسعار كروت Radeon الرسومية",
-     "url": "https://arabhardware.net/news/sapphire-radeon-gpu-price-hike-warning",
-     "source": "عرب هاردوير",
-     "time": "2026-12-15T21:45:00.000Z",
-     "seen": "2026-12-15T22:44:30.597Z",
-     "impact": "تنبّه التوقعات بارتفاع أسعار كروت الشاشة الرسومية المستهلكين وشركات التكنولوجيا لاحتمال زيادة تكلفة تحديث الأجهزة."
     },
     {
      "title": "فخامة الرئيس يشارك فى الجلسة الختامية بقمة العشرين حول الابتكار والذكاء الاصطناعى",
@@ -2642,6 +2641,13 @@
      "seen": "2026-12-15T23:54:30.387Z"
     },
     {
+     "title": "مواجهة تاريخية.. 10 أرقام قد لا تعلمها عن نهائي انتركونتيننتال بين صنداونز وباريس سان جيرمان",
+     "url": "https://news.google.com/rss/articles/CBMi3gVBVV95cUxPTWdZWmVQZkdRMVd1MXZNc2lyQnpab05tTlk1YkJNOVhDcGVPQVViMjA0Z0x5Q1NLbTkzYUJ1OU12UllnLUt5ZUIwdGtsczcwYk12Q2RWenBzOEp6NHVBbXg0YzY3UHF6OWk1ZTFPWEprUXQ5ZVdtWndvanlpcDFkY3NMc0lKV2s1MzV1QVp2aW1nSUx1eWlHMEVOTEFHZ0NTbFNhT0RqcGp0QnV1YkQ4YUQ4Z0xxeUNESkNva3BCOWZHTWJBZ1FsVEs5T25oSVlQSTN0YzhtdTllRE1WSVh2QnZBSkRzLUZEbE5FWGpCeFNXT25sM09PS2p5LVMzSDhxNjhPZXY2Wl9JOURBU2FUbDRVZUhtS0pMU0lVSEJDcDRvVUs5Y2hfcnNPRHBhTy1DbW1oWERnQmhiZ0ZReDFnYjl0SUVWSHRBSW80WEJuOTFWNlVxdGhpUW50UWJlN29DdGJUT1pPUkZNU2RxSEY5MmlBVERuQ012ekNhQ2lYMnd3ajl2NnBoWkZMRGhLWUUySmNBRDcyZ3hhVDF3cUNtVmI4ZHB4VDdtZ0xGWlVOMTh2VUxEMkZfVFZBalNlZFY3U0VOSkRfSk5fYzZMWFprb2dTdUhwYlVaMGo3RTNTOGlsdXNBNDhmelBENWhDMlBJMWxuUUgxVXNqNGhDbXlZNWdTVVd0ei1JeDJONjlhVng5aS1tWVBjZDczSlBNMC1JdDJkQ0pHNWpDNW55MjFiQkpFTnNldU9hdnhXdVFzeTFwemRDNk5XbWlKWnVLZHRTR2xjQ2hvTnl3c09mUFdYSjhsb2puU25HdTYwQUdBdWluM1lPN29Qb2lQVHVYR283WmlXZ0tNZkthQUV6enhxanBwQk5xYzZ1YnI0QUc5WEtiWmdOT2FXRjRRdXphUlNHY0RjdWl0UEJDZnVLUzFsWEZFTFc1NzdZWVFZSkhoc0NYM1RPbVZ4cHpjNEcyd9IB4wVBVV95cUxQYVpOQTIzbFY3ajRoUEUyQ2ZjOEhfTmNjQ2E0eVRWUWZiVFJESmZqdXpEN2lkUHEycjRZR0x2LWpNY19QLXZlLUNIT2g3b3BHcldFMG5nTkY0WFFLSE1oSUQ3VG9HUGdHR1hoZDMxMThpRE1LUkVxT01hbmJhWDJvc3RDLS16UW5RNGVhdU94YU0zNDdvWTFXb3VmSThFaC02M2tKeklKWi1rQ3NyOXZ5d0hMNUVsNC0yZmpFUXJIVEZ2RVpuOHZLX1VXem0zSUVvTC1nbFQ2dU0xcm9rWHFMVHB2bDFYOGppTVVlSWh6TkZ4UjNlWFVfZE9kYUJKYTE3bzZtTXFqWk40NVBURm1iY1JEZjhXR0VwT2ZfY1AtVXRadGtPM0dwYnp0VU5QbEtfNFo5S3BudndpVnVlaTZTdXFqZWFUOVh6cnJta2h5cE5OYXlEZkZsWUNPcGJ5d0hRb3ZFZ1ZyeEd5NTBQUmNCRTZkN2VPSUJGbGoxTFpoTGZ5TURjV1RoUTlzcnNWbE5VV2NJcGVaM1BhVG81Y3FkS01TMHl0RjdlZnBCM1NlbzlzLXhSN21HYTE5NU9rYXB4T2EteUhuR0xkMHk2VHRKRk12NUFka3JTTGdFdDYzNXBGQUZpTk1Sdk5yMU9JZTE1MTItRm85WDNOeXZmU3VOcDNBMHlVbjFlSk9DVjJ1UmxqWU9ieVl5UmF6Z3hLVWRZdzlZN2hjRXlOY3BHTlNEU0hiV3NyREZkVURYR1Q5VVAxaENtRk5rQzlqaE1SQ1lOanFNRHlBeklnY0RTeHRhTUtMcHlCbVNWUnBORmVDcGxCTjFFRlV2YWd4Y0dFNmd5akpPR1JRbHo0NldubDN5TmVpcGZtd0NER2JIRW5OQ0s5UmM0M2lBckJqLW1jaDVJb290NkZxSnRzR0IwQ1BKSG1hQi11N3VwVWU0RmdhNzJ1c0ItUkpRbnZ4QlZaNWlMVFhV?oc=5",
+     "source": "يلاكورة",
+     "time": "2026-12-15T22:38:00.000Z",
+     "seen": "2026-12-16T00:45:07.458Z"
+    },
+    {
      "title": "تأهل بـ10 لاعبين.. برشلونة يُقصي ريال سرقسطة من كأس ملك إسبانيا",
      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQNWJrY215aTZoaXZsMUZ5UFV3OTVBNVpxaDdNWFh4dnpxVk1JOWU2aThzMzRSaG9YcGF0YndNUGVPWkhuWGZvNzdMOHJkQVFFSk1TLVdHRlBia3NnM245Z1ZpTlVHQVlXWUQ4UjZpZnYtUDdPTXFyZ2dQeGZjNjkxZnR1NFVHWmpod0lNWXY0Q01URnVrSk1LVGREN2lJUkNhU0dpSmxGOGNjSUt5WGhxODRGbVJaWVNtVkJFZlBiWHdlMWJLNkRzNDYwbmtfZHZ4VUxsMWtiQW1tbGsybXRLbnM0UFpldDljYlgxY0NNVGZnRlNPQkRyR3UwalVjcDZwbzBTWUE3WERVTXk3RmhueWtTbWpCbUdfc2tQT3RxM2xVanB3SHlyOFJSNk9mQ0taQk1jM0ZfdUUxb0dqaVB1SXd3X0ZQdmd2V2VELUNfd01lRTJvUTRqTk11VUFob0VzNGJaUUV0RkdwclhoZnRQZzhfZ1RtSHVyY0NBV3lsTldWSlpTdklfMnp6S2RmLWpjZkZBYXNINFJ5ektaNl9IODZERUFPSHljLUVLWm11LWtWRTMzaG1GTm9qVFNUQm82bGhhd1NZTU8xSkNrZkxIeXh6LXdMTWg0cWhabWszT0s2Zy1xdXRNbXdOSUI1MFRmUEIzd0dFTTbSAf4DQVVfeXFMUGNvMTVUem9qTUI4ZWZkbGpIUC1vUnlKS3pQN09VR2VOazRzenRnOEJzWDVGMVpRMjlubVpJTWdLb0tEQjZRRXl3WUI2WGtBTEtfWGIzdWhjemY1UG9nRWJyalhHSTFKUkFWelcwdWwxZFpiX2x2RzFJcE9fS0Y1UUxZTllxcHpDbUl6YUN3VkZmUHJfekgxNU9VRWR4M1FOMklUdFljY1NSQ3AxNDdMS3Q1anhpb3YwNFdRMDZDcTh5NGU5MnprNnZ6cmV2d19oRkhndVJPd09UODNWcURDLWdGRW91bDV4SUF4X1Bnd2xESk82VlpmUUtlNUNmZXNTd1hSdkhKOW9JdmpkczFMVVlkSFlxRzZ6cUh2ZGtxQ3M4TURXOHQ1X0h4anBIWENsSDFOMkFxZF80bjJnYUJTczYzbndaWC1qX013WGtBdXhZVU1mTm82S1AyRzlpX3dKcWsydWhuNDZSaTJOaDYwT0VDa2dZUlhhYjhwX2lZenIxVGZJNnlyMEE3SnJhS1hxQnNZak5vZlRWSy1KWDgzVU5TQURlVmVvYTRWX3lOSEIyQk14c2VReWhPOGpKU2toOUJfbVJGeFpFcUpqN3hpczJKbko3VDFkd19HZUxwampQbHBXQm9KbTRWa3czVi1vcXF1RU9IeF9UZDZmMnZn?oc=5",
      "source": "يلاكورة",
@@ -2724,13 +2730,6 @@
      "source": "يلاكورة",
      "time": "2026-12-15T19:10:00.000Z",
      "seen": "2026-12-15T20:44:31.197Z"
-    },
-    {
-     "title": "مصدر من الأهلي يكشف لـ في الجول حقيقة مفاوضات هيثم حسن",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EMlJkdHdySm41bkNKcWJXcVRYdFdFLUtHNS1fQUplbG5UWldPVmE1UWktVTlLUjJNQ2hKRG5fTWhuMzBwM3JDTUFCVGdTXzJQ0gHEA0FVX3lxTE5XRmNCQzZlSnZ5d3p5REUzbGtaYTRrT0FQbnlSUm52dzRYZ045NXhEY0VLQVV0aWF5RFdqVGtRZ3U0OW5hdGxCRVZmb3RRUWpoVDh1ZlA3OE9GYm1iNVppSG15NWhIdXJZbFRPNXJwaFJESmh2bm4tUlhyX2tjSFJHVGJ4VzBEME5JYWM5QXZlRV8zRHNra0lRZlMxVDdzdEdtc2UwYjBDekw5bTlHR3VuQThXSk13c1RvRkpRQWVlX0wwMllYa2dONEQwOVBIckZPUkp2eWgzc3RRY2VvVmZ4cHg5ZHRORDBzai1WT19SV2liNXNONnFYd0J2bFB4LUllaHVYWTZHeS0zcTVnT0RKVHREbmhFbnhYVTdJa0xZU1dSbDlnQmNlemtpSkhrYTFJaWhkWlhnXzFYSDY5VjB0QUlSdktOeGRDX1RlbkhsUUNmb2dmSUpWTzVyaW0tUTRQTU5YdDgyWmtnOEVTU0tnVG5TX3BhNXU1ZVBDQXNBMGVYXzlIWkRfdnNPMGpPRzVNakVlNVVzeWloZWVuSEhGRlpwaFNSM0dNNlFYSVozUmFPbkI5RE5MWUZSYkNFbmtlTzhx?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-15T19:03:00.000Z",
-     "seen": "2026-12-15T23:04:30.692Z"
     }
    ],
    "ai": false
