@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:43:51.428Z",
+ "updated": "2026-12-16T22:53:52.113Z",
  "minute": [
   "تداولت الأنباء الاقتصادية في مصر مستجدات أسعار الدولار والذهب وترقب اجتماع البنك المركزي.",
   "شهد القطاع العقاري تقارير حول معدلات النمو، وتوقعات بصدور قانون اتحاد المطورين في الربع الثاني من 2027، وتأكيدات على جاذبية الاستثمار العقاري.",
@@ -11,7 +11,9 @@
   "at": "2026-12-16T22:33:52.177Z",
   "model": "gemini-3.8-flash",
   "key": 2,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-16T22:53:52.113Z"
  },
  "markets": [
   {
@@ -22,7 +24,7 @@
    "home": true,
    "value": 54.15,
    "change": -0.08,
-   "asOf": "2026-12-16T22:28:29.000Z",
+   "asOf": "2026-12-16T22:51:51.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -83,9 +85,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 57.82,
-   "change": -0.7,
-   "asOf": "2026-12-16T22:40:41.000Z",
+   "value": 57.83,
+   "change": -0.69,
+   "asOf": "2026-12-16T22:50:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -95,7 +97,7 @@
    "group": "fx",
    "value": 14.44,
    "change": -0.08,
-   "asOf": "2026-12-16T22:28:29.000Z",
+   "asOf": "2026-12-16T22:51:51.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -105,7 +107,7 @@
    "group": "fx",
    "value": 14.74,
    "change": -0.08,
-   "asOf": "2026-12-16T22:28:29.000Z",
+   "asOf": "2026-12-16T22:51:51.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -115,7 +117,7 @@
    "group": "fx",
    "value": 172.83,
    "change": -0.08,
-   "asOf": "2026-12-16T22:28:29.000Z",
+   "asOf": "2026-12-16T22:51:51.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -123,9 +125,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 69.15,
+   "value": 69.16,
    "change": -0.7,
-   "asOf": "2026-12-16T22:40:41.000Z",
+   "asOf": "2026-12-16T22:50:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,7 +148,7 @@
    "group": "global",
    "value": 1.0672,
    "change": -0.66,
-   "asOf": "2026-12-16T22:43:41.000Z",
+   "asOf": "2026-12-16T22:55:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44031,
-   "change": -0.46,
-   "asOf": "2026-12-16T22:43:51.000Z",
+   "value": 43901,
+   "change": -0.75,
+   "asOf": "2026-12-16T22:56:19.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1014,7 +1016,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-16T22:18:50.096Z",
+  "at": "2026-12-16T22:53:52.113Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -1580,7 +1582,7 @@
     "title": "Video Collection (LATAM) - Freelance AI Trainer Project",
     "company": "Meridial (Invisible)",
     "loc": "LATAM - Remote",
-    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4916925101",
+    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4916927101",
     "date": "2026-11-09T13:14:40-05:00",
     "arabic": false,
     "cat": "media",
@@ -1590,7 +1592,7 @@
     "title": "Video Collection (LATAM) - Freelance AI Trainer Project",
     "company": "Meridial (Invisible)",
     "loc": "LATAM - Remote",
-    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4916927101",
+    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4916925101",
     "date": "2026-11-09T13:14:40-05:00",
     "arabic": false,
     "cat": "media",
@@ -1917,7 +1919,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-16T22:18:50.096Z",
+   "at": "2026-12-16T22:53:52.113Z",
    "arabic": 51,
    "total": 205,
    "errors": []
@@ -1928,6 +1930,27 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "كليتا الإعلام وطب قصر العيني تناقشان تعزيز الوعي بنمط الحياة الصحي",
+     "url": "https://www.vetogate.com/5792944",
+     "source": "فيتو",
+     "time": "2026-12-16T23:50:54.000Z",
+     "seen": "2026-12-16T22:53:52.113Z"
+    },
+    {
+     "title": "خبير اقتصادي: اجتماع المركزي الأخير في 2026 يرسم ملامح أسعار الفائدة في مصر خلال 2027",
+     "url": "https://www.vetogate.com/5792895",
+     "source": "فيتو",
+     "time": "2026-12-16T23:49:23.000Z",
+     "seen": "2026-12-16T22:53:52.113Z"
+    },
+    {
+     "title": "إسعاد يونس: محمد رمضان فنان قدير.. وعشماوي هيعجب الجمهور",
+     "url": "https://www.cairo24.com/2549256",
+     "source": "القاهرة 24",
+     "time": "2026-12-16T23:45:51.000Z",
+     "seen": "2026-12-16T22:53:52.113Z"
+    },
     {
      "title": "يوسف الشريف يستأنف تصوير مسلسل الظل نهاية الأسبوع المقبل",
      "url": "https://www.cairo24.com/2549213",
@@ -1950,25 +1973,18 @@
      "seen": "2026-12-16T22:43:51.428Z"
     },
     {
-     "title": "شريف فاروق يوجه رسالة حاسمة لشعبة المخابز بشأن أسعار الرغيف السياحي، استقرار الأسعار خلال رمضان، تحركات جديدة لضبط الأسواق، إضافة الشعير إلى الخبز يستهدف تحسين القيمة الغذائية",
-     "url": "https://www.vetogate.com/5792949",
-     "source": "فيتو",
-     "time": "2026-12-16T23:38:43.000Z",
-     "seen": "2026-12-16T22:43:51.428Z"
+     "title": "سعر ومواصفات شانجان إيدو بلس المجمعة محليا في مصر",
+     "url": "https://www.elbalad.news/7220412",
+     "source": "صدى البلد",
+     "time": "2026-12-16T22:48:01.000Z",
+     "seen": "2026-12-16T22:53:52.113Z"
     },
     {
-     "title": "تخسر 55 جنيها في 24 ساعة.. تراجع أسعار الذهب في الأسواق المصرية",
-     "url": "https://www.cairo24.com/2549140",
-     "source": "القاهرة 24",
-     "time": "2026-12-16T23:35:18.000Z",
-     "seen": "2026-12-16T22:43:51.428Z"
-    },
-    {
-     "title": "تفسير رؤية البومة في المنام وعلاقتها بقدوم خبر مؤلم",
-     "url": "https://www.vetogate.com/5790577",
-     "source": "فيتو",
-     "time": "2026-12-16T23:30:30.000Z",
-     "seen": "2026-12-16T22:33:52.177Z"
+     "title": "العثور على بالونات محملة بـ37 كيلو جراما من المخدرات في إيلات المحتلة",
+     "url": "https://www.elbalad.news/7220411",
+     "source": "صدى البلد",
+     "time": "2026-12-16T22:47:15.000Z",
+     "seen": "2026-12-16T22:53:52.113Z"
     },
     {
      "title": "وكيل صحة ببني سويف يتفقد تشغيل مركز الإيمان الطبي والحضانات بقمن العروس",
@@ -1976,20 +1992,6 @@
      "source": "صدى البلد",
      "time": "2026-12-16T22:42:03.000Z",
      "seen": "2026-12-16T22:43:51.428Z"
-    },
-    {
-     "title": "ارتفاع أسعار النفط 3%.. خام برنت يسجل 86.18 دولار للبرميل",
-     "url": "https://www.elbalad.news/7220408",
-     "source": "صدى البلد",
-     "time": "2026-12-16T22:40:11.000Z",
-     "seen": "2026-12-16T22:43:51.428Z"
-    },
-    {
-     "title": "لإجراء المكالمات مع غير مستخدميه.. واتساب يفاجئ الملايين بميزة غير مسبوقة",
-     "url": "https://www.elbalad.news/7220058",
-     "source": "صدى البلد",
-     "time": "2026-12-16T22:30:00.000Z",
-     "seen": "2026-12-16T22:33:52.177Z"
     },
     {
      "title": "أخبار × 24 ساعة.. التموين: تثبيت أسعار السلع الأساسية حتى نهاية شهر رمضان",
@@ -2193,10 +2195,10 @@
     },
     {
      "title": "آخر تطورات مشروعات «سكن لكل المصريين» والإسكان الأخضر بالعبور",
-     "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxOdWluNWNwTXhOUTFvdWh4SUswOHNYazZ4YmVfSldrX0VjcHRlRWx3bGVaRENPXzBUbUk5Uk1xZ2pveE41MEt4MS1KblJPa2RTYVJfcmdkSU1MUDFrSHlxbTZ5Ty1zcEd4RUxRd19vUzdudHJ2VW0zUElvOWJaenAxcjdFdUluZVo4cXdjOWFxNmpJY0pqaWNPdmRBa3FndENRUUczVjNMOFVFbTdXeW5rNUp5cTBEeDJ4RE5CalRvTnZtVmNEREVlaUVyMG4xUV9lZzA2QWVwT1QxbDk5SHV4amJDR181UjFySURpMkgzbjNsQ0JDMkZqbDY2LVJkSEp3WTd2dm1GSWtiNzRLYmdrdHM3eXdpbnFBb3lFWDBpRWE1WElGTmhYNDJlbXdNUUp2cHdRR1l5NlFZMjNlQXo0RFBUTjRuc00xQWhHa3NxU3pJZWVmeGhpbEZ5cnk4RUZvcVNZNG1VVXpDdXR3NGl4Q1MwQUhPNDZQUnhUcjFGVTExZng0ekloWUsxNmEtU3h4VHdpa3JCNVlvZ3pqSkhSYzBldjRCOG8wYjhIN2l2NjZRektGNE5lSURTdXB4SnFLM1VwYlF5UkJlc0ZjaTdVNlhFZmV2SUJyR1NfMm1TUTNPVVppX1hGZ3k0a295c3dMRWk5eTMzYUJITG5TdGR3djZiMHAybjZTcGc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPZmVJSkpfQnlZejQ4S2lYTDI1YzJOQ2d2Z3pmUzgtdWlUREJZOC1vOEhQOGpzUFdhOVV4UWkydEVPeVdVSXMwaUltTkh3ZEhoU1gySmpJbWd1Y3N3ekJWbDJBRG14b1VpUXA4N1VlbTVRa1pscnMxc1JCS2hBQUp1WVBYU2FOaEFhbWNRTE4tVW0yNFRuaXpENVBvUG1zc2Zob0JhazFKWGZBazZpMU1iYThrWi1zbEdNd0lvUm91OXVza1Jxa1hHRWJOR19mMzAyeEU2aXBkMzA0X2tKN3Y5b3NVUmJWNTFicWVic21MX0g4YXpZRHhUS2hMelRaeWYzaXZpN1JCU2d5MUVDbUduSG1qbWNIZGNsb3JQOUw4YWdmVHVQQTBPUHdkMWFUWWVtbnZNY2EwSVcyTkNKbEtwell2OUVGNTkwYkNWbDZXNklkSjduMVV6bnk5Q3dYbWxUWUtzanNQcjVhY3h4ZEl3bVRTaWhyaUM2NFR1MGxUUEZKWXpwSUxYZXZkU1JVaHpUaEM3X0VVZFE5aUw4Z3JoTEhEOFIzV3A1TUIyUTdZaXIwMjNITDZMWnMtSmFpdGs0ckxWSzZXQjNsN2dNc2NJeFNCdVowa1hISTR4Q2g2ekVhTi12UzZlWm0zTW1EenRrdEFHenNENk9lYkZiNkVNY1dmVGF1dFEtVXJxTm0wTQ?oc=5",
      "source": "الجريدة العقارية",
      "time": "2026-12-16T17:31:16.000Z",
-     "seen": "2026-12-16T22:43:51.428Z"
+     "seen": "2026-12-16T22:53:52.113Z"
     },
     {
      "title": "أول مشاريع الإسكان الاجتماعي بالشراكة مع القطاع الخاص",
