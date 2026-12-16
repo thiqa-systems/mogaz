@@ -1,17 +1,16 @@
 {
- "updated": "2026-12-16T10:15:36.250Z",
+ "updated": "2026-12-16T10:25:36.561Z",
  "minute": [
-  "شهدت البنوك المصرية تراجعاً في أسعار الدولار واليورو أمام الجنيه، بالتوازي مع متابعة أسعار الذهب في الصاغة.",
-  "تتواصل التطورات في القطاع العقاري المصري من خلال تسريع تحديث بيانات السوق وتحديد موعد تسليم وحدات مشروع كيان دارة بالسويس.",
-  "تستهدف مصر تشغيل أول بطاريات مستقلة لتخزين الكهرباء بحلول عام 2027.",
-  "أعلنت وزارة التضامن الاجتماعي شروط مسابقة الأم المثالية لعام 2027 وسط نشاطات ثقافية واجتماعية أخرى."
+  "شهدت الأسواق المصرية تراجعاً في أسعار الدولار والذهب مقابل الجنيه خلال التعاملات.",
+  "وعلى الصعيد العقاري، تم الإعلان عن التخطيط لإقرار قانون تنظيم السوق العقاري في الربع الثاني من عام 2027.",
+  "وفي قطاع التكنولوجيا والطاقة، تستهدف مصر تشغيل أول بطاريات مستقلة لتخزين الكهرباء بحلول عام 2027."
  ],
  "minuteFallback": false,
  "ai": {
-  "at": "2026-12-16T10:05:36.293Z",
+  "at": "2026-12-16T10:25:36.561Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 9
+  "impacts": 7
  },
  "markets": [
   {
@@ -20,10 +19,10 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 54.24,
-   "change": null,
-   "asOf": "2026-12-16T00:02:31.000Z",
-   "source": "ExchangeRate-API"
+   "value": 54.16,
+   "change": -0.06,
+   "asOf": "2026-12-16T10:30:39.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
@@ -32,8 +31,8 @@
    "group": "gold",
    "home": true,
    "value": 5598,
-   "change": null,
-   "asOf": "2026-12-16T10:15:35Z",
+   "change": -1.77,
+   "asOf": "2026-12-16T10:21:15.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -43,8 +42,8 @@
    "group": "gold",
    "home": true,
    "value": 6391,
-   "change": null,
-   "asOf": "2026-12-16T10:15:35Z",
+   "change": -1.77,
+   "asOf": "2026-12-16T10:21:15.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -53,8 +52,8 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "value": 4798,
-   "change": null,
-   "asOf": "2026-12-16T10:15:35Z",
+   "change": -1.77,
+   "asOf": "2026-12-16T10:21:15.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +61,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44781,
-   "change": null,
-   "asOf": "2026-12-16T10:15:35Z",
+   "value": 44785,
+   "change": -1.77,
+   "asOf": "2026-12-16T10:21:15.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,29 +72,29 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3668,
-   "change": null,
-   "asOf": "2026-12-16T10:15:35Z",
-   "source": "gold-api.com"
+   "value": 3674,
+   "change": -1.71,
+   "asOf": "2026-12-16T10:21:15.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "euregp",
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.34,
-   "change": null,
-   "asOf": "2026-12-16T00:02:31.000Z",
-   "source": "ExchangeRate-API"
+   "value": 58.08,
+   "change": -0.25,
+   "asOf": "2026-12-16T10:30:41.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "saregp",
    "name": "الريال السعودي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.46,
-   "change": null,
-   "asOf": "2026-12-16T00:02:31.000Z",
+   "value": 14.44,
+   "change": -0.06,
+   "asOf": "2026-12-16T10:30:39.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -103,9 +102,9 @@
    "name": "الدرهم الإماراتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.77,
-   "change": null,
-   "asOf": "2026-12-16T00:02:31.000Z",
+   "value": 14.75,
+   "change": -0.06,
+   "asOf": "2026-12-16T10:30:39.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -113,9 +112,9 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 173.13,
-   "change": null,
-   "asOf": "2026-12-16T00:02:31.000Z",
+   "value": 172.87,
+   "change": -0.06,
+   "asOf": "2026-12-16T10:30:39.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -123,10 +122,10 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 69.64,
-   "change": null,
-   "asOf": "2026-12-16T00:02:31.000Z",
-   "source": "ExchangeRate-API"
+   "value": 69.23,
+   "change": -0.59,
+   "asOf": "2026-12-16T10:30:41.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "egx30",
@@ -134,22 +133,20 @@
    "unit": "نقطة",
    "group": "global",
    "home": true,
-   "value": 49481,
-   "change": -0.34,
-   "asOf": "2026-12-16T09:33:07.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "value": 49447,
+   "change": -0.41,
+   "asOf": "2026-12-16T10:16:15.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0724,
-   "change": -0.18,
-   "asOf": "2026-12-16T09:47:45.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "value": 1.0718,
+   "change": -0.23,
+   "asOf": "2026-12-16T10:30:41.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "brent",
@@ -157,11 +154,10 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 82.05,
-   "change": -1.35,
-   "asOf": "2026-12-16T09:37:57.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "value": 82.36,
+   "change": -0.97,
+   "asOf": "2026-12-16T10:20:15.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
@@ -171,8 +167,7 @@
    "value": 6893,
    "change": -2.44,
    "asOf": "2026-12-15T21:34:59.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "source": "Yahoo Finance"
   },
   {
    "id": "btc",
@@ -180,10 +175,10 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44013,
-   "change": -2.26,
-   "asOf": "2026-12-16T10:15:40.435Z",
-   "source": "CoinGecko"
+   "value": 43703,
+   "change": -1.2,
+   "asOf": "2026-12-16T10:31:13.000Z",
+   "source": "Yahoo Finance"
   }
  ],
  "indicators": [
@@ -1900,46 +1895,46 @@
    "title": "مصر",
    "items": [
     {
-     "title": "«نجدة المكروبين.. مواساة للنفوس وجبر للخواطر».. الأوقاف تنشر نص خطبة الجمعة",
-     "url": "https://www.youm7.com/story/2026/12/16/«نجدة-المكروبين-مواساة-للنفوس-وجبر-للخواطر»-الأوقاف-تنشر-نص-خطبة/7657497",
+     "title": "صحة الجيزة تنفذ تدريبا متخصصا لمتابعة حالات الجذام بمنشأة القناطر",
+     "url": "https://www.youm7.com/story/2026/12/16/صحة-الجيزة-تنفذ-تدريبا-متخصصا-لمتابعة-حالات-الجذام-بمنشأة-القناطر/7657511",
      "source": "اليوم السابع",
-     "time": "2026-12-16T10:14:00.000Z",
-     "seen": "2026-12-16T10:15:36.250Z"
+     "time": "2026-12-16T10:23:00.000Z",
+     "seen": "2026-12-16T10:25:36.561Z"
     },
     {
-     "title": "محمد صلاح خارج قائمة طرابزون سبور لمواجهة النجم الأحمر بدوري المؤتمر الأوروبي",
-     "url": "https://www.elbalad.news/7219596",
+     "title": "سفارة فلسطين تهنئ المكرمين بجوائز نقابة الصحفيين المصريين عن أعمالهم المتعلقة بالقضية الفلسطينية",
+     "url": "https://www.elbalad.news/7219618",
      "source": "صدى البلد",
-     "time": "2026-12-16T10:13:44.000Z",
-     "seen": "2026-12-16T10:15:36.250Z"
+     "time": "2026-12-16T10:21:36.000Z",
+     "seen": "2026-12-16T10:25:36.561Z"
     },
     {
-     "title": "القبض على سيدتين نصبتا على مواطنين بزعم تسهيل الحصول على عروض تقسيط",
-     "url": "https://www.elbalad.news/7219603",
+     "title": "تفاصيل مصرع فتاة بعدة طعنات علي يد شقيقها في سمالوط بالمنيا",
+     "url": "https://www.elbalad.news/7219602",
      "source": "صدى البلد",
-     "time": "2026-12-16T10:12:50.000Z",
-     "seen": "2026-12-16T10:15:36.250Z"
+     "time": "2026-12-16T10:21:06.000Z",
+     "seen": "2026-12-16T10:25:36.561Z"
     },
     {
-     "title": "طعنات متفرقة تنهي حياة سيدة داخل قرية السلماني بسوهاج.. والأجهزة الأمنية تكثف جهودها",
-     "url": "https://www.elbalad.news/7219597",
+     "title": "الأسهم اليابانية تتراجع بضغط من توقعات تشديد السياسة النقدية الأمريكية واليابانية",
+     "url": "https://www.elbalad.news/7219604",
      "source": "صدى البلد",
-     "time": "2026-12-16T10:10:16.000Z",
-     "seen": "2026-12-16T10:15:36.250Z"
+     "time": "2026-12-16T10:20:24.000Z",
+     "seen": "2026-12-16T10:25:36.561Z"
     },
     {
-     "title": "للعام الثانى.. الباقيات الصالحات تنظم فعالية «اقرأ لجدو» لتعزيز تواصل الأجيال",
-     "url": "https://www.youm7.com/story/2026/12/16/للعام-الثانى-الباقيات-الصالحات-تنظم-فعالية-«اقرأ-لجدو»-لتعزيز-تواصل/7657480",
+     "title": "الصحة توقع بروتوكول تعاون بين مستشفى الشيخ زايد التخصصي وطب أسنان جامعة القاهرة لتدريب الأطباء",
+     "url": "https://www.youm7.com/story/2026/12/16/الصحة-توقع-بروتوكول-تعاون-بين-مستشفى-الشيخ-زايد-التخصصي-وطب/7657493",
      "source": "اليوم السابع",
-     "time": "2026-12-16T10:09:00.000Z",
-     "seen": "2026-12-16T10:15:36.250Z"
+     "time": "2026-12-16T10:18:00.000Z",
+     "seen": "2026-12-16T10:25:36.561Z"
     },
     {
-     "title": "حصاد 2026.. البحوث الإسلامية يعقد 480 مجلسًا لإحياء التراث",
-     "url": "https://www.youm7.com/story/2026/12/16/حصاد-2026-البحوث-الإسلامية-يعقد-480-مجلسًا-لإحياء-التراث/7657485",
+     "title": "رياح قوية وبرق وحبات برد.. الأرصاد تحذر من ظواهر جوية بعدة مناطق اليوم",
+     "url": "https://www.youm7.com/story/2026/12/16/رياح-قوية-وبرق-وحبات-برد-الأرصاد-تحذر-من-ظواهر-جوية/7657484",
      "source": "اليوم السابع",
-     "time": "2026-12-16T10:08:00.000Z",
-     "seen": "2026-12-16T10:15:36.250Z"
+     "time": "2026-12-16T10:16:00.000Z",
+     "seen": "2026-12-16T10:25:36.561Z"
     },
     {
      "title": "برئاسة مدبولي.. بدء اجتماع مجلس الوزراء بمقر الحكومة بالعاصمة الجديدة",
@@ -2005,6 +2000,29 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "تراجع سعر الدولار مقابل الجنيه خلال منتصف تعاملات اليوم",
+     "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxPbXV4TGg5Z3lOUkNUZDdqZzUyRTJtMTc4Z0tlRWZMeWd4S1RzLW9hQ0lJU29hLUJHRTVxTFBPOFYwSVFVR3N3Tzh1aTdYTTB6TWZYdHVoVnZTcU1HOWY0Yi12b0VsQ3lBd3dOaURCb3FkNFdNbHJwVHAxMWt5MGFwUEJoWnlSejFDZjZfTDNuWE9sb0wzV0ozZWotU3ZEM3JsUmtvMENHekhJbGNfbG9oREtXanlsR29POTFuLWlJUDFrdF9lOEhkYmVUQk5OYzQxMlk1ZUdGakYwWEMwSXdtNmFYMVZ5Qk9nQkRIMnEybzNVc0xZbTR2bXM4RmxoZkNnWjV4MEpqbU53RHNjazRWVmUyRUdwT2pLaDNHYjNiS2tDRkc0c1JpSHZ4SUlwTkpxcEtTazB6UjJEUWVwT0ZIOWxIRUgyNHJGSVZ6LUxCTFRRekZjSVprS1NzM3owVmdoZHZuaENPbWMzUDVHQXZ6ay1zSExtd2FydjFoZHNBYWdicGJveE1aZHl3ek8wSVBnVldxRWpYUGlZOHVkVzdiT1UzRXpCSlJhcFFtUTVyVnU4RXd2Nzg4cVJCUU5wekdKTlU2cnAzS0NtejRzTUJreWtYZU9pV1IwdmdsY1Rn0gHYA0FVX3lxTFAyRHJtYUJ4S0lsaU5NSmVaRVNyLVhBVUNSVV9PYVJVdUVzR0NzUC0yNXFINlhFcFMxNEpUXzl4X19TZTdsZmwzcGtRakIxckR1MXFXeUxOdmVicHNpZFNSOW5VSmUtRlM5YndDZkNfc1J2LVJFc2t1Zkg0dENIeUlpR1lSal9IbHQwd0gyRFFUX09iU0VTUzlXcGNTVDZBZjE5M3lOUkdSVERuMVNCdEE5aG9lRm54SF92dzZmUk50X2NnRmFSUHJfSHNmM0RNUzlhaGY2MGlKYkpBZGhmeWNDZ2YxMlExREtWdGJfLXpjZUdOTUNYWkxUWU1TSDVhWUE5VnVybkdtZmZmdm5CTzVEWlJsU0I4R2ZjZUt4QjlqODFKQjZFdXdVc213Wm5JaHBzR1VqeWtZX1JTQWlxS2ZZd3JYWG45SWF1eHdpOUdjRnpvUWlDWUZTajZBRTNkS1h4bnJZTk85NzdoZXZzNmxOUGtKY3hJQnNPcHZmN0tOajNPUFQxb1hYdjgzTG5La29TemdSbm9nenc0VGxETnFEMDFKVTZwRFBEQy1kWWJTWlgwZF95cXRodGF3TGZBcmRWUnF6ZGdzUS01SDYwelRZSG55MHpXTUI?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-16T10:16:00.000Z",
+     "seen": "2026-12-16T10:25:36.561Z",
+     "impact": "تراجع سعر الدولار مقابل الجنيه يؤثر مباشرة على تقييم تكاليف المعاملات وتخطيط الميزانيات للأفراد والمستثمرين في مصر."
+    },
+    {
+     "title": "كم سجلت أسعار العملات بالبنك المركزي اليوم الأربعاء 16 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQTmtHM1M2TVdQYmZkRk9ja3lHOXBkamotYTlMc09XQ1N4NkVtZm1TNDhlZElhcllFVGd1emVFY0RyUUh2eS0yNGUxMWFQS2VYaVl3OUZuR2xkcFI5NGQ4ZDh4NmtNdU9hVUh1VUZPZ2Y4anB3OS1rb0tGdmt0cXVnSi1LdkFtcUxZSll0OTR1aXM4UzI3QnU5Yno4cE5yY3NIRHhqclJ6YWNabFQ5VTB3c0tRZDNvSV84VllpZ3VYWWpFRnpyUWJ5V2I0RlFWWWhrYkNLVlBKWm1LNjV4SHhFYXIzSjZzMHRTWVpFQ3BJc2dsRlNZWnFtNXpkY3FlN1lfRTltM0RENkZVR1BwaG1jTlRJUnVkZEtUUFNHS0NrWXI3aURFZTJFaDd0UHhZUmpLWWVnWGRWYlZlVzFiUlltM2ZXaG9aNTBjcnFCSTBFbGZhblE2Nk1kUU9CWllpX2k0aVFYRGt6STc0N3JLMlE?oc=5",
+     "source": "جريدة المال",
+     "time": "2026-12-16T10:15:38.000Z",
+     "seen": "2026-12-16T10:25:36.561Z"
+    },
+    {
+     "title": "التقلبات الجوية تضرب عيار 21.. تراجع مفاجئ في سعر الذهب اليوم الأربعاء| عاجل",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yUlF4Unc3Q2gwRG53SHlvaE5ZOU96bHJJNlNmUlU5U2ttbi1hMVZHenRSRXJkQWdLNU8yUUVrdGVUT2pyQ1Q5ajBGV2QxblRDbmdSVmRhYkY2UlVC?oc=5",
+     "source": "الوطن",
+     "time": "2026-12-16T10:12:27.000Z",
+     "seen": "2026-12-16T10:25:36.561Z",
+     "impact": "انخفاض سعر الذهب يهم المستهلكين والمستثمرين الراغبين في متابعة قيمة مدخراتهم أو اتخاذ قرارات الشراء."
+    },
+    {
      "title": "\"ترامب: غاضب ومندفع أكثر من كونه قائداً ضعيفاً فاقد التأثير\"- ديلي ميرور",
      "url": "https://www.bbc.com/arabic/articles/cm3wgv3vwqdgo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -2017,7 +2035,7 @@
      "source": "مباشر بنوك مصر",
      "time": "2026-12-16T09:56:15.000Z",
      "seen": "2026-12-16T09:05:36.827Z",
-     "impact": "تهم أنباء الترشح لعضوية مجلس إدارة بنك saib المساهمين والمتعاملين مع القطاع المصرفي لمتابعة تشكيل القيادة وإدارة البنك."
+     "impact": "فتح باب الترشح لعضوية مجلس إدارة بنك saib يهم المساهمين والمستثمرين في المتابعة الحوكمية للبنك."
     },
     {
      "title": "تراجع سعر اليورو اليوم الأربعاء 16ديسمبر 2026 أمام الجنيه بالبنوك المصرية",
@@ -2088,27 +2106,6 @@
      "source": "البورصة",
      "time": "2026-12-16T08:49:39.000Z",
      "seen": "2026-12-16T09:45:36.818Z"
-    },
-    {
-     "title": "غدًا.. بدء سريان عرض استحواذ “أبيكورب” على 21.3% من “ماريدايف”",
-     "url": "https://alborsaanews.com/2026/12/16/2013900",
-     "source": "البورصة",
-     "time": "2026-12-16T08:46:21.000Z",
-     "seen": "2026-12-16T09:45:36.818Z"
-    },
-    {
-     "title": "الصين تفتح أسواقها أمام الفراولة المصرية الطازجة لأول مرة",
-     "url": "https://alborsaanews.com/2026/12/16/2013901",
-     "source": "البورصة",
-     "time": "2026-12-16T08:45:11.000Z",
-     "seen": "2026-12-16T09:45:36.818Z"
-    },
-    {
-     "title": "أسعار الذهب في السعودية اليوم الأربعاء 16 ديسمبر 2026.. تحديث عيار 21 و24",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMNTdtemVvVU43X0JRbzRxRUxMcl96N1hnMXp1bkdjZk16UFAwVjh3T2RIekZ3Q2JlZGpaaGoySGtOVGtmeW54ME9hdHBzMXVTMGhCZzhQUVNjYmU1bGJB?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-16T08:44:00.000Z",
-     "seen": "2026-12-16T08:55:36.700Z"
     }
    ]
   },
@@ -2320,6 +2317,14 @@
    "title": "عقارات",
    "items": [
     {
+     "title": "طارق شكري: إقرار قانون تنظيم السوق العقاري في الربع الثاني من 2027",
+     "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNQXFuQ1FidnMxWm1NNUl0bjk3R2FFZm9tVG1OREZ4OWdua0p5NUxSeHdtU29XS2FZSF9LMjh5TkJoOUQ4eGxrZkpoSnIzUlVuVEhaNEVodzJ3U1hIa29sd1BoeUw4RXFaRk03SXZXVU5GT1AtTlFrR09RX3QxeHM2VENET2xnZDJBVDVHRWNCN2N6RkJhb2NQQ0lmYWJEMDNUcnBWTEstWnVMcHBORzQ1QVUzSmYtTHUySzFhZzRZV1c4SDBRM0lzSjFTNVdLSHBvR1lyTUtOSkhZU2lHcmhteGhwVk9jN3lDY3hOWjBXRWU2Si1ZaEtGQ0d0VXJYaGxaaXF5T1NJN2UzQkRwZUt0Um9nUUZGS3JNYlZZLWYtSGRJc2tNT0pfR1hYWVQ0ZWpLV1Fwc0NEMVRGRTd5OGRWVzRnY2hXRC1IM1pwQWdVM08xdG5p?oc=5",
+     "source": "جريدة حابي",
+     "time": "2026-12-16T10:22:06.000Z",
+     "seen": "2026-12-16T10:25:36.561Z",
+     "impact": "تحديد موعد إقرار قانون تنظيم السوق العقاري يمنح المستثمرين العقاريين والمشترين رؤية أوضح للتشريعات المستقبلية."
+    },
+    {
      "title": "بانثر إنتليجنس تضاعف وتيرة تحديث بيانات السوق العقاري المصري لتصبح كل أسبوعين بمحرك ذكاء عقاري",
      "url": "https://news.google.com/rss/articles/CBMiqAdBVV95cUxPZHF4OVY3eU1XZzVKZW1fNmxyRERnQmMyMzlmZjEwUEczR21fU3RfaS1mVnJTdEpqYk9zVllVZmxobzgteHVZWWNLbTRUYTMzVzBnRTZldlgxZHRTU09PNHF6c25yZXh0Z1VJWnJ2NTJrMlhJbTQ2aVpDWER4WktfNlVTeHFsYXJDOTZmOXZVYlh6eThxMXN6cEVzSUJqa01tNWZ1RUJyaEVBLW1Ua3pZeFk2Um5rUW85UExlZEh3NVQyQkNodHdSMzNnR2RDTXYzY002RHh1cW4yMGN5c0RLOTg0elpuY3ZGUHg4bDRyOXgyTGJYSnhtTXlMQ2RIM2lWRElSeEJjbEE2QTVmN09nbEZtVC1aR1RWT2gtNGFxbnVRMmVYekswZl95bWVBOVdWLXVGcDIyeXJMMUZqR1ZTZG1kWTd5NXRDemQ2MjM3SjAyWVlLNFpwSkdiVE9pOVFDMERhbTN3dmowa2szd1hCMjUyMkR2SnRyb3E2UEdGRFFlbDk4VTFMYkV4cGt0bkVaRkFUOFRWWDJPRG9feGtLU0c0R3JzZXJCSGVMTE90U0VVUWNWaUloUVA3YXNPNksteHZSSHlWWkpEaXZVdnUwS0JXZDd5RE5LT0oxdVh5alJ0SWQ5SDNaRzZ6b1FyMTJXTTdRNXlkc0RwUFBGMUY5TnJ3dmpFOUllcmgzMzZVclQ0bVBabXlaSENDSVpEOFRDbThodFZLaHl2Rnc2bEtLYWpNY0cyM1lveDJaR21wLW9WbmdTZDBfUlNIbXRxQVJRdkxneU54aWdnQ2RtLVNJTHc4WmpBTENNTzMxdVJPUGdjUUx2bjVSbzlMbl9OUF9saUEwcGFmR3FvaTQ1Y0wybmNNdml5SXMwY2llR1RvbDN6QnJQX1hHOFFsdU5qR2xVLTc1dG5qZk5xZFZ4RjRkMXl2NzVrR2R2UVd6TzRfTklrWm5HWk05N01rVGgzSVh3U09TenQxa3plZVNnTHhwNVA4RXBIRjByR3BDSWwwdDdyWjY0TUxyb01oZVBZbEs4U1pUbnMtcHY1VHpmVnVvcjRleFc0YzV1ekNoTnlRMjZRdnRFT0dJaTVscTE1SHVkYXRQRG84OTh0dWR1b1Z6RGxDWVkzcHVMWjVacHZIU1N1djRNUTNoSFRmRVQyZXNTSHowTGxhMjQyX1MydDZWcUZBT1NqbmlPYTlNUGRIRk9YYzVFSmJfMXk1d2tCT2ppMENwMXItVWw?oc=5",
      "source": "Zawya",
@@ -2333,7 +2338,7 @@
      "source": "جريدة إسكان مصر",
      "time": "2026-12-16T09:33:34.000Z",
      "seen": "2026-12-16T09:35:37.000Z",
-     "impact": "يهم موعد تسليم وحدات مشروع كيان دارة بالسويس الحاجزين والمستثمرين العقاريين المتابعين للمشروع."
+     "impact": "تحديد موعد تسليم وحدات مشروع كيان دارة بالسويس يهم الحاجزين والمستثمرين العقاريين لمتابعة جدول استلام أصولهم."
     },
     {
      "title": "شركة «RcrutAI» تطور محرك الذكاء العقاري لتحديث بيانات السوق المصري كل أسبوعين",
@@ -2349,7 +2354,7 @@
      "source": "أموال الغد",
      "time": "2026-12-16T08:52:45.000Z",
      "seen": "2026-12-16T09:05:36.827Z",
-     "impact": "تؤثر إضافة نشاط جديد وتعديلات أصول شركة مطاحن مصر الوسطى على تقييم المساهمين والمستثمرين لأداء الشركة."
+     "impact": "إضافة نشاط جديد وتغييرات الأصول لشركة مطاحن مصر الوسطى يهم المساهمين والمستثمرين في البورصة لمتابعة أداء الشركة."
     },
     {
      "title": "الاستشارات الهندسية تواصل الانتشار واقتناص الفرص بالتطوير العقاري والخدمي محليا وخارجيا",
@@ -2421,14 +2426,6 @@
      "time": "2026-12-15T18:44:26.000Z",
      "seen": "2026-12-15T19:04:30.799Z",
      "impact": "وجود خصومات عقارية تصل إلى 50% يمنح المشترين والمستثمرين فرصة لتخفيض تكاليف الشراء."
-    },
-    {
-     "title": "محمد هاني العسال: رفع أسعار الفائدة يضغط على تكلفة التمويل والطلب العقاري",
-     "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNQm0wM0t4MEViU0NLeC1IX0VyczVWY0VmYUVYRWtVdGVIOV9Lank5Nk00OVFnQjBUMWQ0QVVrRHE4bjFReDFXSGxGV2YxNXBDXzlVY01HdWc5ZktoYVoyT2c3VEQyVUgzWnBDSlBhZHA2SG1JMmJONUxTMy1aUUYtTnlrUVhaRm9DZDRBUmpxYWNVTUhEWUI4bWgwWlVGOVBsb3RQS1JZMVdXSkNER0pfQUZUY3IyREFlTmhRY3d0WUNsLS1pdlJINjNHb1M4ZkM4bm44Y09oLVpwMlBIQUdPdlQwX0I1cVpFMTdLb05NLXZFZGJrN1FYb2o4ZFJLS3V2TWxjR2lRMzcxSkJnUmxKZ0hfOGZrU2doRTF0QmwwZ3lYTHk0LWF6RlltNHgwc0N6ckUxUjBDRHdLUDl5aGN0OXpDNnZHb2Z2YncyZXJlS1NYbV9fN0E?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-12-15T17:19:04.000Z",
-     "seen": "2026-12-15T17:34:11.974Z",
-     "impact": "ضغط رفع أسعار الفائدة على تكلفة التمويل يؤثر على قرارات الاستثمار والطلب في السوق العقاري."
     }
    ]
   },
@@ -2436,6 +2433,41 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "طائرات الترحيل بأميركا.. تقرير يكشف مفاجأة بـ112 مليون دولار",
+     "url": "https://www.skynewsarabia.com/world/1911641-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%A8%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D9%81%D8%A7%D8%AC%D8%A3%D8%A9-%D8%A8112-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-16T10:23:33.000Z",
+     "seen": "2026-12-16T10:25:36.561Z"
+    },
+    {
+     "title": "لماذا تعتزم فرنسا إدراج رقصة الكانكان في تراثها الثقافي غير المادي؟",
+     "url": "https://arabic.euronews.com/2026/12/16/dance-moves-why-is-france-recognising-the-cancan-as-intangible-cultural-heritage",
+     "source": "يورونيوز",
+     "time": "2026-12-16T10:23:25.000Z",
+     "seen": "2026-12-16T10:25:36.561Z"
+    },
+    {
+     "title": "رئيس \"إنفيديا\" يعترف بإقامة علاقات مع أجنبيات يفوق ما أقر به سابقا",
+     "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261216-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A5%D9%86%D9%81%D9%8A%D8%AF%D9%8A%D8%A7-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D9%81-%D8%A5%D9%82%D8%A7%D9%85%D8%A9-%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3",
+     "source": "فرانس 24",
+     "time": "2026-12-16T10:18:19.000Z",
+     "seen": "2026-12-16T10:25:36.561Z"
+    },
+    {
+     "title": "تطبيقات الذكاء الاصطناعي تزاحم شات جي بي تي في صدارة تحميلات آيفون بأوروبا 2026",
+     "url": "https://arabic.euronews.com/2026/12/16/most-downloaded-iphone-apps-in-2026-how-do-european-countries-compare",
+     "source": "يورونيوز",
+     "time": "2026-12-16T10:17:36.000Z",
+     "seen": "2026-12-16T10:25:36.561Z"
+    },
+    {
+     "title": "كاتس يحذر آيزنكوت من الانسحاب من جبل الشيخ.. \"وصمة عار\"",
+     "url": "https://www.skynewsarabia.com/middle-east/1911661-%D9%83%D8%A7%D8%AA%D8%B3-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D8%AC%D8%A8%D9%84-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%88%D8%B5%D9%85%D8%A9-%D8%B9%D8%A7%D8%B1",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-16T10:15:29.000Z",
+     "seen": "2026-12-16T10:25:36.561Z"
+    },
     {
      "title": "لم ير والداه قط.. شظايا غارة إسرائيلية تخترق رحم أم وتصيب جنينها",
      "url": "https://arabic.cnn.com/middle-east/video/2026/12/16/v207174-gaza-strikes-eisenkot-diamond-pkg-121602aseg2-cnni-world-fast",
@@ -2463,34 +2495,6 @@
      "source": "فرانس 24",
      "time": "2026-12-16T09:43:28.000Z",
      "seen": "2026-12-16T09:55:37.063Z"
-    },
-    {
-     "title": "قمة ميامي.. صفقات ترامب تزاحم التوافق وتعيد رسم النفوذ",
-     "url": "https://www.skynewsarabia.com/world/1911586-%D9%82%D9%85%D8%A9-%D9%85%D9%8A%D8%A7%D9%85%D9%8A-%D8%B5%D9%81%D9%82%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D8%B2%D8%A7%D8%AD%D9%85-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D9%88%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B1%D8%B3%D9%85-%D8%A7%D9%84%D9%86%D9%81%D9%88%D8%B0",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-16T09:36:39.000Z",
-     "seen": "2026-12-16T09:45:36.818Z"
-    },
-    {
-     "title": "قضية صحفي محتجز بروسيا.. اليابان تطلب تدخل ترامب",
-     "url": "https://www.skynewsarabia.com/world/1911561-%D9%82%D8%B6%D9%8A%D8%A9-%D8%B5%D8%AD%D9%81%D9%8A-%D9%85%D8%AD%D8%AA%D8%AC%D8%B2-%D8%A8%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D8%B7%D9%84%D8%A8-%D8%AA%D8%AF%D8%AE%D9%84-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-16T09:34:17.000Z",
-     "seen": "2026-12-16T09:45:36.818Z"
-    },
-    {
-     "title": "قطر تبدو كأنها تعيد تشغيل معظم وحدات الغاز المسال غير المتضررة مع إصابة ناقلة جديدة في هرمز",
-     "url": "https://arabic.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
-     "source": "يورونيوز",
-     "time": "2026-12-16T09:31:20.000Z",
-     "seen": "2026-12-16T09:35:37.000Z"
-    },
-    {
-     "title": "ترامب يلوّح بالتحرك عسكرياً ضد كوبا.. مئات الجنود إلى غوانتانامو وعروض لنفي قادتها إلى الخارج",
-     "url": "https://arabic.euronews.com/2026/12/16/us-weighs-sending-hundreds-troops-guantanamo",
-     "source": "يورونيوز",
-     "time": "2026-12-16T09:30:07.000Z",
-     "seen": "2026-12-16T09:35:37.000Z"
     },
     {
      "title": "دعا لـ\"احترام حق كل دولة باختيار ترتيباتها الدفاعية\".. قرقاش يكشف رؤيته لـ\"هندسة أمن المنطقة\" بعد حرب إيران",
@@ -2526,13 +2530,6 @@
      "source": "BBC عربي",
      "time": "2026-12-16T08:42:18.000Z",
      "seen": "2026-12-16T07:55:36.328Z"
-    },
-    {
-     "title": "آيزنكوت يأمر بمراجعة ترتيبات عائلة نتنياهو الأمنية ويطلب منه إخلاء شقة في القدس",
-     "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxNcWhfM08wY2Jta0ozNEpKZ3pxa0lQMzZwV0Z2RGxNdkQtbnRaNTZHNWVQcVdtZ0JzZjZVRE1NaEM0Y1NabDY3SjFGTnJpNHBJU3NWb1loMm9JT0ptRUJYVndZazR6NXB6N0JVbGxxWll5UXl5ajF5TVRrWlBvbzNmTk5RanY0ODVpeDRtSEQxTGlmeS1tVjAwbExqdTdYR0NwNHFWQ05DN3VVVW5QdXFlQUJ5amVoVWRxSXpTVzlQeEJkSEhxNGxtbFZNYjVwdXp1ZGhTYUZMZVVSLVdSQ2REazMzUVQtNXVha0ktcGw1engtclowNjhYaXhmN2JCdEliN1V2c2cxaExXU3NlQm5QenpmbzRadlB5Zklwdk5aM0ZQWlZDQ0xIMDZzRV9PWHFKNE5ubzZPUC1YU2RUM1h4MXotYUI5TVVuZUFHQXRqLXdMVHFjQVRiOWw2YUw5dnQ3YXk4ejBfakhzOWtsY3I2ZVVMZkdiRUtla1l4RENIbGExbm1CcGU4SDRHUDlTbGIxcWFhVEdfR0NHZkk2Vzg4SDFyQmg4c1laY2VDMUYtcjQweHpiMnh5Yi1xWnBCNVVtTjFNRUN0TmlfOHhFMVhKbXN1bnlwVm1nQUVxUHZtRVQyNklaRHJhVkQzMXNQRkhmV3V2YWEzNTRCcnUwNTFLZmpOOVNxWmFZdVRySHZDWlVYdVdCa2R1aFNEbHhnTG1OUDJOaEd0TlFobzBCM1paREVkU3dHVWw1ODIxeDJjTENVWUNYa0poZ3JTUGZScDVfZ0F1bTN4eUQ1UGNEc3Nxblh3ejkwSUJwaEM2d01DYzFTZzd2TUQ4TEVlbk1zVUNTQlJHekpPdjFJQdIBjwVBVV95cUxOX0MxWkpncS1KbTBwXzZkMWZsQUdtQXN5TlYyR2FmQkJxVjByaWljRk5BQ0xTYnhIMUUzcGhobFJ2WHRfQ3FXMHQwbkRJLVdKYzZFbDBWY0FvXzdMOV9CcDlSOFN6d29qaGhDbkdvU0d5RmdJS1NWYnFZLVg5RzFLNlBObURvdVMwa2FXV3ZBNEg2R1lnWUlFVmxCbndOT1NVbUxqSFZqejVYVWlzM2FkdU8yUGtfcVNYOElOaTh3QUtJSThqYzJLTnFsUVdqOWtBY3dMd3hOWlVKTVk4WFkzV1VDeVRoUTRwYlpuY1RXZUNPX3kxQVdGT1d4a2VqMGg4Y1doXzdrdW9GTENqejhqNFl1QnpUbUtndDlkRFBCR2huZkszc0t1RWJSdWlKNkhLZHE0NWQ1Wm55LXYwdEVEVG5ZQ0RoczI2aEhBbVZHRi1IVlNyMjBsRllONVZ6ajY0YnN2WURoMUxURFpLVzJ3NGZ3YXNtTURCUGVvamZiX09KUjJHSDhJWjZNS2lncWFNSGJDWC15Z1FxVUFrTm0tZ3RMSTlaZHh5c05URkxhY2NlQ2NTbC1PclpDcTZ5SE1PdTEzNkY4RUZqSUhBYjVCX2N3eGEtQmZENUpoNFBJaGpvcHgtRWVSWVZaZ3pmdHhYTHZjQVdJRGI5QU9uaDg4NDJJSG1ueUZYLTVsc0EyOHdCYXBQLXFIeGw2ckhTYVQxWEt3VWVhaUYwb1F3Z0M0bndhYnpJclZzTmxiY2RXbGpKUlpEQzFNRUJUX0xBNm9XcC0tdWFRblNXWF9Wb25Sc3gwZXVUR1NGV0NhR3E5Vlk5UGMtY2plbjREa2R1RTRQRS1hWlA3aVhJT19SNktB?oc=5",
-     "source": "العربية",
-     "time": "2026-12-16T08:10:00.000Z",
-     "seen": "2026-12-16T10:05:36.293Z"
     }
    ]
   },
@@ -2575,7 +2572,7 @@
      "source": "الشرق بلومبرغ",
      "time": "2026-12-16T07:36:19.000Z",
      "seen": "2026-12-16T09:45:36.818Z",
-     "impact": "تُهم خطة تشغيل بطاريات تخزين الكهرباء في 2027 المستثمرين في قطاع الطاقة والمهتمين بستقرار شبكة الكهرباء."
+     "impact": "استهداف تشغيل بطاريات تخزين الكهرباء في 2027 يهم المستثمرين في قطاع الطاقة والبنية التحتية في مصر."
     },
     {
      "title": "جوجل تطلق Lyria 4 لتعديل جزء من الأغنية دون إعادة توليدها",
@@ -2757,10 +2754,5 @@
    "error": "no items"
   }
  ],
- "marketErrors": [
-  "egx30: HTTP 429",
-  "sp500: HTTP 429",
-  "brent: HTTP 429",
-  "eurusd: HTTP 429"
- ]
+ "marketErrors": []
 }
