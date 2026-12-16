@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:45:07.486Z",
+ "updated": "2026-12-16T02:55:07.785Z",
  "minute": [
   "ناقش مجلس النواب المصري مشروع قانون لتنظيم نشاط التطوير العقاري يتضمن إنشاء حسابات ضمان وعقوبات حمايةً للمشترين.",
   "شهدت الأسواق المصرية تحديثات لأسعار الدولار والبنزين والسولار، مع تسجيل تحركات وارتفاعات في أسعار الذهب والجنيه الذهب.",
@@ -10,7 +10,9 @@
   "at": "2026-12-16T02:35:07.374Z",
   "model": "gemini-3.6-flash",
   "key": 4,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-16T02:55:07.785Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5640,
-   "change": 0.26,
-   "asOf": "2026-12-16T02:35:11.000Z",
+   "value": 5648,
+   "change": 0.41,
+   "asOf": "2026-12-16T02:45:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6439,
-   "change": 0.26,
-   "asOf": "2026-12-16T02:35:11.000Z",
+   "value": 6448,
+   "change": 0.41,
+   "asOf": "2026-12-16T02:45:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4834,
-   "change": 0.26,
-   "asOf": "2026-12-16T02:35:11.000Z",
+   "value": 4841,
+   "change": 0.41,
+   "asOf": "2026-12-16T02:45:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45118,
-   "change": 0.26,
-   "asOf": "2026-12-16T02:35:11.000Z",
+   "value": 45183,
+   "change": 0.41,
+   "asOf": "2026-12-16T02:45:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3700,
-   "change": 0.27,
-   "asOf": "2026-12-16T02:35:11.000Z",
+   "value": 3705,
+   "change": 0.41,
+   "asOf": "2026-12-16T02:45:03.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0746,
-   "change": 0.03,
-   "asOf": "2026-12-16T02:44:41.000Z",
+   "value": 1.0747,
+   "change": 0.04,
+   "asOf": "2026-12-16T02:54:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 82.2,
-   "change": -3.04,
-   "asOf": "2026-12-16T02:35:10.000Z",
+   "value": 82.23,
+   "change": -3.01,
+   "asOf": "2026-12-16T02:44:01.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44765,
-   "change": -2.04,
-   "asOf": "2026-12-16T02:45:08.000Z",
+   "value": 44848,
+   "change": -1.86,
+   "asOf": "2026-12-16T02:55:11.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1858,7 +1860,7 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-16T00:45:14.741Z",
+   "at": "2026-12-16T02:55:14.958Z",
    "articles": 2,
    "items": 9,
    "changed": 0
@@ -1882,6 +1884,20 @@
    "title": "مصر",
    "items": [
     {
+     "title": "كندا تدعو سكانها إلى اتخاذ الاستعدادات اللازمة في منازلهم تحسبا لهجمات إلكترونية واسعة",
+     "url": "https://www.vetogate.com/5792274",
+     "source": "فيتو",
+     "time": "2026-12-16T03:52:05.000Z",
+     "seen": "2026-12-16T02:55:07.785Z"
+    },
+    {
+     "title": "اعترافات دجال الإسكندرية بالنصب على المواطنين والاستيلاء على أموالهم",
+     "url": "https://www.vetogate.com/5792199",
+     "source": "فيتو",
+     "time": "2026-12-16T03:48:35.000Z",
+     "seen": "2026-12-16T02:55:07.785Z"
+    },
+    {
      "title": "رضا المنشاوي: سحب الأراضي من المطورين المتعثرين دون آليات واضحة يهدد حقوق العملاء",
      "url": "https://www.vetogate.com/5792223",
      "source": "فيتو",
@@ -1889,24 +1905,10 @@
      "seen": "2026-12-16T02:45:07.486Z"
     },
     {
-     "title": "سعر الذهب اليوم الأربعاء في مصر، انخفاض عياري 21 و24 والجنيه الأصفر يخسر 660 جنيها",
-     "url": "https://www.vetogate.com/5792273",
-     "source": "فيتو",
-     "time": "2026-12-16T03:42:42.000Z",
-     "seen": "2026-12-16T02:45:07.486Z"
-    },
-    {
      "title": "استعدادًا لمواجهة الأمطار والأجواء الشتوية.. رئيس حي منتزه أول بالإسكندرية تتفقد أعمال تطهير شبكات الصرف الصحي",
      "url": "https://www.cairo24.com/2548552",
      "source": "القاهرة 24",
      "time": "2026-12-16T03:34:54.000Z",
-     "seen": "2026-12-16T02:35:07.374Z"
-    },
-    {
-     "title": "ضحكوا علي ومش هسيب حقي، رجب عشماوي يهدد بتقديم بلاغ للنائب العام لوقف مسلسل محمد رمضان",
-     "url": "https://www.vetogate.com/5792271",
-     "source": "فيتو",
-     "time": "2026-12-16T03:32:57.000Z",
      "seen": "2026-12-16T02:35:07.374Z"
     },
     {
@@ -1925,25 +1927,25 @@
      "impact": "تساعد هذه الدراسة الأفراد في مصر على اتخاذ قرارات صحية أفضل بشأن استهلاك المشروبات السكرية للوقاية من الأمراض."
     },
     {
+     "title": "آخرهم مروة عبدالمنعم.. نجوم واجهوا السرطان وخاضوا رحلات علاج صعبة | فيديوجراف",
+     "url": "https://www.elbalad.news/7217544",
+     "source": "صدى البلد",
+     "time": "2026-12-16T02:52:46.000Z",
+     "seen": "2026-12-16T02:55:07.785Z"
+    },
+    {
+     "title": "الفنانة نور الغندور تكشف سر ظهورها بالباروكة لعدة أشهر | فيديوجراف",
+     "url": "https://www.elbalad.news/7217932",
+     "source": "صدى البلد",
+     "time": "2026-12-16T02:47:02.000Z",
+     "seen": "2026-12-16T02:55:07.785Z"
+    },
+    {
      "title": "بسبب ارتفاع الوقود .. شركات طيران أمريكية تطلب دعمًا إضافيًا للرحلات الصغيرة",
      "url": "https://www.elbalad.news/7219318",
      "source": "صدى البلد",
      "time": "2026-12-16T02:41:25.000Z",
      "seen": "2026-12-16T02:45:07.486Z"
-    },
-    {
-     "title": "باحث: الحكم على «راشد الغنوشي» بالمؤبد يضرب مستقبل الإخوان السياسي في تونس",
-     "url": "https://www.elbalad.news/7219276",
-     "source": "صدى البلد",
-     "time": "2026-12-16T02:30:00.000Z",
-     "seen": "2026-12-16T02:35:07.374Z"
-    },
-    {
-     "title": "أحلم بتجسيد شخصية صعيدية.. جيهان خليل تكشف موقفها من «الفيلر والبوتوكس» وتفجّر مفاجأة عن أحلامها الفنية |فيديو",
-     "url": "https://www.elbalad.news/7216690",
-     "source": "صدى البلد",
-     "time": "2026-12-16T02:29:40.000Z",
-     "seen": "2026-12-16T02:35:07.374Z"
     },
     {
      "title": "مواعيد القطارات على خط أسوان - القاهرة والعكس اليوم الأربعاء 16/ 12/ 2026",
@@ -1986,6 +1988,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "قمة العشرين: جهود أمريكية لإنهاء الحرب في أوكرانيا، وترامب يقول إنّ \"الأمر يستغرق عشر دقائق فقط\"",
+     "url": "https://www.bbc.com/arabic/articles/cx1l03jz4pzjo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-16T02:51:09.000Z",
+     "seen": "2026-12-15T18:44:12.132Z"
+    },
     {
      "title": "تعرف على سعر الدولار مقابل الجنيه فى البنوك اليوم الأربعاء",
      "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNV19ZRTlGWi1TRTNwbnVkWGZwLTR1dFVRU3l3dFNBUTFJUHpHcHpNTlpaX3Y0TEdsY1JqSlFabE5fNlRVQ2F3ZEYxSG05Y3huemRpbVJxSzFQOGdzbkFuVGI0eGJIV0xtbDdPdTdPZlBZZUNMT2tiUUpzT3JTX0JtOGVEREp2WlZjbUpwdEd0UkpnUzBkSmctd2JRNG4xTW9ZWGNoQjhfZnF0cXJ4WV8zZFIzSHB2MGtUYnNFcUp4WmxCSDJwVV9LVGt1ZV90VzRxWW9KWEIxZm54YUhIamp2dXFjdmJhUEtsc2JYZ0tXUXpMUW9pY2hLclB3M3dFYlA4TmhqX3E5Zms2djNDV0NVZXZxVWV0R3JkX0RhYlRBTXZncW5IejRrelYwSGFlWGJOMzRrTi1FQWZRSHl2M1dPM1VtdDZ5V0E1N1l3azIzd3lWVUNJTUpiN1V5dEFabXBrTkJrdDBFS0xRZzlmTDA0TzhpQnJhOXNCbThNd0JxRWFwY3ZfdlFqVnBGS1R0VHhnY0pKZm1sb0hyUnBTZEFDcG5RRW9KU19DTG5LUklDRGJkeHpObDh6UEZvcWt6ZVhGTy10dEZiMkJyc0xfUXlPOUlwTlk0RXYxWnVkbEpkUmYxTDNBbVJqM2YxWk5kc3PSAeoDQVVfeXFMT2staGRLUFFxNVFoVGItTXphb3N5dXNkc1Q1dTlFRGd6RDdRQmNNemdFeEtsMFR3RVAzRkpLUU1SdDlPaGR2U0JWaDYzQzdiZ3Fpa3hEdW9rTVlPTFoya1BSSm5RMXBCaHU3U3pRMHNFUkhacExPcVBWYjNUbVR3Y1FTN09BYWpoaTdpMTVxM2JZa0RheE5PVGtxTUcySzc2Wm9BdUNEd3p4MEFySmE0SE5wSU5WcXo4TmMzMGViYVpFdk1Ka2RMX2R3VlV6c0ZMbk1ldkhOallHTzI4M3ZSSlFscWROZHhZSFRBclZZSEw3RnVMLTVhRURyR0ZLUlRLYV8zZHVYRU8yQTF1eW5PNUpodEU4ZUxaR3ptRnBwbExHMFNlVzRkOGdQUHlodnU1UV9xWE5iaDJHdU9LMjBVaFpoclJOZ3kwY2lVZm1rNUtqS2JzVmZ3Y3ltNnpKNVk2NVJYZDRYR2RxdFVjUTZEcmFjOWRTdmdFeEVMMkJ2SHI2a241TW5oTWwzMHJDNVZlZVljODBuSDJENC1NMHBick1fUEdhWGRUbGUwT2ZCOE43TUtRenIzMnc3eDlxLTdlWkwxUVFlZDBic3V3TE84YmQxcl95aDRwLWJ2S0tFVmc3UG1mMk12QjJWdw?oc=5",
@@ -2046,13 +2055,6 @@
      "source": "بوابة أخبار اليوم الإلكترونية",
      "time": "2026-12-15T23:43:11.000Z",
      "seen": "2026-12-15T23:44:31.117Z"
-    },
-    {
-     "title": "قمة العشرين: جهود أمريكية لإنهاء الحرب في أوكرانيا، وترامب يقول إنّ \"الأمر يستغرق عشر دقائق فقط\"",
-     "url": "https://www.bbc.com/arabic/articles/cx1l03jz4pzjo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-15T22:48:58.000Z",
-     "seen": "2026-12-15T18:44:12.132Z"
     },
     {
      "title": "رئيس الوزراء البريطاني يحذر من احتمال وقوع حادث خطير في قطاع الذكاء الاصطناعي خلال أسابيع",
@@ -2206,7 +2208,7 @@
      "title": "عاجل.. وظائف فنادق برواتب تصل إلى 11 ألف جنيه.. التخصصات المطلوبة وشروط التقديم",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5YSEdWX0dEcEF6Wkk4eXZBUTlQWk96c1dsTV9KR05mSmswbUFxaHFlbFJVblNRX3lqSzE1VVlXR3FaZFha?oc=5",
      "source": "جريدة الدستور",
-     "time": "2026-12-16T01:24:29.000Z",
+     "time": "2026-12-16T02:54:29.000Z",
      "seen": "2026-12-15T22:34:31.017Z"
     },
     {
