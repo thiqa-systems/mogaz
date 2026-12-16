@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:54:30.387Z",
+ "updated": "2026-12-16T00:04:30.437Z",
  "minute": [
   "تناولت الأخبار مناقشة مجلس النواب المصري لمشروع قانون جديد لتنظيم نشاط التطوير العقاري وحماية أموال المشترين عبر حسابات ضمان.",
   "شهدت أسواق الذهب في مصر استقراراً في سعر جرام عيار 21 بمستهل التعاملات اليومية.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 4,
   "impacts": 6,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-15T23:54:30.387Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 503; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: The operation was aborted due to timeout; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-16T00:04:30.437Z"
  },
  "markets": [
   {
@@ -33,8 +33,8 @@
    "group": "gold",
    "home": true,
    "value": 5669,
-   "change": 3.51,
-   "asOf": "2026-12-15T23:44:23.000Z",
+   "change": 3.5,
+   "asOf": "2026-12-15T23:55:16.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -43,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6473,
-   "change": 3.51,
-   "asOf": "2026-12-15T23:44:23.000Z",
+   "value": 6472,
+   "change": 3.5,
+   "asOf": "2026-12-15T23:55:16.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -54,8 +54,8 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "value": 4859,
-   "change": 3.51,
-   "asOf": "2026-12-15T23:44:23.000Z",
+   "change": 3.5,
+   "asOf": "2026-12-15T23:55:16.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -63,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45355,
-   "change": 3.51,
-   "asOf": "2026-12-15T23:44:23.000Z",
+   "value": 45351,
+   "change": 3.5,
+   "asOf": "2026-12-15T23:55:16.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -76,7 +76,7 @@
    "home": true,
    "value": 3719,
    "change": 0.79,
-   "asOf": "2026-12-15T23:44:23.000Z",
+   "asOf": "2026-12-15T23:55:16.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -114,7 +114,7 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 172.59,
+   "value": 172.96,
    "change": 2.7,
    "asOf": "2026-12-15T23:25:13.000Z",
    "source": "محسوب من سعر الدولار"
@@ -146,8 +146,8 @@
    "unit": "$",
    "group": "global",
    "value": 1.0763,
-   "change": -0.2,
-   "asOf": "2026-12-15T23:53:43.000Z",
+   "change": 0.18,
+   "asOf": "2026-12-16T00:05:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -156,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 81.75,
-   "change": -3.57,
-   "asOf": "2026-12-15T23:40:36.000Z",
+   "value": 81.74,
+   "change": -3.59,
+   "asOf": "2026-12-15T23:45:05.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -177,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44247,
-   "change": -3.17,
-   "asOf": "2026-12-15T23:54:32.000Z",
+   "value": 44333,
+   "change": -2.98,
+   "asOf": "2026-12-16T00:05:35.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1884,6 +1884,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "بعد ساعات من انتشال جثة صديقه، العثور على جثمان الشاب مصطفى أحد ضحايا الغرق بمركب المعادي",
+     "url": "https://www.vetogate.com/5792248",
+     "source": "فيتو",
+     "time": "2026-12-16T01:01:29.000Z",
+     "seen": "2026-12-16T00:04:30.437Z"
+    },
+    {
      "title": "أمين المجلس الأعلى للأمن القومي الإيراني يعلن بدء إجراءات فك الحصار الأمريكي",
      "url": "https://www.vetogate.com/5792252",
      "source": "فيتو",
@@ -1919,43 +1926,43 @@
      "seen": "2026-12-15T23:44:31.117Z"
     },
     {
-     "title": "تطورات صفقة انتقال هيثم حسن إلى صفوف الأهلي في يناير",
-     "url": "https://www.vetogate.com/5792245",
-     "source": "فيتو",
-     "time": "2026-12-16T00:36:12.000Z",
-     "seen": "2026-12-15T23:44:31.117Z"
+     "title": "مواعيد قطارات القاهرة - الإسكندرية والعكس اليوم الأربعاء 16/ 12/ 2026",
+     "url": "https://www.youm7.com/story/2026/12/16/مواعيد-قطارات-القاهرة-الإسكندرية-والعكس-اليوم-الأربعاء-16-12-2026/7656255",
+     "source": "اليوم السابع",
+     "time": "2026-12-16T00:00:00.000Z",
+     "seen": "2026-12-16T00:04:30.437Z"
     },
     {
-     "title": "60 شركة وعارضًا في معرض أسوان وتوشكى الزراعي .. استثمارات وشراكات جديدة",
-     "url": "https://www.elbalad.news/7219287",
-     "source": "صدى البلد",
-     "time": "2026-12-15T23:53:43.000Z",
-     "seen": "2026-12-15T23:54:30.387Z"
+     "title": "انطلاق امتحانات نهاية الفصل الدراسى الأول بتجارة القاهرة 22 ديسمبر",
+     "url": "https://www.youm7.com/story/2026/12/16/انطلاق-امتحانات-نهاية-الفصل-الدراسى-الأول-بتجارة-القاهرة-22-ديسمبر/7656111",
+     "source": "اليوم السابع",
+     "time": "2026-12-16T00:00:00.000Z",
+     "seen": "2026-12-16T00:04:30.437Z"
     },
     {
-     "title": "الصين تتوغل في الصناعة الأوروبية .. البطاطس والسيارات في مرمى المنافسة",
-     "url": "https://www.elbalad.news/7219284",
+     "title": "استعدوا لتقلبات جوية عنيفة.. أمطار رعدية وسيول تضرب تلك المناطق خلال ساعات",
+     "url": "https://www.elbalad.news/7219171",
      "source": "صدى البلد",
-     "time": "2026-12-15T23:50:38.000Z",
-     "seen": "2026-12-15T23:54:30.387Z"
+     "time": "2026-12-16T00:00:00.000Z",
+     "seen": "2026-12-16T00:04:30.437Z"
     },
     {
-     "title": "طارق مصطفى: رحيل حسام حسن عن تدريب المنتخب جاء لأسباب خارج إطار كرة القدم",
-     "url": "https://www.elbalad.news/7219229",
+     "title": "أيمن غنيم: الحرب التجارية بين واشنطن وبكين تهدد بارتفاع التضخم العالمي",
+     "url": "https://www.elbalad.news/7219153",
      "source": "صدى البلد",
-     "time": "2026-12-15T23:50:00.000Z",
-     "seen": "2026-12-15T23:54:30.387Z"
+     "time": "2026-12-16T00:00:00.000Z",
+     "seen": "2026-12-16T00:04:30.437Z"
+    },
+    {
+     "title": "بعد إحالة 10 عاملين بهندسة الري للمحاكمة.. رسالة تحذيرية من النيابة الإدارية لقاطعي الأشجار",
+     "url": "https://www.elbalad.news/7218500",
+     "source": "صدى البلد",
+     "time": "2026-12-16T00:00:00.000Z",
+     "seen": "2026-12-16T00:04:30.437Z"
     },
     {
      "title": "وزارة العمل تعلن عن 8 فرص عمل جديدة بقنا برواتب تصل لـ 20 ألف جنيه",
      "url": "https://www.youm7.com/story/2026/12/16/وزارة-العمل-تعلن-عن-8-فرص-عمل-جديدة-بقنا-برواتب/7656226",
-     "source": "اليوم السابع",
-     "time": "2026-12-15T23:00:00.000Z",
-     "seen": "2026-12-15T23:04:30.692Z"
-    },
-    {
-     "title": "الخدمات البيطرية: حتى مع التأخير الوقاية من السعار ممكنة بعد عقر الكلب",
-     "url": "https://www.youm7.com/story/2026/12/16/الخدمات-البيطرية-حتى-مع-التأخير-الوقاية-من-السعار-ممكنة-بعد/7617595",
      "source": "اليوم السابع",
      "time": "2026-12-15T23:00:00.000Z",
      "seen": "2026-12-15T23:04:30.692Z"
@@ -1966,13 +1973,6 @@
      "source": "جريدة الدستور",
      "time": "2026-12-15T22:53:46.000Z",
      "seen": "2026-12-15T23:04:30.692Z"
-    },
-    {
-     "title": "ترامب: قمة مجموعة العشرين في ميامي حققت نجاحا تاريخيا",
-     "url": "https://www.youm7.com/story/2026/12/16/ترامب-قمة-مجموعة-العشرين-في-ميامي-حققت-نجاحا-تاريخيا/7657131",
-     "source": "اليوم السابع",
-     "time": "2026-12-15T22:01:00.000Z",
-     "seen": "2026-12-15T22:04:30.620Z"
     },
     {
      "title": "مجلس النواب المصري يراجع خطة التحول للدعم النقدي",
@@ -2202,18 +2202,18 @@
    "title": "وظائف",
    "items": [
     {
+     "title": "عاجل.. وظائف فنادق برواتب تصل إلى 11 ألف جنيه.. التخصصات المطلوبة وشروط التقديم",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5YSEdWX0dEcEF6Wkk4eXZBUTlQWk96c1dsTV9KR05mSmswbUFxaHFlbFJVblNRX3lqSzE1VVlXR3FaZFha?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-15T23:54:29.000Z",
+     "seen": "2026-12-15T22:34:31.017Z"
+    },
+    {
      "title": "وزارة العمل تعلن عن 8 فرص عمل جديدة بقنا برواتب تصل لـ 20 ألف جنيه",
      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxOaXAwTl82ZG9WZ1Z6R21GbFV1ZUZxQmNqSGRpeUtTRkwxX0lRLTBHVktKcy1UMHVEZFFYTUxyZjJVX2dkLUpTQndSbEZITVRQX2tiZUUzRkhaMHp0UkhfakJwcU43ZTZKVW5wYXM1RjkycTQ2a1NJTi1EUk9rdkFodWFwRE1Tc21saWVTZEJnMS1jdlNKaFFwSXBGdldsb2l3b0haUlRhc0xiVG5LUGZWSG0xOGFQLTVQSU5YaTFsYm0ydHRqd3oyZUlCUU1hOVZHVm0zS0dsS2dZRFJYY2M0RGtzVXNlQU1tZHNRLWNMMnJ6RC1FWEh1QkJLOHoyemJiQUtuRDJCc3F0VW5UTHUybDVKZXE2SzZtaEp0VU5aZnhaOEx4Ql9jb04yZU9qS1V3OUlseGpkbVdlRS1rT05wZGlUS3lQSWV2aExwV0NpLVVpX2d4NDM1UXAzbjdnWDBWOHI3Y0U2ODJqdFotelJQa2czRlZnYkdTMlZJMG5qUHZfZGl4Mkx6aFNhaWJfRlVf0gGLA0FVX3lxTE9WTzJmaldWWVRaekxLYWNaTVV0QkdrQTRpQmxPZWRWdUo1blM5U3VOejE3VTVKX2lvTm9tWDREZDZVUmhiQU9QYnhUNE9jWUFjYXl3aFlaQUs1cUk3anBOQ09hTlFCaW5VXzlxMERHb1MxYXp1T3l1aHNsQm81eU54LUJtVVF2NGtPVmZLc2pRQlc4SHIyNDczcWwxZjgyekY0Y1RsRGZTMmVuaFY0NVF3SmY0cWxFcDdoTmpBOGMwN0VscUdIbmJwc2NkZTdFdjhsM3pmcHRNMDlsWklaNDh6cDJTYXQ0c0s1b0U0TkRBb3BQalNua2F5aE9YdllpZWZ5SDRWYmdCaHdxRjlUSDZ6eHlTc1c3ZU5wZnJmdXhJaHdkamM0MXpaRl9tdklxQmtMU0w0OEFBSWgtQi1zeU1KMERuOFRRWHVUdmhzbkRqc2xKTDNGc0hUQnpwdmJ3TjNDckNtb0xFazVHdzRERDV6UjVJeFVuVVo0ZU5YMENLcjJsd28wU0NLMzdz?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-15T23:00:00.000Z",
      "seen": "2026-12-15T23:04:30.692Z"
-    },
-    {
-     "title": "عاجل.. وظائف فنادق برواتب تصل إلى 11 ألف جنيه.. التخصصات المطلوبة وشروط التقديم",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5YSEdWX0dEcEF6Wkk4eXZBUTlQWk96c1dsTV9KR05mSmswbUFxaHFlbFJVblNRX3lqSzE1VVlXR3FaZFha?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-15T22:48:09.000Z",
-     "seen": "2026-12-15T22:34:31.017Z"
     },
     {
      "title": "5 وظائف شاغرة بفندق «نعمة باي» في شرم الشيخ.. تعرف على الرواتب والشروط",
@@ -2434,6 +2434,13 @@
      "seen": "2026-12-15T23:24:31.091Z"
     },
     {
+     "title": "قمة العشرين: جهود أمريكية لإنهاء الحرب في أوكرانيا، وترامب يقول إنّ \"الأمر يستغرق عشر دقائق فقط\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hR2Z5cmpQVlIwNjh3X0JpUnQ2MkY1V2tuUlc5YjFYUEVGX1VhN1lnTWotQW4zelMxZlJjdzJNNmxVdWFjVkdfT3BVaWtSSWNkRjFrMGVYaUZpdUVfZkHSAWNBVV95cUxNOFg3VDQxNDE1eFE0YUVQXzdXUnh3YzhXbmp5OVoxcjNnZkRoWmxZU3B0M19FdV9jelJTYTlqNWFZRlpvNDhaMTd3ZzhKa01iV3JIY083WXAtWkpyRGY0dWtpaDQ?oc=5",
+     "source": "BBC",
+     "time": "2026-12-15T23:17:56.000Z",
+     "seen": "2026-12-16T00:04:30.437Z"
+    },
+    {
      "title": "مجلس السلام: نزع سلاح حماس \"التزام لا يتزعزع\"",
      "url": "https://www.skynewsarabia.com/middle-east/1911482-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%86%D8%B2%D8%B9-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D9%85%D8%A7%D8%B3-%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85-%D9%8A%D8%AA%D8%B2%D8%B9%D8%B2%D8%B9",
      "source": "سكاي نيوز عربية",
@@ -2509,13 +2516,6 @@
      "source": "CNN Arabic",
      "time": "2026-12-15T21:17:04.000Z",
      "seen": "2026-12-15T23:44:31.117Z"
-    },
-    {
-     "title": "ألمانيا.. تمثيل للمسلمين في مجلس الإشراف على مؤسسة WDR الإعلامية",
-     "url": "https://www.dw.com/ar/ألمانيا-تمثيل-للمسلمين-في-مجلس-الإشراف-على-مؤسسة-wdr-الإعلامية/a-80234614?maca=ara-rss-ar-all-1125-rdf",
-     "source": "DW عربية",
-     "time": "2026-12-15T20:42:00.000Z",
-     "seen": "2026-12-15T20:54:30.640Z"
     }
    ]
   },
@@ -2681,6 +2681,13 @@
      "seen": "2026-12-15T22:34:31.017Z"
     },
     {
+     "title": "بعد 4 مباريات بدون فوز.. الاتحاد يعبر القناة ويعود لطريق الانتصارات في الدوري",
+     "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxNTnYxU2JMcDRXQkdqcWNILTlxYS1XdEk3WEhRbW84Q1ZxUUpaczVEbVpxVi1WOEZwYTVSX05CYmQ1eFQxQ1BrVjhreFZfSlIycEhVSW80c3d0SDlzS3NuOTZ4SGUzR0gxN18tdjJBb0pndzFqcDhPaTE2Yi1iNWFzeVNlanJ0MGpaOTNWRS04a2l6ckJWSHNjS0pWWm9iSEFkMkE5cVlzOGNnM21yLWlBREZyelo4eGlTbUZtZy1nZHJ4bVRhaFlqZ1k4NERHTE43dXlqcXA0eWVacnRpRTFJaE04Q2t2OEo5b2k3RXZYcmFjYnVFOUNucWMzWXN5dm1IQ1NjTDNrMGdvdnA3cllZVktWeWtCMzFqQmVPODBYZlFxZWpLYTVGLS10ZzhTV280WlU5Ukg2QkxQd04tb3ZJbmFFSGJhOVBsNlBEbk5iZ2t2WXBLR05vVnFkUWtockpNQ1FNWTI4WU0wSWJfUGRrRmY2aVRUY2N2cF8yZDZHMnd2b0VsaFZtMXFhYVBEUm9NdzYzd3liTFBJam95cFhSeEFwY2NEakZIekd1c19GLXNISkh0dFJWd3NOMTlmdFUtYzkwYThlUlVEZ25wcVQ4akpWQ0pJbTU1VW5UajZFZkMxb3k4cVhsWDRSYndpMGYzVzU1aFhIYUJJMmZNdlZITGZVMnpxcE44ZHJsaVZIWVh1VVFnYUNDRl9iUHo0RGVqSWFFemhvUmp2dmVpVEh0N2h3R19zeTU5M1ZxSUtuYTZpamczWHZUakVuSTFhMGFrenQ40gHYBEFVX3lxTE9uTTlLcmJhRmpzUmpZZEpmTjFaekZhM0xNazk0QUY4OHVySUVCT3hOVF81bC1wZHpHN091V0xvY2JpTm1hZTNseng5a0lFNEV6Rk1ua21CekJBRThJVWRFSlU0UWZCR0xMTkxpYWd1aDBjTjdPMUx0aTRGT1FDZGRVRzZaR1dFSnFhRmItTnlmSXgwUUlvaU1qeXZKTG03NTV2ajhPX2hCb18wdTBqdmNmVVV1Q3RqbkpoM1MxYjBUUERuZXJJZHFjbmcxc05BQWRoajg3V2lqdFM1MmJIaDg0MzduYjlVM0ZxX3g1eDVuSUs5WF9ldTRMekdkeVZmSjlEX29iWm5qUG9LelhZUnFjc0tBczhtcjJBcmxraGxkZERfVXpTd2xKWkpaRTZhcUFNNldCTEJQOTBqaEpyZE1VNmdTaHJYV2dLbGhfUW5zSE5acEo1U0oyaU15ZVhUcXJ4NU05VXZZNGpBc1ZGczRsNi1IRnRiQ0lUUDQzcThqOE40T2JFYXhGZ0VtdlQwX1loUWQySjZkSEE4bDFuaEVLaFhsNl9XQk8xM1NUaGxEdUVxSkNQNXR5ZEp5WWRRaEowY1dlTHlZczU3ZFBBU0w2ZUhxRlFEOWdzUmxNMGxpZWlSd0ZHWk8zTjN3U1V1dDBJdlFkRHFXcDE2dmVTZ2J4VkttbFFWZGU5Q1d5bGpzMlZTc3ZzZ1NMRHVnU0pRYnJQVnFGTGtsc2MyX1diNVlsVktNUkthSUcxY3FPVlVkd0tvVi11aGdjbGpTNy1wNVF3Mkc5RUdpbw?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-15T20:17:00.000Z",
+     "seen": "2026-12-16T00:04:30.437Z"
+    },
+    {
      "title": "سيد مسعد لـ في الجول: حسام حسن شرب من نفس الكأس ورحل عن منتخب مصر بطريقة مهينة",
      "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNeGJIRmJPZjdRSHV1Z3FoMVBfR0J6TjlpLXIxNDBFam01c3FsMlZmZUhqVnhlaUtVS2xyN09LVVFGZFNnRUlLVFgzN1pXb19ORml2OERzckJPYlczWDR6bWVSYWRvYlBFYzEzS3hzUEEwcWlKWXg3cDhsay1QY1BzcmdDOXUzNDhsdzQ5NGVCVjdQbUZfbmpEb1dFeW4walZjblZobGpPWVRBV3ViLTFRMHhTSFVGSkJQdEhWZURibGE1dGJGSWUwWnVDbGFXUV81eVgwNjU3Z09RaE16R0VlS2NiWHhORUxoN3lUMmZLVmJoUzdWZkxwU1Q0MU52QWJ3ZVY5QUszUTlNTWpVMFo1Z2lXSS1iMVY4aWw0NnN2cVdQODRnWHRvbWEwYlN3eDk3SkpaYklqZmJpWUZBSXZzZmFnVmdJbUE5TEpTZG9iSUxBbFd2VVV0OWhfVnc2b0hFNW5hNnUyWHJlT2xpcTNNejFWbF8yYUhWU1A1dWdhTF9RcnZKdmFvdl9ELThzX0UtMGRIOTNjSU5weE4xY25uRTFMallzR1lVaFRkT2Y1V09QRlVZQXRLX25QMUFFWUtmQXM1d053WmZGTW5LNC1JM0ZKZ0VraE9fXzNieU9mMW1abUhFdk1JSlN1cVoyS2xjLXF6OEEybTJNRC1kNlN3RkVJRjBDMXVRd2FJd19RMDNaYW9mUWJuaVFGamdwbWNWZHZEVlJXcjRPTDJwNXExWHp3cEowYmxSQW1nRVRkNWMxMXFvVVVJUEpiSXB0R2fSAdQEQVVfeXFMUFFkbERURnB0QjUtRmU2UE5seEJQVjlwN1RCODF5UHZ0VU1iNzFSUHRoem5rTjJmUklrSm93ZUdNMFFXdTZLeEFKWUl4aW1aVnpkWlJMWXRQVW1pYVpHNzZRMjdTVkYwMzBzalRicjRmcVR2dTd6Zi05WGhWR3B3RmJSNjM5WENnaDFjUzVkRmVzSE5VRFZfdkp2ZzdVdFF4eFljLXFNRHhzUE1qUlMyMDdDN3dRbUdMdWtsbnJNLS1ja0lmYmRpdVZhWUFIaUh4MDJTVE9xQ0R1dllDQy0wNlEzMEctYWNfUTl0ano2YjFkazhpNWg1Q1NESGVtUVZ6NDY3aHNFMFUzSnZzSkRCNGxZOXlPRGJfTXFxbjJ1TFZEMlJERjZpeUtZTGE2aU55M0lOTU1ITklLOFhobTNNeDZhcUhEQ3J5X3o0SlNSRW9VaTMzX2lpZkVRX25UU2N4VkVBZjh0MFh1QmIyU1VBeGNidHR5cWFZQXZhQldIWmtYdWF0V3hNcmx2c3o5WHd3WmR3LThHLXhSSVdCeGY2cjlqZzBNS3pxaVJfQVMyYkgyY0JZY1N2ZEhmcktKUGZUNVViMzVmWjFuWUJTNWpRRGNwd0xxZ0d4d3I5eFRFcTFFR1J3bV9heUl0SHdyZUdWeFY4eHlZTjB5engtdDZCU1lpOXpjQkJaSl9Yc1BtUWZ0MENULUE0TkZFcmlXNzk2dW84RnVJRFE3bFdOcVozYXQtMTZKak9rWlBJTkpLMEVGVkRSdmYzVTBpWm9BaVVvd0VqZDk?oc=5",
      "source": "FilGoal",
@@ -2721,13 +2728,6 @@
      "source": "Kooora",
      "time": "2026-12-15T19:02:12.000Z",
      "seen": "2026-12-15T21:14:30.614Z"
-    },
-    {
-     "title": "إشادة جنوب أفريقية بتجربة موكوينا: كتب التاريخ مع بيراميدز ويهدد أرقام كولر وجوزيه",
-     "url": "https://news.google.com/rss/articles/CBMiowVBVV95cUxPTHN5ckdfbERHaVpMUlR6LW1IUGM3bV90eWlPbm1zb3hlcU13UV9zdWRtMXBWMHJiSmZzeEN1Ymg2ai1KNzViYlMzVGppNmJ2QU9Yd05oNnhCc3VLLW44V2I2bTF3TEF4ZXVKV0JwQ2lCOFJTeU80ejFXeU44QUM1TkV2QkVKRUcwZFBoNzB2MEw2QnJOeWxIcHFldHlfTkQ0SlNieVlkTnQyaUVlTkh1MnMyRFBfTkUxNU13Ymk1akF6ZVYwOVFLSVU5Y2NBU2xTOXBVNFlzNVczeU1DbXpuQXpna1pyNXpxWHlsblNTQ2Z3SmxYR2FBNjZBNFJ2bHZEWWJMS3B3NUdTMktZMmc2ZTRqaTR2RGFfcU1Mak9pS29xeFNCSEQ0UFV3aGlmeUxrcHk4V0dPZmNJdndXV3hGaGVzemRBejJ1VU9wMFhLa1BvdndkdF9OZVVPakFSd0taZWNZaDJiOFhtampRVDU4aVczbUxQYU5ydnpHVllNelBfMFQtdmFFYy1BNTVBOEtwU0NuVUpGNEs1cDBmZXNSZWFXMzNuWE5DNzk3eHJGTDRNbWFrWUZLbGlTRGstLXN0VEdCSnBVRkNzM29ibTNZSDVkc181SnBJelhyVmVRbjU5UDlZRGV5Z21JYlBFU1M0LWZFRE5ySmFNN3NvTFc3RjBVcFVvcHd3RElvTk1fRFFqZGtCS0RodWVoTlZnTHcxdzcwelJXcEc1TFZTSW1ibVJNQTdxNEpkVXhHcXQwWkJ4bjF1cGotV0JZcmdGcnQzdjBxWGZjdl9HVHZ3M293SkROeWZzcmkzRUNNTUxXZXZBTFVtTmtWdXZ2Qi1fTk9WZXMxOFJBOTFWWTlKUFdUMVJzcHJ2Q1RKNVFtLVBOWDRUU2_SAagFQVVfeXFMT3JUUE1PNVlkN1lCNk42REt4Z011NFNMMHZxR3IyWVNwdVdlbG9SQjBPUEh2YlgzMXJmRVR6SkdCT0tYaGx5SGE5LXk4THJiOGx1Y21ZOEk2VzFkU2p4VEU4cXBxMnJPZGZDOUNKaTlIOHp2V25lU3NFcndaajUwQVV1VE1Gei1BRngzbVJNZ0hsQk5LOXRjUzN2WnlGS2c1VGpsT1o3aTUxSGZXWUt3RVc1cUM5TjVBREdTeVI1QktJaW45cTh3b0QyaHBCa3NtaVc3VGlZYUM0YXpEU3NhVGxTLXBSdXJ6S0tPU25JQjZPTlFqblNSV0IzOXJEc25UZjlKNXhwT0N2WnVJS0hCNXZIMVVfUmFaQlJLX294cHc2RHR1T2V4dEdTUmV1ZDFzUVRpNGgwblczd243V2FyYzlNbGktOE5yemRvenFLWE1VZEwxU1JwNnBWNUJEYmVNZHQxLWNfMEp1bnNpTGRyTVZOZGdBd0Nic2J2aDFlUGhBWVd4NnZMQlZvVnViOFZPdlhvbTFlV3kwSFgwMlJ2bUhWODhaaTYxU21WS1hHVDVUZnVrMTFucUVUVlR1WVlpVnU2djZlaHUxRHlyX19aTTl3amNxZjlGTjN6eVN3ZTRBY04xb1g0Wkc1WkJmNlBOOXZaRlVPV0xmQ28tXzg2d2o4SGRJTWhmYWpSd05jS2ZMT1BnZzBRd0U4VVJmcU4yTjloeGJyWmtxVm85M2ZMQmN2Ri1zaVhDdnJYekRoQ2ZBc2pwRUhpelZEQkk0RjdmZ1VNN0ZpVVozem9Gb2pYV25TUE9LT3B2ZS02QVFuN3dvbk92cmVsNmVhZy1odFliNm1OcGZ0WDVPdzViR3VGbWtncFcyc1VzWjhwaFdXc1BBbkV5bVRsTGM?oc=5",
-     "source": "يلاكورة",
-     "time": "2026-12-15T18:46:00.000Z",
-     "seen": "2026-12-15T20:14:30.760Z"
     }
    ],
    "ai": false
