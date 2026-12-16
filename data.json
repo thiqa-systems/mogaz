@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:18:49.264Z",
+ "updated": "2026-12-16T17:28:49.939Z",
  "minute": [
   "أعلنت الحكومة المصرية عن تقديم تسهيلات جديدة للمستثمرين في الأراضي والتراخيص الصناعية وتخصيص أراضٍ بالدولار في ثلاث مدن.",
   "سجلت الأسواق الاقتصادية تدفقات جديدة للأموال الساخنة وارتفاعاً في تحويلات المصريين بالخارج بالتزامن مع تحركات متباينة في أسعار الذهب محلياً.",
@@ -10,7 +10,9 @@
   "at": "2026-12-16T17:08:50.058Z",
   "model": "gemini-3.8-flash",
   "key": 1,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-16T17:28:49.939Z"
  },
  "markets": [
   {
@@ -31,8 +33,8 @@
    "group": "gold",
    "home": true,
    "value": 5552,
-   "change": -2.58,
-   "asOf": "2026-12-16T17:08:42.000Z",
+   "change": -2.59,
+   "asOf": "2026-12-16T17:23:01.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6339,
-   "change": -2.58,
-   "asOf": "2026-12-16T17:08:42.000Z",
+   "value": 6338,
+   "change": -2.59,
+   "asOf": "2026-12-16T17:23:01.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4759,
-   "change": -2.58,
-   "asOf": "2026-12-16T17:08:42.000Z",
+   "value": 4758,
+   "change": -2.59,
+   "asOf": "2026-12-16T17:23:01.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44417,
-   "change": -2.58,
-   "asOf": "2026-12-16T17:08:42.000Z",
+   "value": 44412,
+   "change": -2.59,
+   "asOf": "2026-12-16T17:23:01.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3645,
-   "change": -2.5,
-   "asOf": "2026-12-16T17:08:42.000Z",
+   "value": 3644,
+   "change": -2.51,
+   "asOf": "2026-12-16T17:23:01.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0676,
+   "value": 1.0675,
    "change": -0.63,
-   "asOf": "2026-12-16T17:18:45.000Z",
+   "asOf": "2026-12-16T17:32:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 84.36,
-   "change": 1.43,
-   "asOf": "2026-12-16T17:08:16.000Z",
+   "value": 84.44,
+   "change": 1.53,
+   "asOf": "2026-12-16T17:22:55.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -164,9 +166,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 6930,
-   "change": 0.54,
-   "asOf": "2026-12-16T17:18:47.000Z",
+   "value": 6936,
+   "change": 0.62,
+   "asOf": "2026-12-16T17:33:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 42889,
-   "change": -3.04,
-   "asOf": "2026-12-16T17:18:50.000Z",
+   "value": 42924,
+   "change": -2.96,
+   "asOf": "2026-12-16T17:33:04.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -244,8 +246,7 @@
   },
   "sources": [
    "جريدة النهار المصرية",
-   "alamalmal",
-   "معلومات مباشر"
+   "alamalmal"
   ],
   "auto": true,
   "items": [
@@ -1896,15 +1897,15 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-16T15:31:30.484Z",
-   "articles": 3,
+   "at": "2026-12-16T17:33:10.780Z",
+   "articles": 2,
    "items": 9,
    "changed": 0
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-16T15:31:35.092Z",
-   "headlines": 24
+   "at": "2026-12-16T17:33:15.107Z",
+   "headlines": 28
   },
   "aijobs": {
    "ok": true,
@@ -1935,47 +1936,46 @@
      "impact": "يهم أولياء الأمور والطلاب في القليوبية لمعرفة الإجراءات المتبعة لتخفيف أعباء وتكاليف شراء الزي المدرسي."
     },
     {
-     "title": "رئيس الوزراء البريطاني يحذر من هجوم إلكتروني قد يشل البنوك ويمنع العملاء من الوصول إلى أموالهم",
-     "url": "https://www.elbalad.news/7220093",
+     "title": "وزير البترول يكشف حجم اعتماد مصر على استيراد البنزين والسولار وأسباب زيادة الأسعار",
+     "url": "https://www.elbalad.news/7220106",
      "source": "صدى البلد",
-     "time": "2026-12-16T17:18:03.000Z",
-     "seen": "2026-12-16T17:18:49.264Z"
+     "time": "2026-12-16T17:26:06.000Z",
+     "seen": "2026-12-16T17:28:49.939Z"
     },
     {
-     "title": "الدفاع الروسية: استهداف سفينة شحن تنقل شحنات عسكرية إلى أوكرانيا في البحر الأسود",
-     "url": "https://www.elbalad.news/7220091",
+     "title": "اليونان تدشن أول مصنع للإنتاج الكمي للطائرات المسيرة لتعزيز صناعتها الدفاعية المحلية",
+     "url": "https://www.elbalad.news/7220104",
      "source": "صدى البلد",
-     "time": "2026-12-16T17:15:22.000Z",
-     "seen": "2026-12-16T17:18:49.264Z"
+     "time": "2026-12-16T17:25:35.000Z",
+     "seen": "2026-12-16T17:28:49.939Z"
     },
     {
-     "title": "التضامن: تسليم 382 جهازا تعويضيا لطلاب 24 جامعة مصرية",
-     "url": "https://www.youm7.com/story/2026/12/16/التضامن-تسليم-382-جهازا-تعويضيا-لطلاب-24-جامعة-مصرية/7658195",
-     "source": "اليوم السابع",
-     "time": "2026-12-16T17:15:00.000Z",
-     "seen": "2026-12-16T17:18:49.264Z"
-    },
-    {
-     "title": "تقارير: ميلان يضع اندريك على رأس أولوياته",
-     "url": "https://www.elbalad.news/7220096",
+     "title": "التفاصيل الكاملة حول اهتمام التعاون السعودي بضم نجم الأهلي.. خاص",
+     "url": "https://www.elbalad.news/7220099",
      "source": "صدى البلد",
-     "time": "2026-12-16T17:14:35.000Z",
-     "seen": "2026-12-16T17:18:49.264Z"
+     "time": "2026-12-16T17:24:56.000Z",
+     "seen": "2026-12-16T17:28:49.939Z"
     },
     {
-     "title": "تحديث عاجل من الأرصاد: تدفق سحب ممطرة يصاحبها أمطار غزيرة ورعدية على عدة مناطق",
-     "url": "https://www.youm7.com/story/2026/12/16/تحديث-عاجل-من-الأرصاد-تدفق-سحب-ممطرة-يصاحبها-أمطار-غزيرة/7658199",
+     "title": "جمارك مطار الأقصر تحبط محاولتي تهريب طائرة درون و427 قرصا مخدرا",
+     "url": "https://www.youm7.com/story/2026/12/16/جمارك-مطار-الأقصر-تحبط-محاولتي-تهريب-طائرة-درون-و427-قرصا/7658217",
      "source": "اليوم السابع",
-     "time": "2026-12-16T17:09:00.000Z",
-     "seen": "2026-12-16T17:18:49.264Z"
+     "time": "2026-12-16T17:21:00.000Z",
+     "seen": "2026-12-16T17:28:49.939Z"
     },
     {
-     "title": "وزير النقل: 181 مليار جنيه تكلفة معالجة آثار الحمولات الزائدة على الطرق",
-     "url": "https://www.youm7.com/story/2026/12/16/وزير-النقل-181-مليار-جنيه-تكلفة-معالجة-آثار-الحمولات-الزائدة/7658193",
+     "title": "مصر تسترد أكثر من 5 آلاف قطعة أثرية خلال العقد الماضي وتعزز التعاون مع أمريكا.. أبرز عناوين اليوم السابع غدًا",
+     "url": "https://www.youm7.com/story/2026/12/16/مصر-تسترد-أكثر-من-5-آلاف-قطعة-أثرية-خلال-العقد/7658216",
      "source": "اليوم السابع",
-     "time": "2026-12-16T17:07:00.000Z",
-     "seen": "2026-12-16T17:08:50.058Z",
-     "impact": "يفيد المستثمر والمواطن في الإحاطة بحجم الإنفاق الحكومي وتكاليف صيانة شبكة الطرق بسبب الحمولات الزائدة."
+     "time": "2026-12-16T17:20:00.000Z",
+     "seen": "2026-12-16T17:28:49.939Z"
+    },
+    {
+     "title": "فتح باب الترشح لشغل منصب رئيس جامعة القاهرة الأهلية 26 ديسمبر ولمدة 6 أيام",
+     "url": "https://www.youm7.com/story/2026/12/16/فتح-باب-الترشح-لشغل-منصب-رئيس-جامعة-القاهرة-الأهلية-26/7658214",
+     "source": "اليوم السابع",
+     "time": "2026-12-16T17:19:00.000Z",
+     "seen": "2026-12-16T17:28:49.939Z"
     },
     {
      "title": "رئيس الوزراء يصدر قرارًا بتنظيم برنامج تأهيل الكوادر لشغل الوظائف القيادية بالجهاز الإداري للدولة",
@@ -1999,6 +1999,13 @@
      "seen": "2026-12-16T16:38:28.614Z"
     },
     {
+     "title": "«شهداء لقمة العيش».. قرية المناجاة تودع 7 من أبنائها ضحايا حادث الصالحية بالشرقية",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tTWJqTVZoRmhnOUNHamxtc3c2SUcwLXNiU2loZG9jTURZdmFEalJaTTNyd0tpVU1mazY4TE1jYkxvNS1rcUFoTnhZNE1iSG1fRUtzbGNIN2RNeFd3NDgw?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-16T15:23:00.000Z",
+     "seen": "2026-12-16T17:28:49.939Z"
+    },
+    {
      "title": "مجلس النواب المصري يراجع خطة التحول للدعم النقدي",
      "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPMllSQ21KX1JUbV9EUkRSbVkwTzg0VEZwYk5tUGZDenJXcTE1VlNDNFlnYkpjN3lKQmlUN1hyNlVMaUcya19yZWlObXVwRlJ6UDR3d21feU5Ra2diblBBM25sMDhuRnloejRXTlE5YVlWTHJJMDlrVHFNV3dCTjBfcTBJV2tFdXZ5OFVRZWt3aHdXZFdQR0ozakFtWHFkZnM4UVpFLVJXTkQxd0dXdVlPYktIbFVtNzVMbDNWV0VqcnJyODFzcUhKa3FycjFvWUpnaFBJQ0lwbWdIZTBNcXcwcVgxNEFJa2FDdVJXUkJRUHlicjdPQWlPWlFpa2pjcjY3eUJqQzFpYm1vVHB4S2RrQVZvdWZObnh6VUt0Q25tWEwwNmZVMTRSbHFSM2JWZkhGVTNuLS02bTBZV3M0OEtPQk13ZmJaVzlrT3JheWFIZEpxc2lsNkhETzJLczF2N3ZHd1RRd3FPQzNsOG5CTUxrc2drcmktRWNLVC1Wd2JBNTdXX1p1UnRrQ0pxeUMyaU9rWGp6Wm9aenRZbGVSTmU5Sm1VMmdIdFJDQ0lnRkZ4OThXd2x1Q1FaSG1Tc2xIcWEyNkJQMGJlRU9kdUF4SlcwZU84bUprSDFSazdfUE5Kek1wNlpJWHI5Sno5ZUxaSFU3ZnNhN25yeGlna0JjeGtJaktDd0RiSzFtdHFlVVlaZV9kN2kxOWNQYlBuZWNGRzU5YXVYU0hUS01HZC1WanFnNXh1WUtwU3FLWGNVZnlnbXFTaTJxa2YwXzRqaW1rU0E?oc=5",
      "source": "الشرق الأوسط",
@@ -2011,13 +2018,6 @@
      "source": "بوابة الأهرام",
      "time": "2026-12-16T14:56:00.000Z",
      "seen": "2026-12-16T16:48:29.253Z"
-    },
-    {
-     "title": "«الوزراء» يوافق على مد الدورة النقابية الحالية عامًا.. وإجراء الانتخابات قبل انتهائها بـ60 يومًا",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNWHlmZDFJNXY1Mnl2eVhXYWJnOFlQRjBOV2REZmJCYlVIa1doc2o0RGo5cDRGakpiZHNXVWFHREE5MXFfSmRCRnc5bG1ScDdUSldBaWNDeWZseFBITW5n?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-16T14:52:00.000Z",
-     "seen": "2026-12-16T15:08:29.177Z"
     }
    ]
   },
@@ -2025,6 +2025,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "42.5 مليار دولار في 10 أشهر| تحويلات المصريين بالخارج تحقق قفزة قياسية وخبير يكشف المكاسب",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Id2N1aTJqN1FiQjQ3ay1DZWRfbkJlRm1CcFoxcWNEUlcyMVNvMHg4QWx5bkVtSWg3RlRDVXdpT0JMZW10WF9r?oc=5",
+     "source": "صدى البلد",
+     "time": "2026-12-16T17:21:00.000Z",
+     "seen": "2026-12-16T17:28:49.939Z"
+    },
     {
      "title": "أسعار الذهب اليوم في مصر.. عيار 21 يستقر عند 5820 جنيها",
      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNTHFGQUZPc3duQXR6QjZ6d0tteUEzaExKMXQ5NVI2WFlSemZ4YWkxWTBhVjIwRFNISklOd1kwUV9EcFI0dFZ4VGhVLUJGZlZfdHJNMEVqTTduOElWbUZVb1c1REk5b1NtQWtnOXR5UXhnWlpXOVZvemI1ZVJlZnZzS3YxNkdVUnhQWGU1ODhSTjloQllZRkhZNERJa3lPc0xVTXpaSkRNYndWUzBaN1pFN3dCVUR1RHpncGtLc2V1ZWlUQXVTLUJaMXg2Ry1ib0xGQzhVOGRhbkJZeTRKSE1HRUkzTWNTQUpHQ1BPQ0NaWklmM0Y5eDd3RkI2cmdGUHRkajdlbG4yUFRNX0xpMWhLc2Y2ekpwdFFWUXN5bFFpWjFaWTBzbGppcUpnRU9mWTZCYWFEZ1Y4cGR1cXRDUmliWkNWS1p5anJMd0Q4cG0tQnVWVDMwdFo5Q0czeFhacHJCOE1Jbk5oZ2lqRWd6Yk1N0gHqAkFVX3lxTE14Wmt0NUJfTFltN3k0N1VjcUZucFo3aXd2Z2dMci1UdU1iT0xBMHhrLXU0c3pTWm15eU8wWEJ1UGQxNXV4YjczdGgyYXhiY3ozdEpMVHBPNVI4Yk1UcVJkdm9lSEEyanhJWmZ5OGtPS08zVVZZaW9HSndOYmVMRUVGVmRIZTVHTmluOUtNRWJEcTl1V3NkU3k4dUZ0NDBsZURuazJLcEE4dHBsMk02YklWdEpNSXlnQlRXcXpDVVZLZUNvY2JfV2w3bU9tNFZIZWZmdVl5Nks5ZHBvcFBHWEg5TTBzRzN6X0prR3VyRmlmTm90bzh0MDZaXzA5czM3S0xyTHpzZEV1bGVOaTEyZzlWenk3aWJBQ185NFFIY1FaUGhIM19wZlpZSkhzRjlqb21NQUJ2V29WRWU2T2NBVW5xY0NzVUhwN21TWFd5ZThKQUNkOGw2QVV0a3FNc1c2clYtckl3SGt1azBB?oc=5",
@@ -2123,14 +2130,6 @@
      "time": "2026-12-16T16:02:29.000Z",
      "seen": "2026-12-16T16:08:28.690Z",
      "impact": "تؤثر الخسائر الجديدة لعيار 21 على تقييم قيمة المقتنيات والمدخرات الذهبية للمتعاملين بالسوق."
-    },
-    {
-     "title": "أسعار الذهب في مصر.. فجوة سعرية تتجاوز 250 جنيهًا للجرام الواحد رغم تراجع الطلب",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyRGN1anlTdWFQNVRWZ3dLSExmTER3OU1wUFNkR0cxSEpMY0tWSjJCS2ZrWjNYOEo3aENQaEZWTTA5amxtMkZCTmZOMXRWZ2lRWDZYb1AzWTd4NGlQRklJ?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-16T16:01:00.000Z",
-     "seen": "2026-12-16T16:08:28.690Z",
-     "impact": "وجود فجوة سعرية تتجاوز 250 جنيهًا للجرام يؤثر على قرارات التداول وتقييم الأسعار للمستهلكين والمستثمرين."
     }
    ]
   },
@@ -2463,6 +2462,27 @@
    "title": "العالم",
    "items": [
     {
+     "title": "ماكرون: أول اختبار لصاروخ اعتراضي بتطوير أوكراني أوروبي سيجري مطلع عام 2027",
+     "url": "https://arabic.euronews.com/2026/12/16/freyja-ukraine-russia-macron-zelensky-patriot-missiles",
+     "source": "يورونيوز",
+     "time": "2026-12-16T17:26:38.000Z",
+     "seen": "2026-12-16T17:28:49.939Z"
+    },
+    {
+     "title": "النفايات تتكدس في بيروت... أزمة بيئية تتصاعد على وقع احتجاجات \"حزب الله\"",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261216-%D8%A7%D9%84%D9%86%D9%81%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A8%D9%8A%D8%A6%D8%A9-%D9%82%D9%85%D8%A7%D9%85%D8%A9-%D9%85%D8%B7%D9%85%D8%B1-%D9%82%D8%B7%D8%B9-%D8%B7%D8%B1%D9%82%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+     "source": "فرانس 24",
+     "time": "2026-12-16T17:24:29.000Z",
+     "seen": "2026-12-16T17:28:49.939Z"
+    },
+    {
+     "title": "تقرير: إيران أصابت أكثر من 100 سفينة تجارية أثناء عبورها مضيق هرمز منذ سبتمبر",
+     "url": "https://arabic.euronews.com/2026/12/16/31-sailors-killed-report-iranian-attacks-hit-more-than-100-commercial-ships-since-septem",
+     "source": "يورونيوز",
+     "time": "2026-12-16T17:19:28.000Z",
+     "seen": "2026-12-16T17:28:49.939Z"
+    },
+    {
      "title": "مقتل نجل قيادي في \"حماس\" بقصف إسرائيلي وسط غزة",
      "url": "https://www.skynewsarabia.com/middle-east/1911779-%D9%85%D9%82%D8%AA%D9%84-%D9%86%D8%AC%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A-%D8%AD%D9%85%D8%A7%D8%B3-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%88%D8%B3%D8%B7-%D8%BA%D8%B2%D8%A9",
      "source": "سكاي نيوز عربية",
@@ -2491,11 +2511,11 @@
      "seen": "2026-12-16T16:58:28.447Z"
     },
     {
-     "title": "وزير الأمن القومي الإسرائيلي يتعهد بمراجعة سياسة اعتقال الفلسطينيين وتحسين ظروف احتجازهم",
-     "url": "https://arabic.euronews.com/2026/12/16/israel-golan-conditions-detention-palestiniens",
-     "source": "يورونيوز",
-     "time": "2026-12-16T16:30:29.000Z",
-     "seen": "2026-12-16T16:58:28.447Z"
+     "title": "دمشق تدين القصف الإسرائيلي لمنشأة أممية في جنوب سوريا وإسرائيل تعلن مقتل عناصر نيباليين",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00cWZQTFZaT2NFZm1pMW9jeF80NU13Z1ZQcm1zcVBWVkFDNHQzWkk4N3FDamZBcjZyYTlmQXF6WnNKRGZZMEZhQlhRRFpKOFFYLThqYmNzWUFsVWVSTVHSAWNBVV95cUxORThObVNTclkxald4b21GUng2Qm0xS0w1ZGNpdW9jRXZFbGNOREZjX0JGUlpTc1hWOUJEa2JYRWpBYW1oYUlNb2dpS192YnpETGprS3dMUkZXVnFWN293THlxYzQ?oc=5",
+     "source": "BBC",
+     "time": "2026-12-16T16:44:19.000Z",
+     "seen": "2026-12-16T16:28:28.867Z"
     },
     {
      "title": "مقتل اثنين من قوات حفظ السلام في سوريا جراء قصف مدفعي إسرائيلي",
@@ -2519,20 +2539,6 @@
      "seen": "2026-12-16T16:18:28.667Z"
     },
     {
-     "title": "إسرائيل: ضوء على التغطية الاعلامية",
-     "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%B5%D8%AD%D8%A7%D9%81%D8%A9/20261216-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%B6%D9%88%D8%A1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%BA%D8%B7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%B9%D9%84%D8%A7%D9%85%D9%8A%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-12-16T16:10:04.000Z",
-     "seen": "2026-12-16T16:18:28.667Z"
-    },
-    {
-     "title": "دمشق والرياض تستعدان لتدريبات عسكرية مشتركة.. هل يمتد التعاون إلى جبهات القتال في اليمن؟",
-     "url": "https://arabic.euronews.com/2026/12/16/syria-saudi-arabia-military-cooperation-training-yemen-houthis",
-     "source": "يورونيوز",
-     "time": "2026-12-16T16:00:26.000Z",
-     "seen": "2026-12-16T16:58:28.447Z"
-    },
-    {
      "title": "مجلس التعاون الخليجي يدعو إيران إلى اتخاذ خطوات لبناء الثقة",
      "url": "https://www.bbc.com/arabic/articles/cjkgkeewy1ryo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -2545,13 +2551,6 @@
      "source": "CNN بالعربية",
      "time": "2026-12-16T15:19:43.000Z",
      "seen": "2026-12-16T15:38:28.401Z"
-    },
-    {
-     "title": "دمشق تدين القصف الإسرائيلي لمنشأة أممية في جنوب سوريا وإسرائيل تعلن مقتل عناصر نيباليين",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00cWZQTFZaT2NFZm1pMW9jeF80NU13Z1ZQcm1zcVBWVkFDNHQzWkk4N3FDamZBcjZyYTlmQXF6WnNKRGZZMEZhQlhRRFpKOFFYLThqYmNzWUFsVWVSTVHSAWNBVV95cUxORThObVNTclkxald4b21GUng2Qm0xS0w1ZGNpdW9jRXZFbGNOREZjX0JGUlpTc1hWOUJEa2JYRWpBYW1oYUlNb2dpS192YnpETGprS3dMUkZXVnFWN293THlxYzQ?oc=5",
-     "source": "BBC",
-     "time": "2026-12-16T15:17:44.000Z",
-     "seen": "2026-12-16T16:28:28.867Z"
     },
     {
      "title": "احتفاء إسرائيلي بأول ضيف أوروبي على الحكومة الجديدة",
@@ -2676,6 +2675,13 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "الأهلي يكشف عبر يلا كورة حقيقة مفاوضات التعاون للتعاقد مع إمام عاشور",
+     "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPS2ZZWWNEem9pLWRrTEFqcndyaGE1b29ET3FRTk0xTlRDLVlRRVdLT3JrSjA5Y0p6MUtVcHk5aGVheFlZQm1EWHNycHUzS1NuY1lNX1J0YmNjQXE0czhDSjlZQjBwNWlDc01iVHV6YkJZRnhKVHRQUEpVZG5vWDcxelh6Tmp1bE1yUW54aXlvQ2x6cy1Hc3ZiRUZXei1sNGs4MTViVzlpOS1sakhhZkl0UFQ0aDJrMWVjZDFRUDczOHdDajlUZG9Hc3U4VzZQaEJGaU9rYXhpTE1GTjRKRmh1eThvQ2h3TGhhUkdWWUNTVy1DOVhJaFIzSmFZZ0kzRnoxaTFMYXpDNWYtLS1aeU1VbFJwX090ZGduRnJTNkFyUXkxc3JIVDVWNnViZkZMcG9yMWRDeGNHS2plX19rSGJ5WUR3dFdLUkpnSE15VVc1R1RncFRtajQxRUNCa29teFFHRnRkVjFlS1RNczRfZ2lseC1YNE5iZkFScXpMY2t3TnZyaG16S1VrQm5PZldhbTZ5WFZlc0cwRVR1TVRPZVhjNzdUOFkxeTNtR045b3QzWlZ5MFkxZEhZN2RZOTRqZWljd2lWZUN2dTFwbW5PMDNxNExQUXRHaDBqUjdydURLSFB1amtDZHVaSlhRRHljYndqNGZnT3BuM2xDUnl4MVE0Wk02U042X1pDVzhIZkUyZDZBc25aZXl2TUJSbW9RRnpHd0tMdk55SFJzbExVWVlBekRKY3ltWWxkUGVZVGpfWWRsdw?oc=5",
+     "source": "يلاكورة",
+     "time": "2026-12-16T17:03:00.000Z",
+     "seen": "2026-12-16T17:28:49.939Z"
+    },
+    {
      "title": "ما القنوات الناقلة لمباراة ريال أفيلا وريال مدريد في كأس ملك إسبانيا 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟",
      "url": "https://news.google.com/rss/articles/CBMiugZBVV95cUxQamhUa25UT2poN2YxcVRFOGppS1Q4Y2VscjE5WFFZOHY0ODZBTlhvaXJSOUgtNUR6OWlkQVpkR3c1eTRsMU5obHR2NzhQbEN2eUtCMG1pSkR1c1I0ZEZJLXNvajBVcWdDdHlJSmFIV3pFOTd2el9kQTRQRU9Ga3FteE1pNDhoeGQ2ckQ5WUtjZWpDbjBweUpkeVJBbmxKcVpEOGF3SlVKamVFWU1fTzJlTTFBczJqVmdJMGwxNG1jbHFUa19oYmtWQkJyRjdkREJiWmhHVDlEckpLZjhuRDJ4eFU4QkI3VEhtWVl6MUxPN3ltN2lJUTRfT3g4LWhfV0NsT3UyRzBVcjZzdmlrVFQ5NnpXUnZnMlF0LVl1bm5FYXZ6R2hrbEF4UElvSThjellWQUZTeWNjMEpEa3ZnS1p0SHlCaUxreE1vRWYtQnVGTEZMZlc3eHg5UEVJTTFMM1NBXy1TQm1OOEZtWXRyZk9CVHhiYllrd29uTGhfYTVEY0NERlpuQkVVbE11RDM2ZlJrWGpxd1JLdWozZGNxbDNyRjg2MHBWSzZTNTZwMm91MThrVklKd0I4TzRtODlFZDdxTzd3U0JOOWFJUzREU2VZMU5yc284WG8xdzlYVGFOSjVDTTMtWXlZQXFoQlpzdmV1aFBTQmtiOVNLUDlqakRxYm9oS1NwY0RVeWtRMEtRaXN0aXVrZUd3RTZQTEpfWkVMbGxWVkdrZFJWQm9jUkpBRUN5ZzlrT05ZWFY3QzdFb0FzZWhnT1hGbXgwZ2pXQk9DVm5DcURlWkVLbUc2dzRLWmx1MXlmSk9yT1BEeWFEb0g1dzNHUTJ0UV9lTmxYSEVjalk0dkM3aGg3Zm03T3gyRW95R29LZU5yNDU5LUlpRnZDX0REc0ZnSWFJdXZXb0tTVFJ0ckpDZV9raF9QX2ZnWm03Z1pGU2JfTXQ1eWNoc01RWjNHam50NTFRcHowUmFzendIUFFmOXNzYUVVWHN0M3pyRUQtTGlDMUlZbXBLRnlvY1JxS1pIMVV0OWc4V25waDVXY2pNZ0lXWkdUS0xBbUtMVXVHMjZJeGpIU1pLVDhnSi1vYXc5dTJR?oc=5",
      "source": "Goal.com",
@@ -2758,13 +2764,6 @@
      "source": "Kooora",
      "time": "2026-12-16T13:56:26.000Z",
      "seen": "2026-12-16T15:38:28.401Z"
-    },
-    {
-     "title": "ذهابا وإيابا.. ضربة قوية ليانج أفريكانز قبل مواجهة الزمالك",
-     "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNc3d0cDlOYXYyeUNwdU1Jcm9LZ1NsaDFNcXFla2tKaE9ZYzhJR180a0lqX21XRTdvamFLWWxPaG9xdXVpclZpNTJucHZpX3BoWENPcTlVV3hWLVltVmxWRmNVZWxLZ2lBUm1NMFZRYVpFbERwWVptV1ZpdThBbFdrbTRtZmNUMDg1clBodU93aDNlOUUyendEUVFLM0syeDljcmFjOFRTMURKbDJWLTQ5U2tWaE15WTdTYTk2WW4xZjViZTdDNHdfTTRWLUJ2ZFdvcjJsS1ZlU0xOYXFuZGI3SDRLNXBiUV92SWhPZENoVm9UbU5JVkg1NllWckN3NU9fTHpXQ1p6a0pLMzBOcWVka2NmNDZBR0dtNDlBLVVIQlUyclp4U3VLLXB1NVNvdENrc0lieHVLWHIweXhmLWNuaE10MkpRQ0J5dnNzMi1seDJNdjFMMjVHMzNDUTlaRUgwNGx4bFdDcTNxSVVTZGRJYkttc0xmWHpnanZhSkhrLWoyM0JVNXhaRFBMWVNFTkxXQ3R3RkRVS21naVU0ckRLMzdHZHliRFFBRHF6aXVoWVY5RkZVM3BKaEpXNDNPUFByOFJQd3VaYzNwMVdMTlBnZmhFeVZrMlVYQUN4ZmxCYkxVTWxxd093dFFmZTV6QXNMQ3daT2JvVUJsdW9OWktoLUln0gGHBEFVX3lxTFBfVUhxckI5QWU4VFZFRk5oM0FJdWQ1R3MxT0F6OGk3ak5GdzFQR0t6cnliUHVhWEJVa3RadnVEQ3JvaUNSdUxueWZCTnpzRXlnWGVyVjRocHdTbGotdGlhNFVVdGxqZXRMNzB6UzlUVGcxSEZJYjZwcTBhS3NHdHZtX0Z0UkxjckxneUVoYVdMZzRNTVhPRXdzZEVlalUzUW8tVHBhWk5fMmRiQWJVdUxabERxLWlHOU9oNzUxZ0s4d3RqVjZFQjkwbldOZGtpRDZfVFI4TFhLOHlwYUlOTWFMZUYtU05jaVZaMGJPd0dPb3pRTHd6bFFta2pqdWR0bm5zNHZyREQ0LUFfVEpCRFFqS01CXzdGcnNNZEREVFlnODhGZFViWnpSZnFlbmhMSTBvSkVHZzhVTWY5LXl3aWpubldqLWZWQmpKaW14d0xMU29YSDNmZDlRZTF5WmVqbUM1TUktblB4Q2d0TEtzUDNEUExUYmFpbkUwTnladU8wd0ZfWkU5QVlWZy1jOUVTRnhkcktzRk5GYWxOd0lXYnlMQ3pIWlhHalpia1g3WENwT3VOOU9hak9OMVBuM2JsTVNFbVIweVp4T2V4UmRTRnVVcVI3N1M0dEMxeVJmWlJlZEU1UVpvU1dtNnpfcEpkVlA2aWs1YzVGM2htNFNjWDVRcW5HbTFObw?oc=5",
-     "source": "يلاكورة",
-     "time": "2026-12-16T13:24:00.000Z",
-     "seen": "2026-12-16T14:08:28.485Z"
     },
     {
      "title": "ياسر الرميان يوافق على إنشاء ملعب جديد لنادي نيوكاسل يونايتد",
