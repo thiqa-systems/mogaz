@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:15:08.144Z",
+ "updated": "2026-12-16T02:25:07.639Z",
  "minute": [
   "يناقش مجلس النواب المصري مشروع قانون لتنظيم التطوير العقاري يتضمن حسابات ضمان لحماية أموال المشترين.",
   "تتابع الأسواق في مصر مستويات أسعار صرف الدولار وتحركات أسعار الذهب والجنيه الذهب.",
@@ -11,7 +11,9 @@
   "at": "2026-12-16T02:05:07.667Z",
   "model": "gemini-3.8-flash",
   "key": 3,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-16T02:25:07.639Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5645,
-   "change": 0.36,
-   "asOf": "2026-12-16T02:05:02.000Z",
+   "value": 5629,
+   "change": 0.08,
+   "asOf": "2026-12-16T02:15:07.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6445,
-   "change": 0.36,
-   "asOf": "2026-12-16T02:05:02.000Z",
+   "value": 6427,
+   "change": 0.08,
+   "asOf": "2026-12-16T02:15:07.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4839,
-   "change": 0.36,
-   "asOf": "2026-12-16T02:05:02.000Z",
+   "value": 4825,
+   "change": 0.08,
+   "asOf": "2026-12-16T02:15:07.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45161,
-   "change": 0.36,
-   "asOf": "2026-12-16T02:05:02.000Z",
+   "value": 45035,
+   "change": 0.08,
+   "asOf": "2026-12-16T02:15:07.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3703,
-   "change": 0.36,
-   "asOf": "2026-12-16T02:05:02.000Z",
+   "value": 3693,
+   "change": 0.08,
+   "asOf": "2026-12-16T02:15:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -83,9 +85,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.31,
-   "change": 0.14,
-   "asOf": "2026-12-16T02:10:45.000Z",
+   "value": 58.29,
+   "change": 0.1,
+   "asOf": "2026-12-16T02:20:46.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -125,7 +127,7 @@
    "group": "fx",
    "value": 69.57,
    "change": -0.1,
-   "asOf": "2026-12-16T02:10:45.000Z",
+   "asOf": "2026-12-16T02:20:46.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0752,
-   "change": 0.08,
-   "asOf": "2026-12-16T02:14:46.000Z",
+   "value": 1.0746,
+   "change": 0.03,
+   "asOf": "2026-12-16T02:24:46.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 82.26,
-   "change": -2.97,
-   "asOf": "2026-12-16T02:04:26.000Z",
+   "value": 82.19,
+   "change": -3.05,
+   "asOf": "2026-12-16T02:13:50.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44562,
-   "change": -2.48,
-   "asOf": "2026-12-16T02:15:01.000Z",
+   "value": 44607,
+   "change": -2.38,
+   "asOf": "2026-12-16T02:25:09.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1883,6 +1885,20 @@
    "title": "مصر",
    "items": [
     {
+     "title": "ترتيبات تشمل عائلته، مكتب آيزنكوت يفتح تحقيقا شاملا في أمن نتنياهو",
+     "url": "https://www.vetogate.com/5792272",
+     "source": "فيتو",
+     "time": "2026-12-16T03:24:20.000Z",
+     "seen": "2026-12-16T02:25:07.639Z"
+    },
+    {
+     "title": "أول تعليق من نيرفين فريد زوجة الخطيب بعد خضوعه لعملية جراحية نادرة",
+     "url": "https://www.vetogate.com/5792270",
+     "source": "فيتو",
+     "time": "2026-12-16T03:16:03.000Z",
+     "seen": "2026-12-16T02:25:07.639Z"
+    },
+    {
      "title": "ضبط 14 تروسيكلًا بدون لوحات أو تراخيص داخل جراج عشوائي بالعاشر من رمضان",
      "url": "https://www.cairo24.com/2548588",
      "source": "القاهرة 24",
@@ -1911,39 +1927,25 @@
      "seen": "2026-12-16T02:15:08.144Z"
     },
     {
-     "title": "البابا إبرام بن زرعة، بطريرك الرحمة الذي ارتبط اسمه بمعجزة نقل جبل المقطم",
-     "url": "https://www.vetogate.com/5791995",
-     "source": "فيتو",
-     "time": "2026-12-16T03:01:02.000Z",
-     "seen": "2026-12-16T02:05:07.667Z"
-    },
-    {
-     "title": "عينة واحدة تصنع الفارق، أمريكا تجيز أول فحص دم للكشف عن أنواع متعددة من السرطان",
-     "url": "https://www.vetogate.com/5792269",
-     "source": "فيتو",
-     "time": "2026-12-16T03:00:15.000Z",
-     "seen": "2026-12-16T02:05:07.667Z"
-    },
-    {
-     "title": "بفستان أبيض كلاسيكي .. هاندا أرتشيل بإطلالة أنثوية ناعمة | شاهد",
-     "url": "https://www.elbalad.news/7219285",
+     "title": "مفاجأة الأهلي في يناير .. هيثم حسن يقترب من القلعة الحمراء",
+     "url": "https://www.elbalad.news/7219248",
      "source": "صدى البلد",
-     "time": "2026-12-16T02:12:13.000Z",
-     "seen": "2026-12-16T02:15:08.144Z"
+     "time": "2026-12-16T02:23:37.000Z",
+     "seen": "2026-12-16T02:25:07.639Z"
     },
     {
-     "title": "داليا البحيري تكشف أسرار غيابها عن الساحة الفنية.. وتفتح النار على الشللية واحتكار فرص العمل وأرقام المتابعين الوهمية",
-     "url": "https://www.elbalad.news/7219309",
+     "title": "عامر حسين يكشف سر قوة بيراميدز.. ويُدافع عن معتمد جمال: الزمالك يمر بظروف صعبة فنيًا",
+     "url": "https://www.elbalad.news/7219240",
      "source": "صدى البلد",
-     "time": "2026-12-16T02:04:24.000Z",
-     "seen": "2026-12-16T02:05:07.667Z"
+     "time": "2026-12-16T02:22:21.000Z",
+     "seen": "2026-12-16T02:25:07.639Z"
     },
     {
-     "title": "وليد دعبس: محمود الخطيب «أسطورة مصر في كرة القدم».. ولا توجد شماتة في مرضه",
-     "url": "https://www.elbalad.news/7219254",
+     "title": "محمد طارق: الفوز على الأهلي يعطي الزمالك «متعة أعلى».. ولا أحد يخاف مواجهة فريق بعينه",
+     "url": "https://www.elbalad.news/7219264",
      "source": "صدى البلد",
-     "time": "2026-12-16T02:00:49.000Z",
-     "seen": "2026-12-16T02:05:07.667Z"
+     "time": "2026-12-16T02:20:00.000Z",
+     "seen": "2026-12-16T02:25:07.639Z"
     },
     {
      "title": "مواعيد القطارات على خط أسوان - القاهرة والعكس اليوم الأربعاء 16/ 12/ 2026",
@@ -1987,19 +1989,19 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
-     "title": "أسعار الذهب فى البحرين تواصل الارتفاع.. تحركات الأوقية العالمية تفرض اتجاه السوق",
-     "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxOTlhRN05KWGx2VFpTZnJXU3p4dDhyQk1JLWtqNEx6VURGaEF2dmtNd1AtR3ZGejhObUlSbUZDQ2dySDF5dWFxbHRsZzRxRkVIc0gtM29PdEozSzdEdC0yVElHUGMxWTh1aWRkdWlxTnpMbGI3dElZTkgzTnRWeV80SGZsY1Q5d2d2ZVNHUkd0ZjR5bHptN0JOSjBaUm9Tal9JSlg5azViRzQzX0VuUzdJTHZzUmhxelJIcG9STHpQelp3T3RSYzdKRUJINjF5VE8ycHR5TWVDNWxyclJQdkNjREs2dnV6dFNnWUNQQWdlNm5fWlVkUnNRLWMyMzlVQmhzUE1OSHRLT2VwQ0xmcUxLdHZNTW5zeGN4RzJlYlExUUlZWmJqb1dNZTJld3RFS1JnbE5HMWxRamNILXAtd2h6c3ByV2RZTWsyeTg0MnBqcTNGemZQS2FUbDlRNWRpNkdsV192WUlZUzJGWmhPTUN5bnJ1TXUzMG01MEFaVHJGcHU0bHdfQjNQNjlrVWJkWXFEYzlrZ2NnaTFiNEVMMllJVjRPZzZXYkJWdkdId3k4LS14c19lcV9OcTFZUmNZNk10a3llVUcxendxemxTYlZjbTU2QWdfVEZlRmN0MVFGcWZBa3N2YndkdFJSSGVSRVd3SC1ja0xzXzdkdEZYbTBmQUl0d3BqVGtWT1JySS1yVkl4TGxFQjE0c05pblduQjRTcGpvbzBxa1NGSkJCTHZr0gGqBEFVX3lxTE9tN0dlM01pWmVscTZLczJsMW5KNmJqVzFyX0JSTS16U04yekdOTVFYRzVxcXpSUnd1WEpaMUxqWnJIMFRFaGNNMUx2UmxXNnpMQzUtQWJMcHBkdVhkdXVMN1NfZURQeUFyQWcxM2JoZElHUjBsc0ppcGkyOHZHVUNNeTh2QkJMdVVWamlGdTcxTFNBdGZaeWZ2bU1Ec21Odl9IRlRURXNpZGRLVXFaek1iNV8xWl9rY21PSEo4cjEzRmQ1UXYtRWxmZmc5WlRaWWhmbzBRUi1lUW05ZWFrRk95amZlOG02QWhhazFOcmp3VmN0cXV3M181OU5UelJDZk4zTWNvaFI4SmlKUjdsOGFUaWt2TjVwNlF5ODh2UDJuMkI5ZF9iT1BpVmJiV2ZFMFRNczhkZXBNOHZLeW1YQ056aHpfUzlmbWZvaGZLdW1RUHlaaUxWZXRBQUgwbFMwSkN6NTJIRm9EUU9TM1l5TWM3bTllS1g3QUZEd2ducGR0WG9NQUlQbm92amtLWFpOY0hpWURnLTAwbG50WXJaYkZWTF9qSEgwS3plcTA0UUdfd2JGTWdHMFM2UXJxQnZTMmpvajlGVENrN0NmVVhRU0dEb2ppR2lwbG9DbGV3c0I3V0lHdEFiMHFPZ0hvUjk2dTVUeXhWS29ud2dpRHB5U1lzVFp6aE9DQ0RMY0ZuYlVHVUE2WF9WeUtQRmRSbm80cjNXRDZHNEdETGpB?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-16T02:03:46.000Z",
-     "seen": "2026-12-16T02:05:07.667Z"
-    },
-    {
      "title": "تعرف على سعر الدولار مقابل الجنيه فى البنوك اليوم الأربعاء",
      "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNV19ZRTlGWi1TRTNwbnVkWGZwLTR1dFVRU3l3dFNBUTFJUHpHcHpNTlpaX3Y0TEdsY1JqSlFabE5fNlRVQ2F3ZEYxSG05Y3huemRpbVJxSzFQOGdzbkFuVGI0eGJIV0xtbDdPdTdPZlBZZUNMT2tiUUpzT3JTX0JtOGVEREp2WlZjbUpwdEd0UkpnUzBkSmctd2JRNG4xTW9ZWGNoQjhfZnF0cXJ4WV8zZFIzSHB2MGtUYnNFcUp4WmxCSDJwVV9LVGt1ZV90VzRxWW9KWEIxZm54YUhIamp2dXFjdmJhUEtsc2JYZ0tXUXpMUW9pY2hLclB3M3dFYlA4TmhqX3E5Zms2djNDV0NVZXZxVWV0R3JkX0RhYlRBTXZncW5IejRrelYwSGFlWGJOMzRrTi1FQWZRSHl2M1dPM1VtdDZ5V0E1N1l3azIzd3lWVUNJTUpiN1V5dEFabXBrTkJrdDBFS0xRZzlmTDA0TzhpQnJhOXNCbThNd0JxRWFwY3ZfdlFqVnBGS1R0VHhnY0pKZm1sb0hyUnBTZEFDcG5RRW9KU19DTG5LUklDRGJkeHpObDh6UEZvcWt6ZVhGTy10dEZiMkJyc0xfUXlPOUlwTlk0RXYxWnVkbEpkUmYxTDNBbVJqM2YxWk5kc3PSAeoDQVVfeXFMT2staGRLUFFxNVFoVGItTXphb3N5dXNkc1Q1dTlFRGd6RDdRQmNNemdFeEtsMFR3RVAzRkpLUU1SdDlPaGR2U0JWaDYzQzdiZ3Fpa3hEdW9rTVlPTFoya1BSSm5RMXBCaHU3U3pRMHNFUkhacExPcVBWYjNUbVR3Y1FTN09BYWpoaTdpMTVxM2JZa0RheE5PVGtxTUcySzc2Wm9BdUNEd3p4MEFySmE0SE5wSU5WcXo4TmMzMGViYVpFdk1Ka2RMX2R3VlV6c0ZMbk1ldkhOallHTzI4M3ZSSlFscWROZHhZSFRBclZZSEw3RnVMLTVhRURyR0ZLUlRLYV8zZHVYRU8yQTF1eW5PNUpodEU4ZUxaR3ptRnBwbExHMFNlVzRkOGdQUHlodnU1UV9xWE5iaDJHdU9LMjBVaFpoclJOZ3kwY2lVZm1rNUtqS2JzVmZ3Y3ltNnpKNVk2NVJYZDRYR2RxdFVjUTZEcmFjOWRTdmdFeEVMMkJ2SHI2a241TW5oTWwzMHJDNVZlZVljODBuSDJENC1NMHBick1fUEdhWGRUbGUwT2ZCOE43TUtRenIzMnc3eDlxLTdlWkwxUVFlZDBic3V3TE84YmQxcl95aDRwLWJ2S0tFVmc3UG1mMk12QjJWdw?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-16T02:00:00.000Z",
      "seen": "2026-12-16T02:05:07.667Z",
      "impact": "يهم الأفراد والمستثمرين لمتابعة تقييم العملة المحلية والتخطيط للمعاملات المالية المرتبطة بالدولار في البنوك."
+    },
+    {
+     "title": "أسعار الذهب فى البحرين تواصل الارتفاع.. تحركات الأوقية العالمية تفرض اتجاه السوق",
+     "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxOTlhRN05KWGx2VFpTZnJXU3p4dDhyQk1JLWtqNEx6VURGaEF2dmtNd1AtR3ZGejhObUlSbUZDQ2dySDF5dWFxbHRsZzRxRkVIc0gtM29PdEozSzdEdC0yVElHUGMxWTh1aWRkdWlxTnpMbGI3dElZTkgzTnRWeV80SGZsY1Q5d2d2ZVNHUkd0ZjR5bHptN0JOSjBaUm9Tal9JSlg5azViRzQzX0VuUzdJTHZzUmhxelJIcG9STHpQelp3T3RSYzdKRUJINjF5VE8ycHR5TWVDNWxyclJQdkNjREs2dnV6dFNnWUNQQWdlNm5fWlVkUnNRLWMyMzlVQmhzUE1OSHRLT2VwQ0xmcUxLdHZNTW5zeGN4RzJlYlExUUlZWmJqb1dNZTJld3RFS1JnbE5HMWxRamNILXAtd2h6c3ByV2RZTWsyeTg0MnBqcTNGemZQS2FUbDlRNWRpNkdsV192WUlZUzJGWmhPTUN5bnJ1TXUzMG01MEFaVHJGcHU0bHdfQjNQNjlrVWJkWXFEYzlrZ2NnaTFiNEVMMllJVjRPZzZXYkJWdkdId3k4LS14c19lcV9OcTFZUmNZNk10a3llVUcxendxemxTYlZjbTU2QWdfVEZlRmN0MVFGcWZBa3N2YndkdFJSSGVSRVd3SC1ja0xzXzdkdEZYbTBmQUl0d3BqVGtWT1JySS1yVkl4TGxFQjE0c05pblduQjRTcGpvbzBxa1NGSkJCTHZr0gGqBEFVX3lxTE9tN0dlM01pWmVscTZLczJsMW5KNmJqVzFyX0JSTS16U04yekdOTVFYRzVxcXpSUnd1WEpaMUxqWnJIMFRFaGNNMUx2UmxXNnpMQzUtQWJMcHBkdVhkdXVMN1NfZURQeUFyQWcxM2JoZElHUjBsc0ppcGkyOHZHVUNNeTh2QkJMdVVWamlGdTcxTFNBdGZaeWZ2bU1Ec21Odl9IRlRURXNpZGRLVXFaek1iNV8xWl9rY21PSEo4cjEzRmQ1UXYtRWxmZmc5WlRaWWhmbzBRUi1lUW05ZWFrRk95amZlOG02QWhhazFOcmp3VmN0cXV3M181OU5UelJDZk4zTWNvaFI4SmlKUjdsOGFUaWt2TjVwNlF5ODh2UDJuMkI5ZF9iT1BpVmJiV2ZFMFRNczhkZXBNOHZLeW1YQ056aHpfUzlmbWZvaGZLdW1RUHlaaUxWZXRBQUgwbFMwSkN6NTJIRm9EUU9TM1l5TWM3bTllS1g3QUZEd2ducGR0WG9NQUlQbm92amtLWFpOY0hpWURnLTAwbG50WXJaYkZWTF9qSEgwS3plcTA0UUdfd2JGTWdHMFM2UXJxQnZTMmpvajlGVENrN0NmVVhRU0dEb2ppR2lwbG9DbGV3c0I3V0lHdEFiMHFPZ0hvUjk2dTVUeXhWS29ud2dpRHB5U1lzVFp6aE9DQ0RMY0ZuYlVHVUE2WF9WeUtQRmRSbm80cjNXRDZHNEdETGpB?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-16T02:00:00.000Z",
+     "seen": "2026-12-16T02:05:07.667Z"
     },
     {
      "title": "أسعار البنزين اليوم الأربعاء 16-12-2026 في مصر.. تعرّف على سعر 80 و92 و95 والسولار",
@@ -2457,6 +2459,20 @@
      "seen": "2026-12-15T23:04:30.692Z"
     },
     {
+     "title": "مقتل 10 مدنيين وجندي بهجوم شنه مسلحون في جنوب غربي باكستان",
+     "url": "https://www.aljazeera.net/news/2026/12/16/%d9%85%d9%82%d8%aa%d9%84-10-%d9%85%d8%af%d9%86%d9%8a%d9%8a%d9%86-%d9%88%d8%ac%d9%86%d8%af%d9%8a-%d9%81%d9%8a-%d8%a8%d9%84%d9%88%d8%b4%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%b9%d8%af?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-15T22:58:44.000Z",
+     "seen": "2026-12-16T02:25:07.639Z"
+    },
+    {
+     "title": "ما بعد ترمب.. أوروبا تستعيد صوتها السياسي دون تأثير فعلي",
+     "url": "https://www.aljazeera.net/politics/2026/12/16/%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%aa%d8%b1%d9%85%d8%a8-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7-%d8%aa%d8%b3%d8%aa%d8%b9%d9%8a%d8%af-%d8%b5%d9%88%d8%aa%d9%87%d8%a7?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-15T22:58:37.000Z",
+     "seen": "2026-12-16T02:25:07.639Z"
+    },
+    {
      "title": "قمة العشرين تختتم أعمالها دون ذكر أوكرانيا في بيانها الختامي وخلافات بشأن الذكاء الاصطناعي",
      "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261215-%D9%82%D9%85%D8%A9-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D9%86-%D9%85%D9%8A%D8%A7%D9%85%D9%8A-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%AE%D8%AA%D8%A7%D9%85%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
      "source": "فرانس 24",
@@ -2469,6 +2485,13 @@
      "source": "DW عربية",
      "time": "2026-12-15T22:45:00.000Z",
      "seen": "2026-12-15T22:54:31.154Z"
+    },
+    {
+     "title": "ترامب يدافع عن موقفه تجاه روسيا: أنا هنا لصنع السلام",
+     "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxOaHZWQzBsU0pRY0FBMFZCbkFIYkpJQWJ0STc4b3FoaHY2SlJobzNUT1JjY0dOMUtBU0FBZ1ZDVHh1blBPRGZScllRNl9KWEdVS3k2V1dXLXhYM2ZKMmtReU1hb3htQlhvYS00dFJvM0M2QUFaVTM2LWo2WTlFdzNoRmRoTVRKeDNQTGFIVmphMjNITjJpUTBmckdqeHBMQXoyODJBRExabVZxUFMzRmE3N1RKaWR2QVByTV93a1o1SFRmNEE2ZEkxZDlmZlpObzdpckN4MEFEQ21FdHMxV21PM21QY2pVVUNsZHhPVUlmS2hha3hHWUVUYVF0UU5pRjlINWlZaVZmTjRtUGd1NlpWUzBaU2lWa3plMUFDZDFkT0ktalk5NW5ocEVwVTY0a09HdERlYnphOVdWUkVyaDdndW9STmE4c3VJTHFWeHowcVNWb0JHUVJhTDJzSG1HVk84RVk3TFhxZU9SMUtIOU1UZkNORUlUMzBvNmIzZU9WZkE5Y1g2V2pKY1pYcUo4YnZGZll0SEl3Mk1ieHNMcEQ2TWwzcGR1S1Q2d3hPdmZJZDBOVEhic09fNm5qQ3FySzhQODVYbERCOTE2b1hkUmRiVlRsejRrSFFzdUowclZR0gHjA0FVX3lxTE1iNlNoelNUYTlocU9VbEZvanpXTlJqcVhRdUs4RlZfS2xnZDBDbExsYWRLWUJOcDVKRzdTbkF6cDJEZ016akZyVms2aGNzcWJhblEtdkZpdURBckZHNWc2YzlTc0poZDNlaVpqQVBnclJQQ0I3WWFWUU9BdmJUazZIOFVJVEU0TVZyQUVONTd2c1hWVThBejdvX0tQTXV3Sy04bnplUGVjNlVIZmctVnZmZGhYM19OdDZreVZpTGQ2dXc2YzlVRm43eERYQjY5NkpqUHpqY3hpSm54ZzA4UkN5NUlxSHp1ZTk5WDlnYUdNNFBsaGFSMS1PR2huQXJWN0Y1c0ZvbUNLTmdLZHdBLWVFb2tEd2ZIWmx1Y05UX29Xb3FmWVF4dFVRX1hDajR3bmtsdnE3MUlHNXBlWTZVTmNsa2hHVHJydzhFWFNZanBDaUpJSVNMc0NrcUZ0R29vcW5oLWE5ZjF3dlE5UU85RkYtd0J4SWFtMWVCZHJ0aTZ4bHdzZnBTNm1CNUdkRmVkbTVNVkxrdk1qaVR5bkx3c1dNQjhBeFJjSG9GZmhGZ0RqRTVaLVdGWENCcm9aSmxBVW1Wd2pXQU5iZ0ZqT1NpRmoyZVo2MWhZUHJkU0NzamZGLWM4bw?oc=5",
+     "source": "العربية",
+     "time": "2026-12-15T22:41:00.000Z",
+     "seen": "2026-12-16T02:25:07.639Z"
     },
     {
      "title": "مجددا.. إيران تعلن \"بدء جهود لكسر الحصار البحري الأمريكي\"",
@@ -2497,27 +2520,6 @@
      "source": "الجزيرة",
      "time": "2026-12-15T22:01:37.000Z",
      "seen": "2026-12-16T01:25:08.301Z"
-    },
-    {
-     "title": "فنان إسباني يشيد مشهدا ميلاديا عملاقا يكلل 35 عاما من العمل اليدوي",
-     "url": "https://arabic.euronews.com/video/2026/12/15/spain-giant-handcrafted-nativity-scene-celebrates-35-years-of-work",
-     "source": "يورونيوز",
-     "time": "2026-12-15T21:46:13.000Z",
-     "seen": "2026-12-15T21:54:30.779Z"
-    },
-    {
-     "title": "5 حكام دوليين جدد ومتوسط أعمار يقترب من 38 عاما.. تحديات تجديد الدماء في التحكيم الجزائري",
-     "url": "https://www.aljazeera.net/sport/2026/12/16/%d9%85%d9%87%d8%af%d9%8a-%d8%b9%d8%a8%d9%8a%d8%af-%d8%b4%d8%a7%d8%b1%d9%81-%d8%a7%d9%84%d8%ad%d9%83%d8%a7%d9%85-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-15T21:45:00.000Z",
-     "seen": "2026-12-16T00:55:08.136Z"
-    },
-    {
-     "title": "لماذا لا تنخرط واشنطن مباشرة في مواجهة تهديدات الحوثيين؟",
-     "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxOTEtvN2dqUXc5ZXBLZk56WmRPUkRSNWxLdUNydkVmNnFlSmlzMWZuckNReDZUeVVEMEoyb212Vk5WY0p1bnJlTXVTRjdLT0dqZ2ZLY3ZocXVqeEhFdVpYTnNHa2toU0phX0FRd2NneTRremdTSHFoVGMzZ3kyWjlEWDZVOUc4dFhFdmNiZUhtRUI1cS1pR0k3ZWhLRnVGRnZqa2hESjhoYXJnbkZRc0gyYUlnNEJEWFR5MUlnLWo2SjJQUEdLU2pSeUdhZXB3eFVXZ3FjTjg4UFF4UVhwODBuNkJhTnFFUHRCbTgzY3hzdHF3V3JUZU5mUUVxNFVKd1RjNV9SVm5vcUR2ZGhrMUpDN2wwSXJuck1TY2VKMTA5NjU0VzdhY053Mzdrc0hUVmRubE9vdzJwcVQ4SlM3cXdTN0tKVXc4bjF3VFBQMUx3STJpLTlyMklIa0syQmdsSTRSWTRtVEF0YWNRM0Y4ck1TLXB5SlVYVHA2aV9qM25SOWF1RWUtaUtqcjh1eUxCTmN3UFJnRlNMamZzVkZaTS1iSnRGT0tFRlNmaF9WaHZRdGM5YkVjOVdNa0dJSlVRazdZc3dhajFSTklxc2pFSk1xMVpTYVJJLUxQWFp2ZkQwZ3QyRkdvUWhtZFV0eXpZSGw3SWhhRTVITUdLTHZIM0tuQ0lONDlEVzV6WVpyLXNfT1VRdVJhb1RKUlEtNS1Cd1V4UWdwcFRyVVYtXzNHX0FsNHloS19yRFI2V1dlemU5U3BWRVJaSVV5V3B1elNUNV9HN0dXZFVMdGdrN3RwMjNJ?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-15T21:43:23.000Z",
-     "seen": "2026-12-15T19:44:31.120Z"
     }
    ]
   },
@@ -2733,12 +2735,6 @@
    "ai": false
   }
  ],
- "failed": [
-  {
-   "section": "jobs",
-   "feed": "www.bing.com",
-   "error": "no items"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
