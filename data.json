@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:23:51.532Z",
+ "updated": "2026-12-16T23:33:51.602Z",
  "minute": [
   "استقر سعر الذهب عيار 21 في مصر عند مستوى 5820 جنيهاً بالتزامن مع انخفاض جديد لسعر الدولار مقابل الجنيه قبل اجتماع المركزي.",
   "قفزت أسعار خام برنت إلى 86.18 دولار للبرميل نتيجة تجدد الهجمات على ناقلات النفط.",
@@ -11,7 +11,9 @@
   "at": "2026-12-16T23:13:51.766Z",
   "model": "gemini-3.8-flash",
   "key": 3,
-  "impacts": 9
+  "impacts": 9,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-16T23:33:51.602Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5612,
-   "change": -1.53,
-   "asOf": "2026-12-16T23:13:42.000Z",
+   "value": 5620,
+   "change": -1.38,
+   "asOf": "2026-12-16T23:28:39.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6407,
-   "change": -1.53,
-   "asOf": "2026-12-16T23:13:42.000Z",
+   "value": 6417,
+   "change": -1.38,
+   "asOf": "2026-12-16T23:28:39.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4810,
-   "change": -1.53,
-   "asOf": "2026-12-16T23:13:42.000Z",
+   "value": 4817,
+   "change": -1.38,
+   "asOf": "2026-12-16T23:28:39.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44894,
-   "change": -1.53,
-   "asOf": "2026-12-16T23:13:42.000Z",
+   "value": 44962,
+   "change": -1.38,
+   "asOf": "2026-12-16T23:28:39.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3684,
-   "change": -1.45,
-   "asOf": "2026-12-16T23:13:42.000Z",
+   "value": 3689,
+   "change": -1.3,
+   "asOf": "2026-12-16T23:28:39.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -83,9 +85,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 57.83,
-   "change": -0.68,
-   "asOf": "2026-12-16T23:20:42.000Z",
+   "value": 57.84,
+   "change": -0.67,
+   "asOf": "2026-12-16T23:35:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -123,9 +125,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 69.15,
-   "change": -0.71,
-   "asOf": "2026-12-16T23:20:42.000Z",
+   "value": 69.16,
+   "change": -0.69,
+   "asOf": "2026-12-16T23:35:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0675,
-   "change": -0.63,
-   "asOf": "2026-12-16T23:23:42.000Z",
+   "value": 1.0673,
+   "change": -0.65,
+   "asOf": "2026-12-16T23:38:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 84.9,
-   "change": 2.08,
-   "asOf": "2026-12-16T23:07:47.000Z",
+   "value": 84.98,
+   "change": 2.18,
+   "asOf": "2026-12-16T23:17:49.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44081,
-   "change": -0.35,
-   "asOf": "2026-12-16T23:23:51.000Z",
+   "value": 43878,
+   "change": -0.81,
+   "asOf": "2026-12-16T23:38:47.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1929,24 +1931,31 @@
    "title": "مصر",
    "items": [
     {
+     "title": "دمجلس الأمن الدولي يفشل للمرة 11 في اختيار أمين عام جديد للأمم المتحدة",
+     "url": "https://www.vetogate.com/5792960",
+     "source": "فيتو",
+     "time": "2026-12-17T00:26:32.000Z",
+     "seen": "2026-12-16T23:33:51.602Z"
+    },
+    {
+     "title": "مهند يكسر صمته بعد سخرية رونالدو من مظهره: لم أتوقع هذا التصرف من نجمي المفضل",
+     "url": "https://www.cairo24.com/2549281",
+     "source": "القاهرة 24",
+     "time": "2026-12-17T00:26:25.000Z",
+     "seen": "2026-12-16T23:33:51.602Z"
+    },
+    {
+     "title": "وزارة الطاقة السعودية: الهجوم على محطة لتوليد الكهرباء في جازان لم يسفر عن إصابات",
+     "url": "https://www.cairo24.com/2549277",
+     "source": "القاهرة 24",
+     "time": "2026-12-17T00:24:07.000Z",
+     "seen": "2026-12-16T23:33:51.602Z"
+    },
+    {
      "title": "انهيار جزء من سور عقار في السنبلاوين بالدقهلية دون إصابات",
      "url": "https://www.cairo24.com/2549279",
      "source": "القاهرة 24",
      "time": "2026-12-17T00:22:51.000Z",
-     "seen": "2026-12-16T23:23:51.532Z"
-    },
-    {
-     "title": "القائم بأعمال السفير الأمريكي في القاهرة: خطة ترامب للسلام في غزة لم تكن لتنجح دون مصر",
-     "url": "https://www.cairo24.com/2549275",
-     "source": "القاهرة 24",
-     "time": "2026-12-17T00:22:35.000Z",
-     "seen": "2026-12-16T23:23:51.532Z"
-    },
-    {
-     "title": "شركة نقل أموال بالعجوزة تتهم أحد موظفيها باختلاس 575 ألف جنيه",
-     "url": "https://www.cairo24.com/2549273",
-     "source": "القاهرة 24",
-     "time": "2026-12-17T00:20:20.000Z",
      "seen": "2026-12-16T23:23:51.532Z"
     },
     {
@@ -1964,32 +1973,25 @@
      "seen": "2026-12-16T23:13:51.766Z"
     },
     {
-     "title": "استشاري يكشف أسباب الإصابة بالتهاب العصب البصري وأعراضه",
-     "url": "https://www.vetogate.com/5792933",
-     "source": "فيتو",
-     "time": "2026-12-17T00:00:39.000Z",
-     "seen": "2026-12-16T23:03:51.921Z"
+     "title": "هجوم يستهدف محطة كهرباء في جازان بالسعودية.. وانقطاع التيار عن عدد محدود من المشتركين",
+     "url": "https://www.elbalad.news/7220429",
+     "source": "صدى البلد",
+     "time": "2026-12-16T23:31:09.000Z",
+     "seen": "2026-12-16T23:33:51.602Z"
     },
     {
-     "title": "أزمة مالية تهدد رحلة الزمالك إلى تنزانيا.. والطائرة الخاصة تكلف النادي 160 ألف دولار",
-     "url": "https://www.elbalad.news/7220425",
+     "title": "غياب الجزائري عبد الرحيم دغموم لاعب المصري عن مباراة الفريق أمام الجونة",
+     "url": "https://www.elbalad.news/7220428",
      "source": "صدى البلد",
-     "time": "2026-12-16T23:19:20.000Z",
-     "seen": "2026-12-16T23:23:51.532Z"
+     "time": "2026-12-16T23:30:44.000Z",
+     "seen": "2026-12-16T23:33:51.602Z"
     },
     {
-     "title": "بيراميدز يرد على أزمة السوبر: عايز أواجه المصري وأبعد عن الأهلي والزمالك",
-     "url": "https://www.elbalad.news/7220423",
+     "title": "أمير هشام يكشف تفاصيل لائحة كأس السوبر المصري.. ومفاجأة في مواد التنظيم",
+     "url": "https://www.elbalad.news/7220378",
      "source": "صدى البلد",
-     "time": "2026-12-16T23:18:27.000Z",
-     "seen": "2026-12-16T23:23:51.532Z"
-    },
-    {
-     "title": "إسلام الكتاتني: الإخوان تنظيم مناوئ للدولة وليس فصيلا معارضا",
-     "url": "https://www.elbalad.news/7220366",
-     "source": "صدى البلد",
-     "time": "2026-12-16T23:11:00.000Z",
-     "seen": "2026-12-16T23:13:51.766Z"
+     "time": "2026-12-16T23:30:00.000Z",
+     "seen": "2026-12-16T23:33:51.602Z"
     },
     {
      "title": "رئيس نظافة الجيزة يكشف خريطة تطبيق المنظومة الجديدة.. الهرم البداية",
@@ -2006,11 +2008,11 @@
      "seen": "2026-12-16T23:03:51.921Z"
     },
     {
-     "title": "أخبار × 24 ساعة.. التموين: تثبيت أسعار السلع الأساسية حتى نهاية شهر رمضان",
-     "url": "https://www.youm7.com/story/2026/12/17/أخبار-×-24-ساعة-التموين-تثبيت-أسعار-السلع-الأساسية-حتى/7658469",
+     "title": "برودة شديدة ليلا.. درجات الحرارة اليوم الخميس 17 ديسمبر 2026",
+     "url": "https://www.youm7.com/story/2026/12/17/برودة-شديدة-ليلا-درجات-الحرارة-اليوم-الخميس-17-ديسمبر-2026/7657962",
      "source": "اليوم السابع",
      "time": "2026-12-16T22:00:00.000Z",
-     "seen": "2026-12-16T22:08:50.003Z"
+     "seen": "2026-12-16T23:33:51.602Z"
     },
     {
      "title": "مدبولي: صندوق النقد يشيد بتقدم مصر في استقرار الاقتصاد",
@@ -2070,20 +2072,20 @@
      "impact": "يساعد المتعاملين في السوق على متابعة أسعار صرف العملات قبيل صدور قرارات اجتماع البنك المركزي."
     },
     {
+     "title": "سعر الدولار اليوم الخميس 17 ديسمبر 2026 فى البنوك.. استقرار العملة الأمريكية",
+     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNSmtjM1BGUnNsRnROX21nTE9OTVNQZ0FQWGYxcl9JVDV6VmJvbDJja01MYW0yUFdrTW1YZFV1U0ZZV1VXdGoxay1sSU1SUlZQX2lNTnhkaDhzMXVQdUtjR3lyZllyc0R2VjdRcjF2VG1EOHJ2dXhrVlhVOGN3QzVTRWxBYXZLTENXcWc1WDh1T0VsVWtUa2tSZ1lxUnJFVHF5LVI0NndrYlBJSHRxNVpQQzdhdWdLVXp1R3Mtd25EWDZaWXBRSkRWS3FSZ1VZVGdfQXhoeVhjckd3RzNJMXl1TkctUWJUeF9Sd2VXa0NRXzBrR09BQjlNQ3RYMUZaRTdXT002alJscTFyaWZjckJ6WWNCNXVQQ19FME5aLTdpRnFCbkN2RXBqMFJwU1hKQkIxY0VyUGMtUHZnV3oyN3ZERE5uWTNSSDZEWjc1NkY4UnVlaThZSGw1OUpNTXAtN0lwQnFQREZnd1pPZHJuNTQwQnFZT3Q3RER2eWdTWllfZmRIcEQ0VUpKcGt6aDk4d2pETEdGZm95MTB0QzJYZk9WTXF1NWl5NWhFejk4SGM5Ym85eXpGWmRocDVlY1R4LXfSAboDQVVfeXFMTmFBTnAzSi02dDlRODhuOGNjMG5DNXhnM2dQUzd1Y3Vwbl91SmVkRzJsR24zLWlSLTdiWXo0eFZ6QUtmdnBoRnowa244Z3lDYkR6ZVB4RUVKTUxybGxZYndqQkJ0TDRnQXpFZk9YNXJLT21MWmJhMzVVc0ZNd21GQWx6ZjhsaU9vRlVBS1lBX2ZKSmdaaTBDMk1RRFNja0duWTZRVk83Qkd6aHNNTHc4NGRGWm83MDZadkE1V29ZRUFwT09KVHBNTHdKZVBnTXVSczZXTVl1ZmhFdFJydkRrMXh0bFV3NFNxZWZpQl9rOUprMjZMd3lFcmpYTUlqRVAtaTJCMFNuc2lyM1VfMkY4YUF4dnhzWmNCWE12T0tEVC1abEd2YXRLZVVZd1RKMWZxd3JTeFdTZW8zVFpUY3ZucGcyUHQyaGExLTFSWEJwVXloZXEzcVNXeXF4Q1RscFJ5LWpKdHBTb3dmNFBEdUs4aV9iYUlHS0o4bk44b3ltTEhORy1EajdfeFJ5bzlQdWVFeXdTWV9QN000Ql9OZVA0LTY1SjdZdEdYQU90ZnBhRElLeUtINHFYZTJ5Zw?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-16T22:03:39.000Z",
+     "seen": "2026-12-16T22:08:50.003Z",
+     "impact": "يفيد المتعاملين في البنوك والأفراد بمتابعة حركة استقرار العملة الأجنبية مقابل الجنيه المصري."
+    },
+    {
      "title": "رسميًا بعد الانخفاض الجديد.. سعر الدولار مقابل الجنيه المصري اليوم الخميس 17 ديسمبر 2026",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MSGFMLXBZUDN4bU5nd2Y5RVhKVUN0aGxRUVBObmpGVGNKRUduSklfWUoyTXpQWWpES2pObEpBR1BnYUwxaDd5WUpQQnFmV3hXREZnbmQybm5QSDA1LVIw?oc=5",
      "source": "المصري اليوم",
      "time": "2026-12-16T22:02:00.000Z",
      "seen": "2026-12-16T22:08:50.003Z",
      "impact": "يهم المستوردين والأفراد لتقييم تكلفة المعاملات بالعملة الصعبة بعد تسجيل انخفاض جديد في سعر الدولار مقابل الجنيه."
-    },
-    {
-     "title": "سعر الدولار اليوم الخميس 17 ديسمبر 2026 فى البنوك.. استقرار العملة الأمريكية",
-     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNSmtjM1BGUnNsRnROX21nTE9OTVNQZ0FQWGYxcl9JVDV6VmJvbDJja01MYW0yUFdrTW1YZFV1U0ZZV1VXdGoxay1sSU1SUlZQX2lNTnhkaDhzMXVQdUtjR3lyZllyc0R2VjdRcjF2VG1EOHJ2dXhrVlhVOGN3QzVTRWxBYXZLTENXcWc1WDh1T0VsVWtUa2tSZ1lxUnJFVHF5LVI0NndrYlBJSHRxNVpQQzdhdWdLVXp1R3Mtd25EWDZaWXBRSkRWS3FSZ1VZVGdfQXhoeVhjckd3RzNJMXl1TkctUWJUeF9Sd2VXa0NRXzBrR09BQjlNQ3RYMUZaRTdXT002alJscTFyaWZjckJ6WWNCNXVQQ19FME5aLTdpRnFCbkN2RXBqMFJwU1hKQkIxY0VyUGMtUHZnV3oyN3ZERE5uWTNSSDZEWjc1NkY4UnVlaThZSGw1OUpNTXAtN0lwQnFQREZnd1pPZHJuNTQwQnFZT3Q3RER2eWdTWllfZmRIcEQ0VUpKcGt6aDk4d2pETEdGZm95MTB0QzJYZk9WTXF1NWl5NWhFejk4SGM5Ym85eXpGWmRocDVlY1R4LXfSAboDQVVfeXFMTmFBTnAzSi02dDlRODhuOGNjMG5DNXhnM2dQUzd1Y3Vwbl91SmVkRzJsR24zLWlSLTdiWXo0eFZ6QUtmdnBoRnowa244Z3lDYkR6ZVB4RUVKTUxybGxZYndqQkJ0TDRnQXpFZk9YNXJLT21MWmJhMzVVc0ZNd21GQWx6ZjhsaU9vRlVBS1lBX2ZKSmdaaTBDMk1RRFNja0duWTZRVk83Qkd6aHNNTHc4NGRGWm83MDZadkE1V29ZRUFwT09KVHBNTHdKZVBnTXVSczZXTVl1ZmhFdFJydkRrMXh0bFV3NFNxZWZpQl9rOUprMjZMd3lFcmpYTUlqRVAtaTJCMFNuc2lyM1VfMkY4YUF4dnhzWmNCWE12T0tEVC1abEd2YXRLZVVZd1RKMWZxd3JTeFdTZW8zVFpUY3ZucGcyUHQyaGExLTFSWEJwVXloZXEzcVNXeXF4Q1RscFJ5LWpKdHBTb3dmNFBEdUs4aV9iYUlHS0o4bk44b3ltTEhORy1EajdfeFJ5bzlQdWVFeXdTWV9QN000Ql9OZVA0LTY1SjdZdEdYQU90ZnBhRElLeUtINHFYZTJ5Zw?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-16T22:00:00.000Z",
-     "seen": "2026-12-16T22:08:50.003Z",
-     "impact": "يفيد المتعاملين في البنوك والأفراد بمتابعة حركة استقرار العملة الأجنبية مقابل الجنيه المصري."
     },
     {
      "title": "هل يواصل الانخفاض؟.. آخر تطورات أسعار الذهب اليوم الخميس 17 ديسمبر 2026",
@@ -2193,10 +2195,10 @@
     },
     {
      "title": "آخر تطورات مشروعات «سكن لكل المصريين» والإسكان الأخضر بالعبور",
-     "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxOdWluNWNwTXhOUTFvdWh4SUswOHNYazZ4YmVfSldrX0VjcHRlRWx3bGVaRENPXzBUbUk5Uk1xZ2pveE41MEt4MS1KblJPa2RTYVJfcmdkSU1MUDFrSHlxbTZ5Ty1zcEd4RUxRd19vUzdudHJ2VW0zUElvOWJaenAxcjdFdUluZVo4cXdjOWFxNmpJY0pqaWNPdmRBa3FndENRUUczVjNMOFVFbTdXeW5rNUp5cTBEeDJ4RE5CalRvTnZtVmNEREVlaUVyMG4xUV9lZzA2QWVwT1QxbDk5SHV4amJDR181UjFySURpMkgzbjNsQ0JDMkZqbDY2LVJkSEp3WTd2dm1GSWtiNzRLYmdrdHM3eXdpbnFBb3lFWDBpRWE1WElGTmhYNDJlbXdNUUp2cHdRR1l5NlFZMjNlQXo0RFBUTjRuc00xQWhHa3NxU3pJZWVmeGhpbEZ5cnk4RUZvcVNZNG1VVXpDdXR3NGl4Q1MwQUhPNDZQUnhUcjFGVTExZng0ekloWUsxNmEtU3h4VHdpa3JCNVlvZ3pqSkhSYzBldjRCOG8wYjhIN2l2NjZRektGNE5lSURTdXB4SnFLM1VwYlF5UkJlc0ZjaTdVNlhFZmV2SUJyR1NfMm1TUTNPVVppX1hGZ3k0a295c3dMRWk5eTMzYUJITG5TdGR3djZiMHAybjZTcGc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPZmVJSkpfQnlZejQ4S2lYTDI1YzJOQ2d2Z3pmUzgtdWlUREJZOC1vOEhQOGpzUFdhOVV4UWkydEVPeVdVSXMwaUltTkh3ZEhoU1gySmpJbWd1Y3N3ekJWbDJBRG14b1VpUXA4N1VlbTVRa1pscnMxc1JCS2hBQUp1WVBYU2FOaEFhbWNRTE4tVW0yNFRuaXpENVBvUG1zc2Zob0JhazFKWGZBazZpMU1iYThrWi1zbEdNd0lvUm91OXVza1Jxa1hHRWJOR19mMzAyeEU2aXBkMzA0X2tKN3Y5b3NVUmJWNTFicWVic21MX0g4YXpZRHhUS2hMelRaeWYzaXZpN1JCU2d5MUVDbUduSG1qbWNIZGNsb3JQOUw4YWdmVHVQQTBPUHdkMWFUWWVtbnZNY2EwSVcyTkNKbEtwell2OUVGNTkwYkNWbDZXNklkSjduMVV6bnk5Q3dYbWxUWUtzanNQcjVhY3h4ZEl3bVRTaWhyaUM2NFR1MGxUUEZKWXpwSUxYZXZkU1JVaHpUaEM3X0VVZFE5aUw4Z3JoTEhEOFIzV3A1TUIyUTdZaXIwMjNITDZMWnMtSmFpdGs0ckxWSzZXQjNsN2dNc2NJeFNCdVowa1hISTR4Q2g2ekVhTi12UzZlWm0zTW1EenRrdEFHenNENk9lYkZiNkVNY1dmVGF1dFEtVXJxTm0wTQ?oc=5",
      "source": "الجريدة العقارية",
      "time": "2026-12-16T17:31:16.000Z",
-     "seen": "2026-12-16T23:23:51.532Z"
+     "seen": "2026-12-16T23:33:51.602Z"
     },
     {
      "title": "أول مشاريع الإسكان الاجتماعي بالشراكة مع القطاع الخاص",
@@ -2674,6 +2676,13 @@
      "seen": "2026-12-16T16:38:28.614Z"
     },
     {
+     "title": "تطور جديد بشأن رحيل فان دايك إلى برشلونة في الشتاء",
+     "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxPR1I1WGxOWXh0ME8yQXZiVnlmMnBoSFM3Y0RVWlhvZm1HVktVYnlRUTVyb0RDeXZPYmR3V2U3OVZiNkFodUNXZHZFUTdKLTZPdmR4NUlVSlREYzVvdnRKSUVVemZCYWFtUnlxNkJhc2p2d3UwbWs4cE16dW8wN1M2SFVCRzNlOEZvOW9rRE5CdmN4akpYYjJSNU9BNEFiYlRGQi0xMzI5UjJIVUNKY2c1WE11NHowSG5FX2ozb1NFeUwzYTM5VmQzRFJFd1pHMDVIVWhuNHBzMnM0Wklqb09vOGZHbG1CSEdDam1BakRkaDZXOTRfWFkxaG5JU20zZHIzeWlvamV0TkFfajhEOHhPdFFEVWxqQlFVVEVrMzZLVUt4dl9wR0lXa3VSWV81WUtSTjNpWGU2eEdjdkFScVVMZEY1MkliNHlhbk1RSDF1NGtOanhNLWhEZF9CWm9FZl9DN1BoRUJJSXJWb01nQkdfU19zRzFiSWxZV0NHTk5RY2oxYlU2NENwNEtWcFNiQXpPUW03OWZxc2I0eUY3V1RwRHh5cVJ1NW4tYU0wWndJXzI1bGNkdjJ4S0c5ZnFSeVdKaEZvYkF6NUhHTXFZVk5uVWI0LWRuSkFoTEhVOUF3S28wSXdZamNqUk5vV0JfRERzVk1fdlhVNDNSazg3WEVZSm1MbTZkRHprN2hxME0xbXVmWWNQTFE?oc=5",
+     "source": "Kooora",
+     "time": "2026-12-16T22:51:02.000Z",
+     "seen": "2026-12-16T23:33:51.602Z"
+    },
+    {
      "title": "بالفيديو: ليلة تألق مونيوز.. ليفربول يلحق بمانشستر سيتي في كأس الرابطة",
      "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxORWJ1a050TUc2U2xjVVlKenpjWnh3aC1JZUluTkxULXd6emFVbFBzTmlpalJ5WnMyc2hLTzlxR2l6X3pyeEFGeklWMHNTZU0tcG41TXV5UjdEcnV1QXM2QkdBb1Fzc0hxUGZYdFJ2Rnl5VXdkamd0UFNrNGxiRXZmcVpSX0EycUNGOUVnb2tMTTl2S0EtWWcyZ0hOWm5MVjVEbUFBQzVucHF0Mk9aTTBxc1pRM2xzSzN4UjRUSWtSLVFSMzJ1cE02WnNvQ2dDTnZRakJ6ZXcxdHBGZVZROGxIdmtjUlJFak9Mel9nSWQ2SFFVSmZWa2RaY3J6M05MbkpoUnpJZkpwRnZqRzNfZlFvSmJBVTE4azZJNTEtS3p5N19xd3VGTGYtWVo1SktXc2lkcUtEX0E2UURJcmFjR0FMRkNXeTRpWlJDWUVzLUcxUHUzOHM3cXRNSlBTWS0zNlZlQlRabjVFLTI0Q2o5TUhMb1U1ZjV4RkhnZXRVdi1JVWk5eW4yOUZmOFhkU1ctOHI4aWdvNmFsNmlXY3cyUTJRSGFjYXZlemxRYkRjYmFiX2dyWFl5U080V0FXTFVXbW9Jc2laQm9mc2FHeFByVmFRR2daS1NOaExOazM2WHVTT29jZmo0Z2xzRHpDbkZqOGcxOTNrZ1BTanhMSTJmX0V4ODlFdmJOdGV6WGlqSE5yZlU1dVA1eXlvalBpQjFCY2lyVmdWVVlnTjV5Z0dpTjRvWjF6QUdOazR2aWtlNE4ySHdMQVM1aG1DUTBJZkcxRUY0SEplZkxMaTJNRGNhUE9WcVdDWDdUNHNfbFFEa3kwRDRFUndPdVc5dGVhNDBSdnNla2pOcGV6cTZfOXZjN2ZxNHlDOU12RjJy?oc=5",
      "source": "Kooora",
@@ -2700,13 +2709,6 @@
      "source": "Masrawy",
      "time": "2026-12-16T20:58:32.000Z",
      "seen": "2026-12-16T23:03:51.921Z"
-    },
-    {
-     "title": "قبل السوبر السعودي.. وعد خاص من كريستيانو رونالدو لجماهير النصر",
-     "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxPbzh0R1JGYWQ2dkp4NE1RVld3V1hnYzBOMzYxQ0xJc3VoUFlLWmV2WWZJN1UzcHhPU0NJZFVXc2F6T2V0ZmhZX1JyZVVJbXFsVGNIWThKUVhfNGtHRzZQNjlrUXJTVm9mc1NsZ0VNOHhaaDI5MEhYN09UNDRNSms4WllPQ1hROHdJMzZLNzJUczNLbVdUS19HMWZWX3NHc3JVS2tnd3R0SkFJVFFTU0NhckJLUTdBNEJfb3E5VTNfU016eU1rN1l0NzBsNDFHeEd2S0dHbTlXYnZjbkQ4eVFFMVdIZlBWRVprN2RrblJVc2c1Mm1yb3kyOE1MT0xmT3lEUlpMTUJHYUU0MDBfa0E0Vk9paXJJeVZsX09lR1VLXzBhSFFUaTY5QUZfVUpzMG4yeDVkU1lXbDFfUHgtVDJxdVptRGN1bm4xLWpaUXFGLWtFMTZrNlVRZ2Q0SkhaampKZTFYQjJBTVd3R3RVanJra2JYTjN3MzFJWnJ5U2FiSE4ySUNONUpybDNYS00xVkZmLXlMNVk3dXZLYzY2djdiVFd5cWNSOGVLNVI4R3F2Ql82REd6SEFudVk4NC1WSXJkTWR2a2ZvTEV4ZFAxbDdzdVE5WVdtYUtLb2I2OElLMkVobWU2ZGtrY3VSaWRLVDk1UkNNMGZUV2lSX2EtaElxUFlINUdia0p5MklBcjBTb2Nhdi00eGt2Ukp3S0E2cEpEaFNqbnlmV3ltUHNmNVl5WVozTDZhbjNQazVfMEFxRzJsR2N5cWRMRjRiVmU1UUx4cl9qVGZEY1lqRjNoRlVR?oc=5",
-     "source": "Kooora",
-     "time": "2026-12-16T20:24:07.000Z",
-     "seen": "2026-12-16T22:08:50.003Z"
     },
     {
      "title": "الهدف الـ991.. رونالدو يسجل هدفين للنصر أمام الفيحاء في الدوري السعودي",
@@ -2768,6 +2770,12 @@
    "ai": false
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "egypt",
+   "feed": "اليوم السابع",
+   "error": "fetch failed"
+  }
+ ],
  "marketErrors": []
 }
