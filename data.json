@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:05:37.009Z",
+ "updated": "2026-12-16T08:15:36.850Z",
  "minute": [
   "تشهد مصر تقلبات في الطقس وتحذيرات من أمطار رعدية بالتزامن مع تباين في أسعار الخضروات والذهب والعملات بالبنوك.",
   "يتجه السوق العقاري المصري نحو تنظيم أنشطته عبر مشروع قانون معروض على البرلمان، وسط تحول بعض الشركات للاستثمار في المخازن.",
@@ -10,7 +10,9 @@
   "at": "2026-12-16T07:55:36.328Z",
   "model": "gemini-3.8-flash",
   "key": 2,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-16T08:15:36.850Z"
  },
  "markets": [
   {
@@ -21,7 +23,7 @@
    "home": true,
    "value": 54.19,
    "change": -0.01,
-   "asOf": "2026-12-16T08:05:01.000Z",
+   "asOf": "2026-12-16T08:16:05.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -32,7 +34,7 @@
    "home": true,
    "value": 5636,
    "change": -1.11,
-   "asOf": "2026-12-16T07:55:28.000Z",
+   "asOf": "2026-12-16T08:06:55.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6435,
+   "value": 6434,
    "change": -1.11,
-   "asOf": "2026-12-16T07:55:28.000Z",
+   "asOf": "2026-12-16T08:06:55.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -53,7 +55,7 @@
    "group": "gold",
    "value": 4831,
    "change": -1.11,
-   "asOf": "2026-12-16T07:55:28.000Z",
+   "asOf": "2026-12-16T08:06:55.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45088,
+   "value": 45085,
    "change": -1.11,
-   "asOf": "2026-12-16T07:55:28.000Z",
+   "asOf": "2026-12-16T08:06:55.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,7 +76,7 @@
    "home": true,
    "value": 3697,
    "change": -1.1,
-   "asOf": "2026-12-16T07:55:28.000Z",
+   "asOf": "2026-12-16T08:06:55.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -82,9 +84,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.27,
-   "change": 0.07,
-   "asOf": "2026-12-16T08:00:43.000Z",
+   "value": 58.2,
+   "change": -0.06,
+   "asOf": "2026-12-16T08:15:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -94,7 +96,7 @@
    "group": "fx",
    "value": 14.45,
    "change": -0.01,
-   "asOf": "2026-12-16T08:05:01.000Z",
+   "asOf": "2026-12-16T08:16:05.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -104,7 +106,7 @@
    "group": "fx",
    "value": 14.76,
    "change": -0.01,
-   "asOf": "2026-12-16T08:05:01.000Z",
+   "asOf": "2026-12-16T08:16:05.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -114,7 +116,7 @@
    "group": "fx",
    "value": 172.96,
    "change": -0.01,
-   "asOf": "2026-12-16T08:05:01.000Z",
+   "asOf": "2026-12-16T08:16:05.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -122,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 69.35,
-   "change": -0.42,
-   "asOf": "2026-12-16T08:00:43.000Z",
+   "value": 69.25,
+   "change": -0.56,
+   "asOf": "2026-12-16T08:15:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -133,9 +135,9 @@
    "unit": "نقطة",
    "group": "global",
    "home": true,
-   "value": 49652,
-   "change": -0.03,
-   "asOf": "2026-12-15T12:25:01.000Z",
+   "value": 49681,
+   "change": 0.06,
+   "asOf": "2026-12-16T08:01:48.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0741,
-   "change": -0.02,
-   "asOf": "2026-12-16T08:04:43.000Z",
+   "value": 1.0733,
+   "change": -0.1,
+   "asOf": "2026-12-16T08:16:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 82.39,
-   "change": -0.94,
-   "asOf": "2026-12-16T07:55:28.000Z",
+   "value": 82.37,
+   "change": -0.96,
+   "asOf": "2026-12-16T08:06:47.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44393,
-   "change": 0.36,
-   "asOf": "2026-12-16T08:05:35.000Z",
+   "value": 44424,
+   "change": 0.43,
+   "asOf": "2026-12-16T08:16:53.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -973,7 +975,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-16T07:45:36.911Z",
+  "at": "2026-12-16T08:15:36.850Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -1876,7 +1878,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-16T07:45:36.911Z",
+   "at": "2026-12-16T08:15:36.850Z",
    "arabic": 51,
    "total": 205,
    "errors": []
@@ -1887,6 +1889,27 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "موعد مباراة الأهلي والرجاء بالكونفدرالية",
+     "url": "https://www.vetogate.com/5792277",
+     "source": "فيتو",
+     "time": "2026-12-16T09:15:21.000Z",
+     "seen": "2026-12-16T08:15:36.850Z"
+    },
+    {
+     "title": "استعدادًا للرصف.. تحركات مكثفة لتطوير الطرق الداخلية بمدينة أبو زنيمة في جنوب سيناء",
+     "url": "https://www.cairo24.com/2548704",
+     "source": "القاهرة 24",
+     "time": "2026-12-16T09:13:24.000Z",
+     "seen": "2026-12-16T08:15:36.850Z"
+    },
+    {
+     "title": "بينهما ناظر محطة.. مصرع شخصين إثر اصطدام أتوبيس نقل عام بصيدلية في الإسكندرية",
+     "url": "https://www.cairo24.com/2548705",
+     "source": "القاهرة 24",
+     "time": "2026-12-16T09:12:58.000Z",
+     "seen": "2026-12-16T08:15:36.850Z"
+    },
     {
      "title": "مصرع شخصين في اقتحام أتوبيس كهربائي لصيدلية في الإسكندرية",
      "url": "https://www.vetogate.com/5792307",
@@ -1909,46 +1932,25 @@
      "seen": "2026-12-16T08:05:37.009Z"
     },
     {
-     "title": "قبل حجز تذكرتك| تعرف على مواعيد قطارات القاهرة الإسكندرية اليوم الأربعاء 16 ديسمبر 2026 وأسعار التذاكر",
-     "url": "https://www.cairo24.com/2548302",
-     "source": "القاهرة 24",
-     "time": "2026-12-16T08:58:02.000Z",
-     "seen": "2026-12-16T08:05:37.009Z"
-    },
-    {
-     "title": "تعرف على الحالة المرورية بشوارع وميادين ومحاور القاهرة والجيزة اليوم الاربعاء",
-     "url": "https://www.cairo24.com/2548700",
-     "source": "القاهرة 24",
-     "time": "2026-12-16T08:57:39.000Z",
-     "seen": "2026-12-16T08:05:37.009Z"
-    },
-    {
-     "title": "المصري في مهمة صعبة أمام غزل المحلة في الدوري الممتاز",
-     "url": "https://www.vetogate.com/5792303",
-     "source": "فيتو",
-     "time": "2026-12-16T08:56:30.000Z",
-     "seen": "2026-12-16T08:05:37.009Z"
-    },
-    {
-     "title": "بدر عبد العاطي يبحث مع وزيري خارجية تركيا والسعودية ومستشار ترامب تطورات الأوضاع في السودان",
-     "url": "https://www.elbalad.news/7219415",
+     "title": "تاكايتشي تلتقي ترامب على هامش قمة مجموعة العشرين وتشرح سياسة اليابان الأمنية",
+     "url": "https://www.elbalad.news/7219446",
      "source": "صدى البلد",
-     "time": "2026-12-16T08:04:40.000Z",
-     "seen": "2026-12-16T08:05:37.009Z"
+     "time": "2026-12-16T08:14:09.000Z",
+     "seen": "2026-12-16T08:15:36.850Z"
     },
     {
-     "title": "دافعا عن بوتين.. كوشنر وويتكوف يتوجهان إلى بيلاروسيا لمتابعة عملية الإفراج عن الأسرى",
-     "url": "https://www.elbalad.news/7219425",
+     "title": "المركز الأول في بطولة EVO.. تكريم ياسين عبد المقصود بطل كيك بوكسينج من القابضة للمطارات",
+     "url": "https://www.elbalad.news/7219445",
      "source": "صدى البلد",
-     "time": "2026-12-16T08:04:21.000Z",
-     "seen": "2026-12-16T08:05:37.009Z"
+     "time": "2026-12-16T08:13:36.000Z",
+     "seen": "2026-12-16T08:15:36.850Z"
     },
     {
-     "title": "لاعب الأهلي السابق: الزمالك خارج المنافسة على الدوري.. وبيراميدز يمتلك مقومات البطل",
-     "url": "https://www.elbalad.news/7219428",
+     "title": "الذهب يتراجع مع صعود الدولار وتزايد توقعات رفع أسعار الفائدة الأمريكية",
+     "url": "https://www.elbalad.news/7219443",
      "source": "صدى البلد",
-     "time": "2026-12-16T08:03:57.000Z",
-     "seen": "2026-12-16T08:05:37.009Z"
+     "time": "2026-12-16T08:12:15.000Z",
+     "seen": "2026-12-16T08:15:36.850Z"
     },
     {
      "title": "فريق طبي بجامعة أسيوط ينجح في استئصال ورم نادر بالصدر يزن 15.3 كجم",
@@ -1992,6 +1994,13 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "أسعار الذهب فى الصاغة اليوم الأربعاء 16-12-2026",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WbVRkclViUnc1UGRaSVB6ZHhVOG9IRWpYdmRtTndXM0QwaE9UZU5kZndPSTQtLVFvQUVEZE15WldDa0xFcFhRRnVaTWE?oc=5",
+     "source": "البوابة نيوز",
+     "time": "2026-12-16T08:04:00.000Z",
+     "seen": "2026-12-16T08:15:36.850Z"
+    },
+    {
      "title": "أسعار الذهب فى الإمارات تواصل الصعود مع ارتفاع الأوقية العالمية",
      "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxOeTZTWTJhdmhGbFUzRzd5b2xWUFBxcmhYT2tqVkFVSGpWa1NpSGFYRkFGUUlkY3RldFFDZmhPQ1d6dEhEd1JDUTMwUG9mMmNUdVh3SUFiVmxyNklyNlN0RkhJVHRDNWxZSjB3RUZyT2JCUzdwRENGaVJHcUJQOHVBQXFPcG1RWDdJaDdpdWx3OWFaMGE4X2hZVUtneGRteTNhTEJVUTBXMW1adFk4ZmlEb1R0d245VlZXZUwyT0lfWFQ2TEY0YlgyWG8wZlduVkpRSXVVRDlmTENJTGRMVE4xenFwemVxamp0bU1HbHpjV2gwUmtqQ0pQT3R4WU00dnNhQUx6dno1ZG9laXZkWUtPcTJqcS1nVEVySXNpWnhQcUpFQ0hnNW0yNWdCdVZVT2lWLTloSUhLeDhKa1k1WklLREw1Vzc4NTlNcXFXeHFsZ3dOdkVNR0tEX2VoMzFFYjVzNzlVRkc0TGJTZ2ZERlZqaC0xbVhPcXNoMUtaS3JxQy1iUjlQdF9sQXFkSFQ0Zlp0T3VCUzJrV2UxSWNDMWVvUW1uYS1DZk5ab1pEYUlMT3hkLXpMZEx3ekVGMDZNSURNMVFJc0REbjlTRnlYdUJpZURVQmNNYjFYUGpUb3pnazR3dGhkTllLTzJiVlh2VFlnQkZoRUxBd29RSTlwSTVPQkpCa0l5Zk41ZTNQbmowb1R4dE9qR2Vz0gGSBEFVX3lxTE4xSkQyeHlGeXc4VTZEX2RjbTVKWmtUd0p3c0VGSVVQYm5WUG5WQUZQdVc5MVAwWEp2OWJEbWN4RlNsN2NCSU41R3ZrczBlSm4wNWc4d2lFdi1XaGI2dGlTVGVhNktUNUdrbF9EYzZ5QnYtQUNQYU1KeGVHdW4ydFZrQnFrLVhsQk5rbEl3dkR1dHEwWllqSTBQNk5ybDRKVzlOa1ZHZFNXLUFPdHI5UnM2UjZ3a3RCMnBOWVpFUENuWWgwUkRSWGphb2tjd0RPbER5MDEwMkdHOEZIN2M1UGo1UmtkcGYwVjJwSUxVekRiNEQ4ZzJERjM3V2VLa2ZZa1dST1RSR0Y0dFZzUE13Z3pEdkd2NTV1MWZya3kyOENfWDdjNVA4XzAtbk1vTUpKQldzWjZSZHRyRnpqeUgtRW81UzVuYlNFVnRLUHduX0xmbW1tSUJRS1U5eVJjMzJCNVdLOW1oY056ejlicmltbUh1Y19YVDFOdmRNSFlYMV9RdEtwMkpRQWhMdldtem40b3loTUYyd1ZORFZTdTNwQ1lTRkYwcWdVai01UWJKUjFmTno5QXFBNGtMQ2NUU3BickpGUzJOaWNuRldvT2pSWlN3VmtwYUliVnB5bUcwUlRRWi1na2R4VXQyZ2wzeHhYRnhVN0FVdVp1QmN2OUN4Vi1aN29FM1QxV3lXNEVKa3RuNk93?oc=5",
      "source": "اليوم السابع",
@@ -2011,6 +2020,13 @@
      "source": "صدى البلد",
      "time": "2026-12-16T07:56:00.000Z",
      "seen": "2026-12-16T08:05:37.009Z"
+    },
+    {
+     "title": "سعر الدولار ينخفض مقابل الجنيه في بنكين مع بداية تعاملات الأربعاء",
+     "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxQMVI5Sm5TMFF3VkFXcm91RnlaLU90OHVUSnFQeFVFRUdNc1ZmUm5BSS1pQkpLQTBRclFiU2xpMExsblZpekpyOFZabW94ZmlIbC1FUzBldlJrc3daRWpLN0NvVnZDWUR2bE4tbjJJRXl5MWRCOGNVSnhCOE4wSFRVY3dlc3pCRl9MalNIYTVnZWtaMDVzSGVhTWJSSW5uVFhfaW5GMC03U1plSmtsazZtci1YWFJUYmNwU2pHMHh2dkR3Q19vNTNDaXFaSi1rYTdIYlRtNFdTbHNtTUs3Znk3bW95aW9uZmNEUEh2Zmc2M2FGVE9SQ2UxNjN5eTd6RG5VX3BVMmtkcTB6U0NTbE1BNjg0bW5rVHZVaHhOV3dPaF81ckUzVmFsTmFacUxPNjdMOU42NTRFdjY1YVZSR1dnaEtxQ0M0U1FJN3VqMkNYeHo0ekllSm4zanpTaFk4Z0hNOEF4NmNrcG9qMS1LZXV5ZW5VQy1tYjBOTGcxaC13UURuLXUxdjgzUm9BcHVranBZU0QtX2hRLTBEMlZoWUYxQUhWcVczWUdZTlF3dFRPNkY4b2xmWDhrVjlhb0RJcTN0RWVNd2ZnbDU2M0dFNHRwWlQyTFNybnRlZ21fQjVvUWxNZ29ZeGwxQUZoRjU1TlRCcjJlRUktaGxHYnlLTkg3T1VEV25veF9pNnVJR2dTQ0prZTBaemJqdE9aamFCX2NPOF91VWpuUTJETjI2aFB3WWtFX2lKMnBWdkZqZjB30gHDBEFVX3lxTE4zZUEzVzJUWDRjOURCVGNjVXZRR0dXUU1jLTNyTXpSZWgtOEt4emR6dno0UVA0ZlNIZHBQOTF6elpobTJDVDViVWRPYnJ4R0dXRVpFcTdVX2ZzcWhuSkVrb1UxM0txTGVtT0VBd3N5ZDNvbzZSMzJpTE5TcWk4QWEzYTVEb21MWkZIWVhPNmhuMmxmaklHOXFXRGlZZ1BrcWQ0aUpBNnlvNi0zSjdtVW1pUmk5dDFRTjhuTFVIbzdSVWQ1ZG1YQmlGeWNYd2lFcGVzb2lDNFh6TkVELUFpVktscjE4SURlb1J1SEE1OVd1RVJMdERtZHlIb3pkVXZabWY0QWlta1ZJODFkMUhIczVIZmlET3dIVWozNVlNQldiekhYZTEzREt2X3VMaWZ6WDRiWk9VSWZsSDZ5LTlCX0cwWnlGV2tPZWNvQXRLWGxVcVFwaHIyYnR4LWl3Zk9UNS1EV0NoNDlmMWdSajdyTFY2UUhCYWlIcmFXUG5MSV9ZMUhneUhscF91SW1WaGo0b0ZodFUxMEhySmZ3eHloaDRWSWZ4RF83eEFfOUh4M1lKcGlJMjRaeV93dzNZVmJhbjRkYW4zR2NtY1dsa0F0NnBJSzNWeXBpeHVmSWNDOVdzQkVFX1MxenM1dTZTc0hRems5Sjh0cU5Yd0hxbVVaUV9NTFU5a1lEZ09YdjhkUTk2ZUR4WHdsRTZXM3lQcFdmNU5sU1QyM2Z6NG9KU1YyRnFKQUhXODFYYlZ6Q1V1VkxQWFlvZw?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-16T07:55:40.000Z",
+     "seen": "2026-12-16T08:15:36.850Z"
     },
     {
      "title": "سعر الذهب اليوم في مصر يرتفع مع بداية تعاملات الأربعاء",
@@ -2078,21 +2094,6 @@
      "time": "2026-12-16T07:33:01.000Z",
      "seen": "2026-12-16T07:35:36.873Z",
      "impact": "تساعد المستثمرين والمتعاملين بالسوق المصري في متابعة سعر الصرف وتوقع اتجاهات الفائدة."
-    },
-    {
-     "title": "التضخم في بريطانيا يستقر عند 3.6% خلافاً للتوقعات",
-     "url": "https://www.skynewsarabia.com/business/1911588-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D9%8A%D8%B3%D8%AA%D9%82%D8%B1-3-6-%D8%AE%D9%84%D8%A7%D9%81%D8%A7-%D9%84%D9%84%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-16T07:25:24.000Z",
-     "seen": "2026-12-16T07:35:36.873Z"
-    },
-    {
-     "title": "سعر الدولار أمام الجنيه في البنوك مع بداية تعاملات الأربعاء 16 ديسمبر",
-     "url": "https://news.google.com/rss/articles/CBMioARBVV95cUxQdlRzcjFwVHFiY3VqTV96azVzX2VwTXBLNmN3Q0RLclJiakwxdlpoTXE4SUgtWmN2VEVPc0xZaHlaWm5SaHU4MWUtY0lKX01aNVg0VWVNZmNocEE0Mkc0bkFNY0o0dEJyVkNSU0ZaSTlOOFMyckNuQ0N1Znc3MjlQOVRqWXRVckt3UzRjbVFvTVJXVTBYWEgyZ0lsQ2dEQ0hXbWRUVWQ3b3k4c1dFRFVUMzlReXJBcGtCUDZOaldOaWFmSnpza1dkbDM5a2RRcmhrdVdSU1JyN2xMUFBnT2Y4NTJvNXFTeU5ucC01LTUtbzg3dDBLUlhYWmtRd0VkYk04ZS1ZX0c5REZhN1dpc0VfaG9mUFVBcUtpNFA4WURUT3RST2RnRVNIM2EyVXRscFBIV1Z4YlNnekV6czFCZjJfT1JhQkktamg2Ni0tMXdNVjRLOFNKa2djUF8tMkd5TlpEVUtLUnFuZzZPam5ZS0d1bzlHSVhaYndMYkJ1SkdwTVBlRTlDVWZTN0dUSkdCekozdjhIU0xiRnVpTld1UG5haVNWRUVMXzVqTFl5SExNUWJIREs1RXFBckxsRGVvcE94Y29LejF6MTJweDlVNG5RMGlfMTNtRkdiclljV1V2ZDNReHFjWUFWSXVfUndUcGlwTWhESy1CdGNabjR0V2pQdFRpN2t6SlBUYmk5azI1c0JmQ3B2LUZUSnNIeFQxZE9J?oc=5",
-     "source": "مباشر بنوك مصر",
-     "time": "2026-12-16T07:12:46.000Z",
-     "seen": "2026-12-16T07:15:36.471Z",
-     "impact": "متابعة سعر الدولار أمام الجنيه تفيد الأفراد والمستثمرين في مصر لتحديد تكاليف السلع والخدمات وتخطيط ميزانيات الاستيراد."
     }
    ]
   },
@@ -2397,6 +2398,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "أسهم نيفيديا تهوي إلى أقل من نصف قيمتها وسط فضيحة علاقات هوانغ",
+     "url": "https://arabic.euronews.com/2026/12/16/nvidia-shares-have-fallen-50-from-their-peak-as-new-reports-about-further-affairs-involvin",
+     "source": "يورونيوز",
+     "time": "2026-12-16T08:08:11.000Z",
+     "seen": "2026-12-16T08:15:36.850Z"
+    },
+    {
+     "title": "إدراج فيلم \"ذي أوديسي\" بالقوائم المختصرة لجوائز الأوسكار عن سبع فئات",
+     "url": "https://www.france24.com/ar/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/20261216-%D8%BA%D9%88%D9%84%D8%AF%D9%86-%D8%BA%D9%84%D9%88%D8%A8-%D9%81%D9%8A%D9%84%D9%85-%D8%B0%D9%8A-%D8%A3%D9%88%D8%AF%D9%8A%D8%B3%D9%8A-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%B5%D8%B1%D8%A9-%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D8%B3%D9%8A%D9%86%D9%85%D8%A7-%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D9%81%D9%86-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D9%83%D8%A7%D8%B1",
+     "source": "فرانس 24",
+     "time": "2026-12-16T08:08:03.000Z",
+     "seen": "2026-12-16T08:15:36.850Z"
+    },
+    {
      "title": "روما تفتتح حلبة تزلج على الجليد فوق تل يطل على الكولوسيوم لتنشيط الرياضات الشتوية",
      "url": "https://arabic.euronews.com/video/2026/12/16/italy-rome-opens-a-spectacular-ice-rink-overlooking-the-colosseum",
      "source": "يورونيوز",
@@ -2439,13 +2454,6 @@
      "seen": "2026-12-16T07:45:36.911Z"
     },
     {
-     "title": "تخطط لزيارة لندن في 2027؟ إليك أبرز الفنادق الجديدة التي تستعد لاستقبال زوارها",
-     "url": "https://arabic.euronews.com/2026/12/16/where-to-stay-in-london-in-2027-new-hotels-and-reopenings",
-     "source": "يورونيوز",
-     "time": "2026-12-16T07:30:19.000Z",
-     "seen": "2026-12-16T07:35:36.873Z"
-    },
-    {
      "title": "شراكة بين «الأبحاث والإعلام» و«غرفة الرياض» لتعزيز تنافسية القطاع الخاص",
      "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxNQ2FRaG5SSlBLQmxDeWVVYV8wOGwxckwtcVBRVzhwOUc3Rk5ERFNpVmd2bDA3M3BhOHFmNHBzWlJWSFNiMVN5eXNvMko5ZHozV3B6UFM5ZXo2NWw0enYwSjR1MU5pMlhjSHl1c1VNSVV5eWdCNUVIeUVRYkJuRGJWb2x1YTcyVElRSFZ5Ri1QckRBRGw4NEpFbGpUdUlXc0tVRFhhQXFOSnBmNk9tVVhRVjVhb05JZEp3YThiSGpPbDVVdmd6X2FLOE1hdWVKbnhhYkVYOU8xdFQ4YlFER1hyTHp6eGpHVWExaTR1UG9VcUNKWDJCRERPeHd1ZVQ2ZFR2dlo2dUNJci1WdlNFT3ZDVHJPdVVNZUZjN013LWRqT2ZUVVRVMFBVdkU4MFJ5dGFjUVFKbDRFV1JuT2Fwblp3blBGLVBTWGJwbUtnUk8yTUQ5N21OVlVFQnYwcFBlTGpLVHhqNTV1VVNPcXp4OXpuWGEzUFFMZ0l3YUNwbjVRZVZqVDR5cTR3djdMWV9LS0hUUEhpREFBdXc4MEZ2ZVVVNFA4NWcwajV1TGJGS1lGRm54UnFUeWkxU3NhMGVHNlZtb3hEN1loaHg4ZVIwd2F3WnRUTEhmd0Rmd3FqcmdEeHNzNzFBdW1mWW9LN1d3VnFITnZENUctN00xTWhNdXZPRGFMUTlXcUZCY0tNbDZMZElrMnF5a3dORWJ2LXg4d1JRSFRqMzk4Y3RYcjRwemNSbnA3RzVCdzQ5X1RtaDlsNGlGTkVCX1F3LTEyYnR6ZTVZMVRtM0RRdllQbmNRRXlTQlhWaUFOUkVqczZJcDhYT1dyWTNMUDBZ?oc=5",
      "source": "الشرق الأوسط",
@@ -2486,13 +2494,6 @@
      "source": "فرانس 24",
      "time": "2026-12-16T06:54:00.000Z",
      "seen": "2026-12-16T06:55:37.048Z"
-    },
-    {
-     "title": "بعد عامين على لقبها الأولمبي... الملاكمة الجزائرية إيمان خليف تحقق الفوز في مستهل مسيرتها الاحترافية",
-     "url": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261216-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D9%83%D9%85%D8%A9-%D8%A5%D9%8A%D9%85%D8%A7%D9%86-%D8%AE%D9%84%D9%8A%D9%81-%D9%81%D9%88%D8%B2-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%D8%A9-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1",
-     "source": "فرانس 24",
-     "time": "2026-12-16T06:31:47.000Z",
-     "seen": "2026-12-16T06:35:36.549Z"
     }
    ]
   },
@@ -2711,6 +2712,16 @@
   }
  ],
  "failed": [
+  {
+   "section": "egypt",
+   "feed": "اليوم السابع",
+   "error": "The operation was aborted due to timeout"
+  },
+  {
+   "section": "egypt",
+   "feed": "اليوم السابع",
+   "error": "The operation was aborted due to timeout"
+  },
   {
    "section": "tech",
    "feed": "البوابة العربية للأخبار التقنية",
