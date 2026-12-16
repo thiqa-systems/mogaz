@@ -1,18 +1,17 @@
 {
- "updated": "2026-12-16T22:28:49.437Z",
+ "updated": "2026-12-16T22:33:52.177Z",
  "minute": [
-  "تترقب الأسواق المصرية التوجهات المرتقبة للبنك المركزي بشأن أسعار الفائدة إلى جانب متابعة أسعار العملات والذهب.",
-  "تستمر الجهود في تنفيذ أعمال الطرق بالمدن الجديدة مع تخصيص أراضٍ بالدولار للمشروعات الاستثمارية ومتابعة نمو القطاع العقاري.",
-  "على الصعيد العالمي والتكنولوجي، تتواصل التطورات السياسية مع تسجيل خسائر ملحوظة في سوق العملات المشفرة."
+  "تداولت الأنباء الاقتصادية في مصر مستجدات أسعار الدولار والذهب وترقب اجتماع البنك المركزي.",
+  "شهد القطاع العقاري تقارير حول معدلات النمو، وتوقعات بصدور قانون اتحاد المطورين في الربع الثاني من 2027، وتأكيدات على جاذبية الاستثمار العقاري.",
+  "محلياً، تضمنت الأخبار توقعات بهطول أمطار غزيرة ورعدية في 6 محافظات، ومتابعة مصير ملايين الأسر في برنامج تكافل وكرامة، وفرص عمل بالقطار الكهربائي.",
+  "عالمياً وتكنولوجياً، سجلت العملات المشفرة تراجعاً ملحوظاً مع فقدان بيتكوين نصف قيمتها، بينما شهدت المنطقة تطورات أمنية وسياسية في العراق وسوريا واليمن."
  ],
  "minuteFallback": false,
  "ai": {
-  "at": "2026-12-16T22:08:50.003Z",
-  "model": "gemini-3.6-flash",
-  "key": 3,
-  "impacts": 10,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-16T22:28:49.437Z"
+  "at": "2026-12-16T22:33:52.177Z",
+  "model": "gemini-3.8-flash",
+  "key": 2,
+  "impacts": 10
  },
  "markets": [
   {
@@ -145,9 +144,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0676,
+   "value": 1.0675,
    "change": -0.63,
-   "asOf": "2026-12-16T22:32:41.000Z",
+   "asOf": "2026-12-16T22:34:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -177,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44185,
-   "change": -0.11,
-   "asOf": "2026-12-16T22:33:38.000Z",
+   "value": 44154,
+   "change": -0.18,
+   "asOf": "2026-12-16T22:35:29.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1930,31 +1929,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "رجال طائرة الأهلي يخسر أمام بيروجيا الإيطالي في كأس العالم للأندية",
-     "url": "https://www.vetogate.com/5792948",
-     "source": "فيتو",
-     "time": "2026-12-16T23:28:00.000Z",
-     "seen": "2026-12-16T22:28:49.437Z"
+     "title": "بسبب السرعة الزائدة.. إصابة 4 شباب إثر تصادم موتوسيكلين في قنا",
+     "url": "https://www.cairo24.com/2549253",
+     "source": "القاهرة 24",
+     "time": "2026-12-16T23:32:11.000Z",
+     "seen": "2026-12-16T22:33:52.177Z"
     },
     {
-     "title": "موقف الأهلي والزمالك، ترتيب الدوري المصري بعد الجولة الـ 11",
-     "url": "https://www.vetogate.com/5792903",
+     "title": "تفسير رؤية البومة في المنام وعلاقتها بقدوم خبر مؤلم",
+     "url": "https://www.vetogate.com/5790577",
      "source": "فيتو",
-     "time": "2026-12-16T23:26:19.000Z",
-     "seen": "2026-12-16T22:28:49.437Z"
+     "time": "2026-12-16T23:30:30.000Z",
+     "seen": "2026-12-16T22:33:52.177Z"
+    },
+    {
+     "title": "أخبار مصر اليوم: أمطار غزيرة ورعدية تضرب 6 محافظات.. مصير 2.2 مليون أسرة خرجت من «تكافل وكرامة».. ووظائف جديدة بمشروع القطار الكهربائي",
+     "url": "https://www.vetogate.com/5792929",
+     "source": "فيتو",
+     "time": "2026-12-16T23:30:30.000Z",
+     "seen": "2026-12-16T22:33:52.177Z",
+     "impact": "يهم المواطنين في المحافظات المعنية بالأمطار، والراغبين في التقديم على وظائف القطار الكهربائي، ومستفيدي برنامج تكافل وكرامة."
+    },
+    {
+     "title": "بعد استهداف محطة كهرباء في جازان، تحالف دعم الشرعية يتوعد مليشيا الحوثي",
+     "url": "https://www.vetogate.com/5792940",
+     "source": "فيتو",
+     "time": "2026-12-16T23:29:38.000Z",
+     "seen": "2026-12-16T22:33:52.177Z"
     },
     {
      "title": "بأمر من رئيس الوزراء.. العراق يدفع بالفرقة المدرعة التاسعة إلى جرف النصر",
      "url": "https://www.cairo24.com/2549247",
      "source": "القاهرة 24",
      "time": "2026-12-16T23:23:59.000Z",
-     "seen": "2026-12-16T22:28:49.437Z"
-    },
-    {
-     "title": "حبس عاطلين بتهمة سرقة نافذة ألوميتال من كشك أمن بنك بالدقي",
-     "url": "https://www.vetogate.com/5792931",
-     "source": "فيتو",
-     "time": "2026-12-16T23:23:23.000Z",
      "seen": "2026-12-16T22:28:49.437Z"
     },
     {
@@ -1965,31 +1972,24 @@
      "seen": "2026-12-16T22:28:49.437Z"
     },
     {
-     "title": "ميدو: يجب استدعاء طاقم تحكيم مباراة الزمالك والمصري لكشف حقيقة تعطل تقنية الفيديو",
-     "url": "https://www.cairo24.com/2549246",
-     "source": "القاهرة 24",
-     "time": "2026-12-16T23:20:52.000Z",
-     "seen": "2026-12-16T22:28:49.437Z"
+     "title": "لإجراء المكالمات مع غير مستخدميه.. واتساب يفاجئ الملايين بميزة غير مسبوقة",
+     "url": "https://www.elbalad.news/7220058",
+     "source": "صدى البلد",
+     "time": "2026-12-16T22:30:00.000Z",
+     "seen": "2026-12-16T22:33:52.177Z"
+    },
+    {
+     "title": "وزارة الطاقة السعودية: لا إصابات جراء استهداف محطة توليد الكهرباء في جازان",
+     "url": "https://www.elbalad.news/7220402",
+     "source": "صدى البلد",
+     "time": "2026-12-16T22:28:56.000Z",
+     "seen": "2026-12-16T22:33:52.177Z"
     },
     {
      "title": "مطار الغردقة يضبط محاولة تهريب كمية من مستحضرات التجميل",
      "url": "https://www.elbalad.news/7220401",
      "source": "صدى البلد",
      "time": "2026-12-16T22:28:16.000Z",
-     "seen": "2026-12-16T22:28:49.437Z"
-    },
-    {
-     "title": "حلمي طولان: أخشى إصابة لاعبي بيراميدز بالغرور.. والإدارة التي لا تحافظ على لاعبيها عليها الرحيل",
-     "url": "https://www.elbalad.news/7220398",
-     "source": "صدى البلد",
-     "time": "2026-12-16T22:26:48.000Z",
-     "seen": "2026-12-16T22:28:49.437Z"
-    },
-    {
-     "title": "الأرصاد: ليلة رعدية ممطرة على معظم مدن السواحل والوجه البحري",
-     "url": "https://www.elbalad.news/7220400",
-     "source": "صدى البلد",
-     "time": "2026-12-16T22:26:26.000Z",
      "seen": "2026-12-16T22:28:49.437Z"
     },
     {
@@ -2034,12 +2034,20 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "قبل اجتماع المركزي.. سعر الدولار مقابل الجنيه والعملات العربية والأجنبية اليوم الخميس 17 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51R0dOeEhOYjdXb2tpd21jLUp5b2RNYm5nc0JNZ202STBKRjV2UzAzWERPdURPNnNPRjRJaFM1ZnlvdUFJUFg5cjd1UGRBNGVyc1hJNWdwMDROZmtkWXBj?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-16T22:30:00.000Z",
+     "seen": "2026-12-16T22:33:52.177Z",
+     "impact": "يهم المستثمرين والأفراد في مصر لمتابعة مستويات أسعار الصرف قبيل قرارات السياسة النقدية للبنك المركزي."
+    },
+    {
      "title": "رسميًا بعد الانخفاض الجديد.. سعر الدولار مقابل الجنيه المصري اليوم الخميس 17 ديسمبر 2026",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MSGFMLXBZUDN4bU5nd2Y5RVhKVUN0aGxRUVBObmpGVGNKRUduSklfWUoyTXpQWWpES2pObEpBR1BnYUwxaDd5WUpQQnFmV3hXREZnbmQybm5QSDA1LVIw?oc=5",
      "source": "المصري اليوم",
      "time": "2026-12-16T22:02:00.000Z",
      "seen": "2026-12-16T22:08:50.003Z",
-     "impact": "يهم المتعاملين بالدولار والجنيه لمتابعة تراجعات سعر الصرف وتأثيرها على التكلفة الاستثمارية والتجارية."
+     "impact": "يؤثر رصد انخفاض سعر الدولار على حسابات تكاليف الاستيراد وتسعير السلع محلياً."
     },
     {
      "title": "سعر الدولار اليوم الخميس 17 ديسمبر 2026 فى البنوك.. استقرار العملة الأمريكية",
@@ -2047,7 +2055,7 @@
      "source": "اليوم السابع",
      "time": "2026-12-16T22:00:00.000Z",
      "seen": "2026-12-16T22:08:50.003Z",
-     "impact": "يساعد الأفراد والمستثمرين على متابعة مستويات استقرار العملة الأجنبية وتأثيرها على حركة الأسعار."
+     "impact": "يفيد المتعاملين في البنوك والأفراد بمتابعة حركة استقرار العملة الأجنبية مقابل الجنيه المصري."
     },
     {
      "title": "هل يواصل الانخفاض؟.. آخر تطورات أسعار الذهب اليوم الخميس 17 ديسمبر 2026",
@@ -2055,7 +2063,7 @@
      "source": "اليوم السابع",
      "time": "2026-12-16T22:00:00.000Z",
      "seen": "2026-12-16T22:08:50.003Z",
-     "impact": "يهم المهتمين بشراء المعدن النفيس لمتابعة اتجاهات الأسعار المحلية وتحديد الفرص الاستثمارية."
+     "impact": "يهم المدخرين والمستثمرين في مصر لمتابعة مسار أسعار الذهب واتخاذ قراراتهم الاستثمارية والشخصية."
     },
     {
      "title": "انتشار أمني وسط بغداد بالتزامن مع دعوة كتائب حزب الله العراقية أنصارها إلى المشاركة في اعتصام مفتوح",
@@ -2093,13 +2101,6 @@
      "source": "BBC عربي",
      "time": "2026-12-16T21:25:11.000Z",
      "seen": "2026-12-16T15:18:28.777Z"
-    },
-    {
-     "title": "العملة الخضراء الآن.. سعر الدولار مقابل الجنيه المصري اليوم في البنوك",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoZ1lVTThvRmFFTW5uVy1DSmZ5TW5uNXpqZHFYbmx2akRNeXZlbDJ6TDlsc0FjUFJ1SVlpc0Y5N2dGYTNhcmZFNDJHUXhUdGlpWE1oVFE2cUpRbkphN3Jz?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-16T21:19:00.000Z",
-     "seen": "2026-12-16T21:28:49.836Z"
     },
     {
      "title": "استقرار أسعار الذهب فى مصر.. الجنيه الذهب عند 46560 جنيها",
@@ -2197,10 +2198,10 @@
     },
     {
      "title": "آخر تطورات مشروعات «سكن لكل المصريين» والإسكان الأخضر بالعبور",
-     "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxOdWluNWNwTXhOUTFvdWh4SUswOHNYazZ4YmVfSldrX0VjcHRlRWx3bGVaRENPXzBUbUk5Uk1xZ2pveE41MEt4MS1KblJPa2RTYVJfcmdkSU1MUDFrSHlxbTZ5Ty1zcEd4RUxRd19vUzdudHJ2VW0zUElvOWJaenAxcjdFdUluZVo4cXdjOWFxNmpJY0pqaWNPdmRBa3FndENRUUczVjNMOFVFbTdXeW5rNUp5cTBEeDJ4RE5CalRvTnZtVmNEREVlaUVyMG4xUV9lZzA2QWVwT1QxbDk5SHV4amJDR181UjFySURpMkgzbjNsQ0JDMkZqbDY2LVJkSEp3WTd2dm1GSWtiNzRLYmdrdHM3eXdpbnFBb3lFWDBpRWE1WElGTmhYNDJlbXdNUUp2cHdRR1l5NlFZMjNlQXo0RFBUTjRuc00xQWhHa3NxU3pJZWVmeGhpbEZ5cnk4RUZvcVNZNG1VVXpDdXR3NGl4Q1MwQUhPNDZQUnhUcjFGVTExZng0ekloWUsxNmEtU3h4VHdpa3JCNVlvZ3pqSkhSYzBldjRCOG8wYjhIN2l2NjZRektGNE5lSURTdXB4SnFLM1VwYlF5UkJlc0ZjaTdVNlhFZmV2SUJyR1NfMm1TUTNPVVppX1hGZ3k0a295c3dMRWk5eTMzYUJITG5TdGR3djZiMHAybjZTcGc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPZmVJSkpfQnlZejQ4S2lYTDI1YzJOQ2d2Z3pmUzgtdWlUREJZOC1vOEhQOGpzUFdhOVV4UWkydEVPeVdVSXMwaUltTkh3ZEhoU1gySmpJbWd1Y3N3ekJWbDJBRG14b1VpUXA4N1VlbTVRa1pscnMxc1JCS2hBQUp1WVBYU2FOaEFhbWNRTE4tVW0yNFRuaXpENVBvUG1zc2Zob0JhazFKWGZBazZpMU1iYThrWi1zbEdNd0lvUm91OXVza1Jxa1hHRWJOR19mMzAyeEU2aXBkMzA0X2tKN3Y5b3NVUmJWNTFicWVic21MX0g4YXpZRHhUS2hMelRaeWYzaXZpN1JCU2d5MUVDbUduSG1qbWNIZGNsb3JQOUw4YWdmVHVQQTBPUHdkMWFUWWVtbnZNY2EwSVcyTkNKbEtwell2OUVGNTkwYkNWbDZXNklkSjduMVV6bnk5Q3dYbWxUWUtzanNQcjVhY3h4ZEl3bVRTaWhyaUM2NFR1MGxUUEZKWXpwSUxYZXZkU1JVaHpUaEM3X0VVZFE5aUw4Z3JoTEhEOFIzV3A1TUIyUTdZaXIwMjNITDZMWnMtSmFpdGs0ckxWSzZXQjNsN2dNc2NJeFNCdVowa1hISTR4Q2g2ekVhTi12UzZlWm0zTW1EenRrdEFHenNENk9lYkZiNkVNY1dmVGF1dFEtVXJxTm0wTQ?oc=5",
      "source": "الجريدة العقارية",
      "time": "2026-12-16T17:31:16.000Z",
-     "seen": "2026-12-16T22:28:49.437Z"
+     "seen": "2026-12-16T22:33:52.177Z"
     },
     {
      "title": "أول مشاريع الإسكان الاجتماعي بالشراكة مع القطاع الخاص",
@@ -2238,11 +2239,11 @@
      "seen": "2026-12-16T14:48:29.225Z"
     },
     {
-     "title": "تحرك برلماني لدعم حقوق ذوي الإعاقة بشأن الإسكان الاجتماعي.. وسؤال لوزير العمل حول التوظيف",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSVU5MY0k3dDZ3VVAwdjNvMGUzNGdjZzlZdWROVGVaUTBRTmhGbEduWm1WQ3c3YTYyME5BTjlNMDZjREFDb2tCVG44V1o4N3NyVXk1Q1ZhR3JuRkVDWVFF?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-16T14:11:00.000Z",
-     "seen": "2026-12-16T14:18:28.659Z"
+     "title": "النائبة نشوى عقل تطالب بتحويل عدادات المتصالحين إلى نظام الشرائح",
+     "url": "https://www.elwatannews.com/news/details/8418533",
+     "source": "الوطن",
+     "time": "2026-12-16T14:25:00.000Z",
+     "seen": "2026-12-16T22:33:52.177Z"
     }
    ],
    "ai": false
@@ -2355,7 +2356,7 @@
      "source": "جريدة إسكان مصر",
      "time": "2026-12-16T19:39:37.000Z",
      "seen": "2026-12-16T19:48:49.843Z",
-     "impact": "يقدم رؤية حول مدى جاذبية الاستثمار في العقار كملاذ آمن للحفاظ على قيمة الأموال."
+     "impact": "يقدم للمستثمرين في السوق المصري مؤشراً حول تقييم أداء القطاع العقاري كأداة استثمارية."
     },
     {
      "title": "«أوربان كابيتال للتطوير العقاري» تطلق «آرام تاور» في جزيرة الريم بأبوظبي",
@@ -2370,7 +2371,7 @@
      "source": "جريدة البورصة",
      "time": "2026-12-16T15:24:30.000Z",
      "seen": "2026-12-16T15:28:29.197Z",
-     "impact": "يهم المطورين والمستثمرين العقاريين لمتابعة المواعيد المتوقعة لصدور التشريعات المنظمة للقطاع."
+     "impact": "يهم المطورين والمستثمرين العقاريين في مصر لمعرفة الجدول الزمني المتوقع لتقنين السوق عبر اتحاد المطورين."
     },
     {
      "title": "«ناوى»: نمو السوق العقارى 17% خلال النصف الأول من 2026",
@@ -2378,7 +2379,7 @@
      "source": "جريدة البورصة",
      "time": "2026-12-16T15:24:30.000Z",
      "seen": "2026-12-16T15:28:29.197Z",
-     "impact": "يعكس مؤشرات نمو السوق العقاري المحلي مما يساعد في اتخاذ قرارات الاستثمار والتوسع."
+     "impact": "يعطي المستثمرين والشركات العقارية في مصر قراءة إحصائية لنمو السوق بنسبة 17% خلال النصف الأول من 2026."
     },
     {
      "title": "«إمباير ستيت»: تدريب المطور 90 يوماً ضرورة قبل تأسيس الشركة للحصول على ترخيص للعمل بالسوق",
@@ -2386,7 +2387,7 @@
      "source": "جريدة إسكان مصر",
      "time": "2026-12-16T14:14:29.000Z",
      "seen": "2026-12-16T14:18:28.659Z",
-     "impact": "يهم الشركات العقارية الناشئة للتعرف على الاشتراطات المقترحة للتراخيص والتأهيل قبل دخول السوق."
+     "impact": "يهم رواد الأعمال والشركات الراغبة في دخول قطاع التطوير العقاري بمعرفة مقترحات شروط التراخيص والتدريب."
     },
     {
      "title": "مصر تخصص أراضي بالدولار في 3 مدن لإقامة مشروعات استثمارية",
@@ -2548,18 +2549,18 @@
      "seen": "2026-12-16T21:08:49.483Z"
     },
     {
+     "title": "تحذيرات أمريكية \"عاجلة\" في 3 دول خليجية.. مخاوف من هجمات وإغلاق الأجواء",
+     "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxNeTByNENOX3BvZTZYSWU1LWtaLU9oRV84VVoxRTh3TWR2bVNibTNHa25uOEFZazF1M2w2UE5rZENpek90SGduSGlGc0pMX1ZwY29aMzlIU2dOeG5HelRRcTdHa3hNYUh6dUlqTGZXTzJVZWM5SkF0WGJSa29wSzN6czRJbmpBWjV4TWQ2OVg3OHdHVF9TcF9fYVBQdHp4LUoxeHVPZ19GdjNvU3dCZFJMYm5RU1FYYVdsUTNXaUktQThWMHlUbElsNkFGUU0wR05jQVBHNFBUcWxLY1d3LUtIb0tVVlhHWnQyYlFBSVFPNnMyVXZNd0FOc19TR08zSDR2LTBpV3JmZm5xWDR2LXBWODF6ckx1Z1UxSHVDbHJwdE8tOTZTTFBwSVl6eWhyeW1Qakt3WVB5WDliZVAzaUxkalYxTXFvZXRhb29QNnY4V2VLT1o0YUhxZUlTYVM5THRNdHo2eklJTHY1TUpTZ1hhYmRQTFhzT2ZvMVN3UkVaZWRTdGdFakcwVHR6OFVaTEV3UDZiU3g3UE9PMG96Qmk5dmpNQzg1ZDdwS0VZTGtZaW9uZmxHNnZtMmxUWGNjN0xmREFUZzRZUVlXZWh0b2wxR19UTThpa0g2TzlOVTdsLWVVeEZudHVNZmV3T0VjLWpPTml2TUVZQXRiLUJnRVJINmxrMkZFOTdzRUdjdE9CLXVCNTVjUURsOXAtQlNVWjFwbGhIUndELW1Udl9EN3RxcUFBQTRhc3FvTE1CRGhwb1VVM2JFZWNpVNIBzgRBVV95cUxNZWxDTDR5eGxoX1BadHphMGU2ZVM1SzU3bTlPR09JZHJXQzJ2TUJqbkZmN2t3U29PaUVhSWRBRnVrNjFQV2JlZjVKUkR0b3B5TFNyMzJoQXRucm9WeDlGQ1QweUZSNF9IaV9RRXp5aG5RS0l1aGZXRHhROGhsRm9mREs0ckpaT1JzMlN0cFlHcmhaM09vTC1FZEVyY3FzSWZpYVN0ZGk3cjdhVm16c2Z1VHJXTEJyamRiZTFhVkNwTTZ3aW8tSkt4R1pZOE4wcDJQUkExYXFLaXdzQnNfWUdYcjFGclN5VWdCRUpRVHJKY2ZFYi1ZYXFTcWZ1Vzc2M2RfMEt5anY0eXpiWjRMWEhDSDc2b3dRWC1Qdl9fOTVScURqOFNMb05JZG1Ub3RmeGdGMVRCTGJ1NHRxbDBYTFJocFVjMW1ra3VWdk5FZWpVSXJIc3QtYmg3b0pBaFNfaG5vdnhQcmppOTBlNGF5UmRXZGQwTE9UVmFhdkx5UUs2Szl6VzR1YXVRSHJ4NnFHZ2d5dENJemZzVHh4Yk1qQk5IWG1iZU04TFlteHhpaVhMRWJ6ZklCa2tCTHJXV2Nvd1JrUHM4UEpwUTlrVHdWb2hLZTlaMnJaZERpUGZIa29GTFdVRlNEUW5Ja0pPYUZwTncxTElYUG54S2w3UXE4Yl9jMHFHLXFxNDlQVXl6ZUE1RE9wZml3anFpNXBHckVycHpKSjNlVDFvQWNpRUFHa1RaNEFLcDB4R0lNTzNac2hDTzYxMWt0aF9aZ2I2TGVMQQ?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-16T20:59:32.000Z",
+     "seen": "2026-12-16T22:33:52.177Z"
+    },
+    {
      "title": "أكثر من 601 ألف شخص احتُجزوا بغرض الترحيل خلال خمس سنوات في أوروبا",
      "url": "https://www.dw.com/ar/أكثر-من-601-ألف-شخص-احتُجزوا-بغرض-الترحيل-خلال-خمس-سنوات-في-أوروبا/a-80245385?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
      "time": "2026-12-16T20:48:00.000Z",
      "seen": "2026-12-16T21:08:49.483Z"
-    },
-    {
-     "title": "ارتفاع عدد قتلى قوات حفظ السلام بقذيفة إسرائيلية جنوب سوريا إلى أربعة",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00cWZQTFZaT2NFZm1pMW9jeF80NU13Z1ZQcm1zcVBWVkFDNHQzWkk4N3FDamZBcjZyYTlmQXF6WnNKRGZZMEZhQlhRRFpKOFFYLThqYmNzWUFsVWVSTVHSAWNBVV95cUxORThObVNTclkxald4b21GUng2Qm0xS0w1ZGNpdW9jRXZFbGNOREZjX0JGUlpTc1hWOUJEa2JYRWpBYW1oYUlNb2dpS192YnpETGprS3dMUkZXVnFWN293THlxYzQ?oc=5",
-     "source": "BBC",
-     "time": "2026-12-16T20:14:52.000Z",
-     "seen": "2026-12-16T21:38:50.199Z"
     }
    ]
   },
@@ -2580,7 +2581,7 @@
      "source": "الجزيرة نت",
      "time": "2026-12-16T20:41:26.000Z",
      "seen": "2026-12-16T21:38:50.199Z",
-     "impact": "ينبه المهتمين بالاستثمار الرقمي إلى حجم المخاطر وتقلبات الأسعار في سوق العملات المشفرة."
+     "impact": "يهم المهتمين بأسواق الأصول الرقمية والمستثمرين في العملات المشفرة لتقييم مستويات المخاطر بعد تراجع بيتكوين."
     },
     {
      "title": "صندوق الاستثمارات العامة يطلق Savvy Entertainment ويخطط لضم EA إليها",
