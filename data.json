@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:09:26.401Z",
+ "updated": "2026-12-17T12:19:26.892Z",
  "minute": [
   "ارتفع صافي الأصول الأجنبية للبنك المركزي المصري بنهاية نوفمبر ليسجل 19.2 مليار دولار بالتزامن مع استمرار صعود الدولار أمام الجنيه.",
   "فرض الاتحاد الأوروبي غرامة قياسية تبلغ 1.91 مليار يورو على منصة تيك توك مع إلزامه بإصلاح خصائص الإدمان.",
@@ -11,7 +11,9 @@
   "at": "2026-12-17T11:59:27.124Z",
   "model": "gemini-3.8-flash",
   "key": 1,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-17T12:19:26.892Z"
  },
  "markets": [
   {
@@ -20,9 +22,9 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 54.03,
-   "change": -0.33,
-   "asOf": "2026-12-17T12:09:15.000Z",
+   "value": 54.1,
+   "change": -0.2,
+   "asOf": "2026-12-17T12:22:24.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5620,
-   "change": 1.28,
-   "asOf": "2026-12-17T11:59:29.000Z",
+   "value": 5628,
+   "change": 1.42,
+   "asOf": "2026-12-17T12:14:26.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6417,
-   "change": 1.28,
-   "asOf": "2026-12-17T11:59:29.000Z",
+   "value": 6426,
+   "change": 1.42,
+   "asOf": "2026-12-17T12:14:26.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4817,
-   "change": 1.28,
-   "asOf": "2026-12-17T11:59:29.000Z",
+   "value": 4824,
+   "change": 1.42,
+   "asOf": "2026-12-17T12:14:26.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44962,
-   "change": 1.28,
-   "asOf": "2026-12-17T11:59:29.000Z",
+   "value": 45024,
+   "change": 1.42,
+   "asOf": "2026-12-17T12:14:26.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -75,7 +77,7 @@
    "home": true,
    "value": 3698,
    "change": 1.62,
-   "asOf": "2026-12-17T11:59:29.000Z",
+   "asOf": "2026-12-17T12:14:26.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -83,9 +85,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 57.97,
-   "change": -0.64,
-   "asOf": "2026-12-17T12:05:42.000Z",
+   "value": 57.93,
+   "change": -0.7,
+   "asOf": "2026-12-17T12:20:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -93,9 +95,9 @@
    "name": "الريال السعودي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.41,
-   "change": -0.33,
-   "asOf": "2026-12-17T12:09:15.000Z",
+   "value": 14.43,
+   "change": -0.2,
+   "asOf": "2026-12-17T12:22:24.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -103,9 +105,9 @@
    "name": "الدرهم الإماراتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.71,
-   "change": -0.33,
-   "asOf": "2026-12-17T12:09:15.000Z",
+   "value": 14.73,
+   "change": -0.2,
+   "asOf": "2026-12-17T12:22:24.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -113,9 +115,9 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 173.76,
-   "change": -0.33,
-   "asOf": "2026-12-17T12:09:15.000Z",
+   "value": 173.98,
+   "change": -0.2,
+   "asOf": "2026-12-17T12:22:24.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -124,8 +126,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 69.01,
-   "change": -0.85,
-   "asOf": "2026-12-17T12:05:42.000Z",
+   "change": -0.86,
+   "asOf": "2026-12-17T12:20:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -134,9 +136,9 @@
    "unit": "نقطة",
    "group": "global",
    "home": true,
-   "value": 49352,
+   "value": 49353,
    "change": 0.71,
-   "asOf": "2026-12-17T11:54:30.000Z",
+   "asOf": "2026-12-17T12:09:23.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0705,
-   "change": -0.51,
-   "asOf": "2026-12-17T12:08:42.000Z",
+   "value": 1.0703,
+   "change": -0.53,
+   "asOf": "2026-12-17T12:23:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 86.67,
-   "change": 0.57,
-   "asOf": "2026-12-17T11:59:17.000Z",
+   "value": 86.65,
+   "change": 0.55,
+   "asOf": "2026-12-17T12:13:49.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45665,
-   "change": 3.81,
-   "asOf": "2026-12-17T12:09:27.000Z",
+   "value": 45710,
+   "change": 3.91,
+   "asOf": "2026-12-17T12:24:30.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1932,15 +1934,15 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-17T10:19:30.185Z",
+   "at": "2026-12-17T12:24:37.221Z",
    "articles": 1,
    "items": 9,
    "changed": 0
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-17T10:19:33.741Z",
-   "headlines": 21
+   "at": "2026-12-17T12:24:40.734Z",
+   "headlines": 24
   },
   "aijobs": {
    "ok": true,
@@ -1956,25 +1958,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "‏بالمصادر والوثائق.. المسلماني يصدر كتاباً عن مئوية الإذاعة «100 سنة إذاعة.. الإذاعات الأهلية من هنا نبدأ»",
-     "url": "https://www.elbalad.news/7220803",
+     "title": "تركي آل الشيخ يهدي ولي العهد السعودي أول نسخة من الجنيه العربي السعودي المصنوع من الذهب البنفسجي",
+     "url": "https://www.elbalad.news/7220813",
      "source": "صدى البلد",
-     "time": "2026-12-17T12:08:59.000Z",
-     "seen": "2026-12-17T12:09:26.401Z"
+     "time": "2026-12-17T12:19:24.000Z",
+     "seen": "2026-12-17T12:19:26.892Z"
     },
     {
-     "title": "مياه القاهرة: غدًا.. انقطاع المياه عن مساكن زينهم ومنطقة طولون لمدة 5 ساعات",
-     "url": "https://www.elbalad.news/7220807",
+     "title": "أمهم اتجوزت وسابتهم للشارع.. أطفال ينامون على الرصيف بدون غطاء في عز البرد",
+     "url": "https://www.elbalad.news/7220811",
      "source": "صدى البلد",
-     "time": "2026-12-17T12:08:19.000Z",
-     "seen": "2026-12-17T12:09:26.401Z"
+     "time": "2026-12-17T12:18:27.000Z",
+     "seen": "2026-12-17T12:19:26.892Z"
     },
     {
-     "title": "وحش المحيط يخرج من الأعماق.. موجة عملاقة لا تتكرر إلا مرة كل 1300 عام تحير العلماء",
-     "url": "https://www.elbalad.news/7220804",
+     "title": "متى تنتهي التقلبات الجوية.. الأرصاد تكشف تفاصيل طقس الأيام المقبلة",
+     "url": "https://www.youm7.com/story/2026/12/17/متى-تنتهي-التقلبات-الجوية-الأرصاد-تكشف-تفاصيل-طقس-الأيام-المقبلة/7659053",
+     "source": "اليوم السابع",
+     "time": "2026-12-17T12:18:00.000Z",
+     "seen": "2026-12-17T12:19:26.892Z"
+    },
+    {
+     "title": "وزير الصحة: مبادرة 100 مليون صحة قدمت خدماتها لنحو 95 مليون مواطن",
+     "url": "https://www.elbalad.news/7220822",
      "source": "صدى البلد",
-     "time": "2026-12-17T12:07:58.000Z",
-     "seen": "2026-12-17T12:09:26.401Z"
+     "time": "2026-12-17T12:17:34.000Z",
+     "seen": "2026-12-17T12:19:26.892Z"
+    },
+    {
+     "title": "وزير التعليم: مستقبل اللغة العربية يبدأ من مدارسنا وتعزيز مكانتها فى المنظومة",
+     "url": "https://www.youm7.com/story/2026/12/17/وزير-التعليم-مستقبل-اللغة-العربية-يبدأ-من-مدارسنا-وتعزيز-مكانتها/7659042",
+     "source": "اليوم السابع",
+     "time": "2026-12-17T12:15:00.000Z",
+     "seen": "2026-12-17T12:19:26.892Z"
     },
     {
      "title": "وزير التعليم يصدر قرارا بإعادة تسكين 36 معلمًا مساعدًا بالمديريات",
@@ -1982,20 +1998,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-17T12:04:00.000Z",
      "seen": "2026-12-17T12:09:26.401Z"
-    },
-    {
-     "title": "قطع المياه عن مساكن زينهم ومنطقة طولون 5 ساعات لأعمال الصيانة",
-     "url": "https://www.youm7.com/story/2026/12/17/قطع-المياه-عن-مساكن-زينهم-ومنطقة-طولون-5-ساعات-لأعمال/7659016",
-     "source": "اليوم السابع",
-     "time": "2026-12-17T12:02:00.000Z",
-     "seen": "2026-12-17T12:09:26.401Z"
-    },
-    {
-     "title": "وزارة التعليم واليونيسف تنفذان برنامجا لرفع كفاءة العاملين بمنظومة الدمج التعليمى",
-     "url": "https://www.youm7.com/story/2026/12/17/وزارة-التعليم-واليونيسف-تنفذان-برنامجا-لرفع-كفاءة-العاملين-بمنظومة-الدمج/7659008",
-     "source": "اليوم السابع",
-     "time": "2026-12-17T11:57:00.000Z",
-     "seen": "2026-12-17T11:59:27.124Z"
     },
     {
      "title": "«مدبولي» يوجه بتعظيم القيمة المضافة لخام الفوسفات وتوطين الصناعات التحويلية",
@@ -2063,6 +2065,27 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "بنك إنجلترا يفاجئ الأسواق ويثبت الفائدة عند 4 بالمئة",
+     "url": "https://www.skynewsarabia.com/business/1911981-%D8%A8%D9%86%D9%83-%D8%A5%D9%86%D8%AC%D9%84%D8%AA%D8%B1%D8%A7-%D9%8A%D9%81%D8%A7%D8%AC%D8%A6-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D9%88%D9%8A%D8%AB%D8%A8%D8%AA-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-4-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-17T12:13:34.000Z",
+     "seen": "2026-12-17T12:19:26.892Z"
+    },
+    {
+     "title": "سعر الدولار يتراجع اليوم الخميس 17/12/2026 أمام الجنيه المصرى",
+     "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNczZaQUo3YkEwbkU1LVp3ZjV0VThpZjdMRWVsblNIcTRzbXBqTmpNT29sVEprNElJWkVETnF5MUN0aE0zM195U0x3TXo3SE1NWU9taUQ1QkVkeVo4Yy1nSEdfcVc2Tkw5SzNDQzdjVWVyY2lpQjRyX2gwUVd5Xzd0YXZXN2NFMURNWXRSNVpjQXFSeXVoUzBLMGl2dkFQNFU5UEUxZ1RRUHZyWWp5d0RCSm5NbG5vYXhScUIwa19oRVAyaUtHVzRUcUZfUTdSM1NwU1EydndQTzZkTXVUSlpQRDJraTJKSF84SldFTWFadnNrRzA4cEVlOUl3LVdkVlNPRk1KNmFIWTVvYlZ2SjE0dThybEZnQ1lTZEtqeHBNN2FTWUhXZU5IaW4zeFdoVDRILXFXZVVIUlJrZWMzZ2dKaUk0eFNLM0xGTnhsUllkSzFiUnlUVTZrQVhmMllXQUMta3pybExyNVdTaVZOSW5mSHV2MmdMTGtsRzlUQXVNc1JkQ1A0a3hRY0RGbUE4eVBfUHc1UzRrXzU0UdIBlANBVV95cUxNNkZFNVNZYlV0LTFlYU4zQTgyWFVwbFFHd1RMNk93SGFVdkRXSk9TYkxyMXpDblNfZ2F6Nlp2MklfZGhEcHF4c3M1TndGSmJzZk1TN3FMazlqajFJbUZfNXppQnZzOFRuVGNzenE2Rkd0V0pJY21ranVaTzNRTWl3a1JCaXRPSkRGOWY3bDlqVUFITlVqOU1YcGpQMVNfRGtzVnRuQWU0RDdrbURjeWlyRjlEQ01zQkVLZGFMNVNDczZSRGRCN3F5MGhuYWJldFZsaG42WEhsWGdvTjQwS2xUVWVRNVY4NE1rbnQ2Nk43T0RrYl9UUHVIQjFFenNzWjJ3QTdwdGJwTzBGaFlHUkxubmJpTmxtMU5lS3pQQTlwWFJ4d2RwOU9scTBJR2liWmpRVzF1NmFrQVZwdGFMdjB5aFlHeUQtTC15b3hLYXBmOGdkWktSLWF3RWFYYXNseG5qeGpjU3pvV1dGSkRkUGV1VW15N0l5NzlXOVB0UXRHZEJBSnU2aXNxcl8zTF9xYUJnNzRtSQ?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-17T12:11:00.000Z",
+     "seen": "2026-12-17T12:19:26.892Z"
+    },
+    {
+     "title": "أسعار الفائدة على شهادات الادخار في 11 بنكا قبل قرار البنك المركزي",
+     "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxNOWx1RzRrRTFxM0V2aGtHYVM3Y1o1ek05a0RTaVNUbTN0N3BNc3NFNlFtb0VZU0VCWlhSWFFBSW5pYWN2YTd2SEY4UmNlZk9XZ3hrMVpKMjRMcS1kSV93WUVzYmxiZ2lHYlZWQ1FEcjBFZTdZVGdhODZ5MG90ZFRRX2FsTi1GUTBuemxMMThfRk1PeXdEZ0RwOE5rOGdZcklDbld1OE9LSURkczBRbjZPQWRpLXkzLTZlM3lNLWpuUG9TZHY0X0RvSXVZRDJEcGFXNllaNHZPRDJxYXM1UENNS3JFdl9RMW1tVDVhSGJYTGphYTVVY3llRWtJaWV6VFFjS3Z2dk1MMkZnMFV6b2lsNUxSbEhJdm5ZX0d4aTlVSjRFWWZhejBzVVplYVkxNEw5c3FHazFyOXZnTmF4NHV6anVFZ0ZIWlpNbE1lN2Eza2xIQnNOYmdsMTRqZ1ptZk54bXdvd0o3aUdjNkJYVlM3di1MRm1mYlpKaXdaODZnd0lQVEhYaElhVXFYRGxvc2xyVXJyLW50SjMweFJVN3lXblc2YTUyc3J3c3QwT0U2aUh5NDJJR2t5QnNkOEdHMnpwTzBRb2kyMzgwQU5peU5ZTWpLSXEwTDlCSjhxa0M5U2NtSFgtRWtCVUVUc3o5a05CV0J5Y3FyZjRGaUkySXUwXzU0cnpPLVdiaFpiYm5EeWd3U0tzM3RkTHg0UW5kZEpBeG1tb1FzVVktM3M2Y1ZCcnBR0gG3BEFVX3lxTFB3SjRTVWlEUm51Mjh1Q2VmR3haWU52UFBHODFnN2Z5dUJTaWp5ZjcwRUVnSHNkMUtZTFJWMkt3QzJpUnpwanhOZWR1aW02Xzh4TGtmcnQzZ2FEdGdsdlRScGNNTE5KNnJxbkRyNEVRNWNYanctUWNkeUI3cDhOc1dtSFdRUWJpYzFvdHh2dkhiUW52bTBOTmVYTnJPZVZXa3BQQm1GTTVkMGxvTnFuMS1lRFZOWk1iTDg4bFFDOUVEa0Z5WWx4MklrQVhHVnAyVGhzX0JHVjlyLVZaOVl3U1hTekRCZTlLcWk2ZmJBRTM4Yk56LXN4dExkUFp4Zzg5RTk4S2MyWV9MTDZ1QVNFVDUzWDBNLTFXLUlTY0RrMEtFTkNWQ3RiRkVUVmZSZTdqOFdubmYxQWlTQ2swZmUzbFRWV2xua3FBUHFicWtMLWtVVlRpc1FLaU5IQkFEY01Ib0w1ZG5VUUFxRjNTaVM5S0dhUGEzRlpjaElCdlNUTlc3Um13Sm0tcUlYY25qSlZ6RVZXMGVOV0ZUSnU4WF9mRjhFQ3NoOXZCdFhVNFU0Q19fR3I4U1FuS29heTRtNUtIVEF3X2lPc01lbnJUYWdlczhmQlMwaXZWYk1ZbGZSRTRkMnFRcGxRVXpyNjR2bW5vLW1XQTl2LTFibXViLWxmbXpKZ2thd1F3QWstaTBjdzFFT3dYNjdVYm5Ecm5QY25KSnlWZXAwMG0xalVsM3FxX25yVURTaWRVRQ?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-17T11:58:05.000Z",
+     "seen": "2026-12-17T12:19:26.892Z"
+    },
     {
      "title": "\"فيجن برو\" يواجه مصيراً غامضاً.. أبل تقلص استثماراتها",
      "url": "https://www.skynewsarabia.com/business/1911973-%D9%81%D9%8A%D8%AC%D9%86-%D8%A8%D8%B1%D9%88-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D9%85%D8%B5%D9%8A%D8%B1%D8%A7-%D8%BA%D8%A7%D9%85%D8%B6%D8%A7-%D8%A3%D8%A8%D9%84-%D8%AA%D9%82%D9%84%D8%B5-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%87%D8%A7",
@@ -2143,27 +2166,6 @@
      "source": "الوطن",
      "time": "2026-12-17T11:15:06.000Z",
      "seen": "2026-12-17T11:19:25.902Z"
-    },
-    {
-     "title": "سعر اليورو اليوم الخميس 17 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oY0I5eEdxWk1aWW5PMHlJcTNRNm9RajBkWFVpY2lNbjMzLUpzcEVvSGNtWnRxaGF3dGxiWHl4d0NPd3BUMmdEUFRGdnpCc2xXUU5FeTlB?oc=5",
-     "source": "بوابة الأهرام",
-     "time": "2026-12-17T11:11:00.000Z",
-     "seen": "2026-12-17T11:19:25.902Z"
-    },
-    {
-     "title": "مستوطنون يحاولون إحراق مسجد في طولكرم، وليبرمان يرحب بمخطط استيطاني جديد في الضفة الغربية المحتلة",
-     "url": "https://www.bbc.com/arabic/articles/crq8ll59vn5vo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-17T11:03:46.000Z",
-     "seen": "2026-12-17T10:59:25.573Z"
-    },
-    {
-     "title": "الشيوخ الأميركي يقر حظر السيارات الصينية حتى عام 2042",
-     "url": "https://www.skynewsarabia.com/business/1911953-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D9%82%D8%B1-%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%AD%D8%AA%D9%89-%D8%B9%D8%A7%D9%85-2042",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-17T11:01:01.000Z",
-     "seen": "2026-12-17T11:09:26.137Z"
     }
    ]
   },
@@ -2562,7 +2564,7 @@
      "seen": "2026-12-17T11:29:26.223Z"
     },
     {
-     "title": "الحكومة اليمنية تحذّر من \"التهديد الحوثي\" للملاحة الدولية، وغرق ناقلة قبالة سواحل جيبوتي",
+     "title": "الحكومة اليمنية تحذّر من \"التهديد الحوثي\" للملاحة الدولية والتحالف السعودي يعلن اعتراض صاروخين باليستيَين",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wTGowMmh1WFVTY3p2WFhVR1BHMktYVU1hSFVGaEJBTU1ZQ1VnaDBod1ROeDhSMWhKVGZNNzVxTkpzVklNU3lsSFg0N1R6LXdrU05aOW9HTE8tdFVRN0HSAWNBVV95cUxNQkFsMzV3dVZBZ0hHUmRnUWVEM0JJX05seFZIbTBlSklKR1psTF9sd3U0YUsyQjRrZmh1T0RPQ0JqNm80VDZtbWNVcy1GTlBkS0pRaUVLY2pRNk5RbUJIWDJSRDA?oc=5",
      "source": "BBC",
      "time": "2026-12-17T11:05:29.000Z",
@@ -2570,18 +2572,18 @@
      "impact": "تؤثر تحذيرات الملاحة الدولية في البحر الأحمر ومحيطه على حركة التجارة وتكاليف الشحن التي تمس قطاع الاستيراد والتصدير في مصر."
     },
     {
+     "title": "مستوطنون يحاولون إحراق مسجد في طولكرم، وليبرمان يرحب بمخطط استيطاني جديد في الضفة الغربية المحتلة",
+     "url": "https://www.bbc.com/arabic/articles/crq8ll59vn5vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-17T11:03:46.000Z",
+     "seen": "2026-12-17T10:59:25.573Z"
+    },
+    {
      "title": "مركّب جديد يعيد بناء العظام لدى المسنين",
      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNLXY5R3NNSmJYRWtoa21iakhoSE9zdk4wNm90dnNUaUZaSGlTT0M4UTRNWkVfTkQteGFqeVBUdUJvMHYyM0d6cnpzYXFDZVVyXzVTYkJkZGZYWW5TekZ5bUltbFhzTU5DSjA3ZVZrODR1MHpHa3E5ZE9UWkZkNS1ZN1k1ZnVnLTg4Q2FYR2plT2NYcEhzelM2SjlZSlljR1c4WFphbi1KWmZrWGZ2ZUcwVEl1b096MVMxZUNDWERtNnlPQ3VYVkVtVzAtbURPdEs2UmJwdV83TmtlakRKMmtSbGVOdzhwZkFTOEIyYzhLLWJsNzZsNG5qWkNpbmRnbVBqOFZmSXp5OE9ScUI2R210UFZzd0hMTVlxc0M3Z21QRzVDRG1sdEpXbzJmcDNxZno0UU82Z0JvRWFXN0NDbHhHT05KRV81b0JHWThKWXdmSEZ5QXdFR045RkJlQjB2TzVtVlFsamRTc0RXWDh4bzhscXZn?oc=5",
      "source": "الشرق الأوسط",
      "time": "2026-12-17T10:14:13.000Z",
      "seen": "2026-12-17T11:29:26.223Z"
-    },
-    {
-     "title": "فيتو من ترامب يمنع نشر مزيداً من ملفات إبستين والنواب يصوت لإبطاله",
-     "url": "https://www.dw.com/ar/فيتو-من-ترامب-يمنع-نشر-مزيداً-من-ملفات-إبستين-والنواب-يصوت-لإبطاله/a-80247837?maca=ara-rss-ar-all-1125-rdf",
-     "source": "DW عربية",
-     "time": "2026-12-17T10:04:00.000Z",
-     "seen": "2026-12-17T10:09:25.509Z"
     }
    ]
   },
@@ -2589,6 +2591,13 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "بعد حادث الوراق.. تحرك مصري بأدوات الذكاء الاصطناعي",
+     "url": "https://www.skynewsarabia.com/technology/1911952-%D8%AD%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D9%82-%D8%AA%D8%AD%D8%B1%D9%83-%D9%85%D8%B5%D8%B1%D9%8A-%D8%A8%D8%A3%D8%AF%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-17T12:12:31.000Z",
+     "seen": "2026-12-17T12:19:26.892Z"
+    },
     {
      "title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
      "url": "https://aitnews.com/2026/12/17/%d9%81%d9%8a%d9%88%d8%b2-%d9%81%d8%a7%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa/",
@@ -2680,13 +2689,6 @@
      "source": "الشرق بلومبرغ",
      "time": "2026-12-17T07:07:30.000Z",
      "seen": "2026-12-17T09:25:16.060Z"
-    },
-    {
-     "title": "أسهم الرقائق تقود تعافي بورصات آسيا بعد يومين من الخسائر",
-     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOT280OW1PTlVRbVNlQWxxZkNsMVF4R0VpTURnekFnTFhyTWRlaTM3eG83TkRMWENnaHZxQ1dSWG43UzNXdTBhLXhVcWM2YjF6dC1xQWFyenlyTWhOVXBIWmdpZy1zQ2p0amNnRVIzWUtYY3Bib1FnUzBPQ245ZC1JalY5dWk1WnVNcjlHakMxaXZaTDFPYTRNZWJyLWRaVlMxSXlVeUtFMnF6bmowY25ObTNrMFNaS2ZqVHpXX0RBM1RyeVNnWmo2MGQzVXZrU0RRQ0hHVGZ2N18wRDVqampkNUFmNjVYQVg3QU9KVGxOTm1VeE1hV3BCYTJkcUxpUE9PN0pWdS0xOXQtMFNReDJSV3JPY09meXFjTXNrWTJneHBFRnlMUld0LW5hRGxLQWtvMERhOENMV0hxUQ?oc=5",
-     "source": "الشرق بلومبرغ",
-     "time": "2026-12-17T07:03:30.000Z",
-     "seen": "2026-12-17T09:15:15.257Z"
     }
    ]
   },
@@ -2707,6 +2709,13 @@
      "source": "المصري اليوم",
      "time": "2026-12-17T10:31:00.000Z",
      "seen": "2026-12-17T12:09:26.401Z"
+    },
+    {
+     "title": "شوبير يوجه رسالة نارية إلى محمود وفا: راجع نفسك يا كابتن",
+     "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxPOUFSaU0wTjNlN2VQWFNQY0NONTRZRTFycm9MUUN5N3d2ei15YVBQTFZ5TTRudWlsR2ZRRnd4Wm8xNkZIVExJWEdCZ0R2cUxDb1g5V3JLM2hDQ3ZFVmNibkYyaDFiWWdzdVpmRGZLQ3NkLTBKV3M0R2xkSHRaaXpXejBJbnkwUjdubXJEbmxXWmkxZ2t1OEdxWUN5dEp4NFdNM1RHTHlKWWpQQ2wyZktZYW90UjlUYXBiNUR1NE1PUVZ5azlReGVhZExzMnNWYnZLcGt4MDg2T18xYnVHbC1SSnBtdVpfNjNGVGtpNmNTc19SVXNTVDkzOGlqVXFGa25WRDU3eDdYY0stM2ZvTjlJRjNNQkdwa1ZiZlhCR05UOVczWU4ycUIwOHVkd0lnUVVQQlZyOC1ZcldHVTZVeU0xTVJsZFlQamZPSTFDVFpaOF9HY09TbF9qMXYtWVp3eWs0TV9Kdk40Tlk0ZHYwMlVfT29EelczT0g3Rm4zeVpQNHZYRmkySThJSkJ3b1hNdzhZdmFrUjByWHp6SHZQNHo2UDlxV2t3UlY4MDh6VUgtX0oyZWJ2b05UYkxyYXVMYzh4N3U0dTNoQ1h5SllsYXpIXy1qVXBxb05Xejc4cnVqY1FRRUR2Q0ZUdWY3b1A4S0HSAfQDQVVfeXFMTlJwbEQxN3ZDUTZTYUVBUm9IUmYzVEU5OWRMWTRWSnNtUlZSaUZGbDV2M2pqTlpTd3BncUczNnp2TFlRVFRjamVzS1FNdDM3MnpiZ0NMM2hrcm50TmZSSVpQeGxfUnBSMlR6Um9kREt6Y3dia3dvZl9FUEFfOG5YVmZUOVg0TjZJZVo0VFh2cjdmeGgtbWl4YTNnRmp2SGlIckw0Ujgzek1YdGFYN0g0aFBJVWRublZicTNCZkhXSFF0R3E5OE1FUmNTRms2NFdSdENrMUZ2eldpaVNjc25TbEQ5Uk1BUFpQSlE4eG5IeTBRY1lBYjU1blUyZ1BsZ25TUUN3YWtneHp4Z3BHalhFTFNkb2tCMkVIbDNiU2RwbEtCaVR2T09VT3NBQV9CUFVmclhuMFU4aWdKRjVVV0E0MlRIekduZVpJUzJibUpQVWcwLVFnZTNWeVBNbWdLN2dkODBrR0UycGN3dVVBY3ppNWROU0VTMzZkYWtDYVR5M3I0OFNmYkpnWVV5NVNubGQ4TW1XUmVLb3JWQURwV1FybzFmWDRfejJkcGJiaVM2bndVUVlTU3RpRnYyYkkyN183Q1dQWm5FN2RJRk5INGlHT2E1STVNQUlOSEpxZHZxSGxCU1RIWmxLSXVDbm0zUWdGc2J1OWo?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-17T10:24:52.000Z",
+     "seen": "2026-12-17T12:19:26.892Z"
     },
     {
      "title": "ما القنوات الناقلة لمباراة ريال أفيلا وريال مدريد في كأس ملك إسبانيا 2026-2027؟",
@@ -2784,13 +2793,6 @@
      "source": "BBC عربي",
      "time": "2026-12-17T08:19:05.000Z",
      "seen": "2026-12-17T08:25:15.554Z"
-    },
-    {
-     "title": "ما دور قوات اليونيفيل في جنوب لبنان؟",
-     "url": "https://www.bbc.com/arabic/articles/c4g94qvp95lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-17T07:58:51.000Z",
-     "seen": "2026-12-17T08:05:15.282Z"
     }
    ],
    "ai": false
