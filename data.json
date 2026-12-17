@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:43:51.616Z",
+ "updated": "2026-12-17T01:53:51.613Z",
  "minute": [
   "يترقب الشارع الاقتصادي في مصر قرار البنك المركزي اليوم بشأن أسعار الفائدة الجديدة لمواجهة التضخم.",
   "استقرت أسعار الذهب والدولار في البنوك المصرية، وسط تصريحات حول أهمية القطاع العقاري كملاذ آمن وتنظيمه مستقبلاً.",
@@ -10,7 +10,9 @@
   "at": "2026-12-17T01:33:51.453Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 7
+  "impacts": 7,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-17T01:53:51.613Z"
  },
  "markets": [
   {
@@ -19,10 +21,10 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 54.15,
-   "change": -0.08,
-   "asOf": "2026-12-16T23:15:12.000Z",
-   "source": "Yahoo Finance"
+   "value": 54.2,
+   "change": null,
+   "asOf": "2026-12-17T00:02:32.000Z",
+   "source": "ExchangeRate-API"
   },
   {
    "id": "gold21",
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5617,
-   "change": -1.45,
-   "asOf": "2026-12-17T01:33:52.000Z",
+   "value": 5590,
+   "change": null,
+   "asOf": "2026-12-17T01:54:36Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6413,
-   "change": -1.45,
-   "asOf": "2026-12-17T01:33:52.000Z",
+   "value": 6383,
+   "change": null,
+   "asOf": "2026-12-17T01:54:36Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4814,
-   "change": -1.45,
-   "asOf": "2026-12-17T01:33:52.000Z",
+   "value": 4792,
+   "change": null,
+   "asOf": "2026-12-17T01:54:36Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44933,
-   "change": -1.45,
-   "asOf": "2026-12-17T01:33:52.000Z",
+   "value": 44724,
+   "change": null,
+   "asOf": "2026-12-17T01:54:36Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,29 +74,29 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3687,
-   "change": -1.37,
-   "asOf": "2026-12-17T01:33:52.000Z",
-   "source": "Yahoo Finance"
+   "value": 3666,
+   "change": null,
+   "asOf": "2026-12-17T01:54:36Z",
+   "source": "gold-api.com"
   },
   {
    "id": "euregp",
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 57.83,
-   "change": -0.68,
-   "asOf": "2026-12-16T23:40:42.000Z",
-   "source": "Yahoo Finance"
+   "value": 57.95,
+   "change": null,
+   "asOf": "2026-12-17T00:02:32.000Z",
+   "source": "ExchangeRate-API"
   },
   {
    "id": "saregp",
    "name": "الريال السعودي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.44,
-   "change": -0.08,
-   "asOf": "2026-12-16T23:15:12.000Z",
+   "value": 14.45,
+   "change": null,
+   "asOf": "2026-12-17T00:02:32.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -102,9 +104,9 @@
    "name": "الدرهم الإماراتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.74,
-   "change": -0.08,
-   "asOf": "2026-12-16T23:15:12.000Z",
+   "value": 14.76,
+   "change": null,
+   "asOf": "2026-12-17T00:02:32.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -112,9 +114,9 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 174.14,
-   "change": -0.08,
-   "asOf": "2026-12-16T23:15:12.000Z",
+   "value": 174.31,
+   "change": null,
+   "asOf": "2026-12-17T00:02:32.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -122,10 +124,10 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 69.15,
-   "change": -0.71,
-   "asOf": "2026-12-16T23:40:42.000Z",
-   "source": "Yahoo Finance"
+   "value": 69.19,
+   "change": null,
+   "asOf": "2026-12-17T00:02:32.000Z",
+   "source": "ExchangeRate-API"
   },
   {
    "id": "egx30",
@@ -136,7 +138,8 @@
    "value": 49006,
    "change": -1.3,
    "asOf": "2026-12-16T12:25:11.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "eurusd",
@@ -146,7 +149,8 @@
    "value": 1.068,
    "change": -0.74,
    "asOf": "2026-12-17T01:43:45.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "brent",
@@ -157,7 +161,8 @@
    "value": 85.24,
    "change": 2.49,
    "asOf": "2026-12-17T01:33:35.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "sp500",
@@ -167,7 +172,8 @@
    "value": 6974,
    "change": 1.17,
    "asOf": "2026-12-16T21:36:38.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "btc",
@@ -175,10 +181,10 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45232,
-   "change": 2.26,
-   "asOf": "2026-12-17T01:43:53.000Z",
-   "source": "Yahoo Finance"
+   "value": 44921,
+   "change": 0.86,
+   "asOf": "2026-12-17T01:54:37.939Z",
+   "source": "CoinGecko"
   }
  ],
  "indicators": [
@@ -1017,7 +1023,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-17T01:23:52.164Z",
+  "at": "2026-12-17T01:53:51.613Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -1908,19 +1914,19 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-16T23:44:22.046Z",
+   "at": "2026-12-17T01:54:38.319Z",
    "articles": 2,
    "items": 9,
    "changed": 0
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-16T23:44:26.162Z",
-   "headlines": 23
+   "at": "2026-12-17T01:54:43.032Z",
+   "headlines": 22
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-17T01:23:52.164Z",
+   "at": "2026-12-17T01:53:51.613Z",
    "arabic": 51,
    "total": 205,
    "errors": []
@@ -1931,6 +1937,20 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "مصرع عامل واصابة زميله سقطا من أعلى سقالة بالبحيرة",
+     "url": "https://www.vetogate.com/5792974",
+     "source": "فيتو",
+     "time": "2026-12-17T02:48:28.000Z",
+     "seen": "2026-12-17T01:53:51.613Z"
+    },
+    {
+     "title": "أكسيوس: إدارة ترامب استعانت برجل أعمال متهم بالاحتيال للتواصل مع إيران",
+     "url": "https://www.vetogate.com/5792980",
+     "source": "فيتو",
+     "time": "2026-12-17T02:45:43.000Z",
+     "seen": "2026-12-17T01:53:51.613Z"
+    },
     {
      "title": "حملات مرورية مكثفة بشوارع المنوفية لضبط المخالفين وإعادة الانضباط للشارع",
      "url": "https://www.cairo24.com/2549187",
@@ -1946,21 +1966,6 @@
      "seen": "2026-12-17T01:43:51.616Z"
     },
     {
-     "title": "البنك المركزي يحسم اليوم أسعار الفائدة الجديدة، وسيناريوهان متوقعان لمواجهة التضخم",
-     "url": "https://www.vetogate.com/5792889",
-     "source": "فيتو",
-     "time": "2026-12-17T02:33:31.000Z",
-     "seen": "2026-12-17T01:33:51.453Z",
-     "impact": "تحديد أسعار الفائدة يؤثر مباشرة على عوائد المدخرات وتكلفة القروض البنكية للأفراد والمستثمرين في مصر."
-    },
-    {
-     "title": "سيناريو ميسي يتكرر، لامين يامال يصدم برشلونة بشرطين صارمين للبقاء",
-     "url": "https://www.vetogate.com/5792975",
-     "source": "فيتو",
-     "time": "2026-12-17T02:25:58.000Z",
-     "seen": "2026-12-17T01:33:51.453Z"
-    },
-    {
      "title": "ضبط 35 كيلو كبد وقوانص دجاج مجهولة البيانات وتحرير 5 محاضر تموينية في دسوق بكفر الشيخ",
      "url": "https://www.cairo24.com/2549252",
      "source": "القاهرة 24",
@@ -1973,6 +1978,13 @@
      "source": "القاهرة 24",
      "time": "2026-12-17T02:14:46.000Z",
      "seen": "2026-12-17T01:23:52.164Z"
+    },
+    {
+     "title": "أكسيوس: ترامب يستعين برجل أعمال تحيط به اتهامات بالاحتيال لفتح قناة اتصال سرية مع إيران",
+     "url": "https://www.elbalad.news/7220456",
+     "source": "صدى البلد",
+     "time": "2026-12-17T01:53:27.000Z",
+     "seen": "2026-12-17T01:53:51.613Z"
     },
     {
      "title": "ترامب: الولايات المتحدة مستعدة للتعاون مع الصين في إنتاج الرقائق الدقيقة",
@@ -1996,11 +2008,11 @@
      "seen": "2026-12-17T01:33:51.453Z"
     },
     {
-     "title": "وفيات إيبولا في الكونغو الديمقراطية ترتفع إلى 6678 حالة.. تفشٍ وبائي يثير القلق الدولي",
-     "url": "https://www.elbalad.news/7220453",
-     "source": "صدى البلد",
-     "time": "2026-12-17T01:28:09.000Z",
-     "seen": "2026-12-17T01:33:51.453Z"
+     "title": "مركز المناخ: درجات الحرارة تقترب من 10 درجات ليلًا مع بداية ديسمبر",
+     "url": "https://www.youm7.com/story/2026/12/17/مركز-المناخ-درجات-الحرارة-تقترب-من-10-درجات-ليلًا-مع/7638971",
+     "source": "اليوم السابع",
+     "time": "2026-12-17T01:00:00.000Z",
+     "seen": "2026-12-17T01:03:52.218Z"
     },
     {
      "title": "الأوراق المطلوبة للتقديم فى مسابقة الأم المثالية لعام 2027",
@@ -2008,13 +2020,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-17T01:00:00.000Z",
      "seen": "2026-12-17T01:23:52.164Z"
-    },
-    {
-     "title": "مركز المناخ: درجات الحرارة تقترب من 10 درجات ليلًا مع بداية ديسمبر",
-     "url": "https://www.youm7.com/story/2026/12/17/مركز-المناخ-درجات-الحرارة-تقترب-من-10-درجات-ليلًا-مع/7638971",
-     "source": "اليوم السابع",
-     "time": "2026-12-17T01:00:00.000Z",
-     "seen": "2026-12-17T01:03:52.218Z"
     },
     {
      "title": "مدبولي: صندوق النقد يشيد بتقدم مصر في استقرار الاقتصاد",
@@ -2036,6 +2041,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "ماذا حدث لـ أسعار الذهب اليوم الخميس في بداية المعاملات الفورية؟",
+     "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxOREVvY0tVQ0VvRXlRM3E3ZHRIeDFhQ3l5dnZmeFJLTUx1ZlZNd3Y3VWh6czlhcWtEaEczemgzWThWcTBua3E5SklsRnlUOUlBeWl5UXJqdTVrc2F1bW5xWjctVFZDY1JiY0N1bndya09BVHctSUNEa1FJWlUycFQtTUZueEFJdlRfNDRLVHg2QUFfRHhPTUNaQk5NNlQ3cnkyVnNSMFlqa1Fhei0wZGF0SmZ4TnV4eWQ5bWpYa05ESTVTU0s5OFJzOFNjclcteHVUWktoWGpYYkx6V2FYTDdocFZXaHVlOUlfSFpuRjZOMGI2dEVKRkh0THpqQmdJWjVvNWpiY3lTM0h5cWY0RVJ1X2prMXJvV1VDZ0ZyUlR1VzNCbE9SX1EwVjRaLW16YVBhSmxpR1duVGFVcHBFU0drRVhLX19Mb0NPbEpKSTlnWDB0WnlaNjlMQ00ydUxvM01fS0lmcXVxODZ6TUppcE1Hbm1jaGRCLXZJZjQyUFdleDVWa3NSTG1Ca25QSm9RRlk1cVBLQ3h5aWxqZFFoSWQ5UlFfNmc4TDJxMjNYNkxfLXowQjNlZ05NbnlaMTNkM1JDT1FmRG9Hb0k4bE84SWRwMHdobTQ3ZUFpbVpvZ3dxa1dXN3VrY29jenRoVTliaENZdmFOdXNpeDJuLWYyZUFsWk56YUFWS3FqMXdsSGk0R0xGQlVCRkRkVHhNa1Rob2NDUEFhdFdrLUMyQ2pWdlFj0gG0BEFVX3lxTE14Sk1hX19iXzM0THVPVnljZV9ianJtMWRzV0VQQzNCbUszbGdBYzNZcDdMUGNMeE1OU3pVRkFVSkVPSC1GRURCeElTVEdwT3YtOW56ZFQ5azAyNjhta2VwOXJVQ3JDdV9ydnhRdXlUYkh0X3VZME52OWpGcUozRXFOSEdrcFo0ZkMzX0Q5bFBXVHYzRk91dGkwOWs1R1JySnVYRmxmOTdrdDI3V2VQbW5nVElsNEl1cTdoekJFaGdjOFJMSDA5TVpTbDVQV25LR0g0Yk5QTHFZWmlVMG90c3hoalhGdmpkSG9FWG9CdGIteTFfcndiSmp4SDVIU0VnSU9RVHVsYkItUkJJZXQzTDZoLTlSWGQ4V2ZkMk5CcmhuY3JrT1JlWEdURnZYU1FkazdGWTR1ZTQ3UEpJbTdETFdYZUcyQjhOWDhCd1JaN0t5MXI3MUV4bHBzVDNlTlNFYXM3TVJ0SUhGWDFBYjRtenlVNTR0NTlRZFJiU3RIUVhZZ1ZnTjE2dFUxTGNYUWQyOFYzajUtZE14LUdQSFNGU3B1RkpBb2oyUEllSFUtdF8yRFZWaU5lcC1jYnNqWUhyUjRhbnpleFpGQmlINGxhQzYzTTVXX2JvRERKbjQzX0o5ZFV2UXBJaWpSb2JTUHVwZEpLVWJrU1NnaS1NV3ZzQ2tJN3pEZ0lJR0dmTVd6YVB3Q19FdmZLZVptTjBxQVg4bzI0N0E3VjJXd2hCOGdNalM5bkoxbw?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-17T01:36:40.000Z",
+     "seen": "2026-12-17T01:53:51.613Z"
+    },
     {
      "title": "العملة الخضراء بكام النهارده؟.. سعر الدولار اليوم الخميس 17 ديسمبر 2026 في البنوك",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZWkRVZS1ETmJrMUZ0WFhvRW5nMnhHSFZQbTd4Y3JBbHR4cU43UWt0N1BlQno0eGhBMXlMRlVpU0c4V1dXRU9uekFWdFJXc0M5VkRUQkVXQzNIaWNFNmFv?oc=5",
@@ -2133,13 +2145,6 @@
      "time": "2026-12-16T21:38:00.000Z",
      "seen": "2026-12-16T21:48:50.067Z",
      "impact": "يوفر للمستهلكين والمستثمرين مستويات سعرية محددة لجرام الذهب عيار 24 لتقييم مدخراتهم."
-    },
-    {
-     "title": "أسعار الذهب اليوم في مصر بنهاية التعاملات المسائية الأربعاء 16-17-2026",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIcGVMMENhSlJzc3lQUWdEanBoLUQwLW5COXRoVmhLY2xlckt6UUxiZE0xdXdzX1FyTVNpMllHLUpuQ2ZaR205X3ExbnJzZjdfVWt3VUlMQlFkZTlS?oc=5",
-     "source": "الوطن",
-     "time": "2026-12-16T21:35:52.000Z",
-     "seen": "2026-12-16T21:48:50.067Z"
     }
    ]
   },
@@ -2515,11 +2520,32 @@
      "impact": "يهم المستثمرين لمتابعة أي تداعيات محتملة للأحداث الإقليمية على استقرار المنطقة وإمدادات الطاقة."
     },
     {
+     "title": "\"محتال نصاب\" في قلب اتصالات واشنطن وطهران.. من فتح له الأبواب؟",
+     "url": "https://www.aljazeera.net/politics/2026/12/17/%d9%85%d8%ad%d8%aa%d8%a7%d9%84-%d9%86%d8%b5%d8%a7%d8%a8-%d9%81%d9%8a-%d9%82%d9%84%d8%a8-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-16T22:26:19.000Z",
+     "seen": "2026-12-17T01:53:51.613Z"
+    },
+    {
      "title": "رسالة حادة من غوتيريش للقوى الكبرى قبل رحيله.. من يخلفه؟",
      "url": "https://www.dw.com/ar/رسالة-حادة-من-غوتيريش-للقوى-الكبرى-قبل-رحيله-من-يخلفه؟/a-80245863?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
      "time": "2026-12-16T22:22:00.000Z",
      "seen": "2026-12-16T22:28:49.437Z"
+    },
+    {
+     "title": "أبعدته الصين.. واشنطن توقف شابا بتهمة زرع قنبلة بقاعدة عسكرية",
+     "url": "https://www.aljazeera.net/news/2026/12/17/%d8%a3%d8%a8%d8%b9%d8%af%d8%aa%d9%87-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%8a%d9%88%d9%82%d9%81?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-16T22:21:47.000Z",
+     "seen": "2026-12-17T01:53:51.613Z"
+    },
+    {
+     "title": "تبون يجدد مطالبة فرنسا بتعويض ضحايا التجارب النووية ويدافع عن إرسال قوات للنيجر",
+     "url": "https://www.aljazeera.net/news/2026/12/17/%d8%aa%d8%a8%d9%88%d9%86-%d9%8a%d8%ac%d8%af%d8%af-%d9%85%d8%b7%d8%a7%d9%84%d8%a8%d8%aa%d9%87-%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a8%d8%aa%d8%b9%d9%88%d9%8a%d8%b6-%d8%b6%d8%ad%d8%a7%d9%8a%d8%a7?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-16T22:21:45.000Z",
+     "seen": "2026-12-17T01:53:51.613Z"
     },
     {
      "title": "بنغلادش تعزّز إجراءاتها الأمنية قبيل العودة المرتقبة للشيخة حسينة",
@@ -2534,27 +2560,6 @@
      "source": "DW عربية",
      "time": "2026-12-16T21:57:00.000Z",
      "seen": "2026-12-16T22:08:50.003Z"
-    },
-    {
-     "title": "بانكسي يؤكد لوحة جدارية جديدة على جانب متجر في ويلز",
-     "url": "https://arabic.euronews.com/video/2026/12/16/uk-banksy-confirms-new-mural-on-the-side-of-a-shop-in-wales",
-     "source": "يورونيوز",
-     "time": "2026-12-16T21:32:54.000Z",
-     "seen": "2026-12-16T21:38:50.199Z"
-    },
-    {
-     "title": "ترمب: الرئيس الصيني يؤيد نهاية الحرب ولا يريد لإيران امتلاك سلاح نووي",
-     "url": "https://www.aljazeera.net/news/2026/12/17/%d8%aa%d8%b1%d9%85%d8%a8-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a-%d9%8a%d8%a4%d9%8a%d8%af-%d9%86%d9%87%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-16T21:31:04.000Z",
-     "seen": "2026-12-17T00:53:51.966Z"
-    },
-    {
-     "title": "كيف أصبحت أوروبا إمبراطورية للكوكايين؟",
-     "url": "https://www.aljazeera.net/politics/2026/12/17/%d8%aa%d8%b3%d9%88%d9%86%d8%a7%d9%85%d9%8a-%d8%a7%d9%84%d9%83%d9%88%d9%83%d8%a7%d9%8a%d9%8a%d9%86-%d9%8a%d8%b6%d8%b1%d8%a8-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7-%d9%82%d8%a7%d8%af%d9%85%d8%a7?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-16T21:29:39.000Z",
-     "seen": "2026-12-17T00:53:51.966Z"
     }
    ]
   },
@@ -2692,18 +2697,18 @@
      "seen": "2026-12-17T00:43:51.371Z"
     },
     {
+     "title": "كرة طائرة - الأهلي يخسر أمام بيروجيا الإيطالي في بطولة العالم للأندية",
+     "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPM1FwbE5ON2E4ck9qUWd2aXFuTFdYM2wxSmJmZ3dUM3R4ZXBCME51RVVUTXBxaGFzQ2xZZDVsS3B3Q0g0amlab0szanlyOG41aWptR2FkLVVrREU1MnFoVU9HdmhLSTZWQVF4WHQwVlA0QUplNFV1VHhMdHoxaEtzT00tTDROSHlqTjNlZG9NdFpqSjlNb1lVbjdDNGxpaldPWE9JTEhkSmhlZzFwd2RvNUw5cm9TSHJUVjZHek03dUppd3pqbnpTd2ZxZXdmZ0ZzNVJlOXJST2U0Ul83M3FZa0dqYXoyWi1KUmJyUUQ0UGlvUXZ4ZHdpWWNyd1RkN21tTlA0bG1lSUR4UjIzMzQ0WmZ4NlpIWnI4b3V4bDFFVmNXdUVWbDgwbjhKVmxfLUliWmNFVURLYnlFaElIM2psb1pSSWtvX3oyaDhrZlF0UEFDVXp1aDVfb2pHZm1ESER6Q3hrX2UweW4zTXJhNFhwU3pjZUVOY01CZ0F2YmNNdVF6T2tUMG9QSEV1UjVZZFI2d3BDamxxRmxUNFhzcWNvSzJabzBXOHpqUUEzXzhZSkotTjB5TkhuYVo5Wmkwc3BpdEtVaDJ1S3lMQ24wbm5QQzUtMk1CWlZ5eXJERFQyRnJkdjkyR2dMTGppXzlOcHZZdE1WSkNnZEp3ZUY0ZWsyQlFkbXhHcW40T0FmZXlHLWZqclZJSjNjMXBxUHhiOHBrV0I0NUV0TdIBrARBVV95cUxOM0VscVBUWWNoY2tvYkZrS0pGS2ZZb1N0R21fa3A2bmxKanA4OFhRMU43NnlVaUs3aFVDM3NiU05zNkRuWGVQcmxzbE93SVNNaTIzcUlob1VaYnNwWFJHQVhtVDVkV01YUDBIUTZZYTNfdnh5OExKcUw1b3FZeks0cGtYZDh5R0xfa0Y4dkdwVzBhdkhCbmNaRTlyNG83b0wwVFpUYU8tSTd0R0YyQ3pjeXotYzVRLTk2eFlHYWVNWVZleThNU2hRR1MtN0liT1pPbzRNYTktYzVYU1N6ZnFNbnBQLWUtUWMwQnViWW9oNlFDbGFwOE5rZy05SEtWV2hBSHlLSWRWRUxKVXNMdmk3YjMyWTdaMUl4RDlhQWNTUTd1N2tsSUhRdndod1VINUFXMC1faGFrcjlhclB4NjlNT2lDb0lKem02ZDhEWG9HOVZYb1laN3NSY0k1NDRoWmhSUUh1LVE2cUZBRkFxeHBJZHk5ZndfNDZzYk9SaEYxYWNHRy10ZnlpS2VvUGJabVBEd1p2ZC13d1oyakRFRFowd2Z2RjVCT0pockRfQlkxbFJfZHVlS2haWS1MaGRXRk1EQkhsVC1LUXNmeGJWMXQ0UmdLcWRkc1R5LXFwVFV5RUs4bWthSW10VTFad0dXQlFqRExfQkxIR3dlN2RwaC11ZmpvRHlibGo4ODZINDQtdHBSTkZIQmNub041RHVoVUFleEVkaVFvWTM0Y0xy?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-16T22:03:00.000Z",
+     "seen": "2026-12-17T01:53:51.613Z"
+    },
+    {
      "title": "بالفيديو: ليلة تألق مونيوز.. ليفربول يلحق بمانشستر سيتي في كأس الرابطة",
      "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxORWJ1a050TUc2U2xjVVlKenpjWnh3aC1JZUluTkxULXd6emFVbFBzTmlpalJ5WnMyc2hLTzlxR2l6X3pyeEFGeklWMHNTZU0tcG41TXV5UjdEcnV1QXM2QkdBb1Fzc0hxUGZYdFJ2Rnl5VXdkamd0UFNrNGxiRXZmcVpSX0EycUNGOUVnb2tMTTl2S0EtWWcyZ0hOWm5MVjVEbUFBQzVucHF0Mk9aTTBxc1pRM2xzSzN4UjRUSWtSLVFSMzJ1cE02WnNvQ2dDTnZRakJ6ZXcxdHBGZVZROGxIdmtjUlJFak9Mel9nSWQ2SFFVSmZWa2RaY3J6M05MbkpoUnpJZkpwRnZqRzNfZlFvSmJBVTE4azZJNTEtS3p5N19xd3VGTGYtWVo1SktXc2lkcUtEX0E2UURJcmFjR0FMRkNXeTRpWlJDWUVzLUcxUHUzOHM3cXRNSlBTWS0zNlZlQlRabjVFLTI0Q2o5TUhMb1U1ZjV4RkhnZXRVdi1JVWk5eW4yOUZmOFhkU1ctOHI4aWdvNmFsNmlXY3cyUTJRSGFjYXZlemxRYkRjYmFiX2dyWFl5U080V0FXTFVXbW9Jc2laQm9mc2FHeFByVmFRR2daS1NOaExOazM2WHVTT29jZmo0Z2xzRHpDbkZqOGcxOTNrZ1BTanhMSTJmX0V4ODlFdmJOdGV6WGlqSE5yZlU1dVA1eXlvalBpQjFCY2lyVmdWVVlnTjV5Z0dpTjRvWjF6QUdOazR2aWtlNE4ySHdMQVM1aG1DUTBJZkcxRUY0SEplZkxMaTJNRGNhUE9WcVdDWDdUNHNfbFFEa3kwRDRFUndPdVc5dGVhNDBSdnNla2pOcGV6cTZfOXZjN2ZxNHlDOU12RjJy?oc=5",
      "source": "Kooora",
      "time": "2026-12-16T21:56:43.000Z",
      "seen": "2026-12-16T23:03:51.921Z"
-    },
-    {
-     "title": "كرة طائرة.. الأهلي يخسر أمام بيروجيا الإيطالي في مونديال الأندية",
-     "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxNNXN2N0oyNHpFVjBIVUNhZG1kRWZiRFNvNkhVbUxVT3FXc2pxZnhKWnlZSFNhZm1IWVRKeThacW1MNjZYQWtCdGxFMmMwSHkxVzlIZXdvUlc3djgzQ3AzNEN3eXBrbWVCUVd3cC00X3F4S1hJTWFaV2hONXM1R0d0LWkyQXJxaWRsTE9TbkFTMVU0TTlzc1BZR0pnc3JhXzZVYnlfbHlteFZYS3hObVpJazlCdXhLTlE3Q3QzaHNJZGdyQkdGaGktYWRXVl9ybk5wSnNGVGI2MmJWTV9zT3pULW4wZW05cHJybzZhR3FfdDQ5Y1liZklTY2wzbGE2clI4RTJWTE00bUk1V181UlRDR2pVNFpQdVVHT08wd1ItYktOcUNqbGdBZjFXUVczSF9mWUYtQ1I0ZUtSbEZKaHRobUtCWW5wY0RnbnRaY2Q2dTN6SXo3Q2djd0s0ajB3QnQzTzVnbzV1em10NnhhYXloX1RHMThkRzU2SEU5S1ZaX3JjcUFERHU5UWdKVWhoQ1V0LUd0SkRBSnZ1bmdqM0tIS29EYkpZZlh1eFRQNk1fUTNXSXJCR1BfS0ZWa0dYMzYtZnhzWV8xaE9Lb1BhZDNpVzRyRUptMXNpbHYzRGVSaWpVY2ROMDgyZ1Eyekp5Qy02QXZhNlIzc2ZnWTZlZjVUM3REQUZtZS1VYVVVbmZQWXplMUxROFBOU0JlYmZuUHY1ZXRZbWFFaThBVjkzOXJWLXBYN1I5d2p3TXpCVUNJV2xhNnJKZ1HSAcsEQVVfeXFMTnlEM2hDa1lEV0pFbXZ1Vk9jZVlIUzF1b21NVnRjQ1BMUzhQdlNlUGF4U0MxczJTS3FjWHA5enhQMlpSU2MybDQySXdKaGdGSndhMEhzTE5YU0V6UU83aWItcVR5YXBlNEdoa3cxZTNsalAybWFnMzk5bHpIbmV4cEpHWS1aQV91ZXl0bE5kZm0xc1ZudG5QaU5sMVpKR193UGlxVjJPSGM1MWtvTHhmakJEMHRmTkNNVnZJcXRVcFFZVHl5eFBjODNhbnB0RTlmMFNNSGNiSThjX1YzNnlsUDVUR2d0SUhCckxPOVJ1WG4wUFJOQkV3RGRvYU9LQ0Zub3I0WXl4dW9mMFFzeHdQQldReExqUjlpSEJwVXZCZkpBd1MwOVhFUmRhNkFlRFVzeXQxSjBoNEd0Qzg5VTRjSEJQWm1zblg0dVRIazE4WmY5MHNINFE5dm9kTy1YbGdrTzFHeEdKT0RHeVNpOXpwUlNkcGdORlJUMnhNU0N4d0kwbWhiaGd1SVR4TDlVVnV0NVEzNU80NGRqeHN0di1rdC1NU3pYN2F0OXhnRnBEUGJvcHpMWG9tZHJRR3hXX3JQTmlGalRQMGhLSVhwLTc2MHdpN3BUUGQweF9pa0dMTE1Ib2NrblV5TmJGc3FFa3hkaGlVdUt2SmpHZ1YtamhDQng4eFc5YjdzZk1aaE1NcTV4UTJPcUltTWxKYy04NzVNVTFkczQ1T3RWY2o5SWk4Y002MTlpa2laYlRJLUV1dUV5b2FveFg5ekhIMjA?oc=5",
-     "source": "يلاكورة",
-     "time": "2026-12-16T21:35:00.000Z",
-     "seen": "2026-12-17T00:33:51.842Z"
     },
     {
      "title": "لجنة الحكام تصدم الزمالك برد رسمي بشأن أزمة VAR أمام المصري",
@@ -2772,6 +2777,17 @@
    "ai": false
   }
  ],
- "failed": [],
- "marketErrors": []
+ "failed": [
+  {
+   "section": "egypt",
+   "feed": "اليوم السابع",
+   "error": "fetch failed"
+  }
+ ],
+ "marketErrors": [
+  "sp500: HTTP 429",
+  "eurusd: HTTP 429",
+  "brent: HTTP 429",
+  "egx30: HTTP 429"
+ ]
 }
