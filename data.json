@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:53:22.534Z",
+ "updated": "2026-12-17T18:03:22.665Z",
  "minute": [
   "قرر البنك المركزي المصري تثبيت أسعار الفائدة على الإيداع والإقراض مع توضيح أسباب القرار وتوقعات مسار التضخم.",
   "شهدت أسواق الذهب في مصر تذبذباً ملحوظاً بالارتفاع ثم العودة للانخفاض خلال التعاملات اليومية.",
@@ -11,7 +11,9 @@
   "at": "2026-12-17T17:43:22.752Z",
   "model": "gemini-3.8-flash",
   "key": 4,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 503; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key3: The operation was aborted due to timeout; gemini-3.6-flash key4: The operation was aborted due to timeout; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-17T18:03:22.665Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5663,
-   "change": 2.06,
-   "asOf": "2026-12-17T17:43:27.000Z",
+   "value": 5672,
+   "change": 2.23,
+   "asOf": "2026-12-17T17:58:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6465,
-   "change": 2.06,
-   "asOf": "2026-12-17T17:43:27.000Z",
+   "value": 6476,
+   "change": 2.23,
+   "asOf": "2026-12-17T17:58:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4854,
-   "change": 2.06,
-   "asOf": "2026-12-17T17:43:27.000Z",
+   "value": 4862,
+   "change": 2.23,
+   "asOf": "2026-12-17T17:58:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45304,
-   "change": 2.06,
-   "asOf": "2026-12-17T17:43:27.000Z",
+   "value": 45379,
+   "change": 2.23,
+   "asOf": "2026-12-17T17:58:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3721,
-   "change": 2.26,
-   "asOf": "2026-12-17T17:43:27.000Z",
+   "value": 3727,
+   "change": 2.43,
+   "asOf": "2026-12-17T17:58:30.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0718,
-   "change": -0.39,
-   "asOf": "2026-12-17T17:52:45.000Z",
+   "value": 1.0715,
+   "change": -0.41,
+   "asOf": "2026-12-17T18:07:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 87.12,
-   "change": 1.09,
-   "asOf": "2026-12-17T17:43:19.000Z",
+   "value": 87.35,
+   "change": 1.36,
+   "asOf": "2026-12-17T17:58:30.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -165,9 +167,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7174,
-   "change": 2.87,
-   "asOf": "2026-12-17T17:53:27.000Z",
+   "value": 7180,
+   "change": 2.95,
+   "asOf": "2026-12-17T18:08:32.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46158,
-   "change": 4.93,
-   "asOf": "2026-12-17T17:53:25.000Z",
+   "value": 46277,
+   "change": 5.2,
+   "asOf": "2026-12-17T18:08:28.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1072,7 +1074,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-17T17:33:22.591Z",
+  "at": "2026-12-17T18:03:22.665Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -1638,7 +1640,7 @@
     "title": "Video Collection (LATAM) - Freelance AI Trainer Project",
     "company": "Meridial (Invisible)",
     "loc": "LATAM - Remote",
-    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4916925101",
+    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4916927101",
     "date": "2026-11-09T13:14:40-05:00",
     "arabic": false,
     "cat": "media",
@@ -1648,7 +1650,7 @@
     "title": "Video Collection (LATAM) - Freelance AI Trainer Project",
     "company": "Meridial (Invisible)",
     "loc": "LATAM - Remote",
-    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4916927101",
+    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4916925101",
     "date": "2026-11-09T13:14:40-05:00",
     "arabic": false,
     "cat": "media",
@@ -1975,7 +1977,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-17T17:33:22.591Z",
+   "at": "2026-12-17T18:03:22.665Z",
    "arabic": 51,
    "total": 202,
    "errors": []
@@ -1987,25 +1989,25 @@
    "title": "مصر",
    "items": [
     {
-     "title": "وزير التخطيط: 20 تعديلا تشريعيا لتطوير البنية التشريعية الداعمة لأولويات التنمية ببرنامج التحويل الاقتصادي",
-     "url": "https://www.elbalad.news/7221273",
+     "title": "ليفاندوفسكي يكشف موقفه من العودة إلى بايرن ميونخ لتعويض غياب هاري كين",
+     "url": "https://www.elbalad.news/7221145",
      "source": "صدى البلد",
-     "time": "2026-12-17T17:52:10.000Z",
-     "seen": "2026-12-17T17:53:22.534Z"
+     "time": "2026-12-17T18:00:00.000Z",
+     "seen": "2026-12-17T18:03:22.665Z"
     },
     {
-     "title": "لجنة الحكام تحسم الجدل بشأن ركلات جزاء الزمالك والأهلي وبيراميدز في الجولة الـ11 بالدوري",
-     "url": "https://www.elbalad.news/7221274",
+     "title": "ضربة أوروبية مدوية لـ تيك توك | غرامة تاريخية بـ 1.91 مليار يورو.. والسبب صادم",
+     "url": "https://www.elbalad.news/7220999",
      "source": "صدى البلد",
-     "time": "2026-12-17T17:50:19.000Z",
-     "seen": "2026-12-17T17:53:22.534Z"
+     "time": "2026-12-17T18:00:00.000Z",
+     "seen": "2026-12-17T18:03:22.665Z"
     },
     {
-     "title": "القبض على سائق بتطبيق نقل ذكي استولى على بضاعة سيدة بالسلام",
-     "url": "https://www.elbalad.news/7221275",
+     "title": "طريقة عمل الدجاج المقرمش في المنزل مثل المطاعم.. سر التتبيلة والطعم الذهبي",
+     "url": "https://www.elbalad.news/7220994",
      "source": "صدى البلد",
-     "time": "2026-12-17T17:49:12.000Z",
-     "seen": "2026-12-17T17:53:22.534Z"
+     "time": "2026-12-17T18:00:00.000Z",
+     "seen": "2026-12-17T18:03:22.665Z"
     },
     {
      "title": "قبل صرف معاش يناير 2027.. تفاصيل الزيادة الجديد والفئات المستفيدة",
@@ -2072,17 +2074,17 @@
      "seen": "2026-12-17T15:53:22.296Z"
     },
     {
+     "title": "تحرك عاجل من «المحامين» بعد واقعة الاعتداء بالأحذية داخل محكمة جنايات المحلة",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jNk5WbVZtT1c0VVdqeldYVXltX3ZiSlRGaEtIUG1YSVRjeWJwRjhNam9CZldSZjNPamhBWVk2U2VQcG1RWklPR196U1VaVnNzMGVqVmxxZHpVaGU5bnBZ?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-17T16:30:00.000Z",
+     "seen": "2026-12-17T18:03:22.665Z"
+    },
+    {
      "title": "رئيس الوزراء يدعو إلى استخدام اللغة العربية في الحديث",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53WlBhX09ibnBOenVoUlRKOTFQUk5KMVAwWU9kRWQyUkpFMFRrQW4yQWhkSXpSTWZPUkd4dlJyVWZLaHZKZl9aQm5XSmkzQTdWNE5fb2tsM1NJYkwxRVdj?oc=5",
      "source": "المصري اليوم",
      "time": "2026-12-17T16:28:00.000Z",
-     "seen": "2026-12-17T16:33:22.988Z"
-    },
-    {
-     "title": "مدبولي: العربية لغة العلم والطب والفلسفة والفلك والرياضيات",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBZcnVNVDlSTGtzWlRDXzNmdXVOUHA3ZWxqUXljT0prUVo1dDdjOHo1UE9ucHdQTHBGU2pyZVdKMVVkREliczV3?oc=5",
-     "source": "فيتو",
-     "time": "2026-12-17T16:27:00.000Z",
      "seen": "2026-12-17T16:33:22.988Z"
     }
    ]
@@ -2091,6 +2093,41 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الدولار اليوم الخميس 17 ديسمبر 2026 في البنوك المصرية",
+     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQeWdydzNEaGJWRm5OSkh5MTh5U2IxZW14cnFiVkFIclp2eENTNm55dTZIamJJMjRYcEtJQWVFYnBkamVRUGtaRm9DNW5rTTZRUUtmb1oxVllGYmRyZHdweEFqbDhxZ1Q0TFpjTjdtNDZVWFllWFotODV4d01kQ3NPVEt4NFYwT0NIUFlVcTFCRnpRTHF3dXRuZFB3S0hScjg1cWZtQS1jWlVsTDJiajB1OEJ1b29YZl9zQzl6VDNYaU96Z3I3LTk1Z1djT0xTX25yQjBwa0RmWUtDdlVzSFlmQS02WDktSnVvNmFRSjBYbGpLQkxRNmEwZy1oWGJvNUdJeHNteE5xOUFoZGlBSjJxQ1JzZWNkaEU5Sy1paHFUVTJ2dGlJaHppVld4V1J1blRlRWNCZHd0dGQ5TGVRdWxqVkUyYWdkVExaZFp3cUxXSmN4aThQUGN0aTZ5enM5cnRVUVlOMkp0ZUtTNE83c2l0RExRaWxPc2ZLcmdqaHpQYXlLQUZWWURLeDB5NjB3cTJ0MlZfOGsyLWY1cDhHbDBQNEJhbEZnbFlRVTdKTHc1djE2YjVhZG1wUktGSE11SjTSAboDQVVfeXFMTXdudG9PWW80SjNVQWwwcmJWVW8tQWtjVno0SUdGQXJYYzIyUm5mZDRtNEpIaHdha1RkUE9ucFJ3WC1MdXhFTmdEd2NwWjJsY0dpM3VaLVA4ci1nLXhrd1Nfbm1EUlRJWW44M3RKUFl6czNpTFF5dGFqYkhybXJKYkREekFLR2lzdWdmMFY3OEd3d0swMzROS3RLNkdzVnZNRG93ckR0c24wME5kLWFwN0hxNGdHOUlRN0k5ME5qTXBHNVAzTFctam9zOHdiM2ZJdC1mTHktTnpFLXBPQ0NvS1lSZ3YwNWtNQUFobEdiaEV1WktxWFdYTm5LelRiTTctQlE2SmdqMTVsVG9fRHZnUWRQb01aM3RNVXlEWDVzMUJRYjRUTDltNHh6cEQ1N2YyM2h3VmdQS3lGM2l1LVpfR0MzRVB6VE1HVGxWN01USFhCUUU2ek8yLWtmbnV2eE9tQ1FMcHZTX1BGTGhNV3ZUZFVMQktqenVTY0gyS2c5M3VjZnJ1cGh1UWNDZFFwLWk3R1RzZEVfVnZLV0FjMVFhLVNrYWtxUjhOSGF6MFFoRE55V2lmWEk3WHpFZw?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-17T18:00:00.000Z",
+     "seen": "2026-12-17T18:03:22.665Z"
+    },
+    {
+     "title": "ماذا يحدث لسعر الذهب فى مصر؟",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQYnF2TWd2bjZqZXluSm0wdkRnNmF4S0VFa01CTkllY2RpenRJZ0lOWnR4UGpTWWhwYjdSbDVwSDB6aWRLMGx1UGI2R3Y4ZlROTjlITjdyLUlrSGQ5N3haYjRuakkwb0ZnYWxJclhWQXBNZHRmdlFyWnFDWVJ2dm54aWswUkhKUko4TE1SN0RYbzEwZUVjNlg5WlZGa2tRQUlnVTBjMi1yU1d0QVl4YzJvTktKaUJzMFhScXJ4WHVyOVVZSFJ4NlVXeXY4eVVKNmZQTFkxaUxYaVdpdUZjOEMwOUxYbk1PSmFEUVBiSVQyaUt4VDRzWG5yVm90QmJwVktNT2IxMWdhQmVHcXdGejNoZTF30gGMAkFVX3lxTE5wemoxdEttX0Y3anNOLU43NHZMekNyYVB3MjBfSFk1ZFZKZzAzS2d2aHZMT1JiUllBWGVHSXF5dnBUQ283dlQyUlMyU1ItLU5keWdYOGJKMnJLNWxydWNOS2NQQzJQYVRNWVRqZkZRQkNaaGo0UDE3dkQyRmtnakZHUWlfYUpscWFrWHh4MzlBMFB3cHg4TTc1OV9KSEc3UVJ0RmEydmJ5VDVHNERaWWl3T2xtNkVLbHprUjMzaTdfWVB6NXptR0lMWGhoTFcxNEFiWlZJMDd2WWtvSXg4VkFKdU5ldU12eXZZbERYRm9yZEgyOGtRdTdRWVVfaGdPWkk3RHpMQVItZ3hXOFY?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-17T18:00:00.000Z",
+     "seen": "2026-12-17T18:03:22.665Z"
+    },
+    {
+     "title": "سعر الذهب اليوم الخميس 17 ديسمبر بعد تثبيت المركزي للفائدة.. عيار 21 الآن ؟",
+     "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQVW1zT1k0Uk9JbEozeDhFNnEzRGllaDFmQXhvcEI0V09kMGdCeVB3Z29tbFQzUjJSRXNXYmpnWDZPcGJ6U2h2YnZHWkl1ZjFKVk5ReG9WRDd6ZlhKc3h3Z3ZaQ1o4cmROZXJxNV83cWZnRWN1UC0wQndyX2VnMWFYako0Rm1abUM2T3pvUkJKb2N6NFY4NGFwYzRvOGJmcDhoR1JZNHNXRGV2TDFrUjE0SjA3cE5JUHRvWTVodnRqVVMtRWdETjlIbUp6dXBzWHprMWxUVUtWQzJTNzZNdzRZYk80bTBVY3djQlJ2QnpNM1pXcEdiaVBnajdKaGxBMHQ5aXdxN1Aydlh2VVh5dEJmX19Oa1gyX181ckJkUmFLVUJCRWl5SndpQnhacHRLU2tYQ2xEcC14NnQyR2xJMGVyXzFTeWpfa0pXSFV3bXJpc1Q1MEEwVGlaUU14M3ZwcmxhT0dv?oc=5",
+     "source": "بوابة أخبار اليوم الإلكترونية",
+     "time": "2026-12-17T17:54:38.000Z",
+     "seen": "2026-12-17T18:03:22.665Z"
+    },
+    {
+     "title": "كيف حسم البنك المركزي أسعار الفائدة في 8 اجتماعات خلال 2026؟",
+     "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQN2FETTRZX1NaOURSVFlGRUtJSGszWVBwenZMajJLWmI4STNtb0xGdXlkbFV3Vnk5Ykh3R1JDal9Ka3R3c2VTTEVrRFZBUFJKRW1hWXE5YW5FNUNjbG1yak1JTlpIM00tNnFwaXlrYUxvX1dMYUNUYmpKUzFPeTZPZWF5VEQ0LWo5OERhekN4M2JPUkRaamxGV0xRUm9yX1hZRU1JUkhuOFB4OXR0MF9SWkVWa2pUbnFfS3k2VkxDQURURjFyMko1cVA1LXQwZXNhd19mV3gycll6WFhyQ083LXdjNVUwSmV2RGZkRm91bGt4UnFOc3BXS0l5eThteHB1ZmgzVUxJN0tCejdQajIxTXBUVnppUjJPN01uRVNLT3otalVyQTRCOVAzZTIwUUNuVE1POE1XdEs3ZTRTOENLVW1JdlFIdHFQSjJXNUpoc2Y1YVBqclZFREtXSDhjUnVTZG5DVWN6YXVSUUxpbFlIcFFycXJGendNRndIZmd4QTYyTnAycWJtWngzM2x4QjhjV3habVUyODB0MVNOZUpKR0U5VzlCNy1CSW1Wdmk5YmRYRHFKLVc1SF9WMU9RN0VOcFNxaExFblZlWmtCdkN2X3B1Smx4dXpEZlFkdjkwangtaE5ROGN3bGRoS2ozd9IB8wNBVV95cUxQQmt1eXlwYWtuM0d3TkhLMTRpYm1MZ2NSTE5zVnY4WXd4YmJPaTk1VFBvNFNHYTNEcWs1WmszT3p3Zzk2eC1tTE5mT1ZkZ1VNSVVjWWx5eS1lN2FJdWlHUHhhRXVKQmo2MDlGaEhmanNMM2tkQy16cUpKZFZ5WS15MzhzM2VtSlMwWHpoU1BHWUg1VzdNNFFneGtDTHRGb19tSHpaLWVjb0JuNXBnYTNhd3BSTXE2elI5dWlld0NYZ3ZnZTk5XzBOVzdwWHh1N3liakdUSHpRWUtfbllmRzdINjNkbkZZSFJWTUg1Y2tGZmFaaVVwRFZNSGRqQTRwbXBORU1YaEFaQ2plbGQtd0xPQ19MYVhxdzNQWC1lVWpTbld4MGNVRko0eGlPY0lxVDd1cFJwdWRYenE3blJFOTBoLWRGcXplVGd2eXdvNE9TbEl2LVNVTHBNTXRwZ0xZZC1wdjRTNEE5UW1ZcmFKblA5bzBqWWFuV0o2Zmc3bkUwZzN4cDBoMnJNc3NSNTN0ZVB2NHhJN3ItV2h1ZGs5b1J6ZXMyME5ycGxwQnZsbHVzR1BOZHByeklONWRmQ3pLbUV1WGdvR0dBVHRkYURfVFJyZHF5S2p0Nk56aG04bjd2ZmtNa1ROeTdjbWRvcHc4RnR3Q09R?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-17T17:48:42.000Z",
+     "seen": "2026-12-17T18:03:22.665Z"
+    },
+    {
+     "title": "سعر الذهب في الكويت الآن",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE42VVBLTnVnbXF3WFIxOXF5NDJqMFFsLWJhQk93c1RaVkYyTE9seEpxaEhUSTkzMFZEOTZSVW5qZy1ZRTlYVjcw?oc=5",
+     "source": "صدى البلد",
+     "time": "2026-12-17T17:39:00.000Z",
+     "seen": "2026-12-17T18:03:22.665Z"
+    },
     {
      "title": "ما الذي يميز الجنيه العربي السعودي المصنوع من الذهب البنفسجي النادر؟",
      "url": "https://www.bbc.com/arabic/articles/cmn802ejgv91o?at_medium=RSS&at_campaign=rss",
@@ -2158,45 +2195,6 @@
      "source": "BBC عربي",
      "time": "2026-12-17T17:00:18.000Z",
      "seen": "2026-12-17T14:59:26.794Z"
-    },
-    {
-     "title": "تعرف على سعر الذهب فى مصر بعد قرار البنك المركزى الأخير",
-     "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQY2Z0MlYxeGVETjFYU1NUczhkMzE1ZUlKeDBsNnZfbml5UnJraFdEZXJjNUNlb3RnaUxxUnVMb2VPaWdFT25zZlhNalQ4d2hhV3p2emhPbnpGbXJnWWlfbDFNNG13WmJhdXpUbE00bi1hQTA2a080WFRPbkJPcU4zVFFaZ1p2b0ZCTUstdVlmSjdlWHdDZmZOYU1hZ2xvVEVmTlNDbUExNjhXSV9haHJMbU5Qc0l0cEdTM3NfQ2tYRHNTdkRVcUw2cVR4ekw0azZMdVV1eDlGMTZRMmFHcEpKWDcyZ3VGZ0Nac3hLSENuUEVReDFPc1pMSGsxdDdTNFRyckM5MGdWdmF2aUR6RFctSHl6dWdHUmxBTTluY1NkbkJVb2ZwV2NGd2drNW5tcHh0X1Z0NmctX2JxRVV6YWhjcmdUb29UMzRfcDhQYURKLUxzZEl0V0JvdXkxcGlLQkVyc3pjY1FnVWE4VnFpWTQ0eTItWU9iYTI0eG1UMWg3aFdYUGEtTmlaTFR1U192TUZudEhFSlVuWXdPak5Kd0800gGaA0FVX3lxTE84OEN5QWRUOFhEWmRwX3BWb1dLOEtxZWt3OVlKXzF5UXVqdlZncTJWeDV6VGdWRlFCSW4xcXh1bmNoRFRtSGVTT3ZlZmE3bXpJajhVVEJvc1dwaHU2QnVueGlDSVpMeGN3cEVLMEs0b3lVVXkyZFUzeTVDQll6cnVDZmcyaWJfcW41bm5lSk9oWVNHMFFnV08xY1ozN1dKZy1mMkhfdlBCYlhOQzZWOWlBbjJnTGVNcDBDZ2NJVmVXVEFwY0NqMlhKZzBPX0h5UUFVWE9ydVRkX1ZuZmlUQThIbzJMR0JfOEw4ME02a1A1QllreE4zT0ZWdWVybHlvNzJ3T0tGcUZTYTZzOGtwR2s5YUthYTN4U2N0VUc0WW8xOS1ucGZhQklKX2Mzek1fYy1HUUVRRUFhaUdDUlRfaDBJM0pMVU05TnJrMUEyZGJTRXptQjlqZHdPdzFvbFdPcTlCMHBLQjdxQlFNYVVWU0dManVMWDFtMHB3VUNXOHVyd1JPQVEwcXREX3N1dl8xX0tlMVRFUEtERlln?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-17T17:00:00.000Z",
-     "seen": "2026-12-17T17:13:22.702Z"
-    },
-    {
-     "title": "المركزي يثبت سعر الفائدة.. ما آخر تحديث لـ سعر الدولار اليوم مقابل الجنيه المصري؟",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYN1ZYYm84alZVTHZRYldxaEdlRVJ0cnNlOXNCWFY0VWFJSEJ3akJ4MnNxTnBuME1aVlpXVlNLR3Y0M2xtTFZ5MHFKS0Zlb1drODg1cERYRDVNZzdsUDFJ?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-17T16:59:00.000Z",
-     "seen": "2026-12-17T17:03:22.559Z",
-     "impact": "يهم المستوردين والمستثمرين في مصر لمتابعة أسعار صرف الدولار مقابل الجنيه عقب تثبيت سعر الفائدة."
-    },
-    {
-     "title": "رغم تثبيت الفائدة.. الذهب نزل تاني في الصاغة الآن",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJaWlMbVpwZDBNQ3BhS3E5cy1UUEJyelpBMm5BWG1pZjYwdDFSbHZyWmdUaFdxMGdWWXptYjV0bnYyWnozUDlj?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-17T16:39:00.000Z",
-     "seen": "2026-12-17T17:03:22.559Z",
-     "impact": "يهم الأفراد والمستثمرين المهتمين بتداول وشراء الذهب في مصر لمتابعة انخفاض أسعاره عقب قرار الفائدة."
-    },
-    {
-     "title": "هل يؤثر تثبيت الفائدة في مصر على أسعار الذهب؟ خبيران يجيبان",
-     "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxPaGlpcERac3EwYTZXU1lvWHJSaTlfM25Qem5TWVhOQXVCWExHRU11d0tIbURzR0ZXZUg3UXJhRDE2N0hpNXNUYzVTcG1mREktRjBIZlBDVXpXbm9feFRZdElQSk1WUzJtS0NQNzZyb2stdTBTWGhHejB4R24yM1Ntd0xHbGR5U3JTeDlUcTdKcWJUcGxIQklreTdIT001dWJ0RElzbDFTZjhfSktuUGFkSFhQbjFCeXNlS19heEt5STdCOGJaM1R1ckFNVV9ZTVRjYmxEZ3V0YU1FaWJZbjVQZWNzYmdURDNZcGNaMGxEN1QtQnprcERSYW50RjJ6YU1KWDFyc3BUMGc3eDBGQmVtdmlpUDFjUkhRWjJXX3lobEY3RFdZN0hpbzlTWllqc3R5dHZPckVWYWxMbkZGVWdzNVdRMHFrWkpxQjU1bVBVTnZqbDF6aHpNY1ZYZ2E1UlJEZDE0ekV2UXM0ZnNsalNXUG9UTUVGLV9GaWdEa2FpVGd6UU9xNVFQaVd2WjNVTUFBZ3ptMmZyV291TjZPdEY4SUl3Y2t2cmpVQmFacTVmMWhHbnZoRGplMGFVUkFZNzZUYWY2eTVGYmRoYWJ1Umg0S2J4bGYzYnh2dFNtWVlhSzB3Q3FJRDNUVFQyWFdvZlppVGJYOWFlSkV6em5TcW1VZUJKNzlzQdIBiwRBVV95cUxONjNYYTg1bldFY3ZxVGlGcjhZVWxvb2NXamd3SlpCVlV2bzBjcXdaT1RyUVk1T21Pb2pTVktFMzkzcWJ6clgxdGpabVhBZVpLVk9XMjhra2NGWHM0NUxmMGtTM193M3g5Z0FJVnJia1JzaUhZZ0RkWDdzaDdVM1gzTTh2azZvUWJYUDh2eVl0eXZORElMbUJZd21hZFNJNDZmZTVESHZ0S3FBa3VGTEhLWkNUeGp5blJKNEZjRkVybUpIM3ZrSFFtcGRJODBNVFE1NDhGT3BZR1lQR0dtNFIza1JMdmNQV0dXcUlzZmNfSkZQTlVXYmVrdnRXZ0xWR2pPRXRudEdMRG8tS1lFcGtTcVpWWDFXOGI5cUdsT29FWFhjd1BBR1JiZXMtSXJ6d0lIMGVJa2g5WjRrR0t2enJhcGZkZlpGT01EaE5veGk1OFRrSkU4cnc0T2pMUmVVMG9OSHVGQ0RIVTBuODl4Q0tNNXJRSkVoeWtQbDBTQzI3enJIdHJpaVBEWndxZ3dvZ0ZNajBNanN6czMydFd2TTl3MDAwNnJCTl9aY2o5SDVqMUFUVlI0SW0xM0o5MVgxNXhXRDVYOUliajBnMjVkdFRYVzFxbUxMTkQ5WmJoTUx0NjhNVkdqaFROQnVTN1VzMGUzM0ZZYWFObHlZUUl4T0NkQ0UySE56UFNJUU13?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-17T16:20:13.000Z",
-     "seen": "2026-12-17T16:33:22.988Z",
-     "impact": "يُفيد الراغبين في الاستثمار بمصر في فهم مدى ارتباط قرار تثبيت الفائدة بتغيرات أسعار الذهب."
-    },
-    {
-     "title": "سعر الذهب فى بداية التعاملات المسائية.. وعيار 21 يسجل تراجعا كبيرا",
-     "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxNUzQ4b0g2S0FqQVJSM1hRd1YzcnNSMDh0LXhJRUJxSXA2MjFVVnZyMHczbFNJOTVkci1LRk9Ld3FJSGRXWnhOQ0Q4NGRqMFlkLVZwMUstMXY1VGIwUGVCUDcxSW40U0djWEx1RzFiUUtSUTdjSFJCUHlhdmxpRWNlU0tGTVd4TlFNSXAwVDRjNHlyem9rNWVWVzhNcDloZFdBNUlRNmwzcXltRldMNk5SRFUtdzBpNy10dnZDQlNaQXdsUzYxdjV1eGVDaUtkSDNCeTJocHV1b09HTnRuaXNsWFRfZDBEQ3pCY2VWZlFKd3I0QVR3bmtkY3RrblBBV2FYcEtVbV9xd1JTVWJnVnRrWUl6S0xxTmFOa0M4RnU0RkgtNWt2VUEtZTFNYmpDb2QyVC1rdXNKVXJqdDJKb2NJSEhucG9qTkRFM0lxbzhaSjFKR3BjZjkzYS1QQURjb2ZpS1NTajFoZFdJdFo0QTJ3LVV6NVdRLWwzWDdjNml1MlA5b05DTFVYTlBuT2ZmUmpSbUFaYmRfM1VqWHNVOUFEMGRoTDhBRms0NmJkVTJzeEZVT2JhaWJ4QWZ1TGhxYVVtWExyRUtoemxpVHphMERidWYyVGMtWEJxSmdEUDU2QW5WUdIB3ANBVV95cUxOOEctMF95cXlXNHJ1LTFqWTMwZTR0cXNBNmptZEs4Vk0yT040Nld1OXgzaXhhYm9JZ2ZOTXZEazJzaW0zOFV5U0gzQ21Vd250bDJUcDlPTkpZQ24xM0JUZmFDRWRuT2JfaUlMUS05WXE4bFVjcXdhY0FiQ0FodmctRzVpZHVodHhfRW15czVsSElkd1BlcmpmNko3WExpTzZJZjFIUXRTN1h4Y21hV3Ywb0NFaWFTQzYwZG05Q3RyM1NRRDZPUjdaVzZTTlhvUEY5Z0lmNlNEMHlMOTN5ZmlQZFN3cTFyYVFHaTlnY2lOSWxZWFE2TnRQVHJqUUtjLVNRQllGRmdwT242amdkNFhjeGpiSHJUUlBuM3VUOGQzeFFaVUJzT1pKbVRvVlBGT1lEMnllWk4xTVFabDkwcHRMUWJaWmlsSTVXbjhBYTZEN3pqaXlxX0RnNjBjWS1rMzdUS3pfVXNLekJBVXlJSVJVMWlyNXFoYnlLRXZuUlB0YWdPcVBIandkTGVpYURfa0xHT1A2YUlpVVlGeHpXLWllanBrcmxna3BuRkhBNlRORGl3QTM0elBxcUhONUdvc0gtSkVJS3RXNzZIVFNvRzJHM1VFTXZESk5QYUVmRg?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-17T16:13:00.000Z",
-     "seen": "2026-12-17T16:23:23.242Z",
-     "impact": "تهم المشترين والمستثمرين في الذهب لمتابعة الانخفاضات السعرية واستغلال فرص التحوط أو الشراء."
     }
    ]
   },
@@ -2454,11 +2452,10 @@
     },
     {
      "title": "الإسكان تطرح وحدات بمساحات متنوعة في شرق القاهرة بالمزاد العلني.. اعرف التفاصيل",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNkxMcUxkVFNic2oxQmZQU0NQLXJ1bU1TTm14VlVySGNoSzVpbThEUGNsOXFDcDZxVFl3dXRoSUpWNlA5NEFTTTNhY09rcGJKcHBBSHhVV1ctdTh5eWxCNU5MbUVidXk5MDBmdHpmRFpZajdOR2tyRFRCMG1faFhKQ2pmbkpObmJUbjJrR0RrR0Y2MGJzdG5BeURDdnowX04tVGJXWmJR?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbGp2VWFIVUpaNWFaSmlhMm9ER1RheGZsRXJKemh4M0FZMnVuV1lPLUItUmt2TDFPQWhVa3pjMkJCNzVlQUcxNmc4T3hfNjdCQ013ZUtGSjBGbXRHRGtBLXhEWGdvNVliWGlsR211U3UzZEJaYTNiOGZKc0ttbk1FR0lESmRaMWhMeEtxYjJUUDZUcjc3RHBMUFJSU2RxaWRa?oc=5",
      "source": "الجريدة العقارية",
      "time": "2026-12-17T14:45:33.000Z",
-     "seen": "2026-12-17T14:59:26.794Z",
-     "impact": "تيح فرصة للأفراد والمستثمرين العقاريين لشراء وحدات سكنية أو تجارية بشرق القاهرة عبر المزاد العلني."
+     "seen": "2026-12-17T18:03:22.665Z"
     },
     {
      "title": "طارق شكري لـ«العقارية»: قانون اتحاد المطورين العقاريين في طريقه للنواب يناير المقبل",
@@ -2526,6 +2523,27 @@
    "title": "العالم",
    "items": [
     {
+     "title": "إسرائيل توقف 10 متظاهرين إثر اعتداءات على سائقين عرب.. وغولان يصفها بـ\"الإرهاب اليهودي\"",
+     "url": "https://arabic.euronews.com/2026/12/17/israel-arrests-10-protesters-over-attacks-on-arab-drivers-as-golan-calls-the-assaults-je",
+     "source": "يورونيوز",
+     "time": "2026-12-17T18:00:45.000Z",
+     "seen": "2026-12-17T18:03:22.665Z"
+    },
+    {
+     "title": "عبدالله بن زايد يستقبل وزير الخارجية الإسرائيلي",
+     "url": "https://www.skynewsarabia.com/middle-east/1912038-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A8%D9%86-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-17T17:57:26.000Z",
+     "seen": "2026-12-17T18:03:22.665Z"
+    },
+    {
+     "title": "ليبرمان: عنف المستوطنين يضر بمكانة إسرائيل عالميا",
+     "url": "https://www.skynewsarabia.com/world/1912034-%D9%84%D9%8A%D8%A8%D8%B1%D9%85%D8%A7%D9%86-%D8%B9%D9%86%D9%81-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D8%B7%D9%86%D9%8A%D9%86-%D9%8A%D8%B6%D8%B1-%D8%A8%D9%85%D9%83%D8%A7%D9%86%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A7",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-17T17:50:50.000Z",
+     "seen": "2026-12-17T18:03:22.665Z"
+    },
+    {
      "title": "المفوضية الأوروبية تحت تدقيق بسبب إعلانات تحمل برمجيات تجسس وصلت لمؤسسات الاتحاد",
      "url": "https://arabic.euronews.com/2026/12/17/commission-under-scrutiny-over-spyware-in-online-adverts-that-reached-eu-institutions",
      "source": "يورونيوز",
@@ -2554,31 +2572,10 @@
      "seen": "2026-12-17T17:33:22.591Z"
     },
     {
-     "title": "كواليس الإطاحة بنتنياهو.. أسرار صفقة آيزنكوت و\"الحريديم\"",
-     "url": "https://www.skynewsarabia.com/world/1911992-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%A7%D9%84%D8%A5%D8%B7%D8%A7%D8%AD%D8%A9-%D8%A8%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1-%D8%B5%D9%81%D9%82%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88-%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%AF%D9%8A%D9%85",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-17T17:13:30.000Z",
-     "seen": "2026-12-17T17:23:22.506Z"
-    },
-    {
      "title": "إسرائيل تعلن توقيع صفقة صواريخ \"تاريخية\" لتسليح الجيش الألماني",
      "url": "https://www.dw.com/ar/إسرائيل-تعلن-توقيع-صفقة-صواريخ-تاريخية-لتسليح-الجيش-الألماني/live-80235265?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
      "time": "2026-12-17T17:05:00.000Z",
-     "seen": "2026-12-17T17:13:22.702Z"
-    },
-    {
-     "title": "أوروبا الليلة ترصد اختراقاً في مسار انضمام أوكرانيا للاتحاد الأوروبي وغرامة قياسية على تيك توك",
-     "url": "https://arabic.euronews.com/2026/12/17/europe-tonight-kyiv-clears-crucial-eu-accession-hurdle-as-brussels-hits-tiktok-with-record",
-     "source": "يورونيوز",
-     "time": "2026-12-17T17:02:34.000Z",
-     "seen": "2026-12-17T17:03:22.559Z"
-    },
-    {
-     "title": "تامي بروس تغادر إدارة ترامب.. وتعد بكشف قصتها",
-     "url": "https://www.skynewsarabia.com/world/1912021-%D8%AA%D8%A7%D9%85%D9%8A-%D8%A8%D8%B1%D9%88%D8%B3-%D8%AA%D8%BA%D8%A7%D8%AF%D8%B1-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%AA%D8%B9%D8%AF-%D8%A8%D9%83%D8%B4%D9%81-%D9%82%D8%B5%D8%AA%D9%87%D8%A7",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-17T17:02:00.000Z",
      "seen": "2026-12-17T17:13:22.702Z"
     },
     {
@@ -2823,10 +2820,10 @@
     },
     {
      "title": "مواعيد مباريات الجولة الثالثة في كأس الكونفدرالية.. الأهلي ضد الرجاء الأبرز",
-     "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxPYVdmRzE0ZlRXRjI2dExadUE5QVdiQUJRWlA1UjQ3QWlCNUtUSGl3VnJBbEdXVUJteWdvS3prUDh3eUhYSTF4N21lanpjN0lWSnpINkkyelZ3OE9QNWhKOFVHLTZnUDZqSGRoMjZ5Mm1uQXFuTlcyODYyR1drV182bzJTRWhGcS1sOHBzNFRwa1poellkUmJMbWpIRzc3U1BaeFRyeDJaTWcxQ2J3NTMxSmdzeWFFbmI2eUxYelNwMW9LSzRhRmlIYklFb2tBMGNYd25WS0dWa1RTRVhIOTZOY1pGc2t2U2FkTVEtWm5pQXU1Vld2WnJodlpDa21hSkVwNFBjeVRfZ0hyLUs0X1hsVzVOa0JPM2s0WHRDUGJJNVRjTm54YjNWaHlMVHc1STY2d2NOazlhWGtBWHN5d0oxVjhZM3pSTDEtMWFjMlpjc0F4V1p3MHNCNXBnQVJOQjVTbExEekUwNC16MExEbUlmUFJvUWxISWJoUHFvbGttVTFFZTA3RFprTVBQZnJzZVlFay1zNHpCNFZUOEE5a09nUmVpOVl4UVFhQ1o5QXFRZ0x3M2E0NlZlQVFvbGZUQkp3U1YtVU9SLW5saEdmYUNMTkpGaFZmdnRPTlZNQlltaUFwS0Q2UWJYQkNKY04zSVpHVER0cFZnc3F1NHpnNEF6bWdtM0Naa19qZXlxR0FNMU1xSURZeERSSVoxd182ZHNxZFppd0dOWlFrVzNIU1VR0gGqBEFVX3lxTE9raTRCcDdhWGQyd0JRaHhFNHNEUkNTUWU3M3ZsY0otelVSbGRlQW1wMVcyOUtHeFJ5dTF0QnE3cXp5RHVud2cxTUxWalFtQ2ZTeHdWVVNMclFOUUxLX3UyOThKc2I0dWEwaW0xQ3JyZFlWQ3FwMEowVS03Z3dxVW1VRVlLejcyUUszWFpUaDBCTkFqbm1ldW9oOVk2dDFVVU5sR24wMGhLM0l2YTdoTTZzT0hYdU5NZnBxNklSTXAzTjNkTXJuOGNWa2xHdncwSnI5SHEybjlrbk1GeG9uR3hJRzRXRGZtU2dJei1oaFZBeHBvVExPZV94ZjM1LWp2UHRXRmdkYlRFemplZV9CZ2ZfcW5RTUhweFMyUS1mZ1d0U0NxSV9zdDNiMVRzUFZFakZUcll3aXFBcTktUDFVbk1objVPcWVpWlBlNzhLUzFKRS1RT1E0bjBWR2poNjdUWXlMb09lVWlreUNTVHI3eURfdTN3M2dDb29mMHNvb1p1SHpjejllcTg4Nkp4M2ZXTURRQ2I5djFDWHFsNWJCeFpjV2lYQnlPVm1Va19wdlhXTHBkQllGQTV1dUpBRFpfcUlzQV9xYTdHbUJ0eTlWaHNYSVk3dVc3dUZrRTV1eklzQ25GME5QWTQ3dlZwcjQ0cFVFLW91WFZueG1GZDM0UzEyR2wwdTB6SXlUSFpMYjlVbUtLOEk5VEVQMk1sV3RIZWlBdkZZMjZZTmVR?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxPYVdmRzE0ZlRXRjI2dExadUE5QVdiQUJRWlA1UjQ3QWlCNUtUSGl3VnJBbEdXVUJteWdvS3prUDh3eUhYSTF4N21lanpjN0lWSnpINkkyelZ3OE9QNWhKOFVHLTZnUDZqSGRoMjZ5Mm1uQXFuTlcyODYyR1drV182bzJTRWhGcS1sOHBzNFRwa1poellkUmJMbWpIRzc3U1BaeFRyeDJaTWcxQ2J3NTMxSmdzeWFFbmI2eUxYelNwMW9LSzRhRmlIYklFb2tBMGNYd25WS0dWa1RTRVhIOTZOY1pGc2t2U2FkTVEtWm5pQXU1Vld2WnJodlpDa21hSkVwNFBjeVRfZ0hyLUs0X1hsVzVOa0JPM2s0WHRDUGJJNVRjTm54YjNWaHlMVHc1STY2d2NOazlhWGtBWHN5d0oxVjhZM3pSTDEtMWFjMlpjc0F4V1p3MHNCNXBnQVJOQjVTbExEekUwNC16MExEbUlmUFJvUWxISWJoUHFvbGttVTFFZTA3RFprTVBQZnJzZVlFay1zNHpCNFZUOEE5a09nUmVpOVl4UVFhQ1o5QXFRZ0x3M2E0NlZlQVFvbGZUQkp3U1YtVU9SLW5saEdmYUNMTkpGaFZmdnRPTlZNQlltaUFwS0Q2UWJYQkNKY04zSVpHVER0cFZnc3F1NHpnNEF6bWdtM0Naa19qZXlxR0FNMU1xSURZeERSSVoxd182ZHNxZFppd0dOWlFrVzNIU1VR?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-17T13:30:00.000Z",
-     "seen": "2026-12-17T17:33:22.591Z"
+     "seen": "2026-12-17T18:03:22.665Z"
     },
     {
      "title": "ما القنوات الناقلة لمباراة ريال أفيلا وريال مدريد في كأس ملك إسبانيا 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟",
