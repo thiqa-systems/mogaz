@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:43:22.903Z",
+ "updated": "2026-12-17T18:53:22.355Z",
  "minute": [
   "أكد اتحاد الغرف التجارية استقرار أسعار السلع الغذائية في مصر حتى نهاية شهر رمضان.",
   "أعلنت تقارير عقارية عن طرح 200 ألف شقة سكنية لمختلف الشرائح مطلع العام الجديد، إلى جانب تحالفات استثمارية جديدة.",
@@ -11,7 +11,9 @@
   "at": "2026-12-17T18:33:23.312Z",
   "model": "gemini-3.8-flash",
   "key": 5,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: The operation was aborted due to timeout; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: The operation was aborted due to timeout; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key3: The operation was aborted due to timeout; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-17T18:53:22.355Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5674,
-   "change": 2.25,
-   "asOf": "2026-12-17T18:33:24.000Z",
+   "value": 5670,
+   "change": 2.19,
+   "asOf": "2026-12-17T18:48:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6478,
-   "change": 2.25,
-   "asOf": "2026-12-17T18:33:24.000Z",
+   "value": 6474,
+   "change": 2.19,
+   "asOf": "2026-12-17T18:48:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4863,
-   "change": 2.25,
-   "asOf": "2026-12-17T18:33:24.000Z",
+   "value": 4860,
+   "change": 2.19,
+   "asOf": "2026-12-17T18:48:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45389,
-   "change": 2.25,
-   "asOf": "2026-12-17T18:33:24.000Z",
+   "value": 45362,
+   "change": 2.19,
+   "asOf": "2026-12-17T18:48:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3728,
-   "change": 2.45,
-   "asOf": "2026-12-17T18:33:24.000Z",
+   "value": 3726,
+   "change": 2.39,
+   "asOf": "2026-12-17T18:48:47.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0717,
-   "change": -0.4,
-   "asOf": "2026-12-17T18:42:46.000Z",
+   "value": 1.0718,
+   "change": -0.39,
+   "asOf": "2026-12-17T18:58:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 87.19,
-   "change": 1.17,
-   "asOf": "2026-12-17T18:32:28.000Z",
+   "value": 87.13,
+   "change": 1.1,
+   "asOf": "2026-12-17T18:46:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -165,9 +167,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7175,
-   "change": 2.88,
-   "asOf": "2026-12-17T18:43:26.000Z",
+   "value": 7179,
+   "change": 2.94,
+   "asOf": "2026-12-17T18:58:46.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46035,
-   "change": 4.65,
-   "asOf": "2026-12-17T18:43:22.000Z",
+   "value": 46141,
+   "change": 4.89,
+   "asOf": "2026-12-17T18:58:40.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1990,81 +1992,88 @@
    "title": "مصر",
    "items": [
     {
-     "title": "استعراض بالدراجات النارية في شوارع بنها ينتهي بضبط 6 أشخاص، تفاصيل التحرك الأمني العاجل",
-     "url": "https://www.vetogate.com/5793530",
+     "title": "الأرصاد تحذر من شبورة كثيفة وأمطار خفيفة على بعض المناطق غدًا الجمعة",
+     "url": "https://www.vetogate.com/5793526",
      "source": "فيتو",
-     "time": "2026-12-17T19:42:07.000Z",
-     "seen": "2026-12-17T18:43:22.903Z"
+     "time": "2026-12-17T19:52:24.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
     },
     {
-     "title": "كيف نميز الخطأ في تلاوة القرآن دون حفظه؟.. أمين الفتوى يوضح",
-     "url": "https://www.cairo24.com/2549728",
+     "title": "وزير التخطيط: التوسع في الاستثمارات العامة الموجهة نحو التنمية البشرية",
+     "url": "https://www.cairo24.com/2549734",
      "source": "القاهرة 24",
-     "time": "2026-12-17T19:41:19.000Z",
-     "seen": "2026-12-17T18:43:22.903Z"
+     "time": "2026-12-17T19:51:36.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
     },
     {
-     "title": "قصر العيني ينظم يومًا علميًا مشتركًا بين “الهيستولوجيا” و\"المخ والأعصاب\" لمواجهة أمراض زوال الميالين",
-     "url": "https://www.vetogate.com/5793528",
+     "title": "شركة CO-RO الدنماركية تدخل الشرق الأوسط بالاستحواذ على Power Horse",
+     "url": "https://www.cairo24.com/2549733",
+     "source": "القاهرة 24",
+     "time": "2026-12-17T19:49:36.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
+    },
+    {
+     "title": "هيئة الطرق والكباري: سرقة أجزاء أجهزة الرفع وراء هبوط بلاطة كوبري طلخا في الدقهلية",
+     "url": "https://www.cairo24.com/2549729",
+     "source": "القاهرة 24",
+     "time": "2026-12-17T19:48:53.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
+    },
+    {
+     "title": "عباس شراقي يكشف السبب وراء تشققات الوادي الجديد",
+     "url": "https://www.vetogate.com/5793517",
      "source": "فيتو",
-     "time": "2026-12-17T19:38:08.000Z",
-     "seen": "2026-12-17T18:43:22.903Z"
+     "time": "2026-12-17T19:48:41.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
     },
     {
-     "title": "بسبب مشادة كلامية.. القبض على طرفي مشاجرة بالأسلحة البيضاء في الزقازيق",
-     "url": "https://www.cairo24.com/2549726",
-     "source": "القاهرة 24",
-     "time": "2026-12-17T19:37:59.000Z",
-     "seen": "2026-12-17T18:43:22.903Z"
-    },
-    {
-     "title": "البابا تواضروس يرسم ملامح العلاقات الإنسانية: اعرف أخاك وابحث عنه واحتمل ضعفه",
-     "url": "https://www.vetogate.com/5793076",
+     "title": "أسعار الذهب في الإمارات اليوم الخميس 17- 12- 2026",
+     "url": "https://www.vetogate.com/5793475",
      "source": "فيتو",
-     "time": "2026-12-17T19:37:46.000Z",
-     "seen": "2026-12-17T18:43:22.903Z"
+     "time": "2026-12-17T19:48:29.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
     },
     {
-     "title": "أكرم حسني: الطفل هو المعيار الحقيقي لنجاح أي فنان",
-     "url": "https://www.cairo24.com/2549723",
-     "source": "القاهرة 24",
-     "time": "2026-12-17T19:36:25.000Z",
-     "seen": "2026-12-17T18:43:22.903Z"
-    },
-    {
-     "title": "بسبب تصريحاته عبر فيسبوك.. لجنة الانضباط تستدعي عبد الناصر محمد للتحقيق",
-     "url": "https://www.elbalad.news/7221335",
+     "title": "عون يدين الاعتداء الإسرائيلي على قوات الأندوف بسوريا ويدعو الأمم المتحدة إلى اتخاذ موقف حازم",
+     "url": "https://www.elbalad.news/7221346",
      "source": "صدى البلد",
-     "time": "2026-12-17T18:42:28.000Z",
-     "seen": "2026-12-17T18:43:22.903Z"
+     "time": "2026-12-17T18:52:23.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
     },
     {
-     "title": "بريطانيا تدعو الحكومة الإسرائيلية الجديدة إلى إحياء حل الدولتين وإنهاء الأزمة الإنسانية في غزة ووقف التوسع الاستيطاني",
-     "url": "https://www.elbalad.news/7221332",
+     "title": "الخارجية الأوكرانية: مستعدون لتمديد وقف إطلاق النار إلى ما بعد عطلة رأس السنة",
+     "url": "https://www.elbalad.news/7221344",
      "source": "صدى البلد",
-     "time": "2026-12-17T18:42:24.000Z",
-     "seen": "2026-12-17T18:43:22.903Z"
+     "time": "2026-12-17T18:51:09.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
     },
     {
-     "title": "جامعة المنيا: 16 ألف طالب يتمتعون بمزايا التكافل الاجتماعي بقيمة 13.7 مليون جنيه",
-     "url": "https://www.elbalad.news/7221282",
+     "title": "وزير الخارجية يلتقي الجالية المصرية بألمانيا ويتابع جهود تطوير الخدمات القنصلية",
+     "url": "https://www.elbalad.news/7221336",
      "source": "صدى البلد",
-     "time": "2026-12-17T18:37:16.000Z",
-     "seen": "2026-12-17T18:43:22.903Z"
+     "time": "2026-12-17T18:49:32.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
     },
     {
-     "title": "اتحاد الغرف التجارية: لا زيادة فى أسعار السلع الغذائية حتى نهاية رمضان",
-     "url": "https://www.youm7.com/story/2026/12/17/اتحاد-الغرف-التجارية-لا-زيادة-فى-أسعار-السلع-الغذائية-حتى/7659458",
+     "title": "4.8 تريليون جنيه حيزا ماليا مستهدفا بحلول 2030.. الحكومة: لا ضرائب جديدة على المواطنين",
+     "url": "https://www.youm7.com/story/2026/12/17/4-8-تريليون-جنيه-حيزا-ماليا-مستهدفا-بحلول-2030-الحكومة/7659478",
      "source": "اليوم السابع",
-     "time": "2026-12-17T18:27:00.000Z",
-     "seen": "2026-12-17T18:33:23.312Z"
+     "time": "2026-12-17T18:45:00.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
     },
     {
-     "title": "مجلس السلام: اتفاق مع مصر لتدريب قوة الشرطة المدنية الجديدة في غزة",
-     "url": "https://www.youm7.com/story/2026/12/17/مجلس-السلام-اتفاق-مع-مصر-لتدريب-قوة-الشرطة-المدنية-الجديدة/7659455",
+     "title": "وزير الخارجية يلتقي أبناء الجالية المصرية في ألمانيا",
+     "url": "https://www.youm7.com/story/2026/12/17/وزير-الخارجية-يلتقي-أبناء-الجالية-المصرية-في-ألمانيا/7659480",
      "source": "اليوم السابع",
-     "time": "2026-12-17T18:18:00.000Z",
-     "seen": "2026-12-17T18:23:22.724Z"
+     "time": "2026-12-17T18:44:00.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
+    },
+    {
+     "title": "تعليم الإسماعيلية ترفع درجة الاستعداد لامتحانات الترم الأول 2026/2027.",
+     "url": "https://www.youm7.com/story/2026/12/17/تعليم-الإسماعيلية-ترفع-درجة-الاستعداد-لامتحانات-الترم-الأول-2026-2027/7659472",
+     "source": "اليوم السابع",
+     "time": "2026-12-17T18:44:00.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
     },
     {
      "title": "مجلس النواب المصري يراجع خطة التحول للدعم النقدي",
@@ -2072,13 +2081,6 @@
      "source": "الشرق الأوسط",
      "time": "2026-12-17T18:17:02.000Z",
      "seen": "2026-12-17T18:33:23.312Z"
-    },
-    {
-     "title": "اللجنة المصرية بغزة: توفير 6500 قلم أنسولين للأطفال بتوجيهات فخامة الرئيس السيسى",
-     "url": "https://www.youm7.com/story/2026/12/17/اللجنة-المصرية-بغزة-توفير-6500-قلم-أنسولين-للأطفال-بتوجيهات-فخامة/7659450",
-     "source": "اليوم السابع",
-     "time": "2026-12-17T18:12:00.000Z",
-     "seen": "2026-12-17T18:23:22.724Z"
     },
     {
      "title": "مدبولي في اليوم العالمي للغة العربية: لغة نتحدث بها وحضارة ننتمي إليها وهوية نعتز بها ورسالة نورثها للأجيال",
@@ -2093,6 +2095,20 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "أسعار الذهب اليوم الخميس 17 ديسمبر 2026 بعد تثبيت الفائدة.. عيار 21 بكام الآن؟",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ldVdFX2ZTejRNdzJhMmJtNVhMUGV3cWRSVzhiRF9TY1ZoNVZQZEVwSFdYWGxFRWU4QnN5ZVJxcVBHaVY4Wl9MenZ5R0swZmZCQmluak9DQnVQYkhrS3Bj?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-17T18:48:00.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
+    },
+    {
+     "title": "المركزي المصري يلمح إلى أن رفع الفائدة في أكتوبر يكفي لكبح التضخم",
+     "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPaFlNTzZsZDBhWlRwUk05ZE1GMUdvNENLU21TanhCUmNGVTFENE5EVC1FeUplZnhRSVVjWUR5UXhEYnJ5cGNzejhRaWhJVFBIbzNGbGpxVTFaRi1QQms2ckw3RG5GbnBXZy1RNC1MTm54VXR0Umg2V3RWVE1GbUdnUUZmTlE3S1lVMmp6TzB1a090STBHZDhzbHlISUNJSE1QeHp5Mjc5R1o0X21PSFJlOFZSZGhBZzlaWDJzQ1dob0dIQU1GZl95NDJ2WkZQLVFyNUg1ekpBRjcwSEduZHcyUnJXbFcwRGJvelZkcmdqS2hSNnltblJ2Q2VHZGJFNTRGMEx3OTQ2QmsyS3N6RkVZQ3NkeTNySS1faTNVcV83bkVCMWdtbThtV0ZBQUIxNmswME9ENGVPSVppTUlXeU1VUDV5XzM5bXRfb2M1MGtURDR4eldieHNHUDZOOFpQdnlFdjhNb3BweHpzWFd1NFNQLWxJTWNjazdwQmlHQjVoa29yNlc2dHpsVXpwNFR5anZoaWhXZHQ2S2RRUWNiUHlXWFk0YURjbHZY?oc=5",
+     "source": "الشرق بلومبرغ",
+     "time": "2026-12-17T18:43:12.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
+    },
     {
      "title": "السعودية تعلن اعتراض مسيرتين استهدفتا الرياض، وتأجيل منتدى دولي للمعادن في المملكة",
      "url": "https://www.bbc.com/arabic/articles/c804wwp7dg62o?at_medium=RSS&at_campaign=rss",
@@ -2113,6 +2129,20 @@
      "source": "BBC عربي",
      "time": "2026-12-17T18:31:10.000Z",
      "seen": "2026-12-17T18:33:23.312Z"
+    },
+    {
+     "title": "سعر الدولار اليوم الخميس 17-12-2026 في البنوك المصرية",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ROGhCRXhNX0dUU0JUU3Z2LUhXYmlNZEYydTJSX1I1ZFpQeXoxQnVNdi1rRzFBdE8xXzRMUWF0WUxRSUdNemRj?oc=5",
+     "source": "صدى البلد",
+     "time": "2026-12-17T18:30:00.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
+    },
+    {
+     "title": "\"المركزي المصري\" يبقي الفائدة دون تغيير رغم رفع أسعار الوقود",
+     "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQUUpROWIyRElGdDdwdWFxRmZvWF8zbzFjbEhGN21MaGtKTzExZ1lJd29NY1UyanRpbnp6RHlHcThkcjc0NXNNeVd3b3h3ZVFfQk5RSllVVDFCNmY3M3VwaEc3eTlpcFRBTDZob1BQXzQ3UGtGdHkyZ3RXT0pocDBBMDFVVmtrbUNJZWFLaDI4YXB1SEZrUzl0T0Y1ZDdIb1Z0THJaNWpuREpid1hRaThhX0RQWEZJY0ZPckhyZWNBZC1EWVVNVnpkU3FMOGlMZUFPRFZoUE8wOThsUU5rZDBEUXZHQmE5MnB5S3dJUTVlVy1zR3RzWUtjYjVIejFTTldGUGtyWnRVTGgwdm1CWHlIQVF3NEJpMjB1aUxzNzJJcG5VbTFWeTF3OS1EaXRMRnVySGNidzlOVGwxRndtY0RXejFGcDhObzVSQmROU1ZZUHRNcnJnQnB0NUNTQmFzYzJGN0t6N01oUVV0UmMwY3RfRnE5UXBIdFdHa196MVpGNjdXeXpBZzBDamFudjdlYkJHV05uR3duZG5SOFVWTU1rNkY5dE9Id25rTmVWcXlUS2V0N2VIdFl3bG8zOGhDZl8zSWdNZU93UG9oUUhBS3NUNGdUSFNXMmg4MXYtak9POVBmR2otTGtz?oc=5",
+     "source": "الشرق بلومبرغ",
+     "time": "2026-12-17T18:29:13.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
     },
     {
      "title": "اتحاد الغرف التجارية: لا زيادة فى أسعار السلع الغذائية حتى نهاية رمضان",
@@ -2168,34 +2198,6 @@
      "time": "2026-12-17T17:54:38.000Z",
      "seen": "2026-12-17T18:03:22.665Z",
      "impact": "يفيد المواطنين بمتابعة التغير في سعر جرام الذهب عيار 21 إثر قرار البنك المركزي تثبيت الفائدة."
-    },
-    {
-     "title": "انهيار شبكة الكهرباء في نيجيريا للمرة الثانية خلال 24 ساعة",
-     "url": "https://alborsaanews.com/2026/12/17/2014410",
-     "source": "البورصة",
-     "time": "2026-12-17T17:49:47.000Z",
-     "seen": "2026-12-17T18:13:22.765Z"
-    },
-    {
-     "title": "كيف حسم البنك المركزي أسعار الفائدة في 8 اجتماعات خلال 2026؟",
-     "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQN2FETTRZX1NaOURSVFlGRUtJSGszWVBwenZMajJLWmI4STNtb0xGdXlkbFV3Vnk5Ykh3R1JDal9Ka3R3c2VTTEVrRFZBUFJKRW1hWXE5YW5FNUNjbG1yak1JTlpIM00tNnFwaXlrYUxvX1dMYUNUYmpKUzFPeTZPZWF5VEQ0LWo5OERhekN4M2JPUkRaamxGV0xRUm9yX1hZRU1JUkhuOFB4OXR0MF9SWkVWa2pUbnFfS3k2VkxDQURURjFyMko1cVA1LXQwZXNhd19mV3gycll6WFhyQ083LXdjNVUwSmV2RGZkRm91bGt4UnFOc3BXS0l5eThteHB1ZmgzVUxJN0tCejdQajIxTXBUVnppUjJPN01uRVNLT3otalVyQTRCOVAzZTIwUUNuVE1POE1XdEs3ZTRTOENLVW1JdlFIdHFQSjJXNUpoc2Y1YVBqclZFREtXSDhjUnVTZG5DVWN6YXVSUUxpbFlIcFFycXJGendNRndIZmd4QTYyTnAycWJtWngzM2x4QjhjV3habVUyODB0MVNOZUpKR0U5VzlCNy1CSW1Wdmk5YmRYRHFKLVc1SF9WMU9RN0VOcFNxaExFblZlWmtCdkN2X3B1Smx4dXpEZlFkdjkwangtaE5ROGN3bGRoS2ozd9IB8wNBVV95cUxQQmt1eXlwYWtuM0d3TkhLMTRpYm1MZ2NSTE5zVnY4WXd4YmJPaTk1VFBvNFNHYTNEcWs1WmszT3p3Zzk2eC1tTE5mT1ZkZ1VNSVVjWWx5eS1lN2FJdWlHUHhhRXVKQmo2MDlGaEhmanNMM2tkQy16cUpKZFZ5WS15MzhzM2VtSlMwWHpoU1BHWUg1VzdNNFFneGtDTHRGb19tSHpaLWVjb0JuNXBnYTNhd3BSTXE2elI5dWlld0NYZ3ZnZTk5XzBOVzdwWHh1N3liakdUSHpRWUtfbllmRzdINjNkbkZZSFJWTUg1Y2tGZmFaaVVwRFZNSGRqQTRwbXBORU1YaEFaQ2plbGQtd0xPQ19MYVhxdzNQWC1lVWpTbld4MGNVRko0eGlPY0lxVDd1cFJwdWRYenE3blJFOTBoLWRGcXplVGd2eXdvNE9TbEl2LVNVTHBNTXRwZ0xZZC1wdjRTNEE5UW1ZcmFKblA5bzBqWWFuV0o2Zmc3bkUwZzN4cDBoMnJNc3NSNTN0ZVB2NHhJN3ItV2h1ZGs5b1J6ZXMyME5ycGxwQnZsbHVzR1BOZHByeklONWRmQ3pLbUV1WGdvR0dBVHRkYURfVFJyZHF5S2p0Nk56aG04bjd2ZmtNa1ROeTdjbWRvcHc4RnR3Q09R?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-17T17:48:42.000Z",
-     "seen": "2026-12-17T18:03:22.665Z"
-    },
-    {
-     "title": "سعر الذهب في الكويت الآن",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE42VVBLTnVnbXF3WFIxOXF5NDJqMFFsLWJhQk93c1RaVkYyTE9seEpxaEhUSTkzMFZEOTZSVW5qZy1ZRTlYVjcw?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-17T17:39:00.000Z",
-     "seen": "2026-12-17T18:03:22.665Z"
-    },
-    {
-     "title": "ارتفاع 76% في محطات الغاز المخطط لها لتغذية مراكز البيانات الأمريكية",
-     "url": "https://alborsaanews.com/2026/12/17/2014408",
-     "source": "البورصة",
-     "time": "2026-12-17T17:31:36.000Z",
-     "seen": "2026-12-17T18:13:22.765Z"
     }
    ]
   },
@@ -2246,6 +2248,13 @@
      "seen": "2026-12-17T16:33:22.988Z"
     },
     {
+     "title": "محافظ القاهرة: الانتهاء من فحص طلبات التصالح في مخالفات البناء قبل 25 ديسمبر",
+     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNNzQyUlNlZ2pOWWtBbmxQT3pBcnpjZEdYRGJZYWRxY3VPcWcyMWJVQXA2ZTNxMFFVVlA5My1mT2NWeFdnaDdTX2lnZWoySkp0bi1Ba19aYl9zNTJIV1FkX2U0Z3JsalpRYmFSQVdTaldtSmVJTVdEVlN1aFBFdjdnQTdRVXRTTmFMTFNSNElCd3F6S2JYQVBDMmdyb3IzTjhYVG9FZkdLQjdaTW56dGJvWWI4TE9VWkhBMU1LcGQzTG42YUVBaGs1dlJJS3gtcXRGNGlYXzdyVUNYZFJhclRZTl9fYnR6am93UlVmWHFROV9NOFBJX3ZPbmQwSmdxdDJUT3pxLXZJVW5LbzlIUi1BaERPenZHUjd1UkUwdFhuWGFzRG52RnpiS1hqaXpvbURXZ0ZvcGlCcnJfeVRHWTg2YlFsMWo3SlY4bVU3VldSWWxOLU9kY0VPTzFOd001Y21GQXh4bGtwNHF0UENvZ01LT3J5bDgxdlk?oc=5",
+     "source": "بوابة أخبار اليوم الإلكترونية",
+     "time": "2026-12-17T15:53:03.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
+    },
+    {
      "title": "محافظ القاهرة: 100 ألف و950 طلبًا للتصالح في مخالفات البناء بالمحافظة",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAzaTUzRkw3bEx5aDlFTHhVZ2JCVnBkUUdNalV3SldjUUFYU3Z2T09PWXNWN0k1WGo4anI2Zzk3RHJjRXkzM3Rj?oc=5",
      "source": "فيتو",
@@ -2293,13 +2302,6 @@
      "source": "قناة صدى البلد",
      "time": "2026-12-17T13:10:58.000Z",
      "seen": "2026-12-17T13:19:26.981Z"
-    },
-    {
-     "title": "قطع المياه عن 6 مناطق في الإسكندرية الليلة لمدة 10 ساعات",
-     "url": "https://www.masrawy.com/news/news_regions/details/2026/12/17/3095586/%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D8%B9%D9%86-6-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9-%D9%84%D9%85%D8%AF%D8%A9-10-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA",
-     "source": "مصراوي",
-     "time": "2026-12-17T09:03:00.000Z",
-     "seen": "2026-12-17T17:33:22.591Z"
     }
    ],
    "ai": false
@@ -2453,10 +2455,10 @@
     },
     {
      "title": "الإسكان تطرح وحدات بمساحات متنوعة في شرق القاهرة بالمزاد العلني.. اعرف التفاصيل",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbGp2VWFIVUpaNWFaSmlhMm9ER1RheGZsRXJKemh4M0FZMnVuV1lPLUItUmt2TDFPQWhVa3pjMkJCNzVlQUcxNmc4T3hfNjdCQ013ZUtGSjBGbXRHRGtBLXhEWGdvNVliWGlsR211U3UzZEJaYTNiOGZKc0ttbk1FR0lESmRaMWhMeEtxYjJUUDZUcjc3RHBMUFJSU2RxaWRa?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNkxMcUxkVFNic2oxQmZQU0NQLXJ1bU1TTm14VlVySGNoSzVpbThEUGNsOXFDcDZxVFl3dXRoSUpWNlA5NEFTTTNhY09rcGJKcHBBSHhVV1ctdTh5eWxCNU5MbUVidXk5MDBmdHpmRFpZajdOR2tyRFRCMG1faFhKQ2pmbkpObmJUbjJrR0RrR0Y2MGJzdG5BeURDdnowX04tVGJXWmJR?oc=5",
      "source": "الجريدة العقارية",
      "time": "2026-12-17T14:45:33.000Z",
-     "seen": "2026-12-17T18:33:23.312Z"
+     "seen": "2026-12-17T18:53:22.355Z"
     },
     {
      "title": "طارق شكري لـ«العقارية»: قانون اتحاد المطورين العقاريين في طريقه للنواب يناير المقبل",
@@ -2736,6 +2738,13 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "غياب يامال أشعل الشرارة.. نجم برشلونة يضع فليك أمام معضلة كبرى",
+     "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxNSkZ4TWtJZVhLaS15UHdUeHoxTUI1TmJMVS1PT1ZzeFJMVS0yS3I1WC11emY0Mmd6MUJCa0l5cXdWM1pHa1ItWFEyZ1prLXpnY3RxUzdwc2x2S0JqMExDaDl0WFlLcF9FV0lfTUp0emFXZjZNQmh0Ty1MeUN6Z2Z3cGh1QWpKV09FUGZxUjlpVFB1VVBYM05sYW5pTW5FeThjYk5qZE82bVkweEtoZlZmdDVWQUNickszUFNVd0JCalZtV1RfWGdfbnR0TmlCWFVSYldQT2gtb056bDdYSmZGZnFIUDFndVc0eXVtSzZZdzJMVm00VlJoVWRuazRJN21YV2o2aHVPdThzMVVKMTJHZFZJTGFlS2t3MG5pdWtkQTdsM3lSbDBPeXJGT2pVM0xaam92eUVESjBRc2czRVpsT3M1aFBCTlAzelc4YW9QaEkzZXR1UXJfVmpGQnQ5b0FJenl5UWMzS0dGSXozNF9QQTduLVAyYWNPX1cwdzgyeWU3OWMzdnZERjFJSmNWZV9KdXd5OXFVLVNpR2ZBQm5hbnJRcWVpbFV0N0dzT1hxSFNRMEdubGRuRjloUHpVa0IwVDAzWW1rT21hTzRBWTM2S0dJb2tlZ0tka2hyTEVCWkZYUlgzRXVPNmFoXzlTQUs2S2lLOElndHVoRW9PTlV6WEhfVVh6UUNPWFZCRFVpU1hLdWs2ZndIMkVnOTRfV1YyZi03WFVOZjQ4dkc5UUNlR0xVTUlYeEYzdWhFU2lfNFdXeUJLRzNnQkFaM3NaeHUzWmM5aFZlUlhKUE9IYlhzSQ?oc=5",
+     "source": "Kooora",
+     "time": "2026-12-17T16:54:28.000Z",
+     "seen": "2026-12-17T18:53:22.355Z"
+    },
+    {
      "title": "بتوصية من جوارديولا.. توتنهام يحسم مستقبل عمر مرموش بشرط وحيد",
      "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxOQ1lhUVFYT0Z6LVB5VWZ0T21tVWJPdGw2ZVp2Yl9vNjVyclh4M3ZZTG8zcEw4Q1NBZjBqeWJkT1dLRk5pdkZqZWd3aG5yQW9GWnlfMExxM3BYMlNnU1JpQzJpU19ES2ZCSDNxRUpVUEZJLU9fejkwWm16T0tuQ2xwUU5Ya3Fmd0N5djV2SzhqazhORjF0dXFJcWp6VjNlbTQ1RVpEZ2NtcGdjdGxhYlJ5ejF5Q3RWSWVVOFpHZS1ZV05YOXlQZmItM2ZXSU8tbTR0dUllbXNwalFKUzF2RmVVREowOUV1aUhpM2tpdEtFYkJRZHRSNFY2dktOZGQyZ0xQRU1xZFBxNmdoNk4yaWQtcnpGUWRqVmtXbHQxdGRyM1VIazVtZEtCT1NxZjdocF9HYlhBUEQzV29kdHl4Wm4yQzAyWUFnT21DRk1rU3Y0b2I3ZWppVEpvVXc2R1luR1ZfTVJxem0tWkRiWnFjVDJqSEFoZFRsQkRhbV8yT2JzcmJqRUs0b0VzLU1wME1rV1FIallRNW9adEVTdGZQakxISU83WUMwcFZhTWY2OVMxLUpObkdVUDdST2ExWFhZVjdIYTlzd2FaUmZOR29FN2tWcmdQM0lybU5ScXRYR1hDZEotblJSb2NrOEVIQkxCT0JEVm14WHlIajc2c2JiSk15ekN5OFFlamxqay1IOTU3VXB1cldKYmFHeG1wZzJZYW1jNlFKZGtDY1nSAa4EQVVfeXFMT0hWS2ZmdkFyTkg5QWtTcXpJdl9QUDZMa0kyU3lkejRKWnBla01JNVd1VDdmTnhrY3dRc1ExX29BbURudE1jQXZBMm9xMjMxMUxjcFMxRGo0WThlenJuSHMtTWtHYmxTVVZ3TzRZUHVHQllHdWdnZFEtc2lMUWt3MGJKWi1oZC0wVHhqZWp0YXhoNUV2dk5iMHV6SExPQ0N6WFdXOF9HZTliUldoUGc2Q1dNLU9hcUlmdnp2eG5SdlhmREs2c1dUdDNwQWxmdDhvWlRhM2t3TFN6TVoyanU5WVFuenRmWWN2U1FqdFlTVXJxVU9DcS1OVk9ORXROblBkX0tISWl5b3Vrb2FDRmdKMEx3SWRHM0EwVFJSSmlMTVFiUmRKNk9MeHZaS1phRHB1cGhkM0daZTYtVG5qTzJoUFBsYm5IMFdBVFBvX1YzUmE1ZUhiMUwtUUNpb3U1bGRmNm9VRXl0TG9XTDh5d2wzMnhsalVmRjRIcDBUV1h3UEdSWF9tUGl2NFhzemUxa0lJVkgxQkdVaHR6Y2hXTGxxazBPMUF6MGgxQ3FORFFMeHRLaFhKaFhqQXh5WTdRUkpTcmNQaUxQdVVrZmZFSFRCR1Nnd0p5LWtGdFJPeFBna3RvSzVJTDNSTWE4YzB5NGZZWE9IM1hfY3o3X0xTeHRDSkU2LTFzS3N2cl9YNnJfT0NFZm5IbFlOMm53QlNUWElkMkdVRGpKeFhqcks2clVn?oc=5",
      "source": "Masrawy",
@@ -2762,13 +2771,6 @@
      "source": "Kooora",
      "time": "2026-12-17T16:03:44.000Z",
      "seen": "2026-12-17T18:13:22.765Z"
-    },
-    {
-     "title": "مانشستر يونايتد يصطدم برفض إنجليزي.. وإيفان توني يلوح في الأفق!",
-     "url": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxPVDF2dmRHOVhMaWt5czFhT1pzZnlNbmtBcW1HTnNHdjhmRUZOZURHQWxROElmS1FYZ2dxLUxYUjVfUk9ya1cwVE9YdjVsNmFodEtTSllkazFsVWctaUZ2TTBXSy0zWWhHVThKZnlNR0puZmxEc05oV0FaZWkyNDRlNjhmdDRkZGFYZWpjWTNPR0o3NmNSOEpyM3p2VG9vLVJxNHRWZ0pkQlRoUXNLcVVWSmprTnRtTlJ6cDBjR1RseFMzWVhpRWJIdHhBTFQyYWJIOVVwaWhpMTltNnE5Z3EtN3BRNWpwcXhKd2ZndWVNRWtNQlltcU05dlU2WU9tVnpJMWxqZTVXUWVVNm03WEZQOEpoUV85dUYxYlRXaF9MTDlFRkdlWk92YjRYenBrQW84cnAxaVNPT1hseGRONVp2Y05SVHRKZE5Uem1GMTBOcDVVdDZEZjdzSHhMVzI1MEx2UUVNZ2dFalpranFGN0lGWGZpSW5jYnVoTFNSNnJuSkN5VDNpT3E1cmhkTFBBMTJsY21OdFBTeThJOHJjeFVsRFBRQ2xWeEpnN3dLV2RodU0zMUswY095LTdpNzdjRXN5REc4ZkZZZzEzUWp4V1FlOHN1YmpTTVZPX3gza09EeWU1MW1JSUhZSWZ1RVlHZXIySHcwVDdPaC02UFdsNTdCRy1ac1ZNbXN0Rnc2VURleXZ6V1hkdkZqNFhza0xxa25pTC1zeXZLOXNwekJaaDNUZjZCSktJR3djV1BFMlZKU1lGTE1jSUk4dEF4SmxHOVlvMmItRWgxODVNRlNYZGF1Tmh3UHVJSmdnMmFUVEhyVQ?oc=5",
-     "source": "Kooora",
-     "time": "2026-12-17T15:25:22.000Z",
-     "seen": "2026-12-17T16:53:22.606Z"
     },
     {
      "title": "من تفريغ الشاحنات في غانا إلى قائمة ريال مدريد.. مورينيو يحقق حلم أوسكار ناسي",
