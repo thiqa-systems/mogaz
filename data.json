@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:33:51.842Z",
+ "updated": "2026-12-17T00:43:51.371Z",
  "minute": [
   "شهدت الأسواق تحركات لافتة شملت ارتفاعاً قياسياً للدولار مع توقعات برفع الفائدة الأمريكية وترقب قرار المركزي المصري.",
   "سجل سعر الذهب عيار 21 استقراراً عند مستوى 5820 جنيهاً في بداية التعاملات بمصر.",
@@ -11,7 +11,9 @@
   "at": "2026-12-17T00:23:51.829Z",
   "model": "gemini-3.8-flash",
   "key": 2,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-17T00:43:51.371Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5604,
-   "change": -1.66,
-   "asOf": "2026-12-17T00:23:49.000Z",
+   "value": 5611,
+   "change": -1.54,
+   "asOf": "2026-12-17T00:35:28.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6399,
-   "change": -1.66,
-   "asOf": "2026-12-17T00:23:49.000Z",
+   "value": 6406,
+   "change": -1.54,
+   "asOf": "2026-12-17T00:35:28.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4804,
-   "change": -1.66,
-   "asOf": "2026-12-17T00:23:49.000Z",
+   "value": 4810,
+   "change": -1.54,
+   "asOf": "2026-12-17T00:35:28.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44835,
-   "change": -1.66,
-   "asOf": "2026-12-17T00:23:49.000Z",
+   "value": 44890,
+   "change": -1.54,
+   "asOf": "2026-12-17T00:35:28.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3679,
-   "change": -1.58,
-   "asOf": "2026-12-17T00:23:49.000Z",
+   "value": 3684,
+   "change": -1.46,
+   "asOf": "2026-12-17T00:35:28.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0672,
+   "value": 1.0673,
    "change": -0.81,
-   "asOf": "2026-12-17T00:33:43.000Z",
+   "asOf": "2026-12-17T00:44:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 84.87,
-   "change": 2.04,
-   "asOf": "2026-12-17T00:05:23.000Z",
+   "value": 84.83,
+   "change": 2,
+   "asOf": "2026-12-17T00:33:21.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44188,
-   "change": -0.1,
-   "asOf": "2026-12-17T00:33:54.000Z",
+   "value": 44411,
+   "change": 0.4,
+   "asOf": "2026-12-17T00:45:31.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1930,6 +1932,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "رئيس \"العاملين بالنقل\": لسنا ضد تنظيم الحمولات ونطالب بتوحيد الإجراءات وعدم تحميل السائق مسؤولية تضاربها",
+     "url": "https://www.vetogate.com/5792959",
+     "source": "فيتو",
+     "time": "2026-12-17T01:37:16.000Z",
+     "seen": "2026-12-17T00:43:51.371Z"
+    },
+    {
      "title": "الوطنية للإعلام تنعى الإعلامي عبد الله الأنصاري وتعزي عائلته",
      "url": "https://www.vetogate.com/5792964",
      "source": "فيتو",
@@ -1943,14 +1952,6 @@
      "time": "2026-12-17T01:23:18.000Z",
      "seen": "2026-12-17T00:23:51.829Z",
      "impact": "يؤثر الارتفاع القياسي للدولار على تكلفة الاستيراد ومستويات الأسعار للمستهلك والمستثمر في مصر."
-    },
-    {
-     "title": "حبس مالك أكاديمية تمريض وهمية بتهمة النصب على المواطنين والاستيلاء على أموالهم",
-     "url": "https://www.vetogate.com/5792939",
-     "source": "فيتو",
-     "time": "2026-12-17T01:16:38.000Z",
-     "seen": "2026-12-17T00:23:51.829Z",
-     "impact": "ينبه الأفراد إلى مخاطر الكيانات التعليمية والتدريبية غير المرخصة وضرورة الحذر قبل سداد الأموال."
     },
     {
      "title": "أرواح على الطريق.. مجموعة قصصية لـ السعيد حمدي في معرض الكتاب 2027",
@@ -1974,6 +1975,20 @@
      "seen": "2026-12-16T23:53:52.082Z"
     },
     {
+     "title": "مصطفى شوبير يقترب من حراسة مرمى الأهلي أمام الرجاء المغربي في الكونفدرالية",
+     "url": "https://www.elbalad.news/7220448",
+     "source": "صدى البلد",
+     "time": "2026-12-17T00:36:06.000Z",
+     "seen": "2026-12-17T00:43:51.371Z"
+    },
+    {
+     "title": "عنصرية إسرائيل.. اعتداء على سائق فلسطيني وهتافات «الموت للعرب» باحتجاجات مناهضة لأيزنكوت",
+     "url": "https://www.elbalad.news/7220446",
+     "source": "صدى البلد",
+     "time": "2026-12-17T00:34:15.000Z",
+     "seen": "2026-12-17T00:43:51.371Z"
+    },
+    {
      "title": "المركز الوطني الأوكراني: كييف تعتبر أن قرار وقف الحرب بيد روسيا",
      "url": "https://www.elbalad.news/7220053",
      "source": "صدى البلد",
@@ -1984,20 +1999,6 @@
      "title": "بعد عقود من الزحام.. تطوير ميدان المندرة يغير حركة المرور شرق الإسكندرية",
      "url": "https://www.youm7.com/story/2026/12/17/بعد-عقود-من-الزحام-تطوير-ميدان-المندرة-يغير-حركة-المرور/7645710",
      "source": "اليوم السابع",
-     "time": "2026-12-17T00:30:00.000Z",
-     "seen": "2026-12-17T00:33:51.842Z"
-    },
-    {
-     "title": "بعد لقطة مباراة المحلة.. علي ماهر يحسم موقف إمام عاشور من الانضمام للمنتخب",
-     "url": "https://www.elbalad.news/7220445",
-     "source": "صدى البلد",
-     "time": "2026-12-17T00:30:00.000Z",
-     "seen": "2026-12-17T00:33:51.842Z"
-    },
-    {
-     "title": "بعد خسارة السوبر أمام الزمالك.. اتجاه داخل الأهلي لإقالة جهاز كرة السلة بالكامل",
-     "url": "https://www.elbalad.news/7220373",
-     "source": "صدى البلد",
      "time": "2026-12-17T00:30:00.000Z",
      "seen": "2026-12-17T00:33:51.842Z"
     },
@@ -2457,6 +2458,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "الجزائر: تبون يطالب فرنسا بتعويض ضحايا التجارب النووية وإزالة التلوث من مواقعها",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D9%8A%D8%A9/20261217-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D8%AC%D9%8A%D8%AF-%D8%AA%D8%A8%D9%88%D9%86-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%B9%D9%88%D9%8A%D8%B6%D8%A7%D8%AA-%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A8-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-17T00:42:33.000Z",
+     "seen": "2026-12-17T00:43:51.371Z"
+    },
+    {
+     "title": "العراق.. مهلة كتائب حزب الله لمغادرة جرف النصر تنتهي الجمعة",
+     "url": "https://www.skynewsarabia.com/middle-east/1911818-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D9%87%D9%84%D8%A9-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%84%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%AA%D9%86%D8%AA%D9%87%D9%8A-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-17T00:30:14.000Z",
+     "seen": "2026-12-17T00:43:51.371Z"
+    },
+    {
      "title": "روسيا وأوكرانيا تتبادلان أكثر من ألفي أسير خلال يومين بوساطة أمريكية",
      "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261217-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A3%D8%B3%D8%B1%D9%89-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A8%D9%8A%D9%84%D8%A7%D8%B1%D9%88%D8%B3-%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85",
      "source": "فرانس 24",
@@ -2519,20 +2534,6 @@
      "source": "فرانس 24",
      "time": "2026-12-16T21:54:57.000Z",
      "seen": "2026-12-16T21:58:50.229Z"
-    },
-    {
-     "title": "ليبرمان: أجريت اتصالا مع هيغسيث بشأن \"التهديد الإيراني\"",
-     "url": "https://www.skynewsarabia.com/world/1911811-%D9%84%D9%8A%D8%A8%D8%B1%D9%85%D8%A7%D9%86-%D8%A3%D8%AC%D8%B1%D9%8A%D8%AA-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7-%D9%87%D9%8A%D8%BA%D8%B3%D9%8A%D8%AB-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-16T21:48:58.000Z",
-     "seen": "2026-12-16T21:58:50.229Z"
-    },
-    {
-     "title": "فرنسا: ماذا يعني قرار محكمة النقض بحق لوبن؟ وما خياراتها لتبقى مرشحة للرئاسة؟",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261216-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B9%D9%86%D9%8A-%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D9%86%D9%82%D8%B6-%D8%A8%D8%AD%D9%82-%D9%84%D9%88%D8%A8%D9%86-%D9%88%D9%85%D8%A7-%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA%D9%87%D8%A7-%D9%84%D8%AA%D8%A8%D9%82%D9%89-%D9%85%D8%B1%D8%B4%D8%AD%D8%A9-%D9%84%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-12-16T21:39:29.000Z",
-     "seen": "2026-12-16T21:48:50.067Z"
     },
     {
      "title": "بانكسي يؤكد لوحة جدارية جديدة على جانب متجر في ويلز",
@@ -2649,19 +2650,19 @@
      "impact": "يهتم المستثمرون في مصر بأداء الأسهم الأميركية لما لها من تأثير على شهية المخاطرة وحركة الأسواق المالية العالمية."
     },
     {
-     "title": "\"القرصان الذي لا ينام\".. الذكاء الاصطناعي يهدد أمن أوروبا",
-     "url": "https://www.alarabiya.net/last-page/2026/12/17/%D8%A7%D9%84%D9%82%D8%B1%D8%B5%D8%A7%D9%86-%D8%A7%D9%84%D8%B0%D9%8A-%D9%84%D8%A7-%D9%8A%D9%86%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A7%D9%85%D9%86-%D8%A7%D9%88%D8%B1%D9%88%D8%A8%D8%A7",
-     "source": "العربية",
-     "time": "2026-12-16T16:00:00.000Z",
-     "seen": "2026-12-17T00:03:51.792Z"
-    },
-    {
      "title": "توفير 730 فرصة عمل في مجال الأمن والحراسة برواتب تصل إلى 10500 جنيه",
      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPSEZ4RW14WFlkamJXUGdYbzdkV1FMUmpyVGxHckFiVjNrbFQ2WUZuWjFmTUdBeVVHZEV6Z0o0VEh4NHhnY3d2R2M5Wk94Z1RZeWF5UV9CcmpvT0swcy00LVFEY3NiOUdteEpGSkRqU2I5aDMyT3pyWkFhRWdKRWVPaUhzWk1GUlJMaWxWMzFvc3FpazA2VFQzZmh2QVhPd2FWU3BCeHZNd1FWTE13eERuT3N2cmpaeHpwbXlBUU5neER2X2VoVjhJcFlycEFIQkVSbzZCTEtLMjdzNTBkVG1HcGdEQVlrTDhtZEVudFpPRnozZjk4STk4bFFNVGZIV1VQbXNDN0x2ODhRa2JMUGVMNHpnN1djLXB2TEd5dENCMWhuMGMtY2pWWEw1aUExRkg4Z0VJMnFtZ0hxbTJadmZPRjI0T2VXMHdkM3VLbkZFQ3ltS0h5dmJOUTY0LUt3a2tpQ2tGaklRd2IzcGZCMW9TanJRdldnZU5pSjZ3Sk5KNHg4VVBVSG01NDNZSS12OGlwUmxUN3U0OEFINVlRTFFBVUotRWl4X0xibE440gGmA0FVX3lxTE1YT2g5dlp3d0dSdmxKVUtycEdWbVprRkZiMnFMQmJwNzJxRnVrQ3BTV3VoRzVUYjZpN3JQYk5KX25TTG5MNzd4ZVVLb2N0VUluRGN3Yjd1NVZWU2Q3R2VyRExCWXNFYjNNY2dtYnVFOF9UZ2xNLVRXUEZRUlNRcWNqaWh0dW5JX3VMWkVSMXNPQUZxWjBDU3p1ckhDVjI1VXRSbVdfWVBzRkhqSmFiMlZnZ1lBeXBtcGthb3paZnNuMTVfRFRfWWF3NDY5cTBsWUlOaE5jQ0YzQTFMOWpsd0ZNUXRGUENmLUJHVUFaaDFZdEdvNGZuQlgzSnRPdGR1R3lhQkpZQ2VTRnFxTlJiVmtzM2NLTGVEcEU5Mkh2UTlJOFkwSEtfVW5JbmF2QS1WaVZhVXQyRjZKdnkxNWRQdTZ1dzZBUE1KMl80U3V4bVY2N0hKYm5DMzF4eUJiRTBqSjdNSE5WcWptcmdWT3laNnl1MTJfRTZYSVRrd2l2a0JWckVuaEhXdF9rQ2dPMmMzckdCTk5hd19oMUMxRnBOVF9JbEtuTHB3?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-16T16:00:00.000Z",
      "seen": "2026-12-16T19:08:49.365Z",
      "impact": "يهم الباحثين عن فرص عمل في مصر لزيادة الدخل والالتحاق بوظائف الأمن والحراسة المعلنة."
+    },
+    {
+     "title": "\"القرصان الذي لا ينام\".. الذكاء الاصطناعي يهدد أمن أوروبا",
+     "url": "https://www.alarabiya.net/last-page/2026/12/17/%D8%A7%D9%84%D9%82%D8%B1%D8%B5%D8%A7%D9%86-%D8%A7%D9%84%D8%B0%D9%8A-%D9%84%D8%A7-%D9%8A%D9%86%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A7%D9%85%D9%86-%D8%A7%D9%88%D8%B1%D9%88%D8%A8%D8%A7",
+     "source": "العربية",
+     "time": "2026-12-16T16:00:00.000Z",
+     "seen": "2026-12-17T00:03:51.792Z"
     }
    ]
   },
@@ -2684,18 +2685,18 @@
      "seen": "2026-12-16T23:33:51.602Z"
     },
     {
+     "title": "بعد تهمة الغرور.. يامال يخرس منتقديه بلفتة إنسانية مع طفلين",
+     "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOY3lzSmQ3My10MTVVenhLTXU0M3FLQ1k5LU1KaWhaOF94M1dnZ2hzQ2k2ajFNakNsc2FKSWkyZ1B2cC1heWV1dnVXUGJrdnNISUZTNDdYN2l6czJWeXFJckRtNkJLcnhyT0NTZXJzM2QxQjRIdlNqZ0U2SEVJVUlRUnJSRWtmaFNYTTFuUHRPUmowWjhmc2RJUjZNNjA1Ti1aUVB4bF9ST0ZIdDVWbFU3S0Z0SGlmMzhaNGhGQ055Q2xDX21SUkFqUXVrQm1sMHFscDl4TVFVaU1TdjN2Y2VIT1FiSTloMndiTEJXVkp4Q3FrdUVUNlBfZmVScUNiN3NrcGtack5Db2dCU0xldUI1UGR4cXg1M29SNm9VOC1UR2picFAyS3ZZNm1ZQlczOGdIWi0zMlRWckFSYVV6cjZaeUNXRHlJZ0ZCVXF0YjNuWUJaNlBnaktXbFBxOUJJclAwSDlzLUM2Sktfd1VWaFBRTW5saGFESDJTbnFHX2Rqdkl5ZklOTTY5dUdyOVcySjRTSTMyZ3ZxTGFfZHJBMmpZWGlVel8yRW1DNllsZ3diZV9IRXBRMzJOWFliRmpwSHdfV0JyTkVhN2ROQmN2THhuVVQxUzZtMDR4QlFuNEMxaEw1cFNtM1dnNkZMYm9aU0ZuX1pBMVZBZlh6OVlDLXhoaFhOU2QxaG5ZTkZoOTlPQUNLTDFXaUc0SGE1Y3hTWmdfYzlxbFpub2gzdFFCT0xHdmpXS0NoWWVXQ3JQSHJkeVNYVGpNWFFz?oc=5",
+     "source": "Kooora",
+     "time": "2026-12-16T22:19:21.000Z",
+     "seen": "2026-12-17T00:43:51.371Z"
+    },
+    {
      "title": "بالفيديو: ليلة تألق مونيوز.. ليفربول يلحق بمانشستر سيتي في كأس الرابطة",
      "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxORWJ1a050TUc2U2xjVVlKenpjWnh3aC1JZUluTkxULXd6emFVbFBzTmlpalJ5WnMyc2hLTzlxR2l6X3pyeEFGeklWMHNTZU0tcG41TXV5UjdEcnV1QXM2QkdBb1Fzc0hxUGZYdFJ2Rnl5VXdkamd0UFNrNGxiRXZmcVpSX0EycUNGOUVnb2tMTTl2S0EtWWcyZ0hOWm5MVjVEbUFBQzVucHF0Mk9aTTBxc1pRM2xzSzN4UjRUSWtSLVFSMzJ1cE02WnNvQ2dDTnZRakJ6ZXcxdHBGZVZROGxIdmtjUlJFak9Mel9nSWQ2SFFVSmZWa2RaY3J6M05MbkpoUnpJZkpwRnZqRzNfZlFvSmJBVTE4azZJNTEtS3p5N19xd3VGTGYtWVo1SktXc2lkcUtEX0E2UURJcmFjR0FMRkNXeTRpWlJDWUVzLUcxUHUzOHM3cXRNSlBTWS0zNlZlQlRabjVFLTI0Q2o5TUhMb1U1ZjV4RkhnZXRVdi1JVWk5eW4yOUZmOFhkU1ctOHI4aWdvNmFsNmlXY3cyUTJRSGFjYXZlemxRYkRjYmFiX2dyWFl5U080V0FXTFVXbW9Jc2laQm9mc2FHeFByVmFRR2daS1NOaExOazM2WHVTT29jZmo0Z2xzRHpDbkZqOGcxOTNrZ1BTanhMSTJmX0V4ODlFdmJOdGV6WGlqSE5yZlU1dVA1eXlvalBpQjFCY2lyVmdWVVlnTjV5Z0dpTjRvWjF6QUdOazR2aWtlNE4ySHdMQVM1aG1DUTBJZkcxRUY0SEplZkxMaTJNRGNhUE9WcVdDWDdUNHNfbFFEa3kwRDRFUndPdVc5dGVhNDBSdnNla2pOcGV6cTZfOXZjN2ZxNHlDOU12RjJy?oc=5",
      "source": "Kooora",
      "time": "2026-12-16T21:56:43.000Z",
      "seen": "2026-12-16T23:03:51.921Z"
-    },
-    {
-     "title": "بيريز يدرس قرارًا مهمًا بشأن مبابي وبيلينجهام",
-     "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxOaFFrbkhGZnFqSXdLa3NGU2I0UUtlM2tZSzNxalpoS0UySzFzRVBqVjlmY1JpU3NkMEp1ZVhBRjBrQVFDT1JTWGZiZ2hBTUJNVFk5QTlTWDBQS1ZrUkpnbHEyR3pyZWJjb1ZDTlpFaGF4aHZINkN6TElXRGM0bVpsYlhNZnY2eFVzNHZaRThXUHJvcDZjekVweDgzR0lXeHlyeG9aaElXcWlkakMtWTNaRXdNMjJFRFZqcldaM3ZzN3Z0Slp5TUg2MVg2eTZ0TnVvSy1vdjJaX3ltWHNHQlFaRTFUS0dDMFlfMTJvTllDMEQzTkdZbkx0cGdtZmpqWEd3bURqWkhJTU5xTVFpQnlxOFRsNzFiOW1xZlV5Z216Q2xzT0phZTNaMFIwc3lTSE5LQTJZb1ZtZWlxVU1pVDhTemZua3Y0a3BxMW9CanVlUzVqdTZzQW9qbkxNbXpKXzZ1ZXc2cFhQUVBjbHgtLVpxX2pxUUtEUHNDeHk3NEx1Zk9mRlVTX25KLV9ZR2RaT1RIUV9fN1h2SklMWUk1MHBOOE1vMHhBQVIzb0FVYjlPa1VvVC1wS0ExYzFqd3UyWUIzbUZULURLcktTZGpKUWJFeGdUYkdnQUUxekxPLVVRTFFSSW9wV1hQQU1TdkFBTkpfZXYxb2I4WlZZQQ?oc=5",
-     "source": "Kooora",
-     "time": "2026-12-16T21:50:11.000Z",
-     "seen": "2026-12-16T22:43:51.428Z"
     },
     {
      "title": "كرة طائرة.. الأهلي يخسر أمام بيروجيا الإيطالي في مونديال الأندية",
@@ -2771,12 +2772,6 @@
    "ai": false
   }
  ],
- "failed": [
-  {
-   "section": "tech",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
