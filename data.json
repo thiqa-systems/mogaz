@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:49:26.242Z",
+ "updated": "2026-12-17T14:59:26.794Z",
  "minute": [
   "قرر البنك المركزي المصري تثبيت أسعار الفائدة عند 20% للإيداع و21% للإقراض.",
   "سجلت الأسواق متابعة لأسعار الدولار في ختام التعاملات مع تراجع قوي في أسعار الذهب.",
@@ -11,7 +11,9 @@
   "at": "2026-12-17T14:39:26.922Z",
   "model": "gemini-3.6-flash",
   "key": 5,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: The operation was aborted due to timeout; gemini-3.8-flash key3: HTTP 503; gemini-3.8-flash key4: HTTP 503; gemini-3.8-flash key5: HTTP 503; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key3: The operation was aborted due to timeout; gemini-3.6-flash key4: The operation was aborted due to timeout; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-17T14:59:26.794Z"
  },
  "markets": [
   {
@@ -20,9 +22,9 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 54.03,
-   "change": -0.33,
-   "asOf": "2026-12-17T14:49:29.000Z",
+   "value": 54.1,
+   "change": -0.2,
+   "asOf": "2026-12-17T14:56:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5611,
-   "change": 1.12,
-   "asOf": "2026-12-17T14:39:27.000Z",
+   "value": 5622,
+   "change": 1.31,
+   "asOf": "2026-12-17T14:55:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6406,
-   "change": 1.12,
-   "asOf": "2026-12-17T14:39:27.000Z",
+   "value": 6418,
+   "change": 1.31,
+   "asOf": "2026-12-17T14:55:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4810,
-   "change": 1.12,
-   "asOf": "2026-12-17T14:39:27.000Z",
+   "value": 4818,
+   "change": 1.31,
+   "asOf": "2026-12-17T14:55:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44890,
-   "change": 1.12,
-   "asOf": "2026-12-17T14:39:27.000Z",
+   "value": 44973,
+   "change": 1.31,
+   "asOf": "2026-12-17T14:55:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3692,
-   "change": 1.45,
-   "asOf": "2026-12-17T14:39:27.000Z",
+   "value": 3694,
+   "change": 1.51,
+   "asOf": "2026-12-17T14:55:30.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -83,9 +85,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 57.84,
-   "change": -0.86,
-   "asOf": "2026-12-17T14:45:46.000Z",
+   "value": 57.9,
+   "change": -0.76,
+   "asOf": "2026-12-17T15:00:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -93,9 +95,9 @@
    "name": "الريال السعودي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.41,
-   "change": -0.33,
-   "asOf": "2026-12-17T14:49:29.000Z",
+   "value": 14.43,
+   "change": -0.2,
+   "asOf": "2026-12-17T14:56:09.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -103,9 +105,9 @@
    "name": "الدرهم الإماراتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.71,
-   "change": -0.33,
-   "asOf": "2026-12-17T14:49:29.000Z",
+   "value": 14.73,
+   "change": -0.2,
+   "asOf": "2026-12-17T14:56:09.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -113,9 +115,9 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 173.76,
-   "change": -0.33,
-   "asOf": "2026-12-17T14:49:29.000Z",
+   "value": 173.98,
+   "change": -0.2,
+   "asOf": "2026-12-17T14:56:09.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -123,9 +125,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 68.86,
-   "change": -1.08,
-   "asOf": "2026-12-17T14:45:46.000Z",
+   "value": 68.92,
+   "change": -0.98,
+   "asOf": "2026-12-17T15:00:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0691,
-   "change": -0.64,
-   "asOf": "2026-12-17T14:48:46.000Z",
+   "value": 1.07,
+   "change": -0.55,
+   "asOf": "2026-12-17T15:04:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 87.06,
-   "change": 1.02,
-   "asOf": "2026-12-17T14:39:21.000Z",
+   "value": 86.83,
+   "change": 0.75,
+   "asOf": "2026-12-17T14:55:31.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -165,9 +167,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7111,
-   "change": 1.96,
-   "asOf": "2026-12-17T14:49:22.000Z",
+   "value": 7121,
+   "change": 2.11,
+   "asOf": "2026-12-17T15:05:23.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45280,
-   "change": 2.94,
-   "asOf": "2026-12-17T14:49:27.000Z",
+   "value": 45889,
+   "change": 4.32,
+   "asOf": "2026-12-17T15:05:31.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1058,7 +1060,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-17T14:29:26.941Z",
+  "at": "2026-12-17T14:59:26.794Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -1961,7 +1963,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-17T14:29:26.941Z",
+   "at": "2026-12-17T14:59:26.794Z",
    "arabic": 51,
    "total": 202,
    "errors": []
@@ -1973,52 +1975,52 @@
    "title": "مصر",
    "items": [
     {
-     "title": "استنفار في إسرائيل بسبب جسم مشبوه.. تغييرات مفاجئة بحركة القطار الخفيف في غوش دان",
-     "url": "https://www.elbalad.news/7221014",
+     "title": "البرلمان العربي: اللغة العربية ركيزة أساسية لصون الهوية الثقافية للأمة",
+     "url": "https://www.elbalad.news/7221026",
      "source": "صدى البلد",
-     "time": "2026-12-17T14:49:06.000Z",
-     "seen": "2026-12-17T14:49:26.242Z"
+     "time": "2026-12-17T14:57:40.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
     },
     {
-     "title": "الجمهورية الجديدة بلغة برايل.. إصدار نوعي لذوي الإعاقة البصرية",
-     "url": "https://www.youm7.com/story/2026/12/17/الجمهورية-الجديدة-بلغة-برايل-إصدار-نوعي-لذوي-الإعاقة-البصرية/7659242",
+     "title": "الصحة العالمية: ننسق مع مصر لتحسين جودة الخدمات للمواطنين",
+     "url": "https://www.youm7.com/story/2026/12/17/الصحة-العالمية-ننسق-مع-مصر-لتحسين-جودة-الخدمات-للمواطنين/7659220",
      "source": "اليوم السابع",
-     "time": "2026-12-17T14:48:00.000Z",
-     "seen": "2026-12-17T14:49:26.242Z"
+     "time": "2026-12-17T14:57:00.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
     },
     {
-     "title": "البنك المركزي يثبت سعر الفائدة دون تغيير.. تفاصيل",
-     "url": "https://www.elbalad.news/7221008",
+     "title": "جهاز تنظيم وإدارة المخلفات بوزارة التنمية المحلية والبيئة يُعلن فتح الانتداب لعدد من الوظائف",
+     "url": "https://www.elbalad.news/7221027",
      "source": "صدى البلد",
-     "time": "2026-12-17T14:47:33.000Z",
-     "seen": "2026-12-17T14:49:26.242Z"
+     "time": "2026-12-17T14:56:51.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
     },
     {
-     "title": "مصر الأزهر مصر دولة التلاوة.. مدبولي يشهد فيلما تسجيليا عن جهود الدولة في خدمة اللغة العربية",
-     "url": "https://www.elbalad.news/7221006",
+     "title": "لجنة الحكام تحلل الحالات التحكيمية للجولة الـ11 بالدوري بحضور محاضري المناطق",
+     "url": "https://www.elbalad.news/7221023",
      "source": "صدى البلد",
-     "time": "2026-12-17T14:47:25.000Z",
-     "seen": "2026-12-17T14:49:26.242Z"
+     "time": "2026-12-17T14:54:52.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
+    {
+     "title": "خبير ألماني: كل جنيه يُستثمر في الصحة بمصر يحقق عائدا اقتصاديا يقارب 5 جنيهات",
+     "url": "https://www.youm7.com/story/2026/12/17/خبير-ألماني-كل-جنيه-يُستثمر-في-الصحة-بمصر-يحقق-عائدا/7659205",
+     "source": "اليوم السابع",
+     "time": "2026-12-17T14:52:00.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
+    {
+     "title": "أشرف حاتم: لا إصابات بشرية بطاعون القطط فى مصر.. وتحذيرات من تأثيره على الحمل",
+     "url": "https://www.youm7.com/story/2026/12/17/أشرف-حاتم-لا-إصابات-بشرية-بطاعون-القطط-فى-مصر-وتحذيرات/7659235",
+     "source": "اليوم السابع",
+     "time": "2026-12-17T14:52:00.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
     },
     {
      "title": "مدبولي يشهد احتفالية اليوم العالمي للغة العربية (بث مباشر)",
      "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQMXFZSHM5MVNERDVYdTZRY3c0MFJjbldFc0FDeDJ1M2ZnOGZad3BPWDdFQVN6NlR4RHZFMUY0U0d0LWl6cU9MUEJ1QndqN0VNZk82cXBmYk9EQUxQS0NOT2xWaVQ1clMxRTNlV2FiWU8zNUM1QjlNWENnVE9kVlp5NVZzUXQyQnB4Ty1ERG9RNzJPQURZYnVTTkMtdmlYOFo3anVmd2E0VFJyOUFuZG9oR0RSUTF4bS1pZ3ljQ1pXaDVXQTBYWTNNYkJtWXFOSU1paElScWZ0VXNXejBLN3hOb3FzMU1CRHlZRFpyWlp0Y2ktYTBrWk9VVEplNnVpdWs3VnctWmlPVlpWcXRvaHVoQlVVSlNZeTNHaXcwb01xNWlwejRIWDBxLXVtb1dLUWd4M21LMnpIWUVjVGRuZU1xU3puRnBCRTdVRlhwQnU1MVlRdHZkYTkybjJUN1VfZVRVc0hGZGtPTkFuOHgtOTZ4TW9wWjJwbnEyT0lwVFQ2VUdMcDg1cDFtSkVPVEthUzJEZlVSc1BwUElTZ2xxQXZudkY4S1N5MDNUR05QOFpVN3RyUnNfT0ZONGNPbU9sdVpZa1hCMk9JNFgweHFZeGc5YURTTkh4RjV0TUE?oc=5",
      "source": "مبتدا",
      "time": "2026-12-17T14:46:33.000Z",
-     "seen": "2026-12-17T14:49:26.242Z"
-    },
-    {
-     "title": "مفتى الجمهورية يعزى وزير الأوقاف فى وفاة عمه الحاج محمد محمود سعد",
-     "url": "https://www.youm7.com/story/2026/12/17/مفتى-الجمهورية-يعزى-وزير-الأوقاف-فى-وفاة-عمه-الحاج-محمد/7659243",
-     "source": "اليوم السابع",
-     "time": "2026-12-17T14:46:00.000Z",
-     "seen": "2026-12-17T14:49:26.242Z"
-    },
-    {
-     "title": "المروحة الملكية للملك توت عنخ آمون تُعرض لأول مرة بالمتحف المصري الكبير",
-     "url": "https://www.youm7.com/story/2026/12/17/المروحة-الملكية-للملك-توت-عنخ-آمون-تُعرض-لأول-مرة-بالمتحف/7659238",
-     "source": "اليوم السابع",
-     "time": "2026-12-17T14:45:00.000Z",
      "seen": "2026-12-17T14:49:26.242Z"
     },
     {
@@ -2065,11 +2067,11 @@
      "impact": "يساعد توجه الحكومة لتوطين الصناعات التحويلية للفوسفات المستثمرين الصناعيين في استكشاف فرص جديدة بقطاع التعدين المصري."
     },
     {
-     "title": "رئيس الوزراء يوجه بمتابعة تجهيز البنية التحتية لمشروعات جهاز مستقبل مصر",
-     "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxPX0hIOWtMUjJwQU1NcURzYVdFTDlWZk03LUMzeUFWVTQ0UXRGLUVEWUxHSUJWQnNuMF9jU1BQRzhzay1nVUlfcWI1aHFvTlpUUW9pWE9yb3E2TE92aS0weFRvRE5SaVV3U3hxdVA4LWZUcFlEOWZ6bTNEZldPWWtjX3ZBUlpKcUZza3cyaW9PT2hRM3NpcERuSzN5ZjlZU1VMV0trUWktUFJVSVQ3YVR4YVlRQzFoTmhOU3JBOFdSYnVhRkNucm91eWttclo4ZjlOSHlPbkVJSmhDb2lKd0JfOEVLdmt6YzZWRDhmZ2xpdWRvMUxNRnNPakJxRGF4aUlJRjNsXzVyUXpMWGotSVBscnRHSEg4dTREQ3lERk9odG15MGVqSTA5MTE1dzZNelRacEIxSU1SZXlKOGR1TENRYXE0RXRoMkxFN2ExcFpUNXg2a1BjSmFYWEtZMFBnWE42TjY4aV9CM01aQ0tXRDM5M3VCUHdweWxZSVZkRnRnODc5WGh6SG9UbS1taU5CVW9GSzBWN2pjbTd3enZMVWhoOEktWGQ5bVpkRGU1a2N0ZmRGS2lCaFduUDRVeEVzQlA0bXFMNWtCc0MtOFFkMDd0bEI4NmxVOHJBS3d3WGZSbWRrUGlXUDBXQm1uRnE4eGFYVGwzNXFOQlhZdnJEVlBTQXpwdzlEeGxKaHRuQ19tYXQ4c1V5OGZlemlfM09DZWxRZFlORTMtSzFvbGlVNjg5NlV0elpmanB1Ty12a3dhbUtaMERzN2gzbGVwVEZwUEw4R05qUngtZUJDdUEzdVBBN2wtLWtueWRtOG1V0gHwBEFVX3lxTE80elNmNDVqSjg3U3FNT3pTaVdza2htalMyQXJHR3daUURPc0J0bHhMYlFXVXBLMm01d3BZRkJ6ODBuNUQ4YVhMeG94QmFCOHhYTnZKRTVaT1dYYzM4dlFZd2ExSXVJNU4zUy1Db1g0LTl2U0ZTaDdGOGIzQXFBblRWWkh4blR4UkFPeFpUMlpEbHdqTXlLbTk5dk5SLXQwaGR2VzZhTnEtTnk4clBzVTRfRmU0ZmVTOGRqdGVNbkdLRVE4R2I0dTEyQ0REREtOQUYtY2VUV3Y1UUw0MzdlQzFSNmI4bE5NbjhXaFJHTmJFdHhOLUdKSE1OWkxRVjJxUUpVVm9vSWZ2SHc0ZEhvY0xueTFHUFQ1aDFmQjFtcnJUWmJVVDB6NmEtVGhWMnF2SWdkSnk5UTc0YnN5Z0pnYUExNmpBNEo5Q09ZUkt1bG9OXzRPV0gtZnRrbXhvWUhCNGNWYnN6Sjd6eVRPT21NdW1xYmVZRlRwYVlDUFZ3TG4xeVZlME9wZjBkRkJzSkZPTHdiVUdQZWxUd0U3ZWxWeWNYaWZpR2YxMkxRaHFWSFU5Sk5CN3BxeEl4UGhLbDlvcTVpNFJVb1N2UlZsaDEwY3VGYmloODJRWXlvT2V4dVFkZklLbUZ5NDJUVHZ3dklPSl9hR2tlUnpfbGQzcFBnZ01WR3NUWXUwUzBCZDQxOTBpMDdlUzhXUHhSUDFJamZGdEYxRm5KWlJqYmRXMW1ITmFjZ1NmOEtOVlZZWnpDeTIxWmRCY1lGX3pQeGtuaE9NV1F5S2xsRWJjT3ozTzEtSVVxZzNneVNOWHotYmJab25ZUQ?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-17T10:21:31.000Z",
-     "seen": "2026-12-17T10:39:25.730Z"
+     "title": "مدبولي: إنشاء مدارس التكنولوجيا التطبيقية الدولية ترجمة لتوجيهات الرئيس للنهوض بالتعليم",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUEJKTzM3M1J6ejRuNUxnNmxKcll0dEFscUI3UWZKVE9POGdQSzNIQklQZHdfTVhlY0g2ZXVJUENRMkw0aVlFLXdvUTgwVzVKTjRVZ05PanFXWHVYcjhWdnpOOFNjdlduZ0t2UmxtTERwZU9Ddkd2WHBKUmJaeWlDVmJyaG1DNTllMEhNUlB1UUtOdEZjOUc4MExxcThrSkZNU2hXMFc4RGF3V25sdmo2dF9xUTZnd2w3RXlJ?oc=5",
+     "source": "بوابة أخبار اليوم الإلكترونية",
+     "time": "2026-12-17T11:26:15.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
     }
    ]
   },
@@ -2077,6 +2079,41 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "هل وصل عيار 21 الأكثر تداولًا إلى 6 آلاف جنيه؟.. سعر الذهب اليوم 16-12-2026 في مصر",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlNmdkMW8zRGUwX3Y4ZS14dnlvbEs2RjhENjRDV2FtdkdMR2JjUUNuaHJEWnAtUlNRM2dlUU9WcW9WQ0NuRmE4eXlDSGRhNmJ6cTV1V0R4UGsxclYxeFpn?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-17T14:57:00.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
+    {
+     "title": "أبل توقع صفقة بـ8.5 مليار دولار مع مايكرون لإنتاج الرقائق",
+     "url": "https://www.skynewsarabia.com/business/1912007-%D8%A3%D8%A8%D9%84-%D8%AA%D9%88%D9%82%D8%B9-%D8%B5%D9%81%D9%82%D8%A9-%D8%A88-5-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D9%86-%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-17T14:52:21.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
+    {
+     "title": "\"أعداد كبيرة\" من عناصر كتائب حزب الله في العراق تغادر منطقة جرف النصر وتتوجه إلى مقرات محددة",
+     "url": "https://www.bbc.com/arabic/articles/cmj4rry9ww7zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-17T14:51:21.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
+    {
+     "title": "ماذا نعرف عن كتائب حزب الله العراقية؟",
+     "url": "https://www.bbc.com/arabic/watch/cry499d43p7ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-17T14:48:18.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
+    {
+     "title": "\"المركزي المصري\" يبقي الفائدة دون تغيير رغم رفع أسعار الوقود",
+     "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQUUpROWIyRElGdDdwdWFxRmZvWF8zbzFjbEhGN21MaGtKTzExZ1lJd29NY1UyanRpbnp6RHlHcThkcjc0NXNNeVd3b3h3ZVFfQk5RSllVVDFCNmY3M3VwaEc3eTlpcFRBTDZob1BQXzQ3UGtGdHkyZ3RXT0pocDBBMDFVVmtrbUNJZWFLaDI4YXB1SEZrUzl0T0Y1ZDdIb1Z0THJaNWpuREpid1hRaThhX0RQWEZJY0ZPckhyZWNBZC1EWVVNVnpkU3FMOGlMZUFPRFZoUE8wOThsUU5rZDBEUXZHQmE5MnB5S3dJUTVlVy1zR3RzWUtjYjVIejFTTldGUGtyWnRVTGgwdm1CWHlIQVF3NEJpMjB1aUxzNzJJcG5VbTFWeTF3OS1EaXRMRnVySGNidzlOVGwxRndtY0RXejFGcDhObzVSQmROU1ZZUHRNcnJnQnB0NUNTQmFzYzJGN0t6N01oUVV0UmMwY3RfRnE5UXBIdFdHa196MVpGNjdXeXpBZzBDamFudjdlYkJHV05uR3duZG5SOFVWTU1rNkY5dE9Id25rTmVWcXlUS2V0N2VIdFl3bG8zOGhDZl8zSWdNZU93UG9oUUhBS3NUNGdUSFNXMmg4MXYtak9POVBmR2otTGtz?oc=5",
+     "source": "الشرق بلومبرغ",
+     "time": "2026-12-17T14:44:34.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
     {
      "title": "يزبك: الذكاء الاصطناعي سيقود ثلث نمو الاقتصاد العالمي المقبل",
      "url": "https://www.skynewsarabia.com/business/1912000-%D9%8A%D8%B2%D8%A8%D9%83-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B3%D9%8A%D9%82%D9%88%D8%AF-%D8%AB%D9%84%D8%AB-%D9%86%D9%85%D9%88-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
@@ -2141,41 +2178,6 @@
      "source": "العربية",
      "time": "2026-12-17T14:24:00.000Z",
      "seen": "2026-12-17T14:39:26.922Z"
-    },
-    {
-     "title": "قبيل قرار البنك المركزي.. كم سجل الدولار أمام الجنيه اليوم الخميس 17-12-2026 بالبنوك؟",
-     "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNdGs4VTQzZGpudS1RZmhiLU5qeFBmMWNZb0p1UUk0NTNONGZDLU5RZ092ZTNmNDFhQ3hHay01QUlPcnlXU1piMTEyQnprbnFtVVZFWDczdVZlazVRcVBfXzhiSzREOG1mRVZTREJTV3lmamZwMUFudGxmYjVGN3NUWElnYUlrSllFMXZoRXNRbXdLR1RSMjM3ZWxmWmdERFFuQUF5MXFYUU5EaVJFU3JzLXRjMG9zektpYXloSkREV3ROSzRxdlFmZFNIbnhzejJvUGltTzBxWUJsb0ZvQVlJNFI4VEdvWVpIb2RMVk4wZFRLZkkwNlgtd0pqeXFxWnlka0FZbUxBT0xUeElGcEl5T1RHQjR4S0JLejJ6M0FmMk9LbU0yVmJjcVV5Y3d1a2dtcEpJRkdxS205YWdCWlBtZE1xdGprR2FwQUV3U3JR?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-12-17T14:18:46.000Z",
-     "seen": "2026-12-17T14:29:26.941Z"
-    },
-    {
-     "title": "سعر الدولار مقابل الجنيه اليوم الخميس 17 ديسمبر 2026.. العملة الأمريكية في ختام التعاملات",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdzFOaFV5SW5rbjJIVmhTU2J5TmpFU1VIR2d0amhud1RUMC1qNXh2TXA0UENQcDh0TGlTQloxOTg3dkRPT2k5LXROOVotU2hvaHFYenU4bEt3bm5vZWdN?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-17T14:13:00.000Z",
-     "seen": "2026-12-17T14:19:26.881Z"
-    },
-    {
-     "title": "قبل حسم الفائدة.. سعر الذهب في الصاغة الآن",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XR2ladjFCallpZWs0c1AtbWk5VE5CRVhaSlZCZDEwQXphVlFhRFJMMl9iOXFsYnZsSnR5XzBHcGhXelVSSnhz?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-17T14:09:00.000Z",
-     "seen": "2026-12-17T14:39:26.922Z"
-    },
-    {
-     "title": "البنك المركزي الأوروبي يرفع الفائدة وتوقعات التضخم",
-     "url": "https://www.skynewsarabia.com/business/1911997-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%88%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-17T14:08:18.000Z",
-     "seen": "2026-12-17T14:09:27.090Z"
-    },
-    {
-     "title": "كيف يؤثر قرار البنك المركزي على أسعار السلع الغذائية؟ الشعبة تجيب",
-     "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxNaUl1cWctMnJVb2ZCaEctX3I5ZGg1dU00SUJDRUJ5OUMyQnNzYmI3dGhLeHhYT0RrX2xqS291SUgzbmxmZ1EwRzd5ZFpJak03aVV1ZGxVc2h6eC1XMXhSVXE0LUtjbWtxLTZrbXl1SEpZZF90NmpmcThyMWxjdWZzVWpvLXd4QVpMQUt3UTdiUno5UEtKMXBVZ2lrVndycTZ3TEJmZUREZ25NVDBUZnZ4bHVZQ004bm5ncmEzRnJrQ002NmVnZWhpQ0tpTXpHWUMxRnhLQUVzMkZRZmZzdkFxQjQteVdIalZqdzVJbTNKbS0zYm5XaUxPTHpDVUVFUHpTdVdzcTZhekc0MEg3dkhmU2lxb3V6QzFtRGZWOGlyOUdKSXZVUW52UFk1RnVzTEtablp0SnYyUFMtR0hBNHhuSjEycWJva0hBZE42MnM2R0s2VXRjVDdqRjM2VWhsNFhDcUtWcHlMQXhpYk8wNWhCMVBBdTNwRFRXSjhVQ0l3SnZlVGowb2pWeWhSMDdyeEc5ZkxHeHFqSnMwQndJSXdxYlJEbGFWQS1sazV2UHkxOHRPcUdGb2Y0VVVSTVNZWFJzdHB2WWtuTGtaR05YcVVOd0xwdU1vUlFtZW0tR3pBZDBxM3JzUmQ0aVZDVnhkakpsV1pSYjhEbmlLSmRJeUthUFZySHRzbHB5Qk5KbEhaNjdYUUdJOXM4RXNjenFZeXRmQVA2NTY0ZFM2OTNxV0cxWEtUejY4UdIBuwRBVV95cUxQcE91ZlhRVzRiTENZb0ZFS1FfMmIzNVVEd010OVRZa3NGUlRkSmFySTBrRkJIR19mZnYxY0VEOUNFNlRCUkZuTHRvTC1HTjdoNDJPQzJUeEtEcjlmektlSTBHZlZwZnBOZDF4MGdFV0hYZ3Rxc1pmX2J4TXpTRFVIaXVzdlpKTG93d2hFbmE5VmUwMVFKYVdXVE81MHQwaEE2bk05cG50dVNCOVhXbDRlRnFYZE9SUnBHcy01SmUtdk9USVRtN0U2TlQxdk9aSEhwRlpRSmFFY2w3TTZhc2FZLWFaeVBreDJUeVVrbHZMR3FWcFJRb3NpdUZTaFhUaEp5eUdocEJUUTFTWUJIamxZRXhzejdLZ190UW1aekFsUE1JcE4tRnFLSUd0U3ZFMzBiZG80MnVSVTZiNWdXRnNGVXdpdG9Ka0FIQlA5WDVIUUdjSVBWaHd0dzhkQmpjS2ZfbklvcUhzRnQ0Z3M3b0RvVDNqNlRqTDROM0o5ck1YeTBaYURsNFJHTVNROXpGVkpteEJGdmhXaVd3bzNueGdzaGplVVJZQnJucWo3X0doWVVnaElGRnRtU29hMHJzMVkwSlgxSW5YZVZTRmk5b2tJb1FMUUVJci1lM1BhZ0JheVhyRmhMY0loS0pTVHh1TERhRDVqb0lDQWJNNlBsVE1lc2Z6NVZaZ3lkMG5BQXJsbmExaVJVVXpMaHFLZ19OdGJ6b0lOaWk3eEcyYTh6SGdIWC1ienlUUVJiVy1r?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-17T14:03:26.000Z",
-     "seen": "2026-12-17T14:29:26.941Z"
     }
    ]
   },
@@ -2183,6 +2185,13 @@
    "id": "citizen",
    "title": "خدماتك",
    "items": [
+    {
+     "title": "حدائق العاصمة تواصل استكمال المرحلة الخامسة من «سكن لكل المصريين»",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBDQy1ZaGNUUmlQZDJoSmF4YjQzcnBkeHY4amRfcm0wVG1ORVhMUm9lb0RnNDR4QXBTQ3NkbGNqZFZsNDZlLXc?oc=5",
+     "source": "بوابة الوفد الإلكترونية",
+     "time": "2026-12-17T14:37:25.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
     {
      "title": "وزير البترول: البنية التحتية المصرية تفتح آفاقًا جديدة لاستقبال الغاز القبرصى وتصديره عالميًا",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qX3p5c0I2S2xtdk5fYVI2QWNKU0dCMERmbVFQNjZaNGxpTFJmY1phSF9qQk81aHB3WWEzVUFZRmtzNlJmbEMtZkRPakpwTl85a1YwWlc5ZnN2RU9lQWJv?oc=5",
@@ -2273,13 +2282,6 @@
      "source": "بوابة الوفد الإلكترونية",
      "time": "2026-12-17T03:04:00.000Z",
      "seen": "2026-12-17T11:09:26.137Z"
-    },
-    {
-     "title": "بدء تنفيذ أول شقق الشراكة مع القطاع الخاص بمشروع \"سكن لكل المصريين\"",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkRUN0d2FOcjJLYXNNYWFMYkVkQ1Q0SDlpQW5QeURBSGxmZjRXczQ5UXRlMFlYNU5XUjBrZkY4endRZmJDNWQ4?oc=5",
-     "source": "فيتو",
-     "time": "2026-12-17T01:33:00.000Z",
-     "seen": "2026-12-17T01:43:51.616Z"
     }
    ],
    "ai": false
@@ -2394,6 +2396,13 @@
    "title": "عقارات",
    "items": [
     {
+     "title": "الإسكان تطرح وحدات بمساحات متنوعة في شرق القاهرة بالمزاد العلني.. اعرف التفاصيل",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNkxMcUxkVFNic2oxQmZQU0NQLXJ1bU1TTm14VlVySGNoSzVpbThEUGNsOXFDcDZxVFl3dXRoSUpWNlA5NEFTTTNhY09rcGJKcHBBSHhVV1ctdTh5eWxCNU5MbUVidXk5MDBmdHpmRFpZajdOR2tyRFRCMG1faFhKQ2pmbkpObmJUbjJrR0RrR0Y2MGJzdG5BeURDdnowX04tVGJXWmJR?oc=5",
+     "source": "الجريدة العقارية",
+     "time": "2026-12-17T14:45:33.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
+    {
      "title": "طارق شكري لـ«العقارية»: قانون اتحاد المطورين العقاريين في طريقه للنواب يناير المقبل",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGwzRXh4UXUxWWFQUVRzbVp6cXg1Y1JBbVpKQ1Z4Tjl1bjhuZzBxNU52MVdyLTNLaEJNVXBsTHpnMjZvc3NFZ29SdjNnNXB6T0YyMzlhUDAwY3R2VWNzWFpaRWlCVXBnX2NqVUVqd25wVmpRU0FzVFhTc05mb19Nei13WTVXVTZNSXNwSGZhSTFMU1dRYzhsRDFjYXFXSDEtalhfSnR3?oc=5",
      "source": "الجريدة العقارية",
@@ -2489,13 +2498,6 @@
      "time": "2026-12-17T07:13:00.000Z",
      "seen": "2026-12-17T07:35:15.701Z",
      "impact": "يوضح للمستثمرين الشروط القانونية اللازمة لتخصيص أملاك الدولة لإقامة مشروعاتهم الاستثمارية."
-    },
-    {
-     "title": "تعلن شركة فيو المتحدة للتطوير العقاري عن توقيع مذكرة تفاهم مع صندوق التنمية العقارية",
-     "url": "https://news.google.com/rss/articles/CBMitgVBVV95cUxNZzNMQ3ZySC1oNlBSaml3OE43Y3hUVFlvQnNYODlPYWNHcEZDcFR2N1FlQzhQdzJ3c3lxcE41c1AzRUFuVDVzaTdmX2t5R0dfTWgzZnVZYnl5amVjbTVrejhQRno5c05BUFZ3cHZDNUNYc2xkMjlyOFgydkluWUIyY1ZHa3AzZU5rZWhNeHF5bWRpeVNRYWI3Vlprc3ppYVpiYjBZYnpENHE2UUs2YTVSQ0lYei1yUUZndkpIZEVaS2pteVptSUEtRmJLVG0xcmFpMm9vSURCZkJWM0Z2QjFWQzlLbFoxTG82d3pkNTI2Y2V0ckdWMTE1QkpVem40WEQxVHd2Y0xtcjU0MkktNFFyaFNnQ2cyS3hKQVRzQ2dpM2RiVjZDcWQzeFFzVmJKWWxaUW5xQXY2ZjNicXVDcFlQV2thOWtKTTlSN2RDX25HS1pYc2s3VWlaeTJJY01haXprM0E0Y29kNFVfRGpHTGZleFdQUDlQVHAtdF9acWFDcFdLa05YeXllcnliVDBxVlpNQmpacG1tbHVJSnp3WDB6ekVUTDgtTndFcXdxVkRqLThmQWlMazc5Qy1kS2QzTVVnQkZxZUhRNDktNGdYMHFPTXpwaXN4M1hKcDQ4aDdRM0FGek1fWXA4UUxaMTFuTmhGcmdKS1hwdnNGSmNtTHVGM1R6b0IwYkU5empFRjdvNGdGWktIX21JYXU5XzVXcVloeHlOM0NwMk44RE1DaXR3Mm9pOXlQbFc1LTkzbzNMcUlWWm55dmFBTTVKMzhwblBHWDJlTlJQTE42MlI1MWNLRnNaMDRDbS1VZXBFSXVlTjVaTzlkbDBIbDNvVzlUSmplRFFSQWZJa1EwY0pCWExER2RPNGpPSkJOS1dDVkM0cXE2N2hlVTY2S2c2UFlULVBMSGUxZ05R?oc=5",
-     "source": "مباشر",
-     "time": "2026-12-17T05:58:06.000Z",
-     "seen": "2026-12-17T12:59:27.213Z"
     }
    ]
   },
@@ -2503,6 +2505,41 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "IKEA تخطط لافتتاح أكثر من 200 متجر صغير جديد خلال العامين المقبلين",
+     "url": "https://arabic.euronews.com/2026/12/17/ikea-is-betting-big-on-smaller-stores-with-more-than-200-planned-to-open",
+     "source": "يورونيوز",
+     "time": "2026-12-17T14:55:08.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
+    {
+     "title": "الآلاف في تونس‭ ‬يحتجون ضد سعيد وسط تنامي زخم الشارع",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261217-%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D9%81-%D9%81%D9%8A-%D8%AA%D9%88%D9%86%D8%B3%E2%80%AD-%E2%80%AC%D9%8A%D8%AD%D8%AA%D8%AC%D9%88%D9%86-%D8%B6%D8%AF-%D8%B3%D8%B9%D9%8A%D8%AF-%D9%88%D8%B3%D8%B7-%D8%AA%D9%86%D8%A7%D9%85%D9%8A-%D8%B2%D8%AE%D9%85-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D8%B9-%E2%80%AD",
+     "source": "فرانس 24",
+     "time": "2026-12-17T14:50:54.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
+    {
+     "title": "تونس: آلاف المتظاهرين يحتجون ضد تدهور الأوضاع المعيشية وتضييق الحريات",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D9%8A%D8%A9/20261217-%D8%AA%D9%88%D9%86%D8%B3-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D9%85%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D9%8A%D9%86-%D9%8A%D8%AD%D8%AA%D8%AC%D9%88%D9%86-%D8%AA%D8%AF%D9%87%D9%88%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D9%8A%D8%A9-%D8%AA%D8%B6%D9%8A%D9%8A%D9%82-%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A7%D8%AA",
+     "source": "فرانس 24",
+     "time": "2026-12-17T14:50:48.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
+    {
+     "title": "الجيش العراقي: محاسبة الرافضين لإجراءات جرف الصخر \"عسكريا\"",
+     "url": "https://www.skynewsarabia.com/middle-east/1912003-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D9%81%D8%B6%D9%8A%D9%86-%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A7",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-17T14:48:41.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
+    {
+     "title": "أوكرانيا تتقدّم في مفاوضات الانضمام إلى الاتحاد الأوروبي وتوقّع اتفاقا دفاعيا",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261217-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AA%D9%82%D8%AF%D9%91%D9%85-%D9%81%D9%8A-%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%88%D8%AA%D9%88%D9%82%D9%91%D8%B9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7-%D8%AF%D9%81%D8%A7%D8%B9%D9%8A%D8%A7",
+     "source": "فرانس 24",
+     "time": "2026-12-17T14:42:03.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
     {
      "title": "آيزنكوت يتوجه إلى فلوريدا للقاء ترامب في أول رحلة خارجية خاطفة دون مبيت",
      "url": "https://arabic.euronews.com/2026/12/17/gadi-eisenkot-donald-trump-mar-a-lago-florida-wing-of-zion-iran",
@@ -2526,13 +2563,6 @@
      "impact": "تفيد متابعة أسباب التصدعات الأرضية أهالي الوادي الجديد والمستثمرين الزراعيين لتقييم سلامة الأراضي والممتلكات."
     },
     {
-     "title": "قيادي في حماس يقر باستمرار الدعم المالي الإيراني.. وطهران تطالب دولا عربية بتعويضات عن الحرب",
-     "url": "https://arabic.euronews.com/2026/12/17/iran-hamas-hulf-war-usa",
-     "source": "يورونيوز",
-     "time": "2026-12-17T14:00:18.000Z",
-     "seen": "2026-12-17T14:09:27.090Z"
-    },
-    {
      "title": "شروخ وتصدعات أرضية في منطقة زراعية في مصر تثير \"الرعب\"، فما القصة؟",
      "url": "https://www.bbc.com/arabic/articles/cqrmgg47k0pko?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -2545,27 +2575,6 @@
      "source": "DW عربية",
      "time": "2026-12-17T13:38:00.000Z",
      "seen": "2026-12-17T13:49:27.030Z"
-    },
-    {
-     "title": "مواجهة افتراضية بين بوتين والاوروبيين في قمة العشرين.. على ماذا يراهن ترامب؟",
-     "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%B6%D9%8A%D9%81-%D8%A7%D9%84%D9%8A%D9%88%D9%85/20261217-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%81%D8%AA%D8%B1%D8%A7%D8%B6%D9%8A%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%A7%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B1%D8%A7%D9%87%D9%86-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
-     "source": "فرانس 24",
-     "time": "2026-12-17T13:31:09.000Z",
-     "seen": "2026-12-17T13:39:26.291Z"
-    },
-    {
-     "title": "فرنسا: تأبين وطني لجينيت كولينكا إحدى رموز \"ذاكرة الهولوكوست\"",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261217-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%A3%D8%A8%D9%8A%D9%86-%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D8%AC%D9%8A%D9%86%D9%8A%D8%AA-%D9%83%D9%88%D9%84%D9%8A%D9%86%D9%83%D8%A7-%D8%A5%D8%AD%D8%AF%D9%89-%D8%B1%D9%85%D9%88%D8%B2-%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%87%D9%88%D9%84%D9%88%D9%83%D9%88%D8%B3%D8%AA",
-     "source": "فرانس 24",
-     "time": "2026-12-17T13:29:43.000Z",
-     "seen": "2026-12-17T13:39:26.291Z"
-    },
-    {
-     "title": "لكسر التبعية الفضائية.. أوروبا تطور كبسولة لروادها ولكن نحو أي وجهة في ظل غياب محطة فضائية؟",
-     "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%AA%D9%83%D9%86%D9%88/20261217-%D9%84%D9%83%D8%B3%D8%B1-%D8%A7%D9%84%D8%AA%D8%A8%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%AA%D8%B7%D9%88%D8%B1-%D9%83%D8%A8%D8%B3%D9%88%D9%84%D8%A9-%D9%84%D8%B1%D9%88%D8%A7%D8%AF%D9%87%D8%A7-%D9%88%D9%84%D9%83%D9%86-%D9%86%D8%AD%D9%88-%D8%A3%D9%8A-%D9%88%D8%AC%D9%87%D8%A9-%D9%81%D9%8A-%D8%B8%D9%84-%D8%BA%D9%8A%D8%A7%D8%A8-%D9%85%D8%AD%D8%B7%D8%A9-%D9%81%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-12-17T13:22:10.000Z",
-     "seen": "2026-12-17T13:39:26.291Z"
     },
     {
      "title": "\"حرب متعددة الوسائل\".. روسيا تتهم أوروبا باستهدافها",
@@ -2582,11 +2591,11 @@
      "seen": "2026-12-17T13:19:26.981Z"
     },
     {
-     "title": "على مشارف بغداد.. مكافحة الإرهاب تضبط 181 مسيّرة",
-     "url": "https://www.skynewsarabia.com/middle-east/1911987-%D9%85%D8%B4%D8%A7%D8%B1%D9%81-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8-%D8%AA%D8%B6%D8%A8%D8%B7-181-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-17T13:09:37.000Z",
-     "seen": "2026-12-17T13:19:26.981Z"
+     "title": "الرئيس الروسي: احتمال نشوب صراع عالمي يتزايد",
+     "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxPMUEwWk1SakFjUVlaRUhkalNqclNmUkpvSFVaRDBQdlMwZ0NORkpFSEY3blRGaUo2d3hLakRBOTFVaHZ6dnJvUXRBZEo5N3hldFRHM1NuYUJvdGxRd2J0Z1NuRldfYkpISklUVG1xX1ZRTnQ3WmVobk85a1hWMW9ZTXlMLU9HekV0Y2FONEtnX1JMNGVHN2RYQlhLcTVBUFhwUDZJeFVqSUhtYVlhSWh4YnNNVklrM2t4Mi0wVUtyV0NyVmpGV1lIbzFYbzJUb3R0WVhOQ1VndnBDMVRIQ1ZtUTlwb0FmUG02OUtrY3I2UE5ZcndDUHBZQnFCU2I4WXpjUVJ6VGhwUmRRY2w0VVlPS0w4VFNtanJLZ3VsbVZsajlxN2Npc3JvUnF4VTVYVDZla3BPTkpaT0dnWVZHSDU1Y0JreHFuRnU3bl94cnpfbzRHNUxoa3QwTk5OME93MUVxamhPN0VkclA4dHB6MkliSUo0VU83VGktaFhLTG5lZFZ1SFVNSElvUkVCdkNQUG1sZjNGOHNWSnhSSllWOFdIOEt1Wjg2Y1BPZWlxalIzRFPSAbYDQVVfeXFMTzltQ2JocFQyVVI4VGZQdjdyb05tc2FJVjVmc21WMnFvU3RQWEVVZThMNlZJM0xnOVM5Z1ROekNOcVVIYjFqTGlKZ2RaR2tkanFRaWNDRldaLTQ1X3dBN1B2Y2xqZXNTbDFhZXptd2s4T25JZnZyTjJVem1XOWM4dldJRExCYURHRTFLQWIzeHVJYTRkQzltd09XcWNpeTJOQ2ktNWEySXM5ZU1nZ1ViR24tbGd2bFVsWnF6bUZPaGxUcV9tWEwzbGYyR2tERWdtcGx3UHctQ1RFM0lqZUZYU2Y0eGZiZkt2bjRQbTVmTDd3NnBfUjE0Zkt0eC15NXcyNVZHMXNkOVVQOFJObGlGaWJLaHpqYVBRQS04cXVHVDJoX01ac2FfYVdrT0h6SDlpU1R2dy1aazlXX2xDY0lscWZGaGhHUm43MlZQSEpEOUI2cXlwTXZzVkI3TGtILThoZHJQLUEyRmdudUh4bktaUGpFRjBuQnJKQ2l5cTMxUXdkYlNBZzd5NmR6TW1Jd2pueXRiUkhnSm5Ib0VPb1Z2TlM0NTJURERMaHplOXh1X2RaVE1zc2N3?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-17T12:43:07.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
     },
     {
      "title": "الأمم المتحدة تحذّر من كارثة إنسانية في تعز وسط تصاعد التهديدات للملاحة في البحر الأحمر",
@@ -2595,13 +2604,6 @@
      "time": "2026-12-17T12:34:47.000Z",
      "seen": "2026-12-16T22:43:51.428Z",
      "impact": "ترتبط تحذيرات الملاحة الدولية في البحر الأحمر بتكاليف الشحن وسلاسل الإمداد المتجهة للموانئ المصرية وقناة السويس."
-    },
-    {
-     "title": "حكومة آيزنكوت تقر بناء أكثر من 3 آلاف وحدة استيطانية بالضفة الغربية.. وليبرمان يعلّق",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/17/israels-new-government-3000-new-housing-west-bank-settlements",
-     "source": "CNN بالعربية",
-     "time": "2026-12-17T12:20:45.000Z",
-     "seen": "2026-12-17T12:29:26.555Z"
     }
    ]
   },
@@ -2609,6 +2611,20 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "\"ابيضاض المرجان\" يؤرق العلماء.. 6 أشهر مشحونة بالمخاوف",
+     "url": "https://www.skynewsarabia.com/technology/1911996-%D8%A7%D8%A8%D9%8A%D8%B6%D8%A7%D8%B6-%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%A7%D9%86-%D9%8A%D8%A4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D8%A7%D8%A1-6-%D8%A3%D8%B4%D9%87%D8%B1-%D9%85%D8%B4%D8%AD%D9%88%D9%86%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%88%D9%81",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-17T14:55:48.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
+    {
+     "title": "سامسونج تدرس استبعاد Snapdragon من هواتف Galaxy S28 في 2028",
+     "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%af%d8%b1%d8%b3-%d8%a7%d8%b3%d8%aa%d8%a8%d8%b9%d8%a7%d8%af-snapdragon-%d9%85%d9%86-%d9%87%d9%88%d8%a7%d8%aa%d9%81-galaxy-s28-%d9%81%d9%8a-2028/",
+     "source": "عالم التقنية",
+     "time": "2026-12-17T14:50:53.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
     {
      "title": "سامسونج تطلق تحديث أمان ديسمبر 2026 لأجهزة Galaxy Tab S9 وTab S12",
      "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%b7%d9%84%d9%82-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a3%d9%85%d8%a7%d9%86-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-2026-%d9%84%d8%a3%d8%ac%d9%87%d8%b2/",
@@ -2618,17 +2634,17 @@
      "impact": "تساعد تحديثات الأمان الدوريّة مستخدمي الأجهزة الذكية في حماية بياناتهم من الثغرات الإلكترونية."
     },
     {
+     "title": "OnePlus تطلق هاتفي Turbo 7 و Turbo 7 Pro | تبريد بمروحة وبطارية ضخمة!",
+     "url": "https://arabhardware.net/news/oneplus-turbo-7-series-launch",
+     "source": "عرب هاردوير",
+     "time": "2026-12-17T14:25:36.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
+    {
      "title": "تسريب: أربعة فلاتر سينمائية جديدة لتصوير الفيديو في تحديث One UI 9.5",
      "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%a3%d8%b1%d8%a8%d8%b9%d8%a9-%d9%81%d9%84%d8%a7%d8%aa%d8%b1-%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%aa%d8%b5%d9%88/",
      "source": "عالم التقنية",
      "time": "2026-12-17T14:19:00.000Z",
-     "seen": "2026-12-17T14:19:26.881Z"
-    },
-    {
-     "title": "سامسونج تطور ميزة Deep Erase لمحو بيانات ساعات Galaxy Watch نهائياً",
-     "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%b7%d9%88%d8%b1-%d9%85%d9%8a%d8%b2%d8%a9-deep-erase-%d9%84%d9%85%d8%ad%d9%88-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%b3%d8%a7%d8%b9%d8%a7%d8%aa-gal/",
-     "source": "عالم التقنية",
-     "time": "2026-12-17T14:12:12.000Z",
      "seen": "2026-12-17T14:19:26.881Z"
     },
     {
@@ -2637,6 +2653,13 @@
      "source": "البوابة العربية للأخبار التقنية",
      "time": "2026-12-17T14:06:33.000Z",
      "seen": "2026-12-17T14:09:27.090Z"
+    },
+    {
+     "title": "Remedy تطلق نسخة تجريبية مجانية من لعبة CONTROL Resonant",
+     "url": "https://arabhardware.net/news/control-resonant-demo-where-winds-meet",
+     "source": "عرب هاردوير",
+     "time": "2026-12-17T14:00:00.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
     },
     {
      "title": "جيرالت غير قابل للعب في The Witcher 4 واللعبة بطولة سيري",
@@ -2653,25 +2676,11 @@
      "seen": "2026-12-17T13:29:26.256Z"
     },
     {
-     "title": "HONOR تجمع نايلة الخاجة وكيران راو ووسام سميرة حول هاتف Magic9 Pro Max",
-     "url": "https://arabhardware.net/news/honor-magic9-cinema-panel-dubai",
-     "source": "عرب هاردوير",
-     "time": "2026-12-17T12:57:12.000Z",
-     "seen": "2026-12-17T13:59:26.363Z"
-    },
-    {
      "title": "بعد حادث الوراق.. تحرك مصري بأدوات الذكاء الاصطناعي",
      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNbHZQMHVvT0dpUDhneldFX1BmbVZheFQ1WkFaSkhtVEY4SmRHdHN6Uy1WN2FxNTZwNUlfdk9KZHA2RlFvWEt2RElSUGllREZiaE92b0x3Y0pYZ2MwSGJVdkh3RHNGUkI0UkhSeDNaVFJaSjBFLVNPZjFTY3VzYzRkczZOQU91Y2JRWTNMbG9hb005NEs5OUlvU3FfRUlEOUlxUnBnTHVQekFodjBidFo4VFdnbHYyZkpRZXlZQlptR2pLdXQ4dHV5aFRfLVpCT3d2R2YtTXJGVkFVNDB4b0Uta2czUzgtZU5paE9ESERLSGl1Q0lnZ28yRjZocWJ5cVRMQXdnNk83ai12cmNweDl2TURubklVV2FGS09EaDlVOXJDUTVQVFd6S2ZJN1lzR1plRUIzS1BxbDd3Y2ZCV1NxU3FMdm54UUpWV1c4a2pLSFZMa0lvV2VNeG5sT1R2QnN4Z001dDBVZmpfbk9QLXNFU3lKNEs5aFdIcE5Ea1FpNVFuZGZEdjV6elptWS1Tb0l4SFE3cU9KNnBUVUhYZXfSAaMDQVVfeXFMT0tXQmtydHNoR2VxS2lpa3htWEJFSjNBazUwajdJM3hCNzFMemd3MUFrbG9oVXo5NHRjb2hEdEQ4SGZLMEdxMXRlRENVNFZfOEVRazlyYk1oVlhjT1dIUTdBSkE3b0J5Zi05SG5oZ2k3WjJtMURMV0hzOEppV05OWTdnSVNzby1iSEhsUXhaZG5reVF2Q1ZEQm5pbU5wZ29IVjI3SVVzM0RCZW5kOFo2S3ZUd1R6WE42V0FhcXJNakFRU0pCSWhXQnpQUW00bW1raHBGYmE1TmdWQXRWZW1KRkt2eExtOVZ4UEsyNVlKMG9rRE5NWTJfTEpHV0tlVXY2dXp0dzBjcUs4ZkdoSWJ5MEpwc29HZ0hRYWRLX2pObDdRUnNwdnFVNmV4SGxVTy01bWRlWXZOLURLY0pWdFlFSjRCa1RDUlhxMEcySEl1TVdWazlHSWpxY2FTNVZXQW0yNi1NUmx4X1NyME9ZWnZ2ZThxdjhjYWIzZkV5UWdTbUM4NG5LajNTdW5YU1dncHl2Ql9abXhka3Fjbjd2bVBzU0RGbU0?oc=5",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-17T12:15:18.000Z",
      "seen": "2026-12-17T14:19:26.881Z"
-    },
-    {
-     "title": "Capcom تحدد 23 أبريل 2027 موعدًا لإطلاق Mega Man: Dual Override",
-     "url": "https://arabhardware.net/news/mega-man-dual-override-release-date",
-     "source": "عرب هاردوير",
-     "time": "2026-12-17T11:56:55.000Z",
-     "seen": "2026-12-17T12:39:27.015Z"
     },
     {
      "title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
@@ -2680,13 +2689,6 @@
      "time": "2026-12-17T11:56:51.000Z",
      "seen": "2026-12-17T11:59:27.124Z",
      "impact": "يهم المستثمرين في التكنولوجيا المالية ورواد الأعمال الراغبين في التوسع بخدمات المدفوعات إقليمياً."
-    },
-    {
-     "title": "ضلت طريقها.. سيارة تسلا تفاجئ رواد شاطئ ميامي",
-     "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPdEdvc0phYzRZcWJwUWprbnRwZXJmcktpVkQteVVfbkRFR3d4RVRGQ2E3NDdtejZLbXNuRDk5Tms1Yl9VWnctMWE3Vl9BWjBOY253ZWVwSWVjbkNpZk0zQ2VWTWszTW1JY2NJY2pBd2pzMkJFNjRvaWkyTWQ0N0VONG9iR1ZBZ3k3NjNGNWFwMm90MURfWmpCdFA1VkVtTG5VRnJDUmwwTTB0aEd0U3FMV3lXekpTY3hxUmJOek9PeEtKTldCREI5NVhxczhmaWw3OWVNQVByWUMwMXU4LTY2NkFweWVhbGtnNjJIMnFGTWFqbW5Vb1VLdmMxRTZCV2dSU1ZRSFFEekdqa01jYlZac0RIc2NEWXl3NnliOGhMbksybG1ScmJDb2lVZGRHSC1YaVdGTl9COEdxNHZ3WXNkb3BYSXUtMVBTNHFXc0ZacDItU3hORjRUVVFjZldFMERUN01weUZ5QTl3TWt6RzdhMnJTSmJKZVY2Q0dORno5VmlKdExkSHfSAYsDQVVfeXFMUDVBRG5YY1JNbVBENFAyam9TRzdEajBNYWJPUkVhOUJDRDZlUEdSMmVuelZRSGRySW81ckhpSDlQTUNmVmtILVBQZHlLX3Bxc09BMVItZkVIYlY3RmJ0dHpFSUMxT3M3bTloSmlUSV9scGU2ZFFBX3JJX1NEYllrYkplTzBNYUJqTEtDLVZCcWdENjVReXhzVDBIcDJlU0lHM2xCNkd3VXpnVGM0bE9CVXFzZjdOQk4tUUFCdWxDOWh3TFVZZWQtckJjdUQ3Z25BWmtyWnlnbUJkcGgyUHZBdTZxZldlM1dsUm83YjdteWNPZGR5OTNsWGZjTVFwdXVKOUtCZmFDS0UwUmdEcjhjdllBeEJCc3RPQnZwU0p2X0lFNV9NSWcyS3ViaEEtMlc1cjVzZEgydUxwTzJSdjdSa2NmRnBCOEktR1UyN3poZkpxczBDQTQtZzBqZV9pUHpPZmpObUpzcGtiYWQ2MmdWbXpUVV91d2Y2ZXN5VlB5ZWo0QUxBNFVTQ28wY2c?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-17T11:40:25.000Z",
-     "seen": "2026-12-17T13:49:27.030Z"
     },
     {
      "title": "مقتل 4 من قوات حفظ السلام بقذيفة إسرائيلية جنوب سوريا، والشيباني يقول: أكثر من 5 آلاف انتهاك خلال عامين",
@@ -2745,6 +2747,13 @@
      "seen": "2026-12-17T14:39:26.922Z"
     },
     {
+     "title": "موعد مباراة الأهلي والرجاء المغربي في الكونفدرالية الأفريقية",
+     "url": "https://news.google.com/rss/articles/CBMijARBVV95cUxNbmowWlYza3dTYzg0OHlGWkxrNUZ3QUZ1LVljeThZcWl2VFJUWndaZmF0VEpZbDlibzFsenQyb3VyMl92SXU3QTFVem1Hb2Q2UDk3SW1sdlp6S0IzT195VkR6LWdxMGdmX1IyLVlQbFJVZHpXeWM0anVoTWVxODV3NElQb2tpLTVDTU0xQ1llUXNkUHM1LUpsZFpRZWhpLTRISUFyUjZBX0lRdDJPMFdNbHJsLWJuVTgtVnItb2tkelJNb3lNbm55T215NUY4Mm5ldlJMS3dwaWJXRDhscUE1ckIxWUhfeExxNVpPcU1wMnozWk1uMHoxR0tWYWd6UDJ0b2hpX2VBZ2hsb2ZUQXhMeVhiTE5sRGRRT1B4YWlYdWczdzFkMzROVmxvMk5XUlZuc0g4d3pjbURkSnRxVVR5Q3NnVTlFQnVvcTNackNlOXdYcENkdFFBenByam04TmFVZUZVLW1DT091eUt3VG1JNjJuVDV0YUtkdkxGUFp0WlBlZFQwU0xYLXZ0V19MNFRlZ3hUMUE2dEVCUUJRbDM0YkdYQnp0V2NUNldjX1hWNkxFU2JtS0ZlZ0tlNjR3aU1NNmc2bDdFQTJkcm8xd0ZhWHd6S1pGaDBqMDlNYnFtTzMzV0pmUFZ3d3pHQld6R0RuS21vVEpKbXVVMUltOFhDaE04bXhiaVIwcUVjcNIBhwRBVV95cUxQbzlrX29kUVJkQllxa1JncW8yRmlBTWozblA0LTNrYWxPbmZfa2VObHJ2emhyQUlmcmFyVlhPV0FBdXdlTmdvWUE0OWUtRGw1SFZPZDl2bEwydWUzWlRtZWNSUmFrQ2Q2ZGduZ2g4WlY3SEdqX3oxV29kQXU0T0J0dWwtanJlNVAzTTY5ZzJadmtoS0hfRmJjNWNDR1pLWmQyWnZkdHdPQ19lTmthZlNUMmItNFVSaDB3UGJKMWEweFhBbER3MDZhVmpZQ08tdUM0TlI4YUVIUGNJMW9xVC1ZMy1yMUxJYkZRejJXdTM1ZlRDdzVXMkQ3TS1udTc1NEtlQTZaZGM3U0d4XzQxaFAwaHFLUGJIdlpuMnZNMVFnVlZJUi1UWmdpTjFTUUQ5ZTRUM0hjb1ZTQi1PRXF2cDl3Rmdfb3hCNzkwMHhKX2xWMS1BNVRKTThkV2hTVDh4bHhuajdkQkpTd0VFUHBBNjdWcURIVXB3Tkh3d19iUERUQzB0RWltbHlwV0R3MkpTQ3cyQkZfb2xlNV9fYXUxeU0wSTZiZnMzR0psdmVJa1AwVzRJcjhYNnFqUXBRSEc0MXVnUjVuam5BbUNOanVRRHhtQXQxZEx2aHRNZTdTTjRUckNsWmZXLXJvM0JsNEVSX1B5aUx2RlVTZkFKaXo2WmVMUnBxeDFwRVk?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-17T12:40:00.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
+    },
+    {
      "title": "أحدث ظهور للملك المصري.. شاهد محمد صلاح مع ابنته كيان بصالة الجيم",
      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNc1A5SktYSmxCblFvQXAzdDYwV1pTWnNNLVhlYXhqNlU2VFdCNm1kVVJlR3Q1LWQ2dXRHYVFoa1NkUC1MRU1ObEpXdDhyLU85M1ZNTlRPeEw4QmNpSm9uTE5XYUt4RHFRTzVCZXJHaE50b1ZhY3QyYlZUNVBYc1N5T1RlMHhINmQ4MDd0bVV6QkZ2SmtUVlVaRjU3UXpyVUJiU1lzODdMb2FBRGd1T2xZWVBsRlMtTzZsRkZnLWc2dTNWbDBwVjdMVVZWeDFlVm9kZHhWMnBsb1VUd3Z6MjQ2ODBPTkhmRXBJYzlSdkdNYnV5R1dyaURMa0I4eU9hVDY0aUFva0U0S3JGOHhwQ0RPeGloOXpHZVRTV1VsVWxKRWZ6ZFQxNmNZczYwSG5hV3JkMFk2QndyVzkwcXQ3Sk80Z0xpUmhDNlpxT1N5YlNVNVZERzEwOEhmdEYyUjFLT3BpNXB1RGMxUlBUblBpZUR6cUZkRnh1WjNfUjdKc1o5cDd6ZmJWTUtwczV2RXhVU0J1U0xqaW9tazFyUXpFZzFlNU02d3R3ZmtvUUJSZjhoWl9DOUYxVFBz0gGyA0FVX3lxTE9wVmRHNW83ejdfcnpJRzJlMGQ4WFNwOC1xZTNiWGVKN3p0ald3WTM2ZXVHc1V3VjEtZnF2dmhnZU5hQUxXN3I5SURPYy1uRV96SlRXOEtYakFIaUJmdVlPSWJQS252QWZqSTF2SmdMTUJUYS1uM21ON0NsRmRsRHc4cjM1dFpMMjlvbTVXN295R0w3TGtEdGVWd0ZHemEwSDJpbE95Q2VfLTZYMlVsLXViUFF4emp5STJLb0RSYzA4aTJqTzZwZ0FvNXdDcWlXMWJ1UzlsbUM5NnhkSHpld3hYWVlNVktabnNJOFNxMGpGWl96dTlOOU9HZGhsaFNiaTVydFVFN2RUVzRFVnpRYTUyaFAxQmMzd0Z6NmZVVWdKdm44aTMwb3BLb3h2cHVNNnA4S0tpYUJ6Q3hWdWNJTUV5bnB0RlF3REdWWWJ5Q1d6ZmJyTms5c2Rma3JQQ2NJXzZoWWlNM0FYeVR3ZVR3SWozbnhPc21lUzUyQXJ6OVdsVHNZU193dGJ6eGE4UUV4RVZYZldhR080ZmEyTnF6cnlmOHV2TU5yeXp3blVlUjRIY3hn?oc=5",
      "source": "اليوم السابع",
@@ -2774,10 +2783,10 @@
     },
     {
      "title": "اشتباك دامٍ وطرد تاريخي في كأس إيطاليا.. ماذا حدث؟",
-     "url": "https://www.skynewsarabia.com/sport/1911958-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83-%D8%AF%D8%A7%D9%85-%D9%88%D8%B7%D8%B1%D8%AF-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D8%AD%D8%AF%D8%AB",
+     "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNbjl0N0ZBbVNGd2RMNGdTcU9yb2t2b0RYcGxEaFVGTnlqc1dJbjhzQ2VZaGcxb2lUNHExMDhreXc0OGx3SHB0X2t1aTNRUmlmSThlWG9xV2NTbUZzNHBNYThjc1dWZks5VkplZzNsYmhkUDh1MkVTbmxLMmJnUVNPc2kzb1VOVzZDMHpYc0RtVFVtN3ExeGs0dEVxSnNaUlJHdFgzUjZJNTFwM1djOHRpR2JtXzJZRnR5R2Z0R3RhdFFleHgzMGFuTEoyMzVaYVY2WHE2bDAzSXBXZHJXQlBuV29hbmJnWG1BY0xENExVNEltYkg3RXBMLWlYams5TXgwYnVOMlVaOTRJZlNFa0NOajk5ako1QnhFdEtlOVJkaEpmeXpadGNLbDVlLVQ5MHdUcDZ5Z1hqWFZDaUlrQml4T3VTR3JzZ21CLXQ2cXE5ZVhPbXV3TllUXzVyY0t4R0nSAeQCQVVfeXFMT2VraEpnSDZxLXVFZHhOMm5UMENUb3lySFJKNFR5UDhwY0JNcGdSVXBHTlpWNGRSWlJHZnh2QVVTUDlyYnhBcnlibUFIX3VHelhlYTgxRHBCeVNLVHJNU0hZTUNCZXpILWFSWUhqU244STRsZDZiOUgxV2xnOFdnem16ZFNfREw4YmQ1TnFrSXJfV3lwOHcxdmpZTkpMM1dkM0FnX3VnSi1VaTJ0TkxCUm9SWnBudUZRQWFfRUZmcDVFQzJhRGRDTkdxLXpQaE5xR2RPWHZuQTYtX0RjOTUwb0lUb0JzR29WWVF4WFJwUmlSS3Q1MlEwbVZERkNrN0ZOLUhqZTJMMHZEQUV3OWRqMEtrcGdEbUtTUWZObHFQdVFFckFnaUdRdm5VWFJxVEdGLVJrZmdmWUpTdVU2alJ6Nm8tb1ZpSFFURThtMlJQY3pKWVR4TGFxMGplWVc5VGZEU1ptNVU?oc=5",
      "source": "سكاي نيوز عربية",
-     "time": "2026-12-17T11:38:43.000Z",
-     "seen": "2026-12-17T11:49:26.949Z"
+     "time": "2026-12-17T11:41:14.000Z",
+     "seen": "2026-12-17T14:59:26.794Z"
     },
     {
      "title": "\"كاس\" تصعق المغرب بقرار جديد بشأن نهائي السنغال",
@@ -2795,10 +2804,10 @@
     },
     {
      "title": "لاعب الرياض: تريزيجيه قدوتنا.. والدوري السعودي أفضل من بعض الدوريات الأوروبية",
-     "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxPeVNQMG5jM01BSnV2QkNnTmZZR2p6eXpvWG1XLWVXOHNFbTljUmZrakJUeEo3VUtMZ1VldU5XWXAyaW5vYjVOclJ3czVOV0NzbzFldXpTckVSYnRDRm1kaTlzczgwUzJYS21fT096RVFId1VHcWh1dWo0cUJEUXV6VlZSS3FSZlVUTzQzWXVBMV9kRlJmdE1VenpJSTJFdFZpNTNtVGZydnlFRkJkbjBJdFRtOHZIQndLQ2xzQ3hNMkVjUlBLcnRGTnpNVGJwRC1DZUg1OTdhbDlKTnAzNzVrUEFQUWc4WTczRVhOV2JyVHE1clZfdXlLbjBMNmJobHFqNjdoZlV4U21uMEdnU3BNVHhkX3RjTzcyeFdNeTRSa0xUX1V4S0FOaVBIM2VMeHF4cDhBQ2hfemlUejktOGFJSlVHSTcyZTFRN09EdXJBMkFoSklMMU41dnhEQXVlOHFPb3ZrVnNmZUM0ZzFuZ09TOUNiLTk4bFg3blQ5bktsQTYzRG01Ty1sV0hhbWlVV2R6M3lLTDdmeXZEZnZfTl9ZTEFiVlNFUzlfREFGd1dqQVZEY0FYVUNMYlN1bVhJZEVFMGEwX2FLOXlfdm00ZHJZbk82ZVhwenRlaU14amxYVVdseG1yS3RwQ2JQdS1EUTRFNUVPSlpydnl1XzFDMFpoOE90YmxZaDRweGFLOXgyaGRQeTBuVGRIckVLUUVBcVE1aDNjN0RhVnJFUElSMy1FbFlvYjB3QWpRRkxjREFXN1VIRjUwaDdtbW9rcEViM0trb2EwenNjY2NUX3BXbWxv0gHkBEFVX3lxTFAwdG1zUDRQLUVwYzNaUzFldDdNMjBjZTZ3TDdvWUFYdjhfbVpnNU9yc3RKVXRaZnhLUmpBc3lYY21oRTdmVHdNN25oa0ZFTHBTc25od1pfOEdRTVVXN3pGYjFLWS0wMV9sVDNjLTd0c1Z5eUFHQU5rV2lETS1JcnJKT1V4SUdmS0RzZjZsX3o3aHdZY2NUdjhOMGpSQl83MTNWMy11aG0tOFlnR0pYdjNpdk1kbWs2SDlFT2NuZjNaNFIyRkxXdWhZT0VhRVJZRUQ5MDdLcEhzaUlhTjdSbTJPbVQ3cUU1anU1UkgtSjh0czRwdjNxeEhWNGFRUEViSmpIZ0hxYUJ4eUxzSWtGbmZJanQ5ZC1WN3dKVTR4bnhCTU1VY1ZNQUs0QXk4SUFGZlhINjNUMEpreGZFN0E4eDNtLUpHWTdFTDYtbjR1YW54a1J0Uzc5RC1fYWE3RmNIbVo4YTVfNnRRQ0NhdE9rMThKTU5xUVJXWG0yQUpSZGZNQUdMa1d4SkhONE1UYl9QcWhvSVhpQzFndU9rN2pVS1R5SVZBTTROazcwb0doVUJxTnlnVnZ5OG1HR3RqcHUxRTcwcF9ZbjloMTlKNkZ2eTRvalpjZXZ4UEhCWW1vNUNoMS1XQ1V0X1RjdXQxbVVoOTR4OUxCQi1pSEhyb1d2eFhMRDlOMmxTQXdvSUtlMmlpM0xDcGFQSWJFaVRSelFEaXN4REk2UHJ1ZUhmNmhtMExCVmx2d3VITnRFUzR4bGhDRnNjd1FOR2dvMmZZeUxjWVJLRVptZy1wSVd3MlE1ODdnU2dodA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHbmZjcFZJSDFabWc2ZUIyY0w3SWVURm8yeGVsY3dZc2ZMdU12WU5VcXJoLVBTNjZ3SVdKVUpiTXFtemZSdkJteFJLV1hXWHZf0gHkBEFVX3lxTFAwdG1zUDRQLUVwYzNaUzFldDdNMjBjZTZ3TDdvWUFYdjhfbVpnNU9yc3RKVXRaZnhLUmpBc3lYY21oRTdmVHdNN25oa0ZFTHBTc25od1pfOEdRTVVXN3pGYjFLWS0wMV9sVDNjLTd0c1Z5eUFHQU5rV2lETS1JcnJKT1V4SUdmS0RzZjZsX3o3aHdZY2NUdjhOMGpSQl83MTNWMy11aG0tOFlnR0pYdjNpdk1kbWs2SDlFT2NuZjNaNFIyRkxXdWhZT0VhRVJZRUQ5MDdLcEhzaUlhTjdSbTJPbVQ3cUU1anU1UkgtSjh0czRwdjNxeEhWNGFRUEViSmpIZ0hxYUJ4eUxzSWtGbmZJanQ5ZC1WN3dKVTR4bnhCTU1VY1ZNQUs0QXk4SUFGZlhINjNUMEpreGZFN0E4eDNtLUpHWTdFTDYtbjR1YW54a1J0Uzc5RC1fYWE3RmNIbVo4YTVfNnRRQ0NhdE9rMThKTU5xUVJXWG0yQUpSZGZNQUdMa1d4SkhONE1UYl9QcWhvSVhpQzFndU9rN2pVS1R5SVZBTTROazcwb0doVUJxTnlnVnZ5OG1HR3RqcHUxRTcwcF9ZbjloMTlKNkZ2eTRvalpjZXZ4UEhCWW1vNUNoMS1XQ1V0X1RjdXQxbVVoOTR4OUxCQi1pSEhyb1d2eFhMRDlOMmxTQXdvSUtlMmlpM0xDcGFQSWJFaVRSelFEaXN4REk2UHJ1ZUhmNmhtMExCVmx2d3VITnRFUzR4bGhDRnNjd1FOR2dvMmZZeUxjWVJLRVptZy1wSVd3MlE1ODdnU2dodA?oc=5",
      "source": "FilGoal",
      "time": "2026-12-17T11:02:00.000Z",
-     "seen": "2026-12-17T14:49:26.242Z"
+     "seen": "2026-12-17T14:59:26.794Z"
     },
     {
      "title": "منصف بقرار يطلب الرحيل عن الأهلي.. ورد حاسم من الإدارة (خاص)",
@@ -2806,13 +2815,6 @@
      "source": "المصري اليوم",
      "time": "2026-12-17T10:31:00.000Z",
      "seen": "2026-12-17T12:09:26.401Z"
-    },
-    {
-     "title": "شوبير يوجه رسالة نارية إلى محمود وفا: راجع نفسك يا كابتن",
-     "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxPOUFSaU0wTjNlN2VQWFNQY0NONTRZRTFycm9MUUN5N3d2ei15YVBQTFZ5TTRudWlsR2ZRRnd4Wm8xNkZIVExJWEdCZ0R2cUxDb1g5V3JLM2hDQ3ZFVmNibkYyaDFiWWdzdVpmRGZLQ3NkLTBKV3M0R2xkSHRaaXpXejBJbnkwUjdubXJEbmxXWmkxZ2t1OEdxWUN5dEp4NFdNM1RHTHlKWWpQQ2wyZktZYW90UjlUYXBiNUR1NE1PUVZ5azlReGVhZExzMnNWYnZLcGt4MDg2T18xYnVHbC1SSnBtdVpfNjNGVGtpNmNTc19SVXNTVDkzOGlqVXFGa25WRDU3eDdYY0stM2ZvTjlJRjNNQkdwa1ZiZlhCR05UOVczWU4ycUIwOHVkd0lnUVVQQlZyOC1ZcldHVTZVeU0xTVJsZFlQamZPSTFDVFpaOF9HY09TbF9qMXYtWVp3eWs0TV9Kdk40Tlk0ZHYwMlVfT29EelczT0g3Rm4zeVpQNHZYRmkySThJSkJ3b1hNdzhZdmFrUjByWHp6SHZQNHo2UDlxV2t3UlY4MDh6VUgtX0oyZWJ2b05UYkxyYXVMYzh4N3U0dTNoQ1h5SllsYXpIXy1qVXBxb05Xejc4cnVqY1FRRUR2Q0ZUdWY3b1A4S0HSAfQDQVVfeXFMTlJwbEQxN3ZDUTZTYUVBUm9IUmYzVEU5OWRMWTRWSnNtUlZSaUZGbDV2M2pqTlpTd3BncUczNnp2TFlRVFRjamVzS1FNdDM3MnpiZ0NMM2hrcm50TmZSSVpQeGxfUnBSMlR6Um9kREt6Y3dia3dvZl9FUEFfOG5YVmZUOVg0TjZJZVo0VFh2cjdmeGgtbWl4YTNnRmp2SGlIckw0Ujgzek1YdGFYN0g0aFBJVWRublZicTNCZkhXSFF0R3E5OE1FUmNTRms2NFdSdENrMUZ2eldpaVNjc25TbEQ5Uk1BUFpQSlE4eG5IeTBRY1lBYjU1blUyZ1BsZ25TUUN3YWtneHp4Z3BHalhFTFNkb2tCMkVIbDNiU2RwbEtCaVR2T09VT3NBQV9CUFVmclhuMFU4aWdKRjVVV0E0MlRIekduZVpJUzJibUpQVWcwLVFnZTNWeVBNbWdLN2dkODBrR0UycGN3dVVBY3ppNWROU0VTMzZkYWtDYVR5M3I0OFNmYkpnWVV5NVNubGQ4TW1XUmVLb3JWQURwV1FybzFmWDRfejJkcGJiaVM2bndVUVlTU3RpRnYyYkkyN183Q1dQWm5FN2RJRk5INGlHT2E1STVNQUlOSEpxZHZxSGxCU1RIWmxLSXVDbm0zUWdGc2J1OWo?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-17T10:24:52.000Z",
-     "seen": "2026-12-17T12:19:26.892Z"
     }
    ],
    "ai": false
