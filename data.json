@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:13:51.659Z",
+ "updated": "2026-12-17T02:23:52.142Z",
  "minute": [
   "استقرت أسعار الريال والدولار تزامناً مع ترقب قرار البنك المركزي المصري حول أسعار الفائدة وتداول الذهب عيار 21 عند 5820 جنيهاً.",
   "شهدت أسعار السلع الغذائية تباينًا بين انخفاض السكر والشاي وارتفاع العدس والزيت، مع استمرار الأنشطة الخدمية كإطلاق قافلة طبية بجنوب سيناء.",
@@ -11,7 +11,9 @@
   "at": "2026-12-17T02:03:52.144Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-17T02:23:52.142Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5626,
-   "change": 1.41,
-   "asOf": "2026-12-17T02:03:55.000Z",
+   "value": 5637,
+   "change": 1.61,
+   "asOf": "2026-12-17T02:15:25.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6423,
-   "change": 1.41,
-   "asOf": "2026-12-17T02:03:55.000Z",
+   "value": 6436,
+   "change": 1.61,
+   "asOf": "2026-12-17T02:15:25.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4822,
-   "change": 1.41,
-   "asOf": "2026-12-17T02:03:55.000Z",
+   "value": 4832,
+   "change": 1.61,
+   "asOf": "2026-12-17T02:15:25.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45006,
-   "change": 1.41,
-   "asOf": "2026-12-17T02:03:55.000Z",
+   "value": 45097,
+   "change": 1.61,
+   "asOf": "2026-12-17T02:15:25.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3693,
-   "change": 1.49,
-   "asOf": "2026-12-17T02:03:55.000Z",
+   "value": 3701,
+   "change": 1.7,
+   "asOf": "2026-12-17T02:15:25.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0686,
-   "change": -0.68,
-   "asOf": "2026-12-17T02:13:45.000Z",
+   "value": 1.0685,
+   "change": -0.69,
+   "asOf": "2026-12-17T02:24:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 85.39,
-   "change": -0.92,
-   "asOf": "2026-12-17T02:03:28.000Z",
+   "value": 85.44,
+   "change": -0.86,
+   "asOf": "2026-12-17T02:15:01.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44841,
-   "change": 1.37,
-   "asOf": "2026-12-17T02:13:55.000Z",
+   "value": 44794,
+   "change": 1.26,
+   "asOf": "2026-12-17T02:25:23.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1018,7 +1020,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-17T01:53:51.613Z",
+  "at": "2026-12-17T02:23:52.142Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -1921,7 +1923,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-17T01:53:51.613Z",
+   "at": "2026-12-17T02:23:52.142Z",
    "arabic": 51,
    "total": 205,
    "errors": []
@@ -1932,6 +1934,13 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "متفوقا على ريال مدريد، الأهلي يواصل اكتساح تصويت \"النادي الجماهيري\" بجائزة جلوب سوكر",
+     "url": "https://www.vetogate.com/5792977",
+     "source": "فيتو",
+     "time": "2026-12-17T03:19:49.000Z",
+     "seen": "2026-12-17T02:23:52.142Z"
+    },
     {
      "title": "جراح عظام ينصح بإضافة بذور السمسم إلى وجبات الشتاء لتعزيز صحة العظام.. تعرفوا على التفاصيل",
      "url": "https://www.cairo24.com/2549008",
@@ -1969,13 +1978,6 @@
      "seen": "2026-12-17T01:53:51.613Z"
     },
     {
-     "title": "أكسيوس: إدارة ترامب استعانت برجل أعمال متهم بالاحتيال للتواصل مع إيران",
-     "url": "https://www.vetogate.com/5792980",
-     "source": "فيتو",
-     "time": "2026-12-17T02:45:43.000Z",
-     "seen": "2026-12-17T01:53:51.613Z"
-    },
-    {
      "title": "شبانة: في قطر قالوا مفيش سوبر من غير الأهلي",
      "url": "https://www.elbalad.news/7220368",
      "source": "صدى البلد",
@@ -1997,15 +1999,15 @@
      "seen": "2026-12-17T02:03:52.144Z"
     },
     {
-     "title": "مواعيد القطارات على خط أسوان - القاهرة والعكس اليوم الخميس 17/ 12/ 2026",
-     "url": "https://www.youm7.com/story/2026/12/17/مواعيد-القطارات-على-خط-أسوان-القاهرة-والعكس-اليوم-الخميس-17/7657556",
+     "title": "مواعيد عمل مكاتب الصحة بالجيزة.. 3 منافذ تعمل 24 ساعة و5 حتى العاشرة مساء",
+     "url": "https://www.youm7.com/story/2026/12/17/مواعيد-عمل-مكاتب-الصحة-بالجيزة-3-منافذ-تعمل-24-ساعة/7656228",
      "source": "اليوم السابع",
      "time": "2026-12-17T02:00:00.000Z",
      "seen": "2026-12-17T02:03:52.144Z"
     },
     {
-     "title": "مواعيد عمل مكاتب الصحة بالجيزة.. 3 منافذ تعمل 24 ساعة و5 حتى العاشرة مساء",
-     "url": "https://www.youm7.com/story/2026/12/17/مواعيد-عمل-مكاتب-الصحة-بالجيزة-3-منافذ-تعمل-24-ساعة/7656228",
+     "title": "مواعيد القطارات على خط أسوان - القاهرة والعكس اليوم الخميس 17/ 12/ 2026",
+     "url": "https://www.youm7.com/story/2026/12/17/مواعيد-القطارات-على-خط-أسوان-القاهرة-والعكس-اليوم-الخميس-17/7657556",
      "source": "اليوم السابع",
      "time": "2026-12-17T02:00:00.000Z",
      "seen": "2026-12-17T02:03:52.144Z"
@@ -2037,6 +2039,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "أسعار الذهب اليوم الخميس 17 ديسمبر .. ارتفاع محدود وترقب الأسواق لمصير الفائدة",
+     "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQaDZlMHNEeXFUeXNCaUdZUWRNUDBoTDBUMC15ekJac0Jwbl96ZzZiMHNrbnJ0R2M0b3M2UFFIZmFIT1RNSVJ4SkxSajdmMzE3ZDBpaXZlbHdMMkZBSWdPVVYxLS1KalFLc2J1R3k2TTZKOS0yb1hYVHNGT0NLNUw4TldXV3VlUEMwUmNtMGdRWThUamF4blRRQmxFLWd1aEoxbU43MUxfNDRaeGptSUg1VTcxcy1LcWdVSHdpcFVpYzcyR3BZaHI5aTVfQ19fQVdEXzM0MGVENUk2T2tjZjN6TmNTQ1o3MWc4VUJvb0NOcGRQeVhWdExmVUNZODVJbEZMaC02dVhKWHFYYWlURnZfT00zYjVaZE9iR0tORW13S3hUSERkYlQyVV9BdEIzaVNxY2FEM1NpRHJsZkxUZjNTYkFGbXFqQkhrRHB4dkUwaUlEeG84NUZsN3B1cU80VXpPNW04?oc=5",
+     "source": "بوابة أخبار اليوم الإلكترونية",
+     "time": "2026-12-17T02:16:45.000Z",
+     "seen": "2026-12-17T02:23:52.142Z"
+    },
     {
      "title": "ماذا حدث لـ أسعار الذهب اليوم الخميس في بداية المعاملات الفورية؟",
      "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxOREVvY0tVQ0VvRXlRM3E3ZHRIeDFhQ3l5dnZmeFJLTUx1ZlZNd3Y3VWh6czlhcWtEaEczemgzWThWcTBua3E5SklsRnlUOUlBeWl5UXJqdTVrc2F1bW5xWjctVFZDY1JiY0N1bndya09BVHctSUNEa1FJWlUycFQtTUZueEFJdlRfNDRLVHg2QUFfRHhPTUNaQk5NNlQ3cnkyVnNSMFlqa1Fhei0wZGF0SmZ4TnV4eWQ5bWpYa05ESTVTU0s5OFJzOFNjclcteHVUWktoWGpYYkx6V2FYTDdocFZXaHVlOUlfSFpuRjZOMGI2dEVKRkh0THpqQmdJWjVvNWpiY3lTM0h5cWY0RVJ1X2prMXJvV1VDZ0ZyUlR1VzNCbE9SX1EwVjRaLW16YVBhSmxpR1duVGFVcHBFU0drRVhLX19Mb0NPbEpKSTlnWDB0WnlaNjlMQ00ydUxvM01fS0lmcXVxODZ6TUppcE1Hbm1jaGRCLXZJZjQyUFdleDVWa3NSTG1Ca25QSm9RRlk1cVBLQ3h5aWxqZFFoSWQ5UlFfNmc4TDJxMjNYNkxfLXowQjNlZ05NbnlaMTNkM1JDT1FmRG9Hb0k4bE84SWRwMHdobTQ3ZUFpbVpvZ3dxa1dXN3VrY29jenRoVTliaENZdmFOdXNpeDJuLWYyZUFsWk56YUFWS3FqMXdsSGk0R0xGQlVCRkRkVHhNa1Rob2NDUEFhdFdrLUMyQ2pWdlFj0gG0BEFVX3lxTE14Sk1hX19iXzM0THVPVnljZV9ianJtMWRzV0VQQzNCbUszbGdBYzNZcDdMUGNMeE1OU3pVRkFVSkVPSC1GRURCeElTVEdwT3YtOW56ZFQ5azAyNjhta2VwOXJVQ3JDdV9ydnhRdXlUYkh0X3VZME52OWpGcUozRXFOSEdrcFo0ZkMzX0Q5bFBXVHYzRk91dGkwOWs1R1JySnVYRmxmOTdrdDI3V2VQbW5nVElsNEl1cTdoekJFaGdjOFJMSDA5TVpTbDVQV25LR0g0Yk5QTHFZWmlVMG90c3hoalhGdmpkSG9FWG9CdGIteTFfcndiSmp4SDVIU0VnSU9RVHVsYkItUkJJZXQzTDZoLTlSWGQ4V2ZkMk5CcmhuY3JrT1JlWEdURnZYU1FkazdGWTR1ZTQ3UEpJbTdETFdYZUcyQjhOWDhCd1JaN0t5MXI3MUV4bHBzVDNlTlNFYXM3TVJ0SUhGWDFBYjRtenlVNTR0NTlRZFJiU3RIUVhZZ1ZnTjE2dFUxTGNYUWQyOFYzajUtZE14LUdQSFNGU3B1RkpBb2oyUEllSFUtdF8yRFZWaU5lcC1jYnNqWUhyUjRhbnpleFpGQmlINGxhQzYzTTVXX2JvRERKbjQzX0o5ZFV2UXBJaWpSb2JTUHVwZEpLVWJrU1NnaS1NV3ZzQ2tJN3pEZ0lJR0dmTVd6YVB3Q19FdmZLZVptTjBxQVg4bzI0N0E3VjJXd2hCOGdNalM5bkoxbw?oc=5",
@@ -2133,14 +2142,6 @@
      "source": "BBC عربي",
      "time": "2026-12-16T21:45:20.000Z",
      "seen": "2026-12-16T18:18:50.175Z"
-    },
-    {
-     "title": "أسعار الذهب تنهي تعاملات الأربعاء على ارتفاع طفيف.. وعيار 24 عند 6,650 جنيها",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBRmZwNTNxZUZjbzhxTGEyUVkyWHY1QTVYYmQxMWJvU2pTY0RHZU0zWGxueEFrd2FZckZKTVpvR253dklqTkdN?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-16T21:38:00.000Z",
-     "seen": "2026-12-16T21:48:50.067Z",
-     "impact": "يوفر للمستهلكين والمستثمرين مستويات سعرية محددة لجرام الذهب عيار 24 لتقييم مدخراتهم."
     }
    ]
   },
@@ -2773,6 +2774,12 @@
    "ai": false
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "egypt",
+   "feed": "اليوم السابع",
+   "error": "fetch failed"
+  }
+ ],
  "marketErrors": []
 }
