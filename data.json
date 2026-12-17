@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:16:50.134Z",
+ "updated": "2026-12-17T21:26:49.397Z",
  "minute": [
   "سجلت تدفقات الأموال الساخنة إلى مصر حركة إيجابية جديدة مع استقرار سعر الدولار في بنكي مصر والأهلي.",
   "طرح بنك مصر وعاءً ادخارياً جديداً باسم وديعة فليكس بلس بعائد يصل إلى 17.5% لمدة عام، تزامناً مع تسجيل عيار 21 ارتفاعاً جديداً في أسعار الذهب.",
@@ -10,7 +10,9 @@
   "at": "2026-12-17T21:06:50.027Z",
   "model": "gemini-3.8-flash",
   "key": 5,
-  "impacts": 7
+  "impacts": 7,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-17T21:26:49.397Z"
  },
  "markets": [
   {
@@ -19,10 +21,10 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 54.1,
-   "change": -0.2,
-   "asOf": "2026-12-17T20:25:14.000Z",
-   "source": "Yahoo Finance"
+   "value": 54.2,
+   "change": null,
+   "asOf": "2026-12-17T00:02:32.000Z",
+   "source": "ExchangeRate-API"
   },
   {
    "id": "gold21",
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5664,
-   "change": 2.07,
-   "asOf": "2026-12-17T21:06:45.000Z",
+   "value": 5641,
+   "change": null,
+   "asOf": "2026-12-17T21:32:38Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6466,
-   "change": 2.07,
-   "asOf": "2026-12-17T21:06:45.000Z",
+   "value": 6441,
+   "change": null,
+   "asOf": "2026-12-17T21:32:38Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4855,
-   "change": 2.07,
-   "asOf": "2026-12-17T21:06:45.000Z",
+   "value": 4835,
+   "change": null,
+   "asOf": "2026-12-17T21:32:38Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45310,
-   "change": 2.07,
-   "asOf": "2026-12-17T21:06:45.000Z",
+   "value": 45131,
+   "change": null,
+   "asOf": "2026-12-17T21:32:38Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,29 +74,29 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3721,
-   "change": 2.27,
-   "asOf": "2026-12-17T21:06:45.000Z",
-   "source": "Yahoo Finance"
+   "value": 3700,
+   "change": null,
+   "asOf": "2026-12-17T21:32:38Z",
+   "source": "gold-api.com"
   },
   {
    "id": "euregp",
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 58.1,
-   "change": -0.41,
-   "asOf": "2026-12-17T20:50:43.000Z",
-   "source": "Yahoo Finance"
+   "value": 57.95,
+   "change": null,
+   "asOf": "2026-12-17T00:02:32.000Z",
+   "source": "ExchangeRate-API"
   },
   {
    "id": "saregp",
    "name": "الريال السعودي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.43,
-   "change": -0.2,
-   "asOf": "2026-12-17T20:25:14.000Z",
+   "value": 14.45,
+   "change": null,
+   "asOf": "2026-12-17T00:02:32.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -102,9 +104,9 @@
    "name": "الدرهم الإماراتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.73,
-   "change": -0.2,
-   "asOf": "2026-12-17T20:25:14.000Z",
+   "value": 14.76,
+   "change": null,
+   "asOf": "2026-12-17T00:02:32.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -112,9 +114,9 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 173.98,
-   "change": -0.2,
-   "asOf": "2026-12-17T20:25:14.000Z",
+   "value": 174.31,
+   "change": null,
+   "asOf": "2026-12-17T00:02:32.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -122,10 +124,10 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 69.29,
-   "change": -0.45,
-   "asOf": "2026-12-17T20:50:43.000Z",
-   "source": "Yahoo Finance"
+   "value": 69.19,
+   "change": null,
+   "asOf": "2026-12-17T00:02:32.000Z",
+   "source": "ExchangeRate-API"
   },
   {
    "id": "egx30",
@@ -136,7 +138,8 @@
    "value": 50029,
    "change": 2.09,
    "asOf": "2026-12-17T12:25:10.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "eurusd",
@@ -146,7 +149,8 @@
    "value": 1.0731,
    "change": -0.27,
    "asOf": "2026-12-17T21:16:44.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "brent",
@@ -157,7 +161,8 @@
    "value": 87.51,
    "change": 1.54,
    "asOf": "2026-12-17T21:06:25.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "sp500",
@@ -167,7 +172,8 @@
    "value": 7197,
    "change": 3.19,
    "asOf": "2026-12-17T21:16:49.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "btc",
@@ -175,10 +181,10 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45974,
-   "change": 4.51,
-   "asOf": "2026-12-17T21:16:50.000Z",
-   "source": "Yahoo Finance"
+   "value": 45961,
+   "change": 4.58,
+   "asOf": "2026-12-17T21:32:44.105Z",
+   "source": "CoinGecko"
   }
  ],
  "indicators": [
@@ -1990,6 +1996,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "الزراعة تضبط 250 طن مبيدات مغشوشة ومخالفة، وتنفيذ 16 ألفًا و600 حملة تفتيشية",
+     "url": "https://www.vetogate.com/5793617",
+     "source": "فيتو",
+     "time": "2026-12-17T22:21:43.000Z",
+     "seen": "2026-12-17T21:26:49.397Z"
+    },
+    {
      "title": "الجدول الزمني وإجراءات الترشح لشغل منصب رئيس جامعة القاهرة الأهلية",
      "url": "https://www.cairo24.com/2549803",
      "source": "القاهرة 24",
@@ -2025,31 +2038,31 @@
      "seen": "2026-12-17T21:06:50.027Z"
     },
     {
+     "title": "الزراعة: احتياطي الأسمدة يتجاوز 6 ملايين شيكارة.. والصرف بكارت الفلاح فقط",
+     "url": "https://www.elbalad.news/7221521",
+     "source": "صدى البلد",
+     "time": "2026-12-17T21:25:48.000Z",
+     "seen": "2026-12-17T21:26:49.397Z"
+    },
+    {
+     "title": "شعبة المواد الغذائية: التموين تفتح 120 فرع جديد لكاري أون في الجيزة للمشاركة في مبادرة تخفيض الأسعار",
+     "url": "https://www.elbalad.news/7221513",
+     "source": "صدى البلد",
+     "time": "2026-12-17T21:25:44.000Z",
+     "seen": "2026-12-17T21:26:49.397Z"
+    },
+    {
+     "title": "​سلاف فواخرجي: بحب أكون دايماً في حالة نشاط فكري وتحسم مشاركتها فى رمضان 2027.. خاص",
+     "url": "https://www.elbalad.news/7221494",
+     "source": "صدى البلد",
+     "time": "2026-12-17T21:23:20.000Z",
+     "seen": "2026-12-17T21:26:49.397Z"
+    },
+    {
      "title": "إطلاق منصة «اتكلم عربي» لتعزيز الهوية الوطنية لأبناء المصريين بالخارج",
      "url": "https://www.youm7.com/story/2026/12/17/إطلاق-منصة-«اتكلم-عربي»-لتعزيز-الهوية-الوطنية-لأبناء-المصريين-بالخارج/7659568",
      "source": "اليوم السابع",
      "time": "2026-12-17T21:14:00.000Z",
-     "seen": "2026-12-17T21:16:50.134Z"
-    },
-    {
-     "title": "شعر وشارب وملامح واحدة.. 3 أشقاء يروون لـ ريهام سعيد مواقف طريفة بسبب تشابههم",
-     "url": "https://www.elbalad.news/7221485",
-     "source": "صدى البلد",
-     "time": "2026-12-17T21:10:52.000Z",
-     "seen": "2026-12-17T21:16:50.134Z"
-    },
-    {
-     "title": "القومي للتنسيق الحضاري: ضوابط ومعايير للحفاظ على التراث المعماري للمباني ذات الطابع المتميز",
-     "url": "https://www.elbalad.news/7221483",
-     "source": "صدى البلد",
-     "time": "2026-12-17T21:10:06.000Z",
-     "seen": "2026-12-17T21:16:50.134Z"
-    },
-    {
-     "title": "ما كيفية التصرف في الآثار التي يجدها الإنسان في ملكه؟ دار الإفتاء تجيب",
-     "url": "https://www.elbalad.news/7221429",
-     "source": "صدى البلد",
-     "time": "2026-12-17T21:09:55.000Z",
      "seen": "2026-12-17T21:16:50.134Z"
     },
     {
@@ -2079,13 +2092,6 @@
      "source": "المصري اليوم",
      "time": "2026-12-17T19:15:00.000Z",
      "seen": "2026-12-17T21:16:50.134Z"
-    },
-    {
-     "title": "مجلس النواب المصري يراجع خطة التحول للدعم النقدي",
-     "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPMllSQ21KX1JUbV9EUkRSbVkwTzg0VEZwYk5tUGZDenJXcTE1VlNDNFlnYkpjN3lKQmlUN1hyNlVMaUcya19yZWlObXVwRlJ6UDR3d21feU5Ra2diblBBM25sMDhuRnloejRXTlE5YVlWTHJJMDlrVHFNV3dCTjBfcTBJV2tFdXZ5OFVRZWt3aHdXZFdQR0ozakFtWHFkZnM4UVpFLVJXTkQxd0dXdVlPYktIbFVtNzVMbDNWV0VqcnJyODFzcUhKa3FycjFvWUpnaFBJQ0lwbWdIZTBNcXcwcVgxNEFJa2FDdVJXUkJRUHlicjdPQWlPWlFpa2pjcjY3eUJqQzFpYm1vVHB4S2RrQVZvdWZObnh6VUt0Q25tWEwwNmZVMTRSbHFSM2JWZkhGVTNuLS02bTBZV3M0OEtPQk13ZmJaVzlrT3JheWFIZEpxc2lsNkhETzJLczF2N3ZHd1RRd3FPQzNsOG5CTUxrc2drcmktRWNLVC1Wd2JBNTdXX1p1UnRrQ0pxeUMyaU9rWGp6Wm9aenRZbGVSTmU5Sm1VMmdIdFJDQ0lnRkZ4OThXd2x1Q1FaSG1Tc2xIcWEyNkJQMGJlRU9kdUF4SlcwZU84bUprSDFSazdfUE5Kek1wNlpJWHI5Sno5ZUxaSFU3ZnNhN25yeGlna0JjeGtJaktDd0RiSzFtdHFlVVlaZV9kN2kxOWNQYlBuZWNGRzU5YXVYU0hUS01HZC1WanFnNXh1WUtwU3FLWGNVZnlnbXFTaTJxa2YwXzRqaW1rU0E?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-17T18:17:02.000Z",
-     "seen": "2026-12-17T18:33:23.312Z"
     }
    ]
   },
@@ -2208,6 +2214,13 @@
    "title": "خدماتك",
    "items": [
     {
+     "title": "رئيس جهاز \"حدائق العاصمة\": ضوابط حاسمة لدفع معدلات تنفيذ \"سكن لكل المصريين\"",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91TG0xbE1sNi16djVYTmpTLTN2NVFDZkN6cmNrSUV6RFU1WXBKcFJwNkQ4dF9iQTNicnl5MnBXVjItUDRvZWdB?oc=5",
+     "source": "فيتو",
+     "time": "2026-12-17T21:19:00.000Z",
+     "seen": "2026-12-17T21:26:49.397Z"
+    },
+    {
      "title": "مصطفى بكري: مقترح لمد فترة التقديم للتصالح في مخالفات البناء حتى 2029",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pVV9Ka01CLW54d3lBV2JfYzdYb1Q5amFFdFFqU3UzNFZPcEJtN2d1eFQ4N3FOMXhhMmtNZ3ZZOHRoUm9ORG9DbndwMHRYNmFjRXBnb0lNN3pzWHlxQl9N?oc=5",
      "source": "المصري اليوم",
@@ -2297,13 +2310,6 @@
      "source": "بوابة الوفد الإلكترونية",
      "time": "2026-12-17T14:37:25.000Z",
      "seen": "2026-12-17T14:59:26.794Z"
-    },
-    {
-     "title": "وزير البترول: البنية التحتية المصرية تفتح آفاقًا جديدة لاستقبال الغاز القبرصى وتصديره عالميًا",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qX3p5c0I2S2xtdk5fYVI2QWNKU0dCMERmbVFQNjZaNGxpTFJmY1phSF9qQk81aHB3WWEzVUFZRmtzNlJmbEMtZkRPakpwTl85a1YwWlc5ZnN2RU9lQWJv?oc=5",
-     "source": "بوابة الأهرام",
-     "time": "2026-12-17T14:32:00.000Z",
-     "seen": "2026-12-17T14:39:26.922Z"
     }
    ],
    "ai": false
@@ -2419,10 +2425,17 @@
    "items": [
     {
      "title": "إزالة الأجزاء الخطرة من عقار كوم الدكة المنهار جزئيًا في الإسكندرية - صور",
-     "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxOclpQRjhkVklhSU1ibDY4UVVmclVETVY0LXQ5RGhHeFZxcUN3OXU4eFNCNGdBSWpManNxbVduQ3hrQ3BGZnZ0aThMczQ2WUJkQTlxUTFxWFZBNy1xaWkxd0hGLVBobExmRDVoNWRaZVE1dGszd2ZjMzlydHhwMHJ1SHhYOEQyZ0hVWUpKbWtkb3UzbEJmeW1IMlNYT1hFZVBkZlBidXU0YnpsUjZQRno3UGtDcTF4NDZDSkJVN2ZmVmZxWU5HTzVzSmU5bW05MjhzQ2dndWY0aWRfWXlSQVNfYTdpeWM1MVhnMzdPNVNOVVhWX0hEWkJCOEVCbWNzZV9UcUFkZTBoVkRsS3hSRm5yUEhWMEZTMjlDZ01fRGlITS1JeHJ2N3czNUlHYVFKNlQ3Z05lNm1aZFlaWlFGQm9TV0RRN2pHUHdwUjZtWDBIY2o3R1JDQXlLTndJSlNrdVN2MzNmdE5NQzE2NThSbU1OUDNTS0FScGRFTnBIMVZaZFhzY1RqR21MOXhSUjFnYVNYVC1WRUgzUm5RM3c1eTdYOFkzTlhYS3NfMjZveHJUZ1d2YXBkUWFwajFYRHk5WjRXbkd1cWJ4SjdIMEtQLXBTYzZQVXZYU3FKdTYwUERsYV9FX3FzQUNpUl9HdFhGSXRXajZiNDRscXRpdzFEQ2N4M0JiUFZXeVMtb0pLelhQZU53TklQdU1aUTJnV1pRcGVvMFRrNG5lZEsxY2xBNkowdXdJX2Q3akJVZmc2YmRxbWtvT2JCVkY5NVM0T0VONzlMRXRoc0dfTzdQQ2dNVG1mWA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxOclpQRjhkVklhSU1ibDY4UVVmclVETVY0LXQ5RGhHeFZxcUN3OXU4eFNCNGdBSWpManNxbVduQ3hrQ3BGZnZ0aThMczQ2WUJkQTlxUTFxWFZBNy1xaWkxd0hGLVBobExmRDVoNWRaZVE1dGszd2ZjMzlydHhwMHJ1SHhYOEQyZ0hVWUpKbWtkb3UzbEJmeW1IMlNYT1hFZVBkZlBidXU0YnpsUjZQRno3UGtDcTF4NDZDSkJVN2ZmVmZxWU5HTzVzSmU5bW05MjhzQ2dndWY0aWRfWXlSQVNfYTdpeWM1MVhnMzdPNVNOVVhWX0hEWkJCOEVCbWNzZV9UcUFkZTBoVkRsS3hSRm5yUEhWMEZTMjlDZ01fRGlITS1JeHJ2N3czNUlHYVFKNlQ3Z05lNm1aZFlaWlFGQm9TV0RRN2pHUHdwUjZtWDBIY2o3R1JDQXlLTndJSlNrdVN2MzNmdE5NQzE2NThSbU1OUDNTS0FScGRFTnBIMVZaZFhzY1RqR21MOXhSUjFnYVNYVC1WRUgzUm5RM3c1eTdYOFkzTlhYS3NfMjZveHJUZ1d2YXBkUWFwajFYRHk5WjRXbkd1cWJ4SjdIMEtQLXBTYzZQVXZYU3FKdTYwUERsYV9FX3FzQUNpUl9HdFhGSXRXajZiNDRscXRpdzFEQ2N4M0JiUFZXeVMtb0pLelhQZU53TklQdU1aUTJnV1pRcGVvMFRrNG5lZEsxY2xBNkowdXdJX2Q3akJVZmc2YmRxbWtvT2JCVkY5NVM0T0VONzlMRXRoc0dfTzdQQ2dNVG1mWNIB5gRBVV95cUxQZjZQLV8ta0Zyby1mYnFFTVowaUM3ZU1ySGV6SnZxOFFaSFRfVWN0QlJGSmxKZFdIZlRqdmFwR3VqdE1GazhCR3FXSTM0U2prRkhmRzE3bkNZNzg4Z1lTc0ZoWXJlcndQOG1IVWJEN1lKSVdyR0k1aTVLSmN5NGVDeElMMkowNFU3dWZ6RXVFWkdwRy1rc3FpaTRRSl82R3M4Unk1QTlyNW9OUmVKdmlnNEgxdWRSbmJkeDAtYUdjTkUyMG40UVVpaXRGcE5YNV80ZnhydHhiQVJ4WDl5ckFia2ZZZlJDLVNabEtUcU10MjNNdWo4QnRyUHdGd2ctYmZIRkR1SzFLa2s1WkVsNFZsbzVHT0hSTmVHRklxdURhTDY1WmpuYzhtcFlUd1NXWXpXY1BCdHVsdEt1Q05pdHFHd3VNaFZPZXRxN1hNd1VQYkRXYkp2YzNURjFQQlJyQV9xeThiWlI3NVdfUmxuQklTb3pFX0o5VHpZSUxvSk90RVRtbVlMTnVIdHQ0RUs2WE1UR0RnQnhneWU0b2h2cV9OQl9zRklWUWxmQmxaZjlkaG5TVlF0SnoyRlhEdG1jNlc0Z2FUUk1HR3poRDA4QjI2Y2NnM0NkYzhfaDlpc3h6V0FETjlOSWZ0ekxkRkg3WHJ5SGYzMnZxam1ZY3VBVm5qM295cm1kZHdEeHVsMlZ0SGlJSGYzblRhWG5vRFp0aU8zb1dWTGU0X3dZVUVfVDFaVnI2OHNnTmxIcjVBWFl2UG90cDM1NExDTWdfRy15M1BlYVJXbDlXYjg2SXdHSnJ6cVlxZ0s5dw?oc=5",
      "source": "Masrawy",
      "time": "2026-12-17T20:45:46.000Z",
-     "seen": "2026-12-17T21:16:50.134Z"
+     "seen": "2026-12-17T21:26:49.397Z"
+    },
+    {
+     "title": "رئيس جمعية المطورين العقاريين: تثبيت أسعار الفائدة يدعم استقرار السوق العقارية وينشط الاستثمار في 2027",
+     "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOclBoZXlOU3pSZmtNVXZiZmpfd3Z3cm5SaFpfallIdGw1RjNTall6S1BEX1gxdHRKYzVJaGJQb0p0U1o4RDJIMEZ6VUktOVlqR0pjaDZuY2hqN3AtVlA5cHpveVVvSmFZV2tVempZUlFVaVZvMWZoZzQzNGdLRmViME90a1lGVmZFeTAydGdueS02Q2tUTHQzZGxEZTIxamt0emhhQkNXVk13MkNycW51Z2VzcmRJY2ZwbXlydTR2bzcwSVEzREh5dW03aEV3VE54OTd0MHd5WUFoN0lzMWE1cVh3dEpoRWp5cTBOSVlBdDlmZDVkS0d0anU2b3dLV2ZtbFozSXMxLXFvRXhQMUdTQVhFTlMwSGsyTVR0VU4yWDNIODhHMWdweTZSSVFOeXEzbHNIZlJvaUdXcUlfcTdLNU5nUXBPSGotN0J3TGVqWjZlbkMyQ1ZTbjlhT0FVblNPRHg0cnNOUWY4aTJPYWNQeHpBZkNoZDNyMUdpS1lJMWVwRWtNRWpwZ083eUtRUFZsWmRHVWIyZHltUW9kZ3hPeHVMc0t4UQ?oc=5",
+     "source": "جريدة المال",
+     "time": "2026-12-17T18:23:57.000Z",
+     "seen": "2026-12-17T21:26:49.397Z"
     },
     {
      "title": "وزير الدفاع الإسرائيلي يرحّب بالموافقة على وحدات سكنية جديدة في مستوطنات الضفة",
@@ -2512,14 +2525,6 @@
      "source": "Zawya",
      "time": "2026-12-17T09:23:00.000Z",
      "seen": "2026-12-17T09:35:15.372Z"
-    },
-    {
-     "title": "جلال الشيخ في «حكاية عقار»: السوق العقاري المصري يشهد «فلترة» حقيقية في 2026.. والمنتج الفندقي والحسابات الضامنة أبرز ملامح 2027",
-     "url": "https://news.google.com/rss/articles/CBMi2wZBVV95cUxOUUNsajlJVE1BUzFNaTY5SW9KRkdYbnpRMjZFeS14VVdUUENMM01xLVI4VkVrMU1iVHMwRUpJLS1aX21XZnY2RGNQQ2I0RTlMMi1nRDM0SmVUdWRydkhIN09TSEJTcVBKekJBVE1PTjc5eExjQmdUTEZBQzFxRDB5U1dKVEh0Q0hyUFh0bDRIOUVVTEVaUkg3Rldiak5rMEZTR1BlYk5oTktsdF9IN0ZLdDd4Q3I0WjNBQkdwbXFsMTloTlY1cUs4c1JNdFNEQmRHUm1FNlVpMTByYmllMnFyQ1lGUjVmSmJOSzJkM2NQenlEVWpaY1lyaGpNQVp4anAzb2hKcDhGNGFiMVpLU0FxMHE1eEhwcUZyb2dHcDFOa3ZXNXBjcnlJRklhelk2ZG5LSWowVWNOOGhQWVJkYzRTVExlRGxpZmNGVWQ0QWZxRzBiMHVySVcxV2NCR1ByUDFqN09JdDZ1VFFaUjRiMlFpMnFTVTNSMkJQLVJOMzVaUl9waTZfOVY4VWdYNlZuMVBiNEFrLWg5WEk0WXBUQkcyM1VhUVg0d3hkTWpmM0Vfak85d0M2SGctclEtZ2RBVzktaHExX0hSYkFBc1BfeDQxRmtDc0J4Qmt1Z1ZNcWI3MEgya2Z1cFdaQ3pvMTN1eVhmQjVJYjJFVmJvLWZhZ2U1Q3NyYzdPZFZmOS1jU0dsTy1EcnJBNmdtR0ZlZ1VFWk1xTUtXelJZbElNbEdZbndCNHkzaWJIMWlHT0IyRWlqT2IxYm0wSGtXZ0Mwc1EzNmJBRHhYVjlRdG0wM0pYeUc0d0hvRlpqUWYzUlpWa1ludXZDVGoxRmEwMk1WZ1dTRWJ4SElmeVZzY243TXo1dDFqVWJFdmFfc3AxcVRPU0xJTzRNTEh5WndiR1pjeDBjSHBuWXVQVEtiWi14V0NCRnh4MkRyTERKRC1MNTRPMG1wVFZkNGNjZndaXy1tcUdFV2k5Wkc3S0xWai1fQ3JHMmlFamxNd3RFdm1CYUFFZ2hsT0g3TDNmWGstMW9HcGNNNVg5TTVuQ040VEduVTFIc2lSRjAxODFyV2x0aEwtU191LVJtV0gzOU5IWXJ2UndhU1Q4STdXWVJoVGpxNUVTdko5VHhDUXZDWjZrYThB?oc=5",
-     "source": "جريدة إسكان مصر",
-     "time": "2026-12-17T09:10:14.000Z",
-     "seen": "2026-12-17T09:05:15.847Z",
-     "impact": "تفيد قراءة اتجاهات السوق والمنتج الفندقي والحسابات الضامنة المشترين والمستثمرين العقاريين في تقييم خططهم المستقبلية."
     }
    ]
   },
@@ -2848,5 +2853,10 @@
    "error": "no items"
   }
  ],
- "marketErrors": []
+ "marketErrors": [
+  "brent: HTTP 429",
+  "sp500: HTTP 429",
+  "eurusd: HTTP 429",
+  "egx30: HTTP 429"
+ ]
 }
