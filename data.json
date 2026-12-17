@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:45:15.759Z",
+ "updated": "2026-12-17T05:55:15.252Z",
  "minute": [
   "تناولت الأخبار متابعة أسعار الذهب والدولار في مصر قبل قرار البنك المركزي بشأن الفائدة.",
   "أصدر جهاز تنظيم الكهرباء تحذيراً من مخاطر الصعق الكهربائي أثناء تساقط الأمطار.",
@@ -11,7 +11,9 @@
   "at": "2026-12-17T05:35:15.760Z",
   "model": "gemini-3.6-flash",
   "key": 3,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Expected ',' or '}' after property value in JSON at position 1575 (line 19 column 4)",
+  "errorAt": "2026-12-17T05:55:15.252Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5630,
-   "change": 1.47,
-   "asOf": "2026-12-17T05:35:16.000Z",
+   "value": 5637,
+   "change": 1.58,
+   "asOf": "2026-12-17T05:45:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6428,
-   "change": 1.47,
-   "asOf": "2026-12-17T05:35:16.000Z",
+   "value": 6436,
+   "change": 1.58,
+   "asOf": "2026-12-17T05:45:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4826,
-   "change": 1.47,
-   "asOf": "2026-12-17T05:35:16.000Z",
+   "value": 4832,
+   "change": 1.58,
+   "asOf": "2026-12-17T05:45:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45043,
-   "change": 1.47,
-   "asOf": "2026-12-17T05:35:16.000Z",
+   "value": 45094,
+   "change": 1.58,
+   "asOf": "2026-12-17T05:45:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3695,
-   "change": 1.54,
-   "asOf": "2026-12-17T05:35:16.000Z",
+   "value": 3699,
+   "change": 1.65,
+   "asOf": "2026-12-17T05:45:47.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -85,7 +87,7 @@
    "group": "fx",
    "value": 57.89,
    "change": -0.77,
-   "asOf": "2026-12-17T05:40:44.000Z",
+   "asOf": "2026-12-17T05:55:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -123,9 +125,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 69.24,
-   "change": -0.53,
-   "asOf": "2026-12-17T05:40:44.000Z",
+   "value": 69.23,
+   "change": -0.54,
+   "asOf": "2026-12-17T05:55:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,7 +148,7 @@
    "group": "global",
    "value": 1.0681,
    "change": -0.73,
-   "asOf": "2026-12-17T05:44:44.000Z",
+   "asOf": "2026-12-17T05:55:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 86.38,
-   "change": 0.23,
-   "asOf": "2026-12-17T05:34:52.000Z",
+   "value": 86.43,
+   "change": 0.29,
+   "asOf": "2026-12-17T05:45:35.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45005,
-   "change": 1.74,
-   "asOf": "2026-12-17T05:45:15.000Z",
+   "value": 45018,
+   "change": 1.77,
+   "asOf": "2026-12-17T05:55:53.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1018,7 +1020,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-17T05:25:16.168Z",
+  "at": "2026-12-17T05:55:15.252Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -1341,16 +1343,6 @@
     "seen": "2026-12-12T20:27:56.701Z"
    },
    {
-    "title": "English to Arabic (All Countries) Linguist for Patent",
-    "company": "Welo Data",
-    "loc": "Cairo, Egypt",
-    "url": "https://jobs.lever.co/weloglobal/08f1c9a1-ac14-4b46-9404-719f9a724578",
-    "date": "2026-08-18T08:10:56.768Z",
-    "arabic": true,
-    "cat": "eval",
-    "seen": "2026-12-16T16:48:29.253Z"
-   },
-   {
     "title": "Project Perseus | Speech & Voice AI Analyst - Arabic Speakers",
     "company": "Welo Data",
     "loc": "California",
@@ -1419,6 +1411,16 @@
     "arabic": true,
     "cat": "voice",
     "seen": "2026-12-12T20:57:56.460Z"
+   },
+   {
+    "title": "Expert Audio Transcriber, Mesopotamian Arabic (Iraqi)",
+    "company": "Perle",
+    "loc": "Iraq - Remote",
+    "url": "https://ats.rippling.com/perle/jobs/d0c74c1d-e896-47e7-9e49-6d56acebd21c",
+    "date": null,
+    "arabic": true,
+    "cat": "voice",
+    "seen": "2026-12-17T05:55:15.252Z"
    },
    {
     "title": "Market Curation Editor — Politics",
@@ -1831,8 +1833,8 @@
    {
     "name": "Welo Data",
     "url": "https://jobs.lever.co/weloglobal",
-    "n": 10,
-    "ar": 4
+    "n": 5,
+    "ar": 3
    },
    {
     "name": "Mercor",
@@ -1902,8 +1904,8 @@
    }
   ],
   "counts": {
-   "arabic": 51,
-   "total": 205
+   "arabic": 50,
+   "total": 200
   }
  },
  "autoStatus": {
@@ -1921,9 +1923,9 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-17T05:25:16.168Z",
-   "arabic": 51,
-   "total": 205,
+   "at": "2026-12-17T05:55:15.252Z",
+   "arabic": 50,
+   "total": 200,
    "errors": []
   }
  },
@@ -2450,6 +2452,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "اتفاق الطائف تحت المجهر.. هل تتغير قواعد الحكم في لبنان؟",
+     "url": "https://www.skynewsarabia.com/middle-east/1911841-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81-%D8%A7%D9%84%D9%85%D8%AC%D9%87%D8%B1-%D8%AA%D8%AA%D8%BA%D9%8A%D8%B1-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-17T05:48:10.000Z",
+     "seen": "2026-12-17T05:55:15.252Z"
+    },
+    {
      "title": "\"فيتو\" ترامب يعيد قضية إبستين إلى الواجهة",
      "url": "https://www.skynewsarabia.com/world/1911830-%D9%81%D9%8A%D8%AA%D9%88-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D9%8A%D8%AF-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9",
      "source": "سكاي نيوز عربية",
@@ -2540,13 +2549,6 @@
      "source": "الجزيرة",
      "time": "2026-12-17T02:30:00.000Z",
      "seen": "2026-12-17T05:35:15.760Z"
-    },
-    {
-     "title": "بعد 16 عاما على الثورة التونسية.. مطلب التشغيل يعود إلى الشارع",
-     "url": "https://www.aljazeera.net/politics/2026/12/17/%d8%a8%d8%b9%d8%af-16-%d8%b9%d8%a7%d9%85%d8%a7-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%ab%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d9%88%d9%86%d8%b3%d9%8a%d8%a9-%d9%85%d8%b7%d9%84%d8%a8?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-17T01:48:32.000Z",
-     "seen": "2026-12-17T05:05:15.977Z"
     }
    ]
   },
