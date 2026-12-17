@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:15:15.764Z",
+ "updated": "2026-12-17T05:25:16.168Z",
  "minute": [
   "تضمنت الأخبار المحلية صدور تعديلات على قانون الكهرباء في مصر، واستقرار أسعار الدولار مع متابعة تحركات أسعار الذهب.",
   "أُعلنت شروط حجز شقق «بيتك في مصر» للمصريين بالخارج، وفتحت جامعة حلوان الأهلية باب التقديم للفصل الدراسي الثاني.",
@@ -12,8 +12,8 @@
   "model": "gemini-3.6-flash",
   "key": 4,
   "impacts": 9,
-  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key3: The operation was aborted due to timeout; gemini-3.6-flash key4: The operation was aborted due to timeout; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-17T05:15:15.764Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-17T05:25:16.168Z"
  },
  "markets": [
   {
@@ -34,8 +34,8 @@
    "group": "gold",
    "home": true,
    "value": 5633,
-   "change": 1.51,
-   "asOf": "2026-12-17T05:08:30.000Z",
+   "change": 1.52,
+   "asOf": "2026-12-17T05:16:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -45,8 +45,8 @@
    "group": "gold",
    "home": true,
    "value": 6431,
-   "change": 1.51,
-   "asOf": "2026-12-17T05:08:30.000Z",
+   "change": 1.52,
+   "asOf": "2026-12-17T05:16:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -55,8 +55,8 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "value": 4828,
-   "change": 1.51,
-   "asOf": "2026-12-17T05:08:30.000Z",
+   "change": 1.52,
+   "asOf": "2026-12-17T05:16:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -64,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45061,
-   "change": 1.51,
-   "asOf": "2026-12-17T05:08:30.000Z",
+   "value": 45064,
+   "change": 1.52,
+   "asOf": "2026-12-17T05:16:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -75,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3698,
-   "change": 1.63,
-   "asOf": "2026-12-17T05:08:30.000Z",
+   "value": 3699,
+   "change": 1.64,
+   "asOf": "2026-12-17T05:16:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.068,
-   "change": -0.74,
-   "asOf": "2026-12-17T05:17:44.000Z",
+   "value": 1.0681,
+   "change": -0.73,
+   "asOf": "2026-12-17T05:25:44.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -157,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 86.39,
-   "change": 0.24,
-   "asOf": "2026-12-17T05:07:47.000Z",
+   "value": 86.42,
+   "change": 0.28,
+   "asOf": "2026-12-17T05:16:01.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -178,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45051,
-   "change": 1.85,
-   "asOf": "2026-12-17T05:18:18.000Z",
+   "value": 45029,
+   "change": 1.8,
+   "asOf": "2026-12-17T05:26:06.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1020,7 +1020,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-17T04:55:15.762Z",
+  "at": "2026-12-17T05:25:16.168Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -1923,7 +1923,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-17T04:55:15.762Z",
+   "at": "2026-12-17T05:25:16.168Z",
    "arabic": 51,
    "total": 205,
    "errors": []
@@ -1934,6 +1934,20 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "طريقة عمل الإكلير، حلوى فرنسية لذيذة وسهلة التحضير",
+     "url": "https://www.vetogate.com/5792976",
+     "source": "فيتو",
+     "time": "2026-12-17T06:24:19.000Z",
+     "seen": "2026-12-17T05:25:16.168Z"
+    },
+    {
+     "title": "بعد أزمته الصحية، ماجد المهندس يحيي اليوم أول حفل له في بغداد",
+     "url": "https://www.vetogate.com/5792997",
+     "source": "فيتو",
+     "time": "2026-12-17T06:17:41.000Z",
+     "seen": "2026-12-17T05:25:16.168Z"
+    },
     {
      "title": "الريال وإيفرتون والهلال وطرابزون سبور، مواعيد مباريات اليوم الخميس والقنوات الناقلة",
      "url": "https://www.vetogate.com/5792992",
@@ -1956,26 +1970,18 @@
      "seen": "2026-12-17T05:05:15.977Z"
     },
     {
-     "title": "إعلان كوري أمريكي مرتقب حول موعد نقل قيادة العمليات في وقت الحرب",
-     "url": "https://www.vetogate.com/5793000",
-     "source": "فيتو",
-     "time": "2026-12-17T05:53:06.000Z",
-     "seen": "2026-12-17T04:55:15.762Z"
-    },
-    {
-     "title": "بعد تصديق الرئيس، تفاصيل تعديل قانون الكهرباء",
-     "url": "https://www.vetogate.com/5792400",
-     "source": "فيتو",
-     "time": "2026-12-17T05:44:25.000Z",
-     "seen": "2026-12-17T04:45:15.670Z",
-     "impact": "تعديلات قانون الكهرباء تهم المواطنين والمستثمرين للتعرف على القواعد والتنظيمات الجديدة للقطاع في مصر."
-    },
-    {
      "title": "أسعار العملات اليوم الخميس 17 ديسمبر 2026 في البنك المركزي المصري",
      "url": "https://www.cairo24.com/2549248",
      "source": "القاهرة 24",
      "time": "2026-12-17T05:38:13.000Z",
      "seen": "2026-12-17T04:45:15.670Z"
+    },
+    {
+     "title": "«ليجولاند».. شبكة استخباراتية سرية تقودها بريطانيا لتنفيذ عمليات ضد روسيا",
+     "url": "https://www.elbalad.news/7220479",
+     "source": "صدى البلد",
+     "time": "2026-12-17T05:24:33.000Z",
+     "seen": "2026-12-17T05:25:16.168Z"
     },
     {
      "title": "الاتحاد الأوروبي يحدد شروط استئناف المفاوضات مع روسيا خلال قمة مصغرة في بروكسل",
@@ -1989,13 +1995,6 @@
      "url": "https://www.elbalad.news/7220424",
      "source": "صدى البلد",
      "time": "2026-12-17T05:02:00.000Z",
-     "seen": "2026-12-17T05:05:15.977Z"
-    },
-    {
-     "title": "تشكيل ريال مدريد المتوقع أمام ريال أفيلا اليوم في كأس ملك إسبانيا",
-     "url": "https://www.elbalad.news/7220467",
-     "source": "صدى البلد",
-     "time": "2026-12-17T05:01:00.000Z",
      "seen": "2026-12-17T05:05:15.977Z"
     },
     {
@@ -2040,11 +2039,32 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "سعر الذهب اليوم 17 ديسمبر 2026 في مصر.. 5 نصائح قبل الشراء والبيع",
+     "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxPUFFSN3o5d3RVTTV6cEd2emJBdlB4dEdTUjA5WVQ1UERwajJPY3I5NmdWTTA2LWxqSnBrNWF0OGRDcTVtVFdsbUswZFhHV3piRVg4QzVlTlhvcTEtSXFmRWNUR1pLaVFVZkJaVklOeWFuZG5YVllKcmhGS3ZDTXpYTjdZZTV1QXRIN0VKdjc4TXlzOWhLR01JbE9UOXpaY3pkZjdFWkx3cTlmX2xmX1IzM0lDaHkzalltMEpvLVZ1UnFBS0Q0ckZ4YUJrbUx6UU5ITDBpb2ZkeVVJVmItTjdCN0ViM3FydjNadGpPQ1NiV0c2bDR6NnM2N3REZFBOc1M5WU5XN0t4Slgxa3NfMklHOS0yRWZsQ25lSUYxZmpXYXFsbnlVd0xpdEVIdjlJQlUwYm1Db3Z1NUl1bnZXaXFzbmZMSjJZeW5GT3BKT1ZnWXhzYmRoR2ltUWI0X1F1Nl9sOWlrcEl4bXo3ZWNLX29tOGl4cUMydndNek5mekUxRURVVE9nRjhNQnlfT2tBUTd1c3JFbHpPbmdfeHdlN0x5REZoOW94NmFyaDNsY2FaYThaQlJmWHlCVTd3NWJNaU9mdTVET3B6OVdMLVU?oc=5",
+     "source": "مبتدا",
+     "time": "2026-12-17T05:20:47.000Z",
+     "seen": "2026-12-17T05:25:16.168Z"
+    },
+    {
+     "title": "ننشر تفاصيل «برنامج التحول الاقتصادي».. 19 مليون سائح خلال 1",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5STWxKXzBPQnZHNlJZSmVpVzF4NFlhSnpxZXBlMzMtMEFnVmV2czQ5TFlic1A3b2ZSZWhxaThiUFhXNXFQNmhBVlVHYVNkQzNT?oc=5",
+     "source": "ايكونومي بلس",
+     "time": "2026-12-17T05:05:31.000Z",
+     "seen": "2026-12-17T05:25:16.168Z"
+    },
+    {
      "title": "أسعار الذهب اليوم الخميس قبل إعلان الفائدة فى البنك المركزى المصرى",
      "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQVU1mX0pZNWFkcGs2ZDltaXZZYTM3THlSUjVkSWhLNUpOQlNpQ29fbkJrc0h3aVBhYXIzbF9sWFZjOFpZREJDV2Znb1d0UmZvS2FhTWZSek1EM1FUWFlmN0oxQlNCc3VEMGJhaVhTa2ZxT1pKNzltSVpXZE9wbDh4Q3Bqa1dGdWZsUHctSWZfYUk1WmZINmxTTTladW9MUkNMeUxObTdHQVVPamxMekpneFAySVJid0g5dmVNYnNHUHd5SVA1MXR4V1FzZHFKQ0VpUUwwMUZxaWRnYlRpU0dubi0xdkp3aWpLZ3JJUlV1RjEwSkgxaXc3RC1QY1VDX0dodkc3NDQ0RVNCZUJhNXhrQmh6R0hIQXR0cmt3VmtGcEp2UWgzaUZqTll5bmZubndwckNIY2RBWDVvTWVFUFNvVTFuTFFZdm9KbnE0ZU80dGl3UnFBMmpMTUdxcThoUTRxVXczWG9pZ1lHaVBkQmVKNUpsU2Y3MXJpaWwwMnFuLTg2dXk4TVowb3paMXQyZmc5cEp4OUNGd1cwM2FZQWlMOEdNOWNVOWJlTmVHWGFEMlhscGd4S3A5OF95OW9VeHFBVXBnRFUydVVFSTFrbWNuemVGV0FSZ0tLSHFrdnVySnliVGdVYUFweURnNkRyb1p4LWhBSGpjQdIB8gNBVV95cUxOek5XT2xMRlBYbHRIUkQ5S20yM01UTGtPUTJTb1VjdmhvRDRDcUR0VzY3R05WSXYxQlJfYTd4M0QyTGlFdGNOWGZXbWZzTWc2RjRyWEt5Mk5aWjJkcXUzVXppUDhzRjBWOHpqWUowVEtqNTJGZkp0V1AxOEljbFRGZURnLVhuWFZVWGNYQXFXNUlWVC0tUDdSNGJqVXpXMWZRZnFidDZGdjk4b0lNM3ZlYTg1bzJHaVdZVWZZZXBaWXA5enkyVUZvdWxOVjNHNGV5bVh1MjQxNExXT2FtUXZZTVhhZmgyWUo2T1EtZk5XdmF6NXpuWWJNRUVQUUI4RW5GdXRkUE9YZ2VEaDZ2ZTNwUTU3djZiZUtYWFA2a2lENjJTWnQ5UW9JdTFmMnBXMU9HQlg5RUtBd0dLTVZSWXZScU1lNGwwMmJwMWNYT3ZaVXBEc1RzMkpQNWI0dmtoWHMzSW91QkdlZm12WENZOVN4djUxSGJIVG02a09TaVg1QmZHU09sQzFfbjhBaUZJVHNTcXRIZUlMMUlucWxsdjdCZV9MYXczYlNremhPRnB1ZkI4a3NSbGVGcWhWR294cDVuTUl4VHdKdWRCMHpJa3lMVTRoVVNsZE9tY0JuZkxXSUpmOHVUSGlvWGVWQjhIbmN6aEE?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-17T05:00:00.000Z",
      "seen": "2026-12-17T05:05:15.977Z"
+    },
+    {
+     "title": "في مستهل التعاملات.. تعرف علي سعر الدولار رسميا اليوم الخميس في مصر",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WaTFMdVMzYXVqMTZBTVgyMlk1ODFPcDJhWXRBakx2bXg0VDNTd0wtajNLWmpZNGJSTkdhTlR1cVFxWklMYVpv?oc=5",
+     "source": "صدى البلد",
+     "time": "2026-12-17T05:00:00.000Z",
+     "seen": "2026-12-17T05:25:16.168Z"
     },
     {
      "title": "جريمة غامضة تحت تأثير مخدر تكشف الوجه المظلم لـ \"لندن المتحررة\" في الستينيات",
@@ -2121,28 +2141,6 @@
      "source": "Masrawy",
      "time": "2026-12-17T03:24:31.000Z",
      "seen": "2026-12-17T04:15:16.064Z"
-    },
-    {
-     "title": "ارتفاع قياسي للدولار وسط توقعات برفع جديد للفائدة بأمريكا",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iRGtLM0dnVGktREt4R0tvZXR3XzRlYlZlSGduQ1Q1ZFV6cG1BUVBsU0xTTDVnLWVraVJadVMtN2VrTkRMMDRick0wNUxVOV9fblBtbUpRVWhScFZF?oc=5",
-     "source": "الوطن",
-     "time": "2026-12-17T03:07:05.000Z",
-     "seen": "2026-12-17T03:23:52.013Z",
-     "impact": "يؤثر ارتفاع الدولار وتوقعات الفائدة الأمريكية على تكلفة الاستيراد والأسعار داخل السوق المصرية."
-    },
-    {
-     "title": "سعر الدولار أمام الجنيه اليوم الخميس 17 ديسمبر 2026.. والبيع بيبدأ من 54.15 جنيه",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Pbm5valZELWktNV92ZWdMUDFPeWFsNjlxZlVSbXdqcHlqOUc5c2k5Tkl2UUtLNWUyMnRWUEVpdHhEU240YXc?oc=5",
-     "source": "القاهرة 24",
-     "time": "2026-12-17T03:04:57.000Z",
-     "seen": "2026-12-17T04:05:15.778Z"
-    },
-    {
-     "title": "أسعار الذهب اليوم.. ثبات الأعيرة عند مستويات ختام تعاملات أمس",
-     "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQemxpYVd3Q3A3eVg3MjA2QndsMk9xYTh4eDA1NXUxUzdwZ3RoMV8tZjFTSDZUX0VlQTNPUWdCY0hqaHk3eVUtVlR4LU5NMmMxY2xQTFZmLXVzMF9sQzhZMjN1SXdXUk9mV2Y4X0RST0xvNzRGZjQ3ZDMyUzY0X3oyMjA4YnZWbjdWMjNQa1Bpei1rM280MzVSM19iOUtxYmV4MnZnd0lOUHV4UUFDS080SE5FWlRtZjJ5V2lvX3dqdi1xRThqWWRIY25POFdGR0luUHhOa2Q0UWg2Z0RJTzBIa2liQjdqM2c5UV9yc0ZxQ1laTEdma3h1aDJBVXVmZFNibmFiVmZhU3pja2hJdXM4VjhHYk9XbTJVTzAtcldvd1R5ZHVlaV9aVWtIb1FXTmFuU293Q1k3WmlrVlI0TEkyZkJUeWtRM2lRaE9hS0V1QzhMc2Q4SnJOa0E1b3c1eVlpM1NORVVEdTdDdVVEX2tkZGlPNzAtQzlkbUE3TTU2aXRoSDdrYTJJeGdzZGhTZEE4ZkJGUlRCSGtyWTZEUzIzRnFaa2dZVlpDeGZVOXVrYXZrb3l2N3o4R21lLXBtZDNfUkhDUjFDM1lNOU5qaVVaNTNfRm5LbWh3Wk9oN0JQQUNGTTB5YW1qcGo4R21UVG82OEFXSnFVTdIB8gNBVV95cUxOTW1YZ0F2UnZfSHppQkFWem9XNUZkY2ZtS0NETkoyYkVlaEUxaWlGbl9zdVpGbTNRRGtFTFhlVXpPMmdib1BxM1o5YTZkWDRZLVFtSU54eVdYQnJzNFdTV0g4Q2ZYX3c4Y2ZVMVZCWDc0OEJZV2hqcWQtNTJMZ3RfVTI0N3h3eVpxbVNxY2prQnI4bEJHZm5KQWlRY3VNNnN0R05xa0dFUW4zMjhUbGoyQjFldUt1b0J3ekZZbGVmVUlwQWcycDBxT3hqZmhzbkRScFZWcWdXdEtNdGtneUtPeFFYbjUtV2VTT0lyb3RIWVdoQmVHYzBzUmlJOWJocGdfSFlHWENpSEQ5c2dEUEFDNXJmWDhya1lQYWRmWDlkZTY2Z2xudjA4ZC1lbzdDTEl6ZWk2eFVUbk13NER1REZUNDlaMVNPbzVsWWptVlk2Z0VPMDRBQUhwdnNleVhKLUQxZjVHWkpFZE1YdVNUc2FudXN6WnkzZnFYTEdDRVk1VlBxaTJ4ZGdOXzdNNFZUNndJWVZ2Z0RaRzdXTm1rZGc1eVI4c1E3TEpSN01mLVI0bnhTUEV2MTRyQVc4azhUVm80WXRMWUs0aURVWXc4QlMwVDdDYW52UWt6S184eS1oaF8yWlR2VHJYeXVnMl9hSUlVeHc?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-17T03:00:00.000Z",
-     "seen": "2026-12-17T03:53:52.128Z"
     }
    ]
   },
@@ -2698,10 +2696,10 @@
     },
     {
      "title": "كرة طائرة - الأهلي يخسر أمام بيروجيا الإيطالي في بطولة العالم للأندية",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50NExOM05lS2ttallwNXBiLXJJRjY2Ym1ydC1VVDNVcHlYd1FKLWowMEpLMG5nQUtFS3k2Q0pzZTQwMXprckNFMXlVVFpHQ1N40gGsBEFVX3lxTE4zRWxxUFRZY2hja29iRmtLSkZLZllvU3RHbV9rcDZubEpqcDg4WFExTjc2eVVpSzdoVUMzc2JTTnM2RG5YZVBybHNsT3dJU01pMjNxSWhvVVpic3BYUkdBWG1UNWRXTVhQMEhRNllhM192eHk4TEpxTDVvcVl6SzRwa1hkOHlHTF9rRjh2R3BXMGF2SEJuY1pFOXI0bzdvTDBUWlRhTy1JN3RHRjJDemN5ei1jNVEtOTZ4WUdhZU1ZVmV5OE1TaFFHUy03SWJPWk9vNE1hOS1jNVhTU3pmcU1ucFAtZS1RYzBCdWJZb2g2UUNsYXA4TmtnLTlIS1ZXaEFIeUtJZFZFTEpVc0x2aTdiMzJZN1oxSXhEOWFBY1NRN3U3a2xJSFF2d2h3VUg1QVcwLV9oYWtyOWFyUHg2OU1PaUNvSUp6bTZkOERYb0c5VlhvWVo3c1JjSTU0NGhaaFJRSHUtUTZxRkFGQXF4cElkeTlmd180NnNiT1JoRjFhY0dHLXRmeWlLZW9QYlptUER3WnZkLXd3WjJqREVEWjB3ZnZGNUJPSmhyRF9CWTFsUl9kdWVLaFpZLUxoZFdGTURCSGxULUtRc2Z4YlYxdDRSZ0txZGRzVHktcXBUVXlFSzhta2FJbXRVMVp3R1dCUWpETF9CTEhHd2U3ZHBoLXVmam9EeWJsajg4Nkg0NC10cFJORkhCY25vTjVEdWhVQWV4RWRpUW9ZMzRjTHI?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPM1FwbE5ON2E4ck9qUWd2aXFuTFdYM2wxSmJmZ3dUM3R4ZXBCME51RVVUTXBxaGFzQ2xZZDVsS3B3Q0g0amlab0szanlyOG41aWptR2FkLVVrREU1MnFoVU9HdmhLSTZWQVF4WHQwVlA0QUplNFV1VHhMdHoxaEtzT00tTDROSHlqTjNlZG9NdFpqSjlNb1lVbjdDNGxpaldPWE9JTEhkSmhlZzFwd2RvNUw5cm9TSHJUVjZHek03dUppd3pqbnpTd2ZxZXdmZ0ZzNVJlOXJST2U0Ul83M3FZa0dqYXoyWi1KUmJyUUQ0UGlvUXZ4ZHdpWWNyd1RkN21tTlA0bG1lSUR4UjIzMzQ0WmZ4NlpIWnI4b3V4bDFFVmNXdUVWbDgwbjhKVmxfLUliWmNFVURLYnlFaElIM2psb1pSSWtvX3oyaDhrZlF0UEFDVXp1aDVfb2pHZm1ESER6Q3hrX2UweW4zTXJhNFhwU3pjZUVOY01CZ0F2YmNNdVF6T2tUMG9QSEV1UjVZZFI2d3BDamxxRmxUNFhzcWNvSzJabzBXOHpqUUEzXzhZSkotTjB5TkhuYVo5Wmkwc3BpdEtVaDJ1S3lMQ24wbm5QQzUtMk1CWlZ5eXJERFQyRnJkdjkyR2dMTGppXzlOcHZZdE1WSkNnZEp3ZUY0ZWsyQlFkbXhHcW40T0FmZXlHLWZqclZJSjNjMXBxUHhiOHBrV0I0NUV0TdIBrARBVV95cUxOM0VscVBUWWNoY2tvYkZrS0pGS2ZZb1N0R21fa3A2bmxKanA4OFhRMU43NnlVaUs3aFVDM3NiU05zNkRuWGVQcmxzbE93SVNNaTIzcUlob1VaYnNwWFJHQVhtVDVkV01YUDBIUTZZYTNfdnh5OExKcUw1b3FZeks0cGtYZDh5R0xfa0Y4dkdwVzBhdkhCbmNaRTlyNG83b0wwVFpUYU8tSTd0R0YyQ3pjeXotYzVRLTk2eFlHYWVNWVZleThNU2hRR1MtN0liT1pPbzRNYTktYzVYU1N6ZnFNbnBQLWUtUWMwQnViWW9oNlFDbGFwOE5rZy05SEtWV2hBSHlLSWRWRUxKVXNMdmk3YjMyWTdaMUl4RDlhQWNTUTd1N2tsSUhRdndod1VINUFXMC1faGFrcjlhclB4NjlNT2lDb0lKem02ZDhEWG9HOVZYb1laN3NSY0k1NDRoWmhSUUh1LVE2cUZBRkFxeHBJZHk5ZndfNDZzYk9SaEYxYWNHRy10ZnlpS2VvUGJabVBEd1p2ZC13d1oyakRFRFowd2Z2RjVCT0pockRfQlkxbFJfZHVlS2haWS1MaGRXRk1EQkhsVC1LUXNmeGJWMXQ0UmdLcWRkc1R5LXFwVFV5RUs4bWthSW10VTFad0dXQlFqRExfQkxIR3dlN2RwaC11ZmpvRHlibGo4ODZINDQtdHBSTkZIQmNub041RHVoVUFleEVkaVFvWTM0Y0xy?oc=5",
      "source": "FilGoal",
      "time": "2026-12-16T22:03:00.000Z",
-     "seen": "2026-12-17T04:45:15.670Z"
+     "seen": "2026-12-17T05:25:16.168Z"
     },
     {
      "title": "كأس الرابطة الإنجليزية - ليفربول يمطر شباك بورنموث برباعية.. وكريستال بالاس يفوز على سندرلاند",
