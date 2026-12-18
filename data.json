@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:29:25.004Z",
+ "updated": "2026-12-18T05:39:24.749Z",
  "minute": [
   "قرر البنك المركزي تثبيت أسعار الفائدة بالتزامن مع تسجيل تحركات جديدة في أسعار الذهب وانخفاض في أسعار الأسمدة بالأسواق المحلية.",
   "تصدر قطاع العقارات تداولات البورصة المصرية بنحو 852.8 مليون جنيه مع إعلان تحالف استثماري مصري سعودي في السوق العقاري.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.8-flash",
   "key": 5,
   "impacts": 8,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-18T05:29:25.004Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: The operation was aborted due to timeout; gemini-3.8-flash key5: The operation was aborted due to timeout; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-18T05:39:24.749Z"
  },
  "markets": [
   {
@@ -32,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5625,
-   "change": -1.16,
-   "asOf": "2026-12-18T05:20:03.000Z",
+   "value": 5620,
+   "change": -1.25,
+   "asOf": "2026-12-18T05:32:34.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -43,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6422,
-   "change": -1.16,
-   "asOf": "2026-12-18T05:20:03.000Z",
+   "value": 6416,
+   "change": -1.25,
+   "asOf": "2026-12-18T05:32:34.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -53,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4822,
-   "change": -1.16,
-   "asOf": "2026-12-18T05:20:03.000Z",
+   "value": 4817,
+   "change": -1.25,
+   "asOf": "2026-12-18T05:32:34.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -63,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45002,
-   "change": -1.16,
-   "asOf": "2026-12-18T05:20:03.000Z",
+   "value": 44960,
+   "change": -1.25,
+   "asOf": "2026-12-18T05:32:34.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3696,
-   "change": -1.03,
-   "asOf": "2026-12-18T05:20:03.000Z",
+   "value": 3693,
+   "change": -1.12,
+   "asOf": "2026-12-18T05:32:34.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -145,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0735,
-   "change": 0.59,
-   "asOf": "2026-12-18T05:29:43.000Z",
+   "value": 1.074,
+   "change": 0.64,
+   "asOf": "2026-12-18T05:41:44.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -156,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 87.33,
-   "change": -2.6,
-   "asOf": "2026-12-18T05:18:57.000Z",
+   "value": 87.28,
+   "change": -2.65,
+   "asOf": "2026-12-18T05:32:25.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -177,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44467,
-   "change": 1.09,
-   "asOf": "2026-12-18T05:30:03.000Z",
+   "value": 44791,
+   "change": 1.82,
+   "asOf": "2026-12-18T05:42:36.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1086,7 +1086,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-18T05:09:24.377Z",
+  "at": "2026-12-18T05:39:24.749Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -1989,7 +1989,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-18T05:09:24.377Z",
+   "at": "2026-12-18T05:39:24.749Z",
    "arabic": 51,
    "total": 201,
    "errors": []
@@ -2001,25 +2001,32 @@
    "title": "مصر",
    "items": [
     {
+     "title": "ظل عصيا على النسيان، قصة شارع \"أوجينا\" الذي قاوم تغيير الاسم وبقي في وجدان مدينة بورسعيد (صور)",
+     "url": "https://www.vetogate.com/5793674",
+     "source": "فيتو",
+     "time": "2026-12-18T06:38:13.000Z",
+     "seen": "2026-12-18T05:39:24.749Z"
+    },
+    {
+     "title": "استجابة لشكاوى المواطنين.. حي منتزه أول بالإسكندرية يرفع الحواجز والعوائق من الشوارع",
+     "url": "https://www.cairo24.com/2549841",
+     "source": "القاهرة 24",
+     "time": "2026-12-18T06:30:52.000Z",
+     "seen": "2026-12-18T05:39:24.749Z"
+    },
+    {
+     "title": "خطفوا الأنظار من أول طلة، أبرز الوجوه والمواهب الشابة في دراما 2026 (صور)",
+     "url": "https://www.vetogate.com/5793271",
+     "source": "فيتو",
+     "time": "2026-12-18T06:29:44.000Z",
+     "seen": "2026-12-18T05:39:24.749Z"
+    },
+    {
      "title": "المركزي الياباني يرفع الفائدة لأعلى مستوى في 31 عاما",
      "url": "https://www.vetogate.com/5793712",
      "source": "فيتو",
      "time": "2026-12-18T06:15:49.000Z",
      "seen": "2026-12-18T05:19:24.246Z"
-    },
-    {
-     "title": "أسعار الذهب اليوم في مصر بعد تثبيت الفائدة، ارتفاع عياري 21 و24 وانخفاض كبير في الجنيه",
-     "url": "https://www.vetogate.com/5793711",
-     "source": "فيتو",
-     "time": "2026-12-18T06:09:23.000Z",
-     "seen": "2026-12-18T05:09:24.377Z"
-    },
-    {
-     "title": "مشروبات عشبية تساعد على الاسترخاء وتحسين جودة النوم خلال فصل الشتاء",
-     "url": "https://www.vetogate.com/5793704",
-     "source": "فيتو",
-     "time": "2026-12-18T06:04:46.000Z",
-     "seen": "2026-12-18T05:09:24.377Z"
     },
     {
      "title": "التوتر يفتح شهيتك ليلًا.. كيف تفرق بينه وبين الجوع؟",
@@ -2036,11 +2043,18 @@
      "seen": "2026-12-18T05:09:24.377Z"
     },
     {
-     "title": "ضبط 648 قرصًا قاتلًا للناموس و10 عبوات أحبار مجهولة المصدر خلال حملة تموينية بدسوق في كفر الشيخ",
-     "url": "https://www.cairo24.com/2549843",
-     "source": "القاهرة 24",
-     "time": "2026-12-18T06:00:53.000Z",
-     "seen": "2026-12-18T05:09:24.377Z"
+     "title": "البابا تواضروس: الرئيس السيسي مايسترو الحياة المصرية",
+     "url": "https://www.elbalad.news/7221645",
+     "source": "صدى البلد",
+     "time": "2026-12-18T05:32:13.000Z",
+     "seen": "2026-12-18T05:39:24.749Z"
+    },
+    {
+     "title": "أخبار التكنولوجيا| جوجل تطلق سلاحها السيبراني الأخطر Titanium.. ميتا تفرض حظرا ليليا وقيودا غير مسبوقة على المراهقين",
+     "url": "https://www.elbalad.news/7221172",
+     "source": "صدى البلد",
+     "time": "2026-12-18T05:30:00.000Z",
+     "seen": "2026-12-18T05:39:24.749Z"
     },
     {
      "title": "هيئة الدواء: قريبا توفير خدمة التقدم الإلكتروني للحصول على تراخيص المخازن والمستودعات",
@@ -2048,20 +2062,6 @@
      "source": "صدى البلد",
      "time": "2026-12-18T05:28:59.000Z",
      "seen": "2026-12-18T05:29:25.004Z"
-    },
-    {
-     "title": "نقل مرضي الغسيل الكلوي من المستشفى بسيارة إسعاف مجانا.. طريقة تفعيل الخدمة",
-     "url": "https://www.elbalad.news/7221643",
-     "source": "صدى البلد",
-     "time": "2026-12-18T05:27:59.000Z",
-     "seen": "2026-12-18T05:29:25.004Z"
-    },
-    {
-     "title": "إيبارشية الشرقية والعاشر تحتفل بتكريم خريجي معهد الرعاية والتربية",
-     "url": "https://www.elbalad.news/7221358",
-     "source": "صدى البلد",
-     "time": "2026-12-18T05:15:00.000Z",
-     "seen": "2026-12-18T05:19:24.246Z"
     },
     {
      "title": "تعرف على التحويلات المرورية بشارع السودان بالجيزة بسبب إنشاء المونوريل",
@@ -2537,6 +2537,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "بنك اليابان يرفع سعر الفائدة الرئيسي إلى نحو 1.5% في أعلى مستوى منذ 31 عاماً",
+     "url": "https://arabic.euronews.com/2026/12/18/japans-central-bank-raises-benchmark-interest-rate-in-a-bid-to-stabilise-inflation-marking",
+     "source": "يورونيوز",
+     "time": "2026-12-18T05:33:37.000Z",
+     "seen": "2026-12-18T05:39:24.749Z"
+    },
+    {
+     "title": "رفض المشاركة بحرب إيران.. ضابط في القوات الجوية الأمريكية يتحدث لـCNN عن السبب",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/18/iran-war-former-us-air-force-lieutenant-alejandro-muniz-cnn-interview",
+     "source": "CNN بالعربية",
+     "time": "2026-12-18T05:31:26.000Z",
+     "seen": "2026-12-18T05:39:24.749Z"
+    },
+    {
      "title": "\"بوابة خلفية\" لإيران.. تحذير أميركي يطال 3 دول إفريقية",
      "url": "https://www.skynewsarabia.com/world/1912083-%D8%A8%D9%88%D8%A7%D8%A8%D8%A9-%D8%AE%D9%84%D9%81%D9%8A%D8%A9-%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D8%B7%D8%A7%D9%84-3-%D8%AF%D9%88%D9%84-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9",
      "source": "سكاي نيوز عربية",
@@ -2587,14 +2601,7 @@
      "seen": "2026-12-18T02:59:24.329Z"
     },
     {
-     "title": "مجلس السلام في غزة يكشف الدولة العربية التي ستدرب قوات الشرطة في القطاع",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/18/gaza-police-egypt-training-board-of-peace",
-     "source": "CNN بالعربية",
-     "time": "2026-12-18T02:49:27.000Z",
-     "seen": "2026-12-18T02:59:24.329Z"
-    },
-    {
-     "title": "سياسة آيزنكوت حيال سوريا",
+     "title": "من نتنياهو إلى آيزنكوت.. ما الذي سيتغير حيال سوريا؟",
      "url": "https://www.aljazeera.net/opinions/2026/12/18/%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d8%ad%d9%8a%d8%a7%d9%84-%d8%b3%d9%88%d8%b1%d9%8a%d8%a7?traffic_source=rss",
      "source": "الجزيرة",
      "time": "2026-12-18T01:53:58.000Z",
@@ -2627,13 +2634,6 @@
      "source": "فرانس 24",
      "time": "2026-12-18T01:08:18.000Z",
      "seen": "2026-12-18T01:16:49.787Z"
-    },
-    {
-     "title": "ترامب يستخدم الفيتو ضد مشروع نشر ملفات إبستين قبل دقائق من انتهاء المهلة",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wMHBySWlYZ1YtZ3BOQW95TlRCZkpjQjRXOVE1bVpmNVNVSmhOT3BkSGNWYk1xQ0RrWUhTbjlnZlF2TjR2N3BpUXVXamF6eWphSzJ4UVQ5Q0QwVjNDRWfSAWNBVV95cUxOYWVQY0lOMTFjUUlCS0xqNWstdk5OMWVYbm9sSHJ6d2dsb2p6aXp0bW8wclBTOWZpc2lQMEFTdFVudFJIODh5WXJPaDd6WVhaVlFJcXp3R3hKMGNESk1Ta0ZoZnM?oc=5",
-     "source": "BBC",
-     "time": "2026-12-18T01:07:46.000Z",
-     "seen": "2026-12-18T03:29:24.630Z"
     }
    ]
   },
@@ -2706,6 +2706,13 @@
      "seen": "2026-12-18T04:49:24.255Z"
     },
     {
+     "title": "«غوغل» تتراجع أمام المدارس وتتيح للطلاب البحث من دون ذكاء اصطناعي",
+     "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPLTAwZ004d2NNRDBJX1BZSERuU0tMUWZlUEtqVW4zb2J6RnRjd1JNOGFMdURPeWRlcVRtUndLaU1oMi1RekFiRkxrUnJCYzk1N0VaNzJrMm1oX1g2blc4SVZNeUxyR0dTOWNmUWN2N2NOaEpBX3BpOHpKOFhtZ012Rk9HT0RyaW1WWGU0dk1lZ055SGJGenFESmE3NjJ6ZTQ3VTRFcEZ6a29Lb0xodUpTU0N0M2pKZmg0cUJmWnRKNUN3cDBvYk9FSU1jVllLY0MxVVR2TE1lbmtnal8wLUt3ZWl4dmpoRnN2Zl9wdmhoR0YweDVYcXlWY1JjMXNpYnhVNTAzOTZQTDRGcTVRSElTQUNRdlp4b18wbUVqelhnNU56Q2ZNTEQ1alNxbXNxTEpFSzNHVnd4OXVSODVoZUhtZXN2VGFOeHlUWVpkOUJ5VWJOdm5lX2JYbnpYcUZmM3NXSXFMMmhPT2h3U3lULXFnTXdtdU4wMlhNZWJuaC1vbk5wZ1RSbW4zdHhwNi1ZdkQxUFBoczV6SU9QNzlienhNY254dFpGdnFBNWJtWDlKVjFibl9vNnBpRGtsVmstS0pvSnRXX2J0RDdKaGV3cDY0STlVY2M0YTdfZXlGaUN5SUNmLXZiS3BzdVZhUjZRRmFreWY4cjg5OXV2cjdSTjZwS3NTZFFlb29HazBGTkxhdVZoZTRxUlZ1LXBfcmdKSjBxVVktWUswYS1DV21ncE1QcDJkUVk5NUlIM2hybGF1UUZuZGdFV1N1VGdfVlBQRnhi?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-17T18:13:45.000Z",
+     "seen": "2026-12-18T05:39:24.749Z"
+    },
+    {
      "title": "هل ينجح قانون عمره آلاف السنين في حل معضلة الذكاء الاصطناعي؟",
      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOQkFVcVFOeDZWSjRySW5LU3dlel9mbm51bzRDUE8tY1pXU3JNNFRoSlg3dGcxOEVOWlQ2Q1gwaHFNeC15aEVKNlZ2a3BqT1cyRHBYRTc1cWUxQ1JtNTdMeHN0Y0VQYy05cWVKUnZLRFkwblg2Y1Y0UmRNcHRZYVhVejkwWlhLdEZoamdsUUtPTVhTbWMxa0xSeko0UHFDQ21xeFdsRDgzR3F6TEE4Q2hlSzZaOURZcjZXUDRkRjBNeWtORzNDdkk0YTFyUmloU2hUbHBkOVBKY2NhdER2ano3c00xWEEtOS1yS1h3WnFUd2hDSWNldk1BWDBKT2hQdmlpX1dPMmJpZ1RGYXRiaXp2cWdpdmU0bmRya0V5eEJCcWJfcDBWVGVYM1dSOXZRb0RoZC1UVXZLNUtBR2FERm1ieDZveTlxQQ?oc=5",
      "source": "الجزيرة نت",
@@ -2733,13 +2740,6 @@
      "time": "2026-12-17T15:54:25.000Z",
      "seen": "2026-12-17T16:53:22.606Z",
      "impact": "يهم المستثمرين المحليين المتابعين للأسواق العالمية لقياس أداء أسهم قطاع التكنولوجيا وتأثيره على المحافظ الدولية."
-    },
-    {
-     "title": "شبكة الجزيرة تتصدى لهجمات سيبرانية معقدة مدعومة بالذكاء الاصطناعي",
-     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPeGlJQkU4dGRpMGo5SExMYm9MYnQxZzIwb2FOdVBtcFZ2ZFZwZVVTczFxNUNaOW5udndaVkhsOEZkR2ZJMG90X0VJSzNpcG43bDZlcFptS3NCbGlWN0V3dE1BdG1oeVB2NHhEWTlRS2I5Z05oZHJpekViSjdmTXpMaDRvWDA1YkFxdm9XQTFBNU9wa1YzSGZESEZhWGNORmREZ2duRk51WDViV2t0SEtlNlJxNVJreFpyOG9VNU5WMHgxeWRwdk9vbTg4Yk5nT0pqSEFwanZYWnpITmZrN280Nm92S2REUy14UFJYWVg0MUIzQzRIbXEtcnhPREtZeUlfTzdaX21Va2VUV1R4OWdaU05QOXB2QXlWZDRFMzlRYVZ5TWloTE1NUFZzRUtTR0l1YnpNcU9Md3hENUNtYTFvWEJlR1dIX25Qd1E?oc=5",
-     "source": "الجزيرة نت",
-     "time": "2026-12-17T15:37:43.000Z",
-     "seen": "2026-12-17T16:23:23.242Z"
     }
    ]
   },
