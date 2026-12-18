@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:16:49.787Z",
+ "updated": "2026-12-18T01:26:49.586Z",
  "minute": [
   "سجلت أسواق الصاغة والبنوك في مصر مستويات جديدة لأسعار الذهب والدولار بعد قرار تثبيت الفائدة.",
   "تصدر قطاع العقارات تداولات البورصة المصرية بنحو 852.8 مليون جنيه وسط إعلان تحالفات تطويرية جديدة وتوقعات باستقرار السوق.",
@@ -10,7 +10,9 @@
   "at": "2026-12-18T01:06:49.372Z",
   "model": "gemini-3.8-flash",
   "key": 3,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: The operation was aborted due to timeout; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-18T01:26:49.586Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5656,
-   "change": 1.98,
-   "asOf": "2026-12-18T01:06:49.000Z",
+   "value": 5657,
+   "change": 2.02,
+   "asOf": "2026-12-18T01:18:50.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6457,
-   "change": 1.98,
-   "asOf": "2026-12-18T01:06:49.000Z",
+   "value": 6459,
+   "change": 2.02,
+   "asOf": "2026-12-18T01:18:50.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4848,
-   "change": 1.98,
-   "asOf": "2026-12-18T01:06:49.000Z",
+   "value": 4849,
+   "change": 2.02,
+   "asOf": "2026-12-18T01:18:50.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45244,
-   "change": 1.98,
-   "asOf": "2026-12-18T01:06:49.000Z",
+   "value": 45260,
+   "change": 2.02,
+   "asOf": "2026-12-18T01:18:50.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3716,
-   "change": 2.12,
-   "asOf": "2026-12-18T01:06:49.000Z",
+   "value": 3717,
+   "change": 2.16,
+   "asOf": "2026-12-18T01:18:50.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.074,
-   "change": 0.64,
-   "asOf": "2026-12-18T01:16:43.000Z",
+   "value": 1.0739,
+   "change": 0.63,
+   "asOf": "2026-12-18T01:28:44.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 87.39,
-   "change": 1.4,
-   "asOf": "2026-12-18T01:05:03.000Z",
+   "value": 87.22,
+   "change": 1.21,
+   "asOf": "2026-12-18T01:18:37.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45249,
-   "change": 2.87,
-   "asOf": "2026-12-18T01:16:49.000Z",
+   "value": 45262,
+   "change": 2.89,
+   "asOf": "2026-12-18T01:28:52.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1998,25 +2000,32 @@
    "title": "مصر",
    "items": [
     {
+     "title": "بورصة السلع الغذائية اليوم، انخفاض العدس والزيت وارتفاع الشاي والسكر والدقيق",
+     "url": "https://www.vetogate.com/5793589",
+     "source": "فيتو",
+     "time": "2026-12-18T02:25:15.000Z",
+     "seen": "2026-12-18T01:26:49.586Z"
+    },
+    {
+     "title": "صحة الفيوم: أكثر من 97 ألف سيدة استفدن من خدمات تنظيم الأسرة خلال شهر نوفمبر",
+     "url": "https://www.vetogate.com/5793658",
+     "source": "فيتو",
+     "time": "2026-12-18T02:21:31.000Z",
+     "seen": "2026-12-18T01:26:49.586Z"
+    },
+    {
+     "title": "أسعار الخضراوات والفاكهة اليوم الجمعة 18 ديسمبر 2026.. ارتفاع 7 أصناف في الأسواق",
+     "url": "https://www.cairo24.com/2549612",
+     "source": "القاهرة 24",
+     "time": "2026-12-18T02:19:15.000Z",
+     "seen": "2026-12-18T01:26:49.586Z"
+    },
+    {
      "title": "تامر حسني يغني مع آدم \"قال فاكرني\" في حفل كامل العدد بالكويت (فيديو)",
      "url": "https://www.vetogate.com/5793689",
      "source": "فيتو",
      "time": "2026-12-18T02:13:56.000Z",
      "seen": "2026-12-18T01:16:49.787Z"
-    },
-    {
-     "title": "CNN عن مسؤولين أمريكيين: تخطيط عسكري رفيع المستوى لعملية أمريكية محتملة في كوبا",
-     "url": "https://www.vetogate.com/5793690",
-     "source": "فيتو",
-     "time": "2026-12-18T02:05:40.000Z",
-     "seen": "2026-12-18T01:06:49.372Z"
-    },
-    {
-     "title": "سقوط عاطلين حاولا سرقة قضبان خط الديكوفيل وإطلاق النار على الأهالي حال منعهما في قنا",
-     "url": "https://www.vetogate.com/5793686",
-     "source": "فيتو",
-     "time": "2026-12-18T02:01:49.000Z",
-     "seen": "2026-12-18T01:06:49.372Z"
     },
     {
      "title": "بعد حصوله على أسوأ تقييم في تاريخ مارفل.. مخرجا فيلم Avengers Doomsday يطالبان الجمهور بتكوين آرائهم الخاصة",
@@ -2034,32 +2043,25 @@
      "impact": "يهتم القاطنون في القرى المذكورة بأبو حمص بالاستعداد لانقطاع الكهرباء لمدة ساعتين بغرض الصيانة."
     },
     {
-     "title": "دراسة تكشف حيلة بسيطة لتقليل التوتر وخفض ضغط الدم في 5 دقائق.. ما علاقة لمس العشب؟",
-     "url": "https://www.cairo24.com/2549825",
-     "source": "القاهرة 24",
-     "time": "2026-12-18T02:00:52.000Z",
-     "seen": "2026-12-18T01:06:49.372Z"
+     "title": "عماد متعب: إبراهيم عادل إضافة قوية للأهلي.. وعليه التفكير في حصد البطولات الكبرى",
+     "url": "https://www.elbalad.news/7221609",
+     "source": "صدى البلد",
+     "time": "2026-12-18T01:22:07.000Z",
+     "seen": "2026-12-18T01:26:49.586Z"
     },
     {
-     "title": "أعيدوا الأموال للخزينة.. ميدو يكشف تفاصيل بلاغه للنائب العام ضد إدارة الزمالك",
-     "url": "https://www.elbalad.news/7221606",
+     "title": "النائب محمد أبو العينين ينعى عم أسامة الأزهري وزير الأوقاف",
+     "url": "https://www.elbalad.news/7221608",
      "source": "صدى البلد",
-     "time": "2026-12-18T01:16:01.000Z",
-     "seen": "2026-12-18T01:16:49.787Z"
+     "time": "2026-12-18T01:21:05.000Z",
+     "seen": "2026-12-18T01:26:49.586Z"
     },
     {
-     "title": "ميدو: حازم إمام عانى من التهميش في اتحاد الكرة",
-     "url": "https://www.elbalad.news/7221605",
+     "title": "فضـ.يحة تجسس تهز البيت الأبيض.. جاسوسة إسرائيلية تستهدف إغواء مساعد ترامب",
+     "url": "https://www.elbalad.news/7221607",
      "source": "صدى البلد",
-     "time": "2026-12-18T01:11:40.000Z",
-     "seen": "2026-12-18T01:16:49.787Z"
-    },
-    {
-     "title": "رحمة رياض تفاجئ جمهورها بالغناء باللهجة المصرية في ألبوم البنت العنيدة 2",
-     "url": "https://www.elbalad.news/7221604",
-     "source": "صدى البلد",
-     "time": "2026-12-18T01:05:35.000Z",
-     "seen": "2026-12-18T01:06:49.372Z"
+     "time": "2026-12-18T01:19:00.000Z",
+     "seen": "2026-12-18T01:26:49.586Z"
     },
     {
      "title": "رواتب تصل لـ30 ألف جنيه.. تفاصيل فرص العمل الجديدة بمشروع محطة الضبعة النووية",
@@ -2103,20 +2105,20 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
-     "title": "سعر أكبر دولار في البنوك الآن",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5VEUtdVk2Tm9WaDJoRUxjRk00Yk1mZ2R3cDFxTnB4akFIaXVvc203RTVSd0hLZE9sdzJZT24tM1dUcGl3V2Zr?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-18T01:00:00.000Z",
-     "seen": "2026-12-18T01:06:49.372Z",
-     "impact": "يهم المستثمرين والأفراد في مصر لمتابعة تحركات سعر الدولار المتداول في البنوك."
-    },
-    {
      "title": "سعر الذهب اليوم فى مصر.. عيار 21 يسجل 5820 جنيها والجنيه الذهب بـ46560 جنيها",
      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNU2lDV0Z4R2RHLVllR2xjendOZHBmbkVJTDdIZGJENzg4MUthVVEtZF8xWExPaW9RLU9aNG9aX1Q5SGFUb1RUeGVyTkQtcUJDcVNMTEZoSW45Z20zSXZzZ0hYQ1I3VkZlaEpNRDdoelZoVUlfUlpnREtDcVIxMUl4bVYtd3NZeWRQWE1QOWNQNnVyOVJxME03OXVVUkJYLURpWGk3MU16UFUyeFc0U3llblBwdlB6NWF6R1diRXEyenNDcUZROHFuRjJrczBjZUE3VHFvRDY1VFNqLVZUVmlhNXhqalBRTnZMWDhNMlNac1d6UFg5S2xLVnFONWpUUDZjVlQyUEtNdVltWXhsREtvd19fa3ZLQ3kzODZNWk9TZzR5X3AwVXZOdkp5T1NUc0RGTFlhUFcxTzl5eTY5TXFaU0pUMVpuZlFFZmU3dk13eGdIQkw3VmtkRUMtTGNpaXNhNy1zM25WUdIB4gJBVV95cUxQaGU1Ql9HXzlUX0RCZ0FlV2xvdmFlNU9oVDhUNkRiTVZmSGhWV3BJTnhkRFZuUGRkVERUNGxRWnFMOFBNOHE4VDNWM3hjWHBhUUtodDBGNW9iaXZkLUZPLU4yWWlxY2w2VXpBcmZiMzlsRlk5OHZ4T3UyVGxCbmFob3lacUsxS0l6bkdhbW5leF9BV3BPRVN6VERRZzd4bzNnbXptNlVDMlpzQVNnQy1sVWdMaFZ4VkxWUjJRZlpDRUxwOVoyeWVNakhuQXYtWnZ0WkZtUnNwWk1LeUdQdUpyTGpfLVB5UkN6WFZ2dk1zZ0k3a1VGa3djT2J1NHR4d2xmWGMyeUpWZWpna29iWUtRTVE3dVBEWndnejItMGR5dFhEQ0J2dWFLYUh6cFJwWnNMOW5RU2FUdENjYnE5WjRpTG5DNFJvRUROb1dQeVJQTG9PQXlNUUU4MWlyaXpuX0lWVVE?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-18T01:00:00.000Z",
      "seen": "2026-12-18T01:06:49.372Z",
      "impact": "يفيد المتعاملين في السوق المحلي بمتابعة سعر جرام الذهب عيار 21 والجنيه الذهب لتحديد تكاليف الشراء أو البيع."
+    },
+    {
+     "title": "سعر أكبر دولار في البنوك الآن",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5VEUtdVk2Tm9WaDJoRUxjRk00Yk1mZ2R3cDFxTnB4akFIaXVvc203RTVSd0hLZE9sdzJZT24tM1dUcGl3V2Zr?oc=5",
+     "source": "صدى البلد",
+     "time": "2026-12-18T01:00:00.000Z",
+     "seen": "2026-12-18T01:06:49.372Z",
+     "impact": "يهم المستثمرين والأفراد في مصر لمتابعة تحركات سعر الدولار المتداول في البنوك."
     },
     {
      "title": "بعد ارتفاع عيار 21 الآن بالمصنعية.. سعر الذهب اليوم الجمعة 18 ديسمبر 2026 بالصاغة محليًا وعالميًا",
