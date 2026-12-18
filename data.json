@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:40:26.965Z",
+ "updated": "2026-12-18T15:50:26.454Z",
  "minute": [
   "شهدت أسواق الصاغة انخفاضاً في أسعار الذهب عيار 21 مع توقعات خبراء بتراجع مؤقت يعقبه صعود مستقبلي.",
   "تتأثر السوق العقارية باستقرار أسعار الأسمنت ومخاطر التسعير المبالغ فيه، وسط مطالبات بحوافز جديدة للمصريين بالخارج.",
@@ -11,7 +11,9 @@
   "at": "2026-12-18T15:30:27.153Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 503; gemini-3.8-flash key5: HTTP 503; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: The operation was aborted due to timeout; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-18T15:50:26.454Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5560,
-   "change": -2.32,
-   "asOf": "2026-12-18T15:30:42.000Z",
+   "value": 5555,
+   "change": -2.4,
+   "asOf": "2026-12-18T15:44:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6347,
-   "change": -2.32,
-   "asOf": "2026-12-18T15:30:42.000Z",
+   "value": 6342,
+   "change": -2.4,
+   "asOf": "2026-12-18T15:44:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4765,
-   "change": -2.32,
-   "asOf": "2026-12-18T15:30:42.000Z",
+   "value": 4761,
+   "change": -2.4,
+   "asOf": "2026-12-18T15:44:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44476,
-   "change": -2.32,
-   "asOf": "2026-12-18T15:30:42.000Z",
+   "value": 44438,
+   "change": -2.4,
+   "asOf": "2026-12-18T15:44:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3654,
-   "change": -2.17,
-   "asOf": "2026-12-18T15:30:42.000Z",
+   "value": 3651,
+   "change": -2.25,
+   "asOf": "2026-12-18T15:44:02.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -83,9 +85,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 57.77,
-   "change": -0.08,
-   "asOf": "2026-12-18T15:40:42.000Z",
+   "value": 57.79,
+   "change": -0.05,
+   "asOf": "2026-12-18T15:50:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -123,9 +125,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 69.11,
-   "change": -0.04,
-   "asOf": "2026-12-18T15:40:42.000Z",
+   "value": 69.16,
+   "change": 0.04,
+   "asOf": "2026-12-18T15:50:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0675,
-   "change": 0.03,
-   "asOf": "2026-12-18T15:40:42.000Z",
+   "value": 1.0677,
+   "change": 0.05,
+   "asOf": "2026-12-18T15:53:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.5,
-   "change": -1.29,
-   "asOf": "2026-12-18T15:30:45.000Z",
+   "value": 88.39,
+   "change": -1.42,
+   "asOf": "2026-12-18T15:44:05.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -165,9 +167,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7253,
-   "change": 0.78,
-   "asOf": "2026-12-18T15:40:46.000Z",
+   "value": 7272,
+   "change": 1.05,
+   "asOf": "2026-12-18T15:54:06.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44786,
-   "change": 0.03,
-   "asOf": "2026-12-18T15:40:40.000Z",
+   "value": 45032,
+   "change": 0.58,
+   "asOf": "2026-12-18T15:54:04.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2050,6 +2052,34 @@
    "title": "مصر",
    "items": [
     {
+     "title": "الأهلي يشعل أزمة داخل غزل المحلة بسبب موهبة النادي",
+     "url": "https://www.vetogate.com/5793999",
+     "source": "فيتو",
+     "time": "2026-12-18T16:49:43.000Z",
+     "seen": "2026-12-18T15:50:26.454Z"
+    },
+    {
+     "title": "تداول 11 ألف طن و576 شاحنة بضائع عامة ومتنوعة بموانئ البحر الأحمر",
+     "url": "https://www.vetogate.com/5793993",
+     "source": "فيتو",
+     "time": "2026-12-18T16:48:43.000Z",
+     "seen": "2026-12-18T15:50:26.454Z"
+    },
+    {
+     "title": "انقطاع المياه بشبرا الخيمة بعد كسر بإحدى مواسير مياه الشرب",
+     "url": "https://www.vetogate.com/5793984",
+     "source": "فيتو",
+     "time": "2026-12-18T16:47:35.000Z",
+     "seen": "2026-12-18T15:50:26.454Z"
+    },
+    {
+     "title": "ضبط عامل ببني سويف بعد ظهوره ممسكًا بسلاح أبيض في صورة متداولة",
+     "url": "https://www.cairo24.com/2550067",
+     "source": "القاهرة 24",
+     "time": "2026-12-18T16:44:06.000Z",
+     "seen": "2026-12-18T15:50:26.454Z"
+    },
+    {
      "title": "كواليس زيارة وسام أبو علي لـ مران الأهلي قبل لقاء الرجاء",
      "url": "https://www.cairo24.com/2550066",
      "source": "القاهرة 24",
@@ -2065,18 +2095,25 @@
      "impact": "قد يتسبب كسر ماسورة المياه بشبرا الخيمة في انقطاع المؤقت للخدمة وتغير ترتيبات الاحتياجات اليومية للسكان بالمنطقة."
     },
     {
-     "title": "العثور على حديثة الولادة وسط القمامة في القليوبية.. وتوفير الرعاية الطبية لها",
-     "url": "https://www.cairo24.com/2550063",
-     "source": "القاهرة 24",
-     "time": "2026-12-18T16:22:49.000Z",
-     "seen": "2026-12-18T15:30:27.153Z"
+     "title": "ترقب وحذر من موجات تسونامي.. زلزال بقوة 7.2 درجات يضرب جزر الكوريل",
+     "url": "https://www.elbalad.news/7222102",
+     "source": "صدى البلد",
+     "time": "2026-12-18T15:49:37.000Z",
+     "seen": "2026-12-18T15:50:26.454Z"
     },
     {
-     "title": "أستاذ بصيدلة القاهرة يشارك في تطوير نهج علاجي مبتكر لأحد الأمراض الوراثية النادرة",
-     "url": "https://www.vetogate.com/5793954",
-     "source": "فيتو",
-     "time": "2026-12-18T15:38:15.000Z",
-     "seen": "2026-12-18T14:40:27.260Z"
+     "title": "شيخ الأزهر ينعى عميد كلية البنات الأسبق بأسيوط ويوجه برعاية أسرته طبيا",
+     "url": "https://www.youm7.com/story/2026/12/18/شيخ-الأزهر-ينعى-عميد-كلية-البنات-الأسبق-بأسيوط-ويوجه-برعاية/7660219",
+     "source": "اليوم السابع",
+     "time": "2026-12-18T15:48:00.000Z",
+     "seen": "2026-12-18T15:50:26.454Z"
+    },
+    {
+     "title": "آيزنكوت: إسرائيل لن تنسحب من غزة فى \"المستقبل المنظور\"",
+     "url": "https://www.youm7.com/story/2026/12/18/آيزنكوت-إسرائيل-لن-تنسحب-من-غزة-فى-المستقبل-المنظور/7660223",
+     "source": "اليوم السابع",
+     "time": "2026-12-18T15:47:00.000Z",
+     "seen": "2026-12-18T15:50:26.454Z"
     },
     {
      "title": "احذر هذه الأطعمة على مائدة الإفطار والعشاء.. تزيد خطر الإصابة بالسكتة الدماغية بنسبة 17%",
@@ -2086,14 +2123,6 @@
      "seen": "2026-12-18T15:40:26.965Z"
     },
     {
-     "title": "مياه الأمطار تحاصر قرى شمال المنيا.. والأهالي: معدات الكسح معطلة والمسؤولون لا يستجيبون (صور)",
-     "url": "https://www.vetogate.com/5793950",
-     "source": "فيتو",
-     "time": "2026-12-18T15:37:44.000Z",
-     "seen": "2026-12-18T14:40:27.260Z",
-     "impact": "تراكم مياه الأمطار بشمال المنيا قد يعرقل حركة التنقل والأنشطة اليومية للأهالي والتجار بالقرى المتأثرة."
-    },
-    {
      "title": "حصاد برنامج «إيراسموس بلس» للتبادل الأكاديمي بين الاتحاد الأوروبي وجامعة بنها",
      "url": "https://www.elbalad.news/7222072",
      "source": "صدى البلد",
@@ -2101,38 +2130,10 @@
      "seen": "2026-12-18T15:40:26.965Z"
     },
     {
-     "title": "مارينا اليخوت بالإسماعيلية تستقبل سفينة ASTORIA GRANDE للمرة الثانية",
-     "url": "https://www.vetogate.com/5793947",
-     "source": "فيتو",
-     "time": "2026-12-18T15:33:13.000Z",
-     "seen": "2026-12-18T14:40:27.260Z"
-    },
-    {
-     "title": "رابطة الأندية تعلن عقوبات الجولة الـ11 في الدوري",
-     "url": "https://www.elbalad.news/7222089",
-     "source": "صدى البلد",
-     "time": "2026-12-18T15:31:18.000Z",
-     "seen": "2026-12-18T15:40:26.965Z"
-    },
-    {
      "title": "وزيرة البيئة: اعتماد \"إعلان الإسكندرية\" لتسريع وتيرة الحماية ومواجهة احترار المتوسط",
      "url": "https://www.youm7.com/story/2026/12/18/وزيرة-البيئة-اعتماد-إعلان-الإسكندرية-لتسريع-وتيرة-الحماية-ومواجهة-احترار/7660182",
      "source": "اليوم السابع",
      "time": "2026-12-18T14:58:00.000Z",
-     "seen": "2026-12-18T15:00:27.289Z"
-    },
-    {
-     "title": "تحرك خماسي بشأن غزة في برلين.. مصر والسعودية والأردن وتركيا وباكستان تبحث التطورات",
-     "url": "https://www.youm7.com/story/2026/12/18/تحرك-خماسي-بشأن-غزة-في-برلين-مصر-والسعودية-والأردن-وتركيا/7660179",
-     "source": "اليوم السابع",
-     "time": "2026-12-18T14:55:00.000Z",
-     "seen": "2026-12-18T15:00:27.289Z"
-    },
-    {
-     "title": "وزير الخارجية يلتقى نظيره الباكستانى على هامش اجتماعات الآلية الرباعية",
-     "url": "https://www.youm7.com/story/2026/12/18/وزير-الخارجية-يلتقى-نظيره-الباكستانى-على-هامش-اجتماعات-الآلية-الرباعية/7660175",
-     "source": "اليوم السابع",
-     "time": "2026-12-18T14:43:00.000Z",
      "seen": "2026-12-18T15:00:27.289Z"
     },
     {
@@ -2592,17 +2593,17 @@
    "title": "العالم",
    "items": [
     {
+     "title": "ضربة روسية تدمر كنيسة تاريخية في جزيرة خيرتيتسيا بزابوريجيا الأوكرانية",
+     "url": "https://arabic.euronews.com/video/2026/12/18/russian-strike-destroys-historic-cossack-church-in-ukraines-zaporizhzhia",
+     "source": "يورونيوز",
+     "time": "2026-12-18T15:35:49.000Z",
+     "seen": "2026-12-18T15:40:26.965Z"
+    },
+    {
      "title": "روسيا تتوعد بـ\"رد مناسب\" في حال ثبوت استخدام أوكرانيا تقنيات عسكرية إسرائيلية",
      "url": "https://arabic.euronews.com/2026/12/18/russia-ukraine-israeli-accusations-weapons-drones-zelenskyy",
      "source": "يورونيوز",
      "time": "2026-12-18T15:32:23.000Z",
-     "seen": "2026-12-18T15:40:26.965Z"
-    },
-    {
-     "title": "ضربة روسية تدمر كنيسة تاريخية على جزيرة خيرتيتسيا في زابوريجيا الأوكرانية",
-     "url": "https://arabic.euronews.com/video/2026/12/18/russian-strike-destroys-historic-cossack-church-in-ukraines-zaporizhzhia",
-     "source": "يورونيوز",
-     "time": "2026-12-18T15:30:49.000Z",
      "seen": "2026-12-18T15:40:26.965Z"
     },
     {
@@ -2802,6 +2803,13 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "مصدر يكشف ليلا كورة.. كواليس زيارة وسام أبو علي للنادي الأهلي",
+     "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxQZXlyQ3pHRldnczlNZGtKbHN2Y0N5b2d3ZE56dWNxT2twbTdNVENCWFNYRmxaTjlKY2YtYUdNQk9TWXkyOVpRaFgyOGFBTTdHa2NFWWpscFRhQjVZcEpHZUxyOVZWRmVvaUpIV05DYlZZdkc3N3lQOWFjR3dxdVJQOGNzS0E1WUhMTlNVTVlkZGdnTDdlWUZ2ZnRFNE1Mdm5sRzN2TDV2WU8tN2thQzByQ29JRVZ6bGt1NUN6NS1XLWxaTm1za3BIajFZcFJqNDc2bklKU25CcF9JVVFlWDBfM0lZdk5XTHU0ZTFqNWJObTRBQ1VzME9xMDk0TmIzaGN2NHpXRjJqblNQLVFGUEFxeV81STRnejNRakdmT2phdXpPQkZ4V3VROHZyVWM0dTEySHNEbXJtYmRTaUFkajhjUjZoY0N1aXFwOG42T3pUYl9mbWE4VW03d2dheUlhTkZ4dzBxTWZYQXpIa0FHT1YyNjQ2S2VCMDdXc1ZEUkNDa25JT1VHTzJmYXp1ZmtsSFNUcDNESk52MWVEOXMzTkpheVBNdmE5eFlxbmEtcE05aUJBSXU5TjRfWGstY29HaHBxcUVOR3dhMVMzYUI5WEtSd0dmNXJ4QzZGX3BWZ1MzZ3ZibWttMmdUV0lEU2JXbWU0Mzk1Zi1kQnJ3TWZLNUJNNdIBhgRBVV95cUxNQ1owZDZFUUUxa2dCNEs5cUlYa3hiUDdwajdob1hFdGNhQ0RDbTRXLVRtNHVYdTJVR09pdjRsZEpaWUx4MmpaYjNqM2FSallxZjBJM2lPRUZwNV93c2lyNlZDTHA4REZKWmJuXzFfS3ZldHdCaEhfY0g3MFdmUUJwdjBLYnV1S3VCa0I4VEhrRjkwTTR5SFQzR1BhV1pfWjk4Ykp5akl3VHU0WTgweFZiQ3lYSjd0OVdIbnJTR2Z3NXhaN01FQVkzTzdxRlU0QURueWx0SWtHdzdOcm8wUzhVM2dVVVhwMVY0aGc2cWxEWWxHWkhfT2lxVTJlSmNZc00wNTBybGNJWVN2alBJaC1LNGFqeEIwQ2Zyby02ZjE0U2lwbUtIdURKREQyTnZ1ZDJUcEZuX0FMdDE4cjhjeHJ6UXZzNDVHeVVRYXpjb0ZYYjhhTWpITGZMWmVSQzFjZFNJdG56Tzl4SHpTMW5feHU5anB0UDlUOFJvTF82UHdzQUM1bzYxYWczYmlCbVNMNGZiU0U3UzRnWFpzcF9NTktMdDJlQ0JQd0pFN3dvZmFIZVJSdjlOYS03blJBZTNXMnhpNzNqTTM1RmF4LXJEd2pjbVI4MWVhTnZNb2pLem5vOUxDQ2pSU2V3bEpHTWJyM0xYUHVCZlpDR3NLeXIzdUJtMHNfRWNlQQ?oc=5",
+     "source": "يلاكورة",
+     "time": "2026-12-18T15:17:00.000Z",
+     "seen": "2026-12-18T15:50:26.454Z"
+    },
+    {
      "title": "مصدر من الأهلي يوضح لـ في الجول سبب تواجد وسام أبو علي في مران الأهلي",
      "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxQRFhYUy0zNnpNQklaZndTQ01tLUo1S0RHQkFFZ0pnRU9PV0E3clJaQmhvREUyUll3WkdrSDZpbUhxZTVpOXJKUHRTcjBjbDZtMTNsZDlkY1duZXZ2OWpHTUZiQlBVczgxVl8zamJjejdXNDZFUzZZN2RCNXV4SE1BUG1SWXBULXRORXBibllacGZZV0ZRbERCdVJNZXBKV1RKTlVRNk55eEFBNmdMV2R2YXlsNm5vWExtMGpqZktFS0FYS1RzQU5XLVhqQ00zRmxGUkRMaWMyV2dtRzA5dHJlb2FJc2pOcmNjajB0aW9NcWc3VHpGMmREcS1nS2xiQjI5MFJ1TXE4Yjg0SnJaVWdSb1p0Rlo0b2RJS0FIWmYydHhNS3k3WWhKam9iYm9ETHFOdGQwcEt6ZjRpODZnWDRZZHBjTHY3Vkw2U1FJSGhIaFdIcXA4VEM0MlhUUTJhSkRvdWZjRDBXemJHZ1pKVkRnRmtfRkFueGhiWnRpR0tyRXcxR0xNdHA0MDFWQk14ajBXX1NWbkRIT0hETFgtQjdsanFERGd4NUZnWndEUEZVZzdGT1AtYnptZjQwUE5FOEdRbWkwdHA2dzRUZEZyNWJROTZoRUw3anhPdWZzbUZoSWZTRmJIZVVESHBMOUNSNlpOODFVX1Fhd1pZQWM2dnlhTkxOMFpFQVlzLXVOU2IxdVE1a09XUURzNnBSbHTSAaIEQVVfeXFMTXQ3YnREekRiUGZGQ2FWN0NET04zVlFtNDhvRHFVUDlaSWFUQkQ1b2I3bEhlWnZZUFI1WXZ0ZDl6c2RfS1YyZ1p6dDZnS3pkLVB2cWZQX1Uxc0pJSlJJYWYxYUU2X2FESkNNeEVoaDVIOFpwSl9RaTFGTzYxdVZQYzhNOHVJQ2VQNkI0eHFVa1pjRExpVzB4ZVBxb0R2U0VmeU9NbEVwY05BbTZMNFA2djVvVC1vcmgzN3VwU2gwaldTV21FcjR5b3B6T3FwaEFfWmExVUtkdHRQQmhXdlVOOXVxZktmYXhfTVpPWURacGZEeDg4R0xGdWZvazFXVVlWQ2Z0Rk5wQ2F4NXh5NjFxOXNuYjVpSXFmSmxWLWFpWjBZc2VEd0lhYzZ4RUVRaktiMTBFaVhvSGRMNTdLVW56dUtMRUNQZ2RTblBUTmwtbWdDcHQ3bTRYVFVkUWo4TzVEcERqLXktSjdSLWVmWGNVZi1oMGNGSEF0clRwaGxYWjMxdlBoSTcxUkplb3BWTFh1Y2lZUnNiei1fWHpEeEJsZjduLVRENmdDNWNocnNxa0g2VjJNSzQ4QWI0MWVCTVRRQUJOTlplNHVyemhralVFRjA1UkZZV1djb2dpY2JzMXNqVU56QkdxcUd2YUhLdUk2LWNLUzB2UF9jUXdlUGxEN3NpV2Z5ZWgyZUZqU2VCYUpyZ3NzT2hsYi1xNVFSTWd6ZnNB?oc=5",
      "source": "FilGoal",
@@ -2814,6 +2822,13 @@
      "source": "اليوم السابع",
      "time": "2026-12-18T14:21:00.000Z",
      "seen": "2026-12-18T15:10:26.555Z"
+    },
+    {
+     "title": "قرعة كأس إسبانيا.. برشلونة يواجه خيخون.. وريال مدريد أمام قاهر الأهلي",
+     "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxOd2tvZ2xJVDJneGcxdkFfOFdNVnhhLWs0MnlwNjh4TW1yWXRvNWJkblk3Y1prSVNBSTRROTgxbzJIOHQxdjRCcFgwMjBCdjdPLWVXMkdxcU91SmEwaTNCZjVYY3RMZ1FTVkJqbUJVNFVHRXliSWdsU0dFTl81ZjRFRHk1WDlwUUFiU0lUZm9hLVJpemVVR3F2bWF4N09pa251OTFvb2pNVzRjQ09GbXpXY3otc1lUMzF3cVVSeXg3aXZDSDFERU90OUJEcEVUMGVvZy1STEpwaTJNOElzV0FkNzJuNGFULW1TQ21oZDRhZGpTLWNSa3JOUFZ2Q3FqQlAtblNYZDZGNk05OW5rcWdaWloxUDl0enhvNVN6bHBHRk5EQlFqUDcxZVpFdzQtRTE5bi1MZnFrbEtPQUk2S0h0aGtZSWxCTFNTNEpOTEJ6eVhVTDhBbndYVHNoZGdPTzh2RmVDMzFucUJ1aGRGZXhHbmRpcXp1bDBQb3BSS1ltQk1jM2xpaFpDcjJwMzVBSEZjLVFNd2ZaRDYzQlFjTHh0SzF2YU03VW1naVo5bzRfR3l6UXhjekNIWmxySEJhUmVkMl9qQlJBVG8xbXZmTXlGRHp5R3Jxel9tSFFqRmhERUMtMHNkN1VZdlRHRWlqbWdGenZGbzA3RzNVZmJsd093d1JUSngwZEpBN0pzSGx5RS0xWWs0VWtuWUM0M1NNajI2Njd0YU1GcURYcnhM0gGyBEFVX3lxTE1mN1lvQmh6NUF5ZUZQN1lJMXc2TWM4bnZWcHlBZllmb0p3RU4xTmlyZEdkUW0xQV9vX2tYZV9BaVlFcUFVWWk2M2VTYjM4RWhyeTZtZXN3Tk8wekRVWXd4WnJBX3ZmTkI0cGNjcVFHR1R6SDVLX3lfWWxscGw3SVJ0QmRGX0dTeWNxTEhnVkx1N1dXTktmRENtYUIza0k0Z0FYc2tzS2ZGRkJ6b19tajY5N25oZUxXV3lDOG1vNlg2cDkwNzBfcjVYX1FEekRfc0ZEcXVoV2ZtbTJlTGRYU1E0OURxZkFKX05jWHVFWFpwd1hBY3dPd29kNTU2NnZqVVpWTmoyclhlMmtUN3gyYXl2OHNuam5CdmJfZjFDeC10NzlBOFlKZ29iMkJUZkY1cjdJckRETlhLdUVEWENvRk91VzdVTEtpRl82anRta295MTh6MS0xcXJwVm5MVi1CQ244X1k4WTNQWEFGb1hPZ3JXaWh0YkxpRzVnRzBCVlczNXYzZk0zQnppdEpFRUk3YUJ3N25KaF9TVWMybFdKS3pZMklnUzJXTVM4MjBqNTh5WVlHYkVCdWo3eTRheWxwRXQxVVF2N29WYlNnc05qbXhfT1lZNlZWZzQzTnNuaXVwTm1ucGZDdENNTFJxRFBKcGNEd0NpTzdWODl2ZUMyTTFVd0pBR3FDS1JRSHJMbUNabGpuWnNoQklnREN3aXpvYnZiNnA4UUkxMkdMU0VFRTNUT2c?oc=5",
+     "source": "يلاكورة",
+     "time": "2026-12-18T13:46:00.000Z",
+     "seen": "2026-12-18T15:50:26.454Z"
     },
     {
      "title": "أزمة بدر بانون وغيابات بالجملة.. ماذا يحدث فى معسكر الرجاء قبل لقاء الأهلي؟",
@@ -2884,41 +2899,11 @@
      "source": "العربية",
      "time": "2026-12-18T10:16:00.000Z",
      "seen": "2026-12-18T15:20:26.870Z"
-    },
-    {
-     "title": "السعودية.. صورة لتركي آل الشيخ بقميص ناد إنجليزي تثير تكهنات حول الاستحواذ عليه",
-     "url": "https://arabic.cnn.com/sport/article/2026/12/18/turki-alshaikh-apears-in-derby-county-jersey-speculations",
-     "source": "CNN بالعربية",
-     "time": "2026-12-18T09:48:52.000Z",
-     "seen": "2026-12-18T09:49:49.226Z"
-    },
-    {
-     "title": "أخبار | مدرب الرياض: طرد تريزيجيه والهدف المبكر تسببا في الخسارة من اتحاد جدة",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XRUlPaFYwRGhLRmdicTVCZ1FMOFFoVWxLTjBXZVlFbGh2aXo5cFpLTHo4S2hvODVLSU9UUjRTV2Z2RXlOZWhfc1NNdGE2YVpL?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-18T09:11:00.000Z",
-     "seen": "2026-12-18T15:10:26.555Z"
     }
    ],
    "ai": false
   }
  ],
- "failed": [
-  {
-   "section": "egypt",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
-  },
-  {
-   "section": "egypt",
-   "feed": "اليوم السابع",
-   "error": "The operation was aborted due to timeout"
-  },
-  {
-   "section": "egypt",
-   "feed": "اليوم السابع",
-   "error": "The operation was aborted due to timeout"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
