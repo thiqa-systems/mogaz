@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:06:49.377Z",
+ "updated": "2026-12-18T02:16:50.159Z",
  "minute": [
   "سجلت أسواق الذهب والسلع في مصر تحركات سعرية تزامنا مع قرارات تثبيت الفائدة ومتابعة أسعار صرف الدولار بالبنوك.",
   "تصدر قطاع العقارات تداولات البورصة المصرية بنحو 852.8 مليون جنيه بالتزامن مع إعلان تحالفات تطويرية مصرية سعودية جديدة.",
@@ -11,7 +11,9 @@
   "at": "2026-12-18T01:56:50.102Z",
   "model": "gemini-3.8-flash",
   "key": 2,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 503; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: The operation was aborted due to timeout; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-18T02:16:50.159Z"
  },
  "markets": [
   {
@@ -32,8 +34,8 @@
    "group": "gold",
    "home": true,
    "value": 5665,
-   "change": -0.46,
-   "asOf": "2026-12-18T01:56:53.000Z",
+   "change": -0.47,
+   "asOf": "2026-12-18T02:09:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -43,8 +45,8 @@
    "group": "gold",
    "home": true,
    "value": 6468,
-   "change": -0.46,
-   "asOf": "2026-12-18T01:56:53.000Z",
+   "change": -0.47,
+   "asOf": "2026-12-18T02:09:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -53,8 +55,8 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "value": 4856,
-   "change": -0.46,
-   "asOf": "2026-12-18T01:56:53.000Z",
+   "change": -0.47,
+   "asOf": "2026-12-18T02:09:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45321,
-   "change": -0.46,
-   "asOf": "2026-12-18T01:56:53.000Z",
+   "value": 45320,
+   "change": -0.47,
+   "asOf": "2026-12-18T02:09:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -75,7 +77,7 @@
    "home": true,
    "value": 3722,
    "change": -0.33,
-   "asOf": "2026-12-18T01:56:53.000Z",
+   "asOf": "2026-12-18T02:09:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,7 +148,7 @@
    "group": "global",
    "value": 1.0738,
    "change": 0.62,
-   "asOf": "2026-12-18T02:06:44.000Z",
+   "asOf": "2026-12-18T02:18:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 87.48,
-   "change": -2.43,
-   "asOf": "2026-12-18T01:56:26.000Z",
+   "value": 87.53,
+   "change": -2.38,
+   "asOf": "2026-12-18T02:08:55.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44977,
-   "change": 2.25,
-   "asOf": "2026-12-18T02:06:51.000Z",
+   "value": 44782,
+   "change": 1.8,
+   "asOf": "2026-12-18T02:19:09.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1999,6 +2001,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "تطورات ساخنة داخل الزمالك بعد تصريحات هشام نصر ومصير المدير التنفيذي",
+     "url": "https://www.vetogate.com/5793683",
+     "source": "فيتو",
+     "time": "2026-12-18T03:10:13.000Z",
+     "seen": "2026-12-18T02:16:50.159Z"
+    },
+    {
      "title": "الإسعاف: إعفاء حاملي تكافل وكرامة وكارت الخدمات المتكاملة من رسوم النقل الإسعافي غير الطارئ",
      "url": "https://www.vetogate.com/5793697",
      "source": "فيتو",
@@ -2025,14 +2034,6 @@
      "source": "فيتو",
      "time": "2026-12-18T02:54:48.000Z",
      "seen": "2026-12-18T01:56:50.102Z"
-    },
-    {
-     "title": "غلق شارع السودان كليا لمدة 9 ساعات، اعرف التحويلات المرورية الجديدة",
-     "url": "https://www.vetogate.com/5793561",
-     "source": "فيتو",
-     "time": "2026-12-18T02:46:04.000Z",
-     "seen": "2026-12-18T01:46:50.151Z",
-     "impact": "يهم السائقين والمواطنين في محيط المنطقة لتنظيم مسارات تنقلاتهم اليومية خلال ساعات الإغلاق المحددة."
     },
     {
      "title": "وفاة طالبة بالجامعة الألمانية بعد سقوطها من الطابق الثالث.. ورسالة منسوبة إليها تكشف معاناتها النفسية",
@@ -2588,6 +2589,13 @@
      "seen": "2026-12-18T00:16:49.305Z"
     },
     {
+     "title": "12 انتصارا متتاليا.. فليك يطارد رقما قياسيا أمام سوسيداد",
+     "url": "https://www.aljazeera.net/sport/2026/12/18/%d9%81%d9%84%d9%8a%d9%83-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9-%d8%b3%d9%88%d8%b3%d9%8a%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d9%84%d9%8a%d8%ba%d8%a7-%d8%b1%d9%82%d9%85?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-17T22:56:00.000Z",
+     "seen": "2026-12-18T02:16:50.159Z"
+    },
+    {
      "title": "كوشنر: سكان غزة الأكثر استفادة من نزع سلاح حماس",
      "url": "https://www.skynewsarabia.com/middle-east/1912065-%D9%83%D9%88%D8%B4%D9%86%D8%B1-%D8%B3%D9%83%D8%A7%D9%86-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D8%A3%D9%83%D8%AB%D8%B1-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D8%A9-%D9%86%D8%B2%D8%B9-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D9%85%D8%A7%D8%B3",
      "source": "سكاي نيوز عربية",
@@ -2628,13 +2636,6 @@
      "source": "يورونيوز",
      "time": "2026-12-17T22:00:46.000Z",
      "seen": "2026-12-17T22:06:49.945Z"
-    },
-    {
-     "title": "لماذا خصمت فرنسا نقطة واحدة فقط من رصيد مارسيليا في الدوري؟",
-     "url": "https://www.aljazeera.net/sport/2026/12/18/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%ae%d8%b5%d9%85%d8%aa-%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d9%86%d9%82%d8%b7%d8%a9-%d9%88%d8%a7%d8%ad%d8%af%d8%a9-%d9%81%d9%82%d8%b7-%d9%85%d9%86-%d8%b1%d8%b5%d9%8a%d8%af?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-17T22:00:00.000Z",
-     "seen": "2026-12-18T01:16:49.787Z"
     }
    ]
   },
@@ -2770,18 +2771,18 @@
      "seen": "2026-12-18T00:26:50.204Z"
     },
     {
+     "title": "في غياب صلاح.. طرابزون يفقد أنيابه الهجومية أمام النجم الأحمر",
+     "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPQkxxS0p0MnN3ZXNGWDZUODN0Z1l2UDBtR1k4VnNFb1JnT29kMzdEYVYxMWV1VzZYQ1BTaEVkM0lmb0MtMXVfbVRtUGgzMlZxbDFoMGo4WEVKNGJnUDVXRjBES0VfR3JrdTlaekpDSmk5TU1ieUVXZUdoaVFuVUVOb1JtMWxteldvOTVqWkN0SnBpd0ZSb0JYMWItR01jazFVQlVTdXJNblZTdFBwbjVTRkhENUhwc2hyUUJ5WVlSdW9QWFI1b2xuSkJhb2U4OXo3V0RrSkFxUVBzQXRrZjN1UEdMbTFUOXRfYnd6ckN1d3p2WHEwX3lxVzMza3BGUDhXMWQ3WE1TclhmQVNWQ2ZfUDZPbTZQS1lPOW5tVEh0eFNrRTg3LV90RE10VVV3VGpFMTBPWnRiMC1SQTlQUDRpajBoeUdIQ3p0ejlSVkFvc3oxN1ZrRG1NVFJKQkU2MTcyZXZUeEJGNDRCRDU2cS10N0tsbXN2NTExZWRJaTJSN0VhTVVwdFR6M0d6NTJNZXRRRFkyNEt0NjNxWjlCRTBFNWRVNUh5TjFWY2MtYkFIMHBHWU1NVGRmZTF0QTNLUW0yQmRFRWY4dWRDTnk1ZDFyV1ZyczUxeXJNd0stVDBodW5JYUtuaGRtYXFodG9EeHprd0tNcnI4M2xlQ1VDVmk2UmtTQ2doNkdlM3prM2laR1BpQ0x6RXJnTndRMDAtR19jeFFzRzRDMEc0NWJKYXFid0swZ2dSYllaWUl2TUctZFlQZGlPZDI3R2swZDRFNGNqczExUU1BWUZsaXNSZ3kyNVVXZHhUalk?oc=5",
+     "source": "Kooora",
+     "time": "2026-12-17T22:49:22.000Z",
+     "seen": "2026-12-18T02:16:50.159Z"
+    },
+    {
      "title": "متفوقًا على صلاح.. هاتريك إبراهيم عادل يمنحه صدارة أوروبية",
      "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxPMTVTUnlMMzc4UW1pdmtHXzhyd2NqSXdiSko0dllqcWVPSlJsTnN1QTFsS280Si1TYVVQUEJzNnQyR2U1YktTOVdWUzVxYi1lN0dvUWIzSzh1N2I2emllYnFXMjF6bEk1d3huQnMwal9iVnJTeHJmVmN0by0zS2hTUnVzNkp3eUp5TVBLa3pLM3h5cWVVNW85ejVqMG5aNmF3VFhQWkEwcFl2eC1LTmNBQXBIZjFjbVcxZ2tpQjI3ZFVFbXdYR3BhUnprRjBoQ2x2Q2ZnVkRvLXYwNGdvNmVGLXNXbWFkb2NiSWVSU1llbU9mRk5GYWF4LTloMy1za1NRZ083MXhMVlZrT2ZjX1htdDRTTUZnaGx4UDVyU1o0VkNqa1pTYkZURmF5UmVNRExaVlhwWk91UXVOWWh6Z2lPbElBWFBaWWlGaDVyU0hvVFN3MVgtcXM0Z0pGQlp2cWdxMThMUE4wc09yQ3o0Y3pjbWRhOFRjaThPWEZweXN4VHNTR2hBTFotbUFZMmRENlNkalZOdGhaWFd0UzJHQzZZOGR3QXdqc0pXeGpuR2M1RFFYMms5SkNhRG92SFduYjN2VGdWQS1vV2c3MHhTQjR4NkpmX1pYNzdhejNya2xVZmxqSDNtZEZsSlloWE16QktRUFlrdG5Sc1JybmJpeUd6OUd5TDFYZ2RNZ0hXdEt0V3RFWFRCUkszcEJXNkZIRk4ybWlqUmdydllHSzNKUmsxR3BDcUVqSnNXZWx6VVl0bnk5ZkdJZWJaVnQtQmFOdw?oc=5",
      "source": "Kooora",
      "time": "2026-12-17T22:40:27.000Z",
      "seen": "2026-12-17T23:56:49.727Z"
-    },
-    {
-     "title": "طرابزون يسقط في غياب صلاح.. وموناكو يضرب بقوة بدوري المؤتمر | كووورة",
-     "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNSUNlei11YU8xSHdXWTVyalhnRUJiM1llN1ZyVURnWWotQ1paZlFzb3FiajgzNjNvWDc1cXR2NDdNb1VwMW1QNmVKUlZZcVh6NnBnbjl3bHZwc21FMFdqS2lnUU9kVjVVYTNGb1ZpOU1FbkwycjN6dWJfUXZvRG1EUVNIM0x5c2xSUjR6WXRIbncyWTk1M0FfWDhTTmlPaGJ1TUNCazF0VFdodjI5RGdWQkIxQjRwSnQtdlJWQmlMcFZVM0pBeDk0X3A0UXNKNzQ4RE4yWlJjQUMtUU1Qa2plUHhIc0NfN1FKYlNHZllWU0gxZ0dhNWgxa2lEOFB3cHZkZ3hpcVBKcVdHajRxTUJOX1BHbkJzREtJMWczR1hyeFFldVloZFVaTTRtM2kxRXlvT3daSWR1STVtQWd3SFBBYkhZajdxYkJUY0lSRkZKTTkxa1V1QVFKaDJndHZFZkJsMHhNcEJuM25HZTlkbGNYYzhkVUtBTWlZb1lUTmFYQ3liUGc3aTBkLW92Z2FuTjFWOExBZUU3OURTR05lb191VnhWdWYzbmIxOFM2czRuYmJPT181VENNYWxHOHFuOXNROXptdzZlZ1VyODQ0WktRUGRXTlFWcDY1dlVwbU40cHE0SFJEbm4xbnlPYnllcEQ1UHFWYzNzVUJsZkdxQXZXZElBaEEyRF92b1dfRDFwSzRYWWwxUUVaSkE5WGpGNERuYll3Q3VMcTA4TXhWNmtEZ056SktHYmxXSlAxX2lCVjJRS3pNS1Z3?oc=5",
-     "source": "Kooora",
-     "time": "2026-12-17T22:24:35.000Z",
-     "seen": "2026-12-18T00:56:50.019Z"
     },
     {
      "title": "في غياب صلاح.. طرابزون يخسر أمام رد ستار ويتأهل مباشرة لثمن نهائي دوري المؤتمر",
