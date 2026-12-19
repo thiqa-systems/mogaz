@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:38:30.518Z",
+ "updated": "2026-12-19T13:48:31.213Z",
  "minute": [
   "تراجعت أسعار الذهب في السوق المصرية مسجلة أول انخفاض أسبوعي في ديسمبر بالتزامن مع ترقب أسعار الدولار في البنوك.",
   "يشهد السوق العقاري نشاطاً يشمل الاستعداد لمعارض بخصومات ومطالبات برلمانية بتنظيم السوق ومراجعة عقود الإيجار المنتهي بالتمليك.",
@@ -11,7 +11,9 @@
   "at": "2026-12-19T13:28:31.216Z",
   "model": "gemini-3.8-flash",
   "key": 1,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-19T13:48:31.213Z"
  },
  "markets": [
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47192,
-   "change": 3.26,
-   "asOf": "2026-12-19T13:38:28.000Z",
+   "value": 47229,
+   "change": 3.34,
+   "asOf": "2026-12-19T13:50:01.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2110,6 +2112,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "جامعة طنطا ترد على الشكاوى المتداولة بشأن كلية التربية: الاتهامات لا تعني ثبوت المخالفات",
+     "url": "https://www.cairo24.com/2550447",
+     "source": "القاهرة 24",
+     "time": "2026-12-19T14:42:44.000Z",
+     "seen": "2026-12-19T13:48:31.213Z"
+    },
+    {
      "title": "حقيقة امتناع محطة وقود بالبحر الأحمر عن تموين سيارة وتعبئة جالونات لبيعها بالسوق السوداء",
      "url": "https://www.cairo24.com/2550429",
      "source": "القاهرة 24",
@@ -2139,25 +2148,46 @@
      "seen": "2026-12-19T12:58:31.045Z"
     },
     {
-     "title": "قتل ابنته و3 من أفراد أسرة طليقته والدفاع يرد المحكمة.. ماذا حدث بجريمة 15 مايو؟",
-     "url": "https://www.elbalad.news/7223000",
+     "title": "تصاعد الضغوط الاقتصادية.. قفزة بنسبة 10% في حالات إفلاس الشركات البريطانية",
+     "url": "https://www.elbalad.news/7223009",
      "source": "صدى البلد",
-     "time": "2026-12-19T13:38:29.000Z",
-     "seen": "2026-12-19T13:38:30.518Z"
+     "time": "2026-12-19T13:47:50.000Z",
+     "seen": "2026-12-19T13:48:31.213Z"
     },
     {
-     "title": "الرئيس السيسي يتابع جهود توطين صناعة الطلمبات وفق أحدث معايير الجودة العالمية",
-     "url": "https://www.elbalad.news/7222983",
+     "title": "بالأرقام .. بيراميدز يغرد خارج السرب والأهلي يطارده.. ماذا تكشف أرقام الدوري المصري بعد الجولة 11؟",
+     "url": "https://www.elbalad.news/7223015",
      "source": "صدى البلد",
-     "time": "2026-12-19T13:38:24.000Z",
-     "seen": "2026-12-19T13:38:30.518Z"
+     "time": "2026-12-19T13:47:27.000Z",
+     "seen": "2026-12-19T13:48:31.213Z"
     },
     {
-     "title": "رئيس الوزراء يتفقد مدينة نور للتعرف على عدد الوحدات السكنية بالمشروع",
-     "url": "https://www.elbalad.news/7222969",
+     "title": "120 ألف شقة تستوعب 700 ألف نسمة.. مدبولي يفتتح مدينة «نور» بحدائق العاصمة",
+     "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNdE5MUHIwSFppQmp3bEx1TkVDNGNNZzFMRFhEOHZlYm1PMktOUzNHSFJUWVA4amJhcE1oY1hjSWFFdk9TWmxPaTQ1ZHBVODg2cXYyTmg5R3lQcTJRN08tbE45bEVISi1OR2NEbGQ3cTlFRzgxZlJfVmtMTWxJdnFGZU01dS04V3JmUmlyNUlGeTZVWlVaTG5nNXRnXy00NkR2a013Tzh2OHgzblB4MUgxdHVyY0EzZWYwSWgzX012S0dRZDEtQmNGSjNVVUlFNnVvcExEaHk1RXdlN0h2RzczLWZGNUlfQ0JxTzVGa0VlNXhpdHhnU1lxeXAxZnRMaFNXQ3pYNl85TldLVEx0RlFCSE9tVWNsQ1FhNzlUMDJWZUJrNXd0V0owdWlwSmlla1VFeW1Md2VkRGlCY0ZPWjZ4YkZseEdWbzlZOFl1S0pZY295bTllVUwzdXk5ZW12WFBQcGt0amRBWnhCR0JzY1BUNXhGdm9jVEE3QWV2cUxaTGFCRExOa2IxaWxGY2ZmMmwtd3QwRW5CMl9KcDVKZzFhTkpZNG03UmhfTEZQMVNnT1RjaHdVSktzdGR0ajd1WktFTS13UXlZMzVGaVlxQVFPRTFlNlFJM0tzV1p4U015bWNxZloybEh5a2N4VzFfUVpmc2F6V3RBazNreGpFSmtF?oc=5",
+     "source": "مبتدا",
+     "time": "2026-12-19T13:47:08.000Z",
+     "seen": "2026-12-19T13:48:31.213Z"
+    },
+    {
+     "title": "رئيس الوزراء يتفقد مصنع للأدوية بمدينة بدر",
+     "url": "https://www.elbalad.news/7223039",
      "source": "صدى البلد",
-     "time": "2026-12-19T13:37:10.000Z",
-     "seen": "2026-12-19T13:38:30.518Z"
+     "time": "2026-12-19T13:47:00.000Z",
+     "seen": "2026-12-19T13:48:31.213Z"
+    },
+    {
+     "title": "مدبولي يتابع تنفيذ مشروع «ديارنا» للإسكان المتوسط بمدينة بدر.. 468 وحدة سكنية بمساحات متنوعة",
+     "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxNWkdjc2ZlXy1qZk5RS0c5TjltUTJ6N04zRUNVSEZ1UGtoV2pEVk84M1JzcnhJZUwzX2xaSEtyR09ZWmoydEdRM3RqcDJzRGdsVkxyZG9mNXdNel82SGFCZUtpV1E4WDgzaDJMUTYwU3F4bzJYLW11STgybjkxU1lKeXZOdnRBX29jenFuZEpBU0ZFdVJtaWszM3BOeVhuX0FXX2hwTlVIdzN5TVNyYTR3amgxQ2pFNkFGbGNIY1loU20yanc5ZGpmZlYzcUNYS2xFeXRmblhFTWZCN1dQbGVodUlJZkxoLUNTZFBLUlQzZHNySUtwR0d0MEltaEFaeVd4MF8yUGZHa29JeU9VTjU4Z2FHX0diMEEtUVBUanpoSVJyRFE1OW9nQVowRjR1cGdMakQ3RHlvV1p1bVdpbTRQcHAta29fSzcyNTFrWG5McEllbWZ2NHlXUlJfVGJ1MEZEMk1aVmdGMjFyaXZTWUs1dFRoTkNGdTVaT0RnTUZ4Z1RXOFJLMnRPekRsRFFCY0lEVEg1V3F2alJoR0k0cElDM0RQSmNETTZOY0drLTZR?oc=5",
+     "source": "عالم المال",
+     "time": "2026-12-19T13:40:43.000Z",
+     "seen": "2026-12-19T13:48:31.213Z"
+    },
+    {
+     "title": "صور..مدبولي يفتتح مدينة \"نور\" بحدائق العاصمة والمقامة بالشراكة مع القطاع الخاص",
+     "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxOekZSRlZFUXRrQU91cC1Da2VjWVVrT2JQLUE3Zmhra001cG5Gc1FwT3BHUnZXNXpibC1fY3Ztd0Y0Nml3cjR5ekI4dVhtTklZVXYwZDUyMEdCMkFlU2ZUZ3ZrYWl3UjFvaERMSEdHSkRmOElvQkVXRzkzYmtLZC1XdXd5SWRSWXVLS2V0Uk1wa1JZSmFIZjFDY2hwVU5ISXBfS3J0WmZCTDhZdEJ1Wkt2WHhKNTVhcnBZN212NmVKWjFoSFZEQmtWbVBJWlB1NUlaQ0pFNXR3aEhZSUpFaU0wTkJVRzJpYVQ3OHlESmZGbHJxN2JtS0Z3Y0c2OU5MWXhLdGxnUE93UHJrNGNoRGxGTTZhYzZBZG5ON2hFY1JwTkc3dVlQdDZVV2xsM1NRcm5oeVRVTVNvcW1rd2RCVENoUHFZMHp3VTVXUzQ2VHhkdTc5ajBHMkFBOUdvWnNpUUJnYTV4VF9mUjM4aGJjN0tuc2ZPcTRGYmNITzV1RWpueWwtYXBYZ0JvX0Z0THczOEt2MGQxaXE4UXNXSHVNMWdHeTJkQWprYUUxUC1UVVN5S0laMGtIazdoc0pwQ0FCakJmeks5dDVfN2gwdEc1clAwREQ3WllBdmdreVhOcjZDSDNfWFRRSlpQV0QwLVZVdkJSRG5FZjVnOE1ydDhfbzdwM0NrbkVXRFRLc053Q2tacnFCV3c5TWpKYzNuMUVETkNCRTZEMWtoN0hzMjdSRzBXYzlxbENBMWRlXzR3dFVaS3hJcWNXMTZaQUpvVVVLNDJac0VCLXNHRHZ6bEh3UlplWkoxU2ZNUFQwYmcw?oc=5",
+     "source": "الهيئة الوطنية للإعلام",
+     "time": "2026-12-19T13:39:00.000Z",
+     "seen": "2026-12-19T13:48:31.213Z"
     },
     {
      "title": "مؤتمر صحفى لرئيس الوزراء بعد جولته فى مدينة بدر وافتتاح مدينة نور",
@@ -2179,35 +2209,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-19T13:29:00.000Z",
      "seen": "2026-12-19T13:38:30.518Z"
-    },
-    {
-     "title": "منال عوض: ندعم المبادرات المجتمعية لحماية البيئة والحفاظ على الموارد الطبيعية",
-     "url": "https://www.youm7.com/story/2026/12/19/منال-عوض-ندعم-المبادرات-المجتمعية-لحماية-البيئة-والحفاظ-على-الموارد/7660980",
-     "source": "اليوم السابع",
-     "time": "2026-12-19T13:28:00.000Z",
-     "seen": "2026-12-19T13:38:30.518Z"
-    },
-    {
-     "title": "مدبولي يتفقد مصنع «المستقبل للأدوية».. إنتاج 80 مليون وحدة سنويًا",
-     "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxOeGxOZGs5X3NTM09VT1FVNzhicFZfdEhYekNMN2tCcU9mRVJ5VWpoOW5idzdUN0pmVnN1NUxoYTlnSnVvTnhJbGNXYmc1c0xxWFl1VlJNRmtuNG13UGI1U1hpeTFMNUpfWG16UkxFNHBzQ3FQanFtVk9kR0tVekYxUGNzRUQxX1kyQjRyTHpGS3RwZTdkY2lzdFRRSXBidVozdFBiSkIya2VpZVZKbTZNX3pIUDRLRzhzTDUyY0tKa2p2MkZPQ1ZWTElxZHptbjJkem8xbWtKUFloODBfc0l1UXphbHFtSFZ5Z2lqVWVhSVZOOWhNb1o4OC00bXJOVHpNUWJKRl9zZDM4WWpsT0NWZ0dLcGR4Q0NLS1ZhODFLMXYtSEZUVUJPZEVpaTJZTHc1WmdWSHdvNWlJWDEwQlRTYnd1WmtuaVd2eHdCQ3BJelRkSC1MSGlBakFwRzRlTEJSaTNJSUZ0aXdfTnlFaF9QOGgwMzRqaUFsWlR6N2tkRDRSQktjSFRWVXNnV284Nk90VENXd1oybGxrU2thNkpqdTQ2bTZVYXpXNndLZXg0b3R3SE1PT0dITV9BSHhvYWl0NWZMZWNSa001VWcxc29UOFhNSVVIZmlVVHItVnBpRmFXc0RVMmZwQk1YR2hVT29IdmFwS0dtMUNPT2FDZVROaWxyU3FvQVRIVndDLUFR0gGTBEFVX3lxTFB3ZjcyRU1udk9mR3ZNZ2RZcWFHXzRjbF9ubkdYUGd3TERCREE4Z2VKc3BRZFJNMS1XTTc0NmFCTVp2Vk1nVmtRUGUzWm1ER1dzdWJvejdwR1NsWVBQdDRPNmV4YWpTWEdSc1lWWGNYS0lETGpXek92SUxLZ0ZlMk1oX2VaTVZzS0JOX0NEWl9td1hhZkt4SHdSTnY0ekpGNnBVMndUWUhOQTk0Q2JIU2YydW5hanJlU3dHbzViUU96WEptVTdieWJDWXZoeURJYVpWRjFsRmNfQmxfVm1pUXNtY3JTakptNnhCd2tQWFNQakxiZThHaVZWWlBabGpZWUxfazllbnVYVkt4SHRzdTdhRlQ1WV9wOUhfOGhEV05fSk9vX1A1TzJ3TEZZWlpvdVd4NVd5aUZNZXNvSVJLazUyOHJseUF6Si1ueXhjRGEzNDMwVFpaaGxwaWJZalBscXdHaXJXSU42OFJjTnB4RGZkSWJ2ZUlQbVl2d0ZuOVdtVlJwVWJiT09pOTRxWk14dUhRYlhsOEdlZ3dKTEc1UUtTN3BQWmU2bGJWWkNxcFBhQUVGZ3pKYzRWYlQwMkhqRDhxQ2lPTGtrZXRNUW1LbDRaWWR2RFlscHUzX3ZxUUZaRUF2eGE4UFJOcmNBdzF0dEZva1ZfQ0k1QWI3c2NPQXFCb3dtRzluUzNVcVpjQ3BnS1k0Yw?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-19T13:21:11.000Z",
-     "seen": "2026-12-19T13:28:31.216Z"
-    },
-    {
-     "title": "مدبولي يشهد افتتاح مصنع \" ماكرو 2\" للمستحضرات الطبية ويشيد بالتوسعات الصناعية",
-     "url": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxOaXFYX1VrUE5ub1N1d3d3U21SQVJxcWdpOFM0UkNRWG94TU9maTBNTV9VVUJ5NUVvNjVDRXA1cE56SDRpVFk5UE8ycW9DTzViOVRrTVZZNDJ0VnlwdUlkT25FTTZNNWJ0X09Zd0lVZ1dUX1NjeUVHaFd5WmI2T3hvYTF0RjNweXZZLUNRYlByX01NYTNXbnZKZUJORHkzT0pQZGZXYXZESkFKcVlSYWsxUzdPRTJ0QkU0YXdGMGJic0lJYnhDTklGVlJvMUFvcVVtUzhjY3J2SEVjc0EtZ3NuMUtTVjU3c3lQdk52b216YzJzT3R0ZWZpNW1YNDc0MzhhRFRaWG13V200MHI5dVlsN2dzTWpCLXJGUkVuY3lGLU1yb2RhbUxJQWsyUFBXcUQxNjI1TUJPdUtTNlMxeUd3WHpDd1hncnl4UGtLTm8tMjNpYnM2dHFGdm8zQnZjb2ZfWThwdVEyVTZnZVZOV21RR3h5bktySmpMZVA2elgwTjhuLU5jdk5uOUhEX2Y3U1lGYnpVbkoxWGlFWlppWk1zeTVEQVVBVHJUVW0zbXBxYm5NTUlHa0IxMzFQQTdhVng5Q2pZdGhCRFVKQlpSaWtLbkZqNXlCOURZNkR6ZVJLRlBiSWpkWEtMZ3BlZTd6MXhrRlZDU0h4RGtBZ0haSHNPUmg5YzFZeEhhWXl2U0lKaHdSTXVaOENSNTZyaDZKaTVycEU3Q2xHaC1BSFREUlZGX0ZXRHBxSTdDWnMyamJKVS01ekJQQjZNT2toZUQyajROYkR0ak5oQVJnTHNsam9EeVl1bw?oc=5",
-     "source": "الهيئة الوطنية للإعلام",
-     "time": "2026-12-19T12:36:00.000Z",
-     "seen": "2026-12-19T12:58:31.045Z"
-    },
-    {
-     "title": "رفع الطاقة الإنتاجية إلى 30 مليون وحدة سنويًا.. مدبولي يفتتح خط إنتاج جديدًا بـ«ماكرو جروب» في بدر",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5LQmRheUxCQ0VtVDBaMUpnMTlGbnYzLTZORUJydjJSeHEySXc2ZzEzLTZlYUhCSEUxRUtmUjBCR0NwWmg5dUE?oc=5",
-     "source": "القاهرة 24",
-     "time": "2026-12-19T12:34:20.000Z",
-     "seen": "2026-12-19T12:38:30.549Z",
-     "impact": "يفيد المستثمرين في القطاع الصناعي بمتابعة نمو الطاقة الإنتاجية المحلية وفرص التوسع لشركات الأدوية والمستحضرات."
     }
    ]
   },
@@ -2216,7 +2217,28 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
-     "title": "الخارجية الأمريكية تهدد بترحيل آلاف اللاجئين الصوماليين من الولايات المتحدة",
+     "title": "سعر الذهب اليوم السبت 19-12-2026.. عيار 21 يستقر عند مستوى 5800 جنيه",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fazZJbXdyNmRiYTMwREhfMjliOElkOEhuTkkwcHFlUjVqbmEwazdtaUFITl9sQlo0NE1EVXhuaTZ4Q2dtZkZWQ0MyclJ4QmR6OXNpeFh0UEdTSDJvZUNz?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-19T13:38:00.000Z",
+     "seen": "2026-12-19T13:48:31.213Z"
+    },
+    {
+     "title": "أحمد عز: استثمارنا في «الدخيلة» كان تمصيرًا عزز قيمة المال العام",
+     "url": "https://alborsaanews.com/2026/12/19/2014636",
+     "source": "البورصة",
+     "time": "2026-12-19T13:25:54.000Z",
+     "seen": "2026-12-19T13:48:31.213Z"
+    },
+    {
+     "title": "استهلاك الكهرباء في الصين ينمو بأسرع وتيرة في النصف الثاني",
+     "url": "https://alborsaanews.com/2026/12/19/2014631",
+     "source": "البورصة",
+     "time": "2026-12-19T13:18:03.000Z",
+     "seen": "2026-12-19T13:48:31.213Z"
+    },
+    {
+     "title": "الخارجية الأمريكية تمهد لترحيل آلاف اللاجئين الصوماليين من الولايات المتحدة",
      "url": "https://www.bbc.com/arabic/articles/c920x0kenndeo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
      "time": "2026-12-19T13:12:07.000Z",
@@ -2237,6 +2259,13 @@
      "time": "2026-12-19T12:59:25.000Z",
      "seen": "2026-12-19T13:08:30.657Z",
      "impact": "يفيد المقبلين على الشراء أو البيع في رصد اتجاهات عيار 21 بعد خسارته 135 جنيهاً."
+    },
+    {
+     "title": "10% ارتفاعا في حالات إفلاس الشركات البريطانية وسط تصاعد الضغوط الاقتصادية",
+     "url": "https://alborsaanews.com/2026/12/19/2014621",
+     "source": "البورصة",
+     "time": "2026-12-19T12:48:56.000Z",
+     "seen": "2026-12-19T13:48:31.213Z"
     },
     {
      "title": "سعر الدولار أمام الجنيه في البنوك المصرية (آخر تحديث)",
@@ -2262,14 +2291,6 @@
      "impact": "يعد محدداً أساسياً للأفراد والمستثمرين في مصر لتقييم تكاليف السلع والخدمات وتخطيط المعاملات المالية والتجارية."
     },
     {
-     "title": "رئيس الوزراء : الدولة تولي اهتمامًا بالغًا بالتوسع في مشروعات الإسكان المتنوعة",
-     "url": "https://alborsaanews.com/2026/12/19/2014611",
-     "source": "البورصة",
-     "time": "2026-12-19T12:17:57.000Z",
-     "seen": "2026-12-19T12:48:30.999Z",
-     "impact": "يوضح للمواطنين والمطورين استمرار الدعم الحكومي لتوسيع مشروعات الإسكان وتوفير خيارات سكنية متعددة."
-    },
-    {
      "title": "سعر الجنيه الذهب اليوم السبت 19 ديسمبر 2026.. اخر تحديث",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41X3R3Tkt4OEVHN0JRSmFwUnBlUVpkS3JIVHVPZWhXQTdWZnlGaWh0NWo4d2picWI2c29oTEx2MUdDQXBwSmF3?oc=5",
      "source": "صدى البلد",
@@ -2285,33 +2306,12 @@
      "seen": "2026-12-19T13:18:30.460Z"
     },
     {
-     "title": "شل تبيع أعمال التنقل والخدمات بمحطات الوقود في فرنسا إلى دي سي سي إنرجي",
-     "url": "https://alborsaanews.com/2026/12/19/2014604",
-     "source": "البورصة",
-     "time": "2026-12-19T12:00:23.000Z",
-     "seen": "2026-12-19T12:48:30.999Z"
-    },
-    {
      "title": "اعرف سعر الدولار بكام فى البنك المركزى المصرى اليوم السبت",
      "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPSEtlcjJUUVdEZ3lvbml5bjZzWHBfaUpiNENXQkh6QVA0b3VBTjduUWxLaXhRamRzLVZvdVlqSWhtZ1NFeHZnUDc2M2FRMEFiOEstd1owVUZIbWFreHo1UDc3N2U4WW9nX0RuNGM1akxydXlySGJfRDg1ZXAxOGZDNzJVZU1fUWNJckc2dHNOc0tHRTNXQ0E3aGJGLTZEWFkxOWVMTURnNTNpVnhYY3l2V0dfYlNyWGhraTEzOUhpRGRRanJkRVN1Z05ZN1F3aDFhMHZlbzM3MDFPYmpIb3BEWXRKOW5Qa19teEhkZmtjMTU1Y2NvVmxLMFk5RjlaOHdxVEtyLUJQcEF0WVBpbWFQLXlUR3JLZ1pETzIzUl9KUDNiNHlLRjV0cjc2UjJDUG1yMkxGTWp1V2RFczRkTWZWYWlnaUkweGRmQXJiUEt5ZFBxekN4OEpJQ3RQbEJGU2owWkpEYThDNjdaa0YxV1FZYzV6aEtXSFM1bVZtejduV1V0TzJlbUhmSzNmLVE4UkVGTmJ0cjJUbjVQbnRSQTdVWFlmVmwyVFFRMGE3V2xpY2t4Z25rd3dfdHFneGxnS19JRnBJOEVVY3JaVGVYTjNsVENJdXBGNVgxaFB4QkRlWkpvQ2hNREdz0gHiA0FVX3lxTE1aUnBIZ1pBOTQ5eWg3UkMyM0lZcmRYSUVHYld4VHlSdmVoM2VOUlk5cDBaa2VpV2N4a1EtYVU2RkhsZF9rUTVMVjRFZUUyRkt4cFRreHFCbGlEdnlVSWkwbkJlczlzekVxWGhEZUs2anFoNjVydmhpcEt3R2xOQ2FnLVpBcE5qb3dnQzBnenY4NFZCczJqTFdnZ0k5UTRzRjBxTVRfM1JhYzVnbFJqdnNpYk1Sb2E1NmlySGRNT1d0RlJpREVlRVpFOGFxMGdJUFZCN2RTMy1pdUhOc2F0OWZaMWMwYkVQSzE3dXprVXBWY2pKcGNZWElWWXRyM19oSHlMM09QMWF3RFY0cXJHRGF4R0VydHc1Q2M2NnVZWFU3SURBMHVCUS14dHJBa2FtVlQyVFVXWlkzUFVEcmY2VW9ubWJHWFNSalBNamxncTJJYVZvTGJsS3BianNPT3NvNktLVjV6RUhJQkdxMmtPM0VkU0x5aEtmSFA0Yml6ZWctSGliUXI5V1VvQkM0RWh2U2tLVVpaYmdia0NpUEprWVBWX2VJT0VwZ3cyU0lfSU55cklZdnpwNklmejZhMnJOSnR1Mjg2M3NacFcycml5TEJHU3JHZGZEdTVhVXgzUURmb1RB?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-19T12:00:00.000Z",
      "seen": "2026-12-19T12:08:31.142Z",
      "impact": "يهم الأفراد والمستثمرين لمتابعة تسعير الدولار الرسمي في البنك المركزي لما له من تأثير مباشر على المعاملات المالية وتكاليف الاستيراد."
-    },
-    {
-     "title": "استقرار سعر الدولار أمام الجنيه بداية تعاملات اليوم 19 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPeFUwamRiZXlHTVl6T0ROQjJCWW5wRFRJMlZoYTNfTGc2ODhhMk5lcnIxV0VNWlNtSFRyQWhxb2xXbVNlZXpmUWZvc1psd1dONC1HdDBYZlZfRkRZVG9lMUl3R3lQc0pBd2ZrMkI5bHljbVpiT1N1NU9tLWNiZmpZd0NFRXJ6Q3M0UkpwQ25sOW9BaUl6c1FlVnU2bTA2UThTS3dSLVplQmNjWHdBX19UOFl4Z0p5TFUwblZWZHk0Q0h3SVUxTXRiUGs4WXFwbUl3SFp3TFlfOThqY0VpUEFYSEtkOVBId2h6c0hHeW1ybENfZmtrMmxtSW5IdHVkSkpRZjE1WFp5VmlIbWV6OUo2WlhySnRTZjlNQ3JrMjhkeGdwZWhvUmJqS3JMRkNPSEJuWXJHNHdLaFZWaUhjUzIyNE1PbzgwU2xjcWxhcjAyU3lkRlNxRG9YZVl0MWV1UFBPZm9LVG1ab3hpcUd0eVB3bk5KbW0wNGM?oc=5",
-     "source": "بوابة أخبار اليوم الإلكترونية",
-     "time": "2026-12-19T11:56:37.000Z",
-     "seen": "2026-12-19T12:58:31.045Z"
-    },
-    {
-     "title": "استقرار أسعار العملات العربية بداية تعاملات اليوم 19 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPd0JBdkc1dkRWcU8yNk96V3lvTmQxVUFxc0h1VDhud2pyVjEta25wMjVSMzREeUJ6Rl9zdWROOXd6SDZjejh5VHh3SUo1UHR0RGpRLXNCX0hQSHk5Ql8zVFQ5N205ZGQ2dFF6dFRiZk9tNGpnRXdVRmJSNWdIR3RLcTVXRXlvbUlYUi1LMi1ZcVpHTVBPWDRibVduY0pSc1o5TGJHNVdFTnczenM3dDU3OHVNZ0hhZll4dTBYM2tQVUNGRmpBRXlLWWpEMzZNeWRqV3BXT1Bra3JzY29IZDRBZ1kyNTI4X1hmSlFxTVVYVEJLR2JsUzJKY0hmbTFJSlE4UHJBdkhMNFBfY0UwWGRXQWloRFU4dnpneW1XS05zRlpjRHdKdmdDSXNjMWhoOWU4WEJxWXczQ1ZZbUtkQ2N4LVhUbThlb1RRNlhWVF9qYUtkaVY0Zmw1YUZzR1VLSEZZRk10VDN3R3BwM1Nva1dRQVVIWjgxcVNBeGNSRURR?oc=5",
-     "source": "بوابة أخبار اليوم الإلكترونية",
-     "time": "2026-12-19T11:56:37.000Z",
-     "seen": "2026-12-19T12:58:31.045Z"
     },
     {
      "title": "استقرار سعر الريال السعودي بداية تعاملات اليوم 19 ديسمبر 2026",
@@ -2653,6 +2653,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "تقرير: إسرائيل مستعدة للسيطرة مجددًا على قطاع غزة إذا لزم الأمر لنزع سلاح حماس",
+     "url": "https://arabic.euronews.com/2026/12/19/even-toy-guns-report-israel-ready-to-reoccupy-gaza-if-necessary-to-disarm-hamas",
+     "source": "يورونيوز",
+     "time": "2026-12-19T13:43:31.000Z",
+     "seen": "2026-12-19T13:48:31.213Z"
+    },
+    {
      "title": "الإمارات تدين بشدة استهداف الحوثيين محطة كهرباء بجازان",
      "url": "https://www.skynewsarabia.com/middle-east/1912350-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A8%D8%B4%D8%AF%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%85%D8%AD%D8%B7%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%A8%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
      "source": "سكاي نيوز عربية",
@@ -2710,14 +2717,6 @@
      "seen": "2026-12-19T12:38:30.549Z"
     },
     {
-     "title": "إيران تحذّر من خسائر بشرية أميركية أكبر في أي حرب جديدة.. وتتوعد ملاك السفن وقباطنتها في هرمز",
-     "url": "https://arabic.euronews.com/2026/12/19/iran-warns-of-greater-us-casualties-in-any-new-war-threatens-shipowners-and-captains-in-t",
-     "source": "يورونيوز",
-     "time": "2026-12-19T12:22:30.000Z",
-     "seen": "2026-12-19T12:28:30.257Z",
-     "impact": "يهم قطاع التجارة والمستثمرين لمتابعة أي تداعيات محتملة على حركة الملاحة في مضيق هرمز وتأثيرها على تكاليف الشحن."
-    },
-    {
      "title": "منظمة \"برو أزول\" تحذر من سحب الحماية من اللاجئين السوريين في ألمانيا",
      "url": "https://www.dw.com/ar/منظمة-برو-أزول-تحذر-من-سحب-الحماية-من-اللاجئين-السوريين-في-ألمانيا/a-80266032?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
@@ -2732,7 +2731,7 @@
      "seen": "2026-12-19T12:38:30.549Z"
     },
     {
-     "title": "مباشر-فرنسا: استنفار أمني قبيل انطلاق الاحتجاجات ومخاوف من تجدد الشغب خلال موسم تسوق عيد الميلاد",
+     "title": "مباشر- الاحتجاجات في فرنسا: استنفار أمني ومخاوف من تجدد أعمال الشغب والنهب",
      "url": "https://www.france24.com/ar/%D9%81%D8%B1%D9%86%D8%B3%D8%A7/20261219-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D8%B3%D8%AA%D9%86%D9%81%D8%A7%D8%B1-%D8%A3%D9%85%D9%86%D9%8A-%D9%81%D9%8A-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%82%D8%A8%D9%8A%D9%84-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%88%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D8%B4%D8%BA%D8%A8-%D8%AE%D9%84%D8%A7%D9%84-%D9%85%D9%88%D8%B3%D9%85-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF",
      "source": "فرانس 24",
      "time": "2026-12-19T12:09:51.000Z",
@@ -2969,6 +2968,12 @@
    "ai": false
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "citizen",
+   "feed": "www.bing.com",
+   "error": "no items"
+  }
+ ],
  "marketErrors": []
 }
