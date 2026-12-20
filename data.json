@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:09:54.852Z",
+ "updated": "2026-12-20T01:19:55.196Z",
  "minute": [
   "شهدت الأسواق المصرية استقراراً في أسعار صرف الدولار مقابل الجنيه، مع تسجيل الجنيه الذهب 46320 جنيهاً ومتابعة أسعار العملات الأخرى كالريال القطري.",
   "أكدت الحكومة المصرية تجاوز عوائد الشراكة مع القطاع الخاص 100 مليار جنيه، بالتوازي مع الإعداد لقانون اتحاد المطورين العقاريين وتأكيد ارتباط التطوير العقاري بأكثر من 100 صناعة مغذية.",
@@ -10,7 +10,9 @@
   "at": "2026-12-20T00:59:55.030Z",
   "model": "gemini-3.8-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 503; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-20T01:19:55.196Z"
  },
  "markets": [
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46986,
-   "change": 2.81,
-   "asOf": "2026-12-20T01:09:59.000Z",
+   "value": 46948,
+   "change": 2.73,
+   "asOf": "2026-12-20T01:21:03.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -244,7 +246,8 @@
   },
   "sources": [
    "بانكير",
-   "eldyar"
+   "eldyar",
+   "صدى البلد"
   ],
   "auto": true,
   "items": [
@@ -2136,15 +2139,15 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-19T23:15:09.007Z",
-   "articles": 2,
+   "at": "2026-12-20T01:21:08.051Z",
+   "articles": 3,
    "items": 6,
-   "changed": 2
+   "changed": 0
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-19T23:15:14.375Z",
-   "headlines": 64
+   "at": "2026-12-20T01:21:29.239Z",
+   "headlines": 21
   },
   "aijobs": {
    "ok": true,
@@ -2159,6 +2162,13 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "اليوم، أولى جلسات محاكمة الباحثة مونيكا حنا بتهمة سب الدكتور زاهي حواس",
+     "url": "https://www.vetogate.com/5794854",
+     "source": "فيتو",
+     "time": "2026-12-20T02:12:05.000Z",
+     "seen": "2026-12-20T01:19:55.196Z"
+    },
     {
      "title": "الأمن يكشف تفاصيل العثور على رفات جثامين مقبرة مفتوحة بالمنيا.. انهار سقفها وصاحبها تعهد بترميمها",
      "url": "https://www.cairo24.com/2550799",
@@ -2195,11 +2205,11 @@
      "seen": "2026-12-20T00:59:55.030Z"
     },
     {
-     "title": "خلع في صابونة الركبة وقطع كامل بوتر الرضفة، إصابة مرعبة تهدد موسم ماريو جيلا مع ميلان (فيديو)",
-     "url": "https://www.vetogate.com/5794937",
-     "source": "فيتو",
-     "time": "2026-12-20T01:54:32.000Z",
-     "seen": "2026-12-20T00:59:55.030Z"
+     "title": "«الغيرة مطلوبة» .. أحمد دويدار يُوجّه رسالة نارية لإمام عاشور.. ويُطالبه بالاقتداء بنجم الزمالك",
+     "url": "https://www.elbalad.news/7223749",
+     "source": "صدى البلد",
+     "time": "2026-12-20T01:19:22.000Z",
+     "seen": "2026-12-20T01:19:55.196Z"
     },
     {
      "title": "تكريم الأم الكافلة والآنسة وزوجة الأب في الأم المثالية2027.. تفاصيل",
@@ -2218,13 +2228,6 @@
     {
      "title": "كيفية التخلّص من المال الحرام.. اعرف التصرّف الشرعي في هذه الحالة",
      "url": "https://www.elbalad.news/7223733",
-     "source": "صدى البلد",
-     "time": "2026-12-20T01:00:00.000Z",
-     "seen": "2026-12-20T01:09:54.852Z"
-    },
-    {
-     "title": "مواقيت الصلاة في أسوان اليوم الأحد 20-12-2026",
-     "url": "https://www.elbalad.news/7223725",
      "source": "صدى البلد",
      "time": "2026-12-20T01:00:00.000Z",
      "seen": "2026-12-20T01:09:54.852Z"
@@ -2483,7 +2486,7 @@
      "title": "عاجل.. براتب 8000 جنيه.. وزارة العمل تعلن عن 17 فرصة عمل للشباب",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9DWE5aZjlsdzBmTXp2NkwwQ0plQTEwR0JKRmlwemFZZ2xud1NFLVlVSDNVZ3JNNDctNVQ2YzlLcmpBZ3Mx?oc=5",
      "source": "جريدة الدستور",
-     "time": "2026-12-19T23:45:06.000Z",
+     "time": "2026-12-20T01:15:06.000Z",
      "seen": "2026-12-19T22:19:01.684Z"
     },
     {
@@ -2985,10 +2988,10 @@
     },
     {
      "title": "كرة سلة – موعد مباراة الأهلي في نهائي بطولة إفريقيا للسيدات",
-     "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQT1pWcl92LUM5NkFzUUpTbzlzTG1FZU1WRXFVTjJzaHo0aW1RUUg3R3BiTzlYX2R5M2MwUFRwV2ZXYW1sZnk4cUNjeFJ3WVlPdEYydGEzMnRTakd5cGdmMWhyS3BPUXctdE1xcXdUT2xJTmtkYkVMbWQwOTlKN2J3aXRXZ1paWHZaV0JraTIwZ0VfSGk2Y21KUkFEWWNBYXkxM0pSWDdfdlJQcExjbEFTdGhBVnRSd3g2Mms1RDJZY1dJQ2NzMEtFNHhNcmcxaXJKTUg2clFfeVlINUIyMW1SMzBYMGwxRWc3bFRQbE5LaEN2b3JlbXNpRVdkMXZOaWw3dUtUU2hQNmtPanBKdHJ5bmlfVy1aZndlS0pIZWlLRDF1Y1d5Vy1Hc3J5a2FYUG5VQWxKRHFFYVY0bGx5VGlndmNfM1BPOTZpX3RzUzZPUklhVlpKQzBFbVo0UkZIbHBJMzJMNzUxbjhXMnNZYTVqXzBoaHRoWHlIbldOd2p5QmtWemNVMWduQ285bTRqSWxNaGtZUVZQbV9BLWpGMV80ZHVTeVhlRUs5MGotQ1V1Q1k4SndFZlZwdWhQNjA1aEYxbjNZZjE2aVJiZWd5a2dpZEFRY2dkb05WVU9WNmVB0gHjA0FVX3lxTFBGQUpRTGhQd0gzVHhIUktRaGxHRWY3RldPU2lwZThKeEJFcXA5VXRuWDZnb2hLQk5NeDBQanZQckJpb2pPWTNhZEJzaFBxWlB1Y0RCLXZtQTNQY1V5T0dmaFlFbFVKVmlCRHJObEx2VWtGeFBnNFdxSVI5aFV4X0VCbEdsRkt2dE1BU285QXNjRDBzNU5KQjhkTFdXTDh0UmxiUXk2S1JjZjZ1Mm1EQWFhT0hGRWpxRTU4bGpXSURodnRaSXFZRXJYdWkyLXMyZDF0blBpRzFsdFVCQnNBZmY4QjFVTXlCU2dJRW9Oelcyc0ltbjFFMzZVVjdMaFFhelJ4Q0hvZ3M0c2dOczE1SEdXRnhDTDV3a1Z4UjdRa25BT2NjSG5VUnpZSWN1anV1T1hMWE9UN0RWRW1rcks4QzNqTURSSHZlQmZscFlGNlVxdVVHUzRXSWZlNlpmRmFidU1MbldoalJvWDBfcEtabk43RnY3WXRWS19lZjdCTUVNRlNtY21HN1ktZW0ybzVtdUV3Ym1GTzI4eVc0QnFBZnVBZWZ6bzhBaGVEeHFUdHo2eUphZVJaZWx3V05fd3hiNW83SDJ1TnA5UWlxSWZxZHdNTWliZF9uN0Q2NGtkaFJ5TnF4aw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sYlZCUmpwSk1qUk9tRFlKeHpFU3dPS1BtQ3AySVJKdzJ5UjhfUXQ0RVQzSkdqUXh3NmM3b0ZhZnAtdnN1WkZ1c1U5TnNNWU8x0gHjA0FVX3lxTFBGQUpRTGhQd0gzVHhIUktRaGxHRWY3RldPU2lwZThKeEJFcXA5VXRuWDZnb2hLQk5NeDBQanZQckJpb2pPWTNhZEJzaFBxWlB1Y0RCLXZtQTNQY1V5T0dmaFlFbFVKVmlCRHJObEx2VWtGeFBnNFdxSVI5aFV4X0VCbEdsRkt2dE1BU285QXNjRDBzNU5KQjhkTFdXTDh0UmxiUXk2S1JjZjZ1Mm1EQWFhT0hGRWpxRTU4bGpXSURodnRaSXFZRXJYdWkyLXMyZDF0blBpRzFsdFVCQnNBZmY4QjFVTXlCU2dJRW9Oelcyc0ltbjFFMzZVVjdMaFFhelJ4Q0hvZ3M0c2dOczE1SEdXRnhDTDV3a1Z4UjdRa25BT2NjSG5VUnpZSWN1anV1T1hMWE9UN0RWRW1rcks4QzNqTURSSHZlQmZscFlGNlVxdVVHUzRXSWZlNlpmRmFidU1MbldoalJvWDBfcEtabk43RnY3WXRWS19lZjdCTUVNRlNtY21HN1ktZW0ybzVtdUV3Ym1GTzI4eVc0QnFBZnVBZWZ6bzhBaGVEeHFUdHo2eUphZVJaZWx3V05fd3hiNW83SDJ1TnA5UWlxSWZxZHdNTWliZF9uN0Q2NGtkaFJ5TnF4aw?oc=5",
      "source": "FilGoal",
      "time": "2026-12-19T20:01:00.000Z",
-     "seen": "2026-12-19T23:49:54.780Z"
+     "seen": "2026-12-20T01:19:55.196Z"
     },
     {
      "title": "بوسيتش بعد فوز الأهلي: عنصر المفاجأة مهم.. ونتائجنا خير دليل",
@@ -3015,12 +3018,6 @@
    "ai": false
   }
  ],
- "failed": [
-  {
-   "section": "egypt",
-   "feed": "اليوم السابع",
-   "error": "The operation was aborted due to timeout"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
