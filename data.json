@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:49:54.407Z",
+ "updated": "2026-12-20T02:59:54.315Z",
  "minute": [
   "استقرت أسعار العملات الأجنبية كالدولار والدرهم الإماراتي والريال القطري أمام الجنيه المصري، وسجل شراء الدولار 54.10 جنيه في بنك الإسكندرية.",
   "أكدت الحكومة المصرية تجاوز عوائد الشراكة العقارية مع القطاع الخاص 100 مليار جنيه وارتباطه بأكثر من 100 صناعة مغذية مع الإعداد لقانون اتحاد المطورين.",
@@ -10,7 +10,9 @@
   "at": "2026-12-20T02:39:54.864Z",
   "model": "gemini-3.8-flash",
   "key": 1,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 503; gemini-3.8-flash key4: HTTP 503; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: The operation was aborted due to timeout; gemini-3.6-flash key4: The operation was aborted due to timeout; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-20T02:59:54.315Z"
  },
  "markets": [
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46619,
-   "change": 2.01,
-   "asOf": "2026-12-20T02:49:47.000Z",
+   "value": 46569,
+   "change": 1.9,
+   "asOf": "2026-12-20T03:03:00.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1246,7 +1248,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-20T02:29:55.165Z",
+  "at": "2026-12-20T02:59:54.315Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -2149,7 +2151,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-20T02:29:55.165Z",
+   "at": "2026-12-20T02:59:54.315Z",
    "arabic": 51,
    "total": 201,
    "errors": []
@@ -2160,6 +2162,13 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "الدكتور نعينع يقطع زيارته إلى أمريكا لمشاركة وزير الأوقاف واجب العزاء في وفاة عمّه",
+     "url": "https://www.vetogate.com/5794957",
+     "source": "فيتو",
+     "time": "2026-12-20T03:54:36.000Z",
+     "seen": "2026-12-20T02:59:54.315Z"
+    },
     {
      "title": "انخفاض أسعار الزيت اليوم الأحد الموافق 20 ديسمبر 2026",
      "url": "https://www.vetogate.com/5794750",
@@ -2182,13 +2191,6 @@
      "seen": "2026-12-20T02:39:54.864Z"
     },
     {
-     "title": "أفضل انطلاقة، الزمالك يحقق لأول مرة إنجازًا تاريخيًا في دوري أبطال أفريقيا",
-     "url": "https://www.vetogate.com/5794946",
-     "source": "فيتو",
-     "time": "2026-12-20T03:28:42.000Z",
-     "seen": "2026-12-20T02:29:55.165Z"
-    },
-    {
      "title": "اليوم.. فصل الكهرباء عن 3 مناطق بإدكو بالبحيرة والمعدية لأعمال الصيانة الدورية",
      "url": "https://www.cairo24.com/2550757",
      "source": "القاهرة 24",
@@ -2203,6 +2205,13 @@
      "time": "2026-12-20T03:09:50.000Z",
      "seen": "2026-12-20T02:09:55.040Z",
      "impact": "يهم المستهلكين لمتابعة جهود الرقابة التموينية في ضبط المنتجات الغذائية غير الصالحة للاستهلاك."
+    },
+    {
+     "title": "طلاب مدرسة الشهيد أحمد عصمت الرسمية لغات يحصدون المركز الأول في مسابقة أوائل الطلبة بإدارة عين شمس التعليمية",
+     "url": "https://www.youm7.com/story/2026/12/20/طلاب-مدرسة-الشهيد-أحمد-عصمت-الرسمية-لغات-يحصدون-المركز-الأول/7661630",
+     "source": "اليوم السابع",
+     "time": "2026-12-20T02:58:00.000Z",
+     "seen": "2026-12-20T02:59:54.315Z"
     },
     {
      "title": "روبيو: تقدّم في مساعي السلام بين إسرائيل ولبنان.. والتنفيذ يحتاج إلى مزيد من العمل",
@@ -2240,13 +2249,6 @@
      "seen": "2026-12-20T02:09:55.040Z"
     },
     {
-     "title": "تكريم الأم الكافلة والآنسة وزوجة الأب في الأم المثالية2027.. تفاصيل",
-     "url": "https://www.youm7.com/story/2026/12/20/تكريم-الأم-الكافلة-والآنسة-وزوجة-الأب-في-الأم-المثالية2027-تفاصيل/7660540",
-     "source": "اليوم السابع",
-     "time": "2026-12-20T01:00:00.000Z",
-     "seen": "2026-12-20T01:09:54.852Z"
-    },
-    {
      "title": "«مدبولي»: تريليون جنيه عوائد الدولة من الشراكة مع القطاع الخاص",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45LTVQVDM2Y1dGejRLanJQV3dHMFBkLWMwdnVQVXhSVkxWYnRjWGJ0Yndsd3Q3SUViUTAzY19SRHEzaFpFQTJkdXJOUnFwZHNkR2xZNFJGZXkwMVVSUDlZ?oc=5",
      "source": "المصري اليوم",
@@ -2266,6 +2268,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "عيار 21 الآن.. سعر الذهب اليوم الأحد 20-12-2026",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvZWMzV0c0MmlFWFNPTFQ5QlZ1M0VUYVYxU2dvR21yQkNVQU5ZTjBqZkM3a1hXWE9QMjJsVzRqYm9WMG0zc0RRQ0hmSDFjQ2VXaVBnRjJWeE5zMFpYTC1V?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-20T02:52:00.000Z",
+     "seen": "2026-12-20T02:59:54.315Z"
+    },
     {
      "title": "سعر الدولار مقابل الجنيه في البنوك اليوم الأحد 20 ديسمبر 2026.. استقرار العملة الأمريكية",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBzUzhCRmlVRlRKM3p2dlFlV2dXTDQ4SjZTRmtBLXlRZFp4QjNGOEd6UEpERWlDbmF3ekhkVTQ5ekFhZUs1?oc=5",
@@ -2364,13 +2373,6 @@
      "source": "BBC عربي",
      "time": "2026-12-19T22:47:57.000Z",
      "seen": "2026-12-19T22:49:55.150Z"
-    },
-    {
-     "title": "سعر الدولار أمام الجنيه المصري اليوم الأحد 20 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxNMTBpNDFlTER1Q2E5bkQxclhxb0FIZ2MzM2FNRHliSDctQzg0dTZNcDQwUGRDTVpVUzFsUmo5S0V2eE5jMTBCSV9uamJEZ3dGT2YxMlRzTEMxSWZPd2xKeFppeEcyVVhiM0NZcTJJYTNGZ2tCYWZvVkV1a0wtajVFbjNUZkhNOXVZNnFSSndJTFFROEZNeGhJWmpqU1BBX3NaTjctSU53XzVsaHY1cFBqc2dKMWF6Y2xDYnBaLV9JNDZhN2dWX25PeEtyR0hyd2dKRVkyQXBLckIyWVFOS2xBaHpxbW1NLVVHWV9PWXF1a095VkhMMjl3Q2xhOWVGUlRDYWhQMzhLMUFPOTlvbjNLU1RmbktCMUV1Zjd0SGxyTWRHSGVLLVozZi1XQXB0ei1oRlpHZUswWXVXU1A5dkNLNEZxNUIwZ1NWanljaVhlYjV3bjI5bUsyNURXaGNtRGlkZEQ5WlJJMFhVcjl2djVVdVZISkNxWUNkWlRwdE9lUExKRXVENkNnZExXZHpjcEdfVlVwVEotWkk4bWJiNTF0YUF0aGZUWjFreFkzOUhDeWF5eEw1WGx2T2lGdmV0NUw5?oc=5",
-     "source": "الجريدة العقارية",
-     "time": "2026-12-19T22:29:27.000Z",
-     "seen": "2026-12-19T23:39:54.610Z"
     }
    ]
   },
@@ -2725,6 +2727,13 @@
      "seen": "2026-12-20T00:59:55.030Z"
     },
     {
+     "title": "الرئيس الكوبي يتوعد بـ\"الجحيم\"ردا على تهديدات ترمب",
+     "url": "https://www.aljazeera.net/news/2026/12/20/%d8%b1%d8%af%d8%a7-%d8%b9%d9%84%d9%89-%d8%aa%d9%87%d8%af%d9%8a%d8%af%d8%a7%d8%aa-%d8%aa%d8%b1%d9%85%d8%a8-%d9%83%d9%88%d8%a8%d8%a7-%d8%aa%d8%aa%d9%88%d8%b9%d8%af?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-19T23:40:41.000Z",
+     "seen": "2026-12-20T02:59:54.315Z"
+    },
+    {
      "title": "نتنياهو يدعو إلى إسقاط حكومة آيزينكوت والمتظاهرون يحاصرون منزل رئيس الكنيست",
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261219-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%A5%D8%B3%D9%82%D8%A7%D8%B7-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%8A%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D9%88%D9%86-%D9%8A%D8%AD%D8%A7%D8%B5%D8%B1%D9%88%D9%86-%D9%85%D9%86%D8%B2%D9%84-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%AA",
      "source": "فرانس 24",
@@ -2774,13 +2783,6 @@
      "seen": "2026-12-20T01:59:54.864Z"
     },
     {
-     "title": "ماذا يحدث إذا فشلت الأمم المتحدة في اختيار أمين عام جديد؟",
-     "url": "https://www.aljazeera.net/politics/2026/12/20/%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%ad%d8%af%d8%ab-%d8%a5%d8%b0%d8%a7-%d9%81%d8%b4%d9%84%d8%aa-%d8%a7%d9%84%d8%a3%d9%85%d9%85-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d9%81%d9%8a?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-19T22:31:25.000Z",
-     "seen": "2026-12-20T01:59:54.864Z"
-    },
-    {
      "title": "رئيس الإمارات ورئيس وزراء إسرائيل يبحثان هاتفيا العلاقات الثنائية",
      "url": "https://www.dw.com/ar/رئيس-الإمارات-ورئيس-وزراء-إسرائيل-يبحثان-هاتفيا-العلاقات-الثنائية/live-80235265?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
@@ -2807,6 +2809,13 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "بعد كشف الأمن للحقيقة.. 7 جثامين منسية منذ 50 عامًا داخل مقبرة مهجورة في المنيا (القصة الكاملة)",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVZWpHdm9UREJLWHZMT1BKdkVLNDRDVzhkVXRKaDFVUl9kWHhhc1IzRXVQdDdlMDlwSDZwQld1VzY1b0xuV0ZOWGVud0RDR1U3UVBfOUF2Y0F1Y1ZGa1R3?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-20T01:44:00.000Z",
+     "seen": "2026-12-20T02:59:54.315Z"
+    },
     {
      "title": "سيف الدبابنة يمنح الأردن أول لقب عالمي في eFootball ببطولة WEC26!",
      "url": "https://arabhardware.net/news/jordan-efootball-wec26-world-champion",
@@ -2903,13 +2912,6 @@
      "source": "الشرق بلومبرغ",
      "time": "2026-12-19T14:59:28.000Z",
      "seen": "2026-12-19T17:49:02.047Z"
-    },
-    {
-     "title": "بعد وفاة طالبة.. ما اضطراب \"فرط الحركة\" الذي أثار جدلا بمصر؟",
-     "url": "https://www.skynewsarabia.com/technology/1912356-%D9%88%D9%81%D8%A7%D8%A9-%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%D9%81%D8%B1%D8%B7-%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A9-%D8%A3%D8%AB%D8%A7%D8%B1-%D8%AC%D8%AF%D9%84%D8%A7-%D8%A8%D9%85%D8%B5%D8%B1",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-19T14:41:13.000Z",
-     "seen": "2026-12-19T14:48:31.223Z"
     }
    ]
   },
