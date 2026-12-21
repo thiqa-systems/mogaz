@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:51:35.220Z",
+ "updated": "2026-12-21T02:01:34.657Z",
  "minute": [
   "تضمنت الأخبار المحلية متابعة لأسعار العملات والذهب ونشاط الشركات العقارية في مصر.",
   "أعلنت الجهات الخدمية عن انقطاع مؤقت للكهرباء بإدكو، وتوفير دعم إلكتروني للإقرارات الضريبية العقارية بجامعة الأزهر.",
@@ -11,7 +11,9 @@
   "at": "2026-12-21T01:41:34.325Z",
   "model": "gemini-3.6-flash",
   "key": 3,
-  "impacts": 9
+  "impacts": 9,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-21T02:01:34.657Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5613,
-   "change": 0.23,
-   "asOf": "2026-12-21T01:41:37.000Z",
+   "value": 5606,
+   "change": 0.11,
+   "asOf": "2026-12-21T01:51:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6409,
-   "change": 0.23,
-   "asOf": "2026-12-21T01:41:37.000Z",
+   "value": 6401,
+   "change": 0.11,
+   "asOf": "2026-12-21T01:51:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4811,
-   "change": 0.23,
-   "asOf": "2026-12-21T01:41:37.000Z",
+   "value": 4805,
+   "change": 0.11,
+   "asOf": "2026-12-21T01:51:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44906,
-   "change": 0.23,
-   "asOf": "2026-12-21T01:41:37.000Z",
+   "value": 44851,
+   "change": 0.11,
+   "asOf": "2026-12-21T01:51:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3693,
-   "change": 0.41,
-   "asOf": "2026-12-21T01:41:37.000Z",
+   "value": 3689,
+   "change": 0.29,
+   "asOf": "2026-12-21T01:51:58.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -84,8 +86,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 57.81,
-   "change": -0.47,
-   "asOf": "2026-12-21T01:48:12.000Z",
+   "change": -0.46,
+   "asOf": "2026-12-21T01:58:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -125,7 +127,7 @@
    "group": "fx",
    "value": 69.17,
    "change": -0.1,
-   "asOf": "2026-12-21T01:48:12.000Z",
+   "asOf": "2026-12-21T01:58:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0693,
-   "change": -0.35,
-   "asOf": "2026-12-21T01:51:07.000Z",
+   "value": 1.0691,
+   "change": -0.37,
+   "asOf": "2026-12-21T02:01:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.22,
-   "change": -2,
-   "asOf": "2026-12-21T01:41:09.000Z",
+   "value": 88.42,
+   "change": -1.78,
+   "asOf": "2026-12-21T01:51:48.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45996,
-   "change": -2.23,
-   "asOf": "2026-12-21T01:51:36.000Z",
+   "value": 46067,
+   "change": -2.08,
+   "asOf": "2026-12-21T02:01:59.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2200,15 +2202,15 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-21T00:01:42.459Z",
+   "at": "2026-12-21T02:02:02.014Z",
    "articles": 3,
    "items": 8,
    "changed": 0
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-21T00:01:46.892Z",
-   "headlines": 16
+   "at": "2026-12-21T02:02:05.765Z",
+   "headlines": 19
   },
   "aijobs": {
    "ok": true,
@@ -2224,18 +2226,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "سعر الخضار اليوم، انخفاض الطماطم والبطاطس وارتفاع 7 أصناف منهم الليمون والخيار",
-     "url": "https://www.vetogate.com/5795192",
-     "source": "فيتو",
-     "time": "2026-12-21T02:45:01.000Z",
-     "seen": "2026-12-21T01:51:35.220Z"
+     "title": "274 مخالفة تموينية بالدقهلية خلال يوم واحد.. ضبط لحوم مجهولة المصدر ومخالفات بالمخابز والأسواق",
+     "url": "https://www.cairo24.com/2551332",
+     "source": "القاهرة 24",
+     "time": "2026-12-21T03:00:29.000Z",
+     "seen": "2026-12-21T02:01:34.657Z"
     },
     {
-     "title": "هيئة بحرية بريطانية: تعرض ناقلة بضائع سائبة لمقذوف مجهول في مضيق هرمز",
-     "url": "https://www.vetogate.com/5795657",
+     "title": "«ما قبل اللغة»، معرض تشكيلي يفتش في جذور التعبير الإنساني بمتحف محمود خليل",
+     "url": "https://www.vetogate.com/5795638",
      "source": "فيتو",
-     "time": "2026-12-21T02:39:40.000Z",
-     "seen": "2026-12-21T01:41:34.325Z"
+     "time": "2026-12-21T03:00:07.000Z",
+     "seen": "2026-12-21T02:01:34.657Z"
+    },
+    {
+     "title": "بعد سن الأربعين، كيف تحافظ على الكتلة العضلية والتغيرات الطبيعية للجسم؟",
+     "url": "https://www.vetogate.com/5795635",
+     "source": "فيتو",
+     "time": "2026-12-21T03:00:07.000Z",
+     "seen": "2026-12-21T02:01:34.657Z"
+    },
+    {
+     "title": "بدء تسليم قطع أراضي «بيت الوطن» للعاملين بالخارج بمدينة حدائق العاصمة، 3 يناير",
+     "url": "https://www.vetogate.com/5795507",
+     "source": "فيتو",
+     "time": "2026-12-21T03:00:07.000Z",
+     "seen": "2026-12-21T02:01:34.657Z"
     },
     {
      "title": "ماكرون يزور لبنان اليوم الاثنين للقاء القوات الفرنسية المشاركة في اليونيفيل",
@@ -2253,39 +2269,32 @@
      "impact": "يهم قاطني مدينة إدكو بالبحيرة للاستعداد للانقطاع المؤقت للتيار الكهربائي بسب الصيانة."
     },
     {
-     "title": "تحرير 72 محضرًا تموينيًا خلال أسبوع بالوادي الجديد",
-     "url": "https://www.vetogate.com/5795642",
-     "source": "فيتو",
-     "time": "2026-12-21T02:32:23.000Z",
-     "seen": "2026-12-21T01:41:34.325Z"
+     "title": "مواعيد قطارات القاهرة - الإسكندرية والعكس اليوم الإثنين 21/ 12/ 2026",
+     "url": "https://www.youm7.com/story/2026/12/21/مواعيد-قطارات-القاهرة-الإسكندرية-والعكس-اليوم-الإثنين-21-12-2026/7662161",
+     "source": "اليوم السابع",
+     "time": "2026-12-21T02:00:00.000Z",
+     "seen": "2026-12-21T02:01:34.657Z"
     },
     {
-     "title": "أساطير التسعينيات يواصلون تألقهم.. حميد الشاعري وهشام عباس وإيهاب توفيق يشعلون حفلًا غنائيًا في هليوبوليس الجديدة| صور",
-     "url": "https://www.cairo24.com/2551364",
-     "source": "القاهرة 24",
-     "time": "2026-12-21T02:23:18.000Z",
-     "seen": "2026-12-21T01:31:34.900Z"
-    },
-    {
-     "title": "مشادة على مبلغ مالي تنتهي بطعنة بسلاح أبيض.. والأمن يضبط المتهم في سوهاج",
-     "url": "https://www.elbalad.news/7225130",
+     "title": "محمد بركات: قرار رحيل عموتة عن الأهلي موفق.. والروح وحب المكسب رجعوا للاعبين",
+     "url": "https://www.elbalad.news/7225151",
      "source": "صدى البلد",
-     "time": "2026-12-21T01:47:22.000Z",
-     "seen": "2026-12-21T01:51:35.220Z"
+     "time": "2026-12-21T02:00:00.000Z",
+     "seen": "2026-12-21T02:01:34.657Z"
     },
     {
-     "title": "كيف تزيد سرعة الواي فاي في منزلك بخطوات بسيطة",
-     "url": "https://www.elbalad.news/7225166",
+     "title": "خلاف على قطعة أرض يشعل النيران في سيارة ملاكي أمام ورشة بسوهاج",
+     "url": "https://www.elbalad.news/7225133",
      "source": "صدى البلد",
-     "time": "2026-12-21T01:46:25.000Z",
-     "seen": "2026-12-21T01:51:35.220Z"
+     "time": "2026-12-21T02:00:00.000Z",
+     "seen": "2026-12-21T02:01:34.657Z"
     },
     {
-     "title": "هجوم بفأس داخل منزل في أستراليا.. إصابة شخصين أحدهما في حالة حرجة",
-     "url": "https://www.elbalad.news/7225165",
+     "title": "طريقة عمل الجمبري بتر فلاي في المنزل.. وصفة مثل المطاعم",
+     "url": "https://www.elbalad.news/7225098",
      "source": "صدى البلد",
-     "time": "2026-12-21T01:45:19.000Z",
-     "seen": "2026-12-21T01:51:35.220Z"
+     "time": "2026-12-21T02:00:00.000Z",
+     "seen": "2026-12-21T02:01:34.657Z"
     },
     {
      "title": "المفتي: منصة حصين تخدم الجمهور والباحثين ولا تشترط التخصص الشرعي",
@@ -2302,11 +2311,11 @@
      "seen": "2026-12-21T01:01:35.064Z"
     },
     {
-     "title": "مواعيد القطارات اليوم الإثنين 21/ 12/ 2026 على خط أسوان القاهرة والعكس",
-     "url": "https://www.youm7.com/story/2026/12/21/مواعيد-القطارات-اليوم-الإثنين-21-12-2026-على-خط-أسوان/7662150",
-     "source": "اليوم السابع",
-     "time": "2026-12-21T00:00:00.000Z",
-     "seen": "2026-12-21T00:01:35.200Z"
+     "title": "إحالة أطراف الواقعة للتحقيق.. تحرك عاجل من «المحامين» بعد «واقعة قليوب»",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xQ2o0WkMxdnE5UmpOZGY1YUVXYXVEOHNIdGFZeTVtbHpaX1d5aThtNmdiMFU5YnFCcFN6Y1E1Q1VZajZqOVZCaGxWQ2ZaM2ZBcmJFcnVnRFJwcHlKemZV?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-20T22:53:00.000Z",
+     "seen": "2026-12-21T02:01:34.657Z"
     },
     {
      "title": "إخلاء سبيل معلمة سنتر قليوب من سرايا النيابة",
@@ -2314,13 +2323,6 @@
      "source": "المصري اليوم",
      "time": "2026-12-20T21:22:00.000Z",
      "seen": "2026-12-20T22:31:34.503Z"
-    },
-    {
-     "title": "إخلاء سبيل مروة صاحبة واقعة فيديو \"سنتر قليوب\" بضمان محل إقامتها",
-     "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxQa0R3V1dUdnFZSTFaNkZqMkU0Ykh0X1NBb1BDTzBuTFVsTHl6VVVIRGwteEpmMzlCVzRtNFp2QjdIMlRvRmpGLUJyUkhGeHhzUUhmbmJCeEFyTE9zMzZYVExqN0hENEJTWU5vZkFtQ0dlTi1JMHB2X0V4U2ZsWm9ybjhkWG02eGVQTENmRmxJTjlzSmZhT21VTHRzWnU4TV9BMmZoWHU5QzBhd1pwNjB1eGVCOFBPV0RtVzdzVEVDN05ETG5OT1dFSmI2STZMam5IVzNqWmhXS01XUk51Ym5ReHljYjBPYnVHRDhCbXctQldrZGxPMWlZcllHSzloRjZCeWUxNmF4WEFhY05vR1FnNE81LVU3ZV9mYXhEbTMzMmhxV0JMWDZGQ2lNZmNrNkdjZE1YV1RYaFpyS0dUSUtZZjNsU1B0bVU1TDM2OU5wSnRXcndPRnZ4bVhlWGo1OUJLZzRNQm9UYjJ6VXktTlprZVdFLVVtV04wclRjSFFoaHJhUzIxTWx4QUhya0JhaDFNRHVQcG5jYkZncTl4alhpZERDdWQyRGNFaDVDWVFPeDN2dmFWbWxFRGt2Y0phNzRpMDZuTkNyZVVQUTVSRnFrTEZicHpIMm5IRG5ZUnhZTS05LTQwZnp3Qjh5RDdMSTYyX0xZLTJLVGZ3WUVUWExkSDZ6bjJ0UTUxT1NBVUJDMUtEbjhqRk9GNEJLckNsTmtwclBBblVn0gGrBEFVX3lxTFBEak1IbHd2Q3QxdmpQUGxwSUUtT1A4OXpMRGRzTXV3aXEwU3NYV1Y4Y1JmQS1JMWVoTldzWHZOem50aU9QZ21JdEFqcnlmYkpvM2dldTBLZGJsSDhCbU5tWVVfVV8xMHZfTEp1cUtBV094NFZxVVhPR0xPcWVTVHNjcjNabjRGRjVZSEtuRGxXSjViRHMzUngxMDB1VTRwRXh4TEt0aGZnbGxuT2FvR0lKYXp3WTFsZWRCSkdNTzFKbUhJdEx6RmpXWjJQb29ETHRfaEhmRDZmZllNR3Fqd1l2ZlJFWEhtNVJZcXgyZ0xvcUN5N0VSVGZ6Rkg5MWZHcmxaSVdoTHlzYjBkVTJhU1I2MDV5WGN4LVZ1OW9KSkdVZDg0TW9HUC04VWNRbm5nV2lnZ3VfVHRJM3VJeXdJb3ZqeDRweTJtRnJlSWtPZDdKN2NHTGdoTnZ0UGhxYjAtcS13MGhqakNGSEphd3Rhd19JOThubThNXzBHUVh6TkQ0YWMxbzZZeS1RNFBsWndJaVBURDY5cHI3ZFktTi1kY0tDRVZ2VTByb1FOTmhla09CTU1RdlNhcnVwQWFUeW9aVU9qQWc1OTZnaUhNZ0Y5dG9kb3l1bWtVenhvU2NtMU1nMkNkbjJKV19kc005MVhvSjJ0VVViNElCZ1pMeVdQS3FJeWZ0dGthZ2kwdWdQSExYdV9fM1ZiNzYzUlVCdjBGU2JHREJGLXBaMDJYUQ?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-20T21:06:22.000Z",
-     "seen": "2026-12-20T23:41:34.726Z"
     }
    ]
   },
@@ -2994,6 +2996,13 @@
      "seen": "2026-12-20T23:11:35.070Z"
     },
     {
+     "title": "ريال مدريد ينتصر على مستضيفه ديبورتيفو لاكورونيا بثلاثية",
+     "url": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxPRmhDNnlCcGFxeVItdXhXTlFWcy10VkYyOXM5Qlo1cWpOMklJeWlVbHdlWERULXQxaXpwSVZQTmQ4UnNBVEVmVUk2RXFTOF9qUmNKS1dpRWt5QmNXR1JyMlVVZjVUTkp3enJ1WUdOZjR2UFNLSkFwellra3JNQTFSTDRiWTh5MDRmUnZMT3NzNG41alVMYW5TX0hNV2tMN2lLM0ZXVmExaUR5QXgxejFtUEViOXdWUTRKcGdKcGZHQzViNmk4b0VzTnhFOTB5bUFfTWJQaFd1V3N3X3A1Q1MxS1pCN0F0SFJ0RHUzdU9XV3BrbUxkSTFvVVZJT0JsTmI5UTZYdGFPRFBzdmFoeUstZEdVcWdZVWQ0QlpWdVlpb3lRWnUxclpEY3hOWmhfUUtyQ0pYdnBhVUVlemxBdy1wR2tjeDUtMzh2NUdQX3huY0l6M01EaVhDSjBwTmZVYjZDMFVRamN5dlNJSGgteHh1SXVhY0YwT3BHWWhQQnJIamsxMklNY0tsaHBPNnMzcGVoQlVySkdzR3VWOTVHTWNkTE82bWJJTzRZQmhtaV9tY0RRYmdXdlJpWTJUVlJRcmJ4TlptQlNHSWtlVTJVSnl3NW11cWo1OWxyUEN3R2RrZ01yOXYtQ1ZiLU5Qbk5hYjdtQ2NSWVVIVGlPWDZ0cHg3d2tJS3RRYlR6ZWVEVS00cEM4Vy1xUGtCdTRmQ1hpWVFlckU4Y0Q3bzBxcy1Cc2VRSkN4X2wtZk5JQ19iSl9EdS1VUWtsRDdJb2o0V0pxWk5wdnBnQ3luYkJLVUlidk5INktCaUs1THlEYTZQTEFMOXk1T0c0Z3hiOTdyZzZvMnB4bTNrRFZzNmJzaFdoUHRnbU1mUE1qWlNBb1lwY3YtUGNzM2Q2MDd4Skhndw?oc=5",
+     "source": "beIN SPORTS",
+     "time": "2026-12-20T22:07:16.000Z",
+     "seen": "2026-12-21T02:01:34.657Z"
+    },
+    {
      "title": "فيديو: مبابي يحطم رقمي راموس ومورينتس.. ويدخل قائمة تاريخية مثالية",
      "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxQNE5NY2ZXdE8wT1Q0NVRSOEdaS013N0hCdHBRR2VvNnhKRnh5T0dtdkVIOU96ZGVBcXhHbEZzckFDYzNHdXp0OHVSbmtLWE5PWGhtRUhUd3A2UXNXbUoyOWRMRXpQRmVGMHR0QU9vS01yRXg3elpWbkxka0NydlVQNDZiZTNBb2JZdXdSazVYLW1xczAzcVZSZGRfTlVFX1R0Z1VRTmNpRV9Lc0dRM1FWUVItTVA3VDNWMk1ibXhUUGZ0VnNBWHdyY1owQzgzR0pqOEYtQUNLQmk3QzNSSk5pTE4wVHAtT0VIc3VvV19RU0FZRGZ6dV9XSFFWQWNXYV9TY3RNNEliWUhSYjZSeV9zWGRRckpKM0VlZHVJdDlYZzdUSUhwWlhxYm9rcmtVU05xNVF0ODI2MmkxcFY4cTdOaXJiLXVoVF9wcjdNMjc2TG1fMWZ2ZjJFcmR4dzNWYjVFNEJON1I3N2VkVWdfcWZhdDJtWVJfQ2ZBWkVmeUFIbHVfLUh5a2xYOVNuQURRcEhJVkN2LVg0UGNSbDJLajUyeUFlUEtNWXh0eUFucFotVUZqUE9CbTU3SUZJRmh2aU9WazlfdEJjTkVHb2JlNi1Vc3FDYmlGNW5sc3BLU0tvM05SdV8tQ1ZHZGFNcE1rbGRXZWdYSFFBN1UwVnpDeW44RnUwUWJXcjVnb3NZR1hnR2tnbGtaV2k4Z1BpVy1NbFM0U3lwOW5DbDhDTjJFRUlCUUx4ZDRqRWlFNmhvU2JEYllEYS1aUTExX1dkWHc2RXVzazFPTnRCNUhrN1FGYlgxek55V3VDem15UlBfUUk4RTdsR2ZqMjlN?oc=5",
      "source": "Kooora",
@@ -3069,18 +3078,17 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-20T19:15:59.000Z",
      "seen": "2026-12-21T01:11:34.947Z"
-    },
-    {
-     "title": "مانشستر يونايتد في القاع.. وأرسنال يفاقم محنته التاريخية",
-     "url": "https://www.skynewsarabia.com/sport/1912499-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D8%B9-%D9%88%D8%A3%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D9%8A%D9%81%D8%A7%D9%82%D9%85-%D9%85%D8%AD%D9%86%D8%AA%D9%87-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-20T19:14:02.000Z",
-     "seen": "2026-12-20T19:20:59.662Z"
     }
    ],
    "ai": false
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "tech",
+   "feed": "news.google.com",
+   "error": "HTTP 429"
+  }
+ ],
  "marketErrors": []
 }
