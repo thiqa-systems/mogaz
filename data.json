@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:15:16.359Z",
+ "updated": "2026-12-21T18:25:16.404Z",
  "minute": [
   "تراجعت أسعار الذهب محلياً وعالمياً متأثرة بارتفاع عوائد السندات الأمريكية، بينما واصل سعر صرف الدولار استقراره أمام الجنيه في البنوك.",
   "يناقش خبراء القطاع العقاري في مصر تحديات التمويل وارتفاع الفائدة التي تتجاوز 23%، بالتزامن مع إطلاق مشروعات سكنية وشراكات جديدة.",
@@ -10,7 +10,9 @@
   "at": "2026-12-21T18:05:17.175Z",
   "model": "gemini-3.8-flash",
   "key": 3,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 503; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 503; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-21T18:25:16.404Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5511,
-   "change": -1.59,
-   "asOf": "2026-12-21T18:05:14.000Z",
+   "value": 5504,
+   "change": -1.71,
+   "asOf": "2026-12-21T18:15:25.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6292,
-   "change": -1.59,
-   "asOf": "2026-12-21T18:05:14.000Z",
+   "value": 6285,
+   "change": -1.71,
+   "asOf": "2026-12-21T18:15:25.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4724,
-   "change": -1.59,
-   "asOf": "2026-12-21T18:05:14.000Z",
+   "value": 4718,
+   "change": -1.71,
+   "asOf": "2026-12-21T18:15:25.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44089,
-   "change": -1.59,
-   "asOf": "2026-12-21T18:05:14.000Z",
+   "value": 44036,
+   "change": -1.71,
+   "asOf": "2026-12-21T18:15:25.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3637,
-   "change": -1.12,
-   "asOf": "2026-12-21T18:05:14.000Z",
+   "value": 3632,
+   "change": -1.24,
+   "asOf": "2026-12-21T18:15:25.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -84,7 +86,7 @@
    "group": "fx",
    "value": 57.67,
    "change": -0.7,
-   "asOf": "2026-12-21T18:13:08.000Z",
+   "asOf": "2026-12-21T18:18:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -122,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 68.86,
-   "change": -0.54,
-   "asOf": "2026-12-21T18:13:08.000Z",
+   "value": 68.87,
+   "change": -0.53,
+   "asOf": "2026-12-21T18:18:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0699,
-   "change": -0.29,
-   "asOf": "2026-12-21T18:15:08.000Z",
+   "value": 1.0701,
+   "change": -0.28,
+   "asOf": "2026-12-21T18:25:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.03,
-   "change": -2.21,
-   "asOf": "2026-12-21T18:05:12.000Z",
+   "value": 88.12,
+   "change": -2.11,
+   "asOf": "2026-12-21T18:15:25.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -164,9 +166,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7338,
-   "change": 0.5,
-   "asOf": "2026-12-21T18:15:20.000Z",
+   "value": 7339,
+   "change": 0.52,
+   "asOf": "2026-12-21T18:25:25.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44766,
-   "change": -3.53,
-   "asOf": "2026-12-21T18:15:16.000Z",
+   "value": 44809,
+   "change": -3.44,
+   "asOf": "2026-12-21T18:25:14.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2273,25 +2275,46 @@
      "impact": "يساعد تراجع الذهب عالمياً الأفراد والمستثمرين في مصر على تقييم توقيت تحركات أسعار المعدن النفيس محلياً."
     },
     {
-     "title": "عبد الناصر محمد: رفضت اصطحاب مستشار نادي الزمالك خلال تحقيق لجنة الانضباط",
-     "url": "https://www.elbalad.news/7226990",
+     "title": "تأجيل محاكمة 62 متهما في قضية اللجان الإدارية",
+     "url": "https://www.elbalad.news/7227000",
      "source": "صدى البلد",
-     "time": "2026-12-21T18:15:00.000Z",
-     "seen": "2026-12-21T18:15:16.359Z"
+     "time": "2026-12-21T18:24:09.000Z",
+     "seen": "2026-12-21T18:25:16.404Z"
     },
     {
-     "title": "ميرهان حسين تنعي محمد منير: «ياه عالخسارة الكبيرة.. ياصاحب كل ذكريات عمرنا»",
-     "url": "https://www.elbalad.news/7225837",
+     "title": "الـ100 ألف جنيه تكسب كام؟.. تفاصيل أعلى شهادات الادخار بعد تثبيت الفائدة",
+     "url": "https://www.elbalad.news/7226975",
      "source": "صدى البلد",
-     "time": "2026-12-21T18:13:02.000Z",
-     "seen": "2026-12-21T18:15:16.359Z"
+     "time": "2026-12-21T18:23:43.000Z",
+     "seen": "2026-12-21T18:25:16.404Z"
     },
     {
-     "title": "عرض حياة المواطنين للخطر.. القبض على سائق ميكروباص بدمياط",
-     "url": "https://www.elbalad.news/7226989",
+     "title": "قمة الجزائر للموبايل.. منصة لبناء مستقبل صناعة الاتصالات في شمال أفريقيا..تفاصيل",
+     "url": "https://www.elbalad.news/7226994",
      "source": "صدى البلد",
-     "time": "2026-12-21T18:12:42.000Z",
-     "seen": "2026-12-21T18:15:16.359Z"
+     "time": "2026-12-21T18:23:02.000Z",
+     "seen": "2026-12-21T18:25:16.404Z"
+    },
+    {
+     "title": "هيئة الدواء توضح الفرق بين داء كرون والتهاب القولون التقرحي.. تفاصيل",
+     "url": "https://www.youm7.com/story/2026/12/21/هيئة-الدواء-توضح-الفرق-بين-داء-كرون-والتهاب-القولون-التقرحي/7662129",
+     "source": "اليوم السابع",
+     "time": "2026-12-21T18:22:00.000Z",
+     "seen": "2026-12-21T18:25:16.404Z"
+    },
+    {
+     "title": "مركز المناخ يقدم روشتة لمزارعي القمح المتأخر.. نقع التقاوي بمركبات بوتاسيوم",
+     "url": "https://www.youm7.com/story/2026/12/21/مركز-المناخ-يقدم-روشتة-لمزارعي-القمح-المتأخر-نقع-التقاوي-بمركبات/7663050",
+     "source": "اليوم السابع",
+     "time": "2026-12-21T18:22:00.000Z",
+     "seen": "2026-12-21T18:25:16.404Z"
+    },
+    {
+     "title": "محافظ الإسكندرية يعرض أمام مدبولي 9 مشروعات لفصل شبكات الأمطار",
+     "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOWHhseVRoeHJOcU0tZ1RVVDZ1ZzVJNjJ5bnhJNVFzYW5Qckt3djlpeUlqaGlPd3UyampBcmN3NlFZY3VXMkpQanBGaG9IM0hHTW9vN0RGd1l1TmxqTzF4LXFTTGFteU9Gb3lMM2lWcFg1WGQ4bWN5VWM0Q0U2UlNnUzEwS1JCOTh6elZiWjgwRHYtRUpxVkRTZFliWVZtdTZKbmpTX2Y3UHhvd0V0SzJPY2xnU2dSRURiUmFUM2RCam1JZFg3Q1RDVmhMVUFPV2oyNm51S1ZqR1VsQm9pWWxYdGd0NWFCSEJuaEdaQTJGNHhzaXZuRnJaYVBndFFRMXBKRmxTdGk3N3BUS1h0MEdDRG5DLXFhZU5oblVjWGxOMDhqTDc2aG9FVEd2aWZ0TFExeHNFNDgxMHlxY05WdHJXQkgzUnBnbVNGV0RESE1yNURGd212NkM2UzVjQUdCbC0weTVBcHV6YWloRzNtbWhJ?oc=5",
+     "source": "جريدة المال",
+     "time": "2026-12-21T18:20:40.000Z",
+     "seen": "2026-12-21T18:25:16.404Z"
     },
     {
      "title": "جدول امتحانات الفصل الدراسي الأول لأولى وثانية ثانوى بمدارس المتفوقين",
@@ -2306,20 +2329,6 @@
      "source": "FilGoal",
      "time": "2026-12-21T17:27:00.000Z",
      "seen": "2026-12-21T18:05:17.175Z"
-    },
-    {
-     "title": "الكنيسة الأسقفية الأنجليكانية فى مصر تنعى الفنان الكبير محمد منير",
-     "url": "https://www.youm7.com/story/2026/12/21/الكنيسة-الأسقفية-الأنجليكانية-فى-مصر-تنعى-الفنان-الكبير-محمد-منير/7663965",
-     "source": "اليوم السابع",
-     "time": "2026-12-21T17:24:00.000Z",
-     "seen": "2026-12-21T17:35:17.017Z"
-    },
-    {
-     "title": "وزارة التعليم العالى تعلن برنامجا تدريبيا للمرشحين لمنصب نائب رئيس جامعة",
-     "url": "https://www.youm7.com/story/2026/12/21/وزارة-التعليم-العالى-تعلن-برنامجا-تدريبيا-للمرشحين-لمنصب-نائب-رئيس/7663946",
-     "source": "اليوم السابع",
-     "time": "2026-12-21T17:15:00.000Z",
-     "seen": "2026-12-21T17:25:16.416Z"
     },
     {
      "title": "مدبولي يشهد توقيع 4 مذكرات تفاهم باستثمارات ملياري دولار لتنفيذ مشروعات تحلية مياه البحر",
@@ -2342,13 +2351,6 @@
      "source": "جريدة المال",
      "time": "2026-12-21T15:25:10.000Z",
      "seen": "2026-12-21T15:35:16.704Z"
-    },
-    {
-     "title": "مدبولي يتفقد المشروعات الصناعية والتعليمية والخدمية بالمنوفية",
-     "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOanpYZm9HYXliY2F0QlU3Z0VicVMxeW94emtjQkotODBmbTZyT05PYkI4SDFXZzY2b1pQZjBMTjhFYWp0QjRYLXNkLWk3Q1h4aEdOZkhEOFVVUnZqbkdNTnc5eWpTeEg5ekRMT3dsT0ZUYldESjhLT0gycGRBY0Z5OHpzTGQzclZiWjByT0dHU3BqSWZVWlozbFZvclhodHpkTVJmVUtYMWFwMFFNS1d1WHl4YW9vcGZlMDVrMGZ1SlZhakNDVGN0WWZsVC1vd0JZWk16Y3VQQUFIYXBobGlhZXlpdThnZHloY2k3V1gxVVBXaWg1YkdOT1I1S1RBWUlyRjNtOHltSHZINjN4a0ZDaU81Um1hRG5yeVFGSGZXajVkTDlHRVNOY0lRWEQ1TWp5dFk4S1FLRWVhaXY5Um1OdUpDcVZ6TnpXN25FRWg1Y0pyZXpZeVR4R2xYN0pOczhRZ3U5QW5rWk1nTkt4cldrdDF6TnYzMUFYSWhJR1Z0blZFbnlGa3JXZnNiUHg1M3ZqeXBaTWdNanV5RlNWUDZIRmtuMzN0eVd2VWtvUndEcFBWNmphOFRnaXN2c0V5eTBaQ2hjdDNfNzVFWXpncW1IdGZtQXRTWFMxYXozeGFhVkRsTFBGdW5CUEhXb1BCb3dHSExTZ0xpYkpZeHRrTHF2cngyZ2dNQjZXZFpqbkRMdG5JTENfdXBXYXlPcXM?oc=5",
-     "source": "الهيئة الوطنية للإعلام",
-     "time": "2026-12-21T14:57:00.000Z",
-     "seen": "2026-12-21T15:05:16.896Z"
     }
    ]
   },
@@ -2356,6 +2358,20 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "تراجع أسعار الذهب في مصر مساء اليوم.. عيار 21 يخسر 70 جنيهًا ويسجل 5730 جنيهًا",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4zU2VvTmVYZXQyRFU3dkJ6c2hYX2daZ1VLVHoyOXVpNUQyNVMzNDh6Unh6S09wcFdhTm45dUx6VXU0TGFRLXc?oc=5",
+     "source": "القاهرة 24",
+     "time": "2026-12-21T18:22:58.000Z",
+     "seen": "2026-12-21T18:25:16.404Z"
+    },
+    {
+     "title": "اقتصاد بوتسوانا ينكمش 1.3% في الربع الثالث بفعل تراجع إنتاج الألماس",
+     "url": "https://alborsaanews.com/2026/12/21/2015296",
+     "source": "البورصة",
+     "time": "2026-12-21T18:13:48.000Z",
+     "seen": "2026-12-21T18:25:16.404Z"
+    },
     {
      "title": "هل ما تعانيه نزلة برد أم إنفلونزا أم كوفيد؟ إليك نصائح للتمييز بينها",
      "url": "https://www.bbc.com/arabic/articles/crpddlpy4l3do?at_medium=RSS&at_campaign=rss",
@@ -2387,6 +2403,13 @@
      "impact": "يعكس هبوط الجنيه الذهب بأكثر من 1100 جنيه في أسبوع انخفاض تكلفة حيازة الذهب كأداة ادخار للمواطنين والمستثمرين."
     },
     {
+     "title": "زيمبابوى تستهدف رفع احتياطى الحبوب إلى 1.5 مليون طن بحلول 2030",
+     "url": "https://alborsaanews.com/2026/12/21/2015293",
+     "source": "البورصة",
+     "time": "2026-12-21T17:46:14.000Z",
+     "seen": "2026-12-21T18:25:16.404Z"
+    },
+    {
      "title": "محافظ المركزي الإيراني: اقتصادنا لم ينهار رغم الضغوط التضخمية",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByaGQ3UXVsbEplcjZnVGtBaHZwWGdJTXNYX0JmWnN4QUR1UDlWNUh6MnpfQlZLOTZvdnVGUDY3NXB3WGtYUGE3UFBhSVNxRmY2TDF2NVRzUjVtNnNCMldv?oc=5",
      "source": "المصري اليوم",
@@ -2409,6 +2432,13 @@
      "seen": "2026-12-21T17:45:16.280Z"
     },
     {
+     "title": "نقص إمدادات الكهرباء يهدد نمو إنتاج المعادن عالميًا فى 2027",
+     "url": "https://alborsaanews.com/2026/12/21/2015291",
+     "source": "البورصة",
+     "time": "2026-12-21T17:22:54.000Z",
+     "seen": "2026-12-21T18:25:16.404Z"
+    },
+    {
      "title": "استهداف سفينتين في مضيق هرمز، وارتفاع أسعار النفط وسط مخاوف بشأن الإمدادات",
      "url": "https://www.bbc.com/arabic/articles/cqrmmwlj9jvlo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -2429,35 +2459,6 @@
      "source": "Masrawy",
      "time": "2026-12-21T17:00:00.000Z",
      "seen": "2026-12-21T17:15:16.471Z"
-    },
-    {
-     "title": "هبوط سعر الذهب اليوم الإثنين في مصر ... عيار 21 يخسر 65 جنيها في الجرام",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtdFZlcENobmI5VWRzUTU3TnpVTXo5cTdhd1lqelpFN2JHaGJKT0V3WEp2cXVSYmd4TVFKSWJFV0swWVk4YnMyc0RXWkcwcHhmdXQxaVln?oc=5",
-     "source": "بوابة الأهرام",
-     "time": "2026-12-21T16:52:00.000Z",
-     "seen": "2026-12-21T16:55:17.238Z"
-    },
-    {
-     "title": "سعر الذهب اليوم عيار 21 الآن 2026 في مصر.. تراجع مفاجئ",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55c3NxUkdKaGdEZ0ZSVE1JYWE5Z3ptM3RKdkpDWW9naWk5UHFFMG16RWVNNmY1QXYwd0pQQ3VlcVZBc3ZKS2dYb0JfanpmM3hiRi1McXhEUmFzRjMyRTFtellMc0xIQmwyQVJaN0lB?oc=5",
-     "source": "العين الإخبارية",
-     "time": "2026-12-21T16:34:31.000Z",
-     "seen": "2026-12-21T16:45:16.690Z",
-     "impact": "يهم الأفراد والمستثمرين المهتمين بأسعار المعدن النفيس في مصر لمتابعة الهبوط المفاجئ في سعر عيار 21 وتأثيره على التداولات."
-    },
-    {
-     "title": "أسعار الذهب اليوم في مصر.. عيار 24 يحقق 6565 جنيها",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qTFpLS0VLVHBUTzlKaG5hVWhUa2U2X1RjRGhPd2dhZTRtUXRyY3dlWUxEc0xDYXhETklWWTVFQ2dtT0dydXJV?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-21T16:30:00.000Z",
-     "seen": "2026-12-21T17:45:16.280Z"
-    },
-    {
-     "title": "صفقات الاندماج بالهند تسجل 68 مليار دولار خلال 2026",
-     "url": "https://alborsaanews.com/2026/12/21/2015282",
-     "source": "البورصة",
-     "time": "2026-12-21T16:26:02.000Z",
-     "seen": "2026-12-21T17:25:16.416Z"
     }
    ]
   },
@@ -2792,6 +2793,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "عنف \"العدمية\" ...تهديد جديد للإنتخابات الفرنسية الرئاسية؟",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261221-%D8%B9%D9%86%D9%81-%D8%A7%D9%84%D8%B9%D8%AF%D9%85%D9%8A%D8%A9-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%84%D8%A5%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-21T18:22:06.000Z",
+     "seen": "2026-12-21T18:25:16.404Z"
+    },
+    {
+     "title": "بعد قرار البيطار.. هل يتم توقيف ميشال عون؟",
+     "url": "https://www.skynewsarabia.com/middle-east/1912740-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%A7%D8%B1-%D9%8A%D8%AA%D9%85-%D8%AA%D9%88%D9%82%D9%8A%D9%81-%D9%85%D9%8A%D8%B4%D8%A7%D9%84-%D8%B9%D9%88%D9%86",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-21T18:14:06.000Z",
+     "seen": "2026-12-21T18:25:16.404Z"
+    },
+    {
      "title": "تايلاند: العثور على 240 مهاجراً في جزيرتين غير مأهولتين والتحقيق في شبهات اتجار بالبشر",
      "url": "https://arabic.euronews.com/2026/12/21/thailand-240-migrants-found-on-two-uninhabited-islands-as-authorities-investigate-suspect",
      "source": "يورونيوز",
@@ -2817,13 +2832,6 @@
      "url": "https://www.skynewsarabia.com/world/1912750-%D8%B6%D8%B1%D8%A8%D8%A9-%D9%88%D8%A7%D8%B3%D8%B9%D8%A9-%D8%B6%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AA%D9%87%D9%85-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%86%D9%81%D9%8A",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-21T17:44:19.000Z",
-     "seen": "2026-12-21T17:45:16.280Z"
-    },
-    {
-     "title": "إسبانيا.. اتفاق يميني يمهد لتشكيل حكومة جديدة",
-     "url": "https://www.skynewsarabia.com/world/1912741-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D9%8A%D9%85%D9%8A%D9%86%D9%8A-%D9%8A%D9%85%D9%87%D8%AF-%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-21T17:34:20.000Z",
      "seen": "2026-12-21T17:45:16.280Z"
     },
     {
@@ -2874,13 +2882,6 @@
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261221-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D9%85%D8%B1%D9%81%D8%A3-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%85%D8%B0%D9%83%D8%B1%D8%A7%D8%AA-%D8%AA%D9%88%D9%82%D9%8A%D9%81-%D8%AA%D8%B7%D8%A7%D9%84-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D9%86-%D8%B3%D8%A7%D8%A8%D9%82%D9%8A%D9%86-%D9%85%D9%86-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D9%82%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D8%AC%D8%A7%D9%86-%D9%82%D9%87%D9%88%D8%AC%D9%8A",
      "source": "فرانس 24",
      "time": "2026-12-21T16:27:48.000Z",
-     "seen": "2026-12-21T16:35:17.126Z"
-    },
-    {
-     "title": "🔴 انفجار مرفأ بيروت: القرار الاتهامي يطلب من البرلمان النظر في محاكمة الرئيس السابق ميشال عون",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261221-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%85%D8%B1%D9%81%D8%A3-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%82%D8%B6%D8%A7%D8%A1-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
-     "source": "فرانس 24",
-     "time": "2026-12-21T16:22:35.000Z",
      "seen": "2026-12-21T16:35:17.126Z"
     },
     {
@@ -3009,7 +3010,7 @@
      "seen": "2026-12-21T18:05:17.175Z"
     },
     {
-     "title": "نقل مباريات لـ الأهلي والزمالك بعد غلق استاد القاهرة",
+     "title": "في الجول يكشف ملاعب مباريات الأهلي والزمالك بعد غلق استاد القاهرة",
      "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPbjJEZnM3bHFDZmlYbTZzbF9xc0xZTEZrTVdHZWRrNHVnQ2VUUHRtaDFtT0ZHWU43dDRPTjdUS1NzOGtSdHFqT29ybU5qQXU4QzRCSTRkX2pra0NCTEdtLVlPN2tscFEtVEh0S1RlLTlLS1I2VzhzeGtIQkVLbFpCODdZMGZERjlrVVJNMlpXeWptRjM3Ui1oemk3aENLUm13QzZLM3Z2ZlgxN1E4azEwOExmQ21jek42NTBOcEVyYzBybTdNeEhMRU1LbXo2MHM2WHprbTkzRjh4Rkc2TFRGcDhnSzNNVnF4LWZMTG41X2U1TWNrV3NzcWNVQW1taVNRS3FMVzhmajF3c0hUX1o5dDFnYW52NGlOeXNEel9KaFh6RlNlcDNEanJsOU00Q3VXSkVjSmYwdjBNeDB6RzYtaVg0TFRMNU1Vc3h4VGVnQUpuQU55RDFLeC1QZHdUdFM2a2hEOVdpV2tIMndKRmowTkt4MlVqc3JoQVE0b1hHck5lNDRGaDM4V1Mxd2w4UktjZkJzWjFEUFlPQkhuQ1MyZ013U3d2SW03U1dGVVVvRnh2U2NYcjZOVXFBQjLSAcIDQVVfeXFMTXVFOWtjRGx2NHhXbzB1UXpqT0tRanhMdjBXNEFRaW13VTM2WHBhcG9kQ2Y1UmJPRU5OSnUzODFxRzlnUjBrZ2phaGl4cHRKODh3UTJIbnR6ZGV2SVVFNHBWcHU0LXNhWDV3bjNQa01RVnNRNERqYzRHbXdPVERZaTBTYzhDWmxTV3Z6T21SVDN4VmhJbmU3RFQ1NlY5ellkZTBEMm13VHl0ZkxUVjFhTGhDUkRtblctWTM3Z1gzaGhrVFRsSW5mamJYem1VOEVLdWJoT0I4ZEh4UThXNVRfazFQWkg3NEFTOHpnd3NJX3FLYXNzblIxQ3RqNXRFYUR6MWUxLWlBamNFZ0tBNzRjclduc081d2FhazB6UUVNRm1UVGNPdFRGMU9FcmtZLVJtdGMxV3JvcUVGYkVzUXp2ZkhFYXRnckxCNkZQNXNYOGdoeUZ6M0J2VWhkVzR2N214c2xhNGIyckdDTG9QMEZXOWpSRlJ6WGl4eEFIb0RLa0xVelAzbGZIWmJGdVM3T2ZVT18wOWhmckV5RXhpSlM3MGFEc0xfaVdBQmtmRnRTa3NGUnpTRFpOSEFmS3JCbnlEUXR3?oc=5",
      "source": "FilGoal",
      "time": "2026-12-21T17:07:00.000Z",
@@ -3103,12 +3104,6 @@
    "ai": false
   }
  ],
- "failed": [
-  {
-   "section": "world",
-   "feed": "فرانس 24",
-   "error": "HTTP 403"
-  }
- ],
+ "failed": [],
  "marketErrors": []
 }
