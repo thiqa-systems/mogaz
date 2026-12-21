@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:47:34.875Z",
+ "updated": "2026-12-21T21:57:34.456Z",
  "minute": [
   "أعلنت هيئة الدواء في مصر عن تخفيض أسعار نحو 40 مستحضرًا دوائيًا تشمل أدوية للسكر والكوليسترول والأورام.",
   "شهدت أسواق الذهب في مصر تراجعًا بنهاية التعاملات، بالتزامن مع تسجيل أسعار الأرز أعلى مستوى عالمي لها في 18 عامًا.",
@@ -12,8 +12,8 @@
   "model": "gemini-3.6-flash",
   "key": 5,
   "impacts": 9,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-21T21:47:34.875Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 503; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-21T21:57:34.456Z"
  },
  "markets": [
   {
@@ -33,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5505,
-   "change": -1.7,
-   "asOf": "2026-12-21T21:37:22.000Z",
+   "value": 5508,
+   "change": -1.64,
+   "asOf": "2026-12-21T21:47:35.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -44,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6285,
-   "change": -1.7,
-   "asOf": "2026-12-21T21:37:22.000Z",
+   "value": 6289,
+   "change": -1.64,
+   "asOf": "2026-12-21T21:47:35.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -54,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4719,
-   "change": -1.7,
-   "asOf": "2026-12-21T21:37:22.000Z",
+   "value": 4721,
+   "change": -1.64,
+   "asOf": "2026-12-21T21:47:35.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -64,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44039,
-   "change": -1.7,
-   "asOf": "2026-12-21T21:37:22.000Z",
+   "value": 44067,
+   "change": -1.64,
+   "asOf": "2026-12-21T21:47:35.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -75,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3633,
-   "change": -1.23,
-   "asOf": "2026-12-21T21:37:22.000Z",
+   "value": 3635,
+   "change": -1.17,
+   "asOf": "2026-12-21T21:47:35.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0701,
-   "change": -0.28,
-   "asOf": "2026-12-21T21:47:07.000Z",
+   "value": 1.0702,
+   "change": -0.27,
+   "asOf": "2026-12-21T21:57:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -157,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.79,
-   "change": -1.37,
-   "asOf": "2026-12-21T21:36:20.000Z",
+   "value": 88.76,
+   "change": -1.4,
+   "asOf": "2026-12-21T21:44:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -178,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44837,
-   "change": -3.38,
-   "asOf": "2026-12-21T21:47:34.000Z",
+   "value": 44869,
+   "change": -3.31,
+   "asOf": "2026-12-21T21:57:37.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2259,25 +2259,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "ضبط سائق سيارة نقل لقيادته عكس الاتجاه وتعريض حياة المواطنين للخطر بالجيزة",
-     "url": "https://www.cairo24.com/2551893",
-     "source": "القاهرة 24",
-     "time": "2026-12-21T22:47:27.000Z",
-     "seen": "2026-12-21T21:47:34.875Z"
+     "title": "أسعار الذهب في الإمارات اليوم الاثنين",
+     "url": "https://www.vetogate.com/5796258",
+     "source": "فيتو",
+     "time": "2026-12-21T22:57:05.000Z",
+     "seen": "2026-12-21T21:57:34.456Z"
     },
     {
-     "title": "بعد زيادة الطن 1300 جنيه│ شعبة المواد الغذائية: لا أزمة في الأرز.. والتصدير ليس السبب الأساسي لارتفاع الأسعار",
-     "url": "https://www.cairo24.com/2551839",
+     "title": "مانشستر سيتي ينهي إجراءات الاستئناف في قضية اتهامات الدوري الإنجليزي.. وإصدار الحكم النهائي خلال شهر",
+     "url": "https://www.cairo24.com/2551904",
      "source": "القاهرة 24",
-     "time": "2026-12-21T22:46:25.000Z",
-     "seen": "2026-12-21T21:47:34.875Z"
+     "time": "2026-12-21T22:56:05.000Z",
+     "seen": "2026-12-21T21:57:34.456Z"
     },
     {
-     "title": "إصابة سيدة إثر سقوطها من شرفة منزلها بالطابق الثالث في دمنهور بالبحيرة",
-     "url": "https://www.cairo24.com/2551894",
+     "title": "بسبب خلافات الجيرة.. ضبط 10 أشخاص بحوزتهم أسلحة بيضاء وكلاب بعد مشاجرة في البحيرة",
+     "url": "https://www.cairo24.com/2551901",
      "source": "القاهرة 24",
-     "time": "2026-12-21T22:44:35.000Z",
-     "seen": "2026-12-21T21:47:34.875Z"
+     "time": "2026-12-21T22:55:47.000Z",
+     "seen": "2026-12-21T21:57:34.456Z"
+    },
+    {
+     "title": "واعظات الأوقاف يواصلن جولتهن الدعوية بحلايب وشلاتين لتعزيز الوعي الديني",
+     "url": "https://www.vetogate.com/5796286",
+     "source": "فيتو",
+     "time": "2026-12-21T22:55:17.000Z",
+     "seen": "2026-12-21T21:57:34.456Z"
+    },
+    {
+     "title": "القاهرة 24 تنشر تفاصيل تقرير سامي قمصان بشأن الراحلين والصفقات الجديدة في الأهلي",
+     "url": "https://www.cairo24.com/2551900",
+     "source": "القاهرة 24",
+     "time": "2026-12-21T22:54:28.000Z",
+     "seen": "2026-12-21T21:57:34.456Z"
     },
     {
      "title": "بعد تداول فيديو الواقعة، ضبط شخص بتهمة تهديد سيدة وآخر بالإيذاء في الإسكندرية",
@@ -2287,40 +2301,25 @@
      "seen": "2026-12-21T20:57:35.113Z"
     },
     {
-     "title": "أخبار الاقتصاد اليوم: تراجع سعر جرام الذهب بنهاية التعاملات، إطلاق منظومة تقييم واعتماد المدن والمجتمعات الذكية، أسعار الأرز تسجل أعلى مستوى عالمي في 18 عامًا",
-     "url": "https://www.vetogate.com/5796242",
-     "source": "فيتو",
-     "time": "2026-12-21T21:47:27.000Z",
-     "seen": "2026-12-21T20:47:35.159Z",
-     "impact": "يؤثر تراجع سعر الذهب وارتفاع أسعار الأرز العالمية على الميزانية الأسرية وتكاليف المعيشة للمواطنين في مصر."
-    },
-    {
-     "title": "أفضل دعاء للميت ليلة 13 رجب.. اجعل قبر أبيك وأمك جنة بـ6 كلمات",
-     "url": "https://www.elbalad.news/7227304",
+     "title": "عمرو دياب: محمد منير كان مثلي الأعلى.. وألبوم «شبابيك» غيّر مفهوم جيلنا عن الموسيقى",
+     "url": "https://www.elbalad.news/7227295",
      "source": "صدى البلد",
-     "time": "2026-12-21T21:45:53.000Z",
-     "seen": "2026-12-21T21:47:34.875Z"
+     "time": "2026-12-21T21:55:21.000Z",
+     "seen": "2026-12-21T21:57:34.456Z"
     },
     {
-     "title": "أمير عيد: مفيش حد شبه محمد منير وكان يتسم بالريادة في الفن والموسيقى",
-     "url": "https://www.elbalad.news/7227294",
+     "title": "قراءة عداد الغاز ديسمبر 2026.. رابط بتروتريد وطرق التسجيل",
+     "url": "https://www.elbalad.news/7227302",
      "source": "صدى البلد",
-     "time": "2026-12-21T21:45:06.000Z",
-     "seen": "2026-12-21T21:47:34.875Z"
+     "time": "2026-12-21T21:52:09.000Z",
+     "seen": "2026-12-21T21:57:34.456Z"
     },
     {
-     "title": "فتحي سلامة: ألبومات محمد منير الأولى صنعت هويته الموسيقية",
-     "url": "https://www.elbalad.news/7227290",
+     "title": "فتاوى تشغل الأذهان| هل يجوز الجمع بين نية قضاء رمضان وصيام الاثنين والخميس؟.. كيفية وضوء وصلاة مريض استأصل المثانة ويرتدي قسطرة بولية",
+     "url": "https://www.elbalad.news/7227307",
      "source": "صدى البلد",
-     "time": "2026-12-21T21:44:57.000Z",
-     "seen": "2026-12-21T21:47:34.875Z"
-    },
-    {
-     "title": "ألواح الخشب تنهي حياته، مصرع طفل داخل ورشة موبيليا بالبدرشين",
-     "url": "https://www.vetogate.com/5796233",
-     "source": "فيتو",
-     "time": "2026-12-21T21:31:25.000Z",
-     "seen": "2026-12-21T20:37:34.677Z"
+     "time": "2026-12-21T21:51:13.000Z",
+     "seen": "2026-12-21T21:57:34.456Z"
     },
     {
      "title": "جدول الامتحان العملى لطلاب الصف الثالث الثانوى بمدارس المتفوقين",
@@ -2735,6 +2734,13 @@
      "seen": "2026-12-21T14:25:16.397Z"
     },
     {
+     "title": "دليلك الكامل لحجز شقق «مليون وحدة سكنية».. هل تنطبق عليك الشروط؟",
+     "url": "https://www.elwatannews.com/news/details/8421746",
+     "source": "الوطن",
+     "time": "2026-12-21T13:56:00.000Z",
+     "seen": "2026-12-21T21:57:34.456Z"
+    },
+    {
      "title": "الإسكان تطلق حزمة محدثة من حوافز العمران الأخضر بكافة المدن الجديدة",
      "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxOSVZLVkt3ajV5bEVYWGV0R2gxNE9SeVdHdlhVYlFSYklVN0hmVTIxUGtCY1hXUEVMeVYtSjAtTUdhaElXcFREQnZYMEJUUnN3OEZZQmNfNS1JN1dVWWJfMkRoSl9BUVk3VEZLeExGLUFvR1h0dDdLWDc5V2NFdWU4Q3lPM1JaMTJCem10VDZRek4zZlk2VTBvbDBPNkUzZ25mTmJ6cEU0dkF2UVJYNFRsYWJtakxYMk10UnJyWEFCLXhKUkF5b2lzQXF2VU9wLWdBSzg5YUZxWVc5T2s3LXF3OEtVNWRyTWwwZzItNDlZVWtjUTh0bE1SckEwbk0wdTJ3c0V6a19yMVFIeUxvNmFoTWJ2ckhIUkRuTmxaWG53ZWQ2bzJCMzJMb25ENW03TE1FaGVRaGc4a3RBS1NoYW9tZ2JjY2hxRWxNUVJxakJsOVBiMkFVZ3htMk42V053VHpnM1dKbFJLR3RkQkp3UHplU2hjVDd3d000al8tUk5nd05SSTJfRFhlZUM5T0pLY1FyYTJkeW9RajNBWEg0R0FBVl9fRVh3VDJDamRXa2NuZ2tZWU1pT1VzcTlSZUhmV3Z3SGJNbUFkX0ZqdWhzSk5hZWZmd1Nfb1d5LVdnLUFfY0lER0x4V2ljNEpKQ3FBblNEaXN2djVpSG9XaU5UdGhxYlVOQ3RTbXFKVTRMdXJvV2ZYeHMxdk9QSnM2Smo3T3kzUUZRTE5sRWNPamRsS0dkaHhObG9laTlxUkgyTHEtUlRYMUZ4TlRMWnJpY2V2YXhEMWfSAdcEQVVfeXFMT19BUV9uMXlZb3lDUVp2ZWVnbk1ya0pIYlFCZFI5SFgtekRVS19SUElRWUxJdTdleV94cU40R2U4azNXckJ1M2VHZHVkUG1VWjRicTF0Vjc1cmpvc24wOWl6LXhlQjFtZ3lnbGZ0M0xrTnpPRFJiTDlNNmtLalNEX3BZUHYzV0lUVVdPWWhIRmxuelU2eHc4LWh1TXhpbkdiV2I1cDFEZ3VTREpMMzFBUUl2NmxGSnBFTjZiQTI3Rm1ES1poNVEwNUtEb0hWbnNHZ3NMOXlxeHZUM0pTMWNpYnR3TmFoUGlCcWVUamNxNlJ0WXg3VkxJaGlmVW9LR0UtXzRGSy1nT3JCemNBZFRRN1pjWF9oZWNoWjREZEc2aXljY3RmX0FkckZJUzMwbUZJNWdNdHotamZVQmhvLWkxNlkzamdXeTBMdzdON2x0Mk9uaHFHNG5VN1dRbUVCNGJ6eDQ4SnVaOFpjNzJ4WmdDZ2hza1JjNGRJdXYxTkFRd21aQ0VKUHNMSEFiazk5bnJ3S1FSMXFsQWhadmxOUS1sWGwyTVBFVmFrNF9raDA1cmFwVVQ5QnZhQXROSkRNYy1XQmVyRzU2SU5EeXlKRzBzelFoQnR3YVZUSlFXUG84RTB1R0NmNnVENm1zNE1ublZyYXhTUkduOTUwcVM4YjZmMVJjSFlsVDV6cEZhdV85LWpvREtvT3ppNUh5MmNXSS00QlhEYTNKRmJfOUVZZnpzRU1zTFI3WnZtUGRWdGozSUdMY1ZVZDJFRG13UEtYN1Z2Z2JZLXV0aGM?oc=5",
      "source": "Masrawy",
@@ -2779,14 +2785,6 @@
      "time": "2026-12-21T12:12:43.000Z",
      "seen": "2026-12-21T12:53:08.828Z",
      "impact": "يهم سكان العقارات المجاورة بمحافظة الإسكندرية لتفادي أخطار المباني الآيلة للسقوط ومتابعة إجراءات السلامة."
-    },
-    {
-     "title": "نائب رئيس مجلس الإدارة والعضو المنتدب لشركة STM للاستثمار: «مايان» و«إيليفن» و«إيست بلازا» تعزز محفظة الشركة العقارية والتجارية",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb2FLdjF4blRrZ2x5RHpFWGZGQW1tbVRjeW9EVW9aeHFoUEo5bkFWSTNTY1B3MW5ncUhIYXVWRkVSSFhwOERLYUxJbWlTeFY5bkZmRUJ0aGYtNm1GN3pOUkdkS0owYjVqTVlFalJpTTNudW5uNzZINFdpZUJ6ZnFHNnVCYXdWdW1Pd2hKREROZTF2Z29rVlJ6dnlheC00WmdMRWNkRXc4RzBVLXZIS2pzYXlyUWZCZ0lOZ25QbVpodW5zQ1pIZnJFc0k4aw?oc=5",
-     "source": "الجريدة العقارية",
-     "time": "2026-12-21T12:08:12.000Z",
-     "seen": "2026-12-21T12:23:08.726Z",
-     "impact": "يعطي مؤشراً للمتعاملين في القطاع العقاري على استمرار الشركات في تنمية محافظ المشروعات التجارية."
     }
    ]
   },
@@ -2794,6 +2792,13 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "مصر تطلق \"الاستراتيجية الثانية لحقوق الإنسان\".. والسيسي: \"الكرامة حق أصيل\"",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/22/egypt-second-human-rights-strategy-sisi-dignity-is-an-inherent-right",
+     "source": "CNN بالعربية",
+     "time": "2026-12-21T21:51:05.000Z",
+     "seen": "2026-12-21T21:57:34.456Z"
+    },
     {
      "title": "🔴 مجلس الأمن يصادق على تعيين كاثرين بولارد أمينة عامة مؤقتة للأمم المتحدة",
      "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261221-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B4-%D9%83%D8%A7%D8%AB%D8%B1%D9%8A%D9%86-%D8%A8%D9%88%D9%84%D8%A7%D8%B1%D8%AF-%D8%A3%D9%85%D9%8A%D9%86%D8%A9-%D8%B9%D8%A7%D9%85%D8%A9-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
@@ -2884,13 +2889,6 @@
      "source": "فرانس 24",
      "time": "2026-12-21T19:39:39.000Z",
      "seen": "2026-12-21T19:47:34.927Z"
-    },
-    {
-     "title": "مصر تعرب عن خالص تعازيها لدولة الإمارات إثر الحادث المروري بإمارة الشارقة",
-     "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNMWNVOVc1LWhsQ3hjR1VUS3hub0tBTXV5OHU1TUZNODk1aFV5ejR5el9KRHJKQXd3dTg3RWRNc21BRG9fcmZUSzhhN0Y3WFBVbTUweWFKTUdSblhGT3pSZHFILUtaXzFDMXRjSDVDWW9GS0lHTy1veWZ2ODNlTmRMZEFSWEE0Nzk5ZjBSRXJERVJ0Yk1QLVJodi12WUhvOGxrNDJWMlIwU1B0bHNLaVJ1dW5jS2FUWkJXd1oyVDFOaF91dWdycjNJbkQ1UDZUa3VlY3hrOHRkTjNxdG1yeGFhdFRrLW9tMjd0WnlhTVNyOGJMWXRRRkJoTVdKS04tMHRaR0R2cXVvMUNZRWgxTkVXNnQ0WmxOUmdiRmg5VFUwdHlDOWRWeG56OUlQWFhnNUFLX3h5WU54Q0xxd0pyMUxwVTJENjhRZWZ6R012VGdPLWZua0NySXJXbGtQRFpvM3lOWDJ6ME00cnNxRkdBYkdHUjIyR0NEZXRJenN5V003V3Rhcy1zSHBkVnpLcl83MnhDb0FGMGlVSExfRVotN3VlZ2JjNTA5LXM1ajBwdTFrY3FTZV9tVzhQa0NTbE9YTENOdGlOZkFHVWh0b19sWlJIQkVtX1J0Sk9rRlNfSjh5d2I1Sk1mUU50YktLWGE2TjjSAeoDQVVfeXFMTWdMbHRuU2VrbXFGY2VKa2ZpN3plMTU4MDhObEI0d3F6bVFpNHZ1S01SN0sxZzI0VXVvazlValVhbWNpMXBpYW9YRTkteVZZcTRwUTdaMWVIWFpuWERzMWotQ3ZYX2VjaEg3MGtJYVI3WXBiQXQ1ZFkzV0l5Tm53a3JPMzQ1Y1lPR2pNSHVuczZDWFd5dHQ1TUU5MnNBc2pBelhTeHFQQmpQX3N3NkluMXlvelFqaEFKbWxkQkFVaTFlTHFfclpCNFFnMlUyU0VNblh3bzdmbkx6bGw3Wm11V1ZPYUlWMXV4TDBqbUhtYkxqZlFsdGgzQUxkcTIzdVYxUHIwV2lPcExsOTM3d3ZPYXhxTy1zMHNmamMzYU9yQU1JRThvTlZ1N191WnlVX2l6R0hZQXpGUXRHdFA0N1JJQkE1S014MVZzbTVkQ01HNjhVWFdjeWJfb0tKb0NiUkE2dm1RQUl0dzBoakR0YTU4V0wwemQyVnlYQm9Oa05VSVREdmQtMEtISDdUVFFFVVN6a1RXZGwtQ1RMQnlRT1JUdzdZS0l6cnp4LWNncHRmUEFqVTdQQ0kwOGtYb19zU1ptT2kySkNzMGNkQW5CaFFTNTBGMlRkci1QcXBrRkViOTVfSzg3R1NwSmJ2QQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-21T19:12:00.000Z",
-     "seen": "2026-12-21T19:37:34.917Z"
     }
    ]
   },
@@ -3010,6 +3008,13 @@
      "seen": "2026-12-21T20:17:34.435Z"
     },
     {
+     "title": "اتحاد جدة يتعادل مع الشباب 4-4 في مباراة مجنونة",
+     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNcmFxM1VSRVZEb0VTd3U5UzZyejBHQmZWMEozOHlWSkdoZGdJcFdSZGZTeXFyd3owSlQ2VmFVVzFIWmdqRndibFlHZ3ZxeXl2WVFnTmlFV0FKLUtyMHZFdklpd0FmeGoweTI1MklFQnI3NU40MVNKbDlVR2l5MEs5OFZsWjFhYTVJSVg5OXdpY3BFbmdPT2NUV2V3dUY2cmhpNlVqM0F5dzZlaWlQaFhuUUNITGxNUUNCVnI4ZnVvUzF0N3FlcjlyeEhwbDhJUWJ3QmJhTjA5eWtMNjJFQWg5S0RiYmwwbnZIRXdJaE82VHFEaGlJRzJuWlMwX3lPSGVTRlllbk96UjdvQU1iLVRpSjhIZXRZa2FMRk9BS05vcEc2Y0U4T3FhUkI4RDdzZkVLVzdzRWYzcXVZM2NPV1pOc3ItV3pzNDFOMHlQNF9WLUtTWTQ0dng0Q1BMcmlVWGJXaHZTblJJQ1gteTJFZmtWQ3BybnZsTlBkZ1IxanZ3bFLSAYYDQVVfeXFMUEZrQWZjOTRmQnZoM3VWV1VVZ3paTFp0UzBSdkFYb2tVSVc3cm5TYVlvaEx3dzgwR1NPX1M2TXRDMV90djlGaHlodTAwbnlGcEZTQk9yNDlybE1HWTB4NHJGT19JaERoU2Y5SW5JLS04UUdHYUcxLW9UNnJGdUllNUxaR1VpQ2prZE96OGNMazJUSUJsczVER1UwZFdpS0RQdF9oTzBvVi0yakNGQWVuNUNNNXN5WkZveVJNZ0tEQlJWQU1Wdlg3eXN2TkhXS2gwcUdRTHk3Sk1kXzZHWWFkTWlNUk5Va1d4UjdWWGF2MEZrbmI3emRrTGx2Wmx4bFMyUnZQRHVBUXNSSFctbC1YWHdhaEZ6M3otd0Vrd05LOXZnRHN6OGhqTEFTemhQVXNMMDNRZ2N1QWhUVlY1VzRLcEtXT0ZFejZxMFFYX2tkY2JpYUV2OHJCNHd2OTVfSjdQbGxXWHAwQzl5amZjdnBkZkhpTjBnMG1mX1p2WlFpajJfOFBOS0t3?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-21T20:11:00.000Z",
+     "seen": "2026-12-21T21:57:34.456Z"
+    },
+    {
      "title": "طرابزون يسقط ضد كوجالي 1-0 بمشاركة محمد صلاح في الدوري التركي.. فيديو",
      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNNFVxTzJOMzgzd0x0cDRmazVNWGUwOS1wUVlQZUNYX2pMZXRJdzJsdlE5eHJZVGFVVEdHSFM5VFNyUWtsV1dvVktLZkdiai1vVnlNTzRSM2NaNnJPTnlMSnN0VE45TGM5Q2NETmxVbjJVNDllbmwzU2tadDZJdHBEWF96MEZ5b3dpbjVpMWtQSkJsTHdaOVV1ajNLNmFUSVQ2R1hiMHhoQ3FqY1lzWGE4eFFhSmNBaHltZEdaS0dPS19SR1JKM1dybkZzeEhtQ2hWT3dXVHJ1dWpJS1BaX29qTHN2dFVOdEhPRjVsNFV3eGFzUm9MbW1Ibl9tSDhxWktUR09WN2NTSjR3VVZ1TTVuSk4yUWwyRHR6aUVhdFdzZnlvMGwzNjNhd3BmUThOM1dJVUxWaFRER0d4SlVmSWFsVmpNNlJUWTdURXZCSlN2eHlFWkJCeV9jX3Z1bjhWYW1YdGJFdTJZeHJiOGJkQkZnT3VVUDdKb2xvYmkzS1Nob3hHUF9KalZYc1lB0gGEA0FVX3lxTE1STlBPbWFNdkQ5WHBNazd5UVlzMDg3NHJYTWZiQkIwUXhZekRIYk1zWVRFVXljSE1DUDVUMHk4dXAwRFprWFdGZjFRckZsR0xkeTlLZUxEa2VnTE5vVVphUFFjbDVYcUFNYV93UU14U3E2dzNidEhPbEZ6VHN0dDBFX004bHNING1YZlMyNjltWS1VcXBrNmZTNHA1M2czS0thU1V1cGVvc2NGZHZpWm5ZZ2I5QkFiVjNHT1ZtaEJGVHo4ZW02anM0bVpnSWlsM01qS1NBTTVkT191UnhsR3V0ZE9lRW00RTdpTzBxTW9fMnhHUUk4NXBaa3MtYmVVYUNqQ3FVU01raDB4R2hON0xQTU1TLXhCTnlOaFFzNXpIZTBoU29xSzhrUkVvUVk0OU04SU1NTXZTckIzeGdzbHQwMzRQeWxRSUhUc3ktc3JUN25TRzBicGhBYnBmR21RWW9STVNGSjEtX256Z250Z0NkdjZweXlRSFdJZ3lBUm1nSWZ3OE4?oc=5",
      "source": "اليوم السابع",
@@ -3085,13 +3090,6 @@
      "source": "CNN بالعربية",
      "time": "2026-12-21T18:02:45.000Z",
      "seen": "2026-12-21T18:05:17.175Z"
-    },
-    {
-     "title": "عبد الناصر محمد: مثلت أمام لجنة الانضباط دون المستشارين القانونيين لـ الزمالك",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpOVQ0SERNTHVFM3FfNFk1eXY4c3JFcnU3UTNVcFFOb2lYd3VOU2JZSC1tMzB3MHhSYm81YzdQM0Q4S1pvcmpEWWl6cmxmSFRi0gHuBEFVX3lxTFB6ZkE4ZVBsZ19EdTIxWDhoYkxVQW9lWVFRRzd1S2dnUkxpMVkyc2VRWTlRY3o3N29UUmI4TmhFUGtrOUVIWVZMNVlTMUxuak5VMW13M1Raa29hRVVEOFhRLTdIcW5fZDNMbzBfckZyMGtZSTI5bUlsZ3BucExvUjJ5aUd4RThtbXNlWnZXYlNwV2lzczQ3a0VXX2w1RmMzTi1kWXhCaW5VYXlZaS1BcVR0NnV5cy1vdVd6N09tSGVFUEV1MlRsWU5RdmpNME9YTFN5by1nLXlibzlQRGJMWkhVZ1g2ek5tdi11VDBsUWNiVTdicXFhalo0S0RKeTF4eXdXSFRTbUVlckYtWXlYVUFKeFBvUWNPUnduSlExd1ZiTFhHY0xEVHdUQkdmUmlIXzV3VUJnbnE1WUxRUkx0Z3BvaWpJSFE5ZEJPUE9zTEpiVUFKR3UzREhTUkQtNVJ0T0laTGxSSlRNanZ6ZWtoUnhkczc0dFh4YXBJUVRLN0NOazlaektSZjRVQ19SOUxTV1JUb0p1V3E5d0taOW4yQmhQMWppVldRbUFRUEJLOUpmWURRd3EzbUtpUXB6VDVTZnd0WEVMSzZTRHFRbG9vZEI0Z2hYM21MMmJQS1V1YzRoaS0zNkNla3M2cUY2Z2tJNVUyeTRRSjFOZXgwOXNPSVgxMXZMZ3NLbjg1MWNKTEJNZnp0SklyU0pCU0tNT1pvX0FWVjRVUlN6TU1YNkh1SF9CaGxUSlp0c0pzanNZRVowWldtUTkzYl9Cd0xfOFhoZHNraThZcWZOUnhhMEdBSHpER2xISmtXc2lSUnhNNmc?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-21T17:59:00.000Z",
-     "seen": "2026-12-21T18:57:34.923Z"
     },
     {
      "title": "بالفيديو: محمد صلاح يقود رسالة تضامن طرابزون مع فلسطين.. وموقف حاسم من رئيس النادي",
