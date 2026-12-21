@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:17:34.762Z",
+ "updated": "2026-12-21T21:27:34.875Z",
  "minute": [
   "أعلنت هيئة الدواء في مصر عن تخفيض أسعار نحو 40 مستحضرًا دوائيًا تشمل أدوية للسكر والكوليسترول والأورام.",
   "شهدت أسواق الذهب في مصر تراجعًا بنهاية التعاملات، بالتزامن مع تسجيل أسعار الأرز أعلى مستوى عالمي لها في 18 عامًا.",
@@ -11,7 +11,9 @@
   "at": "2026-12-21T21:07:35.095Z",
   "model": "gemini-3.6-flash",
   "key": 5,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-21T21:27:34.875Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5510,
-   "change": -1.62,
-   "asOf": "2026-12-21T21:07:30.000Z",
+   "value": 5511,
+   "change": -1.6,
+   "asOf": "2026-12-21T21:17:45.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6290,
-   "change": -1.62,
-   "asOf": "2026-12-21T21:07:30.000Z",
+   "value": 6292,
+   "change": -1.6,
+   "asOf": "2026-12-21T21:17:45.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -53,8 +55,8 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "value": 4723,
-   "change": -1.62,
-   "asOf": "2026-12-21T21:07:30.000Z",
+   "change": -1.6,
+   "asOf": "2026-12-21T21:17:45.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44077,
-   "change": -1.62,
-   "asOf": "2026-12-21T21:07:30.000Z",
+   "value": 44086,
+   "change": -1.6,
+   "asOf": "2026-12-21T21:17:45.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,8 +76,8 @@
    "group": "gold",
    "home": true,
    "value": 3636,
-   "change": -1.15,
-   "asOf": "2026-12-21T21:07:30.000Z",
+   "change": -1.13,
+   "asOf": "2026-12-21T21:17:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.07,
-   "change": -0.29,
-   "asOf": "2026-12-21T21:17:12.000Z",
+   "value": 1.0701,
+   "change": -0.28,
+   "asOf": "2026-12-21T21:27:12.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.66,
-   "change": -1.51,
-   "asOf": "2026-12-21T21:03:25.000Z",
+   "value": 88.69,
+   "change": -1.48,
+   "asOf": "2026-12-21T21:15:15.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -167,7 +169,7 @@
    "group": "global",
    "value": 7349,
    "change": 0.66,
-   "asOf": "2026-12-21T21:17:37.000Z",
+   "asOf": "2026-12-21T21:20:01.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44888,
-   "change": -3.27,
-   "asOf": "2026-12-21T21:17:33.000Z",
+   "value": 44807,
+   "change": -3.45,
+   "asOf": "2026-12-21T21:27:55.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2257,25 +2259,25 @@
    "title": "مصر",
    "items": [
     {
-     "title": "رئيس النادي النوبي بالإسكندرية: وقف جميع الأنشطة لمدة 3 أيام حدادًا على محمد منير",
-     "url": "https://www.cairo24.com/2551875",
+     "title": "وزير الشباب والرياضة يطمئن هاتفيًا على الحالة الصحية للمهندس محمود طاهر رئيس النادي الأهلي الأسبق",
+     "url": "https://www.cairo24.com/2551880",
      "source": "القاهرة 24",
-     "time": "2026-12-21T22:15:37.000Z",
-     "seen": "2026-12-21T21:17:34.762Z"
+     "time": "2026-12-21T22:20:18.000Z",
+     "seen": "2026-12-21T21:27:34.875Z"
     },
     {
-     "title": "جمارك مطار الأقصر تضبط محاولتي تهريب 322 عبوة من الأدوية والمكملات الغذائية ومستحضرات التجميل",
-     "url": "https://www.cairo24.com/2551876",
+     "title": "لجنة أمنية تعاين استاد النادي المصري الجديد تمهيدًا لاستصدار الموافقة على إقامة المباريات واستقبال الجماهير",
+     "url": "https://www.cairo24.com/2551878",
      "source": "القاهرة 24",
-     "time": "2026-12-21T22:15:32.000Z",
-     "seen": "2026-12-21T21:17:34.762Z"
+     "time": "2026-12-21T22:19:59.000Z",
+     "seen": "2026-12-21T21:27:34.875Z"
     },
     {
-     "title": "مصرع طفل دهسًا أسفل عجلات جرار قصب في نجع حمادي بقنا",
-     "url": "https://www.cairo24.com/2551873",
+     "title": "التهاب رئوي وفشل في الجهاز التنفسي.. أسباب وفاة المغني الأمريكي فرانكي فالي قائد فرقة The Four Seasons",
+     "url": "https://www.cairo24.com/2551864",
      "source": "القاهرة 24",
-     "time": "2026-12-21T22:12:03.000Z",
-     "seen": "2026-12-21T21:17:34.762Z"
+     "time": "2026-12-21T22:18:38.000Z",
+     "seen": "2026-12-21T21:27:34.875Z"
     },
     {
      "title": "بعد تداول فيديو الواقعة، ضبط شخص بتهمة تهديد سيدة وآخر بالإيذاء في الإسكندرية",
@@ -2300,25 +2302,25 @@
      "seen": "2026-12-21T20:37:34.677Z"
     },
     {
-     "title": "فضيحة مالية تهز إسرائيل.. عجز بمليارات الشواكل في ميزانية الدفاع وتحقيق مرتقب",
-     "url": "https://www.elbalad.news/7227262",
+     "title": "أحمد موسى ينعى محمد منير : «افتقدناك يا كينج.. وحشتنا يا ملك»",
+     "url": "https://www.elbalad.news/7227288",
      "source": "صدى البلد",
-     "time": "2026-12-21T21:17:06.000Z",
-     "seen": "2026-12-21T21:17:34.762Z"
+     "time": "2026-12-21T21:26:40.000Z",
+     "seen": "2026-12-21T21:27:34.875Z"
     },
     {
-     "title": "سعيد عبد الحافظ: الاستراتيجية الثانية لحقوق الإنسان تضع مؤشرات زمنية لقياس التنفيذ وتعزز دور المجتمع المدني",
-     "url": "https://www.elbalad.news/7227108",
+     "title": "الزمالك يهزم المصرية للاتصالات في دوري السلة",
+     "url": "https://www.elbalad.news/7227281",
      "source": "صدى البلد",
-     "time": "2026-12-21T21:16:38.000Z",
-     "seen": "2026-12-21T21:17:34.762Z"
+     "time": "2026-12-21T21:25:54.000Z",
+     "seen": "2026-12-21T21:27:34.875Z"
     },
     {
-     "title": "باريس تُفشل مفاوضات «صنع في أوروبا».. خلاف حول قطع غيار السيارات الآسيوية يطيح بالتسوية",
-     "url": "https://www.elbalad.news/7227268",
+     "title": "هالاند يعادل رقما تاريخيا لـ شيرر في الدوري الإنجليزي",
+     "url": "https://www.elbalad.news/7227284",
      "source": "صدى البلد",
-     "time": "2026-12-21T21:16:19.000Z",
-     "seen": "2026-12-21T21:17:34.762Z"
+     "time": "2026-12-21T21:25:11.000Z",
+     "seen": "2026-12-21T21:27:34.875Z"
     },
     {
      "title": "جدول الامتحان العملى لطلاب الصف الثالث الثانوى بمدارس المتفوقين",
@@ -2470,6 +2472,13 @@
    "title": "خدماتك",
    "items": [
     {
+     "title": "شقق الإسكان الاجتماعي 2026..الشروط والأوراق المطلوبة وخطوات التقديم",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQUXE1Z1h1SFNsVGhEZV8yRzRwaEJNR29JVkxNLW0xem5JbjRyUWZxU3l4Zkpzd2hqNE1SVjJBaUgzSy1nR1VQdHp4SUJMMDJmaUczdjhqZzZPUXJkVDRfajlLc2xLa0VQV2RCMTlXVlpjbHM1X2J1Ql9ZRXFvajY5dEdXUVl5djJ4ckU0Vkk2M3J4NVA1Q3ZCWm1yeXJKci0wR3lwY3NIZ0dtZFRXT3Y2Tmh0UGw2NlhQQjFmRV8yTmh2TVBYaGJXbEcyVGVVVERLQjg2Ml9FaGRIQnJLaHNYZEMwZFE5YXphcTlaWTRoQ1BBVkNyRVZKNVVSdXNiOXpOemVVdzhUUGZKYXZWZ2xMa3ktTDd4MmRsMmprWExfVldOMktrbHdKQVp5OFNuMTE0RFpmYVE2ckVLck1oREE?oc=5",
+     "source": "قناة صدى البلد",
+     "time": "2026-12-21T21:18:39.000Z",
+     "seen": "2026-12-21T21:27:34.875Z"
+    },
+    {
      "title": "غدًا.. انقطاع المياه لمدة 5 ساعات عن الباجور وسرس الليان بالمنوفية",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9IeklvQ3BrTUVsUWdETWhXcUQyYUJORldmdjhnbVhqVW5MWnNVTkR3R1JMTkdzUERhZ0N0bEF3VXB1aG5y?oc=5",
      "source": "جريدة الدستور",
@@ -2559,13 +2568,6 @@
      "source": "صدى البلد",
      "time": "2026-12-21T12:08:00.000Z",
      "seen": "2026-12-21T12:13:08.902Z"
-    },
-    {
-     "title": "انقطاع المياه عن البدرشين بسبب تسرب مفاجئ بخط رئيسي",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GT3RmdnNhY3ZyelBPY25PcjRhcUJLNW5YM2dGeWVGSXFNREpxcGdlakNNbmkyalFGMlFzQjA3c09aN0tyOWpj?oc=5",
-     "source": "فيتو",
-     "time": "2026-12-21T11:18:00.000Z",
-     "seen": "2026-12-21T17:25:16.416Z"
     }
    ],
    "ai": false
@@ -2796,6 +2798,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "🔴 مجلس الأمن يصادق على تعيين كاثرين بولارد أمينة عامة مؤقتة للأمم المتحدة",
+     "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261221-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B4-%D9%83%D8%A7%D8%AB%D8%B1%D9%8A%D9%86-%D8%A8%D9%88%D9%84%D8%A7%D8%B1%D8%AF-%D8%A3%D9%85%D9%8A%D9%86%D8%A9-%D8%B9%D8%A7%D9%85%D8%A9-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-21T21:20:02.000Z",
+     "seen": "2026-12-21T21:27:34.875Z"
+    },
+    {
+     "title": "مسؤول بالبيت الأبيض: لا علم لنا بخطة إسرائيلية لضرب إيران",
+     "url": "https://www.skynewsarabia.com/world/1912775-%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%A8%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D8%B9%D9%84%D9%85-%D8%A8%D8%AE%D8%B7%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%84%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-21T21:17:28.000Z",
+     "seen": "2026-12-21T21:27:34.875Z"
+    },
+    {
      "title": "ما المهام التي ستواصل \"اليونيفيل\" تنفيذها في لبنان حتى انسحابها نهاية عام 2027؟",
      "url": "https://arabic.euronews.com/2026/12/21/what-tasks-will-unifil-continue-to-carry-out-in-lebanon-until-its-withdrawal-at-the-end-of",
      "source": "يورونيوز",
@@ -2859,13 +2875,6 @@
      "seen": "2026-12-21T20:17:34.435Z"
     },
     {
-     "title": "مواجهات وقطع طرق.. احتجاجات مناصري حزب الله تتواصل في بيروت",
-     "url": "https://www.skynewsarabia.com/middle-east/1912770-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D9%88%D9%82%D8%B7%D8%B9-%D8%B7%D8%B1%D9%82-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-21T20:05:52.000Z",
-     "seen": "2026-12-21T20:17:34.435Z"
-    },
-    {
      "title": "إعلام عراقي: مقتل قيادي بالحشد الشعبي و3 إيرانيين جراء \"انفجار سيارة\"",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/21/iraqi-media-three-iranians-killed-in-a-car-explosion",
      "source": "CNN بالعربية",
@@ -2885,13 +2894,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-21T19:12:00.000Z",
      "seen": "2026-12-21T19:37:34.917Z"
-    },
-    {
-     "title": "ترامب يتمسك بخيار الحرب على إيران رغم \"عرقلة الديمقراطيين\"",
-     "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxNUW5SU2NsclQwVFBXTnJBR3dUdG1FcU9lb0ZxYjFUdjN4Y29URmhHMzV4UkZxeGpfN2ZqSnhUZW90VDh6Tkp0ZzVoNERmWVlqOTluZElWTU0tcExwdXVFM0lhUlhYSlpJTWkzbFRfVVJaSWtOZzBYTm9jVHE1N01WUGxzSmMxdUlyZElaQVFJaGZReTUwWGg3eFZPR2J3MWc5M2c5M053US1ZeDYzbTRxY3V5bXdva0JkUXp3R0lZVWFMWkJtSTJCUklaTEpXLWtKS1NwWUFJOFB5VVR6bXFpTWhwbXE2Z2VneW83WW5oSTdzSDlIeGdrMFVKMGxHVkFFRVcybHQ5RzF2NFkzZ1VwVkpRbGxVQlBKS085aTJ1bTBITmhodG4ta2RDOGJ2b2JvdjJqSGZNRTNyR2RjMHF4Znd5ZjRsZDBiZlg0c3EwX3c3RHBLWDctc282UjdGbkZaYzNTZUcyU242SFB0Ukhld2xLaE83dFdYQmU4cFFnc09UMDBoMkx6OFVLd0VHa2ZldlZVY3lsTE9leTJDaGVQWDV3eEFqT2ktRnZVX192ZU5va1BaVElrNFN3eGZPaVFBUG9rNmxoVWhJblE0c05UYlYwRW9BMDQtQ0RaX3h5aktKRGfSAegDQVVfeXFMTlNBcnV4dzNrdEFLSEcxbFhfMERLb2pxN2s0Q29lejBNcGFZRmdkdkJlYmF5ZE00VzhYVTlFWUxjSTM0a2tVRFNDR3YyZ0REVUY4N3o2QTU5WTI0QjRWbHlCOXpodWtaZHpwOG9kRnJOTS00bTFLWU4tZDQ5UTZ2WExsd0g0Tmw5SFptTUtoc0pWZkRsUWRWNEdoTWE1czAtbU9nSHphZlF3WmtkbTU3SjJGMmg3R1B3ZEpNUWNSQWtsM0hfMTNRNkhDSkZmTlpmRDVjZ3hzY2xTdHNlcS1TNlhsYUtTNm94STE3M09fRjdYZDdiSzA2S0RKV2I0ZXNuQUtSb0pKUTkzSFdKZVBXUXJhQkF1dHFnTDI3ZTItMTlTTHh6bzRrQzlWcDNlMUlCOGlHcTRyVjFCelpTOUFmcVlZRlhFYnF5UVJ4MVg5QktDZ1ZybHRYak9xal9wZVhIWUViZkZIUHo2TTM1MDRUVUQ3YW1wMDlUTnhlWWNUVHRfWXcteWo3ZktQWUh0MXZLTjI1VGF2SDJfa0pNY2VnM3AxQnFBWG9Fb2E3bGp0UmNlMXg3cG5fT3Qyd2VPT2JGQTA1NnpqeWJtbDlKbVJPSzh0NnA1eFJjd2ZVcWY1TTE0UTYxWnhVUXQ?oc=5",
-     "source": "العربية",
-     "time": "2026-12-21T19:10:00.000Z",
-     "seen": "2026-12-21T21:17:34.762Z"
     }
    ]
   },
@@ -2899,6 +2901,20 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "الزيدي يأمر بالتحقيق في هجوم مسيّرة على مركبة بطريق بغداد",
+     "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQTktPcHEyY1B2a3lhYXVTZzllS2dUTUU2bTFJcXhkVC15bWhoNThpRkc2amNLNDB5QXc2ajdDMm9vdkdIN2NkZ3AyRGtWSDBYZE1RMDA1RGdSRXhMb3RnNGlaQ01FTFpmWGVSekJFaUNJczZOYkdzeGM4UE0yNzVGYjM0Z1AwQ1VuTzY2aXVzZERoeFdNMzhHeEF5dUlMSXJQamFDUTlFRFZvTGRFSHc5OGxvR3F2NmxwVGFHSUl5ekl2bzd0SjB5WjM1dDlxR1N1ZjRId19tSnB0UDlCQXg5M29HVnhkMU9wRXk5WjZxMWV6WUdHbFRQNktmeHExbmNlQW4tZXF0Ql9BWkxRR2tfTWJrNWY5MUZhQjk4V0t4NkY5RzBCLU1GSVhNVlJmR1A1OUQ4RFF0eUZxWnZVaThsZWQ1cTNCbFFPNDJndFN6UjF0WW0xMUJKR2wzRFdySDdiUUJ6NjhPY1pDMU53RjhSMGlBMFRibDNBTnptXzNuYnhQNnlKUWpJREN3cTluZHhmSV9IWEpDUTVfOHJiV0dCdmt1VUVOa1JqbEJ5QXV1MzJXdjhUNldZcVY3YVp0WXdYd2xtbEFsZ2kzRnNLdDY2MjJIRnZZV0R2TzRtWUdac2NFRjFOb0tISjBxWWRwZ9IB8wNBVV95cUxPNlZpN3d5dWZ2ZEJWd0Z0cjQzTGJZWXJEZVdQUkxucHBGRENuN1F1MGI2ZWJHT0YtZURUOTR5b3BhTThSd1RCNi12eDVhVTVKRldLSjB0TTFVVWZocVlJcXVHSU9Hc2RDSlNZbDU1Zk9nb09zckcwRkNsYUx3Z3lBbUhyQ2VGY3k0TXh4QkdiRVBsdkgyWHVjOE1sRUxNZGI2aHFrc0c3Zm1Udl9nOXpQMUlGUXZRU2hEajBLbEt0T0V6MmFVWVN1M1RZRXNEYzlNOEM1ajdIdUtZNnRHU1g0bDA5TWVtdEZjTHRvOUp4QmhMMm9GM0VZZE8yd05DMXpkdE11OHh2UEhBZFBuTDJYZFFYX2hzQmg4NkpEN0RMblZvTWR2WWhENzlocE1EajlyalpEMXpUNlh3NWgtdnB5S29sWEN3SnZkVW04N014TWNpMG44TEhpWS1RWG56cHhxa3oxR0xwaGNSSFRWdHh5OG9ORi13QlFKMmZJR1BoSkhnTkU0TS1BRnZOV2tJLTR0OE5hZ0VJTWJLUXV1R0gxeWNSd1BOZEhBS1RUVXVocEZTME1mNUNwaDE3T1NBRFVpQ2wxV2ZNYnlqaGZUWDlMLS1mdV9VVm4tLVpDNGdSUWxqLWw2akhvaHJzbkhOc3U4S0Nv?oc=5",
+     "source": "العربية",
+     "time": "2026-12-21T20:30:00.000Z",
+     "seen": "2026-12-21T21:27:34.875Z"
+    },
+    {
+     "title": "دليلك الذكي لتجنب الوقوع في أسر \"الغباء الاصطناعي\"",
+     "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQWjlMSEJaNm1wblJvVXl2Z0JzVzNWM25OZkt0T2JKcUlSWmpMZms2OUdKVDVkeS02dlJha1FBeW9hNjBrWHhxa3h2RF8wR2FhYlFTRVBzRmQxTUpQWDFkMkprcjloME14cWEyZFhTYVp4T0E4Z1lHekJ3RjZ3bjByRFJGVzluUm13YkxSMmFpbUswN3ZLVk9aTnc2WktvdEQtcUJwbmtmM1kwQ0EycG1CVm5zUEk0MzcyTjdadFN4V19FYTBPalZIV1FNckJIYTJXRlhZYVpuam96Tnc2R0FQdFFnRzByWWl4d0t3OGY1R2ZZblNiNWctbUU3MnlRb21UWk1RcHZ0czJ3M1hINHg3cW54RDNaei1iY2dTZmlCeUFXY3o5QTJLVkk1UmR6VW9MU09PRllhNlBJYVJjaHJOOFc4TS1IYWZTZ3VMNV9fODdGbTJIWks0VThSdFk?oc=5",
+     "source": "الجزيرة نت",
+     "time": "2026-12-21T19:07:15.000Z",
+     "seen": "2026-12-21T21:27:34.875Z"
+    },
     {
      "title": "لماذا دُفن آخر سلاطين الدولة العثمانية، وحيد الدين، في دمشق؟",
      "url": "https://www.bbc.com/arabic/articles/cwlyyn5d94elo?at_medium=RSS&at_campaign=rss",
@@ -2982,21 +2998,6 @@
      "source": "يلاكورة",
      "time": "2026-12-21T16:23:00.000Z",
      "seen": "2026-12-21T21:17:34.762Z"
-    },
-    {
-     "title": "مدبولي يشهد توقيع 4 مذكرات تفاهم لتحلية مياه البحر باستثمارات ملياري دولار",
-     "url": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxQbVJSU1VzQUk3R21hak9hZHNYeGRDTHUyVGozUndhRXpQcU94b3N1aWg1eTAtN0NTQk5vdmVmMl9PaWtMRFFvQkROcXJHemRwTTJTRmY5dmx5MzFsZUZpRi1yeGY3MXd1bzA3Rm9PUzFjWUhBc205RGp5MEZLMktxT05BdWM4YUc0OThhNnhnMm9wUFdVZHhBNi1DOGp2ellDZFl3Y3dGMUVQRDhIUE5SWml0Nk5BMHFyTi1HdWJrTGp0MXRnM2VydDFBLTNNclo1Y0lxQkhmWDA1YllTekdrSXpZTE1memkxN01OZGdmZEQzVGFkbTJldUc5aDJkTWlDVXZvb0paVENIeWM3NG5YTlJVMDlhbTZUSkVmOGlORjloRHBscGJfOE04ZmpPRXRuZEY4UnJmRnJpREZfczdSZFhMVlBfeS15WnpmUjN4S1FNM1ZFU0FtTmF4c1dwM1Rfb3BfcWVrVWwya0JkUklKNXpKYVd4VWViUzE5VXNjdzNCN2NUYTJPUmRrcGdRVEllc0FTc2FCb3U3NWpIVUR4aEVQQXVhOEhfZmRPMV9Gd2lKSGppdW90c1UxQVExTzBqT2JVRUVOMHo4QndyRl82NWtYUi1iSUEzejdYM2dnTzlFamkwZVJJdVNsN0hqQW01N0ZMYndDZVJfZ0dxRE0tS1dzdW9weVFzOVpqd1QyU3lYejFKM2NvYXhEYUx1QnBHdFktRVpkdE9pbmlJVWdVRlV2MnN1VHd1aWJUMFJWNzA2Z0R3Q3pUVThMRDdRN3F4RF8xd0hxQjQybjB3UGxpUHR5VXR4OThYalptLVo0bkFSMDkzSGfSAfsEQVVfeXFMT293TGlVX3gwZjloclZRU0wyMUk4cURjRUNiSlNBX0UzUzhiR21Oa0laN055Q2hIQkJicnVkRUluay1kYXNfRDVoSVZiTDlBamhnVU5kckpweHlFQnRVQ2hLUzZDRXRTYzJyVlpUNVp2R05GeENwbWxjMnZnWFd6WG9FOVd1VUxtZUpVVGxTMnN1c2RnUWpPeGMtbS12MTJxU3hJSTA0ZHJ3cFJNbElvVWJTbm56azdvM0o1MFpuMDluZHdZTzN3VEU4MU8xNU1od2hBTFJ6Wk5iUFpzTTJPMTItaXhqa0ZlUVNvTkFuUmQwTWhodVJ1akx0X2E0bW5xa0ZyNld4Nk8wNWRFdVg0Rk9ybjFJM2tDcTZPVU1Dd21uNEMtR1BvWWg4T3hrWnlHRkFSM2toVnhXYVNRb28xNGxKNUFGbTFvUWFFSE5IVXJpeVpJYUJBRlNFZno0RmRjNVYzTUdTM2FYdUplVzhpSDloZVJSOFZZVnpXXzhEbkZYR2tYcEotd20yRE5Oa1R4TFhpVFZEUXRoTUFVYkxtM0dUU0pJbFVjNXJNVTJZRVhUYWZrajF3ZlQtX2FYTVY4ZGNncWJjUU1kZ1dlU2d4T25YdzhBWXpvdXBFX19HdEhMWkRzc1I4amNlQkRrTTYyZHZwbF9BQVA0aHE4dHlrZ21jY05scndjQjVTT3lGLVczYm9JNHVMc0FnMUZiczFyQmw3aVVNTEJZcHNYVlZESEFLS1BpLUtXdnRnX2wwOEdlS0pEc0F5NHN3WE1hVDlzeXFFa3NUbWlVRjl4S09nRlZIZUJGWENUeTFZa1ltVWNxSkxWMlg0Q1Y1bjQ?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-21T15:28:47.000Z",
-     "seen": "2026-12-21T16:35:17.126Z",
-     "impact": "يهم المستثمرين في مصر لمتابعة الفرص والضخ الاستثماري المرتقب في قطاع تحلية المياه بقيمة ملياري دولار."
-    },
-    {
-     "title": "لحماية كليتيك.. أدرج هذه الفواكه في نظامك الغذائي",
-     "url": "https://www.skynewsarabia.com/technology/1912656-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D9%83%D9%84%D9%8A%D8%AA%D9%8A%D9%83-%D8%A3%D8%AF%D8%B1%D8%AC-%D9%87%D8%B0%D9%87-%D8%A7%D9%84%D9%81%D9%88%D8%A7%D9%83%D9%87-%D9%86%D8%B8%D8%A7%D9%85%D9%83-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-21T13:50:04.000Z",
-     "seen": "2026-12-21T13:55:17.118Z"
     }
    ]
   },
@@ -3054,6 +3055,13 @@
      "seen": "2026-12-21T19:27:34.829Z"
     },
     {
+     "title": "روما يكشف عبر \"يلا كورة\" حقيقة اهتمامه بالتعاقد مع حمزة عبد الكريم",
+     "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQbU1YdGJZV3diY1p6TnZjR05FR1I4NGFMVWVvenlheE1jRi1Va0t3cDhrN3Nud3ZEckUxZDIwcVpmbXp3VFBwdlY1T0dBS1l0bFA4X3FranBoWVpOdzYwYkR2QUd6TGhJcGZfTVJna1M5VjVzdFlsWXRXRGt6VWVEU21DTW9qSWZDN002eENnSE56c3MwOTVBRmU3WGV4R2RzbmpjNFRqUERTYi1tR1N1NkJyWDczMV92Skl2eFd4S1FINWE4V0lyN0tweF9GaDl0QzN0QXFHUGxLOFkwcWFYWXhYUURYTHozSDlZTkR3b1Vva1Z4T3pYdGc1Tzd4b2xVMGVKa2xLYlhiUUQ3bFVnSlNEbW9adjhMSWRhLVhiU1puVF8ycEFWQTY0ZXh3dlFUNlk4RS1CODNpUU5TZXVHTlM4NWR0S0hKdjFMZUxscXd4bGRiNFN4dGRndE1vYmxIMHpEZ3pSNWx3YlY5cTNJVU1KRFN6R3JUYnBhLWRjSkJ3aU1jaHNld3NNWGY3MTh1a0NVSGpibkdJYUZodUw5UllMWjVHaXJhZ3g2aENxb05DNlhUdlVSZC1PLTA1ZmE5Tjh6Y3ZFb1ZYUktyUi1GeHBmZUNCMThSM1VOcjJrQktDUGJNYlZyOUJCWUF1cU8xNmpjdHlOT2J2S1V6UWU2b19qUFJHUHNrLXNOTUhfSTVad0FMNVhZ0gGcBEFVX3lxTE5EU2hGbjBJaEctZW5iQXBHQVBZZWtBZU5oem1hZHZ2WkhfUXF0dE9sbGdEMFFZaUVIM3VHYjRHd2hwYjZGY2twQ1RwSGhkcWRBV2NDcUNsSTduNjdialExLTBWRmprUFduTEJVcEp5dDZTRGtRVElJUWFGUTVHdHZxQ3VtWlU3N2QtQy1Ga3pOM2tYWks0SjYybXYweVhrNXoyUk5KdEpvZ3RJWFNyZjlCVFdtVzBRR2pMdG52cHNWNWcyTUtjTGVKZEVDdXpZdk9XZVJrX0hmV043M3p2SmFfQlNRNVo3Rk5JNXN2RTBiV0FGaUN6bVZLNll5QnI4dXc0YXZpckRzWmk0REFtVGYtTEQzRzU3QkJqYjRGVWFnanYwUzhRaHh6S2dFdHl2MjdEVExoaGZ5aHlZRjdqNERfckUtdWJ0S2RjenhNNW5pZDh3V0JRbmEteThObW1nWVNDdjZzRTJ5Q2FBVVJEc0NJLVlMdU5jMV9LNktsQkxVbzI1WW1HTE9oU0FHMllselJOMFdQazVtVEtGRWFuSWRmTTlSQUVuS0kwTy1YQkw5X29ySGxHVDFqMHN4cGoxa0Nrd0FpZDdQZTNJVy1CYkNjN2NBOXhDd2J4MU40OHdwSHQxMUtVR2VyamFIMXVCcmduODUtU2xraDdocEJ6Ukh2M0doTXVoZW11UzFhcTBKTXNXb2lpR1hWMGpNVA?oc=5",
+     "source": "يلاكورة",
+     "time": "2026-12-21T18:18:00.000Z",
+     "seen": "2026-12-21T21:27:34.875Z"
+    },
+    {
      "title": "وفاة لاعب شاب في السعودية.. وأمير يعزي أسرته",
      "url": "https://arabic.cnn.com/sport/article/2026/12/21/death-of-a-damac-fc-player-in-saudi-arabia",
      "source": "CNN بالعربية",
@@ -3094,13 +3102,6 @@
      "source": "beIN SPORTS",
      "time": "2026-12-21T17:22:23.000Z",
      "seen": "2026-12-21T21:17:34.762Z"
-    },
-    {
-     "title": "عبدالحفيظ يبلغ وسام أبوعلي بشرط العودة إلى الأهلي",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVVGstSTkwaHo5U3EyNDRHMldRQWRxbmdyWTNSMVk2R2E4M01KUjl5ckk3MzBsSGV2RFRmcFVqd2xkRGM2V2MyT0pOZncxTW5lRWhZS2stM2V0Z3FPbzNZ?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-21T17:22:00.000Z",
-     "seen": "2026-12-21T18:45:16.615Z"
     }
    ],
    "ai": false
