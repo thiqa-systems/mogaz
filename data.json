@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:41:35.251Z",
+ "updated": "2026-12-21T00:51:34.745Z",
  "minute": [
   "تابع الشارع المصري تحديثات أسعار الدولار والذهب والتقييم الائتماني للعملاء بالبنوك.",
   "شهد القطاع العقاري في مصر إعلانات عن استهداف مبيعات كبرى، وطرح أصول بوسط القاهرة، وتيسيرات لأقساط الأراضي.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 1,
   "impacts": 8,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: The operation was aborted due to timeout; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-21T00:41:35.251Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-21T00:51:34.745Z"
  },
  "markets": [
   {
@@ -32,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5628,
-   "change": 0.49,
-   "asOf": "2026-12-21T00:33:52.000Z",
+   "value": 5629,
+   "change": 0.52,
+   "asOf": "2026-12-21T00:43:04.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -43,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6425,
-   "change": 0.49,
-   "asOf": "2026-12-21T00:33:52.000Z",
+   "value": 6427,
+   "change": 0.52,
+   "asOf": "2026-12-21T00:43:04.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -53,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4824,
-   "change": 0.49,
-   "asOf": "2026-12-21T00:33:52.000Z",
+   "value": 4825,
+   "change": 0.52,
+   "asOf": "2026-12-21T00:43:04.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -63,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 45023,
-   "change": 0.49,
-   "asOf": "2026-12-21T00:33:52.000Z",
+   "value": 45034,
+   "change": 0.52,
+   "asOf": "2026-12-21T00:43:04.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3703,
-   "change": 0.67,
-   "asOf": "2026-12-21T00:33:52.000Z",
+   "value": 3704,
+   "change": 0.7,
+   "asOf": "2026-12-21T00:43:04.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -85,8 +85,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 57.79,
-   "change": -0.49,
-   "asOf": "2026-12-21T00:43:11.000Z",
+   "change": -0.5,
+   "asOf": "2026-12-21T00:53:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -124,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 69.16,
-   "change": -0.12,
-   "asOf": "2026-12-21T00:43:11.000Z",
+   "value": 69.15,
+   "change": -0.13,
+   "asOf": "2026-12-21T00:53:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -147,7 +147,7 @@
    "group": "global",
    "value": 1.0689,
    "change": -0.39,
-   "asOf": "2026-12-21T00:43:11.000Z",
+   "asOf": "2026-12-21T00:53:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -177,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46128,
-   "change": -1.95,
-   "asOf": "2026-12-21T00:44:05.000Z",
+   "value": 46010,
+   "change": -2.2,
+   "asOf": "2026-12-21T00:53:23.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2225,6 +2225,20 @@
    "title": "مصر",
    "items": [
     {
+     "title": "ضبط 79 كيلو لحوم ومنتجات غذائية غير صالحة للاستهلاك الآدمي في أسيوط",
+     "url": "https://www.cairo24.com/2551336",
+     "source": "القاهرة 24",
+     "time": "2026-12-21T01:47:42.000Z",
+     "seen": "2026-12-21T00:51:34.745Z"
+    },
+    {
+     "title": "بدموع الفرحة، معلمة قليوب ترتمي في أحضان والدتها وشقيقها عقب خروجها من النيابة",
+     "url": "https://www.vetogate.com/5795654",
+     "source": "فيتو",
+     "time": "2026-12-21T01:41:40.000Z",
+     "seen": "2026-12-21T00:51:34.745Z"
+    },
+    {
      "title": "ضبط 7 متهمين بتحريض من سيدة على التعدي بالسب على ربة منزل أمام منزلها في حلوان",
      "url": "https://www.cairo24.com/2551361",
      "source": "القاهرة 24",
@@ -2246,13 +2260,6 @@
      "seen": "2026-12-21T00:31:34.740Z"
     },
     {
-     "title": "طقس اليوم الإثنين، ارتفاع طفيف في الحرارة وشبورة كثيفة وأمطار خفيفة بهذه المناطق",
-     "url": "https://www.vetogate.com/5795594",
-     "source": "فيتو",
-     "time": "2026-12-21T01:24:10.000Z",
-     "seen": "2026-12-21T00:31:34.740Z"
-    },
-    {
      "title": "أزمة تهز نقابة محامي قليوب.. اتهامات بالاعتداء على النقيب داخل مقر النقابة",
      "url": "https://www.cairo24.com/2551341",
      "source": "القاهرة 24",
@@ -2260,32 +2267,25 @@
      "seen": "2026-12-21T00:11:34.730Z"
     },
     {
-     "title": "زفة سيارات وموتوسيكلات في قليوب احتفالًا بإخلاء سبيل مروة الدسوقي صاحبة فيديو السنتر التعليمي",
-     "url": "https://www.cairo24.com/2551358",
-     "source": "القاهرة 24",
-     "time": "2026-12-21T00:53:41.000Z",
-     "seen": "2026-12-21T00:01:35.200Z"
+     "title": "المحكمة الدستورية السورية تلغي قانون مكافحة الإرهاب الصادر في عهد بشار الأسد",
+     "url": "https://www.elbalad.news/7225145",
+     "source": "صدى البلد",
+     "time": "2026-12-21T00:47:06.000Z",
+     "seen": "2026-12-21T00:51:34.745Z"
     },
     {
-     "title": "مونيكا حنا: لا أؤيد وصف الآثار المصرية بالخارج بسفراء مصر",
-     "url": "https://www.elbalad.news/7225121",
+     "title": "Apple تبحث عن مهندسين لبناء الجيل القادم من الوكلاء على iPhone",
+     "url": "https://www.elbalad.news/7224879",
      "source": "صدى البلد",
-     "time": "2026-12-21T00:41:06.000Z",
-     "seen": "2026-12-21T00:41:35.251Z"
+     "time": "2026-12-21T00:43:01.000Z",
+     "seen": "2026-12-21T00:51:34.745Z"
     },
     {
-     "title": "مونيكا حنا: فيسبوك يشهد بيع كميات كبيرة من الآثار ولا يتخذ إجراءات ضد الحسابات المخالفة",
-     "url": "https://www.elbalad.news/7225124",
+     "title": "أحمد عبد الباسط يكشف حقيقة عودة وسام أبو علي إلى الأهلي",
+     "url": "https://www.elbalad.news/7225142",
      "source": "صدى البلد",
-     "time": "2026-12-21T00:39:51.000Z",
-     "seen": "2026-12-21T00:41:35.251Z"
-    },
-    {
-     "title": "سفير أذربيجان: حجم التبادل التجاري مع مصر 40 مليون دولار",
-     "url": "https://www.elbalad.news/7225127",
-     "source": "صدى البلد",
-     "time": "2026-12-21T00:38:45.000Z",
-     "seen": "2026-12-21T00:41:35.251Z"
+     "time": "2026-12-21T00:42:00.000Z",
+     "seen": "2026-12-21T00:51:34.745Z"
     },
     {
      "title": "مواعيد القطارات اليوم الإثنين 21/ 12/ 2026 على خط أسوان القاهرة والعكس",
@@ -2705,6 +2705,13 @@
      "impact": "يهم الراغبين في التملك والمطورين لمعرفة أثر سياسات إتاحة الأراضي على زيادة المعروض من الوحدات السكنية وضبط الأسعار."
     },
     {
+     "title": "وزيرة الإسكان تتابع مشروعات وملفات العمل بمدينة العاشر",
+     "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPRVNuR0VaTmN1M3Ywd3N2X3lETUpOZ05uSVp6OXBhbTBoOVVPbGtGdEJaVUw2OGJMSlFjbG1CU1FJdWlaSlJhSDdraFFUU0M5bUJnQmZESmdPQ093NnFwZ0hFUDNFZ0pPMUhlbzRadnVHLWNvMnIwTmV6dnp2akl5U09zcFhqV1F5aUllNjBXYlB6UHBwTmMxWXQ4dzJjWjZoQ1V6YVhJYUN1b2h5MlR2OENCbDJNa2Zzb0ZVUHVkb1BCVmV4SDNzWUZzQzNOaGs2OTJsQ00ybTZBZjFSLUJTekZvM2U0YmExbVpRWHY3QWFtY0lkR29tdG5vV2s5V0Z4RkRWMFowM0FFaXlxaEJNRnp5bnhhRDV6dnZjZDBHUjE0dWhWcWNsR2xoUWtxZUFLRXVueGRKb2dCTktzdWlWeF8ySzNkWXNkNHh4RUk1S3NZa3h5NFJvMHVuMjJ2Z3JjODhMSEZYLUhVUjlMcXhCZk1kMVRwVWN4dUlDQUFkY0lJTHNZcFF2RERVLURjWmxfYzEtR0xDMjd0blpmcWNHMXNSZmpyRUhzRmlvazg1QUZMY1dzSnZaU2VibG5mcEY3Nlhlc3E1ZUs?oc=5",
+     "source": "جريدة إسكان مصر",
+     "time": "2026-12-20T12:50:16.000Z",
+     "seen": "2026-12-21T00:51:34.745Z"
+    },
+    {
      "title": "\"تطوير مصر\" تستعرض حلول الاستدامة العقارية خلال مشاركتها في \"Chapter Zero Egypt\"",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zRUlSUHdCRXFzMVczYkJKZmlNUEZQeEhOSEYzZjgyaEhzNkhJM05OdzNBWnQ5U285am0yV3IxdFkyWUtLbUxRYy1WWFdZQ01E?oc=5",
      "source": "ايكونومي بلس",
@@ -2749,14 +2756,6 @@
      "time": "2026-12-20T09:38:16.000Z",
      "seen": "2026-12-20T09:12:45.045Z",
      "impact": "يوضح تحول السوق نحو المساحات الصغيرة للمطورين والمشترين التغير في القدرة الشرائية وتفضيلات الطلب على الوحدات السكنية بمصر."
-    },
-    {
-     "title": "متحدث \"الوزراء\": التطوير العقاري قاطرة للنمو الاقتصادي.. وقانون جديد لتصنيف المطورين وضمان حقوق الحاجزين",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOdTNXQzdJRV9vZjNfRDBhZ3FLbHhCNUlfN281Umxrbzh5UWdnSHF0QV9hY09XRno4dXhjRkMxUmYydS1DeGF3?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-20T07:58:00.000Z",
-     "seen": "2026-12-20T08:02:44.818Z",
-     "impact": "تعزز ثقة وحماية المستثمرين والحاجزين في السوق العقاري عبر ضوابط تنظيمية وقانونية جديدة."
     }
    ]
   },
@@ -2831,6 +2830,20 @@
      "seen": "2026-12-20T22:01:35.056Z"
     },
     {
+     "title": "ماكرون يُمضي عيد الميلاد بلبنان مع الكتيبة الفرنسية في اليونيفيل",
+     "url": "https://www.aljazeera.net/news/2026/12/21/%d9%85%d8%a7%d9%83%d8%b1%d9%88%d9%86-%d9%8a%d9%85%d8%b6%d9%8a-%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d9%84%d8%a7%d8%af-%d9%81%d9%8a-%d9%84%d8%a8%d9%86%d8%a7%d9%86-%d9%85%d8%b9?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-20T21:41:41.000Z",
+     "seen": "2026-12-21T00:51:34.745Z"
+    },
+    {
+     "title": "آيزنكوت يسعى لبناء الثقة مع ترمب وليبرمان يمسك مفاتيح الحكومة",
+     "url": "https://www.aljazeera.net/politics/2026/12/21/%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%8a%d9%84%d8%aa%d9%82%d9%8a-%d8%aa%d8%b1%d9%85%d8%a8-%d9%82%d8%b1%d9%8a%d8%a8%d8%a7-%d9%88%d9%84%d9%8a%d8%a8%d8%b1%d9%85%d8%a7%d9%86?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-20T21:41:33.000Z",
+     "seen": "2026-12-21T00:51:34.745Z"
+    },
+    {
      "title": "مانشستر يونايتد في قاع ترتيب الدوري الإنجليزي ومدربه واثق من الإفلات من \"كارثة\" الهبوط",
      "url": "https://www.bbc.com/arabic/articles/cm8xxlv8qqdro?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -2845,25 +2858,11 @@
      "seen": "2026-12-20T21:41:34.745Z"
     },
     {
-     "title": "دول المغرب العربي تستعد لمواجهة إيبولا وسط مخاوف من انتقاله عبر الهجرة غير النظامية",
-     "url": "https://www.aljazeera.net/health/2026/12/21/%d8%af%d9%88%d9%84-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9?traffic_source=rss",
+     "title": "هل تتناول هذه الأعشاب؟.. توقف فورا لأنه ستهدد كبدك",
+     "url": "https://www.aljazeera.net/opinions/2026/12/21/%d8%a3%d8%b9%d8%b4%d8%a7%d8%a8-%d9%88%d9%85%d9%83%d9%85%d9%84%d8%a7%d8%aa-%d8%b9%d8%b4%d9%88%d8%a7%d8%a6%d9%8a%d8%a9-%d8%aa%d8%a3%d9%83%d9%84-%d8%a7%d9%84%d9%83%d8%a8%d8%af-%d9%81%d9%8a?traffic_source=rss",
      "source": "الجزيرة",
-     "time": "2026-12-20T21:11:49.000Z",
-     "seen": "2026-12-21T00:21:34.541Z"
-    },
-    {
-     "title": "أيام قرطاج السينمائية تعلن جوائزها.. \"يونان\" السوري يتصدر و\"العربي\" الجزائري يحصد التانيت الفضي",
-     "url": "https://arabic.euronews.com/2026/12/20/carthage-film-festival-closes-60th-anniversary-edition-winners",
-     "source": "يورونيوز",
-     "time": "2026-12-20T21:00:50.000Z",
-     "seen": "2026-12-20T21:11:34.570Z"
-    },
-    {
-     "title": "حادث مروع.. انقلاب حافلة جماهير مولودية الجزائر في تونس (صور)",
-     "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxPSGgwUWsxNlJjSDl2Z0RhSVhrWXJmOTR3TWM4azZPU29hLU5scGpsTUlueEhSN3FfWHY5SDFFYWs3Ul9ITDNKeFVsM0tyeXpxQjBwczdSaWFvTUhGU3NZRGRXMjY3bFJTNUhCNW1LelpycWF0T1Y3NXJKMVVhNGVFckJrV3pPMkdOZEp0SHJIRTZQbFBYMUVaZ0FzS2RXa21KRy16cEVwUFBTZnh1SHc0R0QzaDZyd0ZJUFBGcjk0SEtyaVV3bjhpWFFFSllvOHZCUjE0NDlRM0FNTi12S2I2ZUNsTlQxa2VXcXctZU5ZQW9wVFlwbzNiVEhaRHg4aDZ6eldEQ2I0Sm1HckRiWWZIRzFBMkVrenpOTWtXLTJ5TU12azZtWmMzX09YOThKemM3M0pDaEFIcFdTNC1JRmlFYmlFeGFZRF80c0VJb0RxaC1rMDJYR2steUwwb1N3THBqWElQV05SYU16SXV1OEJFTWk1bjFBZTR4NnBOY0sySnh5RWZuRHNfWFJVNHp2anpBX1RrN3FGLXQ3N2lZbkFlZjhTOTRLNVlqWVFXcktWbzVHTWdidlYtZDNmQ1cxR0pnM3h1anNfWXZrQ2tzbkF6QXVWdHUyX3gzb25rZVFiaXBwQ05nYjNCNTg2bHQyUms1U0pBQmpoWlZYaDFST2luOXgyVVDSAYoEQVVfeXFMTUdqNWV5NU1oVnNzY00zNG1TM0t4VFgydF9DX0NVSUQ2aFZPbmFOT05zUmVtT0pwM1Q5ZlM2Ym9qeXY2SmZiNHZKU2lSNy1JMXRDVG1leDBMdjhlc0lxdzNGNHBlUThnU3dJV2JnTTV5UHpNdmJ4QjduOGVxYmNBY3NMT3o0MnVXNU5penBpSzBlWW1ONVlYQWN5YTVvUG42cGwwa3JUMzVLVjdZMk5abWRCSE1fNHdOWXpyRXAxTTl3TmhnbEdGNEpldlhFQVRBQTEyWjB1cHFLejY0VHo2QllNaUJtVzAxeXJMRWVpV0N6RDJza0JxUjFVY09pZzMxT2JSUTQ2YkxweWduTmlFQjhuNlVzRFZaWlFmLW92WV92WnN4b2VLOUFBV1FGX1Z4T2h2ZEVxOElVclA4MDdJbFdWWlhlTHhLOFRFYUFDQjVjazhhWDRoUXIzU3hFM1FsU0kzWnh1VXhZVmpIZy15bXU3QWZmZ1dhSktwSURNd3VvWjU3X2I3alduLWJzUDFuSTYzX0JxbFZ6cWlCMHQzRl8wcXY5bkJTeDIxVExGUUowekF0QklsOEMybTdlbXA4MDBkY2VYX3hFTFVHVFJRMEhza01yZHBhbUNjRzJZaHlZaUJ4cWs0a3JlamFmVHhDMmVHWXZWU1NTb01PYjlzSXVTTm9nM1ByZllB?oc=5",
-     "source": "يلاكورة",
-     "time": "2026-12-20T20:48:00.000Z",
-     "seen": "2026-12-20T23:11:35.070Z"
+     "time": "2026-12-20T21:19:14.000Z",
+     "seen": "2026-12-21T00:51:34.745Z"
     }
    ]
   },
