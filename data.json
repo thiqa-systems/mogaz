@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:52:42.708Z",
+ "updated": "2026-12-21T06:02:43.260Z",
  "minute": [
   "شهدت الأسواق المصرية ارتفاعًا في أسعار الفراخ وتغيرات في أسعار صرف الدولار واليورو أمام الجنيه.",
   "تستهدف شركات العقارات المصرية مبيعات بمليارات الجنيهات مع طرح أصول بوسط القاهرة وتوقيع عقود تطوير جديدة.",
@@ -10,7 +10,9 @@
   "at": "2026-12-21T05:42:42.373Z",
   "model": "gemini-3.6-flash",
   "key": 4,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: The operation was aborted due to timeout; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-21T06:02:43.260Z"
  },
  "markets": [
   {
@@ -19,9 +21,9 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 54,
-   "change": -0.23,
-   "asOf": "2026-12-21T05:47:33.000Z",
+   "value": 54.03,
+   "change": -0.18,
+   "asOf": "2026-12-21T06:03:24.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5580,
-   "change": -0.36,
-   "asOf": "2026-12-21T05:42:44.000Z",
+   "value": 5587,
+   "change": -0.23,
+   "asOf": "2026-12-21T05:53:33.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6371,
-   "change": -0.36,
-   "asOf": "2026-12-21T05:42:44.000Z",
+   "value": 6379,
+   "change": -0.23,
+   "asOf": "2026-12-21T05:53:33.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4783,
-   "change": -0.36,
-   "asOf": "2026-12-21T05:42:44.000Z",
+   "value": 4789,
+   "change": -0.23,
+   "asOf": "2026-12-21T05:53:33.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44642,
-   "change": -0.36,
-   "asOf": "2026-12-21T05:42:44.000Z",
+   "value": 44698,
+   "change": -0.23,
+   "asOf": "2026-12-21T05:53:33.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3673,
-   "change": -0.13,
-   "asOf": "2026-12-21T05:42:44.000Z",
+   "value": 3676,
+   "change": -0.05,
+   "asOf": "2026-12-21T05:53:33.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -82,9 +84,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 57.75,
-   "change": -0.57,
-   "asOf": "2026-12-21T05:48:12.000Z",
+   "value": 57.74,
+   "change": -0.59,
+   "asOf": "2026-12-21T06:03:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -92,9 +94,9 @@
    "name": "الريال السعودي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.4,
-   "change": -0.23,
-   "asOf": "2026-12-21T05:47:33.000Z",
+   "value": 14.41,
+   "change": -0.18,
+   "asOf": "2026-12-21T06:03:24.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -102,9 +104,9 @@
    "name": "الدرهم الإماراتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.7,
-   "change": -0.23,
-   "asOf": "2026-12-21T05:47:33.000Z",
+   "value": 14.71,
+   "change": -0.18,
+   "asOf": "2026-12-21T06:03:24.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -112,9 +114,9 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 173.07,
-   "change": -0.23,
-   "asOf": "2026-12-21T05:47:33.000Z",
+   "value": 173.17,
+   "change": -0.18,
+   "asOf": "2026-12-21T06:03:24.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -124,7 +126,7 @@
    "group": "fx",
    "value": 69.06,
    "change": -0.26,
-   "asOf": "2026-12-21T05:48:12.000Z",
+   "asOf": "2026-12-21T06:03:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0687,
-   "change": -0.41,
-   "asOf": "2026-12-21T05:52:12.000Z",
+   "value": 1.0686,
+   "change": -0.42,
+   "asOf": "2026-12-21T06:03:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.06,
-   "change": -2.18,
-   "asOf": "2026-12-21T05:41:01.000Z",
+   "value": 87.97,
+   "change": -2.28,
+   "asOf": "2026-12-21T05:53:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45698,
-   "change": -2.87,
-   "asOf": "2026-12-21T05:52:39.000Z",
+   "value": 45706,
+   "change": -2.85,
+   "asOf": "2026-12-21T06:03:47.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -407,6 +409,9 @@
  },
  "jobTrends": {
   "seen": {
+   "1n6q241": [
+    20808
+   ],
    "sv20b8": [
     20807
    ],
@@ -1305,7 +1310,7 @@
     "n": 1
    }
   ],
-  "total": 264,
+  "total": 265,
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
@@ -2224,12 +2229,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "ارتفاع البيضاء والبلدي، أسعار الفراخ اليوم الإثنين 21 ديسمبر 2026",
-     "url": "https://www.vetogate.com/5795215",
+     "title": "بعد تفقد عبد العزيز قنصوة له.. أبرز المعلومات عن قصر ثقافة شبين الكوم بالمنوفية",
+     "url": "https://www.cairo24.com/2551365",
+     "source": "القاهرة 24",
+     "time": "2026-12-21T07:00:56.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
+    },
+    {
+     "title": "طريقة عمل النجرسكو، أكلة لذيذة وتمنح الشعور بالدفء",
+     "url": "https://www.vetogate.com/5795660",
      "source": "فيتو",
-     "time": "2026-12-21T06:30:02.000Z",
-     "seen": "2026-12-21T05:32:43.122Z",
-     "impact": "تؤثر التغيرات في أسعار الفراخ مباشرة على تكاليف المعيشة والميزانية اليومية للمستهلكين في مصر."
+     "time": "2026-12-21T07:00:10.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
+    },
+    {
+     "title": "معدلات تنفيذ مشروعات البنية التحتية بمدينة أكتوبر الجديدة",
+     "url": "https://www.vetogate.com/5795533",
+     "source": "فيتو",
+     "time": "2026-12-21T07:00:09.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
+    },
+    {
+     "title": "حلوة الدنيا سكر، برنامج جديد على MBC مصر كوميدي",
+     "url": "https://www.vetogate.com/5795663",
+     "source": "فيتو",
+     "time": "2026-12-21T07:00:09.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
     },
     {
      "title": "اليوم.. ثاني جلسات محاكمة زوج أنهى حياة شقيق زوجته بالغربية",
@@ -2246,46 +2271,39 @@
      "seen": "2026-12-21T05:22:42.938Z"
     },
     {
-     "title": "طبيب يحذر: الإفراط في تناول مضادات الحموضة قد يهدد صحة الكلى ويرفع خطر تكوّن الحصوات",
-     "url": "https://www.cairo24.com/2551109",
-     "source": "القاهرة 24",
-     "time": "2026-12-21T06:20:45.000Z",
-     "seen": "2026-12-21T05:22:42.938Z"
+     "title": "الطقس اليوم.. شبورة كثيفة صباحا والصغرى بالقاهرة 10 درجات",
+     "url": "https://www.youm7.com/story/2026/12/21/الطقس-اليوم-شبورة-كثيفة-صباحا-والصغرى-بالقاهرة-10-درجات/7662180",
+     "source": "اليوم السابع",
+     "time": "2026-12-21T06:00:00.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
     },
     {
-     "title": "نجم الأهلي السابق: أشرف بن شرقي لا يوجد مثله في الكرة المصرية",
-     "url": "https://www.vetogate.com/5795620",
-     "source": "فيتو",
-     "time": "2026-12-21T06:00:54.000Z",
-     "seen": "2026-12-21T05:02:42.517Z"
+     "title": "«التأمين الصحي» يقدم 5 نصائح لحماية نظر الأطفال من الشاشات.. تفاصيل",
+     "url": "https://www.youm7.com/story/2026/12/21/«التأمين-الصحي»-يقدم-5-نصائح-لحماية-نظر-الأطفال-من-الشاشات/7662126",
+     "source": "اليوم السابع",
+     "time": "2026-12-21T06:00:00.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
     },
     {
-     "title": "طرق التعبير عن الاهتمام بين الزوجين من خلال التفاصيل اليومية البسيطة",
-     "url": "https://www.vetogate.com/5795360",
-     "source": "فيتو",
-     "time": "2026-12-21T06:00:54.000Z",
-     "seen": "2026-12-21T05:02:42.517Z"
-    },
-    {
-     "title": "بغداد وأربيل تتفقان على إنشاء مركز مشترك لتأمين حدود العراق",
-     "url": "https://www.elbalad.news/7225184",
+     "title": "أخبار الوادي الجديد| المحافظ تعتمد جداول امتحانات نصف العام الدراسي.. وتبحث آليات إعداد خطة زراعية لمبادرة شبابنا شركاء التنمية",
+     "url": "https://www.elbalad.news/7225129",
      "source": "صدى البلد",
-     "time": "2026-12-21T05:42:57.000Z",
-     "seen": "2026-12-21T05:52:42.708Z"
+     "time": "2026-12-21T06:00:00.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
     },
     {
-     "title": "الزمالك يحسم سفر بعثته إلى تنزانيا بالطيران العادي لمواجهة يانج أفريكانز",
-     "url": "https://www.elbalad.news/7225167",
+     "title": "طريقة عمل كيكة الروانى بمكونات بسيطة وطعم لا يقاوم",
+     "url": "https://www.elbalad.news/7225111",
      "source": "صدى البلد",
-     "time": "2026-12-21T05:30:00.000Z",
-     "seen": "2026-12-21T05:32:43.122Z"
+     "time": "2026-12-21T06:00:00.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
     },
     {
-     "title": "تسريب: Galaxy S27 Ultra يحتفظ بذاكرة S26 بسبب أزمة الرامات",
-     "url": "https://www.elbalad.news/7225138",
+     "title": "طرق علاج نزلات البرد في المنزل.. نصائح لتخفيف السعال واحتقان الأنف",
+     "url": "https://www.elbalad.news/7225103",
      "source": "صدى البلد",
-     "time": "2026-12-21T05:30:00.000Z",
-     "seen": "2026-12-21T05:32:43.122Z"
+     "time": "2026-12-21T06:00:00.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
     },
     {
      "title": "الشتاء بدأ رسمياً.. لحظات تعامد الشمس على قدس الأقداس بالكرنك.. مباشر",
@@ -2293,20 +2311,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-21T05:14:00.000Z",
      "seen": "2026-12-21T05:22:42.938Z"
-    },
-    {
-     "title": "89% من القراء يؤيدون زيادة منافذ مبادرة تخفيض الأسعار لإتاحة السلع قبل رمضان",
-     "url": "https://www.youm7.com/story/2026/12/21/89-من-القراء-يؤيدون-زيادة-منافذ-مبادرة-تخفيض-الأسعار-لإتاحة/7662895",
-     "source": "اليوم السابع",
-     "time": "2026-12-21T05:11:00.000Z",
-     "seen": "2026-12-21T05:12:42.597Z"
-    },
-    {
-     "title": "اليوم العالمى للتأمل 21 ديسمبر.. كيف ينظر الإسلام إلى التفكر ومحاسبة النفس؟",
-     "url": "https://www.youm7.com/story/2026/12/21/اليوم-العالمى-للتأمل-21-ديسمبر-كيف-ينظر-الإسلام-إلى-التفكر/7662285",
-     "source": "اليوم السابع",
-     "time": "2026-12-21T05:00:00.000Z",
-     "seen": "2026-12-21T05:02:42.517Z"
     },
     {
      "title": "أهالي قليوب يستقبلون صاحبة واقعة فيديو السنتر التعليمي بزفة شعبية بالسيارات والدرجات النارية",
@@ -2328,6 +2332,20 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الذهب في مصر بمستهل التعاملات الصباحية الإثنين",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GUk9ueDJGQmJFUmJOOE9fb294UzY1Z1FabnBqQTRpXzVCV0cwYnkwZGxucjNONkRRTl92dnpHN0NXUjJJMlVz?oc=5",
+     "source": "صدى البلد",
+     "time": "2026-12-21T06:00:00.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
+    },
+    {
+     "title": "سعر الذهب في مصر اليوم الإثنين الموافق 21-12-2026",
+     "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPQ0cxSWhHYkFCSUJ3TENXYmp1ajZKeE9CVzRzeUJ1eTVXQ1VEMWZIR0psR3M2MXl2N2J1NTl4R2xiY2xHblhtemttZ3VxZXdUTEU5ZTQwRjFHNFplSWlzNWhRWHd3Vi1xRFd5UUdfN0R3WTczRjdQU01YVDBKTkpsbTVvLVMwRkpwZjl3YV9ybWw0SEFieDBYck5kVDE5UWhmUHg1OUVCeHZQNTBpNnNBUkVaY1V0R3pZRDJsaHY4NFNnVlZ3Z09WR1FYajZZNjJ3akVNcmQ5ZFJ2X1FlaVlybno2bnBTajZOMHhnNjItTGV3VmtTaUhDS2F6Z05WcHhPYldiOE5QQnVvWmxhWnZSZHFKdUlzMlVZMm56Y2R4SE0yUzRkRlZSQm9KcVN0OUx3cUNldjh5UllyMzF2R3R1WVBiWEl5Zw?oc=5",
+     "source": "بروبرتي بلس",
+     "time": "2026-12-21T05:59:11.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
+    },
     {
      "title": "سعر الذهب اليوم في مصر الإثنين 21 ديسمبر 2026.. عيار 21 يربح الآن",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fZ0l1a0o1TWdRLTNycXhjWllyNVVqdTlmM3I0WWNxZXpJRlkwdUpnbElGQ2hCQVlGZ21QNzQzTHgzS2JWRUw1eS1KRk1BUkpNVlUwaXJ1TVZGWUM2UWtVT2lpTDdGVGRtZWhsVGMyT1JXR21NMW5mVQ?oc=5",
@@ -2418,22 +2436,6 @@
      "time": "2026-12-21T02:00:00.000Z",
      "seen": "2026-12-21T02:11:34.369Z",
      "impact": "يهتم به المتعاملون بالعملة الصعبة في مصر للتعرف على مستويات سعر صرف الدولار بالبنوك."
-    },
-    {
-     "title": "عاجل| آخر تحديث لأسعار الذهب اليوم في مصر.. عيار 21 يسجل مفاجأة",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80bWp2UjBiZXFjSFhXUWloX0ZJcGstOG5PQmVjdW1WV0ozYnhpaTlPWWJ1RDJuSXE0ZGVFTlI3bjhiUUJoYlpWZmtRczlYbDlpWDZUd1doRmRTTTNf?oc=5",
-     "source": "الوطن",
-     "time": "2026-12-21T01:59:33.000Z",
-     "seen": "2026-12-21T02:11:34.369Z",
-     "impact": "تفيد تحديثات أسعار الذهب عيار 21 الراغبين في الشراء أو البيع في اتخاذ قرارات مالية مناسِبة."
-    },
-    {
-     "title": "أسعار العملات الأجنبية في بنك مصر بمستهل تعاملات الإثنين 21 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ENXlGWHAySE0xd1hmcXl3N0dieG9hUU1XR05iNVNuTkY3cWI5SlFwa2ptdkxwSE52Wm1uREpxVmFmeHBGOFM0?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-21T01:01:00.000Z",
-     "seen": "2026-12-21T01:11:34.947Z",
-     "impact": "تساعد أسعار العملات الأجنبية في بنك مصر المسافرين والمتعاملين في تقدير التحويلات المالية."
     }
    ]
   },
@@ -2441,6 +2443,13 @@
    "id": "citizen",
    "title": "خدماتك",
    "items": [
+    {
+     "title": "موعد انتهاء التقديم على شقق «سكن لكل المصريين 8».. مقدم الحجز 100 ألف جنيه ومساحات تصل إلى 116 مترًا",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBUV3pIYkJ1d00ycmJEb3Vlc2xtVnBsZENXWHpDREg1b1J5cDdGLVhLSFhwY0RyTHRZaXdKSloxMkpvRmcx?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-21T05:05:00.000Z",
+     "seen": "2026-12-20T22:31:34.503Z"
+    },
     {
      "title": "مصر تقدر احتياجاتها من الغاز الطبيعي المسال بنحو 190 شحنة في 2027",
      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNWGFRYms3VzRYSm5JNzZrNklaeS1jZ3ItakZIdEtkazJJYXZKdHNpRmIxa3FWYnEwR0JnX0hjNlZZcGNENDZCRXgtTlJjd1ROaHRNOHJFajBPMWdJbWZ3UGJ3SGU0OElBeFllck0ydnE0TE1mUlQwNXBVekctUHJ0Z1Z5ZUdmV1dHTjh2UUhsak5JblFsbWMxa2g0dWFKYWNsQ3pCNlJaSzBWVTBhdUlzbFp2dU90SEsyYW8xWjNXV0Y4a0hZS1R6Sm1OUXJfWGxzT1ItZjkwbEVROVdKM2lkX0tLTGY4aFp3b0pHYjRXNEk0WGE4aEczUUpxY3dXN2hiQXNHVF84cURzTHBXZmxhc185aTY1V3NxbHZGY1c1dl9kaExmNElkWGs3b2haNVdqeFkyclhhTHlTZlAyQ3NTWmtvNlVLYWJHMTh2aVN3b3JBRVQ5RHFHc1dGakpBWVVoaC0xQnZObDdkWmY2bk9SUDJneW9GbDRXN0dGa0VoTzVrRnhzQXBqRExrNk1YRzZBNklTQm9OTXRPTHQ0ajBxMFplMktub3NZbWN1ZVcyUUhwVHpuZ3FHRnppTFVXaTlYNEVsVHZlSGNodENyaElqdW8weTRsSFFWUFNPbW5SZ1FjSjFqOVM1Q00tVnc2YS1HdC1xQdIB-gNBVV95cUxOUEVkSTFqU3F3YXRsOHhYbDNrbkRGNWRaQkNNOXZteGE5R2ZXYl9Da3JsVWllUlJsTmQ3S2V3MDNKTnBzX2FHaU5wa2lpLTU0dWNnaUREOGNRZ2Q2VmJlZ3NKSFpTQXA5OGNQT0FTVVJIVUlMVzBlVWROcDlCalZNMVc0ajJ2MDNSU0lPUFJQS3QyWnFMU2tSdXUxbW5jNmxrSXVOWnNra21VNmdOMHJXdXhHek55WDQxU0liSlBUQmdDWjBoX3YzNWwxS2pIUTF1NUZKYUhfa2t5MVViLUh5THNGdGk0c3dRMFZHTVpmNzlRRlNEcUZZX1M0cVFOVklCX2xEOE5PRXh6OHpIRUlmOWlURWktazFXbFN6azFXNVF3LW5wVVJ6eEhSNjFCRVVkQ1piYXdHa2t1ZHF5dUJnZ0JETm9OMHBPVC1SMlR2aER6eENRcERHY1luX2NjM01ZZGgxRGVGWDAzeS00R1F6YzVPWjRJYnFEcEMxUnIzOVV1NnNPVzFlSkF1SHRUN3o1OEY5bGl2bHBuNlgxVjl2a2MtTFhBcnk5ZjVuUUhSV2tjTm9JVE9hTlMwRi1RZWR6RDRScUVESGlMMF83S3pLczVrcmRHVlZVUjRiUWN5SUtIYzFBRERmTGV1eV9vUUMzOWlJdURlVGtQdw?oc=5",
@@ -2454,13 +2463,6 @@
      "source": "بوابة الشروق",
      "time": "2026-12-21T04:24:18.000Z",
      "seen": "2026-12-21T04:32:42.558Z"
-    },
-    {
-     "title": "موعد انتهاء التقديم على شقق «سكن لكل المصريين 8».. مقدم الحجز 100 ألف جنيه ومساحات تصل إلى 116 مترًا",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBUV3pIYkJ1d00ycmJEb3Vlc2xtVnBsZENXWHpDREg1b1J5cDdGLVhLSFhwY0RyTHRZaXdKSloxMkpvRmcx?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-21T04:24:02.000Z",
-     "seen": "2026-12-20T22:31:34.503Z"
     },
     {
      "title": "الإسكان الاجتماعي: نتحمل فارق الفائدة بين 8% و24% ونسدده للبنوك.. وصرفنا تعويضات للمقاولين عن تغير سعر الصرف",
@@ -2546,6 +2548,13 @@
    "id": "jobs",
    "title": "وظائف",
    "items": [
+    {
+     "title": "14.3 % تضخم و3 ملايين وظيفة و67% استثمارات خاصة.. الاقتصاد المصري إلى أين؟",
+     "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxOZXN4OG40Qk5jMlJyTmdleUV0NmdTeXRBWGZNalVJTkFqTUk4anZYUGpSbG5mVmtwcDRMalk5Q2VGVGZBNzI4ck12SmtRZWUzeHJYNUNrekhLa1V6Z3JrSHJiRzVLOWlSMDNuWTFZQ3VFR09QcjBHd0hQbDV4M1pyZGlXemNxMk44UWI4QjNYdVhLUzY1RmhMRkxNZjlvdXFyNDhxYTQteEwxNDR2RXk5ZUZIaHVWQ1VaaTQyT1o2bE8tdXBLUXN3Tm1EdDJIYk9zclZlaVN5enkzREJoRDNOMnhoU2lWaV95LXJncHhHa2V2dDlWenBWUXY1c1UyeEFXMDlULUZUQ1hHQ09CMm14M3paTXVXMEUtUG93QWtrUlZWLS0wdWs4NEtia196SW1GNTNOX003eHVEbnktTEVOVEsyV0JIMzJSZ0VRMjVEeVRoYk1jWWRwYW1oRV8yaC1VWWI2TU11bGJXSXdHX1pNa3hybUxlTE1fMEZUYnRSQ3RoeHA5RnJ0ZnBpWWdVc09hYjRPUFQwQkVYY003OHN3Nm54d0pKamE4b2syNlVqNDlHZHo2bElTbVA5ZXFXWVh4OEhUTVRuLS1ZRUY0cGgxN3ozSDlvVl9GMDV0YjRKQmRTa3ZpdWZnZHh4NEY4LU5KY3VhWDdhUTZxUQ?oc=5",
+     "source": "مبتدا",
+     "time": "2026-12-21T05:33:31.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
+    },
     {
      "title": "عاجل.. وظائف وزارة العمل 2026.. 9 فرص عمل جديدة في قبرص برواتب تصل إلى 1150 يورو شهريًا",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1WX015M1RnQnhBSkFJOFcwSW91cnV3TTNEUUMxODNKZ0tSb1JuYnJFT09heHhNMW5uX0ZEVzhCbTBENFFF?oc=5",
@@ -2636,13 +2645,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-20T08:30:00.000Z",
      "seen": "2026-12-20T08:42:44.379Z"
-    },
-    {
-     "title": "إطلاق منصة جديدة للتقديم على الوظائف الحكومية ومتابعة المسابقات",
-     "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxNblhvUHZEdWlFT1R3MGZDODdTRUpjV0xmNEp2WFlwTks5RHAxVlU4M2Vud1ZHc1FCX09tNmxkal9MX3NGYnpUd2h0UVFGM2dfbDdWamF0SUVJVjFDRm1DRVJJME95Qml3WUd3T3dST2JGQnd0VnFZZnpLTkZOLTFYUy1MczhWUkNTMnY5MmlyeldUZTMzd2Npei1hV2t5ZXhOOHpHN2NXOW0xa2d5VWxfRXhVSkk1YXFBdTRieDVLVXJoY1F2cWMwU2lhMGZCd3AyaUpfMHBMeGI5YmtXVmhueXowOE5WVWdHeGVUU1YwVUVDMjNsWi1oM2pyQm5fRlRCYUlROWhNNlhYTjdJS1Voc0p6SFcxUWU3eXJFSDlYS010aUs3TXpucm1XRENVREV6ejFUdlpsd280N3hMQUFMajFIQlNMNUhXb0x2bTlEU0dwX21BOUNyaU05RzJ3ak9Zend1UUlhSUFUTEc3TjJ2ZlpwMUxOMjFtSWVfYXBQeGFGU3RVU1JFM3JqTkdtNHRhNjZPWjM1WG5IeURJWExrb1VWNFdtblNKdmVHbGJ6S1prc0lUZVlFZTMzRUFxQXBIaXR5NzBqbXJsR0xMaE5wNS1MNWlrdmpkYlR4Sm5uLW9SSkJ5b1U0MWhmVXBKVFE4Q3NVdHpOUWdtLXdMYlFsZGYzYjZzOExvZlZEV0UxbVlWcjhJcUVBU0VueFNZT003SU5VZHZjaHRIQWFGMUJHMWxhMWdfenQ00gG-BEFVX3lxTE9LeVFNdXE0Zk1FYkh6ckhROTlkUWV3dVpaM1JYVHZZREVqdDRXYUNZcFh2WUNWQ1JFVjliV1pKbV9hQl9ab1NoS3ZmdWJaWHFyZ0JWNkZNWHpUTXVTam9TU0JzMjFrNGpXRWlrQ2laZlBTZURsS3U0aENUai1taHVFRGQtUVRuNmhDLTF5Q1E5STVnRFpreTk2a2VUZ0UxUVcxd2pWbWZ6VDZtRVAzRThiRVJJV19nbG1EVXA3dmI3M0N0ZDlVeEhvTE9maERqZ194OUI5NWNDVlNrYjY4WTk0dzl4TFdSVExhbExHYnVJRGp2WUpmTlRELWFGV2g5XzhPVzFNTFV5V3J2MFhKeDhxeUJCcEUzUWZnc2hrV2tRU25GaDJnbnRUWHpfVWZ0NU9EZFJHNjdGSGhVX29tYWVLU0J0R2lDRHRfendwdjVyMGMyM0hzdWVtQUdOSTlLTXBrejNmcU1SeERRQS00eWtObWFQX2J0QjAxNjR5dzVyWkxCVTZqNlUxTHNjYzcyTEJZeW9fbXhsa0FpQ0E3eDFZNGdseUd5Tmh5RjNjVkFiT1FUNW1VZXVBRzlpVi00SE85alo3Y09sNmVHc2tMSEVLQjVFRm40X29EQi0zTDVpcFNLdGtLYkc5djUydE4xLTNJMmF2bi04QktKalNGRGtodFN5eWFRWWM5UjFUdTdWZm0xeE1RVi14T1o3bU40VkVXNl8xajlDREt0aklsM3VST28xUmpsamlMd29PNkE?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-20T08:13:18.000Z",
-     "seen": "2026-12-20T08:32:44.579Z"
     }
    ],
    "ai": false
@@ -2766,6 +2768,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "سيوف أولفبرت الغامضة تبقى لغزا في تاريخ الفايكنغ وأوروبا الوسيطة",
+     "url": "https://arabic.euronews.com/2026/12/21/mysterious-ulfberht-swords-who-forged-the-legendary-weapons-of-the-vikings",
+     "source": "يورونيوز",
+     "time": "2026-12-21T06:00:00.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
+    },
+    {
      "title": "الشتاء يفاقم أزمة إيران.. قرار يشمل جميع أنحاء البلاد",
      "url": "https://www.skynewsarabia.com/world/1912519-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1-%D9%8A%D9%81%D8%A7%D9%82%D9%85-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%82%D8%B1%D8%A7%D8%B1-%D9%8A%D8%B4%D9%85%D9%84-%D8%A3%D9%86%D8%AD%D8%A7%D8%A1-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF",
      "source": "سكاي نيوز عربية",
@@ -2856,13 +2865,6 @@
      "time": "2026-12-21T00:40:17.000Z",
      "seen": "2026-12-21T00:41:35.251Z",
      "impact": "تؤثر التوترات العسكرية في المنطقة وتهديد سلاسل إمداد النفط على تكاليف الشحن وأسعار الطاقة التي تنعكس على الأسواق المحلية."
-    },
-    {
-     "title": "\"بكتب اسمك يا بلادي\" تفقد مغنّيها، رحيل الفنان اللبناني جوزيف عازار",
-     "url": "https://www.bbc.com/arabic/articles/cmn88768zqjjo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-20T23:58:25.000Z",
-     "seen": "2026-12-21T00:01:35.200Z"
     }
    ]
   },
@@ -2906,6 +2908,13 @@
      "time": "2026-12-21T00:13:27.000Z",
      "seen": "2026-12-21T02:11:34.369Z",
      "impact": "يهتم به العاملون والمستثمرون في قطاع التكنولوجيا لمتابعة القيود على تجارة رقائق الذكاء الاصطناعي وسلاسل الإمداد."
+    },
+    {
+     "title": "\"بكتب اسمك يا بلادي\" تفقد مغنّيها، رحيل الفنان اللبناني جوزيف عازار",
+     "url": "https://www.bbc.com/arabic/articles/cmn88768zqjjo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-20T23:58:25.000Z",
+     "seen": "2026-12-21T00:01:35.200Z"
     },
     {
      "title": "HONOR وفريق Falcons يطلقان بطولة HONOR Pro Challenge للعبة PUBG MOBILE",
@@ -2963,13 +2972,6 @@
      "source": "العربية",
      "time": "2026-12-20T19:46:00.000Z",
      "seen": "2026-12-21T00:01:35.200Z"
-    },
-    {
-     "title": "\"حلم يتحقق للبنان\": إعادة تشغيل مطار رينيه معوض بعد عقود من التوقف",
-     "url": "https://www.bbc.com/arabic/articles/cvlyy840gkpgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-20T18:20:41.000Z",
-     "seen": "2026-12-20T18:30:59.507Z"
     }
    ]
   },
@@ -2978,11 +2980,25 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "شبح الهبوط يطارد مانشستر يونايتد.. 4 سوابق تمنحه الأمل",
+     "url": "https://www.skynewsarabia.com/sport/1912529-%D8%B4%D8%A8%D8%AD-%D8%A7%D9%84%D9%87%D8%A8%D9%88%D8%B7-%D9%8A%D8%B7%D8%A7%D8%B1%D8%AF-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-4-%D8%B3%D9%88%D8%A7%D8%A8%D9%82-%D8%AA%D9%85%D9%86%D8%AD%D9%87-%D8%A7%D9%84%D8%A3%D9%85%D9%84",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-21T05:51:18.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
+    },
+    {
      "title": "علاء مبارك يعلق بعد فوز الأهلي على الرجاء.. وهذا ما قاله عن هدف قديم لمحمود الخطيب",
      "url": "https://arabic.cnn.com/sport/article/2026/12/21/alaa-mubarak-comments-after-al-ahlys-victory-over-raja",
      "source": "CNN بالعربية",
      "time": "2026-12-21T05:22:10.000Z",
      "seen": "2026-12-21T05:32:43.122Z"
+    },
+    {
+     "title": "نجم الرجاء السابق يوجه نصيحة لـ أشرف بن شرقي بعد الهزيمة أمام الأهلي",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOd3ZYOFRkb2x4VnpsY0RKbkJzd1EyZEZZUWdhQVI5d2Q2SlFwQ3oxVkRrTk40Wm5VejkzLUhGeGxOUmZrRThnckxCUXNhQW1rQjBCLXRjbDU2Y0tVQlQ0?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-21T03:19:00.000Z",
+     "seen": "2026-12-21T06:02:43.260Z"
     },
     {
      "title": "موعد مباراة الزمالك القادمة أمام طلائع الجيش فى الدوري المصري",
@@ -3060,20 +3076,6 @@
      "source": "العربية",
      "time": "2026-12-20T21:15:00.000Z",
      "seen": "2026-12-21T00:41:35.251Z"
-    },
-    {
-     "title": "اتحاد العاصمة ضد الصفاقسي.. معلول ينقذ بطل تونس من الخسارة في الكونفدرالية",
-     "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOSW1oSnU5YjZzRkYyTWdhZjBRY1ByRUlNY1lXX1BsWTNvXzFoM3dRVDZNVFdyM3F1WFRnWWNtS0tqY3VzbXp2VW03N3NPOTFTSHpmWmZuNWlmTzJqNWZZdC1EQ2ZjalRfdk5qa0h5ZEp3TEU1enBUYm53X1kzU094UnNtZjE2NmM5YUs5SzkxZ0JUVnRFbmVnTW1KM0x4RlRFNjlLeHY4ajlKODdXMmJLenI0dk9DVzdVSFpocEZmbk1PQjZWbWlJN2ZKay0zY0E4bnE0ejQ1R1hlMGxheHpNQjMzU3pYbHZrYTdJbnhpQmhRenU4S0dDUXoxODdFRElYRUVHUkVPUjZmaXYwQ0pVTF9SRkk4TVlhUXhUdllpYVVxRlVMVVN1VWZmUnY1aXhqaHNwVFllOUJqMUw2bUNrZ2FhR2ppRXlqNzVBMW0yMWFFX3pBOTZJTFkwU1VQcm40MUdoLWh0ajhMc3RhWk9PdW5rSW5Xc0V6S1VGaVh6blhZTi1wNy1UUjRkNUxXWDZ3cndDdGZiVXUzMW5qZDNmWFpBQWc4WVRpbjRaUnk3MnBhdEhCUUhYWm9yY1owQzFrTUtncEdWX3pOdGVJaGNwbHZ2U09JX1ZtQ3hBa0lIVdIB2gNBVV95cUxQWnNfaEdnSzFvVFo3UXNWLXVWeXdnNktqZUMyc1pONE1Ed0lhRWZSd0JmWlkxbmxWZ0FZM1htN3hSNnczcHRReW1HdE9FX1lsblJLYnlGSzVDanBUbWVVMFhYZ2lSVm50c2NpN3U4Qi1UR09VRVY4bEVCRWFIaVp6UFloLWtRb21ZUjl4blRKSHFMWGljRHAtbGpRSVBKUkhaRzMxR1ozMDNORFYxak1odHhjc2tTRnNCVzNrUUFhTER3ZFJkU1E1Ymlfd2wycDFEZnVVb2k2Y20yM0pXaldMWGlqbEZ3SUFuN2ZpODZEcjR3NTFBbFRNYjUwOHJMbGp1b29TYjNUaVAyUDJ3OG9PMEhSNGRVYlVLc0pFVzZEN1Y0dFNZZnd4dFFQNHJ3OFB5SlQ3QVU2SGV2OTRmZGpFakZBTWZkSHduRVhPU0g2VVNIS2x1c3FrdmkzRENnd0dDY0lUcFBQSWhMOFNQblhSRy0xQmNJREJuN3hMZVdFd2V2UnhVSGdzVm5vYzJVdWhlVWZCWmVPeUxJVU9uSmhLdVE1UEw4YVJvX0RlTklFQXcxTnduaWY2Z3AzVzItdUdMNTJnYWM2YUJZRkduY0pjZlYxc21LZ1lBQWc?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-20T21:14:00.000Z",
-     "seen": "2026-12-20T23:21:34.979Z"
-    },
-    {
-     "title": "خبر في الجول - محمد هاني يمدد تعاقده مع الأهلي.. والكشف عن تفاصيل العقد",
-     "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxOb29TWmEwdzYzalpfb2k0cWVmUDFzTG1RUndmdlJIaGZJaFJGNU8tUWdkLVFnbThsZDFxTjlSZHRkcGRjVFFMRWdLZUFoTVRST01seWxDcW5Bajltd3EzRkpDeV9FaTJ2bVl1MjVPeG9BMkdWUmZoZkJmMlQ4NUdVVGYtWWNwSXV4WW13bWN2V0NfY2tFMTA0WEFEMnMtRWhMTm9Fb2lBTnBYM2k3OVB1VTN1VU5zSk10X2V6aW1CclhGTG9nNVVJaEFnNU1OTlU0bnA1b3ZlYV9qMzh2N1pMTmtNYmxlTFJuQ0lzeEZLNjVWblR1NTYxQlVrNFJOUmI5ZTJHWmdTV2VLZVBVMUhCWEszZkRFckFBWE82VmQzcjNlcy1qMXdlV1Z2TzFuMEpKdWVzVTkxMS1nUG9lS2VzU0hXdjN3N290Smx3c2dmS1VZVmpkbW43Y3RRaXhWOEVud0U3VkQ5VGxmczlMZF9fd1RIREE1ZHJPbVBYLXc4SFl6X0pVb204V0JBSUhIaTlnUDVta2VTVzh1MTdYMEQzUEk3RU1fV0pKR2VwR29oX0gxb3IyaC0zY05kQ1Jkd0xaakxTZjVVZGFfXy1teTFWUTFIZHZrVHU2d3pfdGpERUs2ODBkRlFzQVoyb0xPQmM1c2ZGQUl6c0RRQ3BTcVZ2MVNDUVV5YW9oZkJlaU5HMnNqYkJnaXh3dkpB0gGfBEFVX3lxTE41V2Y0cTVYX3ltQmp5TEdES2UzdUl1Rmw2TXh1ZTZpMXVKb2l5cS1HcWdCdE9xeHRZRDc0OEsxVnVtVG9PNlEwNlM0LXA1eGlYNmUxX2QyelA5Umdpa2dJZ2lFNXBxdDVkbEJTcTJ5d0wyYTlxalp1VzdTYnREX2NWOG9nWGNZR3p3Q18tQ2FLYWg4OGJ6aUwwU3lMZVd6TkRsbVM2OXlSSXZQMkxvb1JiSWhwZXB0eTdrSEtPLVJJTkNmNDR0dHhsVmtoUEhTNDJmME9zMnUxWll5M2J3YzlFb3ZTZzhWdzdkdDZsVFlNWlg4YldxMHdnZVR2SE12ME5hUmdEMk5DVFZWZVpvQ250OTdRdVBYSEt4b3E5cmF5ZW1rdFVQMFgzaGswSlgwY2FQSGh2d1NBZmwwZGdtcjdCMUJMM1JDSHptMkZFbTBhXzg1ZC15bGR0clE4NnJPSk9qaDhNQXhrZlJDb1BmN0RDcUtmVEl2Q3AyQ3hMd21PdkhjSVJudklfRElVMjM4X01KakVnc0dzcWNfWjZKNDN5NVF3UlNWMUlOQ2ExNUFKcERSNkFuSl9wMkxMR2wyUGJhblhWcWk1WWU2MlhZd0VMU1VtNzlsOGo4dlVqdmpwdUpQNmw5TWdibWU0ZkZUSm5ZM2lJUTBFYjdGWlVFZUlzbGVLV0FadzVNb2JVTjhoU01IZF84WnVXR3MzVmRBMA?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-20T21:13:00.000Z",
-     "seen": "2026-12-21T03:22:42.618Z"
     }
    ],
    "ai": false
