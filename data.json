@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:21:34.541Z",
+ "updated": "2026-12-21T00:31:34.740Z",
  "minute": [
   "تابع الشارع المصري تحديثات أسعار الدولار والذهب والتقييم الائتماني للعملاء بالبنوك.",
   "شهد القطاع العقاري في مصر إعلانات عن استهداف مبيعات كبرى، وطرح أصول بوسط القاهرة، وتيسيرات لأقساط الأراضي.",
@@ -10,7 +10,9 @@
   "at": "2026-12-21T00:11:34.730Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: The operation was aborted due to timeout; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: The operation was aborted due to timeout; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-21T00:31:34.740Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5611,
-   "change": 0.19,
-   "asOf": "2026-12-21T00:11:33.000Z",
+   "value": 5624,
+   "change": 0.42,
+   "asOf": "2026-12-21T00:23:37.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6406,
-   "change": 0.19,
-   "asOf": "2026-12-21T00:11:33.000Z",
+   "value": 6421,
+   "change": 0.42,
+   "asOf": "2026-12-21T00:23:37.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4809,
-   "change": 0.19,
-   "asOf": "2026-12-21T00:11:33.000Z",
+   "value": 4820,
+   "change": 0.42,
+   "asOf": "2026-12-21T00:23:37.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44885,
-   "change": 0.19,
-   "asOf": "2026-12-21T00:11:33.000Z",
+   "value": 44990,
+   "change": 0.42,
+   "asOf": "2026-12-21T00:23:37.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3691,
-   "change": 0.36,
-   "asOf": "2026-12-21T00:11:33.000Z",
+   "value": 3700,
+   "change": 0.6,
+   "asOf": "2026-12-21T00:23:37.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0683,
-   "change": -0.44,
-   "asOf": "2026-12-21T00:21:10.000Z",
+   "value": 1.0686,
+   "change": -0.42,
+   "asOf": "2026-12-21T00:33:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.35,
-   "change": -1.86,
-   "asOf": "2026-12-21T00:10:30.000Z",
+   "value": 88.47,
+   "change": -1.72,
+   "asOf": "2026-12-21T00:23:14.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46261,
-   "change": -1.67,
-   "asOf": "2026-12-21T00:21:35.000Z",
+   "value": 46170,
+   "change": -1.86,
+   "asOf": "2026-12-21T00:33:42.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -463,6 +465,9 @@
     20807
    ],
    "170raer": [
+    20807
+   ],
+   "7aaf4t": [
     20807
    ],
    "w3zftp": [
@@ -1301,7 +1306,7 @@
     "n": 1
    }
   ],
-  "total": 262,
+  "total": 263,
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
@@ -2220,6 +2225,20 @@
    "title": "مصر",
    "items": [
     {
+     "title": "التحالف يعلن تعرض الرصيف البحري بميناء جازان لاعتداء حوثي",
+     "url": "https://www.vetogate.com/5795653",
+     "source": "فيتو",
+     "time": "2026-12-21T01:29:49.000Z",
+     "seen": "2026-12-21T00:31:34.740Z"
+    },
+    {
+     "title": "طقس اليوم الإثنين، ارتفاع طفيف في الحرارة وشبورة كثيفة وأمطار خفيفة بهذه المناطق",
+     "url": "https://www.vetogate.com/5795594",
+     "source": "فيتو",
+     "time": "2026-12-21T01:24:10.000Z",
+     "seen": "2026-12-21T00:31:34.740Z"
+    },
+    {
      "title": "أسباب الإصابة بالإغماء المفاجئ وطرق التعامل معه",
      "url": "https://www.vetogate.com/5795631",
      "source": "فيتو",
@@ -2227,24 +2246,10 @@
      "seen": "2026-12-21T00:21:34.541Z"
     },
     {
-     "title": "طبيب محمد منير يكشف آخر تطورات حالته الصحية (فيديو)",
-     "url": "https://www.vetogate.com/5795652",
-     "source": "فيتو",
-     "time": "2026-12-21T01:13:53.000Z",
-     "seen": "2026-12-21T00:21:34.541Z"
-    },
-    {
      "title": "أزمة تهز نقابة محامي قليوب.. اتهامات بالاعتداء على النقيب داخل مقر النقابة",
      "url": "https://www.cairo24.com/2551341",
      "source": "القاهرة 24",
      "time": "2026-12-21T01:10:28.000Z",
-     "seen": "2026-12-21T00:11:34.730Z"
-    },
-    {
-     "title": "فجر اليمن مستمرة، الجيش اليمني ينفي قصف المدنيين ويتهم الحوثي بالتضليل",
-     "url": "https://www.vetogate.com/5795649",
-     "source": "فيتو",
-     "time": "2026-12-21T01:04:38.000Z",
      "seen": "2026-12-21T00:11:34.730Z"
     },
     {
@@ -2262,25 +2267,25 @@
      "seen": "2026-12-20T23:51:35.268Z"
     },
     {
-     "title": "الحديد يميل للارتفاع الطفيف والأسمنت يثبت.. أسعار مواد البناء اليوم الإثنين 21 ديسمبر 2026",
-     "url": "https://www.elbalad.news/7224934",
+     "title": "وضع هاتفه أعلى سقف الحمام.. ضبط عامل بكافتيريا حاول تصوير سيدة داخل دورة مياه",
+     "url": "https://www.elbalad.news/7225139",
      "source": "صدى البلد",
-     "time": "2026-12-21T00:11:28.000Z",
-     "seen": "2026-12-21T00:21:34.541Z"
+     "time": "2026-12-21T00:30:46.000Z",
+     "seen": "2026-12-21T00:31:34.740Z"
     },
     {
-     "title": "مارسيل بالوكجي: المواجهة المفتوحة في لبنان بدأت منذ 3 أسابيع وحزب الله لم يستطع حشد الأعداد المطلوبة",
-     "url": "https://www.elbalad.news/7225066",
+     "title": "كوشنر يكشف أهداف خطة ترامب بشأن غزة: قطاع خالٍ من السلاح وحكم حماس",
+     "url": "https://www.elbalad.news/7225137",
      "source": "صدى البلد",
-     "time": "2026-12-21T00:09:49.000Z",
-     "seen": "2026-12-21T00:11:34.730Z"
+     "time": "2026-12-21T00:29:09.000Z",
+     "seen": "2026-12-21T00:31:34.740Z"
     },
     {
-     "title": "استكمال جلسة محاكمة 68 متهما بخلية التجمع.. اليوم",
-     "url": "https://www.elbalad.news/7225009",
+     "title": "حريق في ناقلة بضائع بمضيق هرمز بعد تعرضها لمقذوف مجهول",
+     "url": "https://www.elbalad.news/7225140",
      "source": "صدى البلد",
-     "time": "2026-12-21T00:08:38.000Z",
-     "seen": "2026-12-21T00:11:34.730Z"
+     "time": "2026-12-21T00:27:53.000Z",
+     "seen": "2026-12-21T00:31:34.740Z"
     },
     {
      "title": "مواعيد القطارات اليوم الإثنين 21/ 12/ 2026 على خط أسوان القاهرة والعكس",
@@ -2561,6 +2566,13 @@
      "seen": "2026-12-20T23:31:34.472Z"
     },
     {
+     "title": "وظائف محطة الضبعة النووية 2026.. التخصصات المطلوبة والرواتب وشروط التقديم",
+     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOQUhqd1gwWnAxbVJ1QjVsemJLM1QtVlg2VGdFR2p6bmtYNlNvMXN5azgwQnhXdVJHZnc2cnZtQ1hpM3lrWGtNbWV6M0Z3eWhpR2hQb0RWRmNYRlRSVE9HNmJLRXUxVHllNXNXVzR3QlZzazVSNkQ4Q3M3QlJLWWZjV0cyYV9ydnVEV29aTkJfOXBmX0gwdzVPZ2pBb1FCdUV2S19EUWFhY0dFWHpFUWttYW9Oa2hYdFdsUnhyMlRwMnpvTGJ5LVhZV21CaURYTlFKQWtZVWd5TEZFTkZjVDVBNGx3X2hjQnI4SnlyYUpON2FQRDdNVVBWOTloc0RtdzVIMzFqMUJxZFRnZXNJSDhzZDAwUGd6VldzM0xNVHdjNUp3dUNfZkJGZmpTNlh5WmlBaEJNakJrS0xMRGxHVllF?oc=5",
+     "source": "قناة صدى البلد",
+     "time": "2026-12-20T18:26:30.000Z",
+     "seen": "2026-12-21T00:31:34.740Z"
+    },
+    {
      "title": "التنظيم والإدارة يحدد ضوابط التعيين في الوظائف القيادية",
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2Nm4tWE1TbmNmVzlMWVBVX2lFRnhpS003S3lhbnJPSTZtYW4xTU5ELURFTDZrZ1VXQUxtUERLZk5JQTc5em41WXFLQkk?oc=5",
      "source": "البوابة نيوز",
@@ -2629,13 +2641,6 @@
      "source": "Masrawy",
      "time": "2026-12-20T08:13:18.000Z",
      "seen": "2026-12-20T08:32:44.579Z"
-    },
-    {
-     "title": "منصة الوظائف الحكومية الجديدة.. الرابط وطريقة الاستعلام بالرقم القومي ورقم التسجيل",
-     "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxQZGdUVkM2U1pWcl9RZk5EdVlXUWpScEFjRm1RSEpVdVhtMVZ0TnRUUFlKT2psWEtHVEc5RlBQRVMzLXFuR1NuNl9rYlBvSjEwNTdFdldNM0pQeXdyYzJ5bTFHNERMRkg1NjRiTjI2Nl8yMDgxVTE4S3V0OExhM2kzYVhER1BNR1p4VWpoQWRlZ2hEZUtYdXprSEIzeEc2MEVZYVVsRUs3NHdFa2RMZ0k5UWVVSWhGdGI0Sm9tT0w4a0pEV0ozT1NVZTc5NXUtQ0RTeDgzZm1Pd2JUYVVQREliR0FjZWxaQVc5eXRuUGpTd0Q3Snc3SDVMTkxURmZXTFZWc2lKNmFIYkpwYWF5bXR1d2JDdXpzN2RiT0FuWFdhcUV5di15MGJTUXJWQ0ZTUkZDa0ptaUZYeEhzR1I3MHdVeC1mM2tkS1JfeVg0U3ZmZkZaVTFicUk4WmhzbUhaeWdmTHlVN19xQWxGdC0tV0FORzg1RnRVQ2QxSzdGMGxEcnp5X1VzRWJDd0IxbzVlRXR5SHZTMmZvWTNPTXIyQi1OQ1ppeVdjU0liZURYUnowOFgtQlU5VVlpenpSdXctM3FCQlNmRkxpVU45TzZhdHIzNm8xN21oNjNjU3BDRmFuYVR6ZG1mVUxXa1RJcTVFblpEQXhXWHZyaVVYOTd6TFZYdkMtVnByZERNanpiQ0FHdWs2NDBVSDMxZVNrT3Bic21NVElJZUFrY3dhLTAyS05PbERudkgzTVdyX2xPWVFKbjFpX3lpbXQ0MXJ4Y2VPenRUUlFsZ1dWOE4zVTI3djRGalB4dmQxa2NvYnRNZTkzODRaRGdxek5DalAwS0RBUkN0V1dVOGd6Yld6TlJR?oc=5",
-     "source": "مبتدا",
-     "time": "2026-12-20T08:10:52.000Z",
-     "seen": "2026-12-20T08:12:45.221Z"
     }
    ],
    "ai": false
@@ -2868,6 +2873,13 @@
    "title": "تكنولوجيا",
    "items": [
     {
+     "title": "إكسير الشباب.. اكتشاف علمي يكشف سرا في \"الثوم المعتّق\"",
+     "url": "https://www.skynewsarabia.com/technology/1912490-%D8%A5%D9%83%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%B9%D9%84%D9%85%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%B3%D8%B1%D8%A7-%D8%A7%D9%84%D8%AB%D9%88%D9%85-%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%82",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-21T00:25:03.000Z",
+     "seen": "2026-12-21T00:31:34.740Z"
+    },
+    {
      "title": "HONOR وفريق Falcons يطلقان بطولة HONOR Pro Challenge للعبة PUBG MOBILE",
      "url": "https://arabhardware.net/news/honor-falcons-pubg-mobile-tournament",
      "source": "عرب هاردوير",
@@ -2919,6 +2931,13 @@
      "seen": "2026-12-20T23:31:34.472Z"
     },
     {
+     "title": "الجيش اللبناني: لن نتهاون مع أي مساس بالأمن",
+     "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQUHVlRkdiXzNVT2xDbzVpajBMeEdudl9YLW1LQnNDQUYzNkdIZEJWc1BKM18wdFFJOVZyZTBCeXlEUkx1N2ZQaFlfSVVRaks3eklibXNrZy1vSGtEV1NIR3paanl5MHNKbVVJZWEtdUxfalhHbXdpSEhSWHRaU290ajIwZU9yNm41emR3VEZjUDFhdVN6Wkx2T1BhaUFZeXR2YnlzZzl1V1JNRVFBZHFIdjBSdjBfYm44eXVhM2ZXRFhPVkJUTWdYQ3FIc01QUHhYSVU2UElCajdmaHV0aTd4eGdFVVUwQ29UTE03Y0RCMUtpS2FtZkI1dHM5ZkViblVVWkJiWkFVLUkzSk54NUtuU2tvZVZpTUt4SEM5bHd4T1FHQnlPdGxRVXBvd2ZUSVBmSGRWSG1NOEhkR2xXRi1OT1BDYzc5aGY0RUZIa2EzS3dONEo5Q0N3NE5wZkVnUzBFeEtPaEdqWWNkU29vTk5KZGZnQUo5WVh4bVBNS2M5SWlWVkJ5bGdIeVBzLWpvbV9HZWpBNUJMNHBrSGFGSllfdERpTHhIQWZqUEtLTk1QMHlZNzl0SnQ5d2lXMU5HaGJkeVFWVkdJTkpjSnk4YndHdVZWT2lXaGlsSkFrV1ZNWkhNMUd5Y3Q4TElHNmtWWE1Zck1OX1FlOXB1c1c1ZjBpSDVhdm9mdlNQalhiNllyOW51U0I3Q2530gGcBEFVX3lxTE0yMHBUY2VMeW1meXlVQ1NFa1U1OUdKMHZIWXBUel9xenJwdXFKRUN6OW9CNHRkcktPZjV0eUFheFM0aHVNZUVjb3J5aHpUQS1OUWR1UVBjdVNpS1o0TkhZUVdLX1FUWV9DSVRINFpZU2pSYzFVVENRM2lRWEFVclh4OXVHZ3E4TFF3aHlXWW95WW02czVUaUQ3cVY5WlVLTVp1NnNJbkctV3VBVHVDT1hIbkh6TzE1RGc1X0FFbnNvWHpBbXpzVkZPbzQxTDA5aUxLM2UydFpSZkdXdm9YbnhCTzM0VExIQmluZlAxVWhObDN4UDVIRmNqS0hwQzNxeUFpSEdpc2pSVVFnR3piY002dXJuNTh5Uy1pa0NSUjNIcDh5S1NPaS1Vb0ZCX1ZhUWFZYkhzRzhudzl1TU9tamRQZENIekd0ajZ2MkZpTVNPdlEtQXN0SF9FQmtSa1NJVURWa3pwT1hidTdXRzhLREhUZWtsV2t3N1FvN1lIbmFpY1RyS0NVTU9wakxnY3BUQzRuZFVwLXRHN2ROLWlLcWU1RC1PYlJPZFB3ZXNmRDRrSEFyMTg1VHNjaTVmM2hfbDNsSnZsai0tNlpwdUpaZC0yeHpnNU5ibzFyaldMLUUySVZ1WjZFb2xlNzlzbmNrZnFpRHVLQ3FDaUd2XzNBdHRwTGRuUTJLV1V5WnZrWThPR1VCRWRYd2lKNVYxQw?oc=5",
+     "source": "العربية",
+     "time": "2026-12-20T19:46:00.000Z",
+     "seen": "2026-12-21T00:31:34.740Z"
+    },
+    {
      "title": "حزب الله يحمل السلطة مسؤولية إطلاق النار في الكولا ويرفض الفتنة",
      "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQUHVlRkdiXzNVT2xDbzVpajBMeEdudl9YLW1LQnNDQUYzNkdIZEJWc1BKM18wdFFJOVZyZTBCeXlEUkx1N2ZQaFlfSVVRaks3eklibXNrZy1vSGtEV1NIR3paanl5MHNKbVVJZWEtdUxfalhHbXdpSEhSWHRaU290ajIwZU9yNm41emR3VEZjUDFhdVN6Wkx2T1BhaUFZeXR2YnlzZzl1V1JNRVFBZHFIdjBSdjBfYm44eXVhM2ZXRFhPVkJUTWdYQ3FIc01QUHhYSVU2UElCajdmaHV0aTd4eGdFVVUwQ29UTE03Y0RCMUtpS2FtZkI1dHM5ZkViblVVWkJiWkFVLUkzSk54NUtuU2tvZVZpTUt4SEM5bHd4T1FHQnlPdGxRVXBvd2ZUSVBmSGRWSG1NOEhkR2xXRi1OT1BDYzc5aGY0RUZIa2EzS3dONEo5Q0N3NE5wZkVnUzBFeEtPaEdqWWNkU29vTk5KZGZnQUo5WVh4bVBNS2M5SWlWVkJ5bGdIeVBzLWpvbV9HZWpBNUJMNHBrSGFGSllfdERpTHhIQWZqUEtLTk1QMHlZNzl0SnQ5d2lXMU5HaGJkeVFWVkdJTkpjSnk4YndHdVZWT2lXaGlsSkFrV1ZNWkhNMUd5Y3Q4TElHNmtWWE1Zck1OX1FlOXB1c1c1ZjBpSDVhdm9mdlNQalhiNllyOW51U0I3Q253?oc=5",
      "source": "العربية",
@@ -2955,21 +2974,6 @@
      "time": "2026-12-20T17:49:54.000Z",
      "seen": "2026-12-20T18:01:00.188Z",
      "impact": "يهم المستهلكين ومحبي التكنولوجيا في مصر لتوقع مواصفات الهواتف القادمة ومقارنتها بالخيارات المتاحة."
-    },
-    {
-     "title": "تسريب مواصفات Google Pixel 11a عبر متجر أسترالي يكشف عن ترقيات محدودة",
-     "url": "https://www.tech-wd.com/wd/2026/12/20/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%85%d9%88%d8%a7%d8%b5%d9%81%d8%a7%d8%aa-google-pixel-11a-%d8%b9%d8%a8%d8%b1-%d9%85%d8%aa%d8%ac%d8%b1-%d8%a3%d8%b3%d8%aa%d8%b1%d8%a7%d9%84%d9%8a-%d9%8a%d9%83%d8%b4/",
-     "source": "عالم التقنية",
-     "time": "2026-12-20T17:45:46.000Z",
-     "seen": "2026-12-20T18:01:00.188Z",
-     "impact": "يساعد الأفراد في مصر الراغبين في اقتناء أجهزة بيكسل على معرفة حجم التحديثات المتوقعة في الإصدار الاقتصادي."
-    },
-    {
-     "title": "ما مصير السوريين في تركيا حال إلغاء نظام الحماية المؤقتة؟",
-     "url": "https://www.bbc.com/arabic/articles/cr744jnq8qyxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-20T17:40:39.000Z",
-     "seen": "2026-12-20T17:50:59.616Z"
     }
    ]
   },
@@ -3079,6 +3083,12 @@
    "ai": false
   }
  ],
- "failed": [],
+ "failed": [
+  {
+   "section": "egypt",
+   "feed": "news.google.com",
+   "error": "HTTP 429"
+  }
+ ],
  "marketErrors": []
 }
