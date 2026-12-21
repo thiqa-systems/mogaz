@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:07:35.021Z",
+ "updated": "2026-12-21T19:17:34.499Z",
  "minute": [
   "تراجعت أسعار الذهب في السوق المحلية المصرية حيث انخفض سعر عيار 21 بمقدار 70 جنيهاً ليسجل 5730 جنيهاً.",
   "ارتفعت أسعار النفط عالمياً وسط مخاوف الإمدادات الناتجة عن استهداف سفينتين في مضيق هرمز.",
@@ -11,7 +11,9 @@
   "at": "2026-12-21T18:57:34.923Z",
   "model": "gemini-3.8-flash",
   "key": 3,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: The operation was aborted due to timeout; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 503; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-21T19:17:34.499Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5512,
-   "change": -1.58,
-   "asOf": "2026-12-21T18:57:27.000Z",
+   "value": 5510,
+   "change": -1.61,
+   "asOf": "2026-12-21T19:08:35.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6293,
-   "change": -1.58,
-   "asOf": "2026-12-21T18:57:27.000Z",
+   "value": 6291,
+   "change": -1.61,
+   "asOf": "2026-12-21T19:08:35.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4724,
-   "change": -1.58,
-   "asOf": "2026-12-21T18:57:27.000Z",
+   "value": 4723,
+   "change": -1.61,
+   "asOf": "2026-12-21T19:08:35.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44093,
-   "change": -1.58,
-   "asOf": "2026-12-21T18:57:27.000Z",
+   "value": 44081,
+   "change": -1.61,
+   "asOf": "2026-12-21T19:08:35.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3637,
-   "change": -1.11,
-   "asOf": "2026-12-21T18:57:27.000Z",
+   "value": 3636,
+   "change": -1.14,
+   "asOf": "2026-12-21T19:08:35.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0703,
-   "change": -0.26,
-   "asOf": "2026-12-21T19:07:09.000Z",
+   "value": 1.0704,
+   "change": -0.25,
+   "asOf": "2026-12-21T19:18:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.39,
-   "change": -1.81,
-   "asOf": "2026-12-21T18:56:58.000Z",
+   "value": 88.53,
+   "change": -1.66,
+   "asOf": "2026-12-21T19:08:38.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -165,9 +167,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7334,
-   "change": 0.44,
-   "asOf": "2026-12-21T19:07:38.000Z",
+   "value": 7336,
+   "change": 0.47,
+   "asOf": "2026-12-21T19:18:49.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 44725,
-   "change": -3.62,
-   "asOf": "2026-12-21T19:07:34.000Z",
+   "value": 44766,
+   "change": -3.53,
+   "asOf": "2026-12-21T19:18:46.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1337,7 +1339,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-21T18:45:16.615Z",
+  "at": "2026-12-21T19:17:34.499Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -1452,8 +1454,8 @@
    {
     "title": "Medical Specialist (Fluent in Arabic) - Freelance AI Trainer Project",
     "company": "Meridial (Invisible)",
-    "loc": "United States of America",
-    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4699864101",
+    "loc": "World Wide - Remote",
+    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4699862101",
     "date": "2026-11-09T13:14:29-05:00",
     "arabic": true,
     "cat": "expert",
@@ -1462,8 +1464,8 @@
    {
     "title": "Medical Specialist (Fluent in Arabic) - Freelance AI Trainer Project",
     "company": "Meridial (Invisible)",
-    "loc": "World Wide - Remote",
-    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4699862101",
+    "loc": "United States of America",
+    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4699864101",
     "date": "2026-11-09T13:14:29-05:00",
     "arabic": true,
     "cat": "expert",
@@ -2240,7 +2242,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-21T18:45:16.615Z",
+   "at": "2026-12-21T19:17:34.499Z",
    "arabic": 51,
    "total": 201,
    "errors": []
@@ -2266,25 +2268,39 @@
      "seen": "2026-12-21T18:47:35.291Z"
     },
     {
-     "title": "مستشار البرهان: الجيش السوداني يعمل على طرد الدعم السريع من المناطق المسيطر عليها",
-     "url": "https://www.elbalad.news/7227051",
+     "title": "وزير الخارجية يبحث مع سيناتور أمريكي تعزيز الشراكة الاستراتيجية وتطورات غزة والسودان",
+     "url": "https://www.elbalad.news/7227071",
      "source": "صدى البلد",
-     "time": "2026-12-21T19:06:47.000Z",
-     "seen": "2026-12-21T19:07:35.021Z"
+     "time": "2026-12-21T19:16:40.000Z",
+     "seen": "2026-12-21T19:17:34.499Z"
     },
     {
-     "title": "أحمد موسى: محمد منير كان عنده إخلاص للبلد كبير جدًا",
-     "url": "https://www.elbalad.news/7227067",
-     "source": "صدى البلد",
-     "time": "2026-12-21T19:05:39.000Z",
-     "seen": "2026-12-21T19:07:35.021Z"
+     "title": "اتصال هاتفي بين وزير الخارجية والسيناتور الأمريكي كريس فان هولن",
+     "url": "https://www.youm7.com/story/2026/12/21/اتصال-هاتفي-بين-وزير-الخارجية-والسيناتور-الأمريكي-كريس-فان-هولن/7664055",
+     "source": "اليوم السابع",
+     "time": "2026-12-21T19:16:00.000Z",
+     "seen": "2026-12-21T19:17:34.499Z"
     },
     {
-     "title": "أنوشكا: مصر والوطن العربي فقدا رمزا جميلا للفن.. و«بلاد طيبة» من أهم مراحل حياتي",
-     "url": "https://www.elbalad.news/7227004",
+     "title": "انهيار محادثات الاتحاد الأوروبي بشأن قواعد «صُنع في أوروبا» وأهداف انبعاثات السيارات",
+     "url": "https://www.elbalad.news/7227069",
      "source": "صدى البلد",
-     "time": "2026-12-21T19:03:51.000Z",
-     "seen": "2026-12-21T19:07:35.021Z"
+     "time": "2026-12-21T19:15:39.000Z",
+     "seen": "2026-12-21T19:17:34.499Z"
+    },
+    {
+     "title": "السفارة الأمريكية بالقاهرة تنعى محمد منير: صوته غني بروح مصر",
+     "url": "https://www.elbalad.news/7227082",
+     "source": "صدى البلد",
+     "time": "2026-12-21T19:15:04.000Z",
+     "seen": "2026-12-21T19:17:34.499Z"
+    },
+    {
+     "title": "مصر تعرب عن خالص تعازيها لدولة الإمارات إثر الحادث المروري بإمارة الشارقة",
+     "url": "https://www.youm7.com/story/2026/12/21/مصر-تعرب-عن-خالص-تعازيها-لدولة-الإمارات-إثر-الحادث-المروري/7664058",
+     "source": "اليوم السابع",
+     "time": "2026-12-21T19:12:00.000Z",
+     "seen": "2026-12-21T19:17:34.499Z"
     },
     {
      "title": "جمارك مطار الأقصر تضبط محاولتي تهريب كمية من الأدوية والمكملات الغذائية",
@@ -2301,25 +2317,11 @@
      "seen": "2026-12-21T17:45:16.280Z"
     },
     {
-     "title": "موعد صيام الأيام البيض في رجب 1448.. دار الإفتاء توضح فضلها والأيام المستحبة",
-     "url": "https://www.youm7.com/story/2026/12/21/موعد-صيام-الأيام-البيض-في-رجب-1448-دار-الإفتاء-توضح/7664031",
-     "source": "اليوم السابع",
-     "time": "2026-12-21T18:43:00.000Z",
-     "seen": "2026-12-21T18:45:16.615Z"
-    },
-    {
      "title": "محافظ الوادي الجديد توقع بروتوكولًا مع «التنظيم والإدارة» لتشغيل مركز إقليمي لتقييم القدرات والمسابقات",
      "url": "https://www.cairo24.com/2551746",
      "source": "القاهرة 24",
      "time": "2026-12-21T18:35:16.000Z",
      "seen": "2026-12-21T17:35:17.017Z"
-    },
-    {
-     "title": "هيئة الدواء توضح الفرق بين داء كرون والتهاب القولون التقرحي.. تفاصيل",
-     "url": "https://www.youm7.com/story/2026/12/21/هيئة-الدواء-توضح-الفرق-بين-داء-كرون-والتهاب-القولون-التقرحي/7662129",
-     "source": "اليوم السابع",
-     "time": "2026-12-21T18:22:00.000Z",
-     "seen": "2026-12-21T18:25:16.404Z"
     },
     {
      "title": "محافظ الإسكندرية يعرض أمام مدبولي 9 مشروعات لفصل شبكات الأمطار",
@@ -2356,6 +2358,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "أسعار سبائك الذهب اليوم الإثنين في مصر.. عيار 24 يتراجع بنحو 74 جنيهًا",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wWEQ1RF9iRHhYQVY4NjdTYm9IS1dDR3RFUll6bFRucXFZV3FxRmotV29qc1EwM1RKSGtmQ0sySV9SN2pfSFpINHM4eEtXaE5IVUJ6eW93?oc=5",
+     "source": "بوابة الأهرام",
+     "time": "2026-12-21T19:11:00.000Z",
+     "seen": "2026-12-21T19:17:34.499Z"
+    },
     {
      "title": "موجة هبوط جديدة تضرب الذهب في مصر.. عيار 21 يخسر 70 جنيها ويسجل 5740 جنيها",
      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPWXZ3ajBfZDd3NFk0anNEOFg5Qk1EbXVIRjNQZlhWWGJ6Uk9vWmdlNjdHRmN1RDJJMkRQVXByaGVaWE04bGZIYjZkV1BPcXU0NVRDMkZfS01rLVpfaS12bFRMOUctMXd1eTN4UnRjcjByalRyVTlRNXNPSkZMRkRudy1penVkOXlCeFh4YUVlLVNqcktaQks2dmNmOGc3WHBTQ3NDZ19oRWV1cVVtUWRRRUtTajY4Rjd0WnZVN1lscHFEaE5jU3UyZkh6ZDUxc1hjVmJvMVgzQkIycWF2Z25rZGpzWEFpZFk5Yk9DVnFhYmVxZ0txWVRXRndRaVMyejU2Y25NOUYxME5wQ0cwOUdYUTg3VExMbzJUamZhdmtaQURhRTY3N0d0ODd5SzdCWHMzTzRlTnJqZTNRT2lobUpEaFJLVEIyRlV4WnpoUmdjZUpMVkN5dkpFWldnSDJZQU1ORUJOSmJCQzFRbnlTNE1ONlhvNTFUT1NHeHRobDNNcElaUdIB_AJBVV95cUxNLUdlUmZVU3o4LVpwLU50b0NSMEJNX1I2WVJvX1AzampJU1hVbkVsenNFSDlVWXFtczAxczVITTZ3RXJ1V3hoZl8xTWVGLWtFVUt1cUtqWGZZMDhGNzM3QnkyaGMwV1YyeFotSnVHdUV6VVUtWmNNNmlJUl84M1dGcnI2ZWhLY1FpQXh2ODI0bnByZU42Y1B0SmFjekd4UDJ4b1hzazlHZDVWa1VNRWhNVU1oVTVRUFg2eXZ3NlZpOHJvWjJlWjFQbnFlWnNuaExyam1jNWxvV29neHJLY285Rl9QSzNlak5wTnZ4VkhsZkhNaGZ0RVNJR1V2MzZqTXN5eVc5LXZ4MEtUNloySWZ6X0w4ZnBiUVdFWE02TG50d1hPOFk2TVRqMVdTbXdzTmp1ZDZwV0loNHFZTVZFYXdtaElsb0FjenRFd3Q4SmJwQkhlTUJEdGxFc3JaVEFNMFh6UzZmY3VWOE1qMXV0NnM3V3ZUc18wV3ducjlLOQ?oc=5",
@@ -2451,13 +2460,6 @@
      "source": "بوابة أخبار اليوم الإلكترونية",
      "time": "2026-12-21T17:45:04.000Z",
      "seen": "2026-12-21T18:45:16.615Z"
-    },
-    {
-     "title": "آخر تحديث لـ سعر الدولار اليوم الاثنين 21-12-2026 مقابل الجنيه المصري داخل 7 بنوك",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zWjVQRnpZeDdRUnM5M3Jtd0t6LWZsbE9UYUFLQzdLVjEzU3hKTmRGZzc3bVFTS3FMNVJiWjRISXhUZmRiaTR4MUFEYkp1dXc3Z1NNZmJjaVhaRTVJQjEw?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-21T17:37:00.000Z",
-     "seen": "2026-12-21T17:45:16.280Z"
     }
    ]
   },
@@ -2465,6 +2467,13 @@
    "id": "citizen",
    "title": "خدماتك",
    "items": [
+    {
+     "title": "تفاصيل حجز 1370 شقة ضمن «سكن لكل المصريين 8» في بورسعيد",
+     "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQeldZVVYzdFNDamJrM0t6d2FCQWp0REVoUHJKeWVYUXBHRFNpUldyNTd6cmU4bUJ0NC1OdTcyRGR0enFQT09TcXRNQU16SHFZT012XzdjT3hlWXoxM01wSjNzSHlXVUJTMng3QkdrbDZyZjNZa244LWpManpzRGxoMXk1Z3ZxWTVUNmgtUkY5eS1zZ2ZxMVptSFJrTUJiR093d2ZNc0pLc2s5YWFSWkktelBiMlJkN3k1ZElBS3NZNGxOZTVSSG9FNUtOQ3NEeDl5OE9JVGNpRHVSaGEwVW1Fb1Zfc3dpTHJ1YTk1S2Zxem03bVBMal9vNHV1VDg5MXpvaWU4b0kwQ21iM2NQdTBfV29zd0RlMjNjZ2o3cDE0U09yUm5wRk1WZ01RQm1rSFZDRFFnbFdnZWVaOEQ0YUxhVjFvdHRMTC00bVBGNlJad0FqTU9lcFROOFZScElmOGNhNV9QSmExSEZnWWU0R3BCc0dSRHZvTzhpTk5uejB6VDVMelZjeWF3azd1Nm5ITTlvTmdWcXhHWkM1TjkzbWpmOXlQdjZSeGxFd3E0?oc=5",
+     "source": "الجريدة العقارية",
+     "time": "2026-12-21T19:07:11.000Z",
+     "seen": "2026-12-21T19:17:34.499Z"
+    },
     {
      "title": "قانون التصالح في مخالفات البناء.. مهلة 60 يومًا لسداد باقي مقابل التصالح",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1UdHZzc0NvLXlDZVBYejYzNHMzeWNxSjNVQTJvX2dGODVlUVo0MS02TVV3WktnYkJ5MDM2ZDltYm5TcnNO?oc=5",
@@ -2506,13 +2515,6 @@
      "source": "الجريدة العقارية",
      "time": "2026-12-21T15:14:06.000Z",
      "seen": "2026-12-21T15:25:17.033Z"
-    },
-    {
-     "title": "خريطة طروحات الإسكان الاجتماعي والمتوسط في 2027.. جهز ورقك",
-     "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQdHNPZ1ltbHpLUWZPN1NyX09kSGRKeDg1RDQ5a1Z0Sm9lWnJIN2NacnJiU3NEcDJwLV9SZ0N5aVpnVXJZYW9KdzhoT0ZIT3pjMkJJaGhrTEs0cU1aYzVLNk9yV3FQVXIxNGxMY0UzMWJfcTRXcjZLRlh5dWJqNzNMZUJ5Szd4TElCZUpKZl9iU1l4UU9UWGdrLVdsSFJtYzI1Ml9WLUxvc2Z6UDVmNk5lQWZldVFyQ3BXYzVSZHJqWEs2b0tESkVXdFk0ajVvUExSeC0wM3preDRwUkp6XzBTRGlPOENWZEdhVW56bG91VDZJR25UNEw2aTc0R2lVWExQemhUa1E5eWNhblh1cDg1Z2VaalF1T3EyVkhsaTlYSmpuaktFajAyNTlvMEc1dXBHTkpOUE1uMENoYW50eFJtSVRra0xxaFV6dGlXNnRlWlkxWFpCZ25hdHJYQ1N1aUdQcVQtck5kdXZkd3BrYnhhRlFIX2x4MjZyWnBpMlNnaFZsb04ydkNpa0RkaGRYR3VSSF9TY1R1UzBFTXFCYS1qS1lNazBwRzV3Y3NfTFNueXBmbW1hT2hPb1JWaS1WM0hmck95clJIVHhSOXB1WnFJ?oc=5",
-     "source": "الجريدة العقارية",
-     "time": "2026-12-21T14:38:04.000Z",
-     "seen": "2026-12-21T14:45:16.351Z"
     },
     {
      "title": "محافظ أسيوط يوجه بتيسير إجراءات التصالح في مخالفات البناء وتقنين أراضي الدولة بمنفلوط",
@@ -2792,6 +2794,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "آيزنكوت: ملف إيران سيتصدر المباحثات مع ترامب",
+     "url": "https://www.skynewsarabia.com/world/1912757-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D9%84%D9%81-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B3%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%AD%D8%AB%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-21T19:09:32.000Z",
+     "seen": "2026-12-21T19:17:34.499Z"
+    },
+    {
      "title": "محكمة بريطانية تقضي بالمؤبد على رجل خدّر زوجته واغتصبها واستقدم رجالاً للاعتداء عليها طوال 13 عاماً",
      "url": "https://arabic.euronews.com/2026/12/21/british-court-sentences-man-to-life-in-prison-for-drugging-and-raping-his-wife-and-arrangi",
      "source": "يورونيوز",
@@ -2832,13 +2841,6 @@
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261221-%D8%B9%D9%86%D9%81-%D8%A7%D9%84%D8%B9%D8%AF%D9%85%D9%8A%D8%A9-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%84%D8%A5%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9",
      "source": "فرانس 24",
      "time": "2026-12-21T18:22:06.000Z",
-     "seen": "2026-12-21T18:25:16.404Z"
-    },
-    {
-     "title": "بعد قرار البيطار.. هل يتم توقيف ميشال عون؟",
-     "url": "https://www.skynewsarabia.com/middle-east/1912740-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%A7%D8%B1-%D9%8A%D8%AA%D9%85-%D8%AA%D9%88%D9%82%D9%8A%D9%81-%D9%85%D9%8A%D8%B4%D8%A7%D9%84-%D8%B9%D9%88%D9%86",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-21T18:14:06.000Z",
      "seen": "2026-12-21T18:25:16.404Z"
     },
     {
