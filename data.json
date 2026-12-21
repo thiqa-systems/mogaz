@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:47:34.465Z",
+ "updated": "2026-12-21T22:57:35.294Z",
  "minute": [
   "أعلنت هيئة الدواء في مصر عن تخفيض أسعار نحو 40 مستحضرًا دوائيًا تشمل أدوية للسكر والكوليسترول والأورام.",
   "شهدت أسواق الذهب في مصر تراجعًا بنهاية التعاملات، بالتزامن مع تسجيل أسعار الأرز أعلى مستوى عالمي لها في 18 عامًا.",
@@ -12,8 +12,8 @@
   "model": "gemini-3.6-flash",
   "key": 5,
   "impacts": 9,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-21T22:47:34.465Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: The operation was aborted due to timeout; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-21T22:57:35.294Z"
  },
  "markets": [
   {
@@ -146,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0708,
-   "change": -0.21,
-   "asOf": "2026-12-21T22:47:08.000Z",
+   "value": 1.0704,
+   "change": -0.25,
+   "asOf": "2026-12-21T22:58:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -178,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45049,
-   "change": -2.92,
-   "asOf": "2026-12-21T22:47:33.000Z",
+   "value": 45065,
+   "change": -2.89,
+   "asOf": "2026-12-21T22:58:35.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -239,15 +239,15 @@
   }
  ],
  "food": {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "source": {
    "ar": "بوابة أسعار السلع – مركز المعلومات ودعم اتخاذ القرار",
    "en": "Commodity Prices Portal – Cabinet IDSC",
-   "url": "https://www.banker.news/169418"
+   "url": "https://www.vetogate.com/5795528"
   },
   "sources": [
-   "بانكير",
-   "الحق والضلال"
+   "فيتو",
+   "بانكير"
   ],
   "auto": true,
   "items": [
@@ -258,7 +258,7 @@
     "unit": "kg",
     "price": 35.04,
     "basket": 5,
-    "asOf": "2026-12-21"
+    "asOf": "2026-12-22"
    },
    {
     "id": "rice_loose",
@@ -267,7 +267,7 @@
     "unit": "kg",
     "price": 27.89,
     "basket": 0,
-    "asOf": "2026-12-21"
+    "asOf": "2026-12-22"
    },
    {
     "id": "sugar",
@@ -276,7 +276,7 @@
     "unit": "kg",
     "price": 34.44,
     "basket": 4,
-    "asOf": "2026-12-21"
+    "asOf": "2026-12-22"
    },
    {
     "id": "flour",
@@ -285,7 +285,7 @@
     "unit": "kg",
     "price": 27.62,
     "basket": 2,
-    "asOf": "2026-12-21"
+    "asOf": "2026-12-22"
    },
    {
     "id": "pasta",
@@ -312,7 +312,7 @@
     "unit": "kg",
     "price": 71.15,
     "basket": 1,
-    "asOf": "2026-12-21"
+    "asOf": "2026-12-22"
    },
    {
     "id": "sunoil",
@@ -330,7 +330,7 @@
     "unit": "l",
     "price": 133.9,
     "basket": 0,
-    "asOf": "2026-12-21"
+    "asOf": "2026-12-22"
    },
    {
     "id": "chicken",
@@ -2240,15 +2240,15 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-21T20:48:22.068Z",
+   "at": "2026-12-21T22:58:40.365Z",
    "articles": 2,
-   "items": 8,
+   "items": 6,
    "changed": 0
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-21T20:48:25.705Z",
-   "headlines": 14
+   "at": "2026-12-21T22:58:44.136Z",
+   "headlines": 15
   },
   "aijobs": {
    "ok": true,
@@ -2264,6 +2264,41 @@
    "title": "مصر",
    "items": [
     {
+     "title": "بالحزن والدموع، أحد محبي «الكينج» في أسوان يروي ذكرياته معه (فيديو وصور)",
+     "url": "https://www.vetogate.com/5796301",
+     "source": "فيتو",
+     "time": "2026-12-21T23:56:22.000Z",
+     "seen": "2026-12-21T22:57:35.294Z"
+    },
+    {
+     "title": "الجيش الكويتي يعلن التصدي لهجمات صاروخية وطائرات مسيرة معادية",
+     "url": "https://www.cairo24.com/2551935",
+     "source": "القاهرة 24",
+     "time": "2026-12-21T23:55:38.000Z",
+     "seen": "2026-12-21T22:57:35.294Z"
+    },
+    {
+     "title": "عمرو دياب: محمد منير جعلنا نقدم مزيكا تتسمع في الخارج.. وألبوم \"شبابيك\" غير مفهومنا (فيديو)",
+     "url": "https://www.vetogate.com/5796312",
+     "source": "فيتو",
+     "time": "2026-12-21T23:55:25.000Z",
+     "seen": "2026-12-21T22:57:35.294Z"
+    },
+    {
+     "title": "عودة حركة الخط الثاني بمترو الأنفاق بعد سحب قطار معطل بمحطة السادات",
+     "url": "https://www.cairo24.com/2551933",
+     "source": "القاهرة 24",
+     "time": "2026-12-21T23:52:09.000Z",
+     "seen": "2026-12-21T22:57:35.294Z"
+    },
+    {
+     "title": "خمسون عامًا من الفن.. رافق فيها الكينج أجيالًا في مراحل العمر المختلفة",
+     "url": "https://www.cairo24.com/2551917",
+     "source": "القاهرة 24",
+     "time": "2026-12-21T23:47:59.000Z",
+     "seen": "2026-12-21T22:57:35.294Z"
+    },
+    {
      "title": "أخبار الرياضة اليوم: مدير الكرة بالزمالك يخضع للتحقيق في اتحاد الكرة.. محسن صالح يوجه رسالة تحذير لـ زيزو وإمام عاشور.. روما يكشف حقيقة التعاقد مع حمزة عبدالكريم",
      "url": "https://www.vetogate.com/5796283",
      "source": "فيتو",
@@ -2271,60 +2306,25 @@
      "seen": "2026-12-21T22:47:34.465Z"
     },
     {
-     "title": "غدًا.. بدء تشغيل وحدة السكتة الدماغية بمستشفى الأحرار التعليمي بالزقازيق",
-     "url": "https://www.vetogate.com/5796289",
-     "source": "فيتو",
-     "time": "2026-12-21T23:43:02.000Z",
-     "seen": "2026-12-21T22:47:34.465Z"
-    },
-    {
-     "title": "خرجا بحثًا عن لقمة العيش فانهار السقف فوق رأسيهما.. مصرع شقيقين أثناء العمل في سوهاج",
-     "url": "https://www.cairo24.com/2551930",
-     "source": "القاهرة 24",
-     "time": "2026-12-21T23:41:39.000Z",
-     "seen": "2026-12-21T22:47:34.465Z"
-    },
-    {
-     "title": "خبير: توطين الصناعة وثقة المستهلك على رأس الأولويات عام 2027",
-     "url": "https://www.vetogate.com/5796206",
-     "source": "فيتو",
-     "time": "2026-12-21T23:41:21.000Z",
-     "seen": "2026-12-21T22:47:34.465Z"
-    },
-    {
-     "title": "الدولار يتراجع عالميًا بعد 8 أسابيع من المكاسب مع انتعاش أسواق الأسهم",
-     "url": "https://www.cairo24.com/2551928",
-     "source": "القاهرة 24",
-     "time": "2026-12-21T23:36:55.000Z",
-     "seen": "2026-12-21T22:37:35.228Z"
-    },
-    {
-     "title": "مجلس الأمن الدولي يوصي بتعيين كاثرين بولارد أمينًا عامًا مؤقتًا للأمم المتحدة",
-     "url": "https://www.cairo24.com/2551921",
-     "source": "القاهرة 24",
-     "time": "2026-12-21T23:31:06.000Z",
-     "seen": "2026-12-21T22:37:35.228Z"
-    },
-    {
-     "title": "لجنة أمنية تعاين استاد النادي المصري الجديد تمهيدًا لقرار إقامة المباريات عليه",
-     "url": "https://www.elbalad.news/7227320",
+     "title": "جامعة بورسعيد تقفز 14 مركزًا في التصنيف العربي للجامعات 2026",
+     "url": "https://www.elbalad.news/7227326",
      "source": "صدى البلد",
-     "time": "2026-12-21T22:47:27.000Z",
-     "seen": "2026-12-21T22:47:34.465Z"
+     "time": "2026-12-21T22:56:44.000Z",
+     "seen": "2026-12-21T22:57:35.294Z"
     },
     {
-     "title": "كوارث تحكيمية في دوري المحترفين.. محمد فاروق يفجر مفاجآت عن لجنة الحكام",
-     "url": "https://www.elbalad.news/7227337",
+     "title": "شعري ولون بشرتي أخروا انطلاقتي.. محمد منير يكشف معاناة صعبة في بداية مشواره",
+     "url": "https://www.elbalad.news/7227331",
      "source": "صدى البلد",
-     "time": "2026-12-21T22:44:51.000Z",
-     "seen": "2026-12-21T22:47:34.465Z"
+     "time": "2026-12-21T22:55:04.000Z",
+     "seen": "2026-12-21T22:57:35.294Z"
     },
     {
-     "title": "مصرع طالب اختناقا بالغاز داخل حمام منزله في سمالوط بالمنيا",
-     "url": "https://www.elbalad.news/7227346",
+     "title": "اصطدمتا بألغام بحرية.. الحرس الثوري الإيراني يعلن احتراق ناقلتي نفط في مضيق هرمز",
+     "url": "https://www.elbalad.news/7227352",
      "source": "صدى البلد",
-     "time": "2026-12-21T22:43:57.000Z",
-     "seen": "2026-12-21T22:47:34.465Z"
+     "time": "2026-12-21T22:52:44.000Z",
+     "seen": "2026-12-21T22:57:35.294Z"
     },
     {
      "title": "\"مدبولي\": منطقة سقارة الأثرية تحتضن أعظم الإنجازات المعمارية في تاريخ البشرية",
@@ -2724,6 +2724,13 @@
      "impact": "يعزز الائتمان العقاري الموازي من خيارات التمويل المتاحة للمطورين ويقلل اعتمدها المباشر على السيولة الذاتية."
     },
     {
+     "title": "حجز شقق الإسكان الاجتماعي .. الشروط والأوراق المطلوبة",
+     "url": "https://www.elbalad.news/7227238",
+     "source": "صدى البلد",
+     "time": "2026-12-21T14:55:00.000Z",
+     "seen": "2026-12-21T22:57:35.294Z"
+    },
+    {
      "title": "محافظ بورسعيد يضع حجر الأساس لمشروع الإسكان التعاوني بإجمالي 1700 وحدة سكنية",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVTRCNHF3MXFHd2RHZXZncG5wUVVNT2EwN2RpbEFnTng2RXFXWTBST1ducjNJMUJ0d0VvZTgtNVc3ZWtqbzNpSGFWRHh3UWU4UlI4NHJEOVhBVXkwSFlSRXBMLXlibEpOU3RTYmp6eWhCVDVlMmJoNHJIX3hpSGZoUkI2V25ZWFppOTVjRmVlVFRxazh5a0hIOGNSV3lGS3JTSDZkdXF2NA?oc=5",
      "source": "بوابة الشروق",
@@ -2782,14 +2789,6 @@
      "time": "2026-12-21T13:00:00.000Z",
      "seen": "2026-12-21T13:03:09.071Z",
      "impact": "يعطي المستثمرين العقاريين في مصر مؤشراً حول تقييم أداء السوق العقاري وعوائد الاستثمار في العاصمة الإدارية."
-    },
-    {
-     "title": "تحرك عاجل لإزالة عقار آيل للسقوط بالإسكندرية بعد شكاوى المواطنين | مصراوي",
-     "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQa1NRRm5VWlp4cVZXTC1xWTlGY2RCZWdBQ29WNldSN0dtNTJROEhyZ2M3dkhEX0k3cU1MLXZmSldYcUxBUjR3LUZidGxTMFBwc2xmUVdyczBTOXVJYzROZnhwa0JUR0kwT1liYmpLSlVHYm5HX09hRUZpSlZVWkMxYVVLMlZSVXZFLXJIV3Nja3RoQzMtZmc0SlVNMWtWR3MtT1RjSWdmT1d4bzJWYWtaalB3VWQxX2pRRWtjeGZ3VkNlLUJ2UjhIRHBRWWVHWXZ1a0NJLXljWDdPenV1YThuLXJTRVFxWWFVNUpFWE5scGtYMUZBSldncWF4RDd6b2ZUNjR1NUdxYXIyVGRwekF4XzZWMkdkT2VaaTF6S284THBBY0l6XzZZdEhGNjFZQlpHcThpWFNaUEY4djdxeDhaRXZWS21IRjBsNWJCdm1UUnJVV3NCNlNlYVNwWFBaNkUtTHBjUjRob3dTWWVMdHBURTZpMjE4WUg2TWRBb0Rqa28tZmdyTE5PNVpacHh3WndZWXRpNldCYUJQeTRqdUdscVB1dTkwejVBT0tLLVdEVGJvNHJzbjRscHlRUjA3WVltVWtWa2k4RW1WS2pMTkE?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-21T12:12:43.000Z",
-     "seen": "2026-12-21T12:53:08.828Z",
-     "impact": "يهم سكان العقارات المجاورة بمحافظة الإسكندرية لتفادي أخطار المباني الآيلة للسقوط ومتابعة إجراءات السلامة."
     }
    ]
   },
