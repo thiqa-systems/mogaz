@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:59:00.581Z",
+ "updated": "2026-12-22T05:09:01.271Z",
  "minute": [
   "أعلنت هيئة الأرصاد الجوية عن توقعات بسقوط أمطار وتشكل شبورة كثيفة في مصر، في حين نفى مصدر أمني مزاعم منع جنازة الفنان محمد منير.",
   "سجلت أسواق الصاغة المصرية استقراراً في أسعار الذهب عيار 18 عند 4920 جنيهاً بالتزامن مع تراجع محدود في السعر العالمي، بينما قدم مطورون عقاريون تسهيلات لتحفيز المبيعات في ظل ضغوط أسعار الفائدة.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.8-flash",
   "key": 4,
   "impacts": 9,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-22T04:59:00.581Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 503; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-22T05:09:01.271Z"
  },
  "markets": [
   {
@@ -32,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5485,
-   "change": 1.89,
-   "asOf": "2026-12-22T04:49:00.000Z",
+   "value": 5479,
+   "change": 1.79,
+   "asOf": "2026-12-22T05:00:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -43,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6262,
-   "change": 1.89,
-   "asOf": "2026-12-22T04:49:00.000Z",
+   "value": 6256,
+   "change": 1.79,
+   "asOf": "2026-12-22T05:00:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -53,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4701,
-   "change": 1.89,
-   "asOf": "2026-12-22T04:49:00.000Z",
+   "value": 4697,
+   "change": 1.79,
+   "asOf": "2026-12-22T05:00:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -63,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43877,
-   "change": 1.89,
-   "asOf": "2026-12-22T04:49:00.000Z",
+   "value": 43834,
+   "change": 1.79,
+   "asOf": "2026-12-22T05:00:10.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3616,
-   "change": -0.54,
-   "asOf": "2026-12-22T04:49:00.000Z",
+   "value": 3613,
+   "change": -0.63,
+   "asOf": "2026-12-22T05:00:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -145,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0688,
-   "change": 0.07,
-   "asOf": "2026-12-22T04:58:11.000Z",
+   "value": 1.0687,
+   "change": 0.06,
+   "asOf": "2026-12-22T05:09:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -157,7 +157,7 @@
    "group": "global",
    "home": true,
    "value": 88.4,
-   "change": -2.44,
+   "change": -1.8,
    "asOf": "2026-12-22T04:38:39.000Z",
    "source": "Yahoo Finance"
   },
@@ -177,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45564,
-   "change": -1.81,
-   "asOf": "2026-12-22T04:59:04.000Z",
+   "value": 45552,
+   "change": -1.84,
+   "asOf": "2026-12-22T05:10:07.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2248,13 +2248,13 @@
  "autoStatus": {
   "food": {
    "ok": false,
-   "at": "2026-12-22T02:59:07.609Z",
+   "at": "2026-12-22T05:10:12.656Z",
    "error": "no usable article"
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-22T02:59:09.869Z",
-   "headlines": 14
+   "at": "2026-12-22T05:10:14.864Z",
+   "headlines": 13
   },
   "aijobs": {
    "ok": true,
@@ -2269,6 +2269,20 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "اليوم، نظر تجديد حبس 8 متهمين بينهم سيدتان بتهمة استغلال 15 طفلًا في التسول بالقاهرة",
+     "url": "https://www.vetogate.com/5796293",
+     "source": "فيتو",
+     "time": "2026-12-22T06:02:14.000Z",
+     "seen": "2026-12-22T05:09:01.271Z"
+    },
+    {
+     "title": "5 أمور تحتاجها الفتاة المراهقة من أبيها لبناء شخصية قوية ومتزنة",
+     "url": "https://www.vetogate.com/5796366",
+     "source": "فيتو",
+     "time": "2026-12-22T06:00:52.000Z",
+     "seen": "2026-12-22T05:09:01.271Z"
+    },
     {
      "title": "في ذكرى ميلاده.. محمود المليجي شرير الشاشة الذي أبكى الجمهور في آخر مشهد بحياته",
      "url": "https://www.cairo24.com/2551581",
@@ -2298,39 +2312,39 @@
      "seen": "2026-12-22T04:59:00.581Z"
     },
     {
-     "title": "اليوم، قطع المياه عن 7 مناطق في دمياط لمدة 11 ساعة",
-     "url": "https://www.vetogate.com/5796372",
-     "source": "فيتو",
-     "time": "2026-12-22T05:43:39.000Z",
-     "seen": "2026-12-22T04:49:00.739Z"
-    },
-    {
-     "title": "تعرض \"البريد الأمريكية\" لهجوم إلكتروني واسع النطاق وغموض بشأن سرقة بيانات العملاء",
-     "url": "https://www.vetogate.com/5796371",
-     "source": "فيتو",
-     "time": "2026-12-22T05:34:00.000Z",
-     "seen": "2026-12-22T04:39:00.353Z"
-    },
-    {
-     "title": "دعاء يوم 13 رجب.. 11 كلمة تنجيك من الشقاء والبلاء وسوء القضاء",
-     "url": "https://www.elbalad.news/7227405",
+     "title": "مجلس الأمن يوصي بتعيين كاثرين بولارد أميناً عاماً مؤقتاً للأمم المتحدة",
+     "url": "https://www.elbalad.news/7227408",
      "source": "صدى البلد",
-     "time": "2026-12-22T04:36:47.000Z",
-     "seen": "2026-12-22T04:39:00.353Z"
+     "time": "2026-12-22T05:02:41.000Z",
+     "seen": "2026-12-22T05:09:01.271Z"
     },
     {
-     "title": "حبس المتهم بإنهاء حياة زوجته بقليوب",
-     "url": "https://www.elbalad.news/7227407",
-     "source": "صدى البلد",
-     "time": "2026-12-22T04:36:07.000Z",
-     "seen": "2026-12-22T04:39:00.353Z"
+     "title": "جدول امتحانات الصف الأول الإعدادي الأزهري 2026-2027.. المواعيد والمواد",
+     "url": "https://www.youm7.com/story/2026/12/22/جدول-امتحانات-الصف-الأول-الإعدادي-الأزهري-2026-2027-المواعيد-والمواد/7663256",
+     "source": "اليوم السابع",
+     "time": "2026-12-22T05:00:00.000Z",
+     "seen": "2026-12-22T05:09:01.271Z"
     },
     {
-     "title": "مكانك مش مضمون.. شبانة يحذر إمام عاشور بسبب محمد عبدالناصر",
-     "url": "https://www.elbalad.news/7227403",
+     "title": "اليوم.. وزير الأوقاف يتلقى عزاء عمه بمسجد المشير طنطاوي",
+     "url": "https://www.youm7.com/story/2026/12/22/اليوم-وزير-الأوقاف-يتلقى-عزاء-عمه-بمسجد-المشير-طنطاوي/7663293",
+     "source": "اليوم السابع",
+     "time": "2026-12-22T05:00:00.000Z",
+     "seen": "2026-12-22T05:09:01.271Z"
+    },
+    {
+     "title": "محمد صلاح: مجلس الزمالك «بيستخبث» مع الإعلام.. وده شيء إيجابي ومش وحش",
+     "url": "https://www.elbalad.news/7227395",
      "source": "صدى البلد",
-     "time": "2026-12-22T04:34:09.000Z",
-     "seen": "2026-12-22T04:39:00.353Z"
+     "time": "2026-12-22T05:00:00.000Z",
+     "seen": "2026-12-22T05:09:01.271Z"
+    },
+    {
+     "title": "بئر دفن على عمق 11 مترا و3 توابيت.. الإعلام الأمريكي يسلط الضوء على كشف «خع إم واست» والملكة «إيزيس نفرت»",
+     "url": "https://www.elbalad.news/7227380",
+     "source": "صدى البلد",
+     "time": "2026-12-22T05:00:00.000Z",
+     "seen": "2026-12-22T05:09:01.271Z"
     },
     {
      "title": "بعد تطبيق ضوابط المصروفات.. كيف تراقب الوزارة التزام المدارس ودور ولى الأمر",
@@ -2338,20 +2352,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-22T04:00:00.000Z",
      "seen": "2026-12-22T04:09:01.276Z"
-    },
-    {
-     "title": "31 ديسمبر آخر موعد للتقدم لجوائز الدولة 2026.. التقديم بالبريد فقط",
-     "url": "https://www.youm7.com/story/2026/12/22/31-ديسمبر-آخر-موعد-للتقدم-لجوائز-الدولة-2026-التقديم-بالبريد/7662946",
-     "source": "اليوم السابع",
-     "time": "2026-12-22T04:00:00.000Z",
-     "seen": "2026-12-22T04:09:01.276Z"
-    },
-    {
-     "title": "«الصحة» تقدم روشتة شتوية للوقاية من موجات البرد الشديدة",
-     "url": "https://www.youm7.com/story/2026/12/22/«الصحة»-تقدم-روشتة-شتوية-للوقاية-من-موجات-البرد-الشديدة/7663044",
-     "source": "اليوم السابع",
-     "time": "2026-12-22T03:00:00.000Z",
-     "seen": "2026-12-22T03:09:00.760Z"
     },
     {
      "title": "مدبولي يتفقد كشفًا أثريًا لـ«أول مرمم في التاريخ»",
@@ -2373,6 +2373,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الذهب عيار 24 اليوم الثلاثاء 22 ديسمبر 2026 في مصر يستقر عند 6560 جنيها",
+     "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPeEtQNEppcF8wUG1feUR1Nnp3MzhLaGlwcGZpekthbjV3OUtwY2p0ZTB6Y0xsSjJmektDTFVpT013TWRMS0E0V1VmZWZMTjlQY1cxUXZCWjBoY2lxTDRuaWZmUmxEajJ0LW9VdDQ0dEM2emlsd3Q5NUVfRUFmUkttSEg5VHJkTXJBUXlvN0k0QjVwTFp6X2FGYTUwX28wczU0MDVCR252ZTZGSW9zZU9zVjhidVo2aFVBYjRtY0w4TTNqR3Y5eDJzN3VkUElhcHozbk9ib0dJdTJlbXczeFQzX1BrbkdmM0p6WXNidi1ZSlRqb2tsemh1TDc0cXVZMmpvVWFlLVZWWE5ZTm1jcG1EMW5fTldLQy1tUm05U3NFQ3Z0bmxKVmlRRm1xbHI5ZlN2b3hfVnFUbURzZEotVG55dzJlS1dHUnM5NGJnU3pob0FQOTZYdU14cmN0RFY4NHJRM01KMWFOTUJITFBmTVlseWlhY2kyNE02cVHSAfQCQVVfeXFMTzlBYmZ3S1lmVDJfSkExZlp0bV8xWldmT1oxR0FGaUZLUkgyNjFkeGtpZUM0bVotd1NObUxPQ2h2ZVdZMllFcWhFVUdHRzlGTVBmUG5SS01kQVRLb19OVjlMeElTMEQzZkpiYXBMVmo5Qk5GSW9lc2R6eGd6TUVXVFQ5dVJ6dlA0VThWMGR2bFhROExQRFh5MjNFdUs3Q2xqODVtd3NRbGRONGNObm5oQUctOVMtM3RDRXhGbEJUOXZ3SXBzSWJ2c3ZCNTZSbGRYd3FoUkxWdzJFNXJZNG83UVl2VmttT0RIclRFaXE2bXA0Wkl1MmRYNTQ5MkpsVDJ1RGRtVm1Ebll1eV9GZHFhVUpfYzMyYkp0WHcydjJpMWJmRWpZclRyWVVtOWRzY25rVHFiQ00xY3BGTTh1Y0xoLXJoMkw4UzFZYXVXYzUtcUE3ZVQ5aThwSnBxM2Ztb3FrSF9zajBScW5uaVZveURXUkI5UW9l?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-22T05:00:00.000Z",
+     "seen": "2026-12-22T05:09:01.271Z"
+    },
     {
      "title": "سعر جرام الذهب في مصر اليوم.. اعرف آخر تحديث لكل السبائك والأعيرة الآن",
      "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxQX3VWSll5Rk9XWnFkUzdUN0RfWUtaR1ZwUjlzUV9QWVNKNE1kaHMwdEFMaExfci1mTnJ0VTJFRU56dzZjX3lETkpDbzJOV1VXUFR5V3FQVlNObzBlNkpPc1I0VGNHLWpmbWFDZXVrc245VmhHcnZlaTNnMkp5bS1yVy1KVDRPcVR6OU5QMDc4M0FMTkhvZHVfNDBpaVVkMWo0VkhsYi1PQVJjSFpMZ2xTQjhXeTF3dDc4UERYOXItNm11S3docG55S0lUYXdsNndYOWp1NjJ3XzRYYmVzTFZLRWJ0MWZTSUxmbnI5TnVPYjUydHRJQnBScTFPb2hzTWNISThleTh3b3RSLXdfM2xkSlRWWExYTnBidDh0VWFHQU53WmYzT3AzMzhiNjczV1BIcWVNVjZuRDAwYy1ROVluNkotUVVTSXJaUlU1Zkx1X2FVNkxWRC1vOUdjVWhXU2RBXzBTNk5CRmNnejRld0RzSkJ2d0poRVR4VUNlMkk0ajlMMjZVQURXMnhzaENTdGZfUjU5UndzejZFcVktMUNtOEQ0cGNBcVpsb2RmbWFNSWVYQjhnQ3RHYkhVTzV6MGtackEwekMxSXB3cGo1MzV5ZFZzNW5SYUlLNVp5VVVWT2JIaW44ekMybUxoUGZwZU1ic2dqV2pIb2RvaE5MRGZBTmZkeGZZdnZSaW9welRTSkFyTmROQjJCUllneEFyaTE3bWc?oc=5",
@@ -2426,14 +2433,6 @@
      "time": "2026-12-22T03:00:00.000Z",
      "seen": "2026-12-22T03:09:00.760Z",
      "impact": "تساعد قائمة أسعار السبائك الأفراد في اتخاذ قرارات واضحة بشأن تكلفة حفظ السيولة والادخار طويل الأجل."
-    },
-    {
-     "title": "تعرف على سعر الدولار مقابل الجنيه في البنوك اليوم الثلاثاء",
-     "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxOSksyWGJzVjRfX0tBRmxMRjlCQWdZZ2pQVDRoeWF5YXlvWDlWTDRMZ0JQdHBCaDNOWXBKR0o1R2FwOHh3dHViYWFHQ054aW5BbG1uVEdrYlZ4bkk2TnF2NUU3NUpYTW9XRU5sUHN3VUt5cUUyaWhZaVhLdDhEUTdOWjlQclJBOXZSZk4ta0VhejFrT1JvOGRHc1JSZU1zMGxlcnFHSENFNkRpODBzWkpXNmJsQ0FsMm00ZlJ6YjRuWGwteURzQ0kzRHU0WXhIbDIzRFFpVHMyUHlvLXR0dWM1dHZsUU15M0RHelJvb0szZ0gzZDJkZ3Bkazk3ZzJhTG96R2RYN3VteExUZjh5ajBPMld5NFRzZ204MUg3MGI5TmpJYTduWVdDNmUxQWZ2U0VCZ09lTEVkYlltVEdidzFQeEE3aVg2R0YwVC1iOW1aQndvQ0JObXhwYUNweGZ5bTkwdlB6em9mTHROWUN2czM1X2E3bHpxVnd4b3NUUldVZm4wQ1pwRWhaQUV0dzdfSlp2VDQ2b1hPSGxTbVZ2a2l1TXd5VmtPUEFvSkZ5c3RQcTlfQng5MFppUllwdXFsd0p3cUJrTk1aZ0lOVGNsTUVaSjZPTFpKT2Jkd3VJVTRKZVhmandZM2swdHhqMll4WHPSAeoDQVVfeXFMTVlyM1NraVhNeEItRnNyQmgxYjRoY1ZQcnJBcVI0emVMUnFpQlhhSlNBbF9NX3pyLU1TSUg2Qy11NEloTkJ1blh2U2o5UDMxTC1zN19CVWpuMHo5YTlhc09kNkIxYkhkZ21HamxuM003ak1tV1Q2d1ZSSzJfc1ZLaG9UV1VNLWRFaFVoVE8zWmtxVVVjZE1UNjJSbjdzcXRFbzBtSDN3ZmExWUsycDVhcFBuZHpWbnZBOE9MMjNvdklTLV85Zm9zS1R6eTAtYV9raGhHTkdzOVFhMDJvOWZlanpXSFFtTHNNVnlsU2VTS0pwNWUwdUF4VDdMTmFmSWNFaDkwZ1hEUUE1NWUxX0s2X3IzVF9XVkZBUDRoMkNIb0x2WlV3ajFfc1cwU3diS0NjSU1BRWhyUWtTcUQzWkNUOUNnaTNOTElOc0NOd0pheXFCZlMweE5zZkYxeDQxbFktWkFfYXVua3BTMWRtT0Y0emhMdkVQdlpPVXpaT2VYRVlHOGsxbDc1MTIzX1VySld6Znc5VnZJWGVWQXRDSndOQzFJY0FCU1QxRVh3UnRwc3hDT1JpMThKbHV6WjdmaDc2Uk9MVHFDUkpzdFhmVkF2eDdER3d1RmVVdXVDd2Y5b25SZjFzWEtuaThldw?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-22T02:00:00.000Z",
-     "seen": "2026-12-22T02:09:00.989Z",
-     "impact": "تتبع سعر الصرف يساعد الأفراد والمستثمرين في مصر على تقييم تكاليف التجارة والاستيراد."
     },
     {
      "title": "قبل الشراء.. الذهب عند آخر تراجع ومفاجأة في سعر عيار 21 اليوم الثلاثاء",
@@ -2802,6 +2801,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "أمريكا تعلن عن صفقة بيع أسلحة محتملة مع السعودية.. وتكشف قيمتها ونوع المعدات",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/22/us-announces-possible-arm-sale-saudi-arabia",
+     "source": "CNN بالعربية",
+     "time": "2026-12-22T05:07:32.000Z",
+     "seen": "2026-12-22T05:09:01.271Z"
+    },
+    {
+     "title": "نصائح لجعل احتفالات عيد الميلاد أكثر استدامة دون التخلي عن التقاليد",
+     "url": "https://arabic.euronews.com/2026/12/22/how-to-make-christmas-more-sustainable-without-giving-up-your-favourite-traditions",
+     "source": "يورونيوز",
+     "time": "2026-12-22T05:00:53.000Z",
+     "seen": "2026-12-22T05:09:01.271Z"
+    },
+    {
      "title": "\"عدوان صارخ\".. البرادعي يشن انتقادًا لاذعًا على سياسات أمريكا في إيران وفنزويلا وكوبا",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/22/elbaradei-criticizes-us-policies-in-iran-venezuela-and-cuba",
      "source": "CNN بالعربية",
@@ -2859,13 +2872,6 @@
      "seen": "2026-12-22T03:19:00.932Z"
     },
     {
-     "title": "إيران تعلن \"استهداف منظومة باتريوت\" في الكويت",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/22/irans-irgc-says-it-attacked-us-patriot-missile-defense-system-in-kuwait",
-     "source": "CNN بالعربية",
-     "time": "2026-12-22T02:30:44.000Z",
-     "seen": "2026-12-22T02:39:00.876Z"
-    },
-    {
      "title": "كيم جونغ أون يتعهد بتعزيز الترسانة النووية لكوريا الشمالية",
      "url": "https://www.skynewsarabia.com/world/1912789-%D9%83%D9%8A%D9%85-%D8%AC%D9%88%D9%86%D8%BA-%D8%A3%D9%88%D9%86-%D9%8A%D8%AA%D8%B9%D9%87%D8%AF-%D8%A8%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B1%D8%B3%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D9%84%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9",
      "source": "سكاي نيوز عربية",
@@ -2892,13 +2898,6 @@
      "source": "الجزيرة",
      "time": "2026-12-22T00:22:40.000Z",
      "seen": "2026-12-22T03:39:00.907Z"
-    },
-    {
-     "title": "«كتائب حزب الله» العراقية: عقود الأميركيين في البلاد لن ترى النور",
-     "url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxOWlVlVHBkLUROVkJqTmxfanNpbEJBd19mRUpHeWdqVHdNeUo3OHk0WFVFVllOMlVvNGlrVS1pVG9pWDZHN0Q2Q0NsVl91WGlWRGJxcEFVSkxpX1NCcFYyWjdBR1hnMHNMbkNNMW1OZXltUVZ4aURQZ2lYWE83MmVldnhsSGg1ZzVjNkdDTkxKVkl0SWVncGRma0pvcnIyc01KUVRneUNsOVlfa3V5bndMTWZoUGVuVnI5VGFDYU5UQV9CZUFDNUw3bWNNV3pGWG1ZMW8xQ0ZBd3dtQ0ZoMjAtWDZPVENTRHp3YVpEWTB6bGN4TThQVS1MQ0haMHp6bDJGVWZkSkQtc2J1ZE5naFVHUEZaMXBDUnZlQWhmNG1LdlcyMmdaQ2phNHlzMmpiVmItUnRhZ09uUmJiV1ZBeE1lbHc2MGtXM1k0QXp3VDJiTm56QkdMVFZBa1lqZklGVzd5OHhNVVNkMGtaMDhVWUxXRjZ4M01EaWN4QkV3QkxTTHdIdU94Z0lMSmpLOFdJa3ViRHpNNG03YUdyZXVCTGRtQjNJdnBXUUJlRTR0NVRvSDdJZ3k5QjlqYlBkeGp2MGg2WmpHUEItTGtSLUpnQ1NEN243MFl6ZTVnUjJEdC1jd2R0Z3FKZFdhbWdPZXIzbjZoWFlUT3h6UzFGaHZuNEEtS3ZWS3dtb3loMFNIMG1JelN0Sm51dUNxVHhNRnBFZlA0c01OelNmWExLZEVZVW1rd0ZHdXEtSXVsSW1RVmV4SnNRQzVZeTQ0SGhzZXpFVS1JOTBvTFFsMUFkeXliSkYyeWlzTDlfUVUzT3hjR0gyWTNnUldCQWw0NldvVnM5SktTTUp3N1ZPRlBYUFNQSlBKN0RBLU1NVjFZOGlnRE1MT3l4WlVuYm5QeVB2N1hzdnhIa0xB?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-21T23:52:30.000Z",
-     "seen": "2026-12-22T02:29:01.214Z"
     }
    ]
   },
@@ -3081,6 +3080,13 @@
      "seen": "2026-12-21T23:27:35.832Z"
     },
     {
+     "title": "أفشة يحسم مصيره مع الأهلي ويعلن قراره النهائي (تفاصيل)",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Qb1ZCcEhLU0NnV21YM0tudkxaX1QzSmVybTBUbUdTN1VhNXBpMGJsdVhtT2o2SFNDc0pvb09rd3lrYXBvRkNxWUYzNjREYmpSSVN5aW5GM09PZXBpcHhr?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-21T21:31:00.000Z",
+     "seen": "2026-12-22T05:09:01.271Z"
+    },
+    {
      "title": "جدول مباريات اليوم الثلاثاء 22 ديسمبر 2026 .. القنوات الناقلة والمعلقين",
      "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxQZGhoME81ekRBY0VXS1d0YjJfZjNDbE9jUlh6YURJYkQ5am5IWG1pVmtXR0xfUFR1R1otUmNydHdnVHRLVWhGUU1zMEhuOGd4RV9TMS11b0JkQ0NHSTdsU0xhemtuZVpsTzl4dXlPQnQ2MjdtT3JjY0tNSlR2N08tOHAxcFI4bHdibjZNNnNlX1V6d0V1NmpMenQzSF9ITm5uUFpoRnZNRUlpU1F1MG0xb3ZrcFBhc2oya21CMWNNS1BZVE1pSDgwWEVjR1FQSDh2TWh4aTQ3NGhEOXVVdXpyTlhqSVNTRzdJdERFRS1zblV1UzhxQUl5MVVTQVEyMHplOTNmYWJfYnc3TVhRVUpHajJXa19SYjd6SGVQY0dpZnhMbWRFQXJMZXBKMmJIa2syTnlrN0ctOTgyVi14X1lTTTdrRVN2eGRoU1NLUng4V19Dbkc0RTFqWlotZ3U5bkliS20wdmVsWFJXYzFYTzVNcGxId25YdmpnMkFxY2pQMWRNVTVBc25aMkU4bFBSY2NsbDdUZWdJVE5PUDZrN09rcng4eHg4elhBa0FlQ3FjRnBwcFdVTGItUlgzNW85YWVTVG5sdGs5R25GS2ZGdHpDeE00clZ5WmxlVXhjb3QydWg0aDNlQ1JCSlhkSUp6eFVjaWhxM3U2Z1VaaXFWOTBBTGNkRkRtUzF6U0cxUkhCWHQwdDJxV1lNY3Q5WmFPT1hpU1lLNG1JSHhUZmtLY3dYNDVfTW1IVmpCMDVXanpn?oc=5",
      "source": "Goal.com",
@@ -3100,13 +3106,6 @@
      "source": "يلاكورة",
      "time": "2026-12-21T20:01:00.000Z",
      "seen": "2026-12-22T04:09:01.276Z"
-    },
-    {
-     "title": "طرابزون يسقط ضد كوجالي 1-0 بمشاركة محمد صلاح في الدوري التركي.. فيديو",
-     "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNNFVxTzJOMzgzd0x0cDRmazVNWGUwOS1wUVlQZUNYX2pMZXRJdzJsdlE5eHJZVGFVVEdHSFM5VFNyUWtsV1dvVktLZkdiai1vVnlNTzRSM2NaNnJPTnlMSnN0VE45TGM5Q2NETmxVbjJVNDllbmwzU2tadDZJdHBEWF96MEZ5b3dpbjVpMWtQSkJsTHdaOVV1ajNLNmFUSVQ2R1hiMHhoQ3FqY1lzWGE4eFFhSmNBaHltZEdaS0dPS19SR1JKM1dybkZzeEhtQ2hWT3dXVHJ1dWpJS1BaX29qTHN2dFVOdEhPRjVsNFV3eGFzUm9MbW1Ibl9tSDhxWktUR09WN2NTSjR3VVZ1TTVuSk4yUWwyRHR6aUVhdFdzZnlvMGwzNjNhd3BmUThOM1dJVUxWaFRER0d4SlVmSWFsVmpNNlJUWTdURXZCSlN2eHlFWkJCeV9jX3Z1bjhWYW1YdGJFdTJZeHJiOGJkQkZnT3VVUDdKb2xvYmkzS1Nob3hHUF9KalZYc1lB0gGEA0FVX3lxTE1STlBPbWFNdkQ5WHBNazd5UVlzMDg3NHJYTWZiQkIwUXhZekRIYk1zWVRFVXljSE1DUDVUMHk4dXAwRFprWFdGZjFRckZsR0xkeTlLZUxEa2VnTE5vVVphUFFjbDVYcUFNYV93UU14U3E2dzNidEhPbEZ6VHN0dDBFX004bHNING1YZlMyNjltWS1VcXBrNmZTNHA1M2czS0thU1V1cGVvc2NGZHZpWm5ZZ2I5QkFiVjNHT1ZtaEJGVHo4ZW02anM0bVpnSWlsM01qS1NBTTVkT191UnhsR3V0ZE9lRW00RTdpTzBxTW9fMnhHUUk4NXBaa3MtYmVVYUNqQ3FVU01raDB4R2hON0xQTU1TLXhCTnlOaFFzNXpIZTBoU29xSzhrUkVvUVk0OU04SU1NTXZTckIzeGdzbHQwMzRQeWxRSUhUc3ktc3JUN25TRzBicGhBYnBmR21RWW9STVNGSjEtX256Z250Z0NkdjZweXlRSFdJZ3lBUm1nSWZ3OE4?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-21T19:19:00.000Z",
-     "seen": "2026-12-21T20:17:34.435Z"
     }
    ],
    "ai": false
