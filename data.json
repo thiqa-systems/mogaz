@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:39:00.907Z",
+ "updated": "2026-12-22T03:49:00.848Z",
  "minute": [
   "تشهد الأسواق المحلية في مصر استقراراً في أسعار الذهب والدولار، بالتوازي مع مناقشات حول آليات جديدة وتنظيمية لضبط السوق العقاري وتكلفة التمويل.",
   "على المستوى العالمي، أقر الكونغرس الأمريكي قيوداً على تصدير رقائق الذكاء الاصطناعي، إلى جانب إعلان إطلاق ونماذج جديدة من شركات التكنولوجيا.",
@@ -10,7 +10,9 @@
   "at": "2026-12-22T03:29:00.570Z",
   "model": "gemini-3.6-flash",
   "key": 5,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-22T03:49:00.848Z"
  },
  "markets": [
   {
@@ -19,10 +21,10 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 53.93,
-   "change": null,
-   "asOf": "2026-12-22T00:02:31.000Z",
-   "source": "ExchangeRate-API"
+   "value": 53.87,
+   "change": 2.36,
+   "asOf": "2026-12-22T03:46:18.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5492,
-   "change": null,
-   "asOf": "2026-12-22T03:39:06Z",
+   "value": 5508,
+   "change": 2.32,
+   "asOf": "2026-12-22T03:39:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6270,
-   "change": null,
-   "asOf": "2026-12-22T03:39:06Z",
+   "value": 6288,
+   "change": 2.32,
+   "asOf": "2026-12-22T03:39:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4707,
-   "change": null,
-   "asOf": "2026-12-22T03:39:06Z",
+   "value": 4721,
+   "change": 2.32,
+   "asOf": "2026-12-22T03:39:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43935,
-   "change": null,
-   "asOf": "2026-12-22T03:39:06Z",
+   "value": 44062,
+   "change": 2.32,
+   "asOf": "2026-12-22T03:39:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,29 +74,29 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3620,
-   "change": null,
-   "asOf": "2026-12-22T03:39:06Z",
-   "source": "gold-api.com"
+   "value": 3634,
+   "change": -0.04,
+   "asOf": "2026-12-22T03:39:02.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "euregp",
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 57.7,
-   "change": null,
-   "asOf": "2026-12-22T00:02:31.000Z",
-   "source": "ExchangeRate-API"
+   "value": 57.62,
+   "change": 2.51,
+   "asOf": "2026-12-22T03:48:09.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "saregp",
    "name": "الريال السعودي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.38,
-   "change": null,
-   "asOf": "2026-12-22T00:02:31.000Z",
+   "value": 14.37,
+   "change": 2.36,
+   "asOf": "2026-12-22T03:46:18.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -102,9 +104,9 @@
    "name": "الدرهم الإماراتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.69,
-   "change": null,
-   "asOf": "2026-12-22T00:02:31.000Z",
+   "value": 14.67,
+   "change": 2.36,
+   "asOf": "2026-12-22T03:46:18.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -112,9 +114,9 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 173.11,
-   "change": null,
-   "asOf": "2026-12-22T00:02:31.000Z",
+   "value": 172.91,
+   "change": 2.36,
+   "asOf": "2026-12-22T03:46:18.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -122,10 +124,10 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 68.92,
-   "change": null,
-   "asOf": "2026-12-22T00:02:31.000Z",
-   "source": "ExchangeRate-API"
+   "value": 68.78,
+   "change": 2.24,
+   "asOf": "2026-12-22T03:48:09.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "egx30",
@@ -136,19 +138,17 @@
    "value": 50414,
    "change": 0.22,
    "asOf": "2026-12-21T12:25:07.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "source": "Yahoo Finance"
   },
   {
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0691,
-   "change": 0.1,
-   "asOf": "2026-12-22T03:29:09.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "value": 1.0688,
+   "change": 0.07,
+   "asOf": "2026-12-22T03:48:09.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "brent",
@@ -156,11 +156,10 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.39,
-   "change": -2.45,
-   "asOf": "2026-12-22T03:16:05.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "value": 88.22,
+   "change": -2.64,
+   "asOf": "2026-12-22T03:38:52.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
@@ -170,8 +169,7 @@
    "value": 7349,
    "change": 0.66,
    "asOf": "2026-12-21T21:43:54.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "source": "Yahoo Finance"
   },
   {
    "id": "btc",
@@ -179,10 +177,10 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45623,
-   "change": -0.05,
-   "asOf": "2026-12-22T03:39:20.687Z",
-   "source": "CoinGecko"
+   "value": 45751,
+   "change": -1.41,
+   "asOf": "2026-12-22T03:49:03.000Z",
+   "source": "Yahoo Finance"
   }
  ],
  "indicators": [
@@ -1359,7 +1357,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-22T03:19:00.932Z",
+  "at": "2026-12-22T03:49:00.848Z",
   "items": [
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
@@ -2260,7 +2258,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-22T03:19:00.932Z",
+   "at": "2026-12-22T03:49:00.848Z",
    "arabic": 51,
    "total": 201,
    "errors": []
@@ -2271,6 +2269,13 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "شبورة كثيفة وأمطار تضرب هذه المناطق، الأرصاد تعلن الظواهر الجوية المتوقعة اليوم",
+     "url": "https://www.vetogate.com/5796314",
+     "source": "فيتو",
+     "time": "2026-12-22T04:44:14.000Z",
+     "seen": "2026-12-22T03:49:00.848Z"
+    },
     {
      "title": "العمل لا يتوقف مساءً.. رئيس مدينة الأقصر يتفقد حملات النظافة في سيالة بدران والكورنيش",
      "url": "https://www.cairo24.com/2551925",
@@ -2308,11 +2313,11 @@
      "impact": "يهم سكان المناطق التأثرة بمدينة الشروق لتنظيم احتياجاتهم اليومية وأعمالهم خلال ساعات الانقطاع."
     },
     {
-     "title": "رئيس الوزراء الإسرائيلي يفوض وزير الدفاع بمهامه خلال زيارته إلى الولايات المتحدة",
-     "url": "https://www.vetogate.com/5796362",
-     "source": "فيتو",
-     "time": "2026-12-22T04:11:17.000Z",
-     "seen": "2026-12-22T03:19:00.932Z"
+     "title": "شبانة: محمد هاني جدد عقده مع الأهلي لمدة 3 سنوات.. والإعلان الرسمي خلال ساعات",
+     "url": "https://www.elbalad.news/7227401",
+     "source": "صدى البلد",
+     "time": "2026-12-22T03:44:17.000Z",
+     "seen": "2026-12-22T03:49:00.848Z"
     },
     {
      "title": "المغرب يرفض عودتهم.. 4 آلاف طفل مهاجر عالقون في سبتة الإسبانية",
@@ -2327,13 +2332,6 @@
      "source": "صدى البلد",
      "time": "2026-12-22T03:20:08.000Z",
      "seen": "2026-12-22T03:29:00.570Z"
-    },
-    {
-     "title": "فاتورة الكهرباء مرتفعة رغم عدم تشغيل أجهزة كثيرة.. 7 أسباب خفية",
-     "url": "https://www.elbalad.news/7227309",
-     "source": "صدى البلد",
-     "time": "2026-12-22T03:15:00.000Z",
-     "seen": "2026-12-22T03:19:00.932Z"
     },
     {
      "title": "«الصحة» تقدم روشتة شتوية للوقاية من موجات البرد الشديدة",
@@ -2376,6 +2374,21 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "اعرف وصل لكام.. سعر الدولار اليوم 22 ديسمبر 2026 في مصر",
+     "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOVU52TjVpSmh3Mkxaa3B5LTRpODJPaTBaZGlrT1pkbS1BaHU3UlNYT081NGEta0trT01tRUJGb0tfbmNEa3VKaFh1NnItNGtfUUpOWjJSS2Q3WExSZl9jVVlZQUNjd2VvUzd6QV9OUmVMZVFXbUliV1dKZnV0VWlBQk1ZUTVSWG5PLWFpb3FrWjhJVHJnQm9uZ0RSOHd3eWI3MVFPT05ucTFBTTYtWXJISEhid2lmUGpvZmU3czNSSWo4RnhlSFNuNWZqUlVDZ3FOTVBfd3d5X3BPb1BqanJZejhoYzY1Y2NYQ3pydWNSa19ReGYwY3RHY1JRbkZUcWhFMl9rd2ljaThxZHd0TXR3RHAwS3ptcmprZlJjU0FMMnZoRy1jQ2pKTGlMUVJJWTVuclRpQV9YYUhnd3ZEcjNkbi1weUx0dDFWTzExeHFqMkZVeE40cUo0M2NMT2FBV2N0QUVHOVhKYVZHLVROS1ZacExYT2xkNFRGVi10ZG50MVVZQVdIdVd2SzB4X1FnRms?oc=5",
+     "source": "مبتدا",
+     "time": "2026-12-22T03:47:02.000Z",
+     "seen": "2026-12-22T03:49:00.848Z"
+    },
+    {
+     "title": "الحرس الثوري الإيراني يعلن مهاجمة \"منظومة باتريوت أمريكية\" في الكويت",
+     "url": "https://www.bbc.com/arabic/articles/cqrmmwlj9jvlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-22T03:38:38.000Z",
+     "seen": "2026-12-21T15:05:16.896Z",
+     "impact": "قد يؤدي ارتفاع أسعار النفط عالمياً إلى زيادة تكاليف الشحن وتأثر أسعار بعض المنتجات محلياً."
+    },
     {
      "title": "تراجع محدود عالميًا.. سعر الذهب اليوم الثلاثاء 22 ديسمبر",
      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQVGxjVDRKNUdRdkxUWUtxTDJtTmlqWWNpWFkzak1WMHlDTm5xd0JxUEo0UG9aMnJ0ZWJtUDl2YWpLdHJBMGxtUDRFcC1qWU9nWEl2Nk9HRjNKTmlSZUtYV1pDSUFpdTlveDdrV28tNHphY0Y3QkZqZUVhV2NCSUNadTBUZ3UtaHpBaVB6LWJRUDB5Q1RDWWpfeVNCaGkwS2JwMEtPaHZUbFo1OVY1X0thZVE5bjZNaEdzc1BmQVFPcEJ0dVByUnpEazM4V2pWMHphOXJqUTFLTFJGanhnU1V6dGlhS0llUndDUlRYcUsyMTk5Nm5HdlZIUU1yS21kV0xoTTRTUzFIckswcFBDc08xQmxQMDFJb284Ykt5YjVUbTJwUTM2YzM3aTlIQnRjRWMxVUtXdUFyZzZiNDBJUVVqdFRKSTloMEQ5d196Q3kyOHprXzFWbkVoNy0tV29ZbDI3bGV4X1BiTzl5X2ZSVmdpUnJ2N0o2QUU?oc=5",
@@ -2422,14 +2435,6 @@
      "seen": "2026-12-22T01:49:00.776Z"
     },
     {
-     "title": "استهداف سفينتين في مضيق هرمز وأسعار النفط ترتفع وسط مخاوف من اضطراب الإمدادات",
-     "url": "https://www.bbc.com/arabic/articles/cqrmmwlj9jvlo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-22T01:04:03.000Z",
-     "seen": "2026-12-21T15:05:16.896Z",
-     "impact": "قد يؤدي ارتفاع أسعار النفط عالمياً إلى زيادة تكاليف الشحن وتأثر أسعار بعض المنتجات محلياً."
-    },
-    {
      "title": "سعر جرام الذهب اليوم في مصر الثلاثاء 22 ديسمبر 2026",
      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxObUZmdGRiWVlTalJoOXZuUnBzQ3ZncUVlRVRaWGl0bkZlSkJuWUVqb3dONm93MTVOeVhVS2RZd2t1cm1hYVI0SDdubmx0cDVESjF4MWoxYjJIMGdNSWkxZEtLMzZQSHVrY2JBOXhoNzhVTHp3UG5hVVB2MzV2bUx2WXh0TDQyQkVYZ0xjNjhENHY2NEhRcVNMT2tnQUtnaTZOTXVWWFdFQzRISERmUEdqTktMcmowLWZuME43cTNTNVBnRG5kRnBRLUVmQVEzTnByYXlWVC1ZS2twYWUzQjJ6Q2h2REg1eW9scDRuUkNXZWtPb2xUd2NRWnBfMVI4TnpTb1FIUnVpdjZOOWI5eE9ETktYZTlWWVluMjBGekQ3bEZ6Z2NxVlk0VnZMMklBazhvcGFhNXhjeEFPVVNiZ29JSDBFLVZSRDZOa18zRkFZTUdicFJBSzFqRG1MeW10MHZ3M0xxYXJCTWVob1ZIOUFBQmxzY0d3cnhuWVoyaWNfRGFHaUNQb3diV25Gc2VMV2fSAYoDQVVfeXFMTU1RQzJWMktvMUxFQVdXSm90MzVLUmhFREpOVzhTcDZCV0N5QVhPTDI2V0JqMTRwYnhkcm1oZVZnRVZnd2pDYTVLVkJkdDE1amVxZFVYbkFDNGpqNi1od1U1aHJPeGhURzVEbk40YUtYR1F2WTNEVDY0b252cFlwSTRzZXk2a3FySF9Dd1J6RFhkRkxmOXd3TnZoUEdsTWxvaFlEYVFfYV9xLUlVS0RGVzZZMW5feDcycGdjenVrc0dwbFhfNkRrTzU2dVhpc2hrV3hQYXVZNDF0Ql8zTGFldWp6bWoxdzN0VDhneHdoYXVmVjExNUpBMU9FMFlYSGNJaWJhanZjVzQ5T1FOQndGMWFRal9nU2ZxTzRTMHdzRGtOTjdPQTF2NUdLNEJGVEZXWHVtU3hOd3ltMEppSWRxcXRiSHdUNjc2THR2ZUhINlZNNkVKRDU4aDM1RW9xSTdabXVscnctcFctT25Nc0lXLTY5V2RyRnhQZnJUVHRpbzlXdkktYUtUSFUwUQ?oc=5",
      "source": "اليوم السابع",
@@ -2470,13 +2475,6 @@
      "url": "https://alborsaanews.com/2026/12/22/2015127",
      "source": "البورصة",
      "time": "2026-12-21T22:07:12.000Z",
-     "seen": "2026-12-21T22:37:35.228Z"
-    },
-    {
-     "title": "“صندوق النقد”: تزايد الديون يدفع أسعار الفائدة طويلة الأجل للصعود",
-     "url": "https://alborsaanews.com/2026/12/22/2015251",
-     "source": "البورصة",
-     "time": "2026-12-21T22:00:10.000Z",
      "seen": "2026-12-21T22:37:35.228Z"
     }
    ]
@@ -2912,6 +2910,13 @@
    "title": "تكنولوجيا",
    "items": [
     {
+     "title": "سوريا في 2026.. كيف تغيّر المشهد التقني؟",
+     "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d9%85%d8%b4%d9%87%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%86%d9%8a-%d9%81%d9%8a-%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-2026/",
+     "source": "البوابة العربية للأخبار التقنية",
+     "time": "2026-12-22T03:44:10.000Z",
+     "seen": "2026-12-22T03:49:00.848Z"
+    },
+    {
      "title": "دراسة تكشف إضافة فاكهة إلى الخبز تجعله أكثر صحة",
      "url": "https://www.skynewsarabia.com/technology/1912791-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%A5%D8%B6%D8%A7%D9%81%D8%A9-%D9%81%D8%A7%D9%83%D9%87%D8%A9-%D8%A7%D9%84%D8%AE%D8%A8%D8%B2-%D8%AA%D8%AC%D8%B9%D9%84%D9%87-%D8%B5%D8%AD%D8%A9",
      "source": "سكاي نيوز عربية",
@@ -2938,14 +2943,6 @@
      "source": "البوابة العربية للأخبار التقنية",
      "time": "2026-12-21T23:04:54.000Z",
      "seen": "2026-12-22T00:19:01.242Z"
-    },
-    {
-     "title": "الكونغرس يقرّ قيودًا على تصدير رقاقات الذكاء الاصطناعي واستخدامها عبر السحابة",
-     "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d9%88%d9%82%d9%8a%d9%88%d8%af-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
-     "source": "البوابة العربية للأخبار التقنية",
-     "time": "2026-12-21T23:03:36.000Z",
-     "seen": "2026-12-22T00:19:01.242Z",
-     "impact": "قد ينعكس على مدى توفر تقنيات الذكاء الاصطناعي والخدمات السحابية وتكلفتها للشركات التكنولوجية."
     },
     {
      "title": "الجيش الكويتي يتصدى لهجمات صاروخية ومسيرات",
@@ -3024,6 +3021,13 @@
      "seen": "2026-12-21T23:17:35.803Z"
     },
     {
+     "title": "الرياضية: إنييجو مارتينيز يغيب عن نهائي السوبر السعودي",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mYVgyWlRWSmRCVEl4WTVfRnhyTlJ4bVhfOGtDSU1GdlNLUDVuRHJleWxONktVWkFOOGJtOU1neUZtUzVVV0lrOGVwWlk3eEJ00gHQA0FVX3lxTFBiT1BxMlVmSzAxakQyYXhfN1lrSGJzMTRoRWZ3VzRoZEhuNU41aUE1djlLLTBvckxLSHhPcndzTlB6RHdOQXlUajZFc0lZakY5OVlsZmU1dkJyZzNwNTRHY0FtRmJtcHlWT0J3akY2ZmFNcGFMdVd0ZUZhYkwwVVBmczFPeTZrcTQ2MzlFMDAzR2pfODVWNk9Ma21iY0plWEM0TlJEVjFPdVhIX0doMVpPUWhlQ1p2WHI3ekdnNjRaMW5EVmh5eHJlXzN5czVnNTFveFQ4cTNWQmp3ZS1aVXdrM3UxQ3dxVGdRclBibURSaEVqYXdIS09HUDV6ZGVtMThFMmhUX0dCdndnd1B6ci1XT0dETVE5SkczdVVsUEEzN0NjVV9IQ1ZpY3h6OUFjM2pKbGVQWkYxUXRHUUF0YmZqZjRmTGVjZzhiWlUySS12Zk1sbmZVZUlpWEgzRWozSUFiaHJ1OG1JWHpsdnk1RWNjNG9BUVpjMFdra1lRdGt1alJxcm52dkJTcEwwYmZocEpseEZiS1hVTWNha0NvQTRpc3BDVldqSlVIcDFxUUZnd0oyTGJEcW9wMHoxNGRPZ0x1SWx4cXhYZHE2ZV9jM01I?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-21T22:49:00.000Z",
+     "seen": "2026-12-22T03:49:00.848Z"
+    },
+    {
      "title": "جلست مع فتوح؟ طارق يحيى يفاجئ سيف زاهر بسؤال عن فتوح على الهواء مباشرة.. والأخير يرد: اتصل عاتبني",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SQVNMelBmR1lXUkZyNlpNM3JCOXhGMDlZMmpEV2xtbWEzb3BLUmg1MmpER1R1MFczNW0zaXhpZ3dhenpLSUxxVkNHbkpnQWZUZDJuNU5ORGJOLVpheGFJ?oc=5",
      "source": "المصري اليوم",
@@ -3094,13 +3098,6 @@
      "seen": "2026-12-21T21:47:34.875Z"
     },
     {
-     "title": "واتكينز: لا أرغب في العودة إلى الدوري الإنجليزي",
-     "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQckdCQlkyaVBvcDRCVXlLc1IzbHl4eENzZ3ZVb3BLSE5WbHNqU09OQzAyV0poN29VZVhKdTh4eThDVmtVQy1JTnZyRFI4RnRFUHhfU2VNdDdrdVppSlFia1FoM3M3dmdDQUc2Ym5WWGdEcGktbkhCMDVDTEl6eFh0TzVOZElBNHpHRHEwV1l3TnMxbnhfa1diak9walJoNlg3NGRqOU5Yb21iSDJDNlo1TVVuUGNhZjVxdkFUZ3BFRmNqd29jU09FT1NzRklvbjhqandXa3ROLU5IdW4zbnRHMWgtTG9MVmF6QmRYRWVNSjVhdUJrNGdyVEVXSjN6QUlhNFBrU2poVjNjVUt4UWJnMDJBODBVTHBHQlFoNHJrSThVaTNUNFVoakltTDZBOUxNb1Vqci1PUXYtSTFpNVlHYjVRUWZweWN6NjNMM3g1aEtWeVBIRlByUFBaUjBvcFA3SjhGZHdGWnAwUnNOWWZHZnVJNDlWSTBoUEJBdjNLYWNUcFFLcWg5NFZsVjBFVzlpQjAw0gGYA0FVX3lxTFA1aGt3Vmo2aVR3ZkdpU21WY19zUG5WbkR5aHJqbVcwS1cwM05KZTNzZGs3cXpQQktwMXJwaG92T3Q2MkhmWkQ5b05rVUZCaGNBcnNMcUFLVV9MRjBPa1NiWHRMam5zdHhPQ0JXeFBhQWtUblVwVllJNWFhM0s0em1KU3BleGRxNWdDNkV3SzM4a2VXdmtEYkhxSktRTHNpRGJmWGQ3NDE2VXFlMGE0M1ozOTNvYTA3N0FqRF9qbnJ0VjFBRzlRUlpBZW81SnNsQV9yQzRLdE1Fc1hZYUdlcFc0VExUb2VKQ2lXZDlTaWhLaGJTZzZkRnBsUFI4Y0hERkloeS1lUVRvXzEyaG9kNzlBSFd2RzdKVXJ6dmdJeVZZUVo4WHNaczBqMEpaY21Idm54eWI2Nzd4d1lIS0NOdmRNNl9zVm5tT0xIQW92bmh4NGRIVWthX1BoVkJkVGNTS0VYcVlzWWNGNlhTeUdrNVhXc2QxWUFrbUoxRlJIenVXS1hGMW90SlQtU1lUNlVGMG1CYVdXZmpUVg?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-21T19:04:00.000Z",
-     "seen": "2026-12-21T21:47:34.875Z"
-    },
-    {
      "title": "اتحاد الكرة يستقر على إقامة مباراتى نصف النهائى للسوبر المصرى يوم 27 يناير فى قطر",
      "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxNMUtzLTVkRFBqYU9VWWZSUHlmM1J1TVpmYk56U2NVTFdMNzBVZ0t0a09KQ0ZXVWdnMVh6N2VkSFUzc0k1ZV8wNzdjM1pIMGVTYVdoam9xWmxIaDRxRHJrOEtvcHE5ajdsRjFNTW1DQkVQT0E4UTdVa2ozRXBOLUZMQTk2eEQ2YjlkeldjQkNTVEh4enkxM1ltcjhGZGsyTXFYZmFRNzdJLTc3bUxmaXpnZDl3X1o2QlZzMTRrSGNSUEpfVVRYSlhmaDJoQ1o3ajB4aENYS04zOTJmU2hTUks3aUk1Q0pfbkNfYS1WQ3dleXBDajJyNjdWeUVTWTc0aUx4bUhCX0Y3UkJfWFZ5aUNZTTdYb0R5c2ZpV2VkbVBpTk9tLVhxbVptVzJSLVR1QUgzVGx3UldpX19fWHdNWEdsd2tpc2NmRHlXS0xSbF9vWWN1Y2xXOWRnZnoyZFhxZk5yRnJKWFhLR0tYU2ZzT1pjTFlVaVFSQmFWUEtPeGt1QnNjNC1XRFFHSWxhQU1sUlVKVWJBUDVYVGlWSnNzaG1RZGFKWGxmRXl0U3J3STZLOHNyRnhYNWwxMTQxNGd4OC1fR1pKOVpaZUJfamFPdGwtOFh5c3lsNEIwcmMxcGtRaU1IX2pnckZBME53TzF5VEwySE14WUxsaERqdUJYa2k4dnQ0d0tQNjTSAYIEQVVfeXFMTzRIakhhQUNoejBNMDNEUHhTQVFRNjVoMEFZRUE2ckJpT2tFbHFjZnRjWHdzcjFNejBUYXFYaHJ4dkFHdGJtN3RBRlhxRERpZjZiaHRYWnlyeEFuUV9BZ1BXRnBhMU1IblZlOHRfZjhzUmd6TDhCYnRiMTY1SXdKcE5tLWtCdDE5LWYwajkwclBKX1R0RlJCWHRyWUdqNjZiZTJ3MlRyaklhWlQyXzM3WnZSY2pOdVYyUmNTeUI1LWp2Yjh3Vm5nQVBEd0FGc0RRZEROTUVaaW15S0RBQkV5VTdYbUpIRHpObkU0R3JoV1Ixc0c1MWUta1JQd1V0WlE0aWw4dzRFeEFQcUdqbkZZSE1oNUp3TnZ2MXg5d0xQbDNjV1VJU1lWTGkzRTN6NE1lb0hrTWk4RDZyemVDTThGY053N0RwZk45OXltYnR0QmR4aHJHX2ZWbzJXQVUwLXZmTVRBU2pPWUltdUZwS09hT1BUeUVFbnZoZXY2RUpGZWptUkotZEhTMm8xNkw0bnE3RW1lSVhka1d2R3djQWIzRnBCdGl1ZFhwcy1zb21HRnZ0NHNiQ1lDSXluRDVnVjluTlN0S0pmUVgtai1JNGU0RHhsTUV1Z0lmb0wxR01naG1pcWV4MmxTOWZBN21fUDZMaG9KQTNwQ2pYSGpfTDh0cF93dw?oc=5",
      "source": "اليوم السابع",
@@ -3118,17 +3115,6 @@
    "ai": false
   }
  ],
- "failed": [
-  {
-   "section": "economy",
-   "feed": "البورصة",
-   "error": "The operation was aborted due to timeout"
-  }
- ],
- "marketErrors": [
-  "brent: HTTP 429",
-  "egx30: HTTP 429",
-  "sp500: HTTP 429",
-  "eurusd: HTTP 429"
- ]
+ "failed": [],
+ "marketErrors": []
 }
