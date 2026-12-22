@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:20:32.210Z",
+ "updated": "2026-12-22T10:30:32.114Z",
  "minute": [
   "شهد سعر صرف الدولار تراجعاً مقابل الجنيه المصري خلال تعاملات منتصف اليوم.",
   "قامت مصر بحصر أصول بقيمة 50 مليار جنيه لصالح صندوق عقاري حكومي مرتقب في عام 2027، بالتوازي مع تقديم المطورين تسهيلات لتحفيز المبيعات.",
@@ -10,7 +10,9 @@
   "at": "2026-12-22T10:10:31.516Z",
   "model": "gemini-3.8-flash",
   "key": 5,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.8-flash key3: HTTP 503; gemini-3.8-flash key4: The operation was aborted due to timeout; gemini-3.8-flash key5: HTTP 503; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-22T10:30:32.114Z"
  },
  "markets": [
   {
@@ -19,10 +21,10 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 53.76,
-   "change": 2.16,
-   "asOf": "2026-12-22T10:20:21.000Z",
-   "source": "Yahoo Finance"
+   "value": 53.93,
+   "change": null,
+   "asOf": "2026-12-22T00:02:31.000Z",
+   "source": "ExchangeRate-API"
   },
   {
    "id": "gold21",
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5448,
-   "change": 1.21,
-   "asOf": "2026-12-22T10:10:47.000Z",
+   "value": 5442,
+   "change": null,
+   "asOf": "2026-12-22T10:32:06Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6220,
-   "change": 1.21,
-   "asOf": "2026-12-22T10:10:47.000Z",
+   "value": 6213,
+   "change": null,
+   "asOf": "2026-12-22T10:32:06Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4670,
-   "change": 1.21,
-   "asOf": "2026-12-22T10:10:47.000Z",
+   "value": 4664,
+   "change": null,
+   "asOf": "2026-12-22T10:32:06Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43583,
-   "change": 1.21,
-   "asOf": "2026-12-22T10:10:47.000Z",
+   "value": 43535,
+   "change": null,
+   "asOf": "2026-12-22T10:32:06Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,29 +74,29 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3602,
-   "change": -0.93,
-   "asOf": "2026-12-22T10:10:47.000Z",
-   "source": "Yahoo Finance"
+   "value": 3587,
+   "change": null,
+   "asOf": "2026-12-22T10:32:06Z",
+   "source": "gold-api.com"
   },
   {
    "id": "euregp",
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 57.65,
-   "change": 2.57,
-   "asOf": "2026-12-22T10:18:07.000Z",
-   "source": "Yahoo Finance"
+   "value": 57.7,
+   "change": null,
+   "asOf": "2026-12-22T00:02:31.000Z",
+   "source": "ExchangeRate-API"
   },
   {
    "id": "saregp",
    "name": "الريال السعودي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.34,
-   "change": 2.16,
-   "asOf": "2026-12-22T10:20:21.000Z",
+   "value": 14.38,
+   "change": null,
+   "asOf": "2026-12-22T00:02:31.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -102,9 +104,9 @@
    "name": "الدرهم الإماراتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.64,
-   "change": 2.16,
-   "asOf": "2026-12-22T10:20:21.000Z",
+   "value": 14.69,
+   "change": null,
+   "asOf": "2026-12-22T00:02:31.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -112,9 +114,9 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 172.56,
-   "change": 2.16,
-   "asOf": "2026-12-22T10:20:21.000Z",
+   "value": 173.11,
+   "change": null,
+   "asOf": "2026-12-22T00:02:31.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -122,10 +124,10 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 68.77,
-   "change": 2.23,
-   "asOf": "2026-12-22T10:18:07.000Z",
-   "source": "Yahoo Finance"
+   "value": 68.92,
+   "change": null,
+   "asOf": "2026-12-22T00:02:31.000Z",
+   "source": "ExchangeRate-API"
   },
   {
    "id": "egx30",
@@ -136,7 +138,8 @@
    "value": 50644,
    "change": 0.46,
    "asOf": "2026-12-22T10:05:48.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "eurusd",
@@ -146,7 +149,8 @@
    "value": 1.0715,
    "change": 0.32,
    "asOf": "2026-12-22T10:20:07.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "brent",
@@ -157,7 +161,8 @@
    "value": 89.63,
    "change": -1.08,
    "asOf": "2026-12-22T10:10:45.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "sp500",
@@ -167,7 +172,8 @@
    "value": 7349,
    "change": 0.66,
    "asOf": "2026-12-21T21:43:54.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "btc",
@@ -175,10 +181,10 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 45290,
-   "change": 0.68,
-   "asOf": "2026-12-22T10:20:45.000Z",
-   "source": "Yahoo Finance"
+   "value": 45415,
+   "change": 0.59,
+   "asOf": "2026-12-22T10:32:28.095Z",
+   "source": "CoinGecko"
   }
  ],
  "indicators": [
@@ -429,6 +435,12 @@
     20809
    ],
    "1fulqay": [
+    20809
+   ],
+   "6ylpkz": [
+    20809
+   ],
+   "pht8xv": [
     20809
    ],
    "1n6q241": [
@@ -1377,7 +1389,7 @@
     "n": 1
    }
   ],
-  "total": 286,
+  "total": 288,
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
@@ -2294,45 +2306,45 @@
    "title": "مصر",
    "items": [
     {
+     "title": "الزمالك يختتم تدريباته اليوم استعدادًا لمواجهة طلائع الجيش بالدوري",
+     "url": "https://www.elbalad.news/7227698",
+     "source": "صدى البلد",
+     "time": "2026-12-22T10:28:20.000Z",
+     "seen": "2026-12-22T10:30:32.114Z"
+    },
+    {
+     "title": "رئيس جامعة الأزهر: مواجهة التطرف تبدأ بتحصين العقول وتصحيح المفاهيم",
+     "url": "https://www.elbalad.news/7227697",
+     "source": "صدى البلد",
+     "time": "2026-12-22T10:27:40.000Z",
+     "seen": "2026-12-22T10:30:32.114Z"
+    },
+    {
+     "title": "موقف زيزو من الرحيل عن الأهلي في يناير .. تفاصيل",
+     "url": "https://www.elbalad.news/7227692",
+     "source": "صدى البلد",
+     "time": "2026-12-22T10:25:18.000Z",
+     "seen": "2026-12-22T10:30:32.114Z"
+    },
+    {
+     "title": "المدارس المصرية اليابانية تعلن موعد نهاية الفصل الدراسي الأول 2027",
+     "url": "https://www.youm7.com/story/2026/12/22/المدارس-المصرية-اليابانية-تعلن-موعد-نهاية-الفصل-الدراسي-الأول-2027/7664511",
+     "source": "اليوم السابع",
+     "time": "2026-12-22T10:23:00.000Z",
+     "seen": "2026-12-22T10:30:32.114Z"
+    },
+    {
+     "title": "أمين التعاون الإسلامي يتسلم أوراق اعتماد المندوب الدائم لجمهورية مصر العربية",
+     "url": "https://www.youm7.com/story/2026/12/22/أمين-التعاون-الإسلامي-يتسلم-أوراق-اعتماد-المندوب-الدائم-لجمهورية-مصر/7664539",
+     "source": "اليوم السابع",
+     "time": "2026-12-22T10:20:00.000Z",
+     "seen": "2026-12-22T10:30:32.114Z"
+    },
+    {
      "title": "التأمينات: الحد الأدنى للمعاش ارتفع من 900 لـ2080 جنيهًا خلال 8 سنوات",
      "url": "https://www.youm7.com/story/2026/12/22/التأمينات-الحد-الأدنى-للمعاش-ارتفع-من-900-لـ2080-جنيهًا-خلال/7664546",
      "source": "اليوم السابع",
      "time": "2026-12-22T10:19:00.000Z",
-     "seen": "2026-12-22T10:20:32.210Z"
-    },
-    {
-     "title": "منظمة خريجى الأزهر: استقرار أفريقيا يرتبط بقوة مصر.. والأزهر يعزز حضوره بالقارة",
-     "url": "https://www.youm7.com/story/2026/12/22/منظمة-خريجى-الأزهر-استقرار-أفريقيا-يرتبط-بقوة-مصر-والأزهر-يعزز/7664520",
-     "source": "اليوم السابع",
-     "time": "2026-12-22T10:19:00.000Z",
-     "seen": "2026-12-22T10:20:32.210Z"
-    },
-    {
-     "title": "التنظيم والإدارة: شهادة تأهيل سارية لمدة 3 سنوات شرط للتقدم لشغل الوظائف القيادية",
-     "url": "https://www.elbalad.news/7227680",
-     "source": "صدى البلد",
-     "time": "2026-12-22T10:18:08.000Z",
-     "seen": "2026-12-22T10:20:32.210Z"
-    },
-    {
-     "title": "شوبير يكشف تطورات ملف تجديد عقد أشرف بن شرقي مع الأهلي",
-     "url": "https://www.elbalad.news/7227686",
-     "source": "صدى البلد",
-     "time": "2026-12-22T10:17:57.000Z",
-     "seen": "2026-12-22T10:20:32.210Z"
-    },
-    {
-     "title": "الشيخ أيمن عبد الغني: الأزهر وغرب أفريقيا تجمعهما صلة علم ورحم ممتدة",
-     "url": "https://www.elbalad.news/7227689",
-     "source": "صدى البلد",
-     "time": "2026-12-22T10:17:55.000Z",
-     "seen": "2026-12-22T10:20:32.210Z"
-    },
-    {
-     "title": "حصاد الأوقاف 2026.. 10 آلاف موظف يستفيدون من الترقيات وتطوير الإدارة المؤسسية",
-     "url": "https://www.youm7.com/story/2026/12/22/حصاد-الأوقاف-2026-10-آلاف-موظف-يستفيدون-من-الترقيات-وتطوير/7664515",
-     "source": "اليوم السابع",
-     "time": "2026-12-22T10:13:00.000Z",
      "seen": "2026-12-22T10:20:32.210Z"
     },
     {
@@ -2398,6 +2410,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "إيلون ماسك وسبيس إكس يقدمان 2.8 مليار دولار لأطفال أميركا",
+     "url": "https://www.skynewsarabia.com/business/1912897-%D8%A5%D9%8A%D9%84%D9%88%D9%86-%D9%85%D8%A7%D8%B3%D9%83-%D9%88%D8%B3%D8%A8%D9%8A%D8%B3-%D8%A5%D9%83%D8%B3-%D9%8A%D9%82%D8%AF%D9%85%D8%A7%D9%86-2-8-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-22T10:27:51.000Z",
+     "seen": "2026-12-22T10:30:32.114Z"
+    },
     {
      "title": "طهران تتهم واشنطن بشنّ هجوم استهدف إيرانيين في العراق وتصفه بـ\"الإرهابي\"",
      "url": "https://www.bbc.com/arabic/articles/c9x2205x6v8zo?at_medium=RSS&at_campaign=rss",
@@ -2492,14 +2511,6 @@
      "source": "القاهرة 24",
      "time": "2026-12-22T09:25:10.000Z",
      "seen": "2026-12-22T09:30:32.203Z"
-    },
-    {
-     "title": "استقرار سعر الدولار أمام الجنيه في بداية تعاملات اليوم 22 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQTGtKcjdNaDJidXgtTHlxX3pmVmlydDg5QzRpZS1BVFFxZVdqNndFUXg5akk0MnR0dmhnMGVDaHZDSjFSeFJ5YmVTdFRKWmhMRENHaWVPYnJkY0Q5dXJKa21IMl9FTDdNQ281elJvRklLbkozLW9rbHN3UzVVUWdjeWlMblh1LVN1b2xzbkxWRy0xeUZ1UTVrY0tGTlVtMm1VSndWZUxtb01EWm5mSHVmTnotTTlGSUQ3T3pNLUF3T1pGdURCZVV6NXJQdkVrUEhXZDdrVHNacXB5YjNRZ0QwTkdKS0o5TEEwc1B1QlVmTjdhbEQxNmZqdUloTV9pbkZXRG1iOHVrRXkyVnpkdnB3YWkwUFlvSEdIRWxMTFBEUTdvRmpoc25Jek1xUWRVMzZDUTQ1UEJVbGJ1UWhqTlVzb2dkZEkzVTJ2SVV1R3VaaUJ6TFdRLXpWYnhXb0ZaTTBhTGp1U2ZNcHE4eklTYnVOWGliTkJZb0k?oc=5",
-     "source": "بوابة أخبار اليوم الإلكترونية",
-     "time": "2026-12-22T09:17:39.000Z",
-     "seen": "2026-12-22T09:20:31.395Z",
-     "impact": "يوفر استقرار سعر الدولار أمام الجنيه بيئة أكثر وضوحاً للمستوردين والمستثمرين لتسعير منتجاتهم وخدماتهم."
     }
    ]
   },
@@ -2613,6 +2624,13 @@
    "title": "وظائف",
    "items": [
     {
+     "title": "بدء تدريب المسار السريع لشغل وظائف مدير عام فبراير المقبل",
+     "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNYjhudk92ZWJoanlHYUlmQUhzSFFBOGh1YmlTYkFjeGJjcVA0Uk9rRGlsMWFBWXhxWm1FUnlHSmRxT2dPQ2ZCQ3RTcHQ5OEEyYzBDUGhJaHQ1RTlhNnJ0c1FIcnlvMnhEZ3Z5YXJ0aC05N1VTamMya3AzYTNBWDMxLUZYMmMwd1Bod0daaG9hWW8xQ2NoNGFlOTY4RjhtTkVZWlZTcHNzNmNCVVNTbWN2WmZQSEtOb0tpbmRzNXZONmVrVm9QM05kRWxmWDhBVXVMcmRFVlE4UFRJaE1MYVlMUE9Gazl0VWNHcm1kZFV2S0pzY0FiSzA1czVNaFRsNWVWSEU0cW5fSUlDWjhYRVNWbkdvWG00MlBRbjdBN2oxNVVsT0doSmRyQ29mRlhqX2tPaFZCeENzVTRQVlRxWkV1OGpJSFMtT0x5WDFTcnhaTm5DOWZ3MUMxYWtjRUloRzYwMGQtcmQyNy1kU2owczhCQnZRTURfUjJjNDZVVUZkbGxmYWdSQTZsaHFhSDZUVFJYeHJzZ1kybElUcUF3ZVhpa1JoY0Q2V251ZDh3Y25WZzVUbG5JLTUycXBqZ0pXbjhxZFlmdndvYWhqQkZpcENWSWtBNi1Qb3N5X2NiTEpuem1YaTdpbDhzdmNMcFVJUmg3MFF2TFBrUkxLbEFfeUg5VW1B0gGHBEFVX3lxTFBfLUxDcThVNS1aMGtSZGw4NWk4Mjc0aTNYb0xJNVQ1OEQ2MkUydmRkd0dJT0R0MGJBQThWRkxDZFFZdnVaelFSWE5TbnhhSGc2blVleTYyWk14S1Y1dXh6aXNuQkZhZkV6TEx0eG43dUkzNWFjcEw1cUhsQ0RiM2VXZmZBaU50Zm01ZjlBd1lZdGp5Qld5WjBKOW9MVjJaM1dZWG00cGNPN2tHMlhKRzhjZ3F3V3YxZlBlMW9WdDBHbTdOdUlyRW8yWlI3MUN5UzFjZkx0M2pvc3c4MGM1cUF6U1BSYUFaRExBRWkyZ1RrNWRXVENEWDJYcGIwVHRmcTBTZkxEcjZoRVpabmdhNDRGSEVrVmQyUWk0aVMtY0dBZUQxMjM2YWJzcF9lTjBvRG5fOHlUSVdQZXVKeVZ3REdTNkdpLU5HdXF1dTU5M2NaWXp0RzlTM3czdVlTTWtQYVlLb3dINzg1NXBtRjBhQnpZY3g0SHpoMU1DXzFHNy1IRWc3dEZtX3FlREdpMmNPNDE5NWFydDladktRNVl6ZGNmNklRcU9UN0J0MWU0SEgzMXZWdHlHRmRoYUg5TFVxUEpIM19KcjZxaEExMGVnOE5BVzhIaWZZS2F3bDRiYmp4ZWFpX2ZSWkdVUUVfVUpZXzVBeVViVVprUi1kNnZDaFpFS2lCWFpqTQ?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-22T10:19:53.000Z",
+     "seen": "2026-12-22T10:30:32.114Z"
+    },
+    {
      "title": "التنظيم والإدارة: بدء تدريب \"المسار السريع\" لشغل وظائف مدير عام في فبراير المقبل",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA5c0QwU2xNaWE0QVF4M0gwVFFpc250U0stZWhGN2w5My02ZEY3UE05b21LMHkwNVRaM3pObDBzcGt1UUtY?oc=5",
      "source": "جريدة الدستور",
@@ -2625,6 +2643,13 @@
      "source": "اليوم السابع",
      "time": "2026-12-22T09:56:00.000Z",
      "seen": "2026-12-22T10:00:32.247Z"
+    },
+    {
+     "title": "التنظيم والإدارة يفتح باب التأهيل لشغل وظائف مدير عام عبر المسار السريع في فبراير",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE52OFREWFlVT3ZuMW5ENmdTLXVmeUJQSDBlX2xtbXpVZGY2dWVGYnRUcDJEZDFEN1pSWjR3RGhQV2EwTk1veVE?oc=5",
+     "source": "القاهرة 24",
+     "time": "2026-12-22T09:49:48.000Z",
+     "seen": "2026-12-22T10:30:32.114Z"
     },
     {
      "title": "التنظيم والإدارة: إتاحة التقدم لشغل الوظائف القيادية والإشرافية ومتابعة إجراءات الاختيار إلكترونيًا لأول مرة",
@@ -2676,6 +2701,13 @@
      "seen": "2026-12-22T03:29:00.570Z"
     },
     {
+     "title": "وظائف بنظام الاستعانة الشهرية في جهاز العلمين الجديدة.. اعرف طريقة التقديم",
+     "url": "https://www.almasryalyoum.com/news/details/4445111",
+     "source": "المصري اليوم",
+     "time": "2026-12-22T02:20:00.000Z",
+     "seen": "2026-12-22T09:10:32.284Z"
+    },
+    {
      "title": "وظائف محطة الضبعة النووية 2026.. رواتب تصل إلى 30 ألف جنيه",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KeTdoS2c4Wm9JdkRfaFh4aTJNYmFCYldlb21qVUp5NFRxdURiMHJwVldjREpvcFdmSHhhNmtoUGg4V0RLLVRz?oc=5",
      "source": "صدى البلد",
@@ -2688,27 +2720,6 @@
      "source": "جريدة الدستور",
      "time": "2026-12-21T19:59:53.000Z",
      "seen": "2026-12-21T20:07:34.967Z"
-    },
-    {
-     "title": "“القابضة للكهرباء\" تعلن تفاصيل وظيفة شاغرة بالشروط وموعد التقديم",
-     "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxObjEzMWpjQmg4V0VsQXZYX2J0RnUwWWFjQWxLT1VzTlZLYk84RERWQ0llQ1BXZnFRS2RKRGVDeEJMZlJBNG5vOEFESTlIWGJNTWF0TUd0UjUzYWpBMUs2TWJBdHpqLXlrQUdDNkhiTFRhcEtieFllNE91N1lZS3NSOG11ZXZiME9hQXQwbFlWQlhWTzdXb3JvUExvSDFHSlA4RFVHVDRYUWVYaUd3RFlNa2FjVnRJMlJhd3dZd3NXUGVPQVkzMlpMZHBodjFfOTRTM1ZIOWVpM0g4VEpNS3ZObE1tRHhOMHV2VTNTY1BkLWc0ZVo1UUFwcnBtVFc1TU5pQVVmbEUxWWkwaVhXVWhYWG5Ra1NZcm5jUVdvb1VKZkM1NFZxWEtLMGhaMDNoakctQWJCeTFLTXR6cUpHZnE4eTYzX3E2bnRBUWs3WW9sdGNHeXktVG12M3pGTWoyYnEyZU9iejVLd0ZQck5GOFYtSVFaOTh5Y3pxT190UVZub0ZHaHE2ZElmZ0ZQWC1IZEQwSVpIZk1oQlZsVzY2V2RqLWNfbTNwbV81eHhJRWpfeXJ4aVp3UlBXNkE1eHQyUkNObVJYbF91ZGxCS19DcURqQWViM3BzaHJHV2REbUstUUF4Si1UbHBOVEJVM25OaVVjV1IwdDhxcXF6akFwaVpfZDdxNXM1bU4yU3Bwbk9JbTJNWDhwNVViMzFRN1BaUmtlaXdTQ0lZY0k0aFU0d3NyX05R0gG3BEFVX3lxTE5rYi1zblZmYmptNDVRSzk3cHFJRU5fZnowaTVBajFySHY4ajdEQ050SWJjUWpSSUQ3MjJvdFBwWGdfUjU4eEZtRWRiSDlLRmNkcERoSms2R2FkRWR1RFFJeWkwVm5fMXY1MExuX3RCT2lGTTdreG4td1F0ZFBLcnpMWTJJcXNZWkhaQmZNVEdjRU1PNXp6QVNfaTdNMnc1VEU5blMzcVBkWGxFam4zY1BPOTZuZWhwM2p5TWJiczA1Y2NSOTg1WkpNS2d0dFc2UVFuVlRSYTNvUno1Q3VqN2JnV1lnN3FTSWhBVHdFYWJuWmV0azBTWHlTRFJ0bmR6Z0M1Qy16bHk5anFsV19fYWRQblB0NUotQ2NfSVoxMktMMGExZVlYYnJiZzFJd3dVbHRvdzlKakNhQkw3eWRkVEdfM2k4aWkyMWNLa25UMHp0YlQtRDhvQU92cHR3TUppN1NZTlNaZGVhQXExRFJDRTN5RHdLeHZLemRzWTFhVE84OUhBaHM4WTVodENFMVpQenlxWElHTHJKSG40Z2oyVE5QNjRDLWJiVDk1c0d3eHBoZy1jUzRqTVoxZThneG5DU0UwSVF2Q3pMWXBNQ1dzdjdpeE0yRThZOEdQZnp0c3A4UUJGcjR4bWhEa2Y5VklPQ05rU2xzUllvZ1MzbXJmanpRc1UxbkRxR0dHX3pBeWlSLUNoTTNSZ2ZsNTVrVkNMQzRDaHA3RFNPSjlRM1FEVVppSkVZX3RNTQ?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-21T12:54:51.000Z",
-     "seen": "2026-12-21T13:25:16.787Z"
-    },
-    {
-     "title": "وظائف بنظام الاستعانة الشهرية في جهاز العلمين الجديدة.. اعرف طريقة التقديم",
-     "url": "https://www.almasryalyoum.com/news/details/4445111",
-     "source": "المصري اليوم",
-     "time": "2026-12-21T12:20:00.000Z",
-     "seen": "2026-12-22T09:10:32.284Z"
-    },
-    {
-     "title": "التنظيم والإدارة يطلق المنصة الوطنية للتأهيل والتوظيف الحكومي.. والتقديم ومتابعة المسابقات إلكترونيًا",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1acFFtYWE1bmpKRzk0TmZRaTBwMzJmZko2SWVtZjZzZmZEUVFrSF8zZHJ1d21MemwzdEdueTZXb2U0cTc0UmV3?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-21T09:06:00.000Z",
-     "seen": "2026-12-21T09:13:08.535Z"
     }
    ],
    "ai": false
@@ -2833,6 +2844,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "كانال+ يلوح بوقف تمويل السينما الفرنسية بعد مضاعفة ضريبة التلفزيون المدفوع",
+     "url": "https://arabic.euronews.com/2026/12/22/vat-on-pay-television-canal-threatens-to-stop-funding-french-cinema",
+     "source": "يورونيوز",
+     "time": "2026-12-22T10:23:48.000Z",
+     "seen": "2026-12-22T10:30:32.114Z"
+    },
+    {
      "title": "العراق يصعّد حملته ضد تهريب النفط.. وتوقيف 4 متهمين بالبصرة",
      "url": "https://www.skynewsarabia.com/middle-east/1912887-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B5%D8%B9%D8%AF-%D8%AD%D9%85%D9%84%D8%AA%D9%87-%D8%B6%D8%AF-%D8%AA%D9%87%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%AA%D9%88%D9%82%D9%8A%D9%81-4-%D9%85%D8%AA%D9%87%D9%85%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9",
      "source": "سكاي نيوز عربية",
@@ -2873,13 +2891,6 @@
      "source": "يورونيوز",
      "time": "2026-12-22T09:45:24.000Z",
      "seen": "2026-12-22T09:50:32.221Z"
-    },
-    {
-     "title": "ترسانة أكبر وجيش أكثر جاهزية: كيم جونغ أون يقر إجراءات جديدة لتعزيز القدرات النووية لبلاده",
-     "url": "https://arabic.euronews.com/2026/12/22/kim-jong-un-expands-north-korea-nuclear-arsenal",
-     "source": "يورونيوز",
-     "time": "2026-12-22T09:30:36.000Z",
-     "seen": "2026-12-22T09:40:32.141Z"
     },
     {
      "title": "آيزنكوت: إيران الموضوع الرئيسي في مباحثاتي مع ترمب",
@@ -2924,11 +2935,11 @@
      "seen": "2026-12-22T08:00:31.372Z"
     },
     {
-     "title": "عاجل | الكرملين: ننفي بشدة تورط روسيا في الانفجار الذي وقع في مؤسسة دفاعية في صربيا",
-     "url": "https://www.aljazeera.net/news/2026/12/22/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d9%83%d8%b1%d9%85%d9%84%d9%8a%d9%86-%d9%86%d9%86%d9%81%d9%8a-%d8%a8%d8%b4%d8%af%d8%a9-%d8%aa%d9%88%d8%b1%d8%b7-%d8%b1%d9%88%d8%b3%d9%8a%d8%a7-%d9%81%d9%8a?traffic_source=rss",
+     "title": "عمرة مجانية وفرص عمل وهدايا.. كيف تحولت قصة معلمة القليوبية إلى حملة تضامن؟",
+     "url": "https://www.aljazeera.net/news/2026/12/22/%d8%b9%d9%85%d8%b1%d8%a9-%d9%85%d8%ac%d8%a7%d9%86%d9%8a%d8%a9-%d9%88%d9%81%d8%b1%d8%b5-%d8%b9%d9%85%d9%84-%d9%88%d9%87%d8%af%d8%a7%d9%8a%d8%a7-%d9%83%d9%8a%d9%81-%d8%aa%d8%ad%d9%88%d9%84%d8%aa?traffic_source=rss",
      "source": "الجزيرة",
-     "time": "2026-12-22T06:50:36.000Z",
-     "seen": "2026-12-22T10:20:32.210Z"
+     "time": "2026-12-22T07:22:52.000Z",
+     "seen": "2026-12-22T10:30:32.114Z"
     }
    ]
   },
@@ -2936,6 +2947,13 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "الأرق بعد انقطاع الطمث.. الرياضة قد تكون الحل",
+     "url": "https://www.skynewsarabia.com/technology/1912886-%D8%A7%D9%84%D8%A3%D8%B1%D9%82-%D8%A7%D9%86%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B7%D9%85%D8%AB-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%AA%D9%83%D9%88%D9%86-%D8%A7%D9%84%D8%AD%D9%84",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-22T10:21:15.000Z",
+     "seen": "2026-12-22T10:30:32.114Z"
+    },
     {
      "title": "Moonshot تطلق نموذج Kimi K3.2 Flash السريع بنافذة سياق مليون رمز",
      "url": "https://arabhardware.net/news/kimi-k3-2-flash-launch",
@@ -2977,13 +2995,6 @@
      "source": "الجزيرة نت",
      "time": "2026-12-22T07:38:04.000Z",
      "seen": "2026-12-22T09:10:32.284Z"
-    },
-    {
-     "title": "الهيل في القهوة.. هل تكفي رشة في الفنجان لجني فوائده؟",
-     "url": "https://www.skynewsarabia.com/technology/1912820-%D8%A7%D9%84%D9%87%D9%8A%D9%84-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D8%AA%D9%83%D9%81%D9%8A-%D8%B1%D8%B4%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D8%AC%D8%A7%D9%86-%D9%84%D8%AC%D9%86%D9%8A-%D9%81%D9%88%D8%A7%D8%A6%D8%AF%D9%87",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-22T07:23:12.000Z",
-     "seen": "2026-12-22T07:30:32.289Z"
     },
     {
      "title": "الضربات الروسية على أوكرانيا متواصلة.. قصف جسر وميناء وسفينة شحن",
@@ -3149,12 +3160,12 @@
    "section": "tech",
    "feed": "البوابة العربية للأخبار التقنية",
    "error": "no items"
-  },
-  {
-   "section": "tech",
-   "feed": "عالم التقنية",
-   "error": "The operation was aborted due to timeout"
   }
  ],
- "marketErrors": []
+ "marketErrors": [
+  "sp500: HTTP 429",
+  "eurusd: HTTP 429",
+  "brent: HTTP 429",
+  "egx30: HTTP 429"
+ ]
 }
