@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:23:56.209Z",
+ "updated": "2026-12-23T05:33:55.622Z",
  "minute": [
   "شهدت الأسواق المصرية استقرارًا في سعر الدولار تحت 54 جنيهًا والجنيه الذهب عند 45120 جنيهًا، بالتوازي مع تحركات جديدة في أسعار عيار 21 والخضراوات.",
   "أُطلقت حزمة حوافز استثمارية لتشجيع المطورين العقاريين على العمران الأخضر، واُحددت 300 يوم كحد أقصى لإجراءات نزع الملكية وصرف التعويضات.",
@@ -11,7 +11,9 @@
   "at": "2026-12-23T05:13:56.167Z",
   "model": "gemini-3.6-flash",
   "key": 3,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-23T05:33:55.622Z"
  },
  "markets": [
   {
@@ -32,8 +34,8 @@
    "group": "gold",
    "home": true,
    "value": 5445,
-   "change": -0.39,
-   "asOf": "2026-12-23T05:13:54.000Z",
+   "change": -0.38,
+   "asOf": "2026-12-23T05:23:54.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6216,
-   "change": -0.39,
-   "asOf": "2026-12-23T05:13:54.000Z",
+   "value": 6217,
+   "change": -0.38,
+   "asOf": "2026-12-23T05:23:54.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4667,
-   "change": -0.39,
-   "asOf": "2026-12-23T05:13:54.000Z",
+   "value": 4668,
+   "change": -0.38,
+   "asOf": "2026-12-23T05:23:54.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43558,
-   "change": -0.39,
-   "asOf": "2026-12-23T05:13:54.000Z",
+   "value": 43564,
+   "change": -0.38,
+   "asOf": "2026-12-23T05:23:54.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,8 +76,8 @@
    "group": "gold",
    "home": true,
    "value": 3601,
-   "change": -0.18,
-   "asOf": "2026-12-23T05:13:54.000Z",
+   "change": -0.17,
+   "asOf": "2026-12-23T05:23:54.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -84,8 +86,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 57.47,
-   "change": -0.33,
-   "asOf": "2026-12-23T05:23:11.000Z",
+   "change": -0.34,
+   "asOf": "2026-12-23T05:33:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -125,7 +127,7 @@
    "group": "fx",
    "value": 68.67,
    "change": -0.24,
-   "asOf": "2026-12-23T05:23:11.000Z",
+   "asOf": "2026-12-23T05:33:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0686,
-   "change": -0.19,
-   "asOf": "2026-12-23T05:23:11.000Z",
+   "value": 1.0685,
+   "change": -0.2,
+   "asOf": "2026-12-23T05:33:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -157,7 +159,7 @@
    "home": true,
    "value": 90.56,
    "change": -3.56,
-   "asOf": "2026-12-23T05:08:58.000Z",
+   "asOf": "2026-12-23T05:23:07.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47059,
-   "change": 4.61,
-   "asOf": "2026-12-23T05:23:56.000Z",
+   "value": 46993,
+   "change": 4.47,
+   "asOf": "2026-12-23T05:33:53.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2342,11 +2344,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "الليلة، الزمالك يسعى للعوده إلى سكة الانتصارات في الدوري من بوابة طلائع الجيش",
-     "url": "https://www.vetogate.com/5797015",
+     "title": "حكومة طالبان: 12 قتيلا و20 مصابا في غارة باكستانية على أفغانستان",
+     "url": "https://www.vetogate.com/5797074",
      "source": "فيتو",
-     "time": "2026-12-23T06:16:02.000Z",
-     "seen": "2026-12-23T05:23:56.209Z"
+     "time": "2026-12-23T06:32:47.000Z",
+     "seen": "2026-12-23T05:33:55.622Z"
+    },
+    {
+     "title": "محافظ دمياط يهنئ الأقباط بعيد الميلاد المجيد بكنيسة الروم الأرثوذكس",
+     "url": "https://www.cairo24.com/2552440",
+     "source": "القاهرة 24",
+     "time": "2026-12-23T06:30:53.000Z",
+     "seen": "2026-12-23T05:33:55.622Z"
+    },
+    {
+     "title": "التحريات تكشف ملابسات انقلاب سيارة سوزوكي بالقاهرة الجديدة وهروب سائقها",
+     "url": "https://www.vetogate.com/5796995",
+     "source": "فيتو",
+     "time": "2026-12-23T06:28:56.000Z",
+     "seen": "2026-12-23T05:33:55.622Z"
+    },
+    {
+     "title": "بعد الموافقة على طلب وتأجيل آخر، ضوابط رفع الحصانة في مجلس الشيوخ",
+     "url": "https://www.vetogate.com/5796676",
+     "source": "فيتو",
+     "time": "2026-12-23T06:25:21.000Z",
+     "seen": "2026-12-23T05:33:55.622Z"
     },
     {
      "title": "أسعار الخضراوات اليوم الأربعاء 23 ديسمبر 2026 .. الطماطم تسجل 17.5 جنيه والبطاطس تصل إلى 18 جنيهًا للكيلو",
@@ -2364,26 +2387,11 @@
      "seen": "2026-12-23T05:13:56.167Z"
     },
     {
-     "title": "استخدام الذكاء الاصطناعي لتعديل مشاهد من فيلم Michael بعد تغيير نهايته",
-     "url": "https://www.cairo24.com/2552472",
-     "source": "القاهرة 24",
-     "time": "2026-12-23T06:11:20.000Z",
-     "seen": "2026-12-23T05:13:56.167Z"
-    },
-    {
-     "title": "شهران مهلة و3 آلاف دولار وتذكرة طيران، أمريكا تعلن خطة طرد آلاف الصوماليين",
-     "url": "https://www.vetogate.com/5797073",
-     "source": "فيتو",
-     "time": "2026-12-23T06:08:48.000Z",
-     "seen": "2026-12-23T05:13:56.167Z"
-    },
-    {
-     "title": "8 أيام على غلق باب التقديم، آخر تطورات مبادرة 5 آلاف فدان لشباب الوادي الجديد",
-     "url": "https://www.vetogate.com/5797026",
-     "source": "فيتو",
-     "time": "2026-12-23T06:03:38.000Z",
-     "seen": "2026-12-23T05:03:56.124Z",
-     "impact": "ينبه بقاء 8 أيام الراغبين من الشباب في الاستفادة من مبادرة 5 آلاف فدان بالوادي الجديد لسرعة تقديم أوراقهم."
+     "title": "«مش لاقي كلام يوصف حزني» .. «حكيم» ينعى محمد منير بكلمات مؤثرة",
+     "url": "https://www.elbalad.news/7228550",
+     "source": "صدى البلد",
+     "time": "2026-12-23T05:30:00.000Z",
+     "seen": "2026-12-23T05:33:55.622Z"
     },
     {
      "title": "رياضة لها دور كبير في تأهيل الأطفال ذوى الاحتياجات الخاصة .. تعرّف عليها",
@@ -2397,13 +2405,6 @@
      "url": "https://www.elbalad.news/7228544",
      "source": "صدى البلد",
      "time": "2026-12-23T05:06:55.000Z",
-     "seen": "2026-12-23T05:13:56.167Z"
-    },
-    {
-     "title": "أحمد السيد: غياب الأهلي عن السوبر المصري «قرار غير جيد».. وتجديد عقد محمد هاني «خطوة مهمة»",
-     "url": "https://www.elbalad.news/7228530",
-     "source": "صدى البلد",
-     "time": "2026-12-23T05:00:00.000Z",
      "seen": "2026-12-23T05:13:56.167Z"
     },
     {
@@ -2565,6 +2566,13 @@
      "seen": "2026-12-22T22:22:27.851Z"
     },
     {
+     "title": "قطع المياه اليوم عن 15 قرية بالمنوفية لمدة 4 ساعات بسبب الصيانة الدورية",
+     "url": "https://www.elwatannews.com/news/details/8422666",
+     "source": "الوطن",
+     "time": "2026-12-22T21:28:00.000Z",
+     "seen": "2026-12-23T05:33:55.622Z"
+    },
+    {
      "title": "الحكومة تعفى القطاع الصناعى من الضريبة العقارية 3 سنوات",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84Q1FnVFk0RWdzLTlQVl9qS0NyZFBia2JRX05VVEY3am1BbVVpemFRNFc4OWpVWHlqWG1DWDNQSHpfR0FWcExNWE1KMG5WcWtTNjJuaDRB?oc=5",
      "source": "جريدة البورصة",
@@ -2647,13 +2655,6 @@
      "source": "الجريدة العقارية",
      "time": "2026-12-22T16:36:25.000Z",
      "seen": "2026-12-22T16:52:26.848Z"
-    },
-    {
-     "title": "سبب خصم مبالغ مالية من عداد الكهرباء الكودي بعد تركيبه.. ما علاقة الفترة البينية؟",
-     "url": "https://www.cairo24.com/2552181",
-     "source": "القاهرة 24",
-     "time": "2026-12-22T16:01:00.000Z",
-     "seen": "2026-12-23T03:33:01.220Z"
     }
    ],
    "ai": false
@@ -2768,6 +2769,13 @@
    "title": "عقارات",
    "items": [
     {
+     "title": "أثرياء آسيا يتدفقون على عقارات جبال الألب السويسرية.. ما السر؟",
+     "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxQVFB1N250aXByaExNa0dYSGpmOEhGVk4zLWl0OHVoTXQ4d0dIMEFSUVJjVHlvbm55QklmN2FtLXFEWTNlT09aV291akZYNVhkZThtNVRtYlE2NHNISG85Y0NUUzMtMGVFLU1ybVJ2b0JqeUdMUnpyenY2aW1rZXo4YkVmZWR4c0Uxd2hsN0lWR0U1QjB4NFp1ZWdyYmxrOWtDWEVKc2d1WmcxX2F3LXhoeDlkTkVYSXlDZTk3b3YtZU03ZEdzSlYycjd5d0NvTHMxS0dzdElkTjZJcVFXc0pWbThQY2NlWnRKT3JFVE9lQ0x4aGRTckxCNlRsYUtZbkRicWpRRmxJVDFfX3kzSVNUYmtEaFo2VjNhWXlVQ0xVTUdMV1lWdUgxR0ctN0E4Xzk1cHowZHVqTWVwdk5BZFJqRlF0eE5TVVVqdkJLUnpJMzBDVldFdUhoX1RIampLZUF3YkcycFZpT1lXZHpwMjdSLUtGRG9WRmd1Q2ZIQUVNdlpxU3E5NmszaHdRNTdNRVBXQkJ2RmVQN1ZidTFOMHVFX3Jxc2pJU0lZTmtTenNWS19SZV9nYnNaX09PX0FERFdnTWx1Rl9VZl9iUVpSdVJSUUxGbTM1RFR5ZE52Vk43ZE1UbDNacmx4SXI5OTJockNfQnplcWFIWnE4TEFtekFZN1M1NUlCNUQz0gGOBEFVX3lxTE5YbFBPdnE5ZnA0WG9nQ3haUEhRSXRGSjhJdVJoSUZ0WW5HZ3dRWVpxZlpkSjBydkJlVmxZc1JUcHdVVjVPZXk3aFduNjNVU0VyTDNmRVBMTjJtYU1kN1VnS0JoXzQzeUlUOFZOSGhFQlMweHdOc2p1QUZyUnlRWHo0WTdnVEt6azRHRWJvdW1tSGVBa1prV191Unlsd1VtWGwyUVo2RWM4NDdDV2FTTnJtR042Mi1HVnM1enZ5T3RXOGVja2NYWU51X1doRXV6TllQNXFUMXRTSlFENjlSSXBkZVZSNXVBcTBwM0tTMVVlUEY3NFZ1SUt4UFdxZE5xQ3l0UUdvVXZEQTF2elFwa0tLWXhDakVDbTdTMnZLYUx1RGgzdTBYQW1JTnJzb1FJS2RINEc3eS1HQUN2VGhjRE1TOXJBUWFXN2VHWkp6N011ZTZROWxQRjlaU3dyTGxQSUw5VW83Mlo4QVI2bGVKS2tEaXpSRVRWenlFdFhvc1c2cDhaWjlEOERYdkJWWlJ1WG9iN1ZZS1ptcWU3RTNnZ1RWOFBEYUdHMEdJcDhWQWdFQjhVWVJHUTBZVDdFNW9HbzdHbUUtd29fMU9hTFFvYkwtWFp6czFHaEYyNHBIMHdNdFF0cHdJb2g2OENhaVdTQy1nT0FQdEwxc3lYb094aURFQW55WWY3YkVndmZ1QWc?oc=5",
+     "source": "العربية",
+     "time": "2026-12-23T05:14:00.000Z",
+     "seen": "2026-12-23T05:33:55.622Z"
+    },
+    {
      "title": "مطور عقاري: التوريق والصناديق أبرز أدوات تمويل المشروعات خلال 2027",
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1XUi0xNG9mTWMwOHNwT192U1B1MngzMnM0d3lFUXBIY1lKbUwzNDhVMGphMURIeWRERkNvbnRoREt6YXF0dlE?oc=5",
      "source": "القاهرة 24",
@@ -2865,14 +2873,6 @@
      "time": "2026-12-22T12:08:56.000Z",
      "seen": "2026-12-22T13:31:59.381Z",
      "impact": "ينبه المستثمرين في البورصة المصرية إلى التحركات السعرية والتوقف المؤقت للتداول على سهم الشركة."
-    },
-    {
-     "title": "بالصور- تحرك عاجل من الأجهزة التنفيذية بشأن عقار آيل للسقوط في شبرا الخيمة",
-     "url": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxNQXVRTm94Q3RwZEIwZkgyRzhDX2tqZ2NBbWVmTDA0SjhrV3FiS1AyWllRTnR3a1Y3WXg4bVlEaHlzajB1ZVc4WEY4R0J4ckxaRDBwUXNnRW5Ib19UMkdHWGhUaFFLM2ItQ2ozYnBWaHdySThnbXljcHhKakc5a1RBWHZkU05fRF9BeFhBSnlsd2hXWUdGV0lDSllCd09jUUpVNm4zdmFRZWJTZTNITmY4dVVTM1RnWTVMUGFEaEZBMXd6Z3pxMzZocUVkbmFFVXFObnlUT2YwQXFYT2pOd2UzME9YUEVCUG5QTHpPZVJBdUNMTnFoeDIxaXRsdjdNSFpOeGFSXzhaQTEyNDdFSTdjNnAxNm1oanJycDlpTER2UTh1a3A2Q3JBa0hTRkJfSXFSNmFsa3FjZmxjc3FqMEcxbERHdi1NOEJsMzdsazFVRXNaWHRlSmZpTU1SX09EM2ZhcjFlaEVGbGYtU0llOVlQZDFISGItQVkzSmRza0pNTGF0MWFfQVIzNFNfUWk4M08waFBjSVIxZzFnMUI1LXdHWUJmRU1XckFQRDVJOXdLdWdBM2xoaGtFZzg3WHlJMWRBYlpETEJseVp5UndjdkpEWm1SUy1VVkhHNFlneGxpeWw4WDNYanJPS0d3SXY0eFp1NGVMdmlWWlVFOUVTd2RXMTlMSlhGMzIwRzRFNkhXb2ZQUmZkZmxQa3NlTXY4dFFSczJEeXEyTXdWSF9mWGdGeXl6YWZxa0lzVzE2WGVHQ2hwNThQMlN2U2d6R1lZX3oxaGtNM3JIYXZsTHFTdVg2dmlMc3kxcms4RkVUMnpiQzLSAfYEQVVfeXFMTkZxdkNRSmFERkFXOU50Nk1IZ05kM2YxSUFvWDZjdDlaMXBsTnRyQ2VIQ1FjSXkydUlSZEhMMmJUeTF0dFNYRGdldDVsQ0xiRTQzRlA5THBuY1FpME54MzRIM0xTeFNQcFdhN1lIYWtBM0llV0tsYXdYSjl2TDJTa2xNSWswci0tM3VSeTc1YllTZE5XTExWQ3ZhdE1DRFJQRHMyU0N6WWMxcEJTRWRVQktROHFBU0M2ejdiUm5jaTN4MXZVWU1EUXI3RFZaWjZvc0szUFNIc2lHa2hGYkd2eHJDbmJ1TGlCeHVscXRxTUdvZmkzd200ZnRsMEppOUd6S2gwOGhtZTAxQkthYzBxNGotLXFXemtpWXJDMWItS2V6RzZpSENaX3luWWlsYkVoRlpDRENsUWhDX2xZdmpTVmZNTTNtYjlhN0tjd1MzYklKWnpXemstUzFqSk5jR25CZzB1RmZiSVZFano0S0tRMkpmN1ZMWmJuUWd4c2NOZkpacW92SUdwWGFTNW9qd1VUOXVTeGpfeGVIU0hoVVNZNzg1YmUyUFRFM3pmdkd3ZkZ2VjZvd3ZvWXhhdERMQ2NSd0VqTU92OW9vdlFxUHJreHRhSFpqWGtadmdrckpFUVRidzlwckloNzZTOUc0LXdDRmw2b041OG1IMDhMaFlGQzlmbktaQ1BBLVpQN3c1YXA2RVgzcGRfeVFSb2Z5Y0JUX1dJUDVycGNJRXVrM2NZRGRLR19JbEVZZEk5UFVzbDQ0QkJMX3dRUHJzalNoOWJ1UDUxWEZwT2tubEw3SFpPRm55NDdXS0ZyZHZuNVNnWWNWNWtESERB?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-22T11:24:45.000Z",
-     "seen": "2026-12-22T11:41:59.826Z",
-     "impact": "يهم القاطنين في منطقة شبرا الخيمة لمتابعة إجراءات السلامة والأمان للعقارات السكنية."
     }
    ]
   },
@@ -2880,6 +2880,13 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "اغتيالات وحصار.. تضييق الخناق على إيران والتسوية تتراجع",
+     "url": "https://www.skynewsarabia.com/middle-east/1913041-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%AD%D8%B5%D8%A7%D8%B1-%D8%AA%D8%B6%D9%8A%D9%8A%D9%82-%D8%A7%D9%84%D8%AE%D9%86%D8%A7%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-23T05:23:23.000Z",
+     "seen": "2026-12-23T05:33:55.622Z"
+    },
     {
      "title": "الداخلية الكويتية تقبض على مصري \"تسلل إلى مساكن\" و\"انتهك خصوصية قاطنيها وهددهم\".. وتنشر فيديو لما فعله",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/23/egyptian-man-arrested-for-sneaking-into-homes-and-violating-residents-privacy",
@@ -2930,13 +2937,6 @@
      "seen": "2026-12-23T05:23:56.209Z"
     },
     {
-     "title": "إصابة 5 أشخاص جراء خروج قطار عن مساره في طوكيو",
-     "url": "https://www.skynewsarabia.com/world/1913035-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-5-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%AE%D8%B1%D9%88%D8%AC-%D9%82%D8%B7%D8%A7%D8%B1-%D9%85%D8%B3%D8%A7%D8%B1%D9%87-%D8%B7%D9%88%D9%83%D9%8A%D9%88",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-23T04:06:08.000Z",
-     "seen": "2026-12-23T04:13:56.077Z"
-    },
-    {
      "title": "العراق يتحرك أمنياً ودبلوماسياً لوقف هجمات ناقلات النفط",
      "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxQRUZINUdFdWFGcVU1X1kwSjB6QjFPcEdXZ0dXVHJkbDByaW9taVVZZmdZUUVCYVdNWTlfM3RVOXl6cFM4X0tlM2NFV01EaGVqanFXZTF3ZVJ1Qk1rZUw5LXhEVnJEeWs0MlZQQlFnZVI5TU02akNhM2RxcG84VFZFT1FxUGRvVVRpNkdWam5zR3g2RTNtNzV4eWVMUEluSGIzQnRRZlJlbFhkM3g2UURldVNtbC00SHNnLTl0ZnM0dFM0RTVVdk9lcHRiemhKY0cwOURfdlRGcWRBNEpyal9LdlpuT2VwRDAwaDk4eHhjLXlQNUxEazVBZDlCSHFmYW1wVF9qNTJKRzFFVzd0d25RUldJR1VydFo4Y1YxWDdfTkdNdFp2MlVvcHFnS2xoaGxRVGF0WURIazk4YjNSb3JQMWI4aXlZME9aWmxPUWN4czQtVGZGLTg4aExrMXFtckk4emExdktWR3liNkR3Wlc2TlNEM3ZqWHdTaHhMaWVmR0xQTTdJZVk4MzFUWGt2aUZ0MFVxZVJ3THNDRXpYWXAwaV9pbjd3ZmpscTMwSWRTdUptRGNFTk5HSXlDREY1UUdwODI5S2pBZTlkdUUyd0c2UV96b1l0QzdsT25kUzVPMHVzUdIB5wNBVV95cUxPYmMzd3FWaHB5YXJhZjQtQmdTalJOVmVQNXFMeWk0M0lVQmNLaWFoMFhlckpQd2VoLVJFOW9Obi1mY0M0YmdFc3BLamM0bzd5alpYbzNHelk1aUFGZUFSLU5VbHhGc2F0aWJ3ZkV1N00xUXZSMUFja3h0blY3eTFxRHdlZU1CVG1TLWFkX0p5SUR4OHY0WjlZaGNHeWJ3X2VDVWZGWExUcElKYkVTYk5IRUtlOEZjb0ptVS1hREtQV1FzVS1OR0cxYkVFUVByNkR5Y3h2VU1rZW1reG9DdWpYbHpVcnNCZzRvdTZkNDl1YnNPSzU3V1FCZDNGeDh3a1NhUjNKSHBoby1Bbzd6Z2RvYTR2a0FrVF9CZXB4S0k0UkszdS15Wkp4NmxQRzZYSVZGTWFFSmRuSFdHZWNYa3pCUThDMmZMWWFxZE5mUDR3ZmRvQnNTZF9hTUUxNEtCbVBQZk4xUkVxWEd6MUNPSVgtbW42X3RJc0F6VktZRkJpNHhwN2diRGZRYzVvcnZYZGdENWtjcHoxbXQwT3pvcklMczBYdHd1RWZXRkN6YlJGVDJzU0VkUzFYckhWai1EazU0R2I5d2Jya3BVRk92c3haVEYxVGZTSUN3UllBYnktVER3NUtyekFJ?oc=5",
      "source": "العربية",
@@ -2972,11 +2972,11 @@
      "seen": "2026-12-23T02:53:01.094Z"
     },
     {
-     "title": "إدارة ترامب تمهل آلاف اللاجئين الصوماليين حتى منتصف فبراير لمغادرة الولايات المتحدة",
-     "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261223-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%84%D9%84%D8%A7%D8%AC%D8%A6%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%82%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D9%85%D8%A9-%D8%AF%D8%B9%D9%88%D9%89-%D9%82%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-12-23T02:00:09.000Z",
-     "seen": "2026-12-23T02:53:01.094Z"
+     "title": "عاجل | آيزنكوت بعد لقائه ترمب: إسرائيل منفتحة على الحوار مع سوريا",
+     "url": "https://www.aljazeera.net/news/2026/12/23/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d8%a8%d8%b9%d8%af-%d9%84%d9%82%d8%a7%d8%a6%d9%87-%d8%aa%d8%b1%d9%85%d8%a8-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-23T02:19:01.000Z",
+     "seen": "2026-12-23T05:33:55.622Z"
     }
    ]
   },
