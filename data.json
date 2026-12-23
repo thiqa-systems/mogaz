@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:53:00.681Z",
+ "updated": "2026-12-23T01:03:00.616Z",
  "minute": [
   "شهدت الأسواق المصرية استقراراً في سعر الدولار في البنوك تحت سقف 54 جنيهاً، وتسجيل عيار الذهب 21 نحو 5635 جنيهاً.",
   "أُطلقت حوافز استثمارية للمطورين العقاريين لتبني العمران الأخضر، مع تحديد 300 يوم كحد أقصى لإتمام نزع الملكية وصرف التعويضات وتجهيز طرح 100 ألف شقة في 2027.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 4,
   "impacts": 8,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-23T00:53:00.681Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 503; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-23T01:03:00.616Z"
  },
  "markets": [
   {
@@ -32,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5462,
+   "value": 5482,
    "change": null,
-   "asOf": "2026-12-23T00:52:37Z",
+   "asOf": "2026-12-23T00:53:49.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -43,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6236,
+   "value": 6259,
    "change": null,
-   "asOf": "2026-12-23T00:52:37Z",
+   "asOf": "2026-12-23T00:53:49.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -53,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4681,
+   "value": 4699,
    "change": null,
-   "asOf": "2026-12-23T00:52:37Z",
+   "asOf": "2026-12-23T00:53:49.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -63,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43694,
+   "value": 43857,
    "change": null,
-   "asOf": "2026-12-23T00:52:37Z",
+   "asOf": "2026-12-23T00:53:49.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,10 +74,10 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3607,
-   "change": null,
-   "asOf": "2026-12-23T00:52:37Z",
-   "source": "gold-api.com"
+   "value": 3620,
+   "change": -0.43,
+   "asOf": "2026-12-23T00:53:49.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "euregp",
@@ -181,9 +181,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47494,
-   "change": 5.36,
-   "asOf": "2026-12-23T00:53:06.086Z",
+   "value": 47473,
+   "change": 5.81,
+   "asOf": "2026-12-23T01:04:04.346Z",
    "source": "CoinGecko"
   }
  ],
@@ -2344,6 +2344,27 @@
    "title": "مصر",
    "items": [
     {
+     "title": "اليوم.. محاكمة 25 متهمًا في قضية خلية أكتوبر الإرهابية",
+     "url": "https://www.cairo24.com/2552397",
+     "source": "القاهرة 24",
+     "time": "2026-12-23T02:01:14.000Z",
+     "seen": "2026-12-23T01:03:00.616Z"
+    },
+    {
+     "title": "رغم غياب الألقاب.. ريال مدريد النادي الأعلى دخلًا في العالم بإيرادات قياسية تتجاوز مليار يورو",
+     "url": "https://www.cairo24.com/2552436",
+     "source": "القاهرة 24",
+     "time": "2026-12-23T01:59:39.000Z",
+     "seen": "2026-12-23T01:03:00.616Z"
+    },
+    {
+     "title": "نيويورك تايمز: الاستخبارات الأمريكية تعثر على رقائق إنفيديا داخل مسيرات إيرانية",
+     "url": "https://www.vetogate.com/5797043",
+     "source": "فيتو",
+     "time": "2026-12-23T01:56:45.000Z",
+     "seen": "2026-12-23T01:03:00.616Z"
+    },
+    {
      "title": "بعد موافقة الشيوخ نهائيا، تفاصيل مشروع قانون تبادل المعلومات للأغراض الضريبية",
      "url": "https://www.vetogate.com/5796878",
      "source": "فيتو",
@@ -2365,46 +2386,25 @@
      "seen": "2026-12-23T00:43:00.680Z"
     },
     {
-     "title": "الأندية الأكثر تتويجا بالسوبر الإيطالي بعد فوز لاتسيو بلقب الموسم الحالي",
-     "url": "https://www.vetogate.com/5797034",
-     "source": "فيتو",
-     "time": "2026-12-23T01:41:34.000Z",
-     "seen": "2026-12-23T00:43:00.680Z"
-    },
-    {
-     "title": "غلق مزلقان الطارف بنجع حمادي في قنا لمدة 5 أيام.. تعرف على المواعيد والطرق البديلة",
-     "url": "https://www.cairo24.com/2552442",
-     "source": "القاهرة 24",
-     "time": "2026-12-23T01:32:30.000Z",
-     "seen": "2026-12-23T00:33:00.331Z"
-    },
-    {
-     "title": "تموين أسيوط يضبط 5 أطنان سكر ومواد غذائية وأسمدة بدون فواتير في منفلوط",
-     "url": "https://www.cairo24.com/2552473",
-     "source": "القاهرة 24",
-     "time": "2026-12-23T01:21:46.000Z",
-     "seen": "2026-12-23T00:23:01.168Z"
-    },
-    {
-     "title": "الجيش الإيراني: حريق في ناقلة نفط ثانية بعد اصطدامها بلغم بحري شرق مضيق هرمز",
-     "url": "https://www.elbalad.news/7228557",
+     "title": "مصطفى الفقي: «حدوتة مصرية» لمحمد منير حكاية وطن.. وغناؤه عبّر عن البسطاء والكادحين",
+     "url": "https://www.elbalad.news/7228479",
      "source": "صدى البلد",
-     "time": "2026-12-23T00:51:58.000Z",
-     "seen": "2026-12-23T00:53:00.681Z"
+     "time": "2026-12-23T01:00:00.000Z",
+     "seen": "2026-12-23T01:03:00.616Z"
     },
     {
-     "title": "على روح الكينج .. سيدة تتطوّع بتوزيع وجبات ساخنة صدقة للراحل محمد منير | شاهد",
-     "url": "https://www.elbalad.news/7228556",
+     "title": "أخبار الوادي الجديد: المحافظه تفتح 15 خط سير في الفرافرة لتيسير انتقالات الأهالي و تفتح باب التقديم للحصول على قروض متناهية الصغر",
+     "url": "https://www.elbalad.news/7228388",
      "source": "صدى البلد",
-     "time": "2026-12-23T00:49:41.000Z",
-     "seen": "2026-12-23T00:53:00.681Z"
+     "time": "2026-12-23T01:00:00.000Z",
+     "seen": "2026-12-23T01:03:00.616Z"
     },
     {
-     "title": "أزمة لجنة الحكام تشتعل.. إقالة «الصباحي» واتهامات متبادلة مع عصام عبدالفتاح وتهديد باللجوء للقضاء",
-     "url": "https://www.elbalad.news/7228554",
+     "title": "دراسة تحذر: المشروبات السكرية والنظام الغذائي غير الصحي يرتبط بوفاة 70 ألف شخص سنويًا",
+     "url": "https://www.elbalad.news/7228347",
      "source": "صدى البلد",
-     "time": "2026-12-23T00:47:02.000Z",
-     "seen": "2026-12-23T00:53:00.681Z"
+     "time": "2026-12-23T01:00:00.000Z",
+     "seen": "2026-12-23T01:03:00.616Z"
     },
     {
      "title": "آخر تطورات الحالة الصحية لوزيرة الصحة السابقة هالة زايد (تفاصيل)",
@@ -3112,11 +3112,11 @@
      "seen": "2026-12-22T23:03:00.633Z"
     },
     {
-     "title": "مباريات الخميس 24 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oTWpWekZDZ29sclg1Wi1mSWhSVEZEQ3NsZUhTVU5vRHhiRm9ESVhFY2VDQnVpcWRDaW9YeC1nNnNFUHY3c09oUlo0ZFgwYjFkNE1mVmp6VU5GcXFmMEZ4TW0tUUNEejQ?oc=5",
+     "title": "مباريات الأربعاء 23 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnX2VHMFBjZ1VsWV8ydGhmYWVza3pKRkducWFzQ2tQUm11VURVQkQydGZnWlIwWG9lVkhFWVdhUk1pUzZVZEVnZFJLQTZoWmo3LTlnZlBCU0hsRllVSWlKTE40N04yMkU?oc=5",
      "source": "يلاكورة",
-     "time": "2026-12-22T22:03:38.000Z",
-     "seen": "2026-12-22T22:12:27.956Z"
+     "time": "2026-12-22T22:14:45.000Z",
+     "seen": "2026-12-23T01:03:00.616Z"
     },
     {
      "title": "بشرط جزائي وإعارة.. مانشستر سيتي على أعتاب خطف هدف برشلونة المميز",
@@ -3140,6 +3140,13 @@
      "seen": "2026-12-22T22:02:28.245Z"
     },
     {
+     "title": "جدول مباريات اليوم الأربعاء 23 ديسمبر 2026 .. القنوات الناقلة والمعلقين",
+     "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxNVWx4MWhqMVZLTldvbHpZc0h3UktqZ3JGREFKYllrRVE5Yl9XMDRBQXFWQm03UjVJTzVIYUFuUE1RTm5JU3loRVRrX1lvSWtkZkVZWGd1d19uaWw2bjU3OUxQOTNlcEFtVVVjdEF6OGNGdGFPYVZscTBMMVVheTQ5WmZxR09xVjJIT1lybDJuNVNVSG5oQU9halc3NC1sQms4T1dOa2FuVi1xbnRLdnozNjAycV9HNDhLUUg5ZTZmLWZzcGNRcFlINVVDT2RCYW9hcGZ3NW1sSGdfNVZMODVNOXVKY0VwRXpKMFlBR2lqVjllR1I1aDdZU2F1Um96R0NNNHo3eXlvajZwbHBGaWpMZnhLU2kyWFRoaGhLaTM0ekpDTndyY1pMTnI1ZWttYmhzTUs4TXYtekhMY29ya092ZG1ibzMyVDVQcUtwOVNoN2NfNURFbkdWS25KbXhpS3dHOVdfbG9lVTJIdEhwbXdObmhweWRXdHhmanVONy1LcjhaNkdHaVFZQXdqR3ZsSlM0c0NqVzN6aDBjYk1JZTlKQzI1azV6ZzVJLS0tci05eERWeWZpbTRjVDVkSGhZWU5iWHNBZXl1blVvYU1GUGEwS0o5U1g3WTk4UnJIZmxxTWxXSzBjRVJ1cFN2djgzaXYyMVZJakZkVVBJVVA3aDNnc25ZWmtnc0pOM0RCX0VBZkpWQ196anl5NjJIRjV3MmhJMkM4S1hhTnBUVkV4VGJFUWZLSTZZME84UGRKbHRpX19IR2pJS2swQW5kMkhCeXdlSTZtejRycGRaTUR5VzVwV1Y0a1ZXY3hOdFVJU2ozdUhndHk1MTVV?oc=5",
+     "source": "Kooora",
+     "time": "2026-12-22T21:02:22.000Z",
+     "seen": "2026-12-23T01:03:00.616Z"
+    },
+    {
      "title": "جدول ترتيب الدورى المصرى الممتاز.. بيراميدز يتصدر",
      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPc2R5T3RWLTU1RmNDYUxZZmxKUFBJdHV2amhoR0pfNE5CcjQxYWxERDJEdElHeUZKRnI0aGkyTGRaYjJOQzg5WnBDVTBOcG1BQmQyWTZHckx2NmlpY3RiRFRoN2JuN001eVJKcmVnSDh0X2UxSWhxNXM4XzJZR2hxV0ZNYVoxRG51cVhUY0NhZjFlUUJibDFOXzhGZWFRbkE2VGNZck16NkhyRjdRXzE2Q01JOUEtbUNPRGpwZVEzX0hvVC1VZ1dKTW9pb1R1UmpxdkNYRlJzdE9zQXB5T0EyVEkzcHNPVU80c0NYS2NKblBfbWVoMkVmSjNoUldGNkNYZ2pBS29tRWFjQ3VPcmZYMmp0SDBVYmZNdUJ2dGdhRkI5UDktUjZpWmtneXFTRzVlSzRTdkNXdjJaek94YkNaVEYyMDRvbDlXdV9GaG1Iam9DYTdfN291cGt3b01hczRUYkg5bnR4OG9VWmg5d2JKZG5QSlk5SEF5NjVBUkl1RUZBRHgzR1RGSXRGUmlFeTZwQ1lRUWwzYjdNX0pNUmxPNUFVS0FuRUxmZHNZ0gGmA0FVX3lxTE1tTXUyRFprRWdDaDFxYUlWLUhHNFVUSEpRWGthTTE4NWswWHk4MmVsNEVTQW9Tem9NOTlQN0NwUGFSSXpIQTd3YVlpbUJxMXA3NEpqd19YbV9YRktnN0pPMThnbUdCV1FUOUdvZDV3QmNRNlRGTTlBbC1IWnl5ZjVaRm9MUFg3eUhSNXJpdXZnUVR1RjU5eEp1MXlubVBoZGNXUnVQX3l2N2hZUHp4dUdCSXZDNi1KMEpab3RFb2VzX0FmcGFjTEJtRlJaUkNoZTNOMkM0ajV3UGItTUprREhlTVlkSWg5aFNyWGJQLU5PVHM3UWV5c3BSRmNDdlh6VFV0aTRBZ3RwblhpQnk0dWVHMWU1c1pZUVJPQmRBVk9iMi1EQzg1cGhlNExjLTU2NEtjZFU4OFE0bjF1d1ZfNTBEX0hIMnFkUGtNREJRVjBjck83SjYzblhONUZqMC1SSkt1R0xJNEZSQ25CLWdNQWZuNUVXUXBacnNoaXdDRFRVX1o5YzhtSkVOcThSSVhNTXdfdV9iWWIwUnRTd2xzYWxlSnBUTUtn?oc=5",
      "source": "اليوم السابع",
@@ -3161,11 +3168,11 @@
      "seen": "2026-12-22T22:22:27.851Z"
     },
     {
-     "title": "جماهير برشلونة لن تحبني: فينيسيوس يوجه رسالة نارية للعنصريين.. ويروي أقسى لحظات حياته",
-     "url": "https://news.google.com/rss/articles/CBMi-wVBVV95cUxOM3htRDRCQTRKZ3JZdk5LZWhGdUp5ekJlejBfZDBHdk5HN0x4c2JvQnNOanRKVXEtREYyTHVhNUd2RkZZZXI1WmY1Z0g4REd6YmZ3d2Q4amZnSWkxUGdweGh3emZheDZZMWFhOEt6MUpPRGZlN0pnYXJWdGplOW52eWxvZ3pVUHVPSVRvQ095NEV3SGdUYmFyMjd2NXhNS1VQR2lOSUhzck1tNkxBcGxUS0VzTzJqdWdoM3VsYTVCczFTMWhyaTFHRHd4VUlZWV9fZnY0eVNScVQxZExQLS0zTEQ5QUExVlZEU1lpaF8xdl9HcEI0am9Jbjg0Mm9nMVFNSm95ejFQaTZ5TVQ3NUl3em1fV0poVTBtMlZUaDdraDlMOVRsdlAwRTdudTI3dTBvWGoyeEc2LWVMcElra213ODVIUWpLMTk0OHFDMnZxT2t5UmlfUVlSRWd0T0dQRFlnak14MWVMX19KdWpjMDRXYVg5LTlnSTRzYTNteFN3VE10VGFSZmhTcmR5ZU5JZ0U3WEdWb2lDYllkYUhGcnhKS1BEUDZiWnMzSFgtUElTclAwNVk1TjVTTVlFNElmN25QODNXTmhYeFFVbGgzekxnd041eG5ELXYyRlBQMlRuX2lYUXlUeEtnenBvUGcxMmV1TVM2RVRmd1hWRW11U2ZaWWhVdzFZQmlQR3BkSWRFZFFCME9Gai1HTTVOcG1waTdNamg1cXpLanJMSF9KcU93NFhJMDlLTFFOd1VabC0tZ1dkeUN3bzdpNVVPczlQblpEdno3a3dsZ3M2NGpxcVllc2JWU2E5VjU5UFhNakJEdkVVMG5uM2lqOUFWc2IxQ05nOE14blNIS21SRFN6WUt3NjEzR3pDSy1sWDBIT1F5MG43WlhBbER6bkJ0RDIzTGc5dVVkRFRGdE9Ic2NCbGppa1RyaGJPcWNneklSWjc4NWUtN00yck90ZDJoTTROSGl1YWdEUm5Pc1lRcm5vWnRfbF9hVUJHOERBRkVr?oc=5",
-     "source": "Kooora",
-     "time": "2026-12-22T19:28:57.000Z",
-     "seen": "2026-12-22T20:22:26.832Z"
+     "title": "لم يخسر الأبيض معه.. الغازي حكما لمباراة الزمالك ضد طلائع الجيش",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mNkJyaWJQOUF5bHVKdFROUHJvdEFGd013a0NnM3pkX3A1cGhuMDY3NW9YdjZKQkQ4MEV6cXd0WEo1T3lvcUJNWDNOR1Qxb2lx0gH8A0FVX3lxTE5lYVRxX3hkd1Vxb2lQeVNMcGR6V3dTYVNwaVdjNEtTVE1ob0w2MFl6a3BsOTlsVGZ2UHhTRVFOMEdoRkNkWnI5REdZOXpQOExtRTR2MEtLVG5GOHZhbHg0QVkzNTR6cmJubi13anBRYkJsV1lETFdxQ19CdDNLQjNoVzgzN3dDNTZicGt5RFpnOUdEVFp1M0Fwdl90TTBrdW9VT3FDVkoyY09POVlidTFYM3FLSFRNY2lQcUl4TjNsN1N4QVRUbURxYUI2X19VSFlldmN3S0hMMnVxc1M5RGEwLTdEdy05eDJjSFZpd3J3RUdRa1V2RDZYY2ZydEZVZlA4QzVMamFiRjFQb2JheFNGU3VYamoycWV4V1Yyb2xxS29QVXMwdFc4QkJDNjdCMUdVd3ZBM1NFTm8wTDQ3V2Q2QzdQSnZpR0hvN1RGdjIxSGp2REVkakE5bTk4NWg3QTlCNkhRR2ZsdGxmVllMX0JXZ2tGRzRFYXhTV2lLZ2VsS216VHpvdXJOd2pZbGNQblFJczQtUHBNSW10M3VDb29iM3dqbkp5SjQ5cjlQM2ZVdU9qYW45SGhSbFZYeGM5bUtQZUZzR3JITzJMTV9LMDBDSjYzb3FERURDaFJzbXFET0ZVSEtLYW1qRkFPbWtjLVk2VUp2NDZfaGY2Zjk?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-22T19:31:00.000Z",
+     "seen": "2026-12-23T01:03:00.616Z"
     },
     {
      "title": "محمد الغازى حكما لمباراة الزمالك وطلائع الجيش فى الجولة 12 من الدورى",
@@ -3173,13 +3180,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-22T19:25:00.000Z",
      "seen": "2026-12-22T21:02:26.947Z"
-    },
-    {
-     "title": "بهدفه ضد القناة.. أحمد ياسر ريان يصل لـ 17 هدفا في 2026",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wZ0ZSd2RySFJ3dVVsbm5VODljcUpqMUNpREpMMnozWlZMVERNeFViOWJXUU1feC1sVHV0czdaV2xyZ3JTeHRZaEZBT3l2eklS0gGOA0FVX3lxTE5EaDkwOU53SmhLc01ybTQzcGdXR0lJOEtiMmZ4VEVTNlFFRjlhdmtRRGVuOTJIWmFHMTAtUGNRRWdPYzBieWVnNUxBeFlfMXl2TnNHN1VYd0d3MzJiMWNxS1V6WnhNdTAtVjlUenpsZGM1R3VlNkFnNWs0RnVUWVUyZDNkcGd1MkExSGJGdFZLd3c3dmdoYkpUZk5Kd0FOTHJ1akZzc193SmNpUFZQZ3NZdUxJMGViaWhicEh4SmxJWm8tbHFMaExYejJLUzFTYXJ1UzFKdzlxUnE0QVdMY0w3aGV5SUFfVGxTdkNETFExVHlxMG5JODRZRGlLRkY0LVowSldDOTNFSk8zaDkyUmNtNzc5aGM2Yl9nN25nUV9jSGxOemNNTlFOa2tObHNDdW90Qkc5bG5OUTRsUXhEaGpyV19aeU5lYlJ5NXZYUS1KbVd2b1AwaElZWXRmZDloekZQVkNLeEwydk9OVTJyaHZhU1c5TUo4MktpdGE2bjczTmNOc3lxMjgwTHJqUVNB?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-22T19:22:00.000Z",
-     "seen": "2026-12-22T20:42:26.433Z"
     },
     {
      "title": "وثيقة رسمية من الفيفا تعيد جدل هداف منتخب مصر التاريخي بين محمد صلاح وحسام حسن",
@@ -3212,7 +3212,7 @@
  "marketErrors": [
   "egx30: HTTP 429",
   "brent: HTTP 429",
-  "eurusd: HTTP 429",
-  "sp500: HTTP 429"
+  "sp500: HTTP 429",
+  "eurusd: HTTP 429"
  ]
 }
