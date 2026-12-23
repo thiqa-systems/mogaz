@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:53:55.456Z",
+ "updated": "2026-12-23T05:03:56.124Z",
  "minute": [
   "شهدت الأسواق متابعة لأسعار الدولار واستقرار الذهب عيار 21 عند 5640 جنيهاً، إلى جانب انخفاض أسعار النفط وبرنت يسجل 93.42 دولار للبرميل.",
   "أُطلقت حزمة حوافز استثمارية لتشجيع المطورين العقاريين على تبني اشتراطات العمران الأخضر، وسط حديث عن دور العقار كمصدر للنقد الأجنبي والتوريق للتمويل.",
@@ -12,8 +12,8 @@
   "model": "gemini-3.6-flash",
   "key": 1,
   "impacts": 8,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-23T04:53:55.456Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-23T05:03:56.124Z"
  },
  "markets": [
   {
@@ -33,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5448,
-   "change": -0.34,
-   "asOf": "2026-12-23T04:43:55.000Z",
+   "value": 5443,
+   "change": -1.2,
+   "asOf": "2026-12-23T04:54:27.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -44,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6220,
-   "change": -0.34,
-   "asOf": "2026-12-23T04:43:55.000Z",
+   "value": 6215,
+   "change": -1.2,
+   "asOf": "2026-12-23T04:54:27.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -54,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4669,
-   "change": -0.34,
-   "asOf": "2026-12-23T04:43:55.000Z",
+   "value": 4666,
+   "change": -1.2,
+   "asOf": "2026-12-23T04:54:27.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -64,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43581,
-   "change": -0.34,
-   "asOf": "2026-12-23T04:43:55.000Z",
+   "value": 43546,
+   "change": -1.2,
+   "asOf": "2026-12-23T04:54:27.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -75,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3601,
-   "change": -0.16,
-   "asOf": "2026-12-23T04:43:55.000Z",
+   "value": 3599,
+   "change": -1.03,
+   "asOf": "2026-12-23T04:54:27.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -85,9 +85,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 57.47,
-   "change": -0.33,
-   "asOf": "2026-12-23T04:53:10.000Z",
+   "value": 57.48,
+   "change": -0.31,
+   "asOf": "2026-12-23T05:03:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -126,8 +126,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 68.68,
-   "change": -0.23,
-   "asOf": "2026-12-23T04:53:10.000Z",
+   "change": -0.22,
+   "asOf": "2026-12-23T05:03:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0681,
-   "change": -0.24,
-   "asOf": "2026-12-23T04:53:10.000Z",
+   "value": 1.0684,
+   "change": -0.21,
+   "asOf": "2026-12-23T05:04:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -158,8 +158,8 @@
    "group": "global",
    "home": true,
    "value": 90.68,
-   "change": -3.43,
-   "asOf": "2026-12-23T04:42:59.000Z",
+   "change": 0.08,
+   "asOf": "2026-12-23T04:51:49.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -167,9 +167,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7349,
-   "change": 0.66,
-   "asOf": "2026-12-21T21:00:00.000Z",
+   "value": 7318,
+   "change": 0.23,
+   "asOf": "2026-12-22T21:36:55.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -180,7 +180,7 @@
    "home": true,
    "value": 47187,
    "change": 4.9,
-   "asOf": "2026-12-23T04:53:59.000Z",
+   "asOf": "2026-12-23T05:04:31.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2341,17 +2341,31 @@
    "title": "مصر",
    "items": [
     {
+     "title": "8 أيام على غلق باب التقديم، آخر تطورات مبادرة 5 آلاف فدان لشباب الوادي الجديد",
+     "url": "https://www.vetogate.com/5797026",
+     "source": "فيتو",
+     "time": "2026-12-23T06:03:38.000Z",
+     "seen": "2026-12-23T05:03:56.124Z"
+    },
+    {
+     "title": "بعد انخفاضه أمس لأدنى مستوى، تطور جديد في أسعار الذهب اليوم مع ترقب بيانات التضخم الأمريكية",
+     "url": "https://www.vetogate.com/5797071",
+     "source": "فيتو",
+     "time": "2026-12-23T06:00:57.000Z",
+     "seen": "2026-12-23T05:03:56.124Z"
+    },
+    {
+     "title": "خضراوات شتوية غنية بالحديد للوقاية من الأنيميا وتعزيز صحة الجسم",
+     "url": "https://www.vetogate.com/5797035",
+     "source": "فيتو",
+     "time": "2026-12-23T06:00:47.000Z",
+     "seen": "2026-12-23T05:03:56.124Z"
+    },
+    {
      "title": "مطرانية الأقباط الكاثوليك بالبحر الأحمر تعلن مواعيد قداسات عيد الميلاد ورأس السنة 2027",
      "url": "https://www.cairo24.com/2552362",
      "source": "القاهرة 24",
      "time": "2026-12-23T05:45:38.000Z",
-     "seen": "2026-12-23T04:53:55.456Z"
-    },
-    {
-     "title": "اليوم، أولى جلسات محاكمة مستريحة الأدوات المنزلية بأوسيم، 15 حكما ضدها واتهامات جديدة",
-     "url": "https://www.vetogate.com/5796981",
-     "source": "فيتو",
-     "time": "2026-12-23T05:44:31.000Z",
      "seen": "2026-12-23T04:53:55.456Z"
     },
     {
@@ -2369,39 +2383,25 @@
      "seen": "2026-12-23T04:33:55.613Z"
     },
     {
-     "title": "أستراليا تتجه لتعليق بعض الخدمات الإلكترونية بسبب تهديدات سيبرانية",
-     "url": "https://www.vetogate.com/5797068",
-     "source": "فيتو",
-     "time": "2026-12-23T05:26:59.000Z",
-     "seen": "2026-12-23T04:33:55.613Z"
-    },
-    {
-     "title": "\"مياه الأقصر\" تعلن إنهاء تنفيذ مشروعات الصرف الصحي بـ7 قرى بإسنا وتوجه دعوة للمواطنين",
-     "url": "https://www.vetogate.com/5797070",
-     "source": "فيتو",
-     "time": "2026-12-23T05:18:43.000Z",
-     "seen": "2026-12-23T04:23:56.216Z"
-    },
-    {
-     "title": "شبانة: ياسر إبراهيم يرغب في الرحيل عن الأهلي.. ورامي ربيعة طلب مليون دولار للعودة",
-     "url": "https://www.elbalad.news/7228527",
+     "title": "تحذير من «التنمية المحلية والبيئة»: تراجع جودة الهواء اليوم وغدا.. ومناشدة بتجنب الأنشطة الخارجية",
+     "url": "https://www.elbalad.news/7228457",
      "source": "صدى البلد",
-     "time": "2026-12-23T04:30:00.000Z",
-     "seen": "2026-12-23T04:33:55.613Z"
+     "time": "2026-12-23T05:00:00.000Z",
+     "seen": "2026-12-23T05:03:56.124Z"
     },
     {
-     "title": "بتهمة النصب.. الحكم في استئناف المتهمين فى منصة FBC على حكم حبسهم 5 سنوات",
-     "url": "https://www.elbalad.news/7228277",
+     "title": "طريقة عمل البليلة باللبن في المنزل.. بمذاق شهي ومميز",
+     "url": "https://www.elbalad.news/7228319",
      "source": "صدى البلد",
-     "time": "2026-12-23T04:30:00.000Z",
-     "seen": "2026-12-23T04:33:55.613Z"
+     "time": "2026-12-23T05:00:00.000Z",
+     "seen": "2026-12-23T05:03:56.124Z"
     },
     {
-     "title": "إعلامي يكشف: الأهلي يُطيح بـ5 لاعبين في يناير .. ويحسم مصير الدبيس وكريم فؤاد وأحمد رضا",
-     "url": "https://www.elbalad.news/7228545",
+     "title": "حقيقة حُرمة فطام الطفل في الأشهر الحرم .. دار الإفتاء توضح",
+     "url": "https://www.elbalad.news/7227967",
      "source": "صدى البلد",
-     "time": "2026-12-23T04:20:00.000Z",
-     "seen": "2026-12-23T04:23:56.216Z"
+     "time": "2026-12-23T05:00:00.000Z",
+     "seen": "2026-12-23T05:03:56.124Z"
     },
     {
      "title": "\"مدبولي\": الدولة تنتهج مسارًا متوازنًا يجمع بين متطلبات التنمية والحفاظ على قيمة المواقع الأثرية",
@@ -2445,11 +2445,25 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "معدل الفقر 36.6% خلال 2023-2024.. \"المركزي\" يدرس إتاحة شراء",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0WkhTZEJSek45WGdLd19kVTFVZW5iRW9EQmFHMjg3VjVPWHBUUGplNkV0NVNmYlFKaE90WGFjU19rN29KSHo2ZE95aW0xVlBO?oc=5",
+     "source": "ايكونومي بلس",
+     "time": "2026-12-23T05:00:42.000Z",
+     "seen": "2026-12-23T05:03:56.124Z"
+    },
+    {
      "title": "أسعار الذهب اليوم في مصر.. تحركات جديدة لـ عيار 21 وجميع أنواع السبائك خلال 24 ساعة",
      "url": "https://news.google.com/rss/articles/CBMi2wRBVV95cUxNWk5ycFg1UlZlZHlPekI5SXViZ2IwaG1rNVZGSWtRckdHcjFPWFVGaVRGZFljTkJjRVhtQVZscGJvMDZnVThZZUhnODlpekxFeWZMZVk2WTlhVGtUZl9CVU53ZnZwLXUxUk9CaGY3UkNtcHB1emszcUlhZ19KaXBpaEtFaVRidWRZUkZSSTRhbWdfMTh6Y1ctajZtZW1rQXFMdFBITjdpamVqMjVUNF9qd21PN05GNHVsbWQ1MjBrczJYZXR5Uk15RkFmWFkxeTZRRVB0VHNtb1Bjak81eHpBd21pSk51NVdqaHVTazVSZ1AwV0xhdDZkczZQeXFPOXdOZFhLRi1OQzljOHYwRENRSmp5Y1pDbFFzTGRTMXpoQ29mUjhsQWE0enBqSTJnVG1KR283Rzl6QURSRHJIMlFaXzlJX093X2gzUDBQU2I4bHNjYzRHNUE4YjVuSzVNWTItcXlQYzFlX19tVW4tM1RycXJXdTNLQm9PRmJ1TFhWV2JEMENWb09PbzhoQVlvdVUzN1A1QVNOblQzdTJLU1UtbXpqelM2d0Zfck1HTVA4NVAwRGlUNGlhMWVqc1NadlIyNUs3cGUyU1JicVhwZnd1QnhLTmYyV2FldHFqcUpfeTVVUWdkc1dHQ01rbVBmTlBGaGJoRDBnRkE4OFlISGZ1Y19fdVRUcWpPQnQwSjZHd0liWDFXTTJrLUE1dkEwTEhzYVlnNE1XWGtBZUF1YmM1bmNfM3hoMnBqX2IwNTRWR2FER3pvRTBudFJlUjM3MEJfRERUaWZkeFZMRjg?oc=5",
      "source": "مبتدا",
      "time": "2026-12-23T04:29:02.000Z",
      "seen": "2026-12-23T04:33:55.613Z"
+    },
+    {
+     "title": "تعرف على سعر الدولار مقابل الجنيه فى البنوك اليوم الأربعاء",
+     "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxNQjdWd19aSEJ1cmFTNkRCM2dyMmNRV3hWRFJ1ZXUxSzc3OW54NnF3WVI5NDd3cnFzNnRKY25iWlJhSkIzY0FWM3Q1dzJicEMxWld3NWk5S1NfRDV3RHotYlFRR3ZmSGVydF9LMEhMUnNIX2wwVHBwa1JsZnRSbnZnV2pmTmdJRmhRVG9FdUpSNGZnR2JzcDdpUTQ4aVRPUTFjZFhkNW1SVkVib2lEdnF5WmFXSjAwWnVFMEo5MlR1UlJHd2xMalZYR2ZsMEVoN3g1SHlwOVlEOG9NTmtzMjdTWkJkcVR2bVBBZkd6ZFQyQ1U5VzZMUVlIcG81d1o0UERzMnBfLVdKdUxabC16SmlHa0RSSnZhNmVBTkEzbk93UTVuSlVoU0VfSXlJUUxHZ0o1ZGhjQV9aN1pVeFBMM1lJT0J2eWNLQjhOVEtiajFodmhLaV83TW9DMUVXb1JPWEE4SGdqS0lUdTEwMVE0ZFdXYTdpNVlIdXJxMWYwV0pfMUx4ODJTai0zRjQ2SXRZVk5iX3VYeTdmeHhVQVdtUnM4ZlYyM2hvaEh3d3BUWTFseFZ2SjB3bzhkTU9meEFfR2tiVTB3TW9LaVp6M3A0VkIwclRsUk9fbmJGV3Z2QXZsSjhwU2VFWktYWTZB0gHqA0FVX3lxTE1CN1Z3X1pIQnVyYVM2REIzZ3IyY1FXeFZEUnVldTFLNzc5bng2cXdZUjk0N3dycXM2dEpjbmJaUmFKQjNjQVYzdDV3MmJwQzFaV3c1aTlLU19ENXdEei1iUVFHdmZIZXJ0X0swSExSc0hfbDBUcHBrUmxmdFJudmdXamZOZ0lGaFFUb0V1SlI0ZmdHYnNwN2lRNDhpVE9RMWNkWGQ1bVJWRWJvaUR2cXlaYVdKMDBadUUwSjkyVHVSUkd3bExqVlhHZmwwRWg3eDVIeXA5WUQ4b01Oa3MyN1NaQmRxVHZtUEFmR3pkVDJDVTlXNkxRWUhwbzV3WjRQRHMycF8tV0p1TFpsLXpKaUdrRFJKdmE2ZUFOQTNuT3dRNW5KVWhTRV9JeUlRTEdnSjVkaGNBX1o3WlV4UEwzWUlPQnZ5Y0tCOE5US2JqMWh2aEtpXzdNb0MxRVdvUk9YQThIZ2pLSVR1MTAxUTRkV1dhN2k1WUh1cnExZjBXSl8xTHg4MlNqLTNGNDZJdFlWTmJfdVh5N2Z4eFVBV21SczhmVjIzaG9oSHd3cFRZMWx4VnZKMHdvOGRNT2Z4QV9Ha2JVMHdNb0tpWnozcDRWQjByVGxST19uYkZXdnZBdmxKOHBTZUVaS1hZNkE?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-23T04:03:53.000Z",
+     "seen": "2026-12-23T05:03:56.124Z"
     },
     {
      "title": "سعر الدولار اليوم 23 ديسمبر 2026 في البنوك.. اعرف وصل لكام",
@@ -2458,13 +2472,6 @@
      "time": "2026-12-23T04:02:18.000Z",
      "seen": "2026-12-23T04:03:56.235Z",
      "impact": "يتيح معرفة سعر الدولار في البنوك للمستوردين والأفراد تقييم أسعار السلع وحجم السيولة الأجنبية."
-    },
-    {
-     "title": "تعرف على سعر الدولار مقابل الجنيه فى البنوك اليوم الأربعاء",
-     "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNaUlQRHFHbUhoM0owVnU5d3E3UGRlbWltbmpzNkdXRWdSd3h5ejdFc3p3XzlESUJtcXR2ODdqdFU5d0ROc2tBcTlxYmFoemtGbjBadWtGOW1YemJIMXZXNDFvS2ZrdFk5THBRWnNBX09fcGl1bE5tSHMtc3ZJWFhZRjdJQ3I3V01VN3NSVzZheEdaSW1TVktLMDRVQXI4QkhMZnQ2ZURGdHFQaEhPV0NZaHdGSEJ3Rk93eHlMQk5vVmFxT0ljVkMtVVdDUUprT21EYkhRQ1ZTSHBMS1IzQlhnYzNSdVlGVU9wNEowMkxTUFJhZUlJbzFVNEVVbFFzR0ZkUFZXYV90Wmp2U0dsMkdoQUwybUg4YXBPV3Jyb1RBeG1OOXlaOHlQU2diaFo0aEh1TE5odnh0SkRtUjlnaUtqSUV0SEFlSU90amxsYU1pRUtyS2tfMGRtZ0VHdWhvaFV4bENSWTdRaG5pcWhzY19BeEVHRThTdUt2ZXh3TzFmZm45UWRPUllmVzNIOVo1WGlySVN1d0pSWVh2WnlNNXhqaFlUdnFBSERLY0d2N29jRnFXUHZoeEh5cExDdnk5c1M5THY1b014blpfdE5TXzdkQ1VWazFfZHRZdThwWHBaTFhDMjUtaThSOE50RC1rSG_SAeoDQVVfeXFMTUI3VndfWkhCdXJhUzZEQjNncjJjUVd4VkRSdWV1MUs3NzlueDZxd1lSOTQ3d3JxczZ0SmNuYlpSYUpCM2NBVjN0NXcyYnBDMVpXdzVpOUtTX0Q1d0R6LWJRUUd2ZkhlcnRfSzBITFJzSF9sMFRwcGtSbGZ0Um52Z1dqZk5nSUZoUVRvRXVKUjRmZ0dic3A3aVE0OGlUT1ExY2RYZDVtUlZFYm9pRHZxeVphV0owMFp1RTBKOTJUdVJSR3dsTGpWWEdmbDBFaDd4NUh5cDlZRDhvTU5rczI3U1pCZHFUdm1QQWZHemRUMkNVOVc2TFFZSHBvNXdaNFBEczJwXy1XSnVMWmwtekppR2tEUkp2YTZlQU5BM25Pd1E1bkpVaFNFX0l5SVFMR2dKNWRoY0FfWjdaVXhQTDNZSU9CdnljS0I4TlRLYmoxaHZoS2lfN01vQzFFV29ST1hBOEhnaktJVHUxMDFRNGRXV2E3aTVZSHVycTFmMFdKXzFMeDgyU2otM0Y0Nkl0WVZOYl91WHk3Znh4VUFXbVJzOGZWMjNob2hId3dwVFkxbHhWdkowd284ZE1PZnhBX0drYlUwd01vS2laejNwNFZCMHJUbFJPX25iRld2dkF2bEo4cFNlRVpLWFk2QQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-23T04:00:00.000Z",
-     "seen": "2026-12-23T04:13:56.077Z"
     },
     {
      "title": "أسعار الذهب في السعودية تتراجع مع صعود الدولار وتزايد رهانات رفع الفائدة",
@@ -2538,13 +2545,6 @@
      "source": "الشرق بلومبرغ",
      "time": "2026-12-22T23:14:47.000Z",
      "seen": "2026-12-22T23:53:00.491Z"
-    },
-    {
-     "title": "مفاجأة في أسعار سبائك الذهب اليوم الأربعاء بعد التراجع الكبير محليًا وعالميًا",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92cGVVQWlUQlFxRURRMl9OamVnQnRYc29Ed1FvQWk5QlVGZHd4ZUJsTllCeWJIaFBYejNLc3NOZ1I3QVlOOGFQcjhsTllzd3NYWEZIVkRpN0l0UXlUdkc0?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-22T22:42:00.000Z",
-     "seen": "2026-12-22T22:53:00.517Z"
     }
    ]
   },
@@ -2876,6 +2876,27 @@
    "title": "العالم",
    "items": [
     {
+     "title": "أي دول العالم سجلت أدنى معدلات للأمراض المرتبطة بالشيخوخة؟",
+     "url": "https://arabic.euronews.com/2026/12/23/where-in-the-world-are-people-ageing-the-healthiest",
+     "source": "يورونيوز",
+     "time": "2026-12-23T05:00:43.000Z",
+     "seen": "2026-12-23T05:03:56.124Z"
+    },
+    {
+     "title": "غزة.. قتيلان وإصابات جراء قصف إسرائيل على القطاع",
+     "url": "https://www.skynewsarabia.com/middle-east/1913039-%D8%BA%D8%B2%D8%A9-%D9%82%D8%AA%D9%8A%D9%84%D8%A7%D9%86-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AC%D8%B1%D8%A7%D8%A1-%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-23T04:59:35.000Z",
+     "seen": "2026-12-23T05:03:56.124Z"
+    },
+    {
+     "title": "ضربات باكستانية على شرق أفغانستان توقع قتلى بينهم أطفال",
+     "url": "https://www.france24.com/ar/%D8%A2%D8%B3%D9%8A%D8%A7/20261223-%D9%85%D9%82%D8%AA%D9%84-%D8%AB%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%82%D9%84-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%81%D9%8A-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86%D9%8A%D8%A9-%D8%B4%D8%B1%D9%82-%D8%A3%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86",
+     "source": "فرانس 24",
+     "time": "2026-12-23T04:53:42.000Z",
+     "seen": "2026-12-23T05:03:56.124Z"
+    },
+    {
      "title": "مصر.. الداخلية ترد على ادعاء سيدة \"منعها من الدخول\" و\"إساءة معاملتها\" في المطار وتكشف ما جرى",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/23/egypt-moi-responds-to-womans-claims-of-being-denied-entry-and-mistreated",
      "source": "CNN بالعربية",
@@ -2909,13 +2930,6 @@
      "source": "العربية",
      "time": "2026-12-23T04:00:18.000Z",
      "seen": "2026-12-23T04:13:56.077Z"
-    },
-    {
-     "title": "موسكو تهاجم كييف بصواريخ باليستية وتشن ضربات على زابوريجيا",
-     "url": "https://www.skynewsarabia.com/world/1913033-%D9%85%D9%88%D8%B3%D9%83%D9%88-%D8%AA%D9%87%D8%A7%D8%AC%D9%85-%D9%83%D9%8A%D9%8A%D9%81-%D8%A8%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A8%D8%A7%D9%84%D9%8A%D8%B3%D8%AA%D9%8A%D8%A9-%D9%88%D8%AA%D8%B4%D9%86-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%B2%D8%A7%D8%A8%D9%88%D8%B1%D9%8A%D8%AC%D9%8A%D8%A7",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-23T03:54:08.000Z",
-     "seen": "2026-12-23T04:03:56.235Z"
     },
     {
      "title": "الممثل والمخرج الأميركي كلينت إيستوود يرحل عن 96 عاماً بحسب نيويورك تايمز",
@@ -2958,20 +2972,6 @@
      "source": "الجزيرة",
      "time": "2026-12-23T01:36:21.000Z",
      "seen": "2026-12-23T04:53:55.456Z"
-    },
-    {
-     "title": "استهداف ناقلات النفط.. بغداد توفد لجنة إلى طهران وتحذر من التصعيد",
-     "url": "https://www.aljazeera.net/news/2026/12/23/%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d8%a8%d8%ba%d8%af%d8%a7%d8%af-%d8%aa%d9%88%d9%81%d8%af-%d9%84%d8%ac%d9%86%d8%a9?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-23T01:12:26.000Z",
-     "seen": "2026-12-23T04:23:56.216Z"
-    },
-    {
-     "title": "حصاد الدراما العربية 2026.. السياسة والجريمة وانتقام النساء",
-     "url": "https://www.aljazeera.net/arts/2026/12/23/%d8%ad%d8%b5%d8%a7%d8%af-%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d9%85%d8%a7-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-2026-%d9%85%d9%86-%d8%b5%d8%af%d9%85%d8%a7%d8%aa?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-23T01:12:25.000Z",
-     "seen": "2026-12-23T04:23:56.216Z"
     }
    ]
   },
