@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:53:55.497Z",
+ "updated": "2026-12-23T06:03:55.688Z",
  "minute": [
   "تناولت الأخبار الاقتصادية في مصر استقرار سعر الدولار تحت حاجز 54 جنيهًا واستقرار أسعار الذهب والسلع الأساسية.",
   "أُعلن عن إطلاق حزمة حوافز استثمارية لتشجيع المطورين العقاريين على تبني اشتراطات العمران الأخضر.",
@@ -10,7 +10,9 @@
   "at": "2026-12-23T05:43:56.024Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 6
+  "impacts": 6,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: The operation was aborted due to timeout; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-23T06:03:55.688Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5453,
-   "change": -0.24,
-   "asOf": "2026-12-23T05:43:50.000Z",
+   "value": 5460,
+   "change": -0.11,
+   "asOf": "2026-12-23T05:54:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6226,
-   "change": -0.24,
-   "asOf": "2026-12-23T05:43:50.000Z",
+   "value": 6234,
+   "change": -0.11,
+   "asOf": "2026-12-23T05:54:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4674,
-   "change": -0.24,
-   "asOf": "2026-12-23T05:43:50.000Z",
+   "value": 4680,
+   "change": -0.11,
+   "asOf": "2026-12-23T05:54:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43623,
-   "change": -0.24,
-   "asOf": "2026-12-23T05:43:50.000Z",
+   "value": 43682,
+   "change": -0.11,
+   "asOf": "2026-12-23T05:54:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3606,
-   "change": -0.03,
-   "asOf": "2026-12-23T05:43:50.000Z",
+   "value": 3611,
+   "change": 0.11,
+   "asOf": "2026-12-23T05:54:47.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0681,
-   "change": -0.24,
-   "asOf": "2026-12-23T05:53:11.000Z",
+   "value": 1.0679,
+   "change": -0.26,
+   "asOf": "2026-12-23T06:04:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 90.55,
-   "change": -3.57,
-   "asOf": "2026-12-23T05:43:14.000Z",
+   "value": 90.59,
+   "change": -3.53,
+   "asOf": "2026-12-23T05:50:58.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47039,
-   "change": 4.57,
-   "asOf": "2026-12-23T05:53:58.000Z",
+   "value": 47103,
+   "change": 4.71,
+   "asOf": "2026-12-23T06:04:56.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2339,32 +2341,39 @@
    "title": "مصر",
    "items": [
     {
+     "title": "بعد 8 سنوات، القمر العملاق يصل الليلة إلى أقرب نقطة من الأرض ويزين سماء مصر",
+     "url": "https://www.vetogate.com/5797076",
+     "source": "فيتو",
+     "time": "2026-12-23T07:03:48.000Z",
+     "seen": "2026-12-23T06:03:55.688Z"
+    },
+    {
+     "title": "\"اللهم إن كان رزقي في السماء فأنزله\".. دعاء الصباح لجلب الرزق والبركة",
+     "url": "https://www.vetogate.com/5795485",
+     "source": "فيتو",
+     "time": "2026-12-23T07:01:31.000Z",
+     "seen": "2026-12-23T06:03:55.688Z"
+    },
+    {
+     "title": "طريقة عمل البسكويت المملح بالجبن، لذيذ ولا يقاوم",
+     "url": "https://www.vetogate.com/5797052",
+     "source": "فيتو",
+     "time": "2026-12-23T07:00:54.000Z",
+     "seen": "2026-12-23T06:03:55.688Z"
+    },
+    {
+     "title": "مش بتكمل خط سيرها.. استغاثة أهالي قرية دلهمو بالمنوفية: عربيات الأجرة خط أشمون بترجع من نص الطريق",
+     "url": "https://www.cairo24.com/2552445",
+     "source": "القاهرة 24",
+     "time": "2026-12-23T06:56:44.000Z",
+     "seen": "2026-12-23T06:03:55.688Z"
+    },
+    {
      "title": "موسكو تهاجم كييف بصواريخ باليستية وتشن ضربات على زابوريجيا",
      "url": "https://www.cairo24.com/2552522",
      "source": "القاهرة 24",
      "time": "2026-12-23T06:52:42.000Z",
      "seen": "2026-12-23T05:53:55.497Z"
-    },
-    {
-     "title": "أسعار الفاكهة اليوم، الجوافة تتهاوى إلى 16 جنيها وارتفاع البلح السماني",
-     "url": "https://www.vetogate.com/5796586",
-     "source": "فيتو",
-     "time": "2026-12-23T06:50:09.000Z",
-     "seen": "2026-12-23T05:53:55.497Z"
-    },
-    {
-     "title": "الجامع الأزهر يناقش اليوم \"دروس وعبر من حياة الصحابة الكرام.. عبد الله بن مسعود نموذجًا\"",
-     "url": "https://www.vetogate.com/5796962",
-     "source": "فيتو",
-     "time": "2026-12-23T06:48:23.000Z",
-     "seen": "2026-12-23T05:53:55.497Z"
-    },
-    {
-     "title": "محمد مهران ينضم لأبطال مسلسل \"تمكين\" ويجسد شخصية قيادي إخواني",
-     "url": "https://www.vetogate.com/5797002",
-     "source": "فيتو",
-     "time": "2026-12-23T06:43:50.000Z",
-     "seen": "2026-12-23T05:43:56.024Z"
     },
     {
      "title": "محافظ دمياط يهنئ الأقباط بعيد الميلاد المجيد بكنيسة الروم الأرثوذكس",
@@ -2374,33 +2383,25 @@
      "seen": "2026-12-23T05:33:55.622Z"
     },
     {
-     "title": "أسعار الخضراوات اليوم الأربعاء 23 ديسمبر 2026 .. الطماطم تسجل 17.5 جنيه والبطاطس تصل إلى 18 جنيهًا للكيلو",
-     "url": "https://www.cairo24.com/2552231",
-     "source": "القاهرة 24",
-     "time": "2026-12-23T06:13:22.000Z",
-     "seen": "2026-12-23T05:13:56.167Z",
-     "impact": "تساعد معرفة أسعار الخضراوات الأفراد في مصر على متابعة تكاليف المعيشة وإدارة الميزانية اليومية."
+     "title": "عبد الناصر محمد: حققنا تعادلاً ثميناً أمام البنك الأهلي رغم فارق الإمكانيات.. وهذا موقفنا من صفقات يناير",
+     "url": "https://www.elbalad.news/7228538",
+     "source": "صدى البلد",
+     "time": "2026-12-23T06:00:00.000Z",
+     "seen": "2026-12-23T06:03:55.688Z"
     },
     {
-     "title": "الجيش الأمريكي يُعلن مقتـ.ـل شخصين في ضربة جديدة على قارب بالبحر الكاريبي",
-     "url": "https://www.elbalad.news/7228582",
+     "title": "مفاجأة في سعر الجنيه الذهب اليوم الأربعاء بعد خسارة 760 جنيهًا .. وصل لكام؟!",
+     "url": "https://www.elbalad.news/7228532",
      "source": "صدى البلد",
-     "time": "2026-12-23T05:46:08.000Z",
-     "seen": "2026-12-23T05:53:55.497Z"
+     "time": "2026-12-23T06:00:00.000Z",
+     "seen": "2026-12-23T06:03:55.688Z"
     },
     {
-     "title": "نسبة النجاح 100% .. «زيلينسكي»: «كييف» تضرب روسيا بأول صاروخ باليستي محلي الصنع",
-     "url": "https://www.elbalad.news/7228583",
+     "title": "نشرة المرأة والمنوعات | عادة يومية تحسن الصحة النفسية وتحمي القلب وتضبط الوزن.. لماذا يفسد الطعام داخل الثلاجة بسرعة؟",
+     "url": "https://www.elbalad.news/7228454",
      "source": "صدى البلد",
-     "time": "2026-12-23T05:45:12.000Z",
-     "seen": "2026-12-23T05:53:55.497Z"
-    },
-    {
-     "title": "محمد صلاح: السوبر بدون الأهلي والزمالك «ملوش لازمة».. وأحمد عيد لا يُناسب القلعة الحمراء",
-     "url": "https://www.elbalad.news/7228533",
-     "source": "صدى البلد",
-     "time": "2026-12-23T05:45:00.000Z",
-     "seen": "2026-12-23T05:53:55.497Z"
+     "time": "2026-12-23T06:00:00.000Z",
+     "seen": "2026-12-23T06:03:55.688Z"
     },
     {
      "title": "\"مدبولي\": الدولة تنتهج مسارًا متوازنًا يجمع بين متطلبات التنمية والحفاظ على قيمة المواقع الأثرية",
@@ -2443,6 +2444,20 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الذهب اليوم الأربعاء 23- 12- 2026 في مصر صباحًا",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qUV9SYTc4emhJd2lKdzRmMmJYM21NZ1JrTUtpS2pJTXdCUVF5aU84SzI0WTZtVy1nTVdoYm10aTZCR3IzUmlTNm1BNzIzcDJmU29TeXh3?oc=5",
+     "source": "بوابة الأهرام",
+     "time": "2026-12-23T06:01:00.000Z",
+     "seen": "2026-12-23T06:03:55.688Z"
+    },
+    {
+     "title": "سعر الذهب اليوم 23 ديسمبر 2026.. اعرف أهم 5 نصائح قبل الشراء والبيع",
+     "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxONkdleDFmVkZYYmdIeExKUlNHN2FZQkZIcmM3OEVIVEY5T09mNUNsTkEwR0tYTEVUckx2cVpJb3dVbXhXVHF6bmtrbl9XT2swS2xDaE1hb2R2MnVXZEhGdFNiOXBNcTBkQ0FpWEEtRUFzdFY2c0hMYXBudF9nS0ZHUUNQbmFfSk5LSko0Rk1wQi1ZNmFiTTl6VDFzczNPNXdMbnU0bHZON3cxTnhSX3dUNTVfTGtPeGRNVEtvQ2RhWXpna09IQjJlWThvNkY1SW5obzhlNlpac2MxRlF1bGJQeTNFWU52aW9zYy1ubXRDcDY0VFJISVpZNnV5Rzh6U1l4ajhlM25BdUZ5TGc2RlJNcDlraE04X201eVNScmV4SGFYOUJKN2dJaFA5Y3JKNWhuT3hxaXFjV1RuLWRaQXpBdnZpVjRvOHFuZXVtdWJlWkhSN0UwM3Rtc0phVWpzandZZHVCbXQ0UXJVdk83QVVBRWdqU1R4TnhiS0RXSGdiRWpieHhtTXZXTEVQSUVoMEo3MTFrRV9FQVkxTm1lOWFKWTFiVWZPbVpFclIwUDJlS1JYOXFuc3ctZmpqQklvTlp2STBJNG5ENGE0TXZtNEZIVkVyZmZ4OHBoWUh3?oc=5",
+     "source": "مبتدا",
+     "time": "2026-12-23T05:57:16.000Z",
+     "seen": "2026-12-23T06:03:55.688Z"
+    },
     {
      "title": "أسعار سبائك الذهب اليوم 23 ديسمبر 2026.. كم تبلغ تكلفة الشراء من محلات الصاغة؟",
      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxNamVxTjU2ODlXcGtvU1JZbEVXZ2I0emYyZ0lMaU1wendvSHBpd3ZmRG9WQUtpRk9mVFlraHdRdUxoWUNrc1k0aHYwRjB4VG9DWFdScFBLRUllOFl1R3Q0a3dpQTN4R0VzTzQ3Z3AwRGswX1VqaWVOSGx6blZEQ1EzbXNKLWdieFBteFkyeHNOT2pDdDlHNjI5anhmVmtFMzVRSU5INnVwZ2c5QjU0TkdDb0tkdXBVOG8xNjVBel9LaWdTODc1b0diLW1VYllyUkUtTV9BN3VmN3R2T0tOeE5MNzE0UWwtc3VjM2RBTmhzdVFuVVBVV2ZLVzlnNEc2UmhHR3VCc2l1R0RJZDRERFBVcGtIOC04dV93V25JVXEtRHpBTVc1UU9DR2R3b09GZWhjY3ozSjNVczNzLTdfaHQtS1Zad2UtU3ZNckZ5WEZoVGpZUkQ4VEFsVzlidWFhMmR2cS02dXJUVF9SNWUtdHRWOGlLbWhpb3JONHBtSHVUVF91YUMxc29BTHR0M1ZaVTdZZldBbUpYczJoc0xneGVMMWN3VENLVl9tNHdzRTFJTHBCZk0zenNSYUVZTlE5QUVORnVSemdzbk1VUkxGXzlmUGl0RWFOTGZSOThiYVdGQ2Z6Q1RHX1ViRXhyTU0tb0t1Z1g4bG9zNVRWMlAwc1lxRDZsSUprVEpJdEE0R1dabkZoUEZBcnBlX2EyX0VxVUlIWHAzM3RoQXE3U0U?oc=5",
@@ -2490,13 +2505,6 @@
      "impact": "تتيح التحركات السعرية لعيار 21 والسبائك للمتعاملين في سوق الذهب متابعة تغيرات القيمة السوقية لمدخراتهم."
     },
     {
-     "title": "أسعار الفضة اليوم 23 ديسمبر 2026 في مصر.. تراجع جديد والجرام النقي يسجل هذا الرقم",
-     "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxPQVdzQ1Nzb2tMd01EVlNQOUVrckE1R1V6aEw3NjgtVjdhUFh4c0Z6Z3E3SmlYVHlldktkNEFKVGFNelJBbU9EV1pBa1lzMTFKNE9jVlRrakxBMGxCTHNFeU9PNndXLVFZWGZrdGMyU3pUR1lNQlBqNkpWQW94U0FrS3pMNlE3TXVRa291VDBkT3Y1cVAzamFUR2IwLVRxUl9YOXVWYzB0bktGVENLd0NhR2swZ3VoS09oZF81eE1DeWtLbUNXeFAtSWNsbTZZRlBid0Q2bm9lQkJRQ1ZjZGhEODZDdVlZMURJRUwxVGlSNUZPS3V3TUMtcGRUSEsxNllXWUdqMHpuQTZkdHd5QjhTOWg0bVJhckZWUl9HeHk4clFPdTd2NDBCVXJXWWR0Ynpxak9aR28yUTktN2hlbXM5bXppTzUzQW4xc1QwUWJCcXg3M0xmVF9iOTZSLUg1Z2trejN1OVRpR1ZkVFFkZjE0cld3eDh1S1ZZY0pPVG9BZzJscHpJa0xncHdqTFk5NUVYQzMtVXBKQUNqa1RhbC1KZEdKVWYydlp3LXpOdnJUcF9qcWVPdVh5Sk80R3RNbElkSFRDTHBWOWdVVE9YVWVmdzEwNnlhVFBUa3hKYS1GaXZRU1dDMmVqSDktalV6d01GU1VYVjdNNUFVa0l6WERFa1QwVFcwaU5Mc0lTMGRmRXhlZUNKVG85WERZM0F0bzJXbVlLOHRxbTVWMktBOV80MjBieE1QLWNMbHJqWHZqRUhGSjJ3?oc=5",
-     "source": "مبتدا",
-     "time": "2026-12-23T04:05:16.000Z",
-     "seen": "2026-12-23T05:53:55.497Z"
-    },
-    {
      "title": "تعرف على سعر الدولار مقابل الجنيه فى البنوك اليوم الأربعاء",
      "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxNQjdWd19aSEJ1cmFTNkRCM2dyMmNRV3hWRFJ1ZXUxSzc3OW54NnF3WVI5NDd3cnFzNnRKY25iWlJhSkIzY0FWM3Q1dzJicEMxWld3NWk5S1NfRDV3RHotYlFRR3ZmSGVydF9LMEhMUnNIX2wwVHBwa1JsZnRSbnZnV2pmTmdJRmhRVG9FdUpSNGZnR2JzcDdpUTQ4aVRPUTFjZFhkNW1SVkVib2lEdnF5WmFXSjAwWnVFMEo5MlR1UlJHd2xMalZYR2ZsMEVoN3g1SHlwOVlEOG9NTmtzMjdTWkJkcVR2bVBBZkd6ZFQyQ1U5VzZMUVlIcG81d1o0UERzMnBfLVdKdUxabC16SmlHa0RSSnZhNmVBTkEzbk93UTVuSlVoU0VfSXlJUUxHZ0o1ZGhjQV9aN1pVeFBMM1lJT0J2eWNLQjhOVEtiajFodmhLaV83TW9DMUVXb1JPWEE4SGdqS0lUdTEwMVE0ZFdXYTdpNVlIdXJxMWYwV0pfMUx4ODJTai0zRjQ2SXRZVk5iX3VYeTdmeHhVQVdtUnM4ZlYyM2hvaEh3d3BUWTFseFZ2SjB3bzhkTU9meEFfR2tiVTB3TW9LaVp6M3A0VkIwclRsUk9fbmJGV3Z2QXZsSjhwU2VFWktYWTZB0gHqA0FVX3lxTE1CN1Z3X1pIQnVyYVM2REIzZ3IyY1FXeFZEUnVldTFLNzc5bng2cXdZUjk0N3dycXM2dEpjbmJaUmFKQjNjQVYzdDV3MmJwQzFaV3c1aTlLU19ENXdEei1iUVFHdmZIZXJ0X0swSExSc0hfbDBUcHBrUmxmdFJudmdXamZOZ0lGaFFUb0V1SlI0ZmdHYnNwN2lRNDhpVE9RMWNkWGQ1bVJWRWJvaUR2cXlaYVdKMDBadUUwSjkyVHVSUkd3bExqVlhHZmwwRWg3eDVIeXA5WUQ4b01Oa3MyN1NaQmRxVHZtUEFmR3pkVDJDVTlXNkxRWUhwbzV3WjRQRHMycF8tV0p1TFpsLXpKaUdrRFJKdmE2ZUFOQTNuT3dRNW5KVWhTRV9JeUlRTEdnSjVkaGNBX1o3WlV4UEwzWUlPQnZ5Y0tCOE5US2JqMWh2aEtpXzdNb0MxRVdvUk9YQThIZ2pLSVR1MTAxUTRkV1dhN2k1WUh1cnExZjBXSl8xTHg4MlNqLTNGNDZJdFlWTmJfdVh5N2Z4eFVBV21SczhmVjIzaG9oSHd3cFRZMWx4VnZKMHdvOGRNT2Z4QV9Ha2JVMHdNb0tpWnozcDRWQjByVGxST19uYkZXdnZBdmxKOHBTZUVaS1hZNkE?oc=5",
      "source": "اليوم السابع",
@@ -2538,13 +2546,6 @@
      "time": "2026-12-23T02:08:41.000Z",
      "seen": "2026-12-23T02:13:00.599Z",
      "impact": "يهم المستوردين والمستثمرين في مصر لتقييم أسعار البيع الرسمية للدولار وتأثيرها على أسعار السلع والخدمات."
-    },
-    {
-     "title": "تصعيد بحري في الخليج: هجمات قبالة العراق وواشنطن تستهدف سفينة في خليج عُمان",
-     "url": "https://www.bbc.com/arabic/articles/c84gg90910lqo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-22T23:58:34.000Z",
-     "seen": "2026-12-23T00:03:00.655Z"
     }
    ]
   },
@@ -2661,7 +2662,7 @@
      "title": "عاجل.. وظائف برواتب تصل إلى 20 ألف جنيه في شركة أغذية.. التخصصات المطلوبة وشروط التقديم",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaZDB0eDF1M3IzeEtyaHhyS3pQUjl4MWQ3bUtQYmh3NjJld3gtVW1DZnItZ1dNUjg0MmJFbzdwTklIbWZv?oc=5",
      "source": "جريدة الدستور",
-     "time": "2026-12-23T04:32:46.000Z",
+     "time": "2026-12-23T05:25:00.000Z",
      "seen": "2026-12-22T22:43:00.657Z"
     },
     {
@@ -2875,6 +2876,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "هل تخطط للسفر مطلع 2027؟ إليك أبرز الوجهات والتجارب السياحية في أوروبا",
+     "url": "https://arabic.euronews.com/2026/12/23/january-2027-travel-guide-europes-best-places-to-visit-and-things-to-do",
+     "source": "يورونيوز",
+     "time": "2026-12-23T06:00:12.000Z",
+     "seen": "2026-12-23T06:03:55.688Z"
+    },
+    {
      "title": "\"28 فبراير\" و\"2027\".. محمد بن زايد يعلن عن \"يوم وعام العزم\" في الإمارات",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/23/mbz-announces-year-day-resilience-uae",
      "source": "CNN بالعربية",
@@ -2938,6 +2946,13 @@
      "seen": "2026-12-23T04:53:55.456Z"
     },
     {
+     "title": "ترامب أمام آيزنكوت: إسرائيل ستنسحب من سوريا ونفخر بالشرع",
+     "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQbTlwS0FYZEVyaWxiaHhIMHdSQkRWMUlVcUdpRXNFbFRoNzlFdDVtMnpQcXlwMDI2dU1mTUZueWZ1VFlvTnFmVDk4V0VuWVpuTEpfY1FOZmNPS2o1dGQ2eGd2MEZaTHJUR05sZEZsczZSS0N0eXQteWV2b1BvM2k2TFhCQ3FOalYxLVNHOTZocHZkVTctdG1mU3YzNUl0VDlSM1ZzRnFJVDJsLW96Q3hNX1U4eTBnLVNRd0hNanRPRC1FdnZRd1VpYVkzaVVFc0MyTkR6QnpKLTFPZXRqMFNCVU01NkcxVTQwd19mR25KTXNIZV8wRzNRQjRYVEdlR1VrQTYwNTZWZm0yRF9HcmpZZ1ZOZlRnRlJUTTJTZGhpMks0dG93TmY1NWF1SWNTMDNFWGI3UF9YejV0dkl0X0JTMGZJc3hIZnBZLUZWZVNMd1dzWnd1cnFOdWoxbWp3Z21BeFZzbVBrSERaQXd4S1ZlbnVyeWI4LVF3TGprLUZKS1pITDVSeEtTRXhBSndKV0FuMVN4YmhlSHJxOHNkYlkzT241eEhJMGdzVGxUTWF4eG9vYlhLTmV5SkFZbXN3NmRYWlZ0d1Q1N1NlRFpGVTEyZ25WUjZtajFYdEZCemJhemhhcUhjMXVjTzVKMTPSAfIDQVVfeXFMTmFPbXkwby1VSTRWd0xTTE5kVUZKMEtWSEtEak9HaTNFc1Y0RWp2UmlVV1piX2Nrbm9XUlplWjNyZkRIWGZUY2tuRVJIci1XVmxpclhMMHl5X1RzX1dPbWkxOURwTEVWMjZ3dmpWc0xLOEdXN25kY2FFU1VXekU2Tm84cms5Rk1qQmIyWm1qU2x6OVVPN09WZXY3SUlSWGw3azNPTThwWGlZODlVS2tMY3E2TURiNWlZRTljLUotMTlMUlhuMk83UjZSM25Ud01iMmtRZUctNlFtNHg0V2NLLWdBQ3BwVHdvT0JYYjJmUUhhMFptNlJSQk43elVoZHg5UU5VeWVOV0Q1ZWhKWnNscGFOMmFyd0dyalBVdkl0UzlRclJiUjF6SXlQaEc4N01aUnRxV2RxLUI1a0xZUDJjMTJuU2NORnNuZThkU2JFdnBBeDJGZWRhbkt2b1htdFNMbDRVbFRiOTFVMm5ZSFFQMnhFWVFiZ0tfWEJUZHJidG94eDF6cDFHMXY2ZUo3UF83MHd0bDJlZnpDSTk3eURYSS1SY0dIOGduQUswXzZKeFRqbTRfS3o4VzNlVE42U1ZoNnpHcE9IMmVQcm83WXlVbkFpSGhyUXgzZ25KdnJMOUY3SlhSTks1LW0yRkZOdE5PdTN3?oc=5",
+     "source": "العربية",
+     "time": "2026-12-23T04:38:00.000Z",
+     "seen": "2026-12-23T06:03:55.688Z"
+    },
+    {
      "title": "تهديد إسرائيلي بـ«الضرب بقوة» إذا استولى «حزب الله» على مؤسسات لبنانية",
      "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxPcmgwckNyVVM0Nm5Cckxvbjc4X3hsQVRnSjQ4aFdVMmZWVGlBR1RuZ2RLTEZETDFZZWo2ZWdPWnJaRUxLYVpES2NmUHJuTnJHUjI2QTd0Y2t1M3BYQWp4dGNiZ1Vsa08tdXNfVHpvcGM1RlJXMFBqaENLT2ItSWJIbEZMN28wYkdiRnBScFEtcFBoejdjQVhMNUQwbXduUjZob3oxeEFpdmx5MkxtRTc2WEtPZE8yVEZrd2FPNjgxelpSODFxaWRGdFpRNWNFOG1oSVlueENqU3kyMHFfaHE3dkRPdzEtT0tPSjlRMzIxcEl6bnFub0FRUFBzVUc0ZkVxUzllV25MWnNuSml4T05uQVhrYVVUbmM3d3gwbnM5b01ZbUNvaXJySkZRSzl1bkdvbmFMTWJjZTBiQktXV2dhMHBhMm83WmttcExlQjdxalRFVkRlYzdQYjRDSGZhb0dibGxZX3ZLNER0LWtsYlRYM05wS0VvZklDcXhrN08zU09Ibmh3cjdIb3JpN0R1U056QjhPMlcwVmRFdVpTUV9hT2JPcWJXOXl6Y2Jkc1FSbG1qWENjR3pZRjFOODhlWGpWOVpmZzFQS2d4bWt0RktXajlVRFdaNTJHSlVrNzJJSS1QNEFST01KajJlVERmUGVqaHpadDBvQ0d3SGU3RUVrTDZvS2lUSjBqREpMaHloOXR4S0ZzQnotTGpMNEwyV3RJTUJ3NU5Tek1FeHpoUXpTRXlwMGFocU9wdlJkN2xNSFNXOUNDcW04MlFqaXFpbkl4QmdHSjFvYi1nak1NQTRHWmZGYi0tS0pPYUFRT1BhOTJoQzh0VTVkRnpxSVpmSm1ZVkxKSi1COGljZUFObGllekZtTDlnWnNxSVE?oc=5",
      "source": "الشرق الأوسط",
@@ -2957,20 +2972,6 @@
      "source": "يورونيوز",
      "time": "2026-12-23T03:43:18.000Z",
      "seen": "2026-12-23T03:53:00.941Z"
-    },
-    {
-     "title": "وفاة الممثل والمخرج الأمريكي كلينت إيستوود عن 96 عاما",
-     "url": "https://www.france24.com/ar/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/20261223-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D9%85%D8%AB%D9%84-%D8%A7%D9%84%D9%85%D8%AE%D8%B1%D8%AC-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%83%D9%84%D9%8A%D9%86%D8%AA-%D8%A5%D9%8A%D8%B3%D8%AA%D9%88%D9%88%D8%AF-%D8%B9%D9%86-96-%D8%B9%D8%A7%D9%85%D8%A7",
-     "source": "فرانس 24",
-     "time": "2026-12-23T02:48:41.000Z",
-     "seen": "2026-12-23T02:53:01.094Z"
-    },
-    {
-     "title": "عاجل | آيزنكوت بعد لقائه ترمب: إسرائيل منفتحة على الحوار مع سوريا",
-     "url": "https://www.aljazeera.net/news/2026/12/23/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d8%a8%d8%b9%d8%af-%d9%84%d9%82%d8%a7%d8%a6%d9%87-%d8%aa%d8%b1%d9%85%d8%a8-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-23T02:19:01.000Z",
-     "seen": "2026-12-23T05:33:55.622Z"
     }
    ]
   },
@@ -3022,6 +3023,13 @@
      "seen": "2026-12-23T04:13:56.077Z"
     },
     {
+     "title": "تصعيد بحري في الخليج: هجمات قبالة العراق وواشنطن تستهدف سفينة في خليج عُمان",
+     "url": "https://www.bbc.com/arabic/articles/c84gg90910lqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-22T23:58:34.000Z",
+     "seen": "2026-12-23T00:03:00.655Z"
+    },
+    {
      "title": "لماذا تتصاعد التوترات بين الولايات المتحدة وكوبا في الوقت الراهن؟",
      "url": "https://www.bbc.com/arabic/articles/cmkggvn1lwexo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -3064,13 +3072,6 @@
      "seen": "2026-12-22T19:12:27.276Z"
     },
     {
-     "title": "ماكرون يبحث في بيروت مرحلة ما بعد اليونيفيل ويحذر من \"فراغ أمني\" في الجنوب",
-     "url": "https://www.bbc.com/arabic/articles/cmeww1dz8l71o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-22T17:45:35.000Z",
-     "seen": "2026-12-22T14:01:59.649Z"
-    },
-    {
      "title": "حرب المسيرات في 3 سنوات.. خريطة 61 ألف ضربة بـ24 شهرا.. تهدد ربع العالم",
      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPYWhqeVBxTk9lR216OEJ3cmRaZUR6MWRRN0lXV0NabzRXVkdpVFY1YVdNNm8tWVJRS1BrZVllVHpBbGpLM01BV3V4RmdkVFZCMFNZV0VzT3NlTFBoRDhGMkJ6czlmM1g4NVowVDNSUkNqOHY2T0RFbHJsU3llWWFYbTdYWHBOczB1MFFIQ0VxT3pOVERIdnhsRVJwT3VwV0thQzlzUmNRUU96eWZhMFJKcE4tWHViUjA2WWw1MnpHZXhUUWQ1ZzlwUmpSLTlTSnJYVk0tdUxpekgzUmFGei1nb2R3NEMtZzlJMkVXYllBOXlnbUhoN0l5Y3J6SXNxZ0dfSVBGYWlndlNwZklrS2xPUG0yT09CN2NBQnR6V0NjaDhXTFhwc01ZTWJ6V0hVdS1MZDNWVjVncldRQ3lOSWZfaDBIZHNWb3JrbUc3UVkzYkY3MXdyaE12TDVFVWstU2pOMC1mbXZGWWNmNUNvclHSAegCQVVfeXFMTndMeS1XMjNKNWp2cFZSYnUwNjdBUzVXYXVDYlBiR0I3RlJ3Z2FKdWlIaWVPcWNIU0t6bi1iRzd5QnZicXRRS1ZWMUlhdWtRRkJLQmVQQU1vaGlIakwwdTlWNEJVU3F2bDFaSHpHMlVGZXV2djE1RjBMcjVwV0g4cmplekdfUy0yMzRpdmlQVjAxRTRQbmxLZkhkM1JqcGZ4ejVEUl9KbG1OSXQwdXNHbEJjeXdIX0RncHpIWU1JQ0NnV3pNdnRTSWpfM2RRcXhwdnhjVnNEZjM4V29hX1ZCdnE1OVMxS0Q3aGx4QkxkTHoxcVBmSk01NG5zX3ZScElRVWV1enp0Tk1ZTGVBcm1ORWY2WUdUNmF4OWpRNUZ2dGFBMFBDaVdPRmlzaFlCcFdtSm44eWNhWFM5Y1ptRF9IMXU4cURVcUNjWGhmRGFRbm9RdERlbzZfZVVmT05RZDFXcVNkYkJ5SDlM?oc=5",
      "source": "اليوم السابع",
@@ -3083,6 +3084,13 @@
    "id": "sports",
    "title": "رياضة",
    "items": [
+    {
+     "title": "احتفال لاعبة يثير الجدل بالمغرب.. وناديها يحذر من الفبركة",
+     "url": "https://www.skynewsarabia.com/sport/1913051-%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84-%D9%84%D8%A7%D8%B9%D8%A8%D8%A9-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D9%86%D8%A7%D8%AF%D9%8A%D9%87%D8%A7-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%A7%D9%84%D9%81%D8%A8%D8%B1%D9%83%D8%A9",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-23T05:52:02.000Z",
+     "seen": "2026-12-23T06:03:55.688Z"
+    },
     {
      "title": "مصدر ليلا كورة: اتجاه لإحالة الصباحي إلى التحقيق",
      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxNc2xCX0tmUlgwMFpFWEtadHZxZ2ltajJNTVFteTVqQzZuMlhyU3JBc0hZZFNQdWIyMl9IaXZXTlUyZ0xLSUlQSlRXcEcxS1V0MkVDVjVHcG1QazZoX21KMlZGTEtLeGVJRjVtZ2tSbXIzQ2x0b29jU1J1czA2dFl4eklIQmxJWG1yajc1bnhyeHpOb0pKY09DVXFWY0FNUHdkcENDeVNsWlh0a1RpMzNxVHZvNUxmaWJrRXExVlZnUm1ncXZaTzhWZVhQZXhEcGt1QjRkZlpiX241SFh5Nnk5aldzNVRCYWFTbk56blBGSG9IdEtfX0pETmZSTWlZQ3hPVjAxbERlZWQ4ekNvbXlsRDVzRC1qR2V3Rk1nNXc2c2xRWXR3ZGRyTlN0SDFSektMQ3E3clNYcExzTTFuQ0hKaV8zV01BTkZtRktyNmMwLVpFYklDSWcyNVRvc0t2b2Z0bXc1bXpKcXoyM2FVN3FmSHpobUZ3RElXVS1kSlhMZ3hXNW5Rek5zeTYzelYyVjhnUFBQWHVjOVo4bFBpSV96ODNtdm05YmJ6THJpT2NoYnJHVjJi0gG6A0FVX3lxTE9sX3lDem1KaXdRMGxlUnRvbi1NTF9yVTlqMVJPSUpydjdoN1Q4M0FnS3BxTFVDcXNrOU41RzJoVktzNUpiM0MteFhnTWRhMTg0bHc4MjJ1Z2Q2M1dSRDBSMWhORUYyT3lPMXJEQTJ6YlZYUFhmbl9TVkFwRXhNektoU19mSmJrRnNhOEphbGZGY21jQjJyLTc3YlpXQlZISEZ2Vk5DVXNCdGJiZVlJQ1Mzd21mdlRMYTI2ZVEydkF0X1pKQjREa09tNlR4SjUwWTNWeFdYWDBGNjZYSEhJUVlDUnpCbFBYbUNpYjRqajJETkJ0TklwQW5tQkd5UzVxMUxxZTMxZ2pjWUVoaWRaV2JVLWxlQk1NMl9YeEJfdGFrMnJRU1hoQ1ZrMS1OZ3duSlJndFE3S0NLRkptMHdHVWJGazVVOWNnN2s4VUN6N0RGd0pWOXJncXd6ZXVpbGRkbGJwLVNLR3gxUmU4WWEwN0hrakd4b2FjNmNuczNvbWliTXhMTmdDWFpQN1lhX2hCcnlkREJmdi00SXVJek9CTFNmd19MWFBsdjB2TE0yWmFzbjRPSERzRmkybGc?oc=5",
@@ -3173,13 +3181,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-22T20:47:00.000Z",
      "seen": "2026-12-23T00:23:01.168Z"
-    },
-    {
-     "title": "تحركات مكثفة لسحب تنظيم كأس أمم إفريقيا 2027 من أوغندا قبل 6 أشهر من الانطلاق",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14MHZZeEwwT1JkWVROZEc1SnY2WU8wVVhNX3MwaHNYNnZzM3M4VlkxSGlwUlplallMU3Jnc1FmbGlBUlBCcVpqNzBPQ2dVWmpwX2hRdkYtLS1pbnh5eEgw?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-22T19:36:00.000Z",
-     "seen": "2026-12-22T22:22:27.851Z"
     }
    ],
    "ai": false
