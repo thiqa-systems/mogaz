@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:39:32.504Z",
+ "updated": "2026-12-23T15:49:32.261Z",
  "minute": [
   "سجل سعر صرف الدولار ارتفاعاً أمام الجنيه المصري بالتزامن مع متابعة لحركة العملات وتحديات الفائدة والتمويل في السوق العقاري والصناعي.",
   "شهدت محافظة بورسعيد إجراءات لتخصيص وحدات سكنية وبدء تنفيذ مشروعات جديدة لصالح المستحقين.",
@@ -12,8 +12,8 @@
   "model": "gemini-3.8-flash",
   "key": 2,
   "impacts": 8,
-  "error": "gemini-3.8-flash key1: The operation was aborted due to timeout; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: The operation was aborted due to timeout; gemini-3.8-flash key4: The operation was aborted due to timeout; gemini-3.8-flash key5: HTTP 503; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: The operation was aborted due to timeout; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-23T15:39:32.504Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-23T15:49:32.261Z"
  },
  "markets": [
   {
@@ -33,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5441,
-   "change": -0.45,
-   "asOf": "2026-12-23T15:36:30.000Z",
+   "value": 5440,
+   "change": -0.49,
+   "asOf": "2026-12-23T15:40:12.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -44,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6213,
-   "change": -0.45,
-   "asOf": "2026-12-23T15:36:30.000Z",
+   "value": 6210,
+   "change": -0.49,
+   "asOf": "2026-12-23T15:40:12.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -54,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4664,
-   "change": -0.45,
-   "asOf": "2026-12-23T15:36:30.000Z",
+   "value": 4662,
+   "change": -0.49,
+   "asOf": "2026-12-23T15:40:12.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -64,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43531,
-   "change": -0.45,
-   "asOf": "2026-12-23T15:36:30.000Z",
+   "value": 43516,
+   "change": -0.49,
+   "asOf": "2026-12-23T15:40:12.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -75,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3592,
-   "change": -0.43,
-   "asOf": "2026-12-23T15:36:30.000Z",
+   "value": 3591,
+   "change": -0.46,
+   "asOf": "2026-12-23T15:40:12.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -86,8 +86,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 57.5,
-   "change": -0.28,
-   "asOf": "2026-12-23T15:43:08.000Z",
+   "change": -0.29,
+   "asOf": "2026-12-23T15:48:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -125,9 +125,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 68.65,
-   "change": -0.27,
-   "asOf": "2026-12-23T15:43:08.000Z",
+   "value": 68.64,
+   "change": -0.29,
+   "asOf": "2026-12-23T15:48:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0671,
-   "change": -0.33,
-   "asOf": "2026-12-23T15:46:09.000Z",
+   "value": 1.0672,
+   "change": -0.32,
+   "asOf": "2026-12-23T15:50:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -157,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.12,
-   "change": -6.16,
-   "asOf": "2026-12-23T15:36:03.000Z",
+   "value": 88.16,
+   "change": -6.11,
+   "asOf": "2026-12-23T15:39:50.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -167,9 +167,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7330,
-   "change": -0.27,
-   "asOf": "2026-12-23T15:46:41.000Z",
+   "value": 7327,
+   "change": -0.3,
+   "asOf": "2026-12-23T15:50:15.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -178,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46376,
-   "change": -3.35,
-   "asOf": "2026-12-23T15:46:32.000Z",
+   "value": 46455,
+   "change": -3.18,
+   "asOf": "2026-12-23T15:50:14.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2393,25 +2393,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "مدبولي يتابع توافر الأسمدة الزراعية.. ويوجه بتكثيف الرقابة لمنع الاحتكار وضمان وصولها للمزارعين",
-     "url": "https://www.elbalad.news/7229305",
+     "title": "عروس الجنوب الفدائية.. من هي سناء محيدلي التي غنى لها منير أتحدى لياليك؟",
+     "url": "https://www.elbalad.news/7229311",
      "source": "صدى البلد",
-     "time": "2026-12-23T15:38:36.000Z",
-     "seen": "2026-12-23T15:39:32.504Z"
+     "time": "2026-12-23T15:47:08.000Z",
+     "seen": "2026-12-23T15:49:32.261Z"
     },
     {
-     "title": "أضرار الشاي المغلي في الشتاء",
-     "url": "https://www.elbalad.news/7229302",
+     "title": "انتقلت من الصفر إلى المئة.. فينيسيوس يتحدث عن أصعب تحديات الشهرة",
+     "url": "https://www.elbalad.news/7229308",
      "source": "صدى البلد",
-     "time": "2026-12-23T15:38:17.000Z",
-     "seen": "2026-12-23T15:39:32.504Z"
+     "time": "2026-12-23T15:45:57.000Z",
+     "seen": "2026-12-23T15:49:32.261Z"
     },
     {
-     "title": "مهرجان كان السينمائي ينعى الممثل والمخرج الأمريكي الراحل كلينت إيستوود",
-     "url": "https://www.elbalad.news/7229299",
+     "title": "استقرار العقود الآجلة للأسهم الأمريكية وسط ترقب تطورات قطاع الذكاء الاصطناعي",
+     "url": "https://www.elbalad.news/7229312",
      "source": "صدى البلد",
-     "time": "2026-12-23T15:35:53.000Z",
-     "seen": "2026-12-23T15:39:32.504Z"
+     "time": "2026-12-23T15:45:32.000Z",
+     "seen": "2026-12-23T15:49:32.261Z"
+    },
+    {
+     "title": "مدبولي يتابع توافر الأسمدة الزراعية.. ويوجه بتكثيف الرقابة على منافذ التوزيع",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mT2RGM1F1WFVQdzFHRkJLUnRSckhMeGpyTmxkSGtfZ1NhakFKM2JGTEhDbHJSdTFOV0kyeEo0U3dzMXFpVWpvd0U2dHlrRldjR0FxXzdWUGc1TzEx?oc=5",
+     "source": "الوطن",
+     "time": "2026-12-23T15:23:53.000Z",
+     "seen": "2026-12-23T15:49:32.261Z"
     },
     {
      "title": "31 ألف عملية جراحية.. مستشفيات جامعة قنا تقدم خدماتها لـ نصف مليون مواطن خلال 2026",
@@ -2485,13 +2492,6 @@
      "source": "المصري اليوم",
      "time": "2026-12-23T12:17:00.000Z",
      "seen": "2026-12-23T13:49:11.109Z"
-    },
-    {
-     "title": "الإسكان الاجتماعي يعلن تفاصيل طرح 100 ألف شقة بعد شهر تسليم فوري وأخرى بعد 3 سنوات",
-     "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxNSHdHLUxOTUZoLWtidVZ0THpsZzBwaXQ1cFhRcGZFUTN5VVI1Q2NYWkw5OEJlcTR0ZGFnWGM5Mk45T2hlN0pVSmQ0LXk0ZUtlX2R4ZFBvTWVQel9RMnBQcUpmM0hFX3NYUWFZTkZVd29qeXFlYlpCOWhaWVVnd0wxVm1kLXE5U3BNNV8xZE9aUWFPUVQ4ZzRqb2Jta044Q1NBNldXMzZmLWtXME1oNjI5UVFTOWJUVDBGcjlYUi1nNG1tRkRoRjhrcVZTZlI5UWYweDZOTE9hMXhLM0tHcExocDd3ZmhzeUM1M0o0cFpBSmZQdGFuYWdJZ3ZOX2Q0QnNSVHV0UjV3ZkhoZjVydTdUVDZJMEZQYVBqZWg3RmFhOWNhMzFQZXMtSDVaN0lPR29fLWdFRGl3cnIza21zVkV3Q3BibkhvUExLTmo4RWNJWGI3Zm1xVjhEOGRpQTBMSUUwdVFObnBQTm0yd2dzbTdRb1RxdmJuMUhLbjBLWUcwbVBQa2V2dm1PMlFwRVl1SHVDMnBlaUNoNkpDT2xnV2MxWEwzMjMyNGxpc1l4NGJlcDJaYXdjUTRfQnV5b2NRV2RjREZqMHpWRUFFb2NOanBNTzFUY0t4ekZ0Qm1aYzFWWjRPa0xCWmJyM0cya2hqSHUwcTd2ejNLelo5cTdjNjFiTmNOOHdYVUxZcFJINVJ6NnJuNWQwLUJFMFViVmdlMUFKWXhhSVBQWkE0aGRuZ1U0MzN5NjM2aFZOVl9aUzJGMXhnclpHZmVSc9IBkwVBVV95cUxNWUJsZmsxc3RuTGVVR1YzN1pzZVBiTTI4Z1praE9uNVpIaGUyVHkzd1c1SV91ajFseE9NZTdGZXNHQWIwdVZPWnhUbExLNnU0V1NKUFdLVFN5eTR2V29kbEs5NVd2MkY4akZITC14d2E5Z1NyU2N2TGV5T0dScW9SRkVWRC1PcVNYb25Nem14SEJCSU90MGJBTHRyYVo3blQ5RkE2ZS1zekhMb1FGV3c0Y3FDcmwxUTRtZmtTZERCeWJQS3RIOEFXTmJ1WXNYMTJEOTY0czdVM1JfOVFPbGxtVkU3ZmI5RW1SUnQyVFcyT0V4aWV4MWhLZFh2VlJ0Rk04M2J0QWVaY2wwVHNjWWVRazBRd0NBRnMyUTM3ZkxFLTNldDN2WHNrSkl5eTdsdHNiXzVpRk9OTGRPTTBDNXZHcEotZnlVTnpfT3Q1ZXNETEI4aFVNVU9CZ1RSd2p5SEt5VE9VYjV3SGR3djVvZXZ6Mk9zQW82VEJycVd0N2g2WWFJWEw1Y1RZYjB2RVotNkctY2doaUxMSVNnRHdic1diZVBqam9ka2xINllXTDNjOE9VV29HVnMzblIwejlpcGhpaDlXenRwRERVcjJ3N2tSOW1TWFp0NE5iQllDbTYwX1FfbTNsa0FXWFdmTEVFRXl3ZGRjRlQtSFhXWmY3R3F6ZUtjSE1kSDhSc1N1bmdrdmp2MThaYU5Bd2drUDc3TU9WVUsxb21taWNDRVFxdkNUdmRDaWRXU0k4UFZCYVJPcExSWVQ3alctMmttdFQyZjl1bFc1eWNPU2VTZnptRVV5R0taenpKUTZzdmRNaGxSQkJGWUdzclVFT0hiZG1ibHdoYWZLaWdiRHhfdmdvblAxWmRRdw?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-23T12:05:19.000Z",
-     "seen": "2026-12-23T12:19:10.561Z"
     }
    ]
   },
@@ -2499,6 +2499,34 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "الحكومة اللبنانية توجّه بالتعامل بحزم أكبر مع \"مثيري الشغب\" عقب قطع طرقات في بيروت",
+     "url": "https://www.bbc.com/arabic/articles/c6wyy9k82jl9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-23T15:44:41.000Z",
+     "seen": "2026-12-23T07:13:55.465Z"
+    },
+    {
+     "title": "عيار 21 الآن في مصر.. تعرف على آخر سعر الذهب خلال تعاملات اليوم الأربعاء 22-12-2026 داخل أسواق الصاغة",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PWnJYZUs5UDJKN3FHTkRzN2FMaTZPMVdVbW9oOFEybklzU1BocXRERnl0dHpianFTamFoZEE3U1FHZkpLVk9lYjgwTGtJRHN3OUczMGN1U1I4MnRhanJR?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-23T15:41:00.000Z",
+     "seen": "2026-12-23T15:49:32.261Z"
+    },
+    {
+     "title": "تراجع دولي جديد.. أسعار الذهب اليوم في مصر والعالم الأربعاء 23 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xdHlRNUdGLUprdGcxTmtReGZUSThHYjQxQWZhZE5UVTNoMmxiRVVQM0x1aFJ4Ty1UNkpGWWdaQUhnNVJfNjdUQnpRVkZMWU5yVkZTdV9rUm9reUdZN0lV?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-23T15:41:00.000Z",
+     "seen": "2026-12-23T15:49:32.261Z"
+    },
+    {
+     "title": "أسعار الذهب فى مصر خلال تعاملات اليوم الأربعاء 23 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxNQmhNRHFOTjZLZ2hhY3Z5ek41anNxQ2N4X2F0aC1GT3pCQlI1VUx5Wlh0Wkt4MVU1d25sT2cxUFlRamo1bEwzSVBCNzdLclZQQW50dVRSMGs4aGpSY19hOVNDNEQ4ak9uZnZ6dFpRQlFiQ1VXT0Q3YTF1SzhaZEdJemRXWXBHUHp6NkZzbUlSSmdLdUFGZ1NPWWRtY01Ebmp2aTkwZGgzOXBRRjBGTlU3dHVqdWJRSENSWmlGeGdpQXhfMDctYkdhb1FmTG56ZmEtWEpvVFRqcGFaTkVjVUZ5azJmVFpLN0cxc21zdWVUNi1XTUtrYzNJVDlNRThSUUE0QjkxME5QT0RoMnpMNmpIbDRxRzNvdXZtNUlIYkJmSm9lbFZyUTBnV2NMSkU0UDFIVXZEazFBS3lKVG9ueEJmM0Foc291cjJXVGV2bHFiVk5ISllNTHg2cFFBMmk5cmRoVXBkMnpnNC13WnhibUdLWTJsRUNQN0tDR1RuT2tiYVN0X05PQWJlVUJERzYwd2g2QW5wRmFqRkhUZWQ3bG1qLWFNdWl3N0JGa2poalhNNUlSTWVKVmc5UGxjWWRYblUzZjY1UmhKYWsyclMzLUVoMTlB0gHMA0FVX3lxTE92cnd4bW9xNzZpdThZSzI3OVdjSG55V0p5aThOcFFRSURmR0RlNk5PRnV0bk1yMHN2c2hVREE3Z090cGxPeElLaXhsT3lGc2VPWlduUXdnOWM1a1F2LWJCZ3JOSHhnVzZqME5QQzR0TkI4aE01Y2JWZjJ6RjlzYzRaeUF1aG5WXy1OSjhmZkNxMm92ZHZNLTZTakdGUm9NQzYxdzJEcGd5YkhXbW1IaFhaanFLNVZuSkY5V1BDTDdoZEJxUk9FaW42RWg1M3ktV3lpMXpJSV8xckd2RG16WE5CakpGR3JjbVU1OEloMnQzNVJPRjY3OTU1XzNYYl9XWkRkS2RfWlJLcTQzX3N5RDhsOGY5TUdGbFM0eGZyam9PNU5rWG5jMmZFUE5IMUF0bW1UTkI1WEJLTXBNb0lBWm8xempPeWdwWl9BUFFpaEJlanZEMVprYWNfeUZkVzBOM2NNc3hfOVV3VzFVaFd2Qmx0Q3F4M2RnRjlRNGlQUjc0U1h5YUFVNnBnWGJ5WGV1Qy16Q3l5NlQ2THZ2bUxWbjA5STVmMUJmMGw2SElYTEhoY0R5Z19vNzdrYW1Wb1NGRGRBUUVtOFpLcGt6RVQ?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-23T15:39:00.000Z",
+     "seen": "2026-12-23T15:49:32.261Z"
+    },
     {
      "title": "سعر الدولار والعملات العربية والأجنبية اليوم الأربعاء 23 ديسمبر 2026 بختام تعاملات البنوك",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMbWRBVllaUUpnQ0NEMTBVWW9ablJSd3VhazZBRlNGSF9KSjVpdDFxZ3RDbDFuVm5kNVNWTmJueGJyanNJVXhpU0dDMnJrUmJ4aXhoU1gzaDU0Y1JkWWx3?oc=5",
@@ -2571,36 +2599,6 @@
      "source": "البورصة",
      "time": "2026-12-23T14:49:33.000Z",
      "seen": "2026-12-23T15:09:32.333Z"
-    },
-    {
-     "title": "كم سجل سعر الدولار في ختام تعاملات اليوم الأربعاء 23 ديسمبر 2026؟",
-     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNRHpYcXFjU3VRQnN6RENVeFlMc2pfNmdqQTdhc1FEU1JHbVVodXcwdTctN2s2WTNNaHJSSGxKQ0JXSDE4MFYtd052UTR4eE1DMlluam51SEcyWDNNRmFZYjZ2eVZiRzNXdnJEZ01ORmFYbFdvVXZJUEtuVDhyTE10RG10RnRCUElGVzlNRDFJOVNrYmNQaTJwcFhqNjRSb0h6djJmdjk0eVF1QnpXYmNjSklOYVJoLUtsaDExTzF6SlBJTE5FODFVQ18yc05LbmY1ZzdSOXkxRTVYVTRQdGVjMEVsTkQ5YWJTQ1JCcTlLSW1fWDc1cWRVX1dZRHR2VVR5bXFRcVZEVm1EU2Jsb3hRa3JUendCUDVvSUdUVXdUT2N4VDdvamM1LS12bVVQQQ?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-12-23T14:39:47.000Z",
-     "seen": "2026-12-23T14:49:10.748Z",
-     "impact": "تفيد متابعة سعر إغلاق الدولار المتعاملين والمستثمرين في مصر لتقييم حركة الصرف وتأثيرها اليومي."
-    },
-    {
-     "title": "تركيا والسعودية تخططان لإنتاج طائرات حربية ومعدات عسكرية",
-     "url": "https://www.bbc.com/arabic/articles/c6r775g8nxmgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-23T14:27:27.000Z",
-     "seen": "2026-12-23T14:29:10.357Z"
-    },
-    {
-     "title": "كيف تفاعل الأردنيون مع تعديلات قانون الضمان الاجتماعي؟",
-     "url": "https://www.bbc.com/arabic/articles/cvp88e6l22jno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-23T14:21:37.000Z",
-     "seen": "2026-12-23T14:29:10.357Z"
-    },
-    {
-     "title": "ارتفاع سعر الدولار مقابل الجنيه في 10 بنوك مع نهاية تعاملات الأربعاء",
-     "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxObmpBbnljYmU2THd6ZDgzaHQ3clB6N0U0X0JlRW9XZnJPSXlSRFNFUVZVVGphX0ZZaEt5LVpqYVRlOHVtVUZCLW03c2E0RjFSSDZkQ0ZicWl1bHlra2ZDREJsZmY4cDlWckR3ZTBKVzZRdnI1X2ZhcnVTMXdpZmY2M2ZoOEp6VFFqUEhTMm15SWRYTTNjNUFlU05fQ3VBQUxLV1phWU9MZkZvMmx3ak1iRVh3UmxNLXFPb3JFUGtSUjJqc3hZTlQ4UFZ4Z0NXUkp2VUtrSFdKWXVNQjc1eTN0anBPM1JTejNIWEJaZUQ5MGZrLW1zUXVxMkFwZnB1bFdGcDdIUmR4VDVrUEd3dHdGNzM5VjFxSDgxcnlhUGhGTkdZSnhrM243R3lXSXlmM3ZPSF9ZT1FpVVhWRVRxNjZueFVTSUxpeEkyUFZBMlNzdzJlTGxLelUyYzNDZ0JsbjE4OXJSQUJ4Wl81bTMtbk1wUEM3X0RVNm1oNG50R3QyVFA2YTFXbmNHVmppUzAxNG5uV1B2QmtuZ2kyblRHQjBsdXFWekJRVFJNZXFBNnB4OXpjYkVOZy02a2R5VEFyOF9idkg3NWdPOTRMcFpDV1BINHB6QkxBdXlJamNZeGJkQ0xvZGI1dTlhWEhKRDhYczlNaUp1YVVnNENBUlpZLUJUcG9sZldEbmx0a2JOd0IzaFd4MHE3NDFkV182UTVyaFZOb0NucWE2MkN4Yi0yV1dqQVZaejBRY2dGeTJ1N2tpSEJFUdIBxwRBVV95cUxOMDV3Z2FTNl9Rd2ppTmpDUTRsQi0wRHU2NFFTSkMzRXVZWkFUb3cxNjF4Y2RZaW1peGFYM1piMW9YVjE1cDZ2bU42WEdWaDdYMTl2VjRfRUFmdHZvU0tXX25sZVRtelR1aVd4elktM3VjS1BSWDZWVkVtRlJpTFRfSkliV29UN090bDB1NjJGN2pBdktESElCWkZvNnlud3czWUhOaWpXQzd0UXZxVUphamdGaURrbGU3bjRWYjBDZUtNU3p6cXppRVhDZDZrOVI2QWswaDItV0JWVklpWmJYZlVSZXJSX3JzRlllaGxxeE5PWGJzYm9Va2MtRzFGLVBmSzRfRFhhNm8xenhBWHNLRE8xZkpXS3Y1bzFGcmxuSTVVeFpvUnRnMDh2X0hYdklXSG5yejlfREhMN3pZS3h1cnBETWlQY3dWaGR0d3lpeVB4VTRSTDhvSEhMZTRLNXpuT3RtZmtiSzU1U2FLNk0ydWNHUFRuQjNGSW1CSy0xRDlvZm83ZktISlVlSGVrOHdVZUNuejVhMnRvVUMwR005cG5oZ3cyMjFGdDd4RlZaQVFUeXpDV3psb1hsOXlleWlxdmVGS0NvTnFRdl9aeWJoRU5hTmtPMHg0R2ZodXVjSWNSVFhWT2hCdG13bkt0N3JsYjJxVlFKLXVsRG1oQlFjZHNsWXJBVHZUTnZCX1ZEbUxtS0sxcVBRZUFrYTN2OFVGZkJyTTN6RG9MUXNKQ25JNkFOS2pJVzhib1BiODFoN3prVVlKSGl3?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-23T14:18:53.000Z",
-     "seen": "2026-12-23T14:29:10.357Z",
-     "impact": "يؤثر ارتفاع سعر الدولار أمام الجنيه في البنوك على تكاليف الاستيراد وتوقعات أسعار السلع في السوق المحلي المصري."
     }
    ]
   },
@@ -2658,6 +2656,13 @@
      "seen": "2026-12-23T11:19:10.615Z"
     },
     {
+     "title": "الإسكان الاجتماعي يعلن تفاصيل طرح 100 ألف شقة بعد شهر تسليم فوري وأخرى بعد 3 سنوات",
+     "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxNSHdHLUxOTUZoLWtidVZ0THpsZzBwaXQ1cFhRcGZFUTN5VVI1Q2NYWkw5OEJlcTR0ZGFnWGM5Mk45T2hlN0pVSmQ0LXk0ZUtlX2R4ZFBvTWVQel9RMnBQcUpmM0hFX3NYUWFZTkZVd29qeXFlYlpCOWhaWVVnd0wxVm1kLXE5U3BNNV8xZE9aUWFPUVQ4ZzRqb2Jta044Q1NBNldXMzZmLWtXME1oNjI5UVFTOWJUVDBGcjlYUi1nNG1tRkRoRjhrcVZTZlI5UWYweDZOTE9hMXhLM0tHcExocDd3ZmhzeUM1M0o0cFpBSmZQdGFuYWdJZ3ZOX2Q0QnNSVHV0UjV3ZkhoZjVydTdUVDZJMEZQYVBqZWg3RmFhOWNhMzFQZXMtSDVaN0lPR29fLWdFRGl3cnIza21zVkV3Q3BibkhvUExLTmo4RWNJWGI3Zm1xVjhEOGRpQTBMSUUwdVFObnBQTm0yd2dzbTdRb1RxdmJuMUhLbjBLWUcwbVBQa2V2dm1PMlFwRVl1SHVDMnBlaUNoNkpDT2xnV2MxWEwzMjMyNGxpc1l4NGJlcDJaYXdjUTRfQnV5b2NRV2RjREZqMHpWRUFFb2NOanBNTzFUY0t4ekZ0Qm1aYzFWWjRPa0xCWmJyM0cya2hqSHUwcTd2ejNLelo5cTdjNjFiTmNOOHdYVUxZcFJINVJ6NnJuNWQwLUJFMFViVmdlMUFKWXhhSVBQWkE0aGRuZ1U0MzN5NjM2aFZOVl9aUzJGMXhnclpHZmVSc9IBkwVBVV95cUxNWUJsZmsxc3RuTGVVR1YzN1pzZVBiTTI4Z1praE9uNVpIaGUyVHkzd1c1SV91ajFseE9NZTdGZXNHQWIwdVZPWnhUbExLNnU0V1NKUFdLVFN5eTR2V29kbEs5NVd2MkY4akZITC14d2E5Z1NyU2N2TGV5T0dScW9SRkVWRC1PcVNYb25Nem14SEJCSU90MGJBTHRyYVo3blQ5RkE2ZS1zekhMb1FGV3c0Y3FDcmwxUTRtZmtTZERCeWJQS3RIOEFXTmJ1WXNYMTJEOTY0czdVM1JfOVFPbGxtVkU3ZmI5RW1SUnQyVFcyT0V4aWV4MWhLZFh2VlJ0Rk04M2J0QWVaY2wwVHNjWWVRazBRd0NBRnMyUTM3ZkxFLTNldDN2WHNrSkl5eTdsdHNiXzVpRk9OTGRPTTBDNXZHcEotZnlVTnpfT3Q1ZXNETEI4aFVNVU9CZ1RSd2p5SEt5VE9VYjV3SGR3djVvZXZ6Mk9zQW82VEJycVd0N2g2WWFJWEw1Y1RZYjB2RVotNkctY2doaUxMSVNnRHdic1diZVBqam9ka2xINllXTDNjOE9VV29HVnMzblIwejlpcGhpaDlXenRwRERVcjJ3N2tSOW1TWFp0NE5iQllDbTYwX1FfbTNsa0FXWFdmTEVFRXl3ZGRjRlQtSFhXWmY3R3F6ZUtjSE1kSDhSc1N1bmdrdmp2MThaYU5Bd2drUDc3TU9WVUsxb21taWNDRVFxdkNUdmRDaWRXU0k4UFZCYVJPcExSWVQ3alctMmttdFQyZjl1bFc1eWNPU2VTZnptRVV5R0taenpKUTZzdmRNaGxSQkJGWUdzclVFT0hiZG1ibHdoYWZLaWdiRHhfdmdvblAxWmRRdw?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-23T12:05:19.000Z",
+     "seen": "2026-12-23T12:19:10.561Z"
+    },
+    {
      "title": "تنفيذ 13 ألف وحدة ضمن مبادرة سكن لكل المصريين في مدينة السادات",
      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZ3dqVGlqSFVuM3p4QmVvRG1TT0lkeVdMek82UGxJSnlnMEpHV19OZmk5VFNlS1ktczZvV1VYcW5UOHUwdXVTdXRaRENNbk5yWUdhWF96TzcwNkZVS2VJWFNKdUdBNXExNDVLRG5HNDd0VVhaU1ZXUm94Q3Bsc3JIT2RqX1VUc3d6UEtLVVZOV29lTTNCUFctckF5ZGZ6bktXWThfY0xfakFkTURlanBOZnNUWVQ0UzVNUURsa3JDaThOVVY2cDdkX3duQXdZRE9DX1kwdFJmSFJZdlRTNTJsWGdLMkdnbnVuakRaV1lyMHozU0gwTTJickYwdVUxVVRNLTBLUDh1S3B1eUlyTmZ0LVNtX1l1TndGQ0xpazR0UDBsQmNBX3JEaGxtUlk0YXZ5OTRHRHFuZWFkTGl0VVlOdllGZWRZSVJCeVhKR1lSemdlQQ?oc=5",
      "source": "جريدة حابي",
@@ -2698,13 +2703,6 @@
      "source": "الوطن",
      "time": "2026-12-23T10:58:13.000Z",
      "seen": "2026-12-23T11:09:10.933Z"
-    },
-    {
-     "title": "«الإسكان»: تنفيذ نحو 13 ألف وحدة سكنية ضمن المبادرة الرئاسية «سكن لكل المصريين».. وتطوير الطرق بمدينة السادات",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43a3RxMTZpZGRMZEQtNE5hZFVwNC01dDkwWEVzSzlNeGlJREVsQnRFai1WR1d1UkRsbHItcjZCcXFBSHJ6WXNKNGUxbFI1djZSQ2dfa3hZWnkyeE94em5F?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-23T10:20:00.000Z",
-     "seen": "2026-12-23T15:39:32.504Z"
     }
    ],
    "ai": false
@@ -3008,24 +3006,24 @@
      "seen": "2026-12-23T14:49:10.748Z"
     },
     {
+     "title": "تركيا والسعودية تخططان لإنتاج طائرات حربية ومعدات عسكرية",
+     "url": "https://www.bbc.com/arabic/articles/c6r775g8nxmgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-23T14:27:27.000Z",
+     "seen": "2026-12-23T14:29:10.357Z"
+    },
+    {
+     "title": "كيف تفاعل الأردنيون مع تعديلات قانون الضمان الاجتماعي؟",
+     "url": "https://www.bbc.com/arabic/articles/cvp88e6l22jno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-23T14:21:37.000Z",
+     "seen": "2026-12-23T14:29:10.357Z"
+    },
+    {
      "title": "لماذا يسيل أنفك في الطقس البارد رغم أنك لست مريضاً؟",
      "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQZHRLTGxEWVlaNnE0VXRQLVBGTWpMSldwc1RQeTVoUXczV2QwLThGX1hxUzhJaGVldGFmeUVybEcyVmJFYUZOS0tUd3NzamZ6VTJLVHlmR0RoNGZmc1dPOGFmUTY5LUZmOGkzZWhmTHpnMVVYS2YtelFxSHk2SzZFRXN2RHZRQ01YZ2lmQkJoSWVfNWtMMk5DTU1RTkJ6QUY2UTlseWFzeHN6amktbmd6bThlSXpHaTdIMlpQS245a3lrWVNwWnI5OGNLREZUaHhsTFhZUU1kcUQtNVdWb2VSNURZU2JZcDFLc2RzdDZEZDV1NEM0WDk0aWU2ZXA1YUE5Q3ZsZnF6ZTgybmhlb2s3WkZTbndrbVMxbWVBVDhLdDhjb2hrSlktWDY4U0tJRlhVTmZzUUdJQkVLeEdQOUR4ZkZKOW1VaFZfV285dVB4NnZlaHRkLVJsRHExWGhoY2RzdVI1b2RUMUlhdUFjSnBFTU5YY2pMUjVmajF2WWRzN1U3b0ZWZU05cHU4aF9DRXZBMWs0YnVOZ05XWkZERzB4NzZKTVlqWTJRTkhkNDFCenNmYmYzRkU4LUN4LXZTUQ?oc=5",
      "source": "الشرق الأوسط",
      "time": "2026-12-23T13:56:15.000Z",
-     "seen": "2026-12-23T14:39:10.467Z"
-    },
-    {
-     "title": "داخلية الكويت: إحباط مخططين لـ\"داعش والقاعدة\" ضد منشآت حيوية ومناسبات دينية",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/23/kuwaiti-interior-ministry-foiled-isis-plot-targeting-religious-events",
-     "source": "CNN بالعربية",
-     "time": "2026-12-23T13:55:42.000Z",
-     "seen": "2026-12-23T13:59:10.927Z"
-    },
-    {
-     "title": "بالثوب والغترة.. ديمبيلي يخطف الأنظار في مكة المكرمة (فيديو)",
-     "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxOZ2psZUV5aXBHYUdDeXJiemdNajFybkhhS2tvY0NPekhDLUxxZU5PWUVMSE81YjMtY2JibjhkZDNxWk94bml6bjRhdVpwaGwwWi0wSVdfZ1BlaE5Gel9fUU80azlDMDdZNFBiZ1lYTkZkNGpLMkRXSUZBQWpwOURUemhOeG9zMzhrMXQzaHcwbEcxaHlid1g3b09nX0cyU3BBN1I2QzY1eWlvQzB2LVoxeE13X2tmN3p1Ums5elBYbnN1MUoxamJTM1NQNTdPenFKamR1Z3YzNlNLT055ZDBtd3lVemg1RGQySVlKNXZzMnQzQzBIcVhhMkQ1M05FRU1JTHItMlBiUHlSOWdLNnU0SnpwdGpjamJLLUNScVJYR3p2ZXpFUVJYdmdlTUZTMVlxRjcwcDNIU0V0V1pKWjFCWXRQZGVmcF9sZnRlZDlnR0hpbF9YUkVXV0RUUGJLT2FlcGFMZ3hYWDNTOWV5N3ltbzV5eXBfb3ljblBkTUU1WVAwUTRQZ2xhaHA0VTZkbGlTX1UtS1NKUFdDcDFGU1hGZjRJNjc0RUM1bUxGMllFYVA4T3dPNXRUVkU4dmc0R3d5bE52QmV0QVNXS2w2WDNQMkFOSFl4dHlzX0pRcUVQRlhiNk9HQVVnS28tNNIB8ANBVV95cUxONjhSREtacW42ZVNKVFNhcklGTzdTWFVlNlJiWGdkdmxqc09SeFRiR1NJa2NnRmlHLVVYMkQwMzZ2MXlkNm1rVnJTcnp3T01meWlRcTZUQnlXRTktMUxfQ3JGZUVaRWZHbzJsUHJyNXJuTWtoVGVuRzEwWGY0aWQxSC0xT1JURXp4Q2ptT25YY0dGZTNyclprbEMyakhyY01Qb19nSW9oQ3g2MTdWVkNmVEhoU2RzNTdyMUgwSE1uV0cxUm44cE5GSkFVeVFUT29JVEVPY1BpQ2hjcTVOeTR5c1J6aThnRFJHQUxJSmVNWnEzUXVmdU5HS05hWXNibW5qN1BON01NUnZsZGF4TUkxdC1CVEhDNWdNUmRVVkUxekwwck5OdGFQRG42TnRCalp2UWdobi1FZS1JVDJ6TzM2dXFEZWllMzBNMWpneU1LMzFIakp0NWdYWldqdXNzVW9ac01mVXBieWFVX3hNVVZhTC1nbF9uLVppU0tfcTBtOVRhTGpVaElVemdQNDhEUmhLa2xJS1dGa3RjM3RFMEdPbHFXMGZVUjlJWWtyQ3c4WTBzank1Q1BRRzU4SjVvb0JYM0FvajU4c1l3a2FuQjBuQVRicnBKd25CRUlTTlRLbmtYdVZTRnN2cEh1Q3pOQjRf?oc=5",
-     "source": "يلاكورة",
-     "time": "2026-12-23T13:44:00.000Z",
      "seen": "2026-12-23T14:39:10.467Z"
     }
    ]
@@ -3086,13 +3084,6 @@
      "impact": "قد يؤثر حظر المعادن النادرة على سلاسل إمداد التقنية وصناعة الرقاقات عالمياً بما يمس أسعار الأجهزة محلياً."
     },
     {
-     "title": "إعادة فتح الطرقات في العاصمة اللبنانية عقب انسحاب أنصار حزب الله",
-     "url": "https://www.bbc.com/arabic/articles/c6wyy9k82jl9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-23T13:09:08.000Z",
-     "seen": "2026-12-23T07:13:55.465Z"
-    },
-    {
      "title": "\"كيف أضعف رهان ترامب على النفط مكانة الولايات المتحدة عالمياً؟\" - جولة الصحف",
      "url": "https://www.bbc.com/arabic/articles/c6djje0wne94o?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -3133,6 +3124,13 @@
      "source": "البوابة العربية للأخبار التقنية",
      "time": "2026-12-23T09:30:39.000Z",
      "seen": "2026-12-23T09:39:10.460Z"
+    },
+    {
+     "title": "كلينت إيستوود: من \"الرجل الذي لا اسم له\" إلى أحد عمالقة السينما الأمريكية",
+     "url": "https://www.bbc.com/arabic/articles/cr4gg5jkxq3do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-23T09:14:27.000Z",
+     "seen": "2026-12-23T15:49:32.261Z"
     }
    ]
   },
