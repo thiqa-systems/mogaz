@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:43:01.115Z",
+ "updated": "2026-12-23T02:53:01.094Z",
  "minute": [
   "شهدت الأسواق المصرية استقرارًا في أسعار الذهب وعيار 21 والدينار الكويتي، مع تسجيل الدولار 53.88 جنيه للبيع في البنك المركزي و53.77 جنيه للشراء في بنك مصر.",
   "تضمنت أخبار القطاع العقاري إطلاق حوافز للاستثمار الأخضر، وتحديد 300 يوم كحد أقصى لإجراءات نزع الملكية والتعويضات، والإعلان عن طرح 100 ألف شقة في عام 2027.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 2,
   "impacts": 8,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-23T02:43:01.115Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-23T02:53:01.094Z"
  },
  "markets": [
   {
@@ -32,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5481,
-   "change": 0.26,
-   "asOf": "2026-12-23T02:32:49.000Z",
+   "value": 5484,
+   "change": 0.32,
+   "asOf": "2026-12-23T02:43:46.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -43,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6257,
-   "change": 0.26,
-   "asOf": "2026-12-23T02:32:49.000Z",
+   "value": 6261,
+   "change": 0.32,
+   "asOf": "2026-12-23T02:43:46.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -53,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4698,
-   "change": 0.26,
-   "asOf": "2026-12-23T02:32:49.000Z",
+   "value": 4700,
+   "change": 0.32,
+   "asOf": "2026-12-23T02:43:46.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -63,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43845,
-   "change": 0.26,
-   "asOf": "2026-12-23T02:32:49.000Z",
+   "value": 43868,
+   "change": 0.32,
+   "asOf": "2026-12-23T02:43:46.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3623,
-   "change": 0.44,
-   "asOf": "2026-12-23T02:32:49.000Z",
+   "value": 3625,
+   "change": 0.49,
+   "asOf": "2026-12-23T02:43:46.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -145,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0695,
-   "change": -0.11,
-   "asOf": "2026-12-23T02:42:08.000Z",
+   "value": 1.0693,
+   "change": -0.13,
+   "asOf": "2026-12-23T02:53:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -156,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 90.72,
-   "change": -3.39,
-   "asOf": "2026-12-23T02:33:05.000Z",
+   "value": 90.87,
+   "change": -3.23,
+   "asOf": "2026-12-23T02:43:51.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -177,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46979,
-   "change": 4.43,
-   "asOf": "2026-12-23T02:43:02.000Z",
+   "value": 47176,
+   "change": 4.87,
+   "asOf": "2026-12-23T02:54:05.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2340,11 +2340,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "ترامب: السعودية قريبة جدا من الانضمام إلى اتفاقيات إبراهام",
-     "url": "https://www.vetogate.com/5797059",
+     "title": "محمد صلاح: السوبر بدون الأهلي أو الزمالك ملوش لازمة وأحمد عيد لا يناسب القلعة الحمراء",
+     "url": "https://www.vetogate.com/5797047",
      "source": "فيتو",
-     "time": "2026-12-23T03:31:15.000Z",
-     "seen": "2026-12-23T02:33:00.376Z"
+     "time": "2026-12-23T03:49:26.000Z",
+     "seen": "2026-12-23T02:53:01.094Z"
+    },
+    {
+     "title": "أحمد السيد: غياب الأهلي عن السوبر المصري يضر البطولة والأحمر لا يخشى بيراميدز",
+     "url": "https://www.vetogate.com/5797038",
+     "source": "فيتو",
+     "time": "2026-12-23T03:47:25.000Z",
+     "seen": "2026-12-23T02:53:01.094Z"
+    },
+    {
+     "title": "أنغام: هنسمع منير كل يوم وهنحط صوره وأغانيه واللي بيكرهه ربنا يعينه على نفسه (فيديو)",
+     "url": "https://www.vetogate.com/5797060",
+     "source": "فيتو",
+     "time": "2026-12-23T03:46:12.000Z",
+     "seen": "2026-12-23T02:53:01.094Z"
+    },
+    {
+     "title": "تموين القليوبية يضبط 1550 كيلو مخلل مجهول المصدر داخل مخزنين غير مرخصين بقليوب",
+     "url": "https://www.cairo24.com/2552275",
+     "source": "القاهرة 24",
+     "time": "2026-12-23T03:45:45.000Z",
+     "seen": "2026-12-23T02:53:01.094Z"
     },
     {
      "title": "بورسعيد × 24 ساعة | محافظ بورسعيد يجبر خواطر 100 أسرة بمليون جنيه.. وافتتاح مشروعات تطوير جديدة ببورفؤاد استعدادًا للعيد القومي الـ70",
@@ -2354,20 +2375,6 @@
      "seen": "2026-12-23T02:33:00.376Z"
     },
     {
-     "title": "تركي آل الشيخ يهدي المتحف المصري الكبير تسجيلات وأفلام وثائقية نادرة لاكتشاف مقبرة توت عنخ آمون",
-     "url": "https://www.vetogate.com/5797058",
-     "source": "فيتو",
-     "time": "2026-12-23T03:20:34.000Z",
-     "seen": "2026-12-23T02:23:00.359Z"
-    },
-    {
-     "title": "استشاري يوضح العلاقة بين النحافة واضطرابات الدورة الشهرية",
-     "url": "https://www.vetogate.com/5797046",
-     "source": "فيتو",
-     "time": "2026-12-23T03:13:53.000Z",
-     "seen": "2026-12-23T02:23:00.359Z"
-    },
-    {
      "title": "آيفون ديو 2.. أبل تهدد صدارة سامسونج في الهواتف القابلة للطي",
      "url": "https://www.cairo24.com/2552486",
      "source": "القاهرة 24",
@@ -2375,32 +2382,25 @@
      "seen": "2026-12-23T02:13:00.599Z"
     },
     {
-     "title": "7 عادات صحية لتحسين صحة الأمعاء وتعزيز كفاءة الجهاز الهضمي| تفاصيل",
-     "url": "https://www.cairo24.com/2552211",
-     "source": "القاهرة 24",
-     "time": "2026-12-23T03:11:04.000Z",
-     "seen": "2026-12-23T02:13:00.599Z"
+     "title": "الدوري الإنجليزي ينعى محمد منير برسالة مؤثرة: «صوتك جزء من روح مصر»",
+     "url": "https://www.elbalad.news/7228574",
+     "source": "صدى البلد",
+     "time": "2026-12-23T02:49:13.000Z",
+     "seen": "2026-12-23T02:53:01.094Z"
     },
     {
-     "title": "ترامب: إسرائيل ستعيد أراضي إلى سوريا .. ولا خطة فورية بشأن إيران",
-     "url": "https://www.elbalad.news/7228571",
+     "title": "دبلوماسي أمريكي سابق: لقاء ترامب وآيزنكوت سيكون تاريخيًا ويعبر عن إدارة جديدة في إسرائيل",
+     "url": "https://www.elbalad.news/7228522",
      "source": "صدى البلد",
-     "time": "2026-12-23T02:36:26.000Z",
-     "seen": "2026-12-23T02:43:01.115Z"
+     "time": "2026-12-23T02:45:00.000Z",
+     "seen": "2026-12-23T02:53:01.094Z"
     },
     {
-     "title": "«شبانة» يكشف تطوّرًا مُفاجئًا في موقف الأهلي من التعاقد مع حسام عبدالمجيد",
-     "url": "https://www.elbalad.news/7228521",
+     "title": "إدارة ترامب تضغط على «بروكسل» لتشديد قبضتها على الهجرة .. وأوروبا ترد: «هذا شأننا»",
+     "url": "https://www.elbalad.news/7228572",
      "source": "صدى البلد",
-     "time": "2026-12-23T02:30:00.000Z",
-     "seen": "2026-12-23T02:33:00.376Z"
-    },
-    {
-     "title": "محاكمة 8 متهمين بخلية عين شمس الإرهابية.. اليوم",
-     "url": "https://www.elbalad.news/7228270",
-     "source": "صدى البلد",
-     "time": "2026-12-23T02:30:00.000Z",
-     "seen": "2026-12-23T02:33:00.376Z"
+     "time": "2026-12-23T02:43:24.000Z",
+     "seen": "2026-12-23T02:53:01.094Z"
     },
     {
      "title": "في محاولة لإنقاذ حالتها.. جراحة دقيقة لـ هالة زايد استغرقت 10 ساعات (خاص)",
@@ -2877,6 +2877,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "وفاة الممثل والمخرج الأمريكي كلينت إيستوود عن 96 عاما",
+     "url": "https://www.france24.com/ar/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/20261223-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D9%85%D8%AB%D9%84-%D8%A7%D9%84%D9%85%D8%AE%D8%B1%D8%AC-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%83%D9%84%D9%8A%D9%86%D8%AA-%D8%A5%D9%8A%D8%B3%D8%AA%D9%88%D9%88%D8%AF-%D8%B9%D9%86-96-%D8%B9%D8%A7%D9%85%D8%A7",
+     "source": "فرانس 24",
+     "time": "2026-12-23T02:48:41.000Z",
+     "seen": "2026-12-23T02:53:01.094Z"
+    },
+    {
      "title": "قبل ساعات من الهدنة.. صواريخ روسية تقتل 7 أشخاص في أوكرانيا",
      "url": "https://www.skynewsarabia.com/world/1913025-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%AA%D9%82%D8%AA%D9%84-7-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7",
      "source": "سكاي نيوز عربية",
@@ -2889,6 +2896,13 @@
      "source": "CNN بالعربية",
      "time": "2026-12-23T02:36:53.000Z",
      "seen": "2026-12-23T02:43:01.115Z"
+    },
+    {
+     "title": "إدارة ترامب تمهل آلاف اللاجئين الصوماليين حتى منتصف فبراير لمغادرة الولايات المتحدة",
+     "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261223-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%84%D9%84%D8%A7%D8%AC%D8%A6%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%82%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D9%85%D8%A9-%D8%AF%D8%B9%D9%88%D9%89-%D9%82%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-23T02:00:09.000Z",
+     "seen": "2026-12-23T02:53:01.094Z"
     },
     {
      "title": "شهران و3 آلاف دولار.. أميركا تعلن خطة طرد آلاف الصوماليين",
@@ -2912,13 +2926,6 @@
      "seen": "2026-12-23T00:23:01.168Z"
     },
     {
-     "title": "خبراء أمميون يدعون بلغاريا إلى عدم ترحيل المعارض السعودي عبد الرحمن الخالدي إلى بلاده",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261223-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A8%D9%84%D8%BA%D8%A7%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D8%B6-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86-%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D8%AF%D9%8A-%D8%A7%D9%84%D9%84%D8%AC%D9%88%D8%A1-%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86",
-     "source": "فرانس 24",
-     "time": "2026-12-23T00:04:27.000Z",
-     "seen": "2026-12-23T00:13:01.239Z"
-    },
-    {
      "title": "ماذا قال ترامب عن إيران ونتنياهو في أول لقاء مع آيزنكوت؟",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/23/trump-says-there-are-no-immediate-plans-for-action-in-iran",
      "source": "CNN بالعربية",
@@ -2926,11 +2933,11 @@
      "seen": "2026-12-23T00:13:01.239Z"
     },
     {
-     "title": "طهران تتهم واشنطن بقتل ثلاثة إيرانيين في العراق والحوثيون يعلنون استهداف منشآت للطاقة بالسعودية",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261222-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D9%82%D8%AA%D9%84-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A3%D8%B1%D8%A7%D9%85%D9%83%D9%88-%D8%AC%D8%A7%D8%B2%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%AE%D9%84%D9%8A%D8%AC-%D8%B9%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA",
-     "source": "فرانس 24",
-     "time": "2026-12-22T23:57:43.000Z",
-     "seen": "2026-12-23T00:13:01.239Z"
+     "title": "ترحيب أمريكي ومصري بتعيين صدام حفتر قائدا لقوات شرق ليبيا",
+     "url": "https://www.aljazeera.net/news/2026/12/23/%d8%b1%d8%ba%d9%85-%d8%a7%d9%84%d8%b1%d9%81%d8%b6-%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a-%d8%aa%d8%b1%d8%ad%d9%8a%d8%a8-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%88%d9%85%d8%b5%d8%b1%d9%8a?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-22T23:33:07.000Z",
+     "seen": "2026-12-23T02:53:01.094Z"
     },
     {
      "title": "الكونغرس يستدعي هيغسيث بشأن حرب إيران.. ما السبب؟",
@@ -2938,6 +2945,13 @@
      "source": "CNN بالعربية",
      "time": "2026-12-22T23:26:02.000Z",
      "seen": "2026-12-22T23:33:00.643Z"
+    },
+    {
+     "title": "1221 إصابة في موسم واحد.. الدوري الإسباني يتصدر قائمة الدوريات الأوروبية",
+     "url": "https://www.aljazeera.net/sport/2026/12/23/1221-%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-%d9%81%d9%8a-%d9%85%d9%88%d8%b3%d9%85-%d9%88%d8%a7%d8%ad%d8%af-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-22T23:20:00.000Z",
+     "seen": "2026-12-23T02:53:01.094Z"
     },
     {
      "title": "ترامب عند استقباله آيزنكوت: \"يبدو لي لطيفا ويتمتع بصلابة كبيرة\"",
@@ -2959,20 +2973,6 @@
      "source": "الجزيرة",
      "time": "2026-12-22T22:47:51.000Z",
      "seen": "2026-12-23T02:23:00.359Z"
-    },
-    {
-     "title": "قمة ترمب وآيزنكوت.. محللون: هكذا تقرأ طهران ملامح المواجهة المقبلة",
-     "url": "https://www.aljazeera.net/politics/2026/12/23/%d9%82%d9%85%d8%a9-%d8%aa%d8%b1%d9%85%d8%a8-%d9%88%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%83%d9%8a%d9%81-%d8%aa%d9%82%d8%b1%d8%a3-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d9%85%d9%84%d8%a7%d9%85%d8%ad?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-22T22:43:34.000Z",
-     "seen": "2026-12-23T02:23:00.359Z"
-    },
-    {
-     "title": "أيام تفصله عن حرية التوقيع.. هل يفرط النصر في حارسه الدولي لمصلحة غريمه التقليدي؟",
-     "url": "https://www.aljazeera.net/sport/2026/12/23/%d9%86%d9%88%d8%a7%d9%81-%d8%a7%d9%84%d8%b9%d9%82%d9%8a%d8%af%d9%8a-%d8%a7%d9%84%d9%86%d8%b5%d8%b1-%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-22T22:20:00.000Z",
-     "seen": "2026-12-23T01:53:00.879Z"
     }
    ]
   },
@@ -2980,6 +2980,20 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "OpenAI تشرح لماذا أوقفت تجارب فرق الوكلاء بأحد نماذجها نحو 6 أسابيع",
+     "url": "https://arabhardware.net/news/openai-safety-cases-research",
+     "source": "عرب هاردوير",
+     "time": "2026-12-23T02:03:50.000Z",
+     "seen": "2026-12-23T02:53:01.094Z"
+    },
+    {
+     "title": "Capcom تفتح باب الطلب المسبق لتوسعة Resident Evil Requiem القصصية!",
+     "url": "https://arabhardware.net/news/resident-evil-requiem-echoes-of-spencer",
+     "source": "عرب هاردوير",
+     "time": "2026-12-23T01:44:32.000Z",
+     "seen": "2026-12-23T02:53:01.094Z"
+    },
     {
      "title": "استطلاع لـ\"باركليز\": الإنفاق على الذكاء الاصطناعي يبلغ ذروته بحلول 2028",
      "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOZHhhNF9UYTZRWjNfYmFBRDRlS3djRGdRYV9qSmF5ZldPTF9kcWU5OTFSTUR0LXREbkJEZzNocnRlMVJrSHJuQW1JbjdqNHgxbWZybXV2cEFpUWxLUlp5Y3dZM0F1RFNXVmlQeGRpdGF3TGt3em9yYzduVUNIRTJQVWJ6bGliS2xQX0JES2syUUgtUnFwUjBFVURNZ01wOFBnbkNaN0Z1bDhnWV9Mc2ppaFN3TW5SR0ppOEx1TVNDM09EZ1hYUjZZdHMtcmZmdXJMT19nTTFyQmduQXFWejU5VzBBclg3elEtZzVOcjBKbU1xVHhvVFRBclFJV1I5NGdzbXptMmV0ZVIybFhxaW1oVktORFh1TWdQQTZSZF94TDVIdHZqOFhmWThuVmlYMEREWk5JckR4NTBtVWZsZXZwWVVyNjYtUlpVUDVqNVQ5SFZILTJSZVJ5T2hIUG5yeldMZEw0a1B5NW9YRzB5dGtucERVLUxYNUJKaFRlZTl3N1FQLTJIeldlaEJ4amxpWnlkNjV3Sl9tTlBDNEZxV1FQSU1SblVvaVktSGpPSENmUHpiZ1ZlZldYc01hZUNuOU9WWlIycTRrYlVnVU1FYnBWRE1vb3BkZS16Mmc?oc=5",
@@ -2992,20 +3006,6 @@
      "url": "https://arabhardware.net/news/msi-reveals-meg-z990-ace",
      "source": "عرب هاردوير",
      "time": "2026-12-22T23:19:32.000Z",
-     "seen": "2026-12-23T00:53:00.681Z"
-    },
-    {
-     "title": "تعديل يسمح بتفعيل توليد الإطارات على كروت AMD بدءًا من RX 6000",
-     "url": "https://arabhardware.net/news/amd-fsr4-noexcuse-6x-multi-frame-generation-radeon-gpus",
-     "source": "عرب هاردوير",
-     "time": "2026-12-22T23:02:00.000Z",
-     "seen": "2026-12-23T00:53:00.681Z"
-    },
-    {
-     "title": "مُطور يُشغّل نموذج ذكاء اصطناعي على آلة حاسبة!",
-     "url": "https://arabhardware.net/news/ustm-1-155k-parameter-llm-runs-on-casio-calculator",
-     "source": "عرب هاردوير",
-     "time": "2026-12-22T22:55:58.000Z",
      "seen": "2026-12-23T00:53:00.681Z"
     },
     {
@@ -3197,11 +3197,6 @@
    "section": "egypt",
    "feed": "اليوم السابع",
    "error": "no items"
-  },
-  {
-   "section": "jobs",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
   },
   {
    "section": "tech",
