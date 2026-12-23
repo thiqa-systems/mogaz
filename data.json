@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:13:01.239Z",
+ "updated": "2026-12-23T00:23:01.168Z",
  "minute": [
   "شهدت الأسواق المصرية استقراراً في سعر الدولار في البنوك تحت سقف 54 جنيهاً، وتسجيل عيار الذهب 21 نحو 5635 جنيهاً.",
   "أُطلقت حوافز استثمارية للمطورين العقاريين لتبني العمران الأخضر، مع تحديد 300 يوم كحد أقصى لإتمام نزع الملكية وصرف التعويضات وتجهيز طرح 100 ألف شقة في 2027.",
@@ -10,7 +10,9 @@
   "at": "2026-12-23T00:03:00.655Z",
   "model": "gemini-3.6-flash",
   "key": 4,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: The operation was aborted due to timeout; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-23T00:23:01.168Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5481,
+   "value": 5453,
    "change": null,
-   "asOf": "2026-12-23T00:02:45.000Z",
+   "asOf": "2026-12-23T00:23:37Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6258,
+   "value": 6225,
    "change": null,
-   "asOf": "2026-12-23T00:02:45.000Z",
+   "asOf": "2026-12-23T00:23:37Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4698,
+   "value": 4674,
    "change": null,
-   "asOf": "2026-12-23T00:02:45.000Z",
+   "asOf": "2026-12-23T00:23:37Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43851,
+   "value": 43622,
    "change": null,
-   "asOf": "2026-12-23T00:02:45.000Z",
+   "asOf": "2026-12-23T00:23:37Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,10 +74,10 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3620,
-   "change": -0.44,
-   "asOf": "2026-12-23T00:02:45.000Z",
-   "source": "Yahoo Finance"
+   "value": 3601,
+   "change": null,
+   "asOf": "2026-12-23T00:23:37Z",
+   "source": "gold-api.com"
   },
   {
    "id": "euregp",
@@ -170,7 +172,8 @@
    "value": 7349,
    "change": 0.66,
    "asOf": "2026-12-21T21:00:00.000Z",
-   "source": "Yahoo Finance"
+   "source": "Yahoo Finance",
+   "stale": true
   },
   {
    "id": "btc",
@@ -178,9 +181,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47788,
-   "change": 6.31,
-   "asOf": "2026-12-23T00:13:09.432Z",
+   "value": 47682,
+   "change": 6.07,
+   "asOf": "2026-12-23T00:24:06.348Z",
    "source": "CoinGecko"
   }
  ],
@@ -2341,18 +2344,32 @@
    "title": "مصر",
    "items": [
     {
+     "title": "مواقيت الصلاة، موعد أذان الفجر اليوم الأربعاء \"14 رجب\" في القاهرة والمحافظات",
+     "url": "https://www.vetogate.com/5789503",
+     "source": "فيتو",
+     "time": "2026-12-23T01:22:20.000Z",
+     "seen": "2026-12-23T00:23:01.168Z"
+    },
+    {
+     "title": "تهدد مجتمعات بأكملها، \"الأرصاد العالمية\" تكشف توقعاتها بشأن ذروة ظاهرة \"إلنينيو\" في 2027",
+     "url": "https://www.vetogate.com/5797037",
+     "source": "فيتو",
+     "time": "2026-12-23T01:21:48.000Z",
+     "seen": "2026-12-23T00:23:01.168Z"
+    },
+    {
+     "title": "تموين أسيوط يضبط 5 أطنان سكر ومواد غذائية وأسمدة بدون فواتير في منفلوط",
+     "url": "https://www.cairo24.com/2552473",
+     "source": "القاهرة 24",
+     "time": "2026-12-23T01:21:46.000Z",
+     "seen": "2026-12-23T00:23:01.168Z"
+    },
+    {
      "title": "استقبال حافل لشيرين عبد الوهاب فور وصولها إلى لبنان تمهيدا لحفل بيروت (فيديو)",
      "url": "https://www.vetogate.com/5797036",
      "source": "فيتو",
      "time": "2026-12-23T01:10:51.000Z",
      "seen": "2026-12-23T00:13:01.239Z"
-    },
-    {
-     "title": "ملخص وأهداف مباراة إنتر ميلان ولاتسيو في نهائي السوبر الإيطالي (فيديو)",
-     "url": "https://www.vetogate.com/5797029",
-     "source": "فيتو",
-     "time": "2026-12-23T00:56:09.000Z",
-     "seen": "2026-12-23T00:03:00.655Z"
     },
     {
      "title": "محمد الصباحي يرد على اتهامه بخيانة الأمانة في العمل: سأحصل على حقي بالقانون.. وعصام عبد الفتاح يعلم من يسرب الأخبار",
@@ -2369,18 +2386,11 @@
      "seen": "2026-12-22T23:53:00.491Z"
     },
     {
-     "title": "التحالف: اعتراض وتدمير صاروخ كروز ومسيرة أطلقهما الحوثيون تجاه غرب السعودية",
-     "url": "https://www.vetogate.com/5797030",
-     "source": "فيتو",
-     "time": "2026-12-23T00:47:27.000Z",
-     "seen": "2026-12-22T23:53:00.491Z"
-    },
-    {
-     "title": "الزمالك يرد على طلب فتوح بتجديد عقده: لن ترحل في يناير.. ومعتمد جمال متمسك بك",
-     "url": "https://www.cairo24.com/2552509",
-     "source": "القاهرة 24",
-     "time": "2026-12-23T00:45:00.000Z",
-     "seen": "2026-12-22T23:53:00.491Z"
+     "title": "قرار مُفاجئ في الزمالك.. سيف جعفر على أعتاب الرحيل خلال يناير",
+     "url": "https://www.elbalad.news/7228503",
+     "source": "صدى البلد",
+     "time": "2026-12-23T00:15:00.000Z",
+     "seen": "2026-12-23T00:23:01.168Z"
     },
     {
      "title": "ترامب: إسرائيل ستعقد اتفاق سلام مع سوريا .. وسندعّمها إذا تحركت ضد حماس",
@@ -2392,13 +2402,6 @@
     {
      "title": "ربيع ياسين: أفضل لاعب في الدوري حاليًا يستحق 10 ملايين جنيه فقط.. وعقود اللاعبين مبالغ فيها | فيديو",
      "url": "https://www.elbalad.news/7228508",
-     "source": "صدى البلد",
-     "time": "2026-12-23T00:00:00.000Z",
-     "seen": "2026-12-23T00:03:00.655Z"
-    },
-    {
-     "title": "عيار 21 يستقر اليوم الأربعاء عند 5635 جنيهًا بعد التراجع .. فهل يُواصل الذهب الهبوط؟",
-     "url": "https://www.elbalad.news/7228506",
      "source": "صدى البلد",
      "time": "2026-12-23T00:00:00.000Z",
      "seen": "2026-12-23T00:03:00.655Z"
@@ -2444,6 +2447,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "آيزنكوت يلتقي ترامب، وإيران تتصدر المحادثات بينهما",
+     "url": "https://www.bbc.com/arabic/articles/cw333v1k4187o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-23T00:13:47.000Z",
+     "seen": "2026-12-22T14:11:59.803Z"
+    },
     {
      "title": "استقرار سعر الدولار تحت سقف الـ54 جنيهاً فى البنوك",
      "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPb0t5UTJKaVN6Nk9lSkFUOUVBMVhVRW8zbzg0ckxkQ0lfdng0R3M5OWltTURuMWZVdWZjbWJtYm5ZT3JaTEkwT1ctcHpUbEpEclJ1YkdjREstR1MwajhsTFhEdFVUSTRSVVJ6bU1PWEt2SzNkcHRFN3ByUlNuZnVFTHJqb2VURFI3ZDQ3dHQ2RWpYLW1MUXZBLVRqVV9rWklIY29QTVNoV1p4UTUxR1JaZGN1QnNpdm5DY2txbkY5WUhwNTh0cmFDZkp6REt3ME5GT2M2LUM3em5Jc1BqbFVlWFIwR3dPRmY2MkNINm5oYjM5QUZTdVdZMEtKWGtYTDRYSGpvOWJtRkhBV1Z6OFBwWkEwUl9PSWRNVU9xVzdEZkxUcnVfazZYVzFybV9DT0lnUEY5MVFkVUdLSktkWTNCajVZdWxGdGJlMHR5Uk90SmtSbVp4S3dvckl0V3ZFWE9qbFVCekNtVkpud3YtZllpbV9VVnZrUGU2NFdoUS1fclVHUTU0RG9pU3lUVEowTmw2XzNqTWduRG9xb0VXTDNmYUs3RXNSMjND0gGjA0FVX3lxTFBWdVZvdTY5UDl1bmRTZ25jSlF6Q3pzNVltenZFVGxaQUtROVlVMkNxVUt3bGRNWGUtS2pVQk5lYzBQZWFKU3dHbWxZeTc4YWo1X1pxcWhXYVdndWp6TktiS1MxQ0FTNFJmWG5oSkVLYjItdERsWklSR2wyTnRvQ2hTLUNmN1RPUFBOUGJFREwtanc0WGc2Ymo3XzM5a2NhUVEwdXNsZlgtaXN2WXRYRmRZSXZiYUVHa2hIUEtvRnBPRTRSbFM1TlVUbE00eTV3bi1VTnFrRzJnZzVFZVAzdXBocHc0WDIxSktMWWJwd3I3QjZwNDNxbGJUWk5qbllLMzJwbzlIemJXT0xPUGhROGpDSi01b2N3WHB6RWN1TlJHWlJrY0hBR2Y2UU5VMER5V2k1dXR4UUhDWjZQSVZaZUs3alRuTHFscU5UR1p4NG5McTVBZTlQYnYtZUVROXMwYXI5cGprel9CdnFSN3JMNkxIX0hHemZlSlhLa3UyYzAxeUlIanNOZmNkcTlfZkRma3VCUUVYdDlLSHN2Q1VnbUlNUWNV?oc=5",
@@ -2508,13 +2518,6 @@
      "source": "المصري اليوم",
      "time": "2026-12-22T22:42:00.000Z",
      "seen": "2026-12-22T22:53:00.517Z"
-    },
-    {
-     "title": "آيزنكوت يلتقي ترامب، وإيران تتصدر المحادثات بينهما",
-     "url": "https://www.bbc.com/arabic/articles/cw333v1k4187o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-22T22:20:31.000Z",
-     "seen": "2026-12-22T14:11:59.803Z"
     },
     {
      "title": "رسميًا بعد التراجع الجديد.. سعر الدولار مقابل الجنيه المصري اليوم الأربعاء 23 ديسمبر 2026",
@@ -2766,7 +2769,7 @@
      "title": "إطلاق حزمة حوافز استثمارية لتشجيع المطورين العقاريين على تبني اشتراطات العمران الأخضر",
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PQlNJY2RWNGs1aXpfbEtuWm5NMEUxOXdiMXhWUElrMFFDWWd1OEVVRWczYWxIWDl1VGxGZjQ5cFRCbzBXeWc?oc=5",
      "source": "القاهرة 24",
-     "time": "2026-12-22T20:06:12.000Z",
+     "time": "2026-12-22T20:06:25.000Z",
      "seen": "2026-12-22T20:12:26.571Z",
      "impact": "تتيح حوافز العمران الأخضر فرصة للمطورين والمستثمرين العقاريين لتقليل التكاليف الاستثمارية والاستفادة من التسهيلات عند بناء مشاريع مستدامة."
     },
@@ -2877,6 +2880,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "ترامب عقب لقائه آيزنكوت: لا خطة فورية بشأن إيران وسندعم إسرائيل إذا تحركت ضد حماس",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261223-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%BA%D8%A7%D8%AF%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D9%82%D8%A7%D8%A1-%D9%81%D9%84%D9%88%D8%B1%D9%8A%D8%AF%D8%A7-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%BA%D8%B2%D8%A9-%D9%86%D8%B2%D8%B9-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D9%85%D8%A7%D8%B3-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A7%D8%AA-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D8%A7%D9%85",
+     "source": "فرانس 24",
+     "time": "2026-12-23T00:13:23.000Z",
+     "seen": "2026-12-23T00:23:01.168Z"
+    },
+    {
      "title": "تقرير: إيران استخدمت رقائق أميركية لتشغيل مسيّراتها في الحرب",
      "url": "https://www.skynewsarabia.com/middle-east/1913014-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D8%AA-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
      "source": "سكاي نيوز عربية",
@@ -2959,13 +2969,6 @@
      "source": "يورونيوز",
      "time": "2026-12-22T21:30:04.000Z",
      "seen": "2026-12-22T21:02:26.947Z"
-    },
-    {
-     "title": "هجمات روسية دامية على أوكرانيا وانقطاع الكهرباء والتدفئة في كييف قبيل هدنة عيد الميلاد",
-     "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261222-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A7%D8%AA-%D9%87%D8%A7%D8%AA%D9%81%D9%8A%D8%A9-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AD%D8%B1%D8%A8-%D9%83%D9%8A%D9%8A%D9%81-%D8%AA%D9%82%D8%AF%D9%85-%D9%85%D9%88%D8%B3%D9%83%D9%88-%D9%85%D9%84%D9%81-%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6%D9%8A%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-12-22T21:28:53.000Z",
-     "seen": "2026-12-22T21:32:26.529Z"
     },
     {
      "title": "بين الترحيب والرفض.. ماذا يعني تعيين صدام حفتر قائداً للجيش في شرق ليبيا؟",
@@ -3125,11 +3128,25 @@
      "seen": "2026-12-22T22:43:00.657Z"
     },
     {
+     "title": "الصباحي يعلن استقالته من منصبه في لجنة الحكام",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GUkpsRjhaSms1bTV1dC1CUW92eVdDUWl3WlppUnZsd2ZidHB3T1NIcVhqazI3Qmh2cDJzMHZ0M1F2RTVzVl9WbHJMcnR1dWFf0gGQA0FVX3lxTFAyMWRIdDJXa2lIYU5xSndianFmOTZ1a2s3Z09GRzA3bmNaWWJHUmhiUUxHTHFxZHdzTGItTk51WmR6UnVWelRVUG5ibUxzSHRnZ2pZU250TzlOd2pWeUpzbHlWT0dXSUkwVVJkTDlFMXJQb2dDcDZmUE54b0Z1eGphZzBwQmhfWWRad2RtRmJFWkhLUTVpdlV6bURBVl95SEpuRjZUdkJiSzQxNUF0SU1DNFVJaVROM3FUNDBhYzdNRUczVkprWTc5N19EYVRGektLdGV2enBfWDRtd3pNbVFBdHRac25mdmtpdTJ5VzJ2eDZsbE40U05yVUVEY3h6VGV5cFdPcUlNSS1iRlpMRktYbnJUdjVWdW8yMXg3cEYxZG9pU29mOEZpN1piZmFBOWxWRmpNNHpseWpYSEUzZUZsc0toOXFHUjgzVVg2SkljckRWN1RLclV2SFpCdFZOQVZnOWZLREctc203b0N3TGxXY1l0eTFFbnhxZGQzQ29IRmxhY1lWcU8ydFp5VmtnY3U?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-22T21:23:00.000Z",
+     "seen": "2026-12-23T00:23:01.168Z"
+    },
+    {
      "title": "أخبار | الصباحي يعلن استقالته من منصبه في لجنة الحكام",
      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPVDg1bTBfZUFENGloOGg4bC1PSGoxYTQ0T1FlV3NVZkhnYzRRSXhzNHM2QlhCejNVMkRfMldweU5XamJSc0lHNzRucFBEOGdGR2MtSUxGcFpOMzl4X0o0Uk9sZ01GZHRPX2lLNmlycVFObmM1ZkdJZDByWXpLdVZxVm5ydmU4TWc5dk9lNDNiNWF3V04yV0pUUFFnSDFRR2RIaVc3Y3QtbTVhVDdOZEl3RUJKQ1lyRi1JNDU3M0M5OGgyQjdRWlMtdXVwRTVhZ1hqcGdxcThoX1NWcngycUVnN3dQaGRPYjlIYUxqMENIZHFZb2Z6WDJEdkJ6Z2t1NkQtUDdKSnRPVUFWdTVjRnJyc213NW51M3dZMzJObERjWEhZTnRwa19MQkNlQzBRVzlVUFkyZVBLZ1h1ZUNUektwVGdGWjJWVDFGWEZkWklFS3lfbXktN25xTkxfTDNOeF83dzRkaEZPV2JaT1FpdHppS1ZtaEFNaDZXOTQweHd2cUt1N19NQWRxU3Bqdw?oc=5",
      "source": "FilGoal",
      "time": "2026-12-22T21:23:00.000Z",
      "seen": "2026-12-22T22:02:28.245Z"
+    },
+    {
+     "title": "جدول ترتيب الدورى المصرى الممتاز.. بيراميدز يتصدر",
+     "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPc2R5T3RWLTU1RmNDYUxZZmxKUFBJdHV2amhoR0pfNE5CcjQxYWxERDJEdElHeUZKRnI0aGkyTGRaYjJOQzg5WnBDVTBOcG1BQmQyWTZHckx2NmlpY3RiRFRoN2JuN001eVJKcmVnSDh0X2UxSWhxNXM4XzJZR2hxV0ZNYVoxRG51cVhUY0NhZjFlUUJibDFOXzhGZWFRbkE2VGNZck16NkhyRjdRXzE2Q01JOUEtbUNPRGpwZVEzX0hvVC1VZ1dKTW9pb1R1UmpxdkNYRlJzdE9zQXB5T0EyVEkzcHNPVU80c0NYS2NKblBfbWVoMkVmSjNoUldGNkNYZ2pBS29tRWFjQ3VPcmZYMmp0SDBVYmZNdUJ2dGdhRkI5UDktUjZpWmtneXFTRzVlSzRTdkNXdjJaek94YkNaVEYyMDRvbDlXdV9GaG1Iam9DYTdfN291cGt3b01hczRUYkg5bnR4OG9VWmg5d2JKZG5QSlk5SEF5NjVBUkl1RUZBRHgzR1RGSXRGUmlFeTZwQ1lRUWwzYjdNX0pNUmxPNUFVS0FuRUxmZHNZ0gGmA0FVX3lxTE1tTXUyRFprRWdDaDFxYUlWLUhHNFVUSEpRWGthTTE4NWswWHk4MmVsNEVTQW9Tem9NOTlQN0NwUGFSSXpIQTd3YVlpbUJxMXA3NEpqd19YbV9YRktnN0pPMThnbUdCV1FUOUdvZDV3QmNRNlRGTTlBbC1IWnl5ZjVaRm9MUFg3eUhSNXJpdXZnUVR1RjU5eEp1MXlubVBoZGNXUnVQX3l2N2hZUHp4dUdCSXZDNi1KMEpab3RFb2VzX0FmcGFjTEJtRlJaUkNoZTNOMkM0ajV3UGItTUprREhlTVlkSWg5aFNyWGJQLU5PVHM3UWV5c3BSRmNDdlh6VFV0aTRBZ3RwblhpQnk0dWVHMWU1c1pZUVJPQmRBVk9iMi1EQzg1cGhlNExjLTU2NEtjZFU4OFE0bjF1d1ZfNTBEX0hIMnFkUGtNREJRVjBjck83SjYzblhONUZqMC1SSkt1R0xJNEZSQ25CLWdNQWZuNUVXUXBacnNoaXdDRFRVX1o5YzhtSkVOcThSSVhNTXdfdV9iWWIwUnRTd2xzYWxlSnBUTUtn?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-22T20:47:00.000Z",
+     "seen": "2026-12-23T00:23:01.168Z"
     },
     {
      "title": "ادفعوا 55 مليونًا أو أعيدوا أراوخو.. برشلونة يغلق باب التفاوض أمام ليفربول",
@@ -3167,25 +3184,11 @@
      "seen": "2026-12-22T20:42:26.433Z"
     },
     {
-     "title": "خبر في الجول – الأهلي يقترب من ضم عمرو قلاوة",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WUFVpVVY0eVpnU1FxNk9rV1NiSlRRM0xPVlItSXdGaXlZVng1OEVVenQyQ3ZNbHBRczJLLXduNTRrbFM4TVRnenVoMjRPREcx0gHyAkFVX3lxTFA4VGRDaHlrSVA5aV9scGZSLXVVN1VtT1phLUswbll2VjhjbUpSZFoxN01LVTEzT1V3UXF1T1pNanYtTFpidDZBMFdBUXoyY0tBU1VUN0RxTnpGQlJ5akpFZ1VsTWhGX1dhZnZNMTQtNmx3bUY0bThaRENBUEVWNnFkWUtTVm1LcmZxMlc3b3RyTWxCZDZ3XzQ4Ul9mcmRObHU2OHRYNHNCdzQ2Vnh0eU5vVlo3eTl1UVdUT0tSTUpyc2p1eUlKaWNBcVpST1p6dVB0NU1lYXRsMHNoSGItWmdFLTViNVhkalBWQUlqSGdBZXBublNJMWhjRVF2UkpmYjZPRDRVb1pjRDNvM205WU91ekl1UDM5dGh6V1p6V29FNUIxMy1oYmZUTDZwRk9DTTVUU1lzX1pVNVRMTmdvYTM3YmhGOTExcENHNlU0NnprUDFiWGtPRGZ1ZDFQWUNzclJmTko4UlJONzI0LUJLa002ZlE?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-22T19:15:00.000Z",
-     "seen": "2026-12-22T20:42:26.433Z"
-    },
-    {
-     "title": "محمد هاني عقب تجديد تعاقده: لم أتخيل نفسي يومًا خارج الأهلى",
-     "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxObm1OV25VMFowQjZvMjZFbHNUVk1mbTNjbkFLdFRaZi1ZSmxqMHdfTVQ0SWRFNFYtTkU5S3k2VkxjbnlkRVhiZmt5c2t6ejFseG9zS3hab3VZaXJYZm9KZ2pKWDg2NFJ3MHRIVzhTZGI2aFlQcVh2V3Q1N0tnY1BEbVdsR29xUWU0RG52WEdKVkVOTDVmT29WNEowQVVkNTBJRjhXTlh0QmRseGxiYmJwRm9neWVIcWd2Q0RNeExUR21CbzlYQzFPTVlhLUJNNVM4T09OaTZDZjM3ZzdYYlI1QjhBMDYzZklXemY4ZDV5eGlZRUV6NjZHZXJhTzUwMzR4RHFoR0FGZmhmZGxFZ253NFhERkZpTDZZd2lkNW1CZ0Nna2FTTF9MZFBTaGItcS1ybXdlSlpYN1pJdHpRY1lQNHZGOHlOc1V1NVZ1cFZkR3FGajROd3UwcWNfMGo5RGlkMklwdWUyVDQxLUlSN3VrVUY4dFUxSWhvVG9kZjk4ZzQ5LVVRUGVDNGllaFNuRzV3bS1oNThWMGZGTWtqeldhLVpkWmdKdU9BRU1kVWNfRE42eDlkLTZF0gGyA0FVX3lxTFBlLVNtVGpWMkUwUVVwYk00NWlKS1I1aHJDZDFsVXJPUGdpTEZTaUtZM1lsbnRkODBiNFg0YWd4TG9CV2o1N1JOZkZ3Wm5ROTRPYUtPM3Jla1hodDZYYk9xZEFyQ3pubXdjaTNqYmlaODVIRkdEUmJXNnQ4WkIwYmRnUHNNWnh4ZnRCaWJXRFg5WHJ6T29faGYtU0VjQnBxYXNiejV6d2RIbzJnN3Bwb0MxX0R1MDgzOGhCVFRzTF9uNjZjTXhUVFhTR1R4ZVNTb0RycTBVXzZYTE1Qa0tLejV6QTVnTzVGZmV0RkdvcHdOREZ0X0JyY1kwdGtwWWI3cmREcVJBT0pXbktHOU9scXVGUE4yYVJaYWd4ZnVUTlEzM0NfNG5GaGpTVXhvRzVPSkR3YlVVZlJCXzBRVWo1Mjh6X0pMNThGcHFORGg0U3VmWjVqZ3BqMzBGMEtETXlMaF9ia3RxUDVPd0NXTFJkMWNyX3gwOWtBQWNSaHplY0VKM28wcFRtTVl4cENKUkxldHBEbEJ2aEpxOVR3MkxUbWRQQnBqR0ZIODlCdERPV09tMS1n?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-22T17:42:00.000Z",
-     "seen": "2026-12-22T19:12:27.276Z"
-    },
-    {
-     "title": "محمد صلاح يغيب عن مباراة طرابزون سبور في كأس تركيا",
-     "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQSTlQcnNfT2ViQ2xRRFJIYVVYeG9xS2h6Y3BpQkFtazJEcjNnVUxKUGRWWTdsOU96VTVtQ3laSXR4S2xkd1N1WUF1QXVCMTNhQnB4OVFVNHl3aW1ITWZHNE96UGVRc1hyOXlpMEtVellRQnNkTVlNaGNVaVpROG9uVUFDekhwRWNTNnB5YVNBSzNyYzQ2MnZ4R21lNGE0aDZPSWRhdGVQSnNXVTZRYjk4VDdOdmJteHFHVUdfNUZ6Qmh0dzlGZHFNOXZXMDJwVWFnZWR4Y3JQY0szdkViYjlZNlozZEpVQzJ2aFVhTG8zcDJWSnNDNHJ6ZnJXbVZ1Zk9nVk5VelN4aFBhUjVHbnFCcGMwV3NqRVQyTHhhd004ZHl2bWtzTlBDM3VtemRKeXlGSWRzM2pIR0QxZ3VQV3NYRVpFS2k4MUFUTHN4bXN4Vjd5LUMtcGpGZzRENjBQUC1Lcmdib1FBWjNKM0ZJQW91SkZjUktLVXEwcTNCV28yc3BpSWpBa0RCNkZPcE9VWUJTSTM2SUh0VU1STzlrRzJ5eG10eE1ibnY3ZVExMzJSZ9IBqgNBVV95cUxOOExXOUFjRHFsUW9zMjRSZGlvbkxrV0wxaTZxLW94bUNrUHJ1eHdTUXBaUC1EaU1QQXFwUXk3N3NNS0FyR1FwdTJfRWttTWF5dXRUeUthV3FfbG84cXBKT1BlYTZWVjg2c2N0WXcxbENMV20xNFpXTXRtYV9rdjJmcWVxVThwOEZsNnpiaUNXZ0QtZG9LVmRETlBFRXkxMWgyUnJscjRkUF9wd1A0UV91eDg1WEdiTTVkckllRUotdUM5NEo5cDVfMTRrQUdLLVk4NkVPNmJPRWRNTXBRTUYtak04a2txZjVzMnRjWGRqLXI2Tmt5X3ljYWhEcVNYLWVBRmRGSURXZTFoQ1RPOTdsTEs1YXZwaDJScDRWY3hzdzVpNlF3QlhCdGF0MF9RNWphQ21PYlZlM190eXI5a296TFVoNEppam9feEZJUjRua0VXQkJSNDkyYWVWU3lrMEFYdjNoTmhCQ1VJM3lRTnROWlpwTThiTGZ1aGVXNF9CU1A3MjdCNjh6VkxuYzR2XzkwT1JONFZydEV1RnZJVmlBYllsTmY4SDl4b2c?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-22T17:37:00.000Z",
-     "seen": "2026-12-22T20:22:26.832Z"
+     "title": "وثيقة رسمية من الفيفا تعيد جدل هداف منتخب مصر التاريخي بين محمد صلاح وحسام حسن",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LNHZvUkxjeDU3OFpIdDhma0dIa1R3c0FiRWdxcGVfWnFsY3MwS0V4RFBzb1NDckNoeGVfRDZ5VmhhZmppS2Y4MG1n0gFPQVVfeXFMUFdqWjUzWnNWbm1wbFlzQlhVN3NWdVZTN3dRYkwxZlRqUHB2VEpNaGt2MXdVMG1xRzRpempERHVZQzllN2k3X244WlpBdXNxNA?oc=5",
+     "source": "بطولات",
+     "time": "2026-12-22T18:16:58.000Z",
+     "seen": "2026-12-23T00:23:01.168Z"
     }
    ],
    "ai": false
@@ -3209,8 +3212,9 @@
   }
  ],
  "marketErrors": [
+  "sp500: HTTP 429",
+  "egx30: HTTP 429",
   "brent: HTTP 429",
-  "eurusd: HTTP 429",
-  "egx30: HTTP 429"
+  "eurusd: HTTP 429"
  ]
 }
