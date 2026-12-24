@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:10:40.645Z",
+ "updated": "2026-12-24T05:20:40.392Z",
  "minute": [
   "تشهد الأسواق المصرية تحركات جديدة في أسعار الذهب والدولار، إلى جانب تراجع في أسعار بعض أنواع الأسمدة مثل السلفات واليوريا.",
   "يواجه القطاع العقاري المحلي نقاشات حول مخاطر البيع على الخريطة وتداعيات التسعير المبالغ فيه وتحديات تنظيم السوق.",
@@ -12,8 +12,8 @@
   "model": "gemini-3.8-flash",
   "key": 2,
   "impacts": 10,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-24T05:10:40.645Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-24T05:20:40.392Z"
  },
  "markets": [
   {
@@ -33,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5546,
-   "change": 1.3,
-   "asOf": "2026-12-24T05:02:09.000Z",
+   "value": 5544,
+   "change": 1.27,
+   "asOf": "2026-12-24T05:10:49.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -44,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6332,
-   "change": 1.3,
-   "asOf": "2026-12-24T05:02:09.000Z",
+   "value": 6330,
+   "change": 1.27,
+   "asOf": "2026-12-24T05:10:49.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -54,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4754,
-   "change": 1.3,
-   "asOf": "2026-12-24T05:02:09.000Z",
+   "value": 4752,
+   "change": 1.27,
+   "asOf": "2026-12-24T05:10:49.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -64,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44370,
-   "change": 1.3,
-   "asOf": "2026-12-24T05:02:09.000Z",
+   "value": 44356,
+   "change": 1.27,
+   "asOf": "2026-12-24T05:10:49.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -75,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3659,
-   "change": 1.12,
-   "asOf": "2026-12-24T05:02:09.000Z",
+   "value": 3658,
+   "change": 1.09,
+   "asOf": "2026-12-24T05:10:49.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0686,
-   "change": -0.16,
-   "asOf": "2026-12-24T05:12:09.000Z",
+   "value": 1.0687,
+   "change": -0.15,
+   "asOf": "2026-12-24T05:20:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -157,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 87.77,
-   "change": -3.18,
-   "asOf": "2026-12-24T05:00:39.000Z",
+   "value": 87.79,
+   "change": -3.15,
+   "asOf": "2026-12-24T05:10:14.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -178,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47190,
-   "change": -1.65,
-   "asOf": "2026-12-24T05:12:20.000Z",
+   "value": 47222,
+   "change": -1.59,
+   "asOf": "2026-12-24T05:20:47.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2422,6 +2422,20 @@
    "title": "مصر",
    "items": [
     {
+     "title": "أسعار الفاكهة اليوم، ارتفاع المانجو 5 جنيهات وانخفاض البرتقال واليوسفي والجوافة",
+     "url": "https://www.vetogate.com/5797626",
+     "source": "فيتو",
+     "time": "2026-12-24T06:11:40.000Z",
+     "seen": "2026-12-24T05:20:40.392Z"
+    },
+    {
+     "title": "لمرضى السكر والغدة الدرقية، نصائح يجب اتباعها في الشتاء",
+     "url": "https://www.vetogate.com/5797733",
+     "source": "فيتو",
+     "time": "2026-12-24T06:10:50.000Z",
+     "seen": "2026-12-24T05:20:40.392Z"
+    },
+    {
      "title": "بعد انتخابه.. مجلس إدارة نادي طنطا الجديد يعقد أول اجتماعاته ويصدر قرارات عاجلة لتطوير النادي",
      "url": "https://www.cairo24.com/2553127",
      "source": "القاهرة 24",
@@ -2450,39 +2464,25 @@
      "seen": "2026-12-24T05:10:40.645Z"
     },
     {
-     "title": "قبل العمدة، محطات مسرحية في مسيرة كريم عبد العزيز",
-     "url": "https://www.vetogate.com/5797696",
-     "source": "فيتو",
-     "time": "2026-12-24T05:55:57.000Z",
-     "seen": "2026-12-24T05:00:40.734Z"
-    },
-    {
-     "title": "حبس المتهم بسرقة سيارة من أمام منزل في بورسعيد",
-     "url": "https://www.vetogate.com/5797741",
-     "source": "فيتو",
-     "time": "2026-12-24T05:54:44.000Z",
-     "seen": "2026-12-24T05:00:40.734Z"
-    },
-    {
-     "title": "طرابزون سبور ضد سيبات جينكليك.. الموعد والقنوات الناقلة في كأس تركيا",
-     "url": "https://www.elbalad.news/7229855",
+     "title": "رئيس أركان جيش الاحتلال يلوّح باستئناف المواجهة مع إيران: قواتنا مستعدة للتحرك",
+     "url": "https://www.elbalad.news/7229824",
      "source": "صدى البلد",
-     "time": "2026-12-24T05:05:00.000Z",
-     "seen": "2026-12-24T05:10:40.645Z"
+     "time": "2026-12-24T05:18:45.000Z",
+     "seen": "2026-12-24T05:20:40.392Z"
     },
     {
-     "title": "ترامب: الهدنة في أوكرانيا ستكون الأطول خلال الأعياد منذ اندلاع الحرب",
-     "url": "https://www.elbalad.news/7229811",
+     "title": "روبيو: واشنطن تواصل جهودها مع موسكو وكييف للتوصل إلى سلام عادل ودائم",
+     "url": "https://www.elbalad.news/7229812",
      "source": "صدى البلد",
-     "time": "2026-12-24T05:01:32.000Z",
-     "seen": "2026-12-24T05:10:40.645Z"
+     "time": "2026-12-24T05:15:15.000Z",
+     "seen": "2026-12-24T05:20:40.392Z"
     },
     {
-     "title": "قتيلان ومصابون في قصف إسرائيلي استهدف منزلًا بمخيم خان يونس جنوب غزة",
-     "url": "https://www.elbalad.news/7229864",
+     "title": "لتفادي تصعيد الرسوم الجمركية.. ترامب يعلن تمديد الهدنة التجارية مع الصين 6 أشهر",
+     "url": "https://www.elbalad.news/7229822",
      "source": "صدى البلد",
-     "time": "2026-12-24T05:00:00.000Z",
-     "seen": "2026-12-24T05:00:40.734Z"
+     "time": "2026-12-24T05:14:36.000Z",
+     "seen": "2026-12-24T05:20:40.392Z"
     },
     {
      "title": "المؤتمر الاقتصادي 2026.. مدبولي يكشف للمواطن ماذا سيجني من التحول الاقتصادي حتى 2030",
@@ -2651,18 +2651,18 @@
      "seen": "2026-12-23T22:20:14.921Z"
     },
     {
-     "title": "لو عداد الكهرباء الكارت فصل فجأة رغم وجود شحن.. تعمل إيه؟",
-     "url": "https://www.elbalad.news/7229862",
-     "source": "صدى البلد",
-     "time": "2026-12-23T21:10:00.000Z",
-     "seen": "2026-12-24T04:10:41.036Z"
-    },
-    {
      "title": "جرب الأستيكة.. حل بسيط لو كارت عداد الكهرباء رفض الشحن",
      "url": "https://www.elbalad.news/7229863",
      "source": "صدى البلد",
-     "time": "2026-12-23T21:10:00.000Z",
+     "time": "2026-12-23T21:20:00.000Z",
      "seen": "2026-12-24T05:00:40.734Z"
+    },
+    {
+     "title": "لو عداد الكهرباء الكارت فصل فجأة رغم وجود شحن.. تعمل إيه؟",
+     "url": "https://www.elbalad.news/7229862",
+     "source": "صدى البلد",
+     "time": "2026-12-23T21:20:00.000Z",
+     "seen": "2026-12-24T04:10:41.036Z"
     },
     {
      "title": "«الإسكان» تنفذ 13 ألف وحدة سكنية بمدينة السادات ضمن «سكن لكل المصريين»",
@@ -2958,6 +2958,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "في ظل التصعيد مع الحوثيين.. وزير دفاع السعودية يزور الصين وهذا ما سيبحثه",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/24/saudi-minister-of-defense-visits-china",
+     "source": "CNN بالعربية",
+     "time": "2026-12-24T05:13:35.000Z",
+     "seen": "2026-12-24T05:20:40.392Z"
+    },
+    {
      "title": "موسم الأعياد في أوروبا.. كيف تبدو فرص العمل الموسمية وما أبرز الوظائف المتاحة؟",
      "url": "https://arabic.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too",
      "source": "يورونيوز",
@@ -3012,13 +3019,6 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-24T02:56:15.000Z",
      "seen": "2026-12-24T04:50:40.504Z"
-    },
-    {
-     "title": "سوريا.. فيديو لحظة الحكم على اللواء أكرم سلوم العبدالله قائد الشرطة العسكرية بعهد بشار الأسد",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/24/syria-video-verdict-head-of-military-police-bashar-assad",
-     "source": "CNN بالعربية",
-     "time": "2026-12-24T02:55:50.000Z",
-     "seen": "2026-12-24T03:10:40.920Z"
     },
     {
      "title": "اتصالات المغرب توقع اتفاقا لدمج وحدتها في بنين لتصبح أكبر مشغل اتصالات في البلاد",
@@ -3083,6 +3083,13 @@
      "source": "عرب هاردوير",
      "time": "2026-12-24T01:22:15.000Z",
      "seen": "2026-12-24T01:40:14.538Z"
+    },
+    {
+     "title": "مواصفات هاتف A7 Ultra من \"أوبو\" وموعد الإطلاق",
+     "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQSE1UeW5qMVk1ajdyc1pLb3VaVDVhUElKNGNvRkpOREJmUVlPdWFWQTEyWkJkUUIxTXljMG03ZWc0UHRfZkR4WXpNcU5kSThIYTlmeHl2YXpwVjl1dHVHMzVVVU9feW5DNWprQ0NmNjNYR2FsRmhxX293QzBZNWY5T05lUVQtUU1TZk9RWDZrWGY4dzZybE9FMDNFbDEwdkVITUNBMDRFcGdwcjIwRXg0TTdkMzAxc3o1YmQwd2Y0OFpzNnhLcUFVdXdCTTBndm9hbmJ3a3ZOTGEwbEVFOUpIU0dyOExYUjctcGktMUxkR3E4LXBNN2lKa2NCX3o3eDlXWVc4bENhMFBXT3VnUU9NRGE4eVRHYlRWWE9xeXlEVlozdlNIZWpDODdMRkdKeTdJeVhFSXFNci0yX29PWTE5T2RYbmdVMm9uckVldHp4ZVJDdDM2MzZvZEt1cWlLQWFrWFY5eERnc1PSAe4CQVVfeXFMUE9Td1lVSGNMUUg2WkpHclViX1Y2MW1IeThyUnpFeHBmYjBoSkoydWo4alB3RGxJXy1qakY3R0tQeFVGRUQxelFNS3lNUmRTcVJya0tCMFFHZWI2SEkySEtjZ3VXMG0yQW5JTW5IN3h3dnRVeXowRElkZ3EwVHRxTnBSOFYyOEM0VXpoeHlGV1l0WHh3ZWlCdE9kNzVrNzFmUHdLMjZwRkhVbFc4a0ZGYXZhNV9TSW9NaDBjcmpobFFtNzZHdTd1bmpMR0JRZkxNM1h4blBpNHZhSjYyZjZwd215MjhlVGlER0Z5TGNkVzVOTGtMT0d5dC1zdmhjSnJUMGJfUjloeERSYTJ6d2F6d0NrSmY2c0lIaXYwVUZFb1Q0bVR0WHVIei16YzhBdVd2SDhqV1NvblZ1Yy0xYnpJeXNpVnpKLU1BaGFUbmRSNmgtZUJIdktIQXlYUjlPVnJES1E0NGR3WmlpbWRnNkhn?oc=5",
+     "source": "العربية",
+     "time": "2026-12-24T00:43:44.000Z",
+     "seen": "2026-12-24T05:20:40.392Z"
     },
     {
      "title": "ترامب بعد اجتماعه بآيزنكوت: لا خطط فورية لمزيد من العمليات العسكرية في إيران",
@@ -3159,13 +3166,6 @@
      "time": "2026-12-23T14:31:41.000Z",
      "seen": "2026-12-23T14:39:10.467Z",
      "impact": "يتيح خيار تعطيل الذكاء الاصطناعي لأولياء الأمور والمدارس في مصر التحكم في تجربة البحث الرقمي للأطفال والطلاب."
-    },
-    {
-     "title": "سامسونج تؤكد وصول سطوع شاشات QD-OLED إلى 5200 شمعة في 2027",
-     "url": "https://www.tech-wd.com/wd/2026/12/23/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%a4%d9%83%d8%af-%d9%88%d8%b5%d9%88%d9%84-%d8%b3%d8%b7%d9%88%d8%b9-%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-qd-oled-%d8%a5%d9%84%d9%89-5200-%d8%b4%d9%85%d8%b9/",
-     "source": "عالم التقنية",
-     "time": "2026-12-23T14:23:01.000Z",
-     "seen": "2026-12-23T14:29:10.357Z"
     }
    ]
   },
