@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:20:40.896Z",
+ "updated": "2026-12-24T02:30:40.610Z",
  "minute": [
   "شهدت الأسواق المالية في مصر متابعة لأسعار الذهب واستقرار سعر شراء الدولار عند 53.85 جنيه في بنك مصر.",
   "أظهرت تقارير عقارية تسجيل مبيعات بقيمة 1.35 تريليون جنيه خلال 9 أشهر مع تصدر الساحل الشمالي بحصة 43% من مبيعات كبار المطورين.",
@@ -12,8 +12,8 @@
   "model": "gemini-3.8-flash",
   "key": 4,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 503; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-24T02:20:40.896Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-24T02:30:40.610Z"
  },
  "markets": [
   {
@@ -33,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5512,
-   "change": 0.52,
-   "asOf": "2026-12-24T02:10:51.000Z",
+   "value": 5514,
+   "change": 0.56,
+   "asOf": "2026-12-24T02:21:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -44,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6293,
-   "change": 0.52,
-   "asOf": "2026-12-24T02:10:51.000Z",
+   "value": 6296,
+   "change": 0.56,
+   "asOf": "2026-12-24T02:21:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -54,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4724,
-   "change": 0.52,
-   "asOf": "2026-12-24T02:10:51.000Z",
+   "value": 4726,
+   "change": 0.56,
+   "asOf": "2026-12-24T02:21:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -64,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44093,
-   "change": 0.52,
-   "asOf": "2026-12-24T02:10:51.000Z",
+   "value": 44114,
+   "change": 0.56,
+   "asOf": "2026-12-24T02:21:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -75,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3638,
-   "change": 0.54,
-   "asOf": "2026-12-24T02:10:51.000Z",
+   "value": 3640,
+   "change": 0.59,
+   "asOf": "2026-12-24T02:21:58.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0696,
+   "value": 1.0695,
    "change": -0.07,
-   "asOf": "2026-12-24T02:20:11.000Z",
+   "asOf": "2026-12-24T02:31:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -157,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.38,
-   "change": -2.5,
-   "asOf": "2026-12-24T02:10:24.000Z",
+   "value": 88.31,
+   "change": -2.58,
+   "asOf": "2026-12-24T02:19:38.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -178,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47170,
-   "change": -1.7,
-   "asOf": "2026-12-24T02:20:55.000Z",
+   "value": 47156,
+   "change": -1.72,
+   "asOf": "2026-12-24T02:31:58.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -247,7 +247,8 @@
   },
   "sources": [
    "صدى البلد",
-   "alamalmal"
+   "alamalmal",
+   "معلومات مباشر"
   ],
   "auto": true,
   "items": [
@@ -256,7 +257,7 @@
     "ar": "أرز معبأ",
     "en": "Rice (packed)",
     "unit": "kg",
-    "price": 35.04,
+    "price": 34.97,
     "basket": 5,
     "asOf": "2026-12-24"
    },
@@ -283,7 +284,7 @@
     "ar": "دقيق معبأ",
     "en": "Flour (packed)",
     "unit": "kg",
-    "price": 27.62,
+    "price": 27.74,
     "basket": 2,
     "asOf": "2026-12-24"
    },
@@ -310,7 +311,7 @@
     "ar": "عدس معبأ",
     "en": "Lentils (packed)",
     "unit": "kg",
-    "price": 71.15,
+    "price": 70.48,
     "basket": 1,
     "asOf": "2026-12-24"
    },
@@ -2394,15 +2395,15 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-24T00:30:21.314Z",
-   "articles": 2,
+   "at": "2026-12-24T02:32:04.325Z",
+   "articles": 3,
    "items": 8,
-   "changed": 0
+   "changed": 3
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-24T00:30:24.641Z",
-   "headlines": 11
+   "at": "2026-12-24T02:32:10.022Z",
+   "headlines": 12
   },
   "aijobs": {
    "ok": true,
@@ -2418,6 +2419,41 @@
    "title": "مصر",
    "items": [
     {
+     "title": "تخفف تقلصات العضلات.. تعرف على فوائد ماء المخلل للجسم",
+     "url": "https://www.cairo24.com/2553006",
+     "source": "القاهرة 24",
+     "time": "2026-12-24T03:29:11.000Z",
+     "seen": "2026-12-24T02:30:40.610Z"
+    },
+    {
+     "title": "طبيب يحذر من 5 علامات مبكرة لأمراض القلب لدى الأطفال .. تعرف على التفاصيل",
+     "url": "https://www.cairo24.com/2552851",
+     "source": "القاهرة 24",
+     "time": "2026-12-24T03:27:46.000Z",
+     "seen": "2026-12-24T02:30:40.610Z"
+    },
+    {
+     "title": "من ياسر الياسري مخرج فيلم ممسوس؟",
+     "url": "https://www.vetogate.com/5797732",
+     "source": "فيتو",
+     "time": "2026-12-24T03:26:49.000Z",
+     "seen": "2026-12-24T02:30:40.610Z"
+    },
+    {
+     "title": "عاصفة قوية تهدد أكثر من 120 مليون أمريكي في عيد الميلاد",
+     "url": "https://www.vetogate.com/5797769",
+     "source": "فيتو",
+     "time": "2026-12-24T03:24:51.000Z",
+     "seen": "2026-12-24T02:30:40.610Z"
+    },
+    {
+     "title": "الثامن في مسيرته الشعرية.. \"قوت\" ديوان جديد لعايدي جمعة",
+     "url": "https://www.cairo24.com/2553118",
+     "source": "القاهرة 24",
+     "time": "2026-12-24T03:24:17.000Z",
+     "seen": "2026-12-24T02:30:40.610Z"
+    },
+    {
      "title": "البياض الزغبي يهدد الخيار، بحوث أمراض الخضر يكشف علامات الإصابة وطرق المكافحة",
      "url": "https://www.vetogate.com/5797714",
      "source": "فيتو",
@@ -2425,39 +2461,18 @@
      "seen": "2026-12-24T02:20:40.896Z"
     },
     {
-     "title": "لن أتهاون.. مصطفى قمر ينتفض دفاعًا عن محمد منير ويوجه رسالة نارية لأصالة",
-     "url": "https://www.cairo24.com/2553057",
-     "source": "القاهرة 24",
-     "time": "2026-12-24T03:14:11.000Z",
-     "seen": "2026-12-24T02:20:40.896Z"
+     "title": "عصام مرعي: الانضباط التكتيكي وراء فوز الزمالك على طلائع الجيش.. وما فعله شريف قلة خبرة",
+     "url": "https://www.elbalad.news/7229847",
+     "source": "صدى البلد",
+     "time": "2026-12-24T02:30:00.000Z",
+     "seen": "2026-12-24T02:30:40.610Z"
     },
     {
-     "title": "5 مباريات في الجولة 18 بدوري المحترفين.. تعرف على المواعيد والملاعب وحكام المواجهات",
-     "url": "https://www.cairo24.com/2553097",
-     "source": "القاهرة 24",
-     "time": "2026-12-24T03:08:04.000Z",
-     "seen": "2026-12-24T02:10:40.824Z"
-    },
-    {
-     "title": "استقرار أسعار اليورو أمام الجنيه في البنوك اليوم الخميس 24 ديسمبر 2026",
-     "url": "https://www.cairo24.com/2552756",
-     "source": "القاهرة 24",
-     "time": "2026-12-24T03:07:35.000Z",
-     "seen": "2026-12-24T02:10:40.824Z"
-    },
-    {
-     "title": "وليد السيسي: دكاترة التخدير أكثر عرضة للإدمان وحالات واقعية رصدتها خلال عملي بالشرطة (فيديو)",
-     "url": "https://www.vetogate.com/5797762",
-     "source": "فيتو",
-     "time": "2026-12-24T03:07:34.000Z",
-     "seen": "2026-12-24T02:10:40.824Z"
-    },
-    {
-     "title": "محافظة الوادي الجديد تدفع بمحولي كهرباء بعد حريق الكشك المغذي لمنطقة تقسيمات الشباب بالخارجة (صور)",
-     "url": "https://www.vetogate.com/5797766",
-     "source": "فيتو",
-     "time": "2026-12-24T02:57:51.000Z",
-     "seen": "2026-12-24T02:00:14.838Z"
+     "title": "منصور حافظ: الزمالك حقق فوزًا مهمًا رغم النقص العددي.. واللاعبون يتأثرون بالشحن الزائد من الحكام",
+     "url": "https://www.elbalad.news/7229813",
+     "source": "صدى البلد",
+     "time": "2026-12-24T02:30:00.000Z",
+     "seen": "2026-12-24T02:30:40.610Z"
     },
     {
      "title": "ميدو: عبد الله السعيد مودريتش الدوري المصري.. والزمالك لازم يجدد له",
@@ -2465,20 +2480,6 @@
      "source": "صدى البلد",
      "time": "2026-12-24T02:15:00.000Z",
      "seen": "2026-12-24T02:20:40.896Z"
-    },
-    {
-     "title": "ختام البرنامج الرئاسى.. «أهل مصر» يجمع 150 شابًا وفتاة من 6 محافظات حدودية بشرم الشيخ",
-     "url": "https://www.elbalad.news/7229720",
-     "source": "صدى البلد",
-     "time": "2026-12-24T02:03:43.000Z",
-     "seen": "2026-12-24T02:10:40.824Z"
-    },
-    {
-     "title": "شبانة يوجه رسالة نارية لإمام عاشور: احمد ربنا إنك مروحتش قونيا سبور",
-     "url": "https://www.elbalad.news/7229815",
-     "source": "صدى البلد",
-     "time": "2026-12-24T02:02:00.000Z",
-     "seen": "2026-12-24T02:10:40.824Z"
     },
     {
      "title": "اليوم.. إعلان التفاصيل النهائية للبرنامج الوطني للتحول الاقتصادي حتى 2030",
@@ -3203,6 +3204,13 @@
      "seen": "2026-12-24T01:10:14.637Z"
     },
     {
+     "title": "حازم إمام: غياب شيكو بانزا مؤثر ضد بيراميدز.. ولا أعلم بمن سيلعب معتمد جمال",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UVdBcHRxVENFckNDWk5Pd0JiRjJYa0pZV1JHUWZ4ajdRNXJ0Qng5eGh0Z25KUVJhR3ZBTDVwZGh3S3hwZkxfMjFlb2Iwb19Y0gHABEFVX3lxTE5ZRm5qdWhnMVp4akV1STB2cl9CbWJ2djVNSVJUSWFoT2h3bmprSmdhVUs3MWZCVXhyR094YndQbzQxZzlOb0JlQl9LWnVNb0VOSWstczlmOE9ZTk1HbTJUVk1JNlh6RUJtNm4xbG9aRWtTVE9IS2hYc1ZMUUh2RloyQlh3M1BsT19LbW1JWEtDYU9qTFVPX244V0FORlMxdTR2WFFSNEl6dW5Qb3JmT3FDYXRuSW9CcFJUQ0hKS2xVZHNXNldLMVI3TDMyWmZ4Qk9VSkVKMl8ycVFqZ1dKVVFwWmVhcFJfT1hkZG5KOU0zRW1xcjhoQ2dVRjV6bGU5cFJKZzFfdmEwMGlybml5YjMwYzhRZTlYbzhEcEJMVU44LTcwcjBsb1FXclNsOGtBekpycDRiWDZFeGFsaUoyN0ROdENiUWRqa2xUSGU3T05UMElYamFnZnZ1YVhBa2dzdE1aa2tsSUVmaFNDNlRrV1pHcnJqUGZwclRFZnBpdW5JdjR4ZGhHZXo1eFJhdk11UzFPaGREU2JkTWMxaF8xaGtFbXlFQVh0NnUtejZ2OWVpWGFTNGNjcFV5TDZyQnY5NWlCNk1Fc05vU0haVGxDUXpTRUNlc1dJVWtVOUpXa0otSldCY0JJNE91Z3EtemRmUEpxR3hfYzJ0ZkwxSllWelE4bkotRDh6U21NRnJuRzZPTGd6dk1VRmV4cDhfMy14Y1Vvd2hCMUhnNlZRblhfbjlsQ3JodGdYRllhblpKUUlDaw?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-23T21:52:00.000Z",
+     "seen": "2026-12-24T02:30:40.610Z"
+    },
+    {
      "title": "تعرف على الأندية المشاركة في السوبر المصري 2027",
      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNUVR6blJyMVJ6dUxfaUNQcjZZcjJGdk5tLUZmYWFZSnkwb2wzbFRCMm1nVnBtd1VHV1I2R0NBMUg1V2M2OWFteUlONTlfN1JFWUpfRG16NUR3eFo0V0lNeTVCSm1ySGdVaDliek9qTXFST0puNm14M1Zmb19URGUzdjZyclVLZFppQmlrZUgxdVBzZkZpenkxdVpqM3FGQk5wVmdQcFdfNU9ZT3hXUWFkWXNPcUs2bjBLRy1LdWY0VjdEOF9NSHJ1RzhzaGswY1AtOGxfVHYyZzBhTERvX3pEWjhqTk5iSE9RS1FjZEg1YWVSVnItaUNJemk4djRfeTNkd1FQbWZmT05xTEhOcVhNa3A3OVEzNUJEQkRlNW1ZZldub2R6cG5UTW1WaU9NSDVxVFBxSlpUUzJqQ3NTcUFaS21Qd0NLNGNvRTlibWEtb0xGQU9SRFZVWjNJVTBjSEI5MC1KcEYtTGZfVUZvMUZvbjFJSDZDbjBzNmFDczlJcmlkVnFFaG9RS3F30gGEA0FVX3lxTFBnN2RVT3F1UGtWUk9wM0k1anRPLWMtNXU3cEtpamhSdjROY2ZhYlNDOWQxWWl6alVYNnlGU20wemI3UFRkdzBTUFR5ZWdEMEJiZlJjMTBRS3IwLUJjdmF4TDN5TkNXTUg1ZXN2WE1vNmQ1Rkl4U29JOUlsN2hFLWFhbjVBRHJWZDg1SmROTk5rbTJBR0E2cHNQUXVpMXBBYzluLThSWk5sTzRMcUFuTTNOZThSWm1vRmtQa29sZFhPNnRDNk9pNTltNEpCLWdDRkV0WUpoU0xxZnhLdkpicDJsbENNeWY5OHdTTUdzNkFPQXdUOF9lUmxfLUZILWFxSnJrN0x3Ym1UV3VCSW01MVZDS1Flb01SMzBkXzNkMmhzTE9TSE1SVVYyR2pfTXJIajBrOFJJdFJ6QzNqVFFDUUliU1pIRVJ2aGRVblMyMS1WV0NKNTJJczNXTkxEcEdLak5qTTlsV3NteU55WExDOHl4YmsxYjd0NE9PUVR3ellmRi0tb0g?oc=5",
      "source": "اليوم السابع",
@@ -3242,13 +3250,6 @@
      "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQRmNXZlFyM0stck56MmU1R2g3R3ZsZGtVSXRFNm52XzM2RlFuZnVSUll0NHF2akMweHdKcks1MGppMGpGR0k1QWpUaExJUWg0aDA2LXZuM0czajJGMldQakljMmpTeW1UM20ycGZ1dkNfS3ZZSjFTd1NqRmVHcWlFcFN1b3FKVlQ5aDRCZ2FtSVRmNkJ1QkRfelVmSjI3d09YNnc0UHlRSlA4Vk5NLXJ0X2NWMmU0UjkzcTVDMGM2X1R6T2NoOW5xaXdtM0NTQlBNN2ttbnlOLXBnU1hOVWIyTVJFVXJ3Um1IeUh2VWNDMVNrREwxT3lIelNyZWtuTzEzTDZyUlpWOVk5cE9LN1VxX1pNU25PU3F4RUcwQ2luTWVVeW1FU2J1TEZZWW9naWs2Y0JYXzRycHRvVUpTOEdBWXR0cWk2SE9kN2pNR2ZzcFE1c3REUUZOQW9rVUxqYUFDRTQ4aGFMOHd6WHB5N2FMVnBqS3VDWkdhMW9IaFYtVGhwZW5lM1VoM1p2ckhGVGhIS3BlT1RFekVvSXBBbGR2b044b0xCT1lhaDllcG5BVi1zRDhISTRlZjJlLW1QLVNFLWlpdWpPa3FhNHFGSnQ4WU5VdmtWX082NVlYSEJYdFpiay01Qlh4QWJ4bGVBR1UxLUtNNlJEb9IB8gNBVV95cUxQc0hsQk5lMDNKOG1LRXlqRjRUank5dFlUR2VhZHJNLTExVmJzUGpBXzA0NmdYcVJPSElFc1VLWmhaTE9tQkFhbk15TVVvLUt0cmlLNXdTVG9uOUlTcTMwMnlIejU2ODczMHNqT1RfbWx1M3A5M09CaURIZDN2dUdHQWRkX3ZYS1hoc2RXZll0OEo1WEdMcTY0YXIxbVBJOHJYNVV2Q215bjhFeEQwZWFLNDNYaWFzd3Y2REtOMzI2Qm95VDZkanBuYV96c05wZnJYVXBtU1p4cjNuQl9qUlA2TV9sdGgxTUUwWE02U2dyeEpWNVllSERaRERaUnBnUlBaTmpGa19jVmZZYmx5NWRjQUNIVjRjUGxSdnBqX0pBNGJXNE1fS2lzbWZnWFk1ZTc3YXFpSXpCTHBHSWhsOXUzSkFuRjVQWmxmaW9GSUFxQ0pyYTR4RFYwb1l0TDNpaGxiNGtuanA5Q0pLT3gxWVdNNGd2MEFBSWc2YkVjUEtUdlhpWTFhaEdOS01Jc2ZyNUxMZDFibkxFQjRUMmVvSFZ3OTFnM2hZY0Z2ODNzekJ1SUo1UW16Sk04SGJ0VmhQS2RtdmVvaUFqRWhjSWpPTlhqcV92M3hPTDZ4X1JROXExd242bV9OXzJrVHdYUjJiMmVobVE?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-23T21:26:00.000Z",
-     "seen": "2026-12-23T22:20:14.921Z"
-    },
-    {
-     "title": "مصدر من الزمالك لـ في الجول: اجتماع طارئ لمجلس الإدارة بسبب التحكيم.. والتماس ضد إيقاف بانزا",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WbkdqdzFVLTlzU3JxODgzai1zUWd1ZU5fdWpCYW42UkR5eUZodW8wZzEwbTZreTNMN3VmaHVzV2RKVVhRUElXRXpOQVZCLTE50gG7BUFVX3lxTE8zTWxwdHpPb2JwcVRUZXZkcW5kUVhQbUQ2Qk1xUnhkX3pYQldIYjJpamNHWDZqM0ZZbjdZTGNJMl9xYmZRSlpiY2FBMU9vb095MzRBNm0tN2xwX0hvdUxmRUVacE5VQ3lMQTBpdGFNSWtDZC1JVnpVYjktSmJSUFMzell3WTlabUxOWWYySzJDc2Z5ZDJJdjAteGV4OUhLYWw1NldSLWt4QmVyVmNiLVpxQ0d5MXJqX2Rwamtad05IUFNiV0JsWkRhaDRTbU5xcVF6dTZESXBQdFZOQ0xrUzRFTy1wWUpsalFtMUpzcVludm0tU1Nzc0FGbEdiTzRZRExVTmpkaEx3bGpsSV8wdFJKeWRmUzViWkI1R1MyRERfLWpXcmloOXFxWHc5ZldyS1RtQWNtTEc2QnppREF1eE1lS2xNZzRfeXk1QU4tT1JBQm91ZF9vVENZSUFyaFRxLXpHdWswQi1XRFFUakhJU3poS2xLdWJ3eVd0OVFpSHVRcldwc085cWlidU05ZVZvZFo5dHl2M0RlVnhiR283ZG05UjZ5azZYQ2lQejhCekhpeGlQcjRIMmN1d3NuZWlmcWNva2NsZmJHV3Jpc04zWEFva0ZUU3R4ZGlSYk5lWTMweXJiNHJ5enQwVWZJdlRsMG9xX0V5THlBb0tyM0N0bE1hUmlRcnN1Q3BQeGp2U2N1MWJoT3EwNHhqYkZQV3c2eE8yNm5WVjFqTi1HOTI2THpKZHlReHBGZmRLOTA5MjhXTU1FYkdMalljNzEzdkd1YUszdjZCWWdvYTBvOEtENFh0SFVVb1pWajRmM29GRHhNaFI3cUhoMklZTl8tOFJRR2hPMlRtOXcxNnJQTjN1MHJtMkFwWTd2NTdEczFKaC1UXzVqeFR3QnJUUm8zU2hoTThwS2VPQ2V4SmJVRQ?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-23T20:46:00.000Z",
      "seen": "2026-12-23T22:20:14.921Z"
     },
     {
