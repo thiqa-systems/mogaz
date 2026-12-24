@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:50:14.739Z",
+ "updated": "2026-12-24T01:00:15.140Z",
  "minute": [
   "حذرت هيئة الأرصاد الجوية من تراجع جودة الهواء اليوم في القاهرة والجيزة، بينما أكدت منظمة الصحة العالمية فعالية لقاحات كوفيد-19 ضد المتحور الجديد.",
   "وسجلت الأسواق المالية تداولات سعر صرف الدولار عند 53.85 جنيه للشراء في بنك مصر، مع متابعة أسعار الذهب وحركته في الصاغة.",
@@ -10,7 +10,9 @@
   "at": "2026-12-24T00:40:14.385Z",
   "model": "gemini-3.6-flash",
   "key": 5,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-24T01:00:15.140Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5502,
-   "change": 0.66,
-   "asOf": "2026-12-24T00:40:11.000Z",
+   "value": 5498,
+   "change": 0.58,
+   "asOf": "2026-12-24T00:50:12.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6282,
-   "change": 0.66,
-   "asOf": "2026-12-24T00:40:11.000Z",
+   "value": 6277,
+   "change": 0.58,
+   "asOf": "2026-12-24T00:50:12.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4716,
-   "change": 0.66,
-   "asOf": "2026-12-24T00:40:11.000Z",
+   "value": 4712,
+   "change": 0.58,
+   "asOf": "2026-12-24T00:50:12.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44017,
-   "change": 0.66,
-   "asOf": "2026-12-24T00:40:11.000Z",
+   "value": 43983,
+   "change": 0.58,
+   "asOf": "2026-12-24T00:50:12.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3632,
-   "change": 0.68,
-   "asOf": "2026-12-24T00:40:11.000Z",
+   "value": 3629,
+   "change": 0.61,
+   "asOf": "2026-12-24T00:50:12.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -145,7 +147,7 @@
    "group": "global",
    "value": 1.0679,
    "change": -0.22,
-   "asOf": "2026-12-24T00:50:09.000Z",
+   "asOf": "2026-12-24T01:00:09.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.32,
-   "change": -5.94,
-   "asOf": "2026-12-24T00:40:12.000Z",
+   "value": 88.29,
+   "change": -5.97,
+   "asOf": "2026-12-24T00:49:31.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46956,
-   "change": -2.14,
-   "asOf": "2026-12-24T00:50:15.000Z",
+   "value": 46939,
+   "change": -2.18,
+   "asOf": "2026-12-24T01:00:17.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2415,6 +2417,20 @@
    "title": "مصر",
    "items": [
     {
+     "title": "ضبط أجهزة ليزر مخالفة وأدوية مجهولة المصدر بعيادة جلدية خاصة بطهطا في سوهاج",
+     "url": "https://www.cairo24.com/2553112",
+     "source": "القاهرة 24",
+     "time": "2026-12-24T01:58:59.000Z",
+     "seen": "2026-12-24T01:00:15.140Z"
+    },
+    {
+     "title": "أسعار السلع الغذائية اليوم، انخفاض الدقيق وارتفاع السكر والزيت والعدس والشاي",
+     "url": "https://www.vetogate.com/5797655",
+     "source": "فيتو",
+     "time": "2026-12-24T01:51:06.000Z",
+     "seen": "2026-12-24T01:00:15.140Z"
+    },
+    {
      "title": "القضاء الأمريكي يوقف خطة إدارة ترامب لطرد آلاف الصوماليين",
      "url": "https://www.cairo24.com/2553113",
      "source": "القاهرة 24",
@@ -2436,14 +2452,6 @@
      "seen": "2026-12-24T00:50:14.739Z"
     },
     {
-     "title": "بعد تفشي متحور جديد، \"الصحة العالمية\" تؤكد فعالية لقاحات كوفيد-19 ضد الفيروس",
-     "url": "https://www.vetogate.com/5797756",
-     "source": "فيتو",
-     "time": "2026-12-24T01:39:01.000Z",
-     "seen": "2026-12-24T00:40:14.385Z",
-     "impact": "يهم الأفراد لمتابعة مستجدات الصحة العامة والاطمئنان لفعالية اللقاحات المتاحة."
-    },
-    {
      "title": "حبس شخص بتهمة تتبع طفلة ومحاولة التحرش بها داخل عقار سكنها بشبرا الخيمة",
      "url": "https://www.cairo24.com/2553023",
      "source": "القاهرة 24",
@@ -2451,32 +2459,25 @@
      "seen": "2026-12-24T00:30:15.077Z"
     },
     {
-     "title": "اليوم.. أسرة محمد منير تستقبل العزاء بمسجد الشرطة في الشيخ زايد",
-     "url": "https://www.cairo24.com/2552790",
-     "source": "القاهرة 24",
-     "time": "2026-12-24T01:17:50.000Z",
-     "seen": "2026-12-24T00:20:15.147Z"
+     "title": "محمد أبو شامة: التزييف بالذكاء الاصطناعي أخطر تهديد يواجه الوعي الجمعي العالمي",
+     "url": "https://www.elbalad.news/7229733",
+     "source": "صدى البلد",
+     "time": "2026-12-24T01:00:00.000Z",
+     "seen": "2026-12-24T01:00:15.140Z"
     },
     {
-     "title": "الصباحي يهاجم عصام عبد الفتاح: تصريحاته فجرت أزمة التحكيم وشخصيته تغيرت 180 درجة",
-     "url": "https://www.elbalad.news/7229831",
+     "title": "سعر الدينار الكويتي والريال السعودي اليوم الخميس بآخر تحديث",
+     "url": "https://www.elbalad.news/7229639",
      "source": "صدى البلد",
-     "time": "2026-12-24T00:48:37.000Z",
-     "seen": "2026-12-24T00:50:14.739Z"
+     "time": "2026-12-24T01:00:00.000Z",
+     "seen": "2026-12-24T01:00:15.140Z"
     },
     {
-     "title": "أمير هشام: بن جديدة يقترب من التشكيل الأساسي للأهلي أمام سيراميكا كليوباترا",
-     "url": "https://www.elbalad.news/7229833",
+     "title": "اليوم.. محاكمة نهى الدكر في اتهامها بغسل الأموال",
+     "url": "https://www.elbalad.news/7229616",
      "source": "صدى البلد",
-     "time": "2026-12-24T00:46:04.000Z",
-     "seen": "2026-12-24T00:50:14.739Z"
-    },
-    {
-     "title": "الدفاع الروسية: سنرد بشكل مناسب وفوري حال انتهاك أوكرانيا هدنة عيد الميلاد",
-     "url": "https://www.elbalad.news/7229793",
-     "source": "صدى البلد",
-     "time": "2026-12-24T00:45:20.000Z",
-     "seen": "2026-12-24T00:50:14.739Z"
+     "time": "2026-12-24T01:00:00.000Z",
+     "seen": "2026-12-24T01:00:15.140Z"
     },
     {
      "title": "اليوم.. إعلان التفاصيل النهائية للبرنامج الوطني للتحول الاقتصادي حتى 2030",
@@ -2493,13 +2494,6 @@
      "seen": "2026-12-23T22:00:14.227Z"
     },
     {
-     "title": "إرجاء مؤتمر «التحول الاقتصادي» بمصر عقب «ملاحظات ومقترحات»",
-     "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxNbWtQUHF2OE4zVENZMXVESl9aUUxOU3Q1bFdLd21KSHE3b3RUMFE4TTVjdGI1UHlpVWRYSnNwX2F1STE2alZ6WVVQbjZJSmxMYUtXQXAwdTFwaDF4dDc2bW5HQlMyQXpZaU1veXdYbVhKbEc4V1FRXzk1UU1JdWNvNkVPRHRoMzBKeWg2Njl0ajFhbzdpT1hRRkNncC1PYnpnc3JaLU5PRTZnNktRSENNNU1iVGVlbmNQUjlKVldlcGpOeDltTnFHaUxFT21vNHhIM0pBaTJtZTBlUUVxT1NlX05UMjhPSElwVW1UYWJKZVpESDhTMnozUHZvTUcyMjRZck9uSlM4QTVxbl8waEVNbEhHRC1VYU9zc2lZQjdUMlVzNnEzTGJSejZGbXpjUzk0ZDN0UEZwX3NRNkVPUUNNczBVWnQ2a0FQSG4ydlRWcUFFTzBjUndFNnJra2o1VEIxMmFQWnBYanlYcVJFTm1ldndRRHUwLTdfNHItc3BjN0FaOExtdjhaSHo2elEwMU1wVGVma2VmM2hfYjk1WTdpX2lMRVR1d0JraEl1a0dhc3VLS2tScmE4WUExdWdmZklQZVNuVVF4SFBaM1VTaUxQUG0xTlpkS09va0xzM1dRZ3JNR0VNdkQ3Z0cyQ3VKcXFfMzYxVXQwMF9CSTJaWFhXSWwxRVQ5bVRBRUQ5SVBVVHdxMVdCaGhBa1hKZ21wSjAxWmJtQU9SMXZHSmxtVEhsMzdFNzNLMkNYRF9kdlRFaXVqNkg1WC12OTF3OWRGa1I5eWw2c2tSYmJfcTAyRUVCZ3hsY0Qta0NDdTRLdnIzWU9Odi1vWW5kd2ZaRHV0TE0?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-23T20:32:01.000Z",
-     "seen": "2026-12-24T00:50:14.739Z"
-    },
-    {
      "title": "مدبولي في تنزانيا لافتتاح سد شيّدته مصر وسط توترات «أمن المياه»",
      "url": "https://news.google.com/rss/articles/CBMiowVBVV95cUxOSHpyYlltVElYa2pvR2RZY1ZvaHRiVkJKQ2wwVXJlcmFoOGxCRzdSVVJxWkNvNHF4d2d5Zjl6MkhxWDFFbF9FWEx3RkpfVFdsMnpfTjE1ZTcza3UxbEFHS0pWVE0yb0k3RENQR2RFOERxbWtrWmd4RUhkYTlVbktQYVVVaHh2TWRnVEhjaG01Q2pRSnh3M1c4VWMtV0VWdjJFdzlCcjB2SUYwYWFxbTNqS3hkN1VuVWxnaG4xM0k4aUdLaGZGWnpvTXR1RXlPR2ZYaVMzNFRUQ1pPYzA2WnVOa2xWUXRxVTE5bS1PUExYSWc4VENSVGFTek94SHQtUVdGY29vTVFUN3loU2E1M3NtTWgzdFF5MEYxOC1QdzNuOEFlSG5DR1R0MUJSSllJWUxHQUkzb2lVcEtycWxyamNLM2paQmVOdl9TTlI5dkRHaXFzRlNMZXhZd3BCNWVWOWxwLXpkM3NwcGNOZDVOc09GQWdrUzFpMGtlUTNZUF9VVmdIT052U3pTTFBHSlVtb1ktNmhGeWtzUVFQc1dNMk1rN2Y1a0QyWnRoc3BKeHRMdmtoT1FHaGZmMWdCY1JOM0lfYnRMT2xxOWVKanUzMUlqSm5PVXMtVURicmZseXBwY210V3h1SERfckZqT1c3eGFJQ1FTUkRWS1JpV0hCZ2M0NUZrZ0t3NTNQMlRlcFRfdUZYOUJtaXRUUTNNT0RSdDdHdHdFVEpXVXE2S21DakJTd2ZyeXdENDk3eUJCZVQtRjdVQ3pnbzZTTXltZERvdUZmRXVtd2ZwcU5jOE4wb0hfUXFNcS1pRzdRa2tQdDg2dENtZFpqX3YyR2JOMWlJYTM0Vzh0aW5PY2ZhcGpUVzdMZjVtMGxJMGozak9SQUR1cEVuYms?oc=5",
      "source": "الشرق الأوسط",
@@ -2512,6 +2506,13 @@
      "source": "المصري اليوم",
      "time": "2026-12-23T18:29:00.000Z",
      "seen": "2026-12-23T18:39:32.648Z"
+    },
+    {
+     "title": "تفاصيل مؤتمر إعلان «البرنامج الوطني للتحول الاقتصادي 2027-2030» بجامعة القاهرة غدًا (خاص)",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pRzQtVWZHbHRfcW1SSF9MOXl6VmdQX25zUTByMm5XQ3BMNFlDRUJobFI3R1pWNkhSLVFzTnBwb0JfZVAwYUdIQnpyWXFzc3JjUWU1RjI3aWtfc25RZTFB?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-23T18:07:00.000Z",
+     "seen": "2026-12-24T01:00:15.140Z"
     }
    ]
   },
@@ -2950,6 +2951,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "العراق يستبعد انطلاق الهجمات على ناقلات النفط من أراضيه",
+     "url": "https://www.skynewsarabia.com/middle-east/1913245-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B3%D8%AA%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%87",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-24T00:49:11.000Z",
+     "seen": "2026-12-24T01:00:15.140Z"
+    },
+    {
      "title": "بعد 4 سنوات.. كشف مصير أميركي أفغاني اختفى في كابل",
      "url": "https://www.skynewsarabia.com/world/1913270-4-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%83%D8%B4%D9%81-%D9%85%D8%B5%D9%8A%D8%B1-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A3%D9%81%D8%BA%D8%A7%D9%86%D9%8A-%D8%A7%D8%AE%D8%AA%D9%81%D9%89-%D9%83%D8%A7%D8%A8%D9%84",
      "source": "سكاي نيوز عربية",
@@ -2998,14 +3006,6 @@
      "source": "يورونيوز",
      "time": "2026-12-23T22:42:01.000Z",
      "seen": "2026-12-23T22:50:14.537Z"
-    },
-    {
-     "title": "مصر تصدر بيانا بشأن 3 بحارة على متن سفينة تعرضت لهجوم",
-     "url": "https://www.skynewsarabia.com/middle-east/1913262-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7-%D8%A8%D8%B4%D8%A3%D9%86-3-%D8%A8%D8%AD%D8%A7%D8%B1%D8%A9-%D9%85%D8%AA%D9%86-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D8%AA%D8%B9%D8%B1%D8%B6%D8%AA-%D9%84%D9%87%D8%AC%D9%88%D9%85",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-23T22:40:55.000Z",
-     "seen": "2026-12-23T22:50:14.537Z",
-     "impact": "يهتم المواطنون بمتابعة بيانات السلامة البحرية للاطمئنان على وضع البحارة والمواطنين بالخارج."
     },
     {
      "title": "كييف: فرق الإطفاء تكافح حريقا في مكاتب اللجنة الدولية للصليب الأحمر بعد قصف روسي",
@@ -3196,6 +3196,13 @@
      "seen": "2026-12-24T00:30:15.077Z"
     },
     {
+     "title": "أخبار | إبراهيم صلاح: الزمالك تعرض لظلم كبير أمام طلائع الجيش",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tOERrRl9sWDg1V0VTdHNKX0JvV1VkZ2xiTldmQzNMRlg1VG9nSGRIZGpPM2pMQUQzUEswa3FSdkxpNmRDdEZ1MkJ0Vk1WWG5j?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-23T21:34:00.000Z",
+     "seen": "2026-12-24T01:00:15.140Z"
+    },
+    {
      "title": "الدوري المصري - موعد مباراة الزمالك المقبلة ضد بيراميدز.. والقناة الناقلة",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JUHZkbFRvRDJ2NzhnOXpTbUZQYmF5MXRuU1EwR2JqYkZuckgyYVI4cFprNV9JRXFOXy1jUnNnclVOU2F4UzNjVUpvTURhUXRM0gHDBEFVX3lxTFBkMjlZdk1MRnFpMGIyOS1jYnhJR3RMaFZxV2QyQnZ0SVdPdkxtNmNqTjZQenJPekxMOEI0cFppNy12YVZKbU1oT3lvcFZNUzBXWlotZXkwX0VwaGNNSkx3OW5xU1F0NzFkZFVXeW1zR2FHTXVrRHlXODRFQmRiSklhaXVJMmZWcDhBd2laWXpXelUtV3lVcnAwTTkzcEVCT3drTl80N0RRQkVFblFmU1J5NFREa0RtWk0wNDlBN3VKblFyY1pBUV81Ri1iZnZNZFJ2d2tLd2Q4T0JKWGxydzJDOEpRZ05rY1hrSWxvdmtpNzl0ZzlzUFpLcUx6WUNnWnFNNk5OWmZrU0xIVWNXN2VQWkxLYzZyM183ak0yZTZucTVOVEV4dXhydi1jdnpLM3hVR3JfRUE1eTdfcElyUnp4WU9tbkRLcWkwVVczQ3YzYW1wSVBTMFNfOWJ2bE1yMDBUQ29NZGZYZTZETl9NUzI4S0Fqb2VZZUt4emlCM0swemNKN3RkWWFZd2tSRWtQRllYRzFRZFY2Y2Q5WC1HcWgxMWdIZlJGRE9KTDFhWFQyUHpUM3BkMThtUkZRbDQzZkxNbFEyM2p6LS04bzVmbWpOT2pERGNoY0VOU21sRlo5YlFwbExSNm1uZE52YnRtdUU3YXAyYThFX3A1dVZfNzZmX2c3VkxWVEZTOHAxdkZfQzdWbm9zNXNWT1J6U2tvdnpmR1p1d0NpN0RqdDhiamRZQldsRE5HalVoSllxdENwMWZ6UQ?oc=5",
      "source": "FilGoal",
@@ -3238,6 +3245,13 @@
      "seen": "2026-12-23T21:40:15.069Z"
     },
     {
+     "title": "مباريات الخميس 24 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oTWpWekZDZ29sclg1Wi1mSWhSVEZEQ3NsZUhTVU5vRHhiRm9ESVhFY2VDQnVpcWRDaW9YeC1nNnNFUHY3c09oUlo0ZFgwYjFkNE1mVmp6VU5GcXFmMEZ4TW0tUUNEejQ?oc=5",
+     "source": "يلاكورة",
+     "time": "2026-12-23T20:44:49.000Z",
+     "seen": "2026-12-24T01:00:15.140Z"
+    },
+    {
      "title": "رسالة من ريال مدريد إلى النصر بعد فوزه بكأس السوبر السعودي",
      "url": "https://arabic.cnn.com/sport/article/2026/12/24/real-madrid-al-nassr-ronaldo",
      "source": "CNN بالعربية",
@@ -3250,20 +3264,6 @@
      "source": "CNN بالعربية",
      "time": "2026-12-23T20:17:02.000Z",
      "seen": "2026-12-23T20:19:32.467Z"
-    },
-    {
-     "title": "معتمد جمال وثنائي الهجوم.. الزمالك يتلقى 3 ضربات موجعة قبل قمة بيراميدز",
-     "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxOWUlkNWxTSHZ5QVV4ZXpfTGFiVDQ3bWt6WjR3LU5KWWx1bnphRWNoeGczVVZfY0ZJYmVDMzByWWJVbDUteVlqUE9TSFllaEdQc3RPNkNDd2xXUWVBWmRrWjZKOXBFRE1EMG44YVJQMjEwdDIxcVg5M0xKdTVrVGZxZGVKa293YWwwWXhQUkl2bDM0aGZ1MWFocTd5STZLOXkwVmdRNjhRcmY5b0xOZkhxa1A5eUFFdVBUV25sV1VzMzVMZW1OSWFPZ0l3U253Nk1qNmE0TkZDRnFDeHQySDB6LXVmYy1kUERxdGpuaVJLZXptREV5OURGNHRpRlVyZHpKU2otbkpCa1cwM0hQbFUzQzVGQnpoTUpVOEhDcG9WTWZxLUU2ZDVkQ3E1MmhwS3BfSW85enJTaXc2S2ZPbmQyS2JlTk14NmRWTldQT1dBT3hYTVpHeXkwVzB4czk1cndoSHdQY0xwVF90eG1aX2VJTlpaaUEwSW8xaGZ2aW5TbGFSdFVmSEhsT2c1ZkhRZEZkTm5mcGtOS3Z2LXNVTXJEblN1VG51a1JHUmNyNlFsbi0xbzY0M2pxQVRrVUFWU2szSFpkVDVvOFJXUlVKNEs2c1lFS0R3UFJDYkdtNjRpaDdiSndiV0IzaUxybDIxSnJGbzVJYjFlRW1PU2R0U09zQ1dOdmVFMkg0TUNOR2hfeXVva0YzMXlTb2Zpb3E5dkppMUZlMVpQRjRQeF9YcWJTWUFHUkhrTnJFZEhFM1U4OHVJZ1d5UC1BQ1M0WnhlcTA0WGdBeGdaR1VRLXVpT1A3TS1PbXRYcG1Eak04T3pYYmJmYTlTdHhBempRUkFzY0IzMlpydWJPbzZqRjFxanNRMXVaTQ?oc=5",
-     "source": "Kooora",
-     "time": "2026-12-23T20:15:09.000Z",
-     "seen": "2026-12-24T00:00:14.412Z"
-    },
-    {
-     "title": "التعثر الأول في الدوري.. بيراميدز يتعادل مع سموحة بدون أهداف",
-     "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxNT3NRQ0o2aGVrSHNVTW1PaGQzTGFkLTlQNkRqekpndVJXbHJLXy1tLUpNeXBzN2xvSUcxOTltaGJJZGpGaUVlNF9BY3Rzc1BZMkltcUpDY2owVVI4MWdlTTJkNWVhaW1OWHc0RGxqbWttZE1obk01d2ItRzFBdmVfb3ZRREo5OHBfbWhsTFZabjR3TXVwMURFV3hsY3FtSldpNUFGSnhqcUUyTGhLRm5yZExXSk83d2toUVpOcTlpcnQ2VVRyN2p2bDQ2RDdnVFo2ODFQdW55VTE3cnRTcG0zWkJ1RnRCSUVWUzlieUJFT19JaUo3ZThaRWtYdGxRRXFKNE50TG13QzZrd2lrN0xhQzB1RW81a2J4aVNhVFNkVXJIYl9KVzY5Sm9jMVBucU5NemlkS0NzSEhBajVPZlNQNnYxRHdyWDlmc2pMYVUtU084TVhGWHdCZ2tBQzdJUU9PTUVBNEpkVXltOWZBOUNjYjZ4Uk1hTVV5NFl5Y05ELUFpc205NTdFUTFmcmZJNnhmRGc3UTdCdUdfd0NRakRyWEstaURybXBqVWg4SXFJRXBaaVQ2RUlFd3N1OUZaVTZRc0tpODBjVjZNaG10clhHM2lNTnBIdklWSUxVQ0xxUG9WckpLa0HSAesDQVVfeXFMT0FXMGRhNW5vM3pCbkdPOW1LTlJwZWhuX1dJdXpoS1U0WTlZTlFnVlMyYWpMNzMwSXA2RGt1NUtyVFh3T3U3enJSX1lHOWR3YjQ0OWZyRkU1Q2VCb1JUb25qRUcyMkZhWHAzSE1RbzFHVWJyWFFiVXUtNUpnZUc5MEN1UEhDaTdvYjQ1eE1MMy14YVhrTHRiX1dDcTVtb0RYaElaTEhyY1NleVRmWkFaMzNBekV0S3JDemZ6SGFFYVdNVE11UlBaTERjRzNmaWk4Zm5JaEJIaXprRVFtR0FrRDlPYlh2NTcxbjFrbE0tME1KNE1LNG5RRmFXb0FDU3BCOFNCcU1TZzNRUTlyQjJacERhMG1PRDZ4eHI4SFN3U3NDcnlyZGd0bXVKYlJVeGtuNTRiRW9IZWdqSVJBbDNIZjc5NXA1QXMwY25PQTcxUmktNDlSdnJGcExPb3ZYakkweGZDY0R4Y1gyOUNDMU9yckdmYzdPMEJXd19LZmNaWmdSUXdqM3FpSUZ2ZUtUM0FweU12c0tLUjE0OUN6Y0VtWlotVVRHbWFiQ0cwT2F0bEdOb1M0NFN1YmJQNy1ick1ab3dTTzZNYVlVNjRqRHE3bzBRdjBwZFpiVks4VnhxSGFKQ3pLdEhXUUl5clU?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-23T20:09:00.000Z",
-     "seen": "2026-12-23T23:00:14.854Z"
     }
    ],
    "ai": false
