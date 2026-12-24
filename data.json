@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:20:40.392Z",
+ "updated": "2026-12-24T05:30:40.665Z",
  "minute": [
   "تشهد الأسواق المصرية تحركات جديدة في أسعار الذهب والدولار، إلى جانب تراجع في أسعار بعض أنواع الأسمدة مثل السلفات واليوريا.",
   "يواجه القطاع العقاري المحلي نقاشات حول مخاطر البيع على الخريطة وتداعيات التسعير المبالغ فيه وتحديات تنظيم السوق.",
@@ -12,8 +12,8 @@
   "model": "gemini-3.8-flash",
   "key": 2,
   "impacts": 10,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-24T05:20:40.392Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: The operation was aborted due to timeout; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-24T05:30:40.665Z"
  },
  "markets": [
   {
@@ -33,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5544,
-   "change": 1.27,
-   "asOf": "2026-12-24T05:10:49.000Z",
+   "value": 5550,
+   "change": 1.37,
+   "asOf": "2026-12-24T05:21:34.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -44,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6330,
-   "change": 1.27,
-   "asOf": "2026-12-24T05:10:49.000Z",
+   "value": 6337,
+   "change": 1.37,
+   "asOf": "2026-12-24T05:21:34.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -54,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4752,
-   "change": 1.27,
-   "asOf": "2026-12-24T05:10:49.000Z",
+   "value": 4757,
+   "change": 1.37,
+   "asOf": "2026-12-24T05:21:34.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -64,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44356,
-   "change": 1.27,
-   "asOf": "2026-12-24T05:10:49.000Z",
+   "value": 44400,
+   "change": 1.37,
+   "asOf": "2026-12-24T05:21:34.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -75,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3658,
-   "change": 1.09,
-   "asOf": "2026-12-24T05:10:49.000Z",
+   "value": 3662,
+   "change": 1.19,
+   "asOf": "2026-12-24T05:21:34.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0687,
-   "change": -0.15,
-   "asOf": "2026-12-24T05:20:10.000Z",
+   "value": 1.0688,
+   "change": -0.14,
+   "asOf": "2026-12-24T05:31:10.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -157,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 87.79,
-   "change": -3.15,
-   "asOf": "2026-12-24T05:10:14.000Z",
+   "value": 87.73,
+   "change": -3.22,
+   "asOf": "2026-12-24T05:20:06.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -178,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47222,
-   "change": -1.59,
-   "asOf": "2026-12-24T05:20:47.000Z",
+   "value": 47501,
+   "change": -1.01,
+   "asOf": "2026-12-24T05:31:40.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2464,25 +2464,32 @@
      "seen": "2026-12-24T05:10:40.645Z"
     },
     {
-     "title": "رئيس أركان جيش الاحتلال يلوّح باستئناف المواجهة مع إيران: قواتنا مستعدة للتحرك",
-     "url": "https://www.elbalad.news/7229824",
+     "title": "بوتين يراهن على استمرار استقرار الاقتصاد الروسي رغم التحديات خلال 2027",
+     "url": "https://www.elbalad.news/7229798",
      "source": "صدى البلد",
-     "time": "2026-12-24T05:18:45.000Z",
-     "seen": "2026-12-24T05:20:40.392Z"
+     "time": "2026-12-24T05:30:00.000Z",
+     "seen": "2026-12-24T05:30:40.665Z"
     },
     {
-     "title": "روبيو: واشنطن تواصل جهودها مع موسكو وكييف للتوصل إلى سلام عادل ودائم",
-     "url": "https://www.elbalad.news/7229812",
+     "title": "أخبار التكنولوجيا | هاتف ثوري يمنحك فرصة تصميم تطبيقاتك الخاصة بالذكاء الاصطناعي.. أسوس تحول الذكاء الاصطناعي إلى رفيق يتحدث معك طوال اليوم",
+     "url": "https://www.elbalad.news/7229366",
      "source": "صدى البلد",
-     "time": "2026-12-24T05:15:15.000Z",
-     "seen": "2026-12-24T05:20:40.392Z"
+     "time": "2026-12-24T05:30:00.000Z",
+     "seen": "2026-12-24T05:30:40.665Z"
     },
     {
-     "title": "لتفادي تصعيد الرسوم الجمركية.. ترامب يعلن تمديد الهدنة التجارية مع الصين 6 أشهر",
-     "url": "https://www.elbalad.news/7229822",
+     "title": "ينطلق اليوم بجامعة القاهرة.. اعرف أجندة مؤتمر التحول الاقتصادي 2026",
+     "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxPeTFHeU9RZkVrd1dpWEg3T0hPczQ3QXpTS0pqXzR1Q20zMGVIWnkyVTFzd2FEcGh2M2xaZ29obUsxZENiUklDakJKVFVoTmxYZHhqWjNrYURheVFEc25XZXlnVjdCWm1WRnkyM0NnYmV2V0pqQkt2VVg3VjVGN09uZ2IwcEtSMmxNSTNNUTVKek1JVi1FVjBCNm9QcHE1Q0lBOXlEZWJBdHV3aUQ2RWU0Vl9ndlNMWHhBMF83Z2NhdWFUUXM0cUR0dXVkTWFpNXlFT2g3NFdkb0hVeG5fZnY4M0piSmo5ZEtxZXV6ekUtYThKOEtYd09aN0taVFlENU1vckxER1hIWGxYcTRhSXd3QzluekpEQWtHSXBSc3hQZEZENjFDbUVtQ0t1YWw1VkRWN2p6WV9LdW5FSm9wZTNEWDZMV0lFUW5pVHplWHF1SWVveF9ydE5zN3FIdlBuN0dEbjhLX1Y4ZXJjNkNtclVGaS1keDJ3VkFRRllyM1UtcGU5RWlrRmZVMEVrX1JnYnJqTmhuTTRiTWFaYkQ3dFRuVk1kejJuVXBzd0M3eVVMbGcwb2pROFVKTERMdGVnUk01QzhFWnI1T1NUSF9kQkRlY19QSmdBMTRoeXB2b0w0em1DMi1sV0NYQm1zU0I0WDZhZ3c0TllMMk1NVmtBRWNWNGc2VQ?oc=5",
+     "source": "مبتدا",
+     "time": "2026-12-24T05:24:19.000Z",
+     "seen": "2026-12-24T05:30:40.665Z"
+    },
+    {
+     "title": "روسيا: لم نرفض الحوار الجاد مع لندن ونؤكد استعدادنا للتواصل",
+     "url": "https://www.elbalad.news/7229867",
      "source": "صدى البلد",
-     "time": "2026-12-24T05:14:36.000Z",
-     "seen": "2026-12-24T05:20:40.392Z"
+     "time": "2026-12-24T05:20:00.000Z",
+     "seen": "2026-12-24T05:30:40.665Z"
     },
     {
      "title": "المؤتمر الاقتصادي 2026.. مدبولي يكشف للمواطن ماذا سيجني من التحول الاقتصادي حتى 2030",
@@ -2511,13 +2518,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-23T20:54:00.000Z",
      "seen": "2026-12-24T04:20:40.539Z"
-    },
-    {
-     "title": "إرجاء مؤتمر «التحول الاقتصادي» بمصر عقب «ملاحظات ومقترحات»",
-     "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxNbWtQUHF2OE4zVENZMXVESl9aUUxOU3Q1bFdLd21KSHE3b3RUMFE4TTVjdGI1UHlpVWRYSnNwX2F1STE2alZ6WVVQbjZJSmxMYUtXQXAwdTFwaDF4dDc2bW5HQlMyQXpZaU1veXdYbVhKbEc4V1FRXzk1UU1JdWNvNkVPRHRoMzBKeWg2Njl0ajFhbzdpT1hRRkNncC1PYnpnc3JaLU5PRTZnNktRSENNNU1iVGVlbmNQUjlKVldlcGpOeDltTnFHaUxFT21vNHhIM0pBaTJtZTBlUUVxT1NlX05UMjhPSElwVW1UYWJKZVpESDhTMnozUHZvTUcyMjRZck9uSlM4QTVxbl8waEVNbEhHRC1VYU9zc2lZQjdUMlVzNnEzTGJSejZGbXpjUzk0ZDN0UEZwX3NRNkVPUUNNczBVWnQ2a0FQSG4ydlRWcUFFTzBjUndFNnJra2o1VEIxMmFQWnBYanlYcVJFTm1ldndRRHUwLTdfNHItc3BjN0FaOExtdjhaSHo2elEwMU1wVGVma2VmM2hfYjk1WTdpX2lMRVR1d0JraEl1a0dhc3VLS2tScmE4WUExdWdmZklQZVNuVVF4SFBaM1VTaUxQUG0xTlpkS09va0xzM1dRZ3JNR0VNdkQ3Z0cyQ3VKcXFfMzYxVXQwMF9CSTJaWFhXSWwxRVQ5bVRBRUQ5SVBVVHdxMVdCaGhBa1hKZ21wSjAxWmJtQU9SMXZHSmxtVEhsMzdFNzNLMkNYRF9kdlRFaXVqNkg1WC12OTF3OWRGa1I5eWw2c2tSYmJfcTAyRUVCZ3hsY0Qta0NDdTRLdnIzWU9Odi1vWW5kd2ZaRHV0TE0?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-23T20:32:01.000Z",
-     "seen": "2026-12-24T01:40:14.538Z"
     }
    ]
   },
@@ -2525,6 +2525,20 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الذهب اليوم 24 ديسمبر 2026.. اعرف نصاب الزكاة وأهم النصائح قبل الشراء والبيع",
+     "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxOdkpFdk1rbGdjN2xiYVpkTTB5SmotMDBzclVtX0lIOGI0MWhTOXlyWW9MMi1iOTg4TVJKeHNiM2ZqVHVqT3ZzQ0NHcVI5SUJxQmMyN2FIMU9Qc1VOdXZobEY2RmZTMzlmYmxqX0MyaUtZVTg3NlM3NmRqTWVOV0JmWUgxS29SSV9xU05qNWdkWWN5a1MyeDJORmRFN1lJLWpzMTdCTlJoeGl6Mmx3Y1A4dE9ETnZ2azQ0VFkydVFtRmpYZ29JczFadU04VC1OZWxJc3g3QzVGMWJ5M004emk0SkZ4WmRoMEptWWEtUXpvM0tvZHlrMTR2bWRNLS1wVTlfTTZYZUJpSThQMWZqZjZBTU5mOU04dzFtN1JMWmRxOEZOQVhJM0lLYm5STWwxWEdBczlfc2Y4WVRpSTNrTVZueUVuNVlENWh2N3NXS1BJamVDdUEycGNjYS1pNmpWOEk3NkRtc1RzQlRSY1ZNZ216bFpSQlcxZ1h1MkhoUklEV1NicFdtbDVHUWk3YnVzbV9tUk5rZ0tlbWVnMllwZ2YzYWF4VDVDN1c1WmIxT1FSQWpwdzRzbXV6V0tzUHB6V2Z6T29CNjhCajFKMm83VjhqNXFNanc3Q1FXOG9OM21OYUdhUk5ob2RJTVB1Slh4WHJfSDBDYktLNUhEeWNXcS1oTm4yZ1MyOWZwcTlUWmFzN0N0ZnNFMVU5NVpDNGpzRmFicU1YUFJYN3Z2cUZhRDNsRmtzYXpZSjkwLTNIVEYtQ2xIajQ?oc=5",
+     "source": "مبتدا",
+     "time": "2026-12-24T05:23:08.000Z",
+     "seen": "2026-12-24T05:30:40.665Z"
+    },
+    {
+     "title": "استقرار سعر الدولار في البنوك المصرية صباح اليوم الخميس 24 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zMDdJR3pEeU5ZeTZ3N21EU3EyMFVWWGNCdmF5ckx2OTZQNlFMYjVEaXl4ZXIyY05UdWF2cHhwTGJPaWVuck0yWWEwa0Z6YTNPR1NJMmVTX0YyMEtQQ2Rn?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-24T05:20:00.000Z",
+     "seen": "2026-12-24T05:30:40.665Z"
+    },
     {
      "title": "اليوم.. الحكومة تكشف تفاصيل برنامج التحول الاقتصادي.. مصر تب",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kRHJoNHlGbFBQbUdBVWQzZDdPVnZPZFZ5Y1RUN0puRkVOSDJURURRTkJ2dWdsVjRadUpHbmxDYi1ZczZzOC1JSFRXeWZaVGwy?oc=5",
@@ -2615,20 +2629,6 @@
      "time": "2026-12-24T02:01:34.000Z",
      "seen": "2026-12-24T03:20:40.674Z",
      "impact": "يهتم المستهلكون والمستوردون بمتابعة أسعار الدولار بالبنوك لتأثيرها المباشر على أسعار السلع وحركة الأسواق."
-    },
-    {
-     "title": "سعر الذهب في مصر اليوم الخميس مع بداية التعاملات الصباحية",
-     "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxOY1NwOU82bXozLVRHMGxoeHVYUU5fem1EYnpaeDhMc0tJN0ZtYUx2VnN4TnZkdDdLR3l3R1JHY2ZKOGM0SkZiX2hsVXNlUk9sNnpicDVVcnpTWHJrcGx1RWh4Yng5OTd6NjhpTWhsdnVzSTNyUWN0NDdqYUlpV1RBV2doVHZRQ1dJUzNXVktFQkp2QTg4VlRhV0ZCVW1BT2ZWaml4MXV2TXN1cllkc1RfeWg2NWhMOS1SdGlJMkdtR3FLYnJCZ3RNcFRTWFZVTDRkdjVIaHAwdUR2cXp1NlBlcWNzT3Q3SHlYeXdPQ0o5RVUxbUY4eHBfTlpHNUZfazBPcmRRUzJwQ3A3cUN6NU90cTkxSkRDWXpnX2RUNVdUZUpIc25ZOURxMzlQWjh0Vld4cTNDekU2S3R0N3htcHNlQ1R3anJ3UFh3c0UwQTlIU3hRdk9yQ3VKZDFaYXNrNUgzaV80aG53NGZVV29lamQzVTU3UExZeFZrYnpJZFRNYVBIcFlCU2l6bnNacFd2SHc2ZmVQTnpZcGRiSHFwbjRPVGNvQ1hBR1g1MGI1aE9UX3pFbzNhbHdGd0lYMzVGYnVaTEY3Z3Fhb2w1UjRpQkNrSHloaVRhcllJMXJZQW1WTmdfVnk5RERyTjEweUI5UXVKYzdUamZ0Zl9sRm9ta1IyYW1nemTSAYoEQVVfeXFMTXNkeXdsa3BUc2pJNUNjakpTNmw0N3lDVEUwTnhQaXI3cm90UU9ydUNxS09OYy11d3VEZS1Pa2ZuWTRyMVpDamFQV0k5a0JENGVpS3oteEFJY0ZCRzZQUlRBajlUeUF5Ylk4X1g2OVA1aC1jZkh3dlBnRGtRODdWUGx6Z0p5cWxPQ0RIdkllcHZKb1U5a3lzSlBUS3BGcEtGWEdNR1NSNlhUTkJQYndxdnJZcGVDRHdvM0c2a1RRbDBSMlpxeFNaZGtWUFhobmJ3V2NnRDBQbVlzZ2pvc1FyNjNFcVc2S2JsVUhGVDVHZC02T0JHb2syY1Jvem1VX19UNVlNYnFvRTlvelZrNHlBcl81dVpCOVllX213SkY5MGNrWldUQzhFZERPQkNRaVlNNklwam5VWGlLbUg0N3hrVTV2d1duNm9RWXZxMlFzRXZmbVJoYktJX2puZkVGcUZiRmtvS002ZTVPSTEtaUZOV21MMGJzaU5NcFFyTGpnMnEyZFpKemphRVhOY19yT1Y4U1F5WkhiVGlwTHROUy1KbGJJMDhxdVdTQjN6YlcySHMwSXVQMmZEdjcxS0pyOTc0eEd4T1J6YzN5ZmpRNjhBdTRGWDNiRTlpRU5uNFlraXVNRkRzNXZ1bEhYcDdUUHZSQjJrY1lFQk45eUwxM2xQOFVYN2lUejR0dFV3?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-24T01:08:45.000Z",
-     "seen": "2026-12-24T01:30:14.234Z"
-    },
-    {
-     "title": "بدء سريان وقف إطلاق النار بين أوكرانيا وروسيا لمدة يومين بمناسبة عيد الميلاد",
-     "url": "https://www.bbc.com/arabic/articles/cklyyg4eevnno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-24T00:39:48.000Z",
-     "seen": "2026-12-24T00:50:14.739Z"
     }
    ]
   },
@@ -2649,20 +2649,6 @@
      "source": "جريدة الدستور",
      "time": "2026-12-23T22:18:38.000Z",
      "seen": "2026-12-23T22:20:14.921Z"
-    },
-    {
-     "title": "جرب الأستيكة.. حل بسيط لو كارت عداد الكهرباء رفض الشحن",
-     "url": "https://www.elbalad.news/7229863",
-     "source": "صدى البلد",
-     "time": "2026-12-23T21:20:00.000Z",
-     "seen": "2026-12-24T05:00:40.734Z"
-    },
-    {
-     "title": "لو عداد الكهرباء الكارت فصل فجأة رغم وجود شحن.. تعمل إيه؟",
-     "url": "https://www.elbalad.news/7229862",
-     "source": "صدى البلد",
-     "time": "2026-12-23T21:20:00.000Z",
-     "seen": "2026-12-24T04:10:41.036Z"
     },
     {
      "title": "«الإسكان» تنفذ 13 ألف وحدة سكنية بمدينة السادات ضمن «سكن لكل المصريين»",
@@ -2700,6 +2686,13 @@
      "seen": "2026-12-23T20:19:32.467Z"
     },
     {
+     "title": "لو عداد الكهرباء الكارت فصل فجأة رغم وجود شحن.. تعمل إيه؟",
+     "url": "https://www.elbalad.news/7229862",
+     "source": "صدى البلد",
+     "time": "2026-12-23T20:03:00.000Z",
+     "seen": "2026-12-24T04:10:41.036Z"
+    },
+    {
      "title": "أماكن ومواعيد قطع الكهرباء بالقاهرة اليوم الخميس 24 ديسمبر 2026",
      "url": "https://www.almasryalyoum.com/news/details/4446935",
      "source": "المصري اليوم",
@@ -2733,6 +2726,13 @@
      "source": "الجريدة العقارية",
      "time": "2026-12-23T17:39:52.000Z",
      "seen": "2026-12-23T17:49:32.958Z"
+    },
+    {
+     "title": "شروط التقديم على شقق الإسكان الاجتماعي 2027.. الأوراق المطلوبة",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1CVjNGYm0wMmRoMndqREdGeEF0SnRpc3IzQm1DMmhNeUJST2dBRXVaQ2RUWjg0RERKSnRzQzNaNHVCVjJk?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-23T17:22:08.000Z",
+     "seen": "2026-12-24T05:30:40.665Z"
     }
    ],
    "ai": false
@@ -2847,6 +2847,13 @@
    "title": "عقارات",
    "items": [
     {
+     "title": "محمد البستاني: تباطؤ المبيعات يحد من قدرة المطورين العقاريين على زيادة الأسعار والسوق يتجه إلى مرحلة تصحيح",
+     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNTFBNTHc1VGVwd1FpeHItTXN1bGVuTE5kY1JUOU9oYmhScHZ1SDhILS14NGtkSk9mY3V6UTN4dTdLNkxHejB0Q1VxTm9PY3REZ3ZXaGlYYWxXTUJBS2oxVXJUdk5xN01NWEQ1SEItRGpOM09hbFh1Ui1pR21Sc1lEMFR5V0lqREpSRTE0dVlMbUh1WlF4OTB3dUtoNWxXQjVnQ3gtUUt0TFR6NzU4emZpcGstbWpQZmswUVhGWG96VWZGa3hRMlUzdFN6YVBSUzZuOHV0UlJPZ0c5bDM4WGVfUXppczdFYlNUeDhQWFcxMWxNdzNKbUtDNXdURnY3ZXQ3Y3lWdlNtTHdaWmtuX0xPUHRzMHZ0clpuQk9vYWdKakU4UEx6Q1RjVy1VRl9VZFJjdlpfWnF6U3lIaU9Ga3QtekpDMkdCajl1V3c?oc=5",
+     "source": "بروبرتي بلس",
+     "time": "2026-12-24T05:18:41.000Z",
+     "seen": "2026-12-24T05:30:40.665Z"
+    },
+    {
      "title": "«إيمورا للتطوير العقاري» تستعرض رؤيتها المعمارية والتسويقية وملامح مشروع «مونتي رويال» بالشيخ زايد",
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5jMDhwcThtQXFDTk5IaFo4c0FkcnhLbHBuR0RyVUxlZU1FTnBoV2RQaVdHdDVGWnJlWlozeTlUdzBQVkRtblRtdXln?oc=5",
      "source": "بوابة التكنولوجيا المالية",
@@ -2943,13 +2950,6 @@
      "source": "الجريدة العقارية",
      "time": "2026-12-23T16:17:28.000Z",
      "seen": "2026-12-23T21:20:14.769Z"
-    },
-    {
-     "title": "مليون شقة في انتظارك.. شروط الحجز وموقفك من التقديم في أكبر طرح سكني جديد بمصر",
-     "url": "https://www.banker.news/170239",
-     "source": "بانكير",
-     "time": "2026-12-23T16:00:00.000Z",
-     "seen": "2026-12-24T01:30:14.234Z"
     }
    ]
   },
@@ -3092,6 +3092,13 @@
      "seen": "2026-12-24T05:20:40.392Z"
     },
     {
+     "title": "بدء سريان وقف إطلاق النار بين أوكرانيا وروسيا لمدة يومين بمناسبة عيد الميلاد",
+     "url": "https://www.bbc.com/arabic/articles/cklyyg4eevnno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-24T00:39:48.000Z",
+     "seen": "2026-12-24T00:50:14.739Z"
+    },
+    {
      "title": "ترامب بعد اجتماعه بآيزنكوت: لا خطط فورية لمزيد من العمليات العسكرية في إيران",
      "url": "https://www.bbc.com/arabic/articles/crpddvvdej80o?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -3112,13 +3119,6 @@
      "source": "BBC عربي",
      "time": "2026-12-23T21:48:13.000Z",
      "seen": "2026-12-23T22:00:14.227Z"
-    },
-    {
-     "title": "الكشف عن سرقة سيارات بقيمة 2.6 مليون جنيه استرليني في لندن لشحنها إلى الإمارات",
-     "url": "https://www.bbc.com/arabic/articles/cqr775gn7d1ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-23T18:30:48.000Z",
-     "seen": "2026-12-23T18:39:32.648Z"
     },
     {
      "title": "حرارة الذكاء الاصطناعي تصنع سوقا بقيمة 38 مليار دولار",
