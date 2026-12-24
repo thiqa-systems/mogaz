@@ -1,16 +1,17 @@
 {
- "updated": "2026-12-24T23:13:27.589Z",
+ "updated": "2026-12-24T23:23:27.565Z",
  "minute": [
-  "تداولت الأخبار الاقتصادية تحديثات حول أسعار الذهب وسعر صرف الدولار مقابل الجنيه في البنوك المصرية.",
-  "تستهدف مصر زيادة صادراتها الرقمية لتصل إلى 12 مليار دولار بحلول عام 2030، مع إتاحة وحدات سكنية جديدة بالشراكة مع القطاع الخاص.",
-  "شهد العالم إعادة تشغيل مطار طرابلس الدولي بعد سنوات من الإغلاق، إلى جانب تحذيرات تقنية من حملة لسرقة بيانات البطاقات عبر صفحات دفع إلكترونية."
+  "شهدت الأسواق المصرية تحركات جديدة في سعر صرف الدولار واستقراراً لأسعار الذهب بعد تراجع سابق.",
+  "طرحت وحدات سكنية جديدة في حدائق العاصمة بالشراكة مع القطاع الخاص، بينما تستهدف الدولة رفع صادراتها الرقمية لـ12 مليار دولار بحلول 2030.",
+  "حذرت هيئة الأرصاد من انخفاض الحرارة وفرص الأمطار، في حين شهد الطريق الدولي بالإسكندرية حادث تصادم أسفر عن مصابين ووفيات.",
+  "أعادت ليبيا تشغيل مطار طرابلس الدولي بعد إغلاق دام 12 عاماً، وسط اتصالات إقليمية ودولية شملت فرنسا وإيران."
  ],
  "minuteFallback": false,
  "ai": {
-  "at": "2026-12-24T23:03:27.738Z",
-  "model": "gemini-3.6-flash",
-  "key": 2,
-  "impacts": 7
+  "at": "2026-12-24T23:23:27.565Z",
+  "model": "gemini-3.8-flash",
+  "key": 3,
+  "impacts": 10
  },
  "markets": [
   {
@@ -175,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49117,
-   "change": 4.51,
-   "asOf": "2026-12-24T23:13:27.000Z",
+   "value": 49063,
+   "change": 4.39,
+   "asOf": "2026-12-24T23:23:49.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2458,15 +2459,13 @@
  },
  "autoStatus": {
   "food": {
-   "ok": true,
-   "at": "2026-12-24T21:13:36.497Z",
-   "articles": 1,
-   "items": 8,
-   "changed": 0
+   "ok": false,
+   "at": "2026-12-24T23:23:51.918Z",
+   "error": "no usable article"
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-24T21:13:38.761Z",
+   "at": "2026-12-24T23:23:53.785Z",
    "headlines": 14
   },
   "aijobs": {
@@ -2483,25 +2482,41 @@
    "title": "مصر",
    "items": [
     {
+     "title": "تعرضت للسباب بأمي المتوفاة.. محمد بسام يكشف تفاصيل أزمته مع ياسر إبراهيم بعد مباراة الأهلي وسيراميكا",
+     "url": "https://www.cairo24.com/2553654",
+     "source": "القاهرة 24",
+     "time": "2026-12-25T00:18:55.000Z",
+     "seen": "2026-12-24T23:23:27.565Z"
+    },
+    {
+     "title": "انخفاض الحرارة 4 درجات وأتربة عالقة وفرص أمطار، تفاصيل طقس اليوم الجمعة",
+     "url": "https://www.vetogate.com/5798370",
+     "source": "فيتو",
+     "time": "2026-12-25T00:17:56.000Z",
+     "seen": "2026-12-24T23:23:27.565Z",
+     "impact": "يهم المواطنين لاتخاذ الاحتياطات اللازمة أثناء التنقل في ظل انخفاض درجات الحرارة ونشاط الأتربة وسقوط الأمطار."
+    },
+    {
+     "title": "سلوك مشين، محمود ناجي يكشف لـ\"فيتو\" كواليس مشاجرة وطرد محمد بسام وياسر إبراهيم",
+     "url": "https://www.vetogate.com/5798443",
+     "source": "فيتو",
+     "time": "2026-12-25T00:14:34.000Z",
+     "seen": "2026-12-24T23:23:27.565Z"
+    },
+    {
+     "title": "مصطفى كامل يوجه الشكر لنقابة الصحفيين عقب انتهاء عزاء محمد منير",
+     "url": "https://www.cairo24.com/2553653",
+     "source": "القاهرة 24",
+     "time": "2026-12-25T00:14:20.000Z",
+     "seen": "2026-12-24T23:23:27.565Z"
+    },
+    {
      "title": "ارتفاع حصيلة حادث تصادم ميكروباص وأتوبيس بالطريق الدولي بالإسكندرية إلى حالتي وفاة و32 مصابًا",
      "url": "https://www.cairo24.com/2553651",
      "source": "القاهرة 24",
      "time": "2026-12-25T00:11:09.000Z",
-     "seen": "2026-12-24T23:13:27.589Z"
-    },
-    {
-     "title": "وزارة التموين تعلن استمرار تخفيضات السلع حتى نهاية رمضان.. وطرح 30 سلعة بخصومات تصل إلى 25%",
-     "url": "https://www.cairo24.com/2553652",
-     "source": "القاهرة 24",
-     "time": "2026-12-25T00:09:56.000Z",
-     "seen": "2026-12-24T23:13:27.589Z"
-    },
-    {
-     "title": "وفاة أستاذة بكلية الخدمة الاجتماعية بجامعة بني سويف في حادث انقلاب سيارة على طريق بني سويف - ببا",
-     "url": "https://www.cairo24.com/2553648",
-     "source": "القاهرة 24",
-     "time": "2026-12-25T00:06:09.000Z",
-     "seen": "2026-12-24T23:13:27.589Z"
+     "seen": "2026-12-24T23:13:27.589Z",
+     "impact": "ينبه السائقين والركاب في مصر بضرورة توخي الحذر والالتزام بإرشادات السلامة على الطريق الدولي بالإسكندرية."
     },
     {
      "title": "تفسير رؤية الهروب من الأسد في المنام وعلاقتها بالحصول على مال",
@@ -2511,39 +2526,25 @@
      "seen": "2026-12-24T23:03:27.738Z"
     },
     {
-     "title": "هشام حنفي: سامي قمصان يستحق التحية.. وبسام أنقذ سيراميكا أمام الأهلي",
-     "url": "https://www.vetogate.com/5798440",
-     "source": "فيتو",
-     "time": "2026-12-24T23:58:09.000Z",
-     "seen": "2026-12-24T23:03:27.738Z"
-    },
-    {
-     "title": "حق الصيدليات في التعويض، أهم ضوابط هيئة الدواء الجديدة بشأن الأدوية منتهية الصلاحية",
-     "url": "https://www.vetogate.com/5798433",
-     "source": "فيتو",
-     "time": "2026-12-24T23:46:59.000Z",
-     "seen": "2026-12-24T22:53:27.879Z"
-    },
-    {
-     "title": "أمير هشام: ياسر إبراهيم بدأ أزمة بدون لازمة.. وتجاوز بسام غير مقبول",
-     "url": "https://www.elbalad.news/7231036",
+     "title": "خبراء وزارة الزراعة في حقول الإسماعيلية.. متابعة محصول القمح وتوصيات فنية لزيادة الإنتاجية",
+     "url": "https://www.elbalad.news/7231047",
      "source": "صدى البلد",
-     "time": "2026-12-24T23:02:07.000Z",
-     "seen": "2026-12-24T23:03:27.738Z"
+     "time": "2026-12-24T23:22:43.000Z",
+     "seen": "2026-12-24T23:23:27.565Z"
     },
     {
-     "title": "اتحاد الكرة يناقش أزمات لجنة الحكام في اجتماعه المقبل.. خاص",
-     "url": "https://www.elbalad.news/7231039",
+     "title": "غيابات بالجملة تهدد الزمالك أمام بيراميدز.. عمر جابر والونش خارج الحسابات",
+     "url": "https://www.elbalad.news/7231042",
      "source": "صدى البلد",
-     "time": "2026-12-24T23:01:03.000Z",
-     "seen": "2026-12-24T23:03:27.738Z"
+     "time": "2026-12-24T23:17:40.000Z",
+     "seen": "2026-12-24T23:23:27.565Z"
     },
     {
-     "title": "محمد بسام يوضح وياسر ابراهيم يرد| إيه الحكاية؟",
-     "url": "https://www.elbalad.news/7231035",
+     "title": "متحدث الخارجية الإيرانية يهاجم رئيس الأرجنتين: يبرر الحرب على طهران لإرضاء إسرائيل",
+     "url": "https://www.elbalad.news/7231045",
      "source": "صدى البلد",
-     "time": "2026-12-24T23:00:09.000Z",
-     "seen": "2026-12-24T23:03:27.738Z"
+     "time": "2026-12-24T23:16:57.000Z",
+     "seen": "2026-12-24T23:23:27.565Z"
     },
     {
      "title": "تصل لـ10500 جنيه رسميًا.. موعد زيادة المرتبات الجديدة في مصر بعد تصريحات رئيس الوزراء (احسب قبضك)",
@@ -2587,11 +2588,19 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "الرئيس الفرنسي يطلب من نظيره الإيراني وضع \"حد للأعمال العدائية\"، وبزشكيان يقول إن طهران لا ترغب في الحرب",
+     "url": "https://www.bbc.com/arabic/articles/c54ggm4ve9nzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-24T23:18:29.000Z",
+     "seen": "2026-12-24T23:23:27.565Z"
+    },
+    {
      "title": "أسعار الذهب فى مصر اليوم الجمعة.. استقرار عيار 21 بعد هبوط 45 جنيها",
      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPMGM0Yl9PSlVobWQ3cTRuNkphWFF4V0VNWkxGcDhLWDJUMHJ6NUViQ1NiTVRGbHdfRGZlN1I0OGdqUVN0LUxjLWhVRFdaaEtwVEYtOXdUenctTHIzSDk1V0lWNkh3UkZ5N3NRZVBGbmdZYU1jTDdRTFlQSmRNQVBhazhfXzZrek11cW5yd21iZzhYa0Rmd3hZOVdROVIzbkxlcGtKSGFRMHNpdVEtZzZRZE9FRWhsSHJ4NUtiamZnOXlybFNNYVluS2Z4NHhZaDdTN1YteFNPT0RhcktleHpLZUJwbjRWLVJmY2R1YW1SQzNZa0NaR2tUNGtIWnBZdlNwWm1OZVpVVmlLVTNjNTR3dW13dUpKb3ZwQnIxa2M3UTc2eGZoT205WmdLSm53T1g4a2FidGpIdDItQ0NWVFZxMGs1Z3dZakRqNnFZa0RyR1QyTWR2MnJHcDNkWTNDQVJSdkNIVzhfNmxqb1E3SElnSTBZUTl0SHB3U3o4YkQwU1NrQW52NnNiX1N2ZFVyTG9ScFFnV2NNS2E3SVNpR1F0M2FZUmlkVndYa3fSAaQDQVVfeXFMT2RWN1kyeWo5QUhlQ1Atb3JZZFJraTVyd0liWEU3S0lhdGVmUmVhSG94MWJsU0E0c2JvaUc0WEZDNDdqbTRrcXFMT2E5M0tnanhuLUw1Sk0ycHJ5Zkc2cUZKUTRqN1l0QTREbVMyNlBBNmg2ZTRWVHNCM19TQzM5dExabW1oaFhta2JSSHRMU3B5S3BXR3ByQnNQX3FqWDBuWGRLNjhCSTB4UGZlZEZubS03M1lJa2ZPdHIyaFNtX2dQMUNndlhJWlV4YzhfLXFETEJHYWRwZHRFcUFSbkItZ1FMci1xVFJraFJlUWp1a0lXVnhwZDhaaGZYUGxxSXhvMmt5cEE0NEszQXpPRm02OGp0ajRUS3RPRUw2VjBGLTVpc1pKOVZHSHdMVWtBT1ZjUXVJQm9QNDJWYW05TWpkbm5nNzBYaG00X2JOT3dJNzZ0akhPUWZQRkJPOE5fb3NqRmd2bUlRYWtDb3Bab2FPek9UWXFUUEJQMlM2UWp0TTV2dWFyQmZZcWlIN3lrSWNMaW9qemJLVXkycGxCMVZIaGg4a0xU?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-24T23:00:00.000Z",
-     "seen": "2026-12-24T23:13:27.589Z"
+     "seen": "2026-12-24T23:13:27.589Z",
+     "impact": "يساعد الأفراد والمستثمرين في مصر على تقييم تكلفة شراء المشغولات والسبائك بعد استقرار عيار 21 إثر هبوطه الأخير."
     },
     {
      "title": "سعر الذهب الآن وعيار 21 اليوم بختام الأسبوع الجمعة 25 ديسمبر 2026",
@@ -2607,7 +2616,7 @@
      "source": "المصري اليوم",
      "time": "2026-12-24T22:10:00.000Z",
      "seen": "2026-12-24T22:13:27.477Z",
-     "impact": "يمكّن الأفراد والمستثمرين في مصر من تقييم تكلفة المعاملات والاستيراد وتأثيرها على أسعار الأسواق."
+     "impact": "يؤثر على تكاليف الاستيراد وتسعير المنتجات محلياً للمستهلكين وأصحاب الأعمال بعد التحرك المسجل في سعر الصرف."
     },
     {
      "title": "هل يواصل الانخفاض؟.. آخر تطورات أسعار الذهب اليوم الجمعة 25 ديسمبر 2026",
@@ -2683,14 +2692,6 @@
      "source": "البورصة",
      "time": "2026-12-24T20:58:32.000Z",
      "seen": "2026-12-24T21:33:28.083Z"
-    },
-    {
-     "title": "أسعار الذهب في مصر تتراجع 45 جنيهًا.. وعيار 21 يسجل 5605 جنيهات",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4wZlpjYzZ5VU80VlVwU1U5YUh5ajU1SXBVT3VGQUVPeXFCMllNdTFPUUkyclJGcjFjcE9XTVpMdGNDY3VjY3c?oc=5",
-     "source": "القاهرة 24",
-     "time": "2026-12-24T19:53:03.000Z",
-     "seen": "2026-12-24T20:03:27.852Z",
-     "impact": "يؤثر على قرارات الراغبين في الشراء أو الادخار مع رصد تغيرات سعر جرام الذهب عيار 21 وتراجعه بمقدار 45 جنيهاً."
     }
    ]
   },
@@ -2914,7 +2915,7 @@
      "source": "الجريدة العقارية",
      "time": "2026-12-24T20:11:41.000Z",
      "seen": "2026-12-24T20:23:27.749Z",
-     "impact": "يتيح للأفراد والمستثمرين العقاريين في مصر التعرف على الفرص السكنية المتاحة بالشراكة بين الدولة والقطاع الخاص."
+     "impact": "يوفر فرصاً جديدة للأفراد الباحثين عن وحدات سكنية وللمستثمرين المهتمين بمشاريع الشراكة مع القطاع الخاص بحدائق العاصمة."
     },
     {
      "title": "انهيار عقار بمدينة ديروط في محافظة أسيوط.. صور",
@@ -2922,7 +2923,7 @@
      "source": "صدى البلد",
      "time": "2026-12-24T19:53:00.000Z",
      "seen": "2026-12-24T20:03:27.852Z",
-     "impact": "يلفت انتباه السكان وأصحاب العقارات في المحافظات إلى أهمية السلامة الإنشائية ومتابعة حالة المباني القديمة."
+     "impact": "يعزز وعي السكان والملاك بأهمية السلامة الإنشائية ومتابعة تراخيص وحالة المباني لتفادي مخاطر الانهيارات."
     },
     {
      "title": "من أزمات العمال إلى حماية مشتري العقارات.. نواب يضعون ملفات شائكة أمام الحكومة",
@@ -2930,7 +2931,7 @@
      "source": "صدى البلد",
      "time": "2026-12-24T16:12:00.000Z",
      "seen": "2026-12-24T16:23:04.650Z",
-     "impact": "يعكس الاهتمام النيابي بتحسين حماية حقوق مشتري العقارات والعمال، مما يؤثر على بيئة الاستثمار العقاري في مصر."
+     "impact": "يطمئن مشتري العقارات في مصر بوجود تحركات برلمانية وحكومية لمتابعة حقوقهم وحل أزمات قطاع العمل."
     },
     {
      "title": "الصين تضع خطة جديدة لاستقرار سوق العقارات في 2027",
@@ -2945,7 +2946,7 @@
      "source": "جريدة المال",
      "time": "2026-12-24T15:34:02.000Z",
      "seen": "2026-12-24T15:43:05.030Z",
-     "impact": "يوفر للمستثمرين العقاريين في مصر رؤية حول توجه السوق نحو المشروعات السكنية نتيجة تشبع القطاعين التجاري والإداري."
+     "impact": "يرشد المستثمرين العقاريين حول حركة الطلب في السوق وتفضيل المشروعات السكنية على التجارية والإدارية بسبب تشبعها."
     },
     {
      "title": "فالدا العقارية تؤجل إطلاق مشروع جديد لحين إنجاز 50% من المشروع الحالي",
@@ -2959,7 +2960,7 @@
      "title": "شقق سكن لكل المصريين 8.. مواعيد الحجز في يناير 2027 والفئات المستحقة والأوراق المطلوبة",
      "url": "https://www.elbalad.news/7231038",
      "source": "صدى البلد",
-     "time": "2026-12-24T15:13:00.000Z",
+     "time": "2026-12-24T14:58:00.000Z",
      "seen": "2026-12-24T23:13:27.589Z"
     },
     {
@@ -3021,6 +3022,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "ترامب يعلّق على تقرير عن \"مسيّرات إيرانية تعمل برقائق إنفيديا\"",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/25/trump-dismisses-nyt-report-iranian-drones-were-powered-by-nvidia-chips",
+     "source": "CNN بالعربية",
+     "time": "2026-12-24T23:20:30.000Z",
+     "seen": "2026-12-24T23:23:27.565Z"
+    },
+    {
      "title": "اليمن: الحصبة تودي بحياة 111 طفلا مع ارتفاع الإصابات إلى أكثر من 19 ألفا خلال 2026",
      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261224-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D8%B5%D8%A8%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B9%D8%B2-%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA-%D8%AA%D9%81%D8%B4%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D8%A8%D8%A6%D8%A9-%D8%A7%D9%84%D8%AA%D8%B7%D8%B9%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86",
      "source": "فرانس 24",
@@ -3032,7 +3040,8 @@
      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D9%8A%D8%A9/20261224-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D9%81%D8%AA%D8%AD-%D9%85%D8%B7%D8%A7%D8%B1-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF-%D8%A7%D9%84%D8%AF%D8%A8%D9%8A%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%B7%D8%A7%D8%B1-%D9%85%D8%B9%D9%8A%D8%AA%D9%8A%D9%82%D8%A9-%D9%82%D8%B7%D8%B1-%D8%AA%D8%B1%D9%83%D9%8A",
      "source": "فرانس 24",
      "time": "2026-12-24T22:25:12.000Z",
-     "seen": "2026-12-24T22:33:27.541Z"
+     "seen": "2026-12-24T22:33:27.541Z",
+     "impact": "يسهل حركة السفر والتبادل التجاري للأفراد والشركات والعمالة المصرية المرتبطة بالسوق الليبي بعد فتح المطار."
     },
     {
      "title": "حفتر يسلّم الراية لنجله.. ماذا يعني انتقال القيادة في شرق ليبيا؟",
@@ -3111,13 +3120,6 @@
      "source": "الشرق الأوسط",
      "time": "2026-12-24T20:20:32.000Z",
      "seen": "2026-12-24T18:33:04.350Z"
-    },
-    {
-     "title": "الخريجون الدوليون من الجامعات الأمريكية يواجهون مستقبلاً غامضاً في الولايات المتحدة",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oRzluOTBUSk5oZ1I2QTJRVElqb2hnZUpPNDZEaTV6NDg3SjY3U3lhd2RsbVRaQjBXaFJwaTVrUUp2ckJ2cnJBdm1uc0xtR3F2RHV4Skl0VE5kY0d5dXfSAWNBVV95cUxNVzc3TVJMMEY5NkNfWElxRVBwWHpQVk5NYmlSQzQ4MXEzZndhTGxqZnhGNnhFSElWaU9xeVp4RndGaFJrSjc4SlRJcUlEOEN1T2J6VXdOcDBVX2NtTi1aT1BrZWs?oc=5",
-     "source": "BBC",
-     "time": "2026-12-24T20:01:01.000Z",
-     "seen": "2026-12-24T22:13:27.477Z"
     }
    ]
   },
@@ -3152,7 +3154,7 @@
      "source": "عرب هاردوير",
      "time": "2026-12-24T19:39:46.000Z",
      "seen": "2026-12-24T21:43:27.555Z",
-     "impact": "يدعم العاملين والشركات في قطاع التكنولوجيا في مصر من خلال توضيح التوجه المستقبلي للنمو والدعم الحكومي للصادرات الرقمية."
+     "impact": "يفتح آفاقاً واعدة لرواد الأعمال والعاملين بقطاع التكنولوجيا للاستفادة من خطط التوسع في التصدير الرقمي حتى 2030."
     },
     {
      "title": "LG تجمع محتوى منصات البث في شاشة واحدة بتلفزيوناتها الجديدة",
@@ -3288,13 +3290,6 @@
      "seen": "2026-12-24T20:53:27.327Z"
     },
     {
-     "title": "نتيجة مباراة فريقي الإسماعيلي و تيم إف سي في بطولة دوري المحترفين المصري - الأسبوع 18",
-     "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxPWE9RcmkwUUkzY3JMNTNTMlMyNG9lbG9sSkNSVUg4R084ekFFVlpEZ3FKY1J5MU5YUXZqMWd5MFhSVERlRTMybFhlREs3bi1CMnEwajZrMkZVcW1KMFMyS19CTERTd3p0SFFiRHd0RS1JZXFMbmJtRjk3LWpUdzlJZlRVTWp1YnJUR2plTVl1MmdMX3FuaUFSQnk5aUl1YUNZbnhtLVN1YjJBLU9KZ05fb1NuRDN3b2lwQVkzb0pFMGRtSzNPWldPWEVBUzg5akhXR3JLZDZaczdpallaZmFZSGpYdVhuWFF4M1pOT0lmVXZTUVk3UDBheDFLdk45bDI3TDVVc3U3UThDWk9YNTlRQTNkMUJtZm1vSm9yNnQwTmlFeEZhTWVGVkJ0ZXA4Y0dxVkhKYzZpSS1lWC11UEFtZjl1UThmRWVMTWE4dzdVb2hFeEd6MWtVelpNbURXYjF3WjNWUTBkOHpkZ0lKOVd5NHVvNUE2MnF1bWFTWVRFNEVHQ0xwek12VG45YktCeUQxdFBsSDhTSnVwa1pTTzZMa3BaZjNFTXpjaVd4Z0RLaG1md0xHTF9KU2txMkVKaDVXU3c?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-24T20:07:49.000Z",
-     "seen": "2026-12-24T23:03:27.738Z"
-    },
-    {
      "title": "ترتيب الدوري المصري بعد تعادل الأهلي مع سيراميكا كليوباترا ونهاية الجولة الـ12",
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pdkIydGtWMVBiRUZ6NWJROC16ci1KVjZtWVc0XzdMcmVtQjhHT3lzZDNHT3pERUNUNWNWT2d6NWZ5UkpjNE53c1Nn0gFPQVVfeXFMT3F6VEpFVWxCbjRtUER6OFpNUWF5WF9lYmJoRFpFUVA2RXJBZU1RT3FBNXVLWlJsdnJxU2NDWTZ5aUduaDFyempJbWZrZ19DWQ?oc=5",
      "source": "بطولات",
@@ -3307,6 +3302,13 @@
      "source": "FilGoal",
      "time": "2026-12-24T19:37:00.000Z",
      "seen": "2026-12-24T23:03:27.738Z"
+    },
+    {
+     "title": "عماد متعب: أتمنى صاحب قرار ضم كامويش ورحيل جراديشار يكون سعيدا",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMT0I0UklNbXhsUExETG90d1Z3dDBlTEJsbXRCU1NiM3JuVXdseXVqTldSU1otVFpRNDlCaHhoSGY4bHZUalVLWEYxNkZTNjA30gH8A0FVX3lxTFAwcml6ZmhsaVBfRGNFNEkwek8zNWphSHdrWks5eHVwaUxZSTNDMlp6QWEzVnRZSlVxMXp1dFlFd0NwV2NUOVcxYkdKTFlYUkxpY1htYWV4YzBRWHNYaUp6eVRSS0MySWFCUV9pdmhzVlZHeDVvNkJreXQzT19xTFJ2UWlXZlVzVmhsemplSmJ6cWRZSzBRSTZRbzNGN0ZCV0ZFTThpTG9tc1I2blpsOHZtZXQwNTRyYjhpR2NzRDRGYWluRUx2Q0J1N212bjFmTVF2TFA1T2hwQk42c0RKNlNNc3JoVVl6SFRkTjBwRVBkZ1hxUHBTSEg1X1QyMkNWSXMwM2VtNWdfRGt1MWtrbW9sMkRlMWNTek9FUlhOai1WekNlWVRQNnExY0xTUWNnUEhYa0pHSDQ3SjB5X2hvQmFMU29uMkJhNFdDU2VfTnpzUUNxQURxUHVHZVpYLUgzb2pKODc5SXZrb2t2STVaTHhBWi1WOTQtYmlQbHQwSXh3US03aXFudFMyakFYVldJazNRX05xeUFiWW9Udi1mSjctT0stWm9CalpESmRFWlk3ajE4MXlvVU8xOF8zNFFlT0tuNXpKWDB1LVAxODBtN3lUNGtWV0NmQ0JmYUJ5ODJOaDNULXpjSXN3X3JFMTA5cTRfOWZhMHZYZUFiekc?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-24T19:16:00.000Z",
+     "seen": "2026-12-24T23:23:27.565Z"
     },
     {
      "title": "بيان رسمي.. أول رد فعل من الأهلي بعد لائحة السوبر المحلي",
