@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:15:30.796Z",
+ "updated": "2026-12-25T04:25:30.824Z",
  "minute": [
   "تناولت الأخبار استقرار وتطورات أسعار العملات الأجنبية كالريال والدولار واليورو وأسعار الذهب في البنوك والأسواق المصرية.",
   "شملت المستجدات المحلية الإعلان عن تفاصيل طرح وحدات سكنية جديدة ومواعيد حجزها، إلى جانب متابعة جهود التعامل وتوجيه التعويضات في حادث انهيار عقار بمحافظة أسيوط.",
@@ -10,7 +10,9 @@
   "at": "2026-12-25T04:05:30.709Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-25T04:25:30.824Z"
  },
  "markets": [
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0707,
-   "change": 0.3,
-   "asOf": "2026-12-25T04:15:11.000Z",
+   "value": 1.0709,
+   "change": 0.32,
+   "asOf": "2026-12-25T04:19:11.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49285,
-   "change": 4.86,
-   "asOf": "2026-12-25T04:15:29.000Z",
+   "value": 49246,
+   "change": 4.78,
+   "asOf": "2026-12-25T04:25:56.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2489,6 +2491,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "الهلال الأحمر المصري يوجه فرق الاستجابة لمساندة جهود التعامل مع انهيار عقار أسيوط (صور)",
+     "url": "https://www.vetogate.com/5798496",
+     "source": "فيتو",
+     "time": "2026-12-25T05:21:29.000Z",
+     "seen": "2026-12-25T04:25:30.824Z"
+    },
+    {
      "title": "تنفيذ \"مهمة عاجلة\" في السماء لإصلاح وحدة تبريد خارج محطة الفضاء الدولية (فيديو)",
      "url": "https://www.vetogate.com/5798495",
      "source": "فيتو",
@@ -2523,14 +2532,6 @@
      "source": "القاهرة 24",
      "time": "2026-12-25T05:00:47.000Z",
      "seen": "2026-12-25T04:05:30.709Z"
-    },
-    {
-     "title": "التحفظ على أموال عاطلين متهمين بغسل 110 ملايين جنيه ومنعهما من التصرف فيها",
-     "url": "https://www.vetogate.com/5798406",
-     "source": "فيتو",
-     "time": "2026-12-25T04:56:12.000Z",
-     "seen": "2026-12-25T04:05:30.709Z",
-     "impact": "يوضح للمتابعين الإجراءات المتخذة ضد المتهمين في قضايا غسل الأموال والتحفظ على المبالغ المالية."
     },
     {
      "title": "تصريح سالب 4 يشعل الغضب داخل الزمالك.. ومحمد طارق يوضح موقفه",
@@ -3297,6 +3298,13 @@
      "seen": "2026-12-24T21:33:28.083Z"
     },
     {
+     "title": "الدوري المصري – موعد مباراة الأهلي مع الاتحاد السكندري والقناة الناقلة",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0ZFBETzJWM1RmMWNJX1VWQnpyQV8zWlExaHFnTHZwMC1zVG9TU3hLVWZaTUNpOEJFZ0xEQTZjX0htUGw5Um1vcUpuUC0tSTNi0gG7BEFVX3lxTE1ITmRMc0J6b3pOcXp5Z2FVOG9pX09tUzJLS01kUFRyU18yczdRbTNEYmV1VkRBdzhGNm01dGEtb210NTRTSmlvU3NWOVVMdzZHR0dEdGhJWF9fY2tFNU9CNldmUTZPOExyU0VwSW02YzhjTXpTQ3RwdnVVYy1xZndXaEZVRHJJeTA1NHVrSDVmb1dEaUxKdmVGNmpJdU8xNFpQbFpKXzB5QlZ0TVdZRjk1WHdjVXhBLXlMWnRoaGZpWm9mYW9yTlZJcksyNWxZLUpwbzFQZ2dsVUppOWdxTGFGVzBNWW01Y2NxZ2xvc3pTMk1PZUJ3d1BvSzZ4cVU3OGgwcktmWDRPUkFlejdZV0M1Rkp6VVFHQWJsbnRianNyTWFMSlRXZW1yaDNqalJPUHBHVHIwSjQ2T3dfdG5RbEJrOVJpemEwN1NvdzZWbjZCaGcwTGxMZFlnNlNZZWZadHJMT0NyUWlZOTBJZ3NCTVFKYlRacTFib3drcGQxZDVURTNaYnAwSk9mU1JDaHhkdFJWVnNiNE8yMi1BeFdtVVlzbFM3SkNieEoyN2xJby1pNVk4MmR6eFZaaGhVS0kxUGRPLTJXYWh2WnFUY1lJM1VYbS1OUllJaTIyeVU3VGQyTHc2Zlhwb1pFZkJoVmttc0RSVXRqSzB5ODVUa05wbU1mR0FraDRuUjUydkhVR2ZUVFNybzRCS1J1ZGtMVmFscjNZcVNkN3M4SFF6aDBob084ZzdHaFNCTnhjMWs?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-24T21:16:00.000Z",
+     "seen": "2026-12-25T04:25:30.824Z"
+    },
+    {
      "title": "محمد بسام يكشف لمصراوي سبب اشتباكه مع ياسر إبراهيم: \"سبني بأمي المتوفية\"",
      "url": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxPZEJjODB6cm1Ya3YxeGVvMmJqYm5tMXgyR2FGRUtNTFFfOVBRak1LaGxITkxaMVRVZ2paZHdOemJ0azBxWVZWbzR5WkQ1S2RxbmxGTmIyWm5LWVdwVG1raEE0VXhJNVpNQ0kyT2stVUMyX0doelFGMjEzWUNfbm5oODYyc2VXbmh6WW90eG15bkZJVDVGX2p5UUxFdy1RR2FHYzYyX2RsbW9JZk96cUtTUzhlWG9VSlNrd1lXY2JEaGt5endVRUJhMTFsajdzRnBRc1hlNVM1U2VfRVVzTm9oZDdqM3NsNWxvYlM3bWJ5R2xhSm93SXE4TkdRQlg1SWRRaVpOaDNGZm1kcmRPSUVUT1ZuSlJEZGpid0pjdUJ2NTloR2JWRXUzNWNna3h6RTVaMWRxMkxkYUdocXNHbDNuVlY2bTM2c1JoY0VlOEE2czMtNUlVM0N4SHAtMUpXdUlmekp2V0U2SG9WT2x0RXVWaHRrVGlkc0FyNnBzTEdXZWp5ZEQzUWFCcU1qWGxzbWNyd0U2YXYtaE1QRjhVZ0NYUGJtTlFZTTdFSmtlZjFIQ25rVGZKdDNRUExaeDU1bTd0S3BkNHRQQ2FvUE9VQU9MYll5Q2RpZG5xSDFld2hkTGVaektpSVdqTHQ5ZDB6Y1dxLUExMUF2NWNUa0ZRam10c2hvUzVnbHhHNzlPdDJsY3I5SWYzUlB1Vkd3ak1YLWNDVEpqQ0t5cUduLWsyQXVFakZMempoTE9PYVAyMklCQnlHcjdEYVNFTV9kcGFXRGRlcWZaMzBFR21hQdIB3wRBVV95cUxQRUhrYWxRZzlsd3lOTk9wMkU0TFVfOVFjUGJUakJWMlc1ZFlaT2NuZl9rYnVScHFjQ1ZMTlBPWm5WUm1KUXJuMk44ZDdWbXdSVW1FVjdpZkNYd2dBczBYaEcxSFg3YlBxSnZvNlA5cEdya3U2aGpERkxxVVJLWnZiM09sNFNsSEZZOHFQc2FoVVhjT3RDOEszdEZyQlZ1RTQ5QS1mWWp1cHVtRG9Wa1RHanh1eDBZWVU2MTFNN3F6ZUpPMFlpekxheHRlQnpHTlU3Sl9ELXJiVTdCeEJZYUxnRHZYRVFaRm1rZWVPTl9qeVdIZExTQU1acFZmMXJrUmtXUjhpRDFjejdGdGswclZKY3NrY29hdWtGLUVFamhFSGNrZ1kwMU5YMHYyNm9nMVRaeE04d1M3SlBUeDNyaFNLRnR2c3dSSEI4cXpETl9ibzBaQXdzVGFuZzhQTFdCRVBDSTVuTWRBX3VJaFNXSWl4OGNNeVVmNG5jelRJSnZWZXhHYi01aUlwYkhtSzVlQjRTQ0Jjd2t1WmNhcVFydVBLZzBWNFl2d2wteVQ3NWpHRm9jVnkxZDhnNXN5Y0FEeFo0RVU3N3lYeGloOEFyYWNaX1BfU1M0RS1yVEZrZGtYNmpTdU4wejlGQkthaWprUXVDdDJqaDU4S1dZRE5rYWtNYS1DdkF5UzdoLWxicnE4NDF0OWlyRmpTVkFJN0VKalV3Q3JCd2oyZjlLWGJCZll6dGZBeHltOVotaWNHbXhSWGJmYzJnd05HZkJsOFZ1ODNJX3FzTGpjMnEtRGkwVnhJ?oc=5",
      "source": "Masrawy",
@@ -3325,18 +3333,11 @@
      "seen": "2026-12-24T22:53:27.879Z"
     },
     {
-     "title": "تخطى إيفونا ويوسف.. بنشرقي تاسع أفضل هداف أجنبي في تاريخ الأهلي",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pV0t2ZnBDQzRNbWhCMWtpQUFEbDV5WFJCTFpIUHBfaDVWWTlac293dDlnQkd0VktTV3ZDa2RudFBuVWstM2R6T01oYXJfd1Bq0gH8A0FVX3lxTE1URkRyU3pTNHY4WHJXUzh6WURDOVlqdGJ0dlZnMkJBMGxxVHc0MWhqREE1WFFsRk1OT2toamZNTlZMbGpfdENTckpnUmJKRlBOYlUwNy1DbjJNWG9aV3BMbWlwcGF6eExMUWE4SjVZY1JKMmY2dG9aampCMEd1MmI4dlVtbWxDSk9yZ2FWZ1l1S25Wc2gxcElmbi1ZbUFZbG5ORVc3Q1JmWVk0TXlSVXJjWng2UXAzbTBWMWJrR1FGNElGTFhwQnczYXh5Rk4xOE9ZYkotckJKODF1S3Y4NUNCZDN4eXlEM1h1bUU5X1gycWhzYWRZc0hjRFFxSmNMLVhUUTZfdmdua2JjZUc4TDlHWGlyOG5FZkt4eTlIaDB5OUJSWVRKOWV0U25Hb0N5WlJzX3IwS2hoU2hmQWFwVmdublYwWEFjTzhDTTNrenlLbWdTY2MySU1qSUtPVUt0Q1ptbmpoQl9ULTNGOFQwWk9BWFYxX0o3Vmt6Q1F1Z2NxQ3FRaGdjeWhEUV9WOHFTTmMxQWZGaF9nOUotdTBZVjZWX09fVlByOFI1d3pTZHlXN3gwSDh1dzdZYTN0RG9qd29nS0ZjeVlFTHlJdmt5MWRFQTZiaHNlQUQzamdWNU1qVG9mSVl2MUc4eHZtT1htdEQ3RG1qRXlnWkJuaTA?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-24T19:37:00.000Z",
-     "seen": "2026-12-24T23:03:27.738Z"
-    },
-    {
-     "title": "بيان رسمي.. أول رد فعل من الأهلي بعد لائحة السوبر المحلي | كووورة",
-     "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxOVEYxUG9tSnJVNmZ6RnI3U18zUDVRN2hXYXU0LU9JYlhPNjF2Rms1U2dWc2JIdGUtY2lsUloyMEZYbVdZaVRsbEZkU3cyV3lTd2d5U1JYdDBkbVZBWktlXzFXU1hLSjVxa3Z2bWlRazg3OHZiTjFGblhrY1NGYjhOeDRsczRsUTZqZmwwekNMVEJaS2dFakd2RzFIbEUyMVBlUDVzOHdkZXZzNmtjTlJEaHRDUWZyaHBPcmxMM1dPNlE1VFJzSkRTdnJVSEQ3NHJmWUZFdzNneFpKUXRMU3otdkpUSWNHUGJHWWhrbm92VUIzSTkzQWlxWlJDc2JGVkhvSk1URXZSMFhzZzNjUW91Y010UzlFd0psMzJhMHFxcjEtTTNzbnpLYlF3ZU9HNzh6SlFvRHpWSHNwUXZqRmhMUHNKLTJtV3lDYnZfbmN3ZU00ckVWZVViXzM3YTZ1LWVuNHZCV1pRU05FdFBOQ3l3VkJ4T0Q0ZGJDZ0ZaTlhkSW1pVmswVDBKX2JrWHhZMjE2YW5yS3lPM0tWVWxoeldPdUZXSjEzYjNseXg4YV9qdTdtbTNYRk5uZXRHbnNwaV9TcGtrMEZIWkx4Njg3X29KVzB1bTZHaE95OTZ0Ql8tVEp0QXdUSzFrVTdLV2lYeWliaDJjT0RHQnZWOEpZRF84LWNMMmpZbklGNW9jWU5xWVlaUFJwZ3k5UFFvOGxxM3RvNVlzdm9taXFwaUlKUVB2VTRtUTF0UGV1?oc=5",
+     "title": "مدرب طرابزون: صلاح لعب مصابًا.. وهذا ما حدث مع ريتشارليسون",
+     "url": "https://news.google.com/rss/articles/CBMioAVBVV95cUxPT0txNlc3bzVTOGVTN0tFOTM4RV93c1FIM2VoeE1IazU5ZDlrMTF0ajJOS0JmaDdoMnpSbWM4TFJIeDlqelJuUzZDaTNkY0RYQ3ZtWV9aUkh3UVk4QlQwNnBtclRGZTh5ZG5KcjdQSERFcEh3TUR6U3ZidVJzV08wQTdKRjFXaU1CN3o3QzZDbFFnYjQ0MFRVMXUwdEI2UXhBZ3FDUU9hbXU4WFNWaGUxNkxQUnVEMTAzN21RNTNyS2I1V24weDdJSHZqZDJyNENtc0RWODVnUHlOTzI5Q1ZYVjBRb3VpMjVCRVhKX0MwWjhYQWdRNk0wdU9lc3RLVzlCUGVRRGxSeEtsNndUanAyTTZyc0xBQWt2ajBuclAzMFBmNnI1TkdjdWcxSV9EVXFmVWFZdnNkaXFCdW9Rdk8yeXJNdkl4QmRPZWREYzFQdVdQNHVsaEhKSHhXaE9TdTg3MHFvRFZMel9tNDR5dDJtQWxsaTNBTk51ZGtPck5UVW92RVh4aUhnZjV0N0NEWkxQbkhFMFlQVWpzdzBLNmJ3eDViRmc2QVNMVFVfajBhbUFHZUZVSzg5WmRJZFFsZ1dKV0xoWk5GYWkxeXFaTmdlTTZ2QmpDXzNnNThXc1lyQllFMnFwSG5SdzluZWVHSWZIZ0w4MHFHUWZjX0hyVFV1dS1ZdnI3Ml9hTnBteW15VEZkYno3N0owSGRkV25taEdDMFVWak1MRTIzdmN1a3NfdUpYYldGaWt4ajhUbTB5alhEamQ4bFRyUm1TSkpiVGxfa1FubE5YVnVGVEhISmI4YVpUSXp1dlV5bHBOaVpBSnlLb2s3aExNR1duOV9hZG5QTnI4c3VCSUczbnhuWlY1VW9MbFVUR3EwZWxPRHM0blc?oc=5",
      "source": "Kooora",
-     "time": "2026-12-24T17:52:55.000Z",
-     "seen": "2026-12-24T19:03:27.599Z"
+     "time": "2026-12-24T19:51:08.000Z",
+     "seen": "2026-12-25T04:25:30.824Z"
     }
    ],
    "ai": false
