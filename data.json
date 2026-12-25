@@ -1,18 +1,17 @@
 {
- "updated": "2026-12-25T09:27:37.882Z",
+ "updated": "2026-12-25T09:37:37.304Z",
  "minute": [
-  "شهدت الأسواق المصرية تحركات في أسعار العملات الأجنبية والذهب، مع الإعلان عن طرح 20 ألف وحدة إسكان اجتماعي جديدة.",
-  "ميدانياً، تتابعت الأنباء المحلية حول حادث سقوط سيارة بالغربية وانهيار عقار بمحافظة أسيوط وتوجيه التعويضات للضحايا.",
-  "عالمياً وتكنولوجياً، تزايدت التحذيرات من الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي وأخطار ألعاب الأطفال الذكية."
+  "أعلنت وزارة البترول المصرية إسناد 12 قطاعاً جديداً للبحث والتنقيب عن الذهب والفوسفات والكاولين.",
+  "كشفت الإسكان الاجتماعي عن طرح 20 ألف وحدة سكنية بالشراكة مع شركات تطوير عقاري في ثماني مدن جديدة.",
+  "شهدت أسواق الذهب تراجعاً جديداً في الأسعار تزامناً مع استقرار ومتابعة أسعار صرف العملات والسلع الأساسية في البنوك.",
+  "تابعت السلطات وفرق الإغاثة جهود التعامل مع حادث انهيار عقار سكني في مركز ديروط بمحافظة أسيوط وتوجيه التعويضات للضحايا."
  ],
  "minuteFallback": false,
  "ai": {
-  "at": "2026-12-25T08:57:37.620Z",
-  "model": "gemini-3.6-flash",
-  "key": 1,
-  "impacts": 9,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-25T09:27:37.882Z"
+  "at": "2026-12-25T09:37:37.304Z",
+  "model": "gemini-3.8-flash",
+  "key": 5,
+  "impacts": 10
  },
  "markets": [
   {
@@ -177,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 50004,
-   "change": 1.66,
-   "asOf": "2026-12-25T09:28:12.000Z",
+   "value": 50194,
+   "change": 2.05,
+   "asOf": "2026-12-25T09:40:50.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -242,7 +241,7 @@
   "source": {
    "ar": "بوابة أسعار السلع – مركز المعلومات ودعم اتخاذ القرار",
    "en": "Commodity Prices Portal – Cabinet IDSC",
-   "url": "https://alamalmal.net/article/946468/%D8%A7%D9%84%D9%84%D8%AD%D9%88%D9%85-%D8%AA%D9%82%D8%AA%D8%B1%D8%A8-%D9%85%D9%86-440-%D8%AC%D9%86%D9%8A%D9%87%D9%8B%D8%A7-%D9%83%D9%85-%D8%B3%D8%AC%D9%84%D8%AA"
+   "url": "https://alamalmal.net/article/946628/أسعار-السلع-الغذائية-قبل-رأس-السنة-السكر"
   },
   "sources": [
    "alamalmal"
@@ -263,7 +262,7 @@
     "ar": "أرز سائب",
     "en": "Rice (loose)",
     "unit": "kg",
-    "price": 27.89,
+    "price": 28,
     "basket": 0,
     "asOf": "2026-12-25"
    },
@@ -272,7 +271,7 @@
     "ar": "سكر معبأ",
     "en": "Sugar (packed)",
     "unit": "kg",
-    "price": 34.44,
+    "price": 34,
     "basket": 4,
     "asOf": "2026-12-25"
    },
@@ -281,7 +280,7 @@
     "ar": "دقيق معبأ",
     "en": "Flour (packed)",
     "unit": "kg",
-    "price": 27.62,
+    "price": 28,
     "basket": 2,
     "asOf": "2026-12-25"
    },
@@ -308,7 +307,7 @@
     "ar": "عدس معبأ",
     "en": "Lentils (packed)",
     "unit": "kg",
-    "price": 71.15,
+    "price": 69,
     "basket": 1,
     "asOf": "2026-12-25"
    },
@@ -2469,14 +2468,16 @@
  },
  "autoStatus": {
   "food": {
-   "ok": false,
-   "at": "2026-12-25T07:38:08.034Z",
-   "error": "no usable article"
+   "ok": true,
+   "at": "2026-12-25T09:40:54.226Z",
+   "articles": 1,
+   "items": 8,
+   "changed": 4
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-25T07:38:09.592Z",
-   "headlines": 11
+   "at": "2026-12-25T09:40:56.219Z",
+   "headlines": 12
   },
   "aijobs": {
    "ok": true,
@@ -2492,25 +2493,27 @@
    "title": "مصر",
    "items": [
     {
-     "title": "إخلاء سكانه دون إصابات.. انهيار منزل قديم في قنا",
-     "url": "https://www.cairo24.com/2553701",
+     "title": "متحور بيريجوف من سلالة كورونا ينتشر في أكثر من 30 دولة.. ما أعراضه؟",
+     "url": "https://www.cairo24.com/2553706",
      "source": "القاهرة 24",
-     "time": "2026-12-25T10:27:29.000Z",
-     "seen": "2026-12-25T09:27:37.882Z"
+     "time": "2026-12-25T10:32:29.000Z",
+     "seen": "2026-12-25T09:37:37.304Z",
+     "impact": "يهتم الفرد في مصر بمتابعة تفاصيل وأعراض متحور كورونا الجديد المنتشر دولياً لأخذ الاحتياطات الصحية الوقائية اللازمة."
     },
     {
-     "title": "وزير الخارجية يتلقى اتصالًا هاتفيًا من نظيره الإريتري لبحث تعزيز العلاقات الثنائية والتطورات الإقليمية",
-     "url": "https://www.cairo24.com/2553700",
+     "title": "سفير جنوب إفريقيا بالقاهرة يزور متحف عواصم مصر ويشيد بثرائه الثقافي والحضاري| صور",
+     "url": "https://www.cairo24.com/2553704",
      "source": "القاهرة 24",
-     "time": "2026-12-25T10:21:40.000Z",
-     "seen": "2026-12-25T09:27:37.882Z"
+     "time": "2026-12-25T10:32:08.000Z",
+     "seen": "2026-12-25T09:37:37.304Z"
     },
     {
-     "title": "الاتحاد السكندري يكشف موقفه من استعارة أفشة في يناير.. وشرط بيع مصطفى إبراهيم لـ الأهلي",
-     "url": "https://www.cairo24.com/2553699",
+     "title": "رئيس جودة التعليم: مبادرة سوا تفتح باب الشراكة المجتمعية لتأهيل المدارس الأكثر احتياجًا في شمال سيناء",
+     "url": "https://www.cairo24.com/2553703",
      "source": "القاهرة 24",
-     "time": "2026-12-25T10:20:52.000Z",
-     "seen": "2026-12-25T09:27:37.882Z"
+     "time": "2026-12-25T10:30:46.000Z",
+     "seen": "2026-12-25T09:37:37.304Z",
+     "impact": "يفيد الخبر المواطنين المهتمين بالعمل الأهلي وتطوير التعليم في محافظة شمال سيناء وفرص تحسين المدارس الأكثر احتياجاً."
     },
     {
      "title": "مستشار خامنئي: إيران مستعدة عسكريًا للتعامل مع أي مغامرة أمريكية",
@@ -2535,25 +2538,25 @@
      "impact": "تفيد الأفراد الراغبين في التمويل والاستهلاك بمعرفة الضوابط الجديدة لإصدار البطاقات الائتمانية من البنك الأهلي."
     },
     {
-     "title": "مصرع 4 أشخاص من أسرة في انقلاب سيارة ملاكي بمياه ترعة في الغربية",
-     "url": "https://www.elbalad.news/7231262",
+     "title": "محافظ أسيوط: 2026 عام حافل بالإنجازات في الأوقاف .. تطوير وإحلال وتجديد وإنشاء 84 مسجدًا.. وتنفيذ آلاف القوافل والندوات التوعوية",
+     "url": "https://www.elbalad.news/7231258",
      "source": "صدى البلد",
-     "time": "2026-12-25T09:27:15.000Z",
-     "seen": "2026-12-25T09:27:37.882Z"
+     "time": "2026-12-25T09:36:01.000Z",
+     "seen": "2026-12-25T09:37:37.304Z"
     },
     {
-     "title": "روسيا : تسجيل 3556 خرقًا لإتفاق وقف إطلاق النار من الجانب الأوكراني",
-     "url": "https://www.elbalad.news/7231263",
+     "title": "جامعة الدول العربية تدين التفجير الإرهابي بمنطقة المزة في دمشق",
+     "url": "https://www.elbalad.news/7231270",
      "source": "صدى البلد",
-     "time": "2026-12-25T09:24:58.000Z",
-     "seen": "2026-12-25T09:27:37.882Z"
+     "time": "2026-12-25T09:35:10.000Z",
+     "seen": "2026-12-25T09:37:37.304Z"
     },
     {
-     "title": "أسعار الذهب اليوم الجمعة 25 ديسمبر 2026",
-     "url": "https://www.elbalad.news/7231107",
+     "title": "نصائح وتحذيرات.. كيف تعامل البرلمان مع أزمة تلوث الهواء ؟",
+     "url": "https://www.elbalad.news/7231269",
      "source": "صدى البلد",
-     "time": "2026-12-25T09:21:30.000Z",
-     "seen": "2026-12-25T09:27:37.882Z"
+     "time": "2026-12-25T09:32:34.000Z",
+     "seen": "2026-12-25T09:37:37.304Z"
     },
     {
      "title": "4 قرارات حكومية بتخصيص أراضٍ للأوقاف والأزهر في 3 محافظات",
@@ -2597,11 +2600,28 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "سعر اليورو اليوم الجمعة 25 ديسمبر 2026 أمام الجنيه في البنوك المصرية",
+     "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPYjRuMWJ6MWFBUF9GcnByM3l3M1VjSHFnQ180TEcwcjJwUnBfVjcxdzEtbVhRVzVVTTFiU3JpTFJOX0YyZE8xUElDN3dLVzNQSm44TVNycEp6TEx6RmJzbE9jN2ttaUl1MzlrdmVWazd6cmMzMk8wWGhIUUhZUTNWUXEzOHNCM0JSWjlfQ0hmdUZmcE5iMmROSEZhTkpFODIwM1lYdmRsSzl4d0FOUWJGZlZEN0VxcUZzMTNrZEVKcFpkeF9DY1l1UTZNNF9rc1d5dW5JMXRDT0RpWTBMUlhzd3MtbXk4ZDg0SV96cG9LTE16S1FDTlRIc0Rmdnl2bGhmNFo1UVdsWjFQelNHdXhXQUJpYmczaENSTTlwbnlzeWVrV3BtQ1lYTWtrLWl1MGw2bHdGOFBRVmJRY2U4dS1KWEQ1eGprSDBXQ2ZmVTMxM3dtVXUtWlZ3X2pxVWNUV243RVExZHlld0tuVnRrOTVybHc3WTlOWnRjZ2owMGtFdEx4SXdQaHIxS29ZMERvWkdPZnBzY3EzRS1VVW5mbkNR0gGaA0FVX3lxTE9YM2lPUGpMOVFzb3BOei1TYkRoQmpyWk5tbUVMSGVPLXBHejJuSngzRkJLY0JzMGRwbGpGa3VJOVVNdS1iOGlNRDdydWkwNDl5SS1oNTRDYTdZQ3RERXIzYzRWdUdTcjh4Sm10SHNBV3FBTTN1d0ZITkJ4a05yZmJCcldSeVhSOVVoUVVhd1hTZEhYWjZXVDE3WEdoanJIc0d6X3Fvb19fM3RwcHdrNkxlb3FlTG5haFF3OXhjbG44ZEptMEZoQ1lkX1lNVi1WVWxiWjVhdFpxa19HUFdNU3VVdDByWHNpa3p3ek5qR29yRjdqcm40dEtmS0NsZVkwLWd2M1ItUXJuTlZsOUpNSWtxLVJ2Vlc5eVViX1VmNW83WjVSZFN6Y1EwMl9kLVRsSkhyeFc0NVkyTGdTMzgxejNvQWROa3ZUb0x4WXJnSDNrQXhYcFdxc2dacXdtdHJwY2FEYWVFSEdzSHh0YWczYzBNTzlzeGpfaW1YLWNvcjd1OFJwZFJLRW00cnkyQzZlUmRhVnBYVThYcEZn?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-25T09:32:00.000Z",
+     "seen": "2026-12-25T09:37:37.304Z",
+     "impact": "يهم المستثمرين والمستوردين والأفراد لتحديد تكاليف السلع والخدمات وحركة المعاملات المالية المرتبطة باليورو أمام الجنيه المصري."
+    },
+    {
+     "title": "موجة تراجع جديدة للذهب قبل إجازة الكريسماس.. هل نشتري الآن أم ننتظر افتتاح الاثنين؟",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WT2N6TTdCX3NvUFBYQ1pnM1RfUUkxd2dlZlFIaWtnaUlVX2FITlV0SmpmTERUY3lyc3BlUlE5LTBiN3hOenVmYk4xUDdCZFZVOVZXVFNURTk5dHJm?oc=5",
+     "source": "الوطن",
+     "time": "2026-12-25T09:31:31.000Z",
+     "seen": "2026-12-25T09:37:37.304Z",
+     "impact": "يساعد الأفراد والمستثمرين في مصر على متابعة حركة أسعار الذهب لتحديد قرارات الشراء أو الادخار المناسبة لهم."
+    },
+    {
      "title": "أسعار الذهب اليوم الجمعة 25 ديسمبر 2026",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WZ3VXZGRLTno2dHdUVVNxaG1MQkdYYVY2SVdETVYxN0NCdkFaOWFHTDhwZUdlakF0cnVJNDR2N19IWThoSjNj?oc=5",
      "source": "صدى البلد",
      "time": "2026-12-25T09:21:00.000Z",
-     "seen": "2026-12-25T09:27:37.882Z"
+     "seen": "2026-12-25T09:27:37.882Z",
+     "impact": "يوفر للفرد والمستثمر تسعيراً يومياً محدثاً للذهب يساعد في تقييم المدخرات والمشتريات الشخصية."
     },
     {
      "title": "بالصور: البابا يصلّي للسلام والمسيحيون يحتفلون بعيد الميلاد",
@@ -2615,7 +2635,8 @@
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00OWJJbktxVnhCSDhXbzV1M1hGbHRGV2p2QU0xa2ZQcVNwTV9uSG9yVG56QVVZcHhnTHBsOWxHLUFraGhBdzYxbHczY0NfbGVSNTdZeHVB?oc=5",
      "source": "بوابة الأهرام",
      "time": "2026-12-25T09:19:00.000Z",
-     "seen": "2026-12-25T09:27:37.882Z"
+     "seen": "2026-12-25T09:27:37.882Z",
+     "impact": "يمثل فرصة هامة للشركات والمستثمرين في قطاع التعدين للاطلاع على خطط الدولة في طرح مناطق البحث عن الذهب والمعادن."
     },
     {
      "title": "الذهب في مصر يفاجئ الأسواق.. صعود محلي رغم تراجع الأوقية عالميًا",
@@ -2644,14 +2665,6 @@
      "source": "Masrawy",
      "time": "2026-12-25T08:51:08.000Z",
      "seen": "2026-12-25T09:07:37.921Z"
-    },
-    {
-     "title": "الدولار يستقر عند 53.93 جنيه للبيع في 6 بنوك.. وأبو ظبي الإسلامي الأعلى",
-     "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOcml3enpLLVBOTjJveUJEUC0tdHc3R0RTNXZLVk5hMmZqdmpzR3lrM2t2WGRDVHJpbTNTNzZ3Yjd0STdWZUpEYzdBNk00QTZsMmc1Q0hCVUExc3JtX0pHdmF1akNCOHE3Tm9hNWl0NFNtTFJnNnh6dXFXbjRFaWtqcHJpRkViYkJSVDlqRGpGNkNCd25WZXNwVV9yUVlZbkpyWW0xVC0wYmpTN05WemZtVlJiSlVoN0NVd091cHNyWThOMmFyOWNEYmRpQXFpSDNFOU9pM1pHdlkxMzNLR2NtUHZTQU9tMFVRM2NtNi1PT0k5cktHVkI5b2tOeDNHZEF3YTAyM2VwV3U5TXlGSU1TeklqQzlWUXNOZjFiRnUxcVJyN2s3d2s1Rncwa0RHbVlTWWx3bU9HeXYyU25LWFFLZEJQempIclNqV3JNV3JKWlZYSXliQ0dBdXlnZnM2QdIB2AJBVV95cUxNYm8wVjd6YTI3M0pqQTZCV2kySjBsUjNDek5Oc3lUQ2JpRjFlbXFjdHlNNzRJR0ZmWmpCcTFHZHlWYmYzM2t6ZHowd3BnWmEtU0xlN1FQRXRNSFR6UnJ1LUhCUEo5UTdwck12RDVnUVhlRDdlWVFZbDRsc0lnS2I4YndPbS1FYnZFaHFnUU5hdjdodlhLVXhkNWc4TGJFRUl2M2FFbkM1bnBSTnZld0hKUFpJdDdGRnJpNXNqTGpCZjdLQzBtalVqRmxqZmVRX3hILW9aOFNUVzVjWGhqLS1IblduM3lBeEU5TTFwTXJnVUhvNzRHWGdIcExGbmNyM0tQdHVkMHBTVnhVVGRSWldFVnRRQ0RqV3Jsa0JoWFlUbWhyWkFVSk9zNlZnazBkNTY4X1JGSVlXcGZrX3FWejVrOGg5Z3Bva3JiWWU4SlN2NnVzSFhNNWRKaQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-25T08:47:00.000Z",
-     "seen": "2026-12-25T08:57:37.620Z",
-     "impact": "تساعد معرفة استقرار سعر الصرف وأعلى البنوك في تتبع تكاليف تدبير العملة الأجنبية للأنشطة التجارية والشخصية."
     },
     {
      "title": "أين تستثمر أموالك في 2027؟.. خريطة الفرص من أكبر مدير أصول بأوروبا",
@@ -2690,14 +2703,6 @@
      "source": "البورصة",
      "time": "2026-12-25T08:29:00.000Z",
      "seen": "2026-12-25T08:47:37.642Z"
-    },
-    {
-     "title": "ترامب سيوقع على مضض قانوناً يقيد رقائق الذكاء الاصطناعي",
-     "url": "https://www.skynewsarabia.com/business/1913575-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B3%D9%8A%D9%88%D9%82%D8%B9-%D9%85%D8%B6%D8%B6-%D9%82%D8%A7%D9%86%D9%88%D9%86%D8%A7-%D9%8A%D9%82%D9%8A%D8%AF-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-25T08:27:31.000Z",
-     "seen": "2026-12-25T08:37:37.643Z",
-     "impact": "يوضح للمستثمرين في قطاع التكنولوجيا التطورات التشريعية المؤثرة على توريد الرقائق الإلكترونية."
     }
    ]
   },
@@ -2921,7 +2926,7 @@
      "source": "بروبرتي بلس",
      "time": "2026-12-25T07:53:54.000Z",
      "seen": "2026-12-25T08:07:37.536Z",
-     "impact": "تتيح للمواطنين والمستثمرين العقاريين فرصة التقديم والشراكة في المشروعات السكنية الجديدة بالمدن الثماني."
+     "impact": "يهم شريحة واسعة من المواطنين الباحثين عن فرص تملك وحدات سكنية مدعومة في المدن الجديدة بالتعاون مع القطاع الخاص."
     },
     {
      "title": "المهندس محمد محمود رئيس مجلس إدارة شركة فالدا للتطوير العقاري",
@@ -2936,7 +2941,7 @@
      "source": "بوابة الوفد الإلكترونية",
      "time": "2026-12-25T04:04:41.000Z",
      "seen": "2026-12-25T04:15:30.796Z",
-     "impact": "يسلط حادث انهيار عقار ديروط الضوء على أهمية متابعة السلامة الإنشائية وتراخيص المباني السكنية."
+     "impact": "يلفت انتباه السكان والملاك في مصر لأهمية متابعة السلامة الإنشائية للمباني وجهود فرق الطوارئ في التعامل مع الحوادث."
     },
     {
      "title": "الهلال الأحمر المصري يوجه فرق الاستجابة لمساندة جهود التعامل مع انهيار عقار أسيوط (صور)",
@@ -2951,7 +2956,7 @@
      "source": "Masrawy",
      "time": "2026-12-25T01:44:12.000Z",
      "seen": "2026-12-25T01:55:30.708Z",
-     "impact": "تعكس للإفراد في المناطق السكنية إجراءات الدولة والجهات المعنية في التعامل مع الأزمات وصرف التعويضات للضحايا."
+     "impact": "يهم المتضررين من حوادث انهيار العقارات لمعرفة الإجراءات الحكومية الخاصة بصرف التعويضات وإدارة الأزمة محلياً."
     },
     {
      "title": "قبل الطرح الرسمي.. تفاصيل شقق الإسكان الاجتماعي الجديدة 2027 والفئات المستحقة",
@@ -3029,6 +3034,27 @@
    "title": "العالم",
    "items": [
     {
+     "title": "هل تخترق إيران احتجاجات المعارضة الإسرائيلية؟ \"الشاباك\" يحذر من \"تجنيد المحتجين\" وإشعال العنف",
+     "url": "https://arabic.euronews.com/2026/12/25/israel-iran-protests-accusations-shin-bet-netanyahu-eisenkot",
+     "source": "يورونيوز",
+     "time": "2026-12-25T09:30:42.000Z",
+     "seen": "2026-12-25T09:37:37.304Z"
+    },
+    {
+     "title": "فيديو.. 115 قتيلا جراء فيضانات اجتاحت كينشاسا",
+     "url": "https://www.skynewsarabia.com/world/1913592-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-115-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D8%AC%D8%B1%D8%A7%D8%A1-%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D8%AC%D8%AA%D8%A7%D8%AD%D8%AA-%D9%83%D9%8A%D9%86%D8%B4%D8%A7%D8%B3%D8%A7",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-25T09:30:27.000Z",
+     "seen": "2026-12-25T09:37:37.304Z"
+    },
+    {
+     "title": "عقب تسريبات حول سيناريوهات عسكرية.. ترامب يتحدث عن مسار تفاوضي بشأن كوبا",
+     "url": "https://arabic.euronews.com/2026/12/25/trump-cuba-military-operation-preparations-warnings-economic-blockade",
+     "source": "يورونيوز",
+     "time": "2026-12-25T09:30:21.000Z",
+     "seen": "2026-12-25T09:37:37.304Z"
+    },
+    {
      "title": "بعد يوم من بيان آبي أحمد.. الجيش السوداني يعلن التصدي لهجوم \"شنه الدعم السريع من إثيوبيا\"",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/25/sudans-army-says-it-repelled-an-attack-launched-by-the-rsf-from-ethiopia",
      "source": "CNN بالعربية",
@@ -3041,20 +3067,6 @@
      "source": "يورونيوز",
      "time": "2026-12-25T09:06:45.000Z",
      "seen": "2026-12-25T09:07:37.921Z"
-    },
-    {
-     "title": "اختفى في كابل قبل 4 سنوات.. مفاوضات سرية بين إدارة ترامب وطالبان تكشف مصير مواطن أمريكي",
-     "url": "https://arabic.euronews.com/2026/12/25/mahmood-habibi-death-confirmed-taliban-secret-talks",
-     "source": "يورونيوز",
-     "time": "2026-12-25T09:00:26.000Z",
-     "seen": "2026-12-25T09:07:37.921Z"
-    },
-    {
-     "title": "روزاليا تطرح فيلم حفلات جولتها العالمية لوكس عبر أمازون ميوزيك في عيد الميلاد",
-     "url": "https://arabic.euronews.com/2026/12/25/rosalia-releases-lux-world-tour-concert-film-just-in-time-for-christmas",
-     "source": "يورونيوز",
-     "time": "2026-12-25T08:51:53.000Z",
-     "seen": "2026-12-25T08:57:37.620Z"
     },
     {
      "title": "بعد لقاء ترامب.. آيزنكوت يفتح قنوات التواصل مع الديمقراطيين",
@@ -3083,13 +3095,6 @@
      "source": "CNN بالعربية",
      "time": "2026-12-25T08:14:04.000Z",
      "seen": "2026-12-25T08:17:38.049Z"
-    },
-    {
-     "title": "السعودية تدمر طائرة مسيّرة أطلقها الحوثيون نحو الرياض",
-     "url": "https://www.skynewsarabia.com/middle-east/1913563-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AF%D9%85%D8%B1-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A3%D8%B7%D9%84%D9%82%D9%87%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-25T07:58:38.000Z",
-     "seen": "2026-12-25T08:07:37.536Z"
     },
     {
      "title": "في اليوم الأخير من هدنة أعياد الميلاد... هجمات روسية على جنوب أوكرانيا تسفر عن إصابة أربعة أشخاص",
@@ -3160,7 +3165,7 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-25T06:50:25.000Z",
      "seen": "2026-12-25T06:57:37.489Z",
-     "impact": "تستدعي من الأفراد والشركات في مصر رفع مستويات الأمن السيبراني لحماية البيانات والأجهزة من الاختراق."
+     "impact": "ينبه الشركات والأفراد في مصر إلى ضرورة رفع مستويات الأمان السيبراني لحماية البيانات من الهجمات الإلكترونية المتصاعدة."
     },
     {
      "title": "حصاد العلوم 2026.. علاجات جديدة وأرقام قياسية في الفضاء",
@@ -3278,10 +3283,10 @@
     },
     {
      "title": "مواعيد مباريات اليوم الجمعة 2 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNbXFkak1Gb2dYQWlycWFkNFdoMVVFYXZRMm9yMWJYdmdLU1VSTXpvX1FySHBIelJsZWtXTjZrSmlrSFhEYjFZNkZtd3NadHZZQ2hROGJESmc5NDVBU1MwMHlMTk96NDJUOTEzZllGdW1LNUFxcTJsRi15cmxKWlZwX2xQWFdvMGNEVU1IMzVBbFc0WDlST3cwVG5Fb3E5WjEzVjhkUWFmQW5kY3djRFJ4M3kyb0NtNUF6SmhaR29wNDQ2QXhwcXR1bl9sai1yclU4djl2QjdhX015Y2FzQTdOSGN5djhXR3pBRkUzZ3ZucGF5MUtPZ212ODM5SUpXclRTUWx6eG84d0cwS2ZzV3NieXYtcFVqZVZ3dGotNTFHWjVPT2NRN2tkdkxJclZuRDJ1TVdRakljcFdPTklSM1BieHhhQ3lRc0dWZnhMOVVzOWF1V1RFRWVRV2V3?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNbXFkak1Gb2dYQWlycWFkNFdoMVVFYXZRMm9yMWJYdmdLU1VSTXpvX1FySHBIelJsZWtXTjZrSmlrSFhEYjFZNkZtd3NadHZZQ2hROGJESmc5NDVBU1MwMHlMTk96NDJUOTEzZllGdW1LNUFxcTJsRi15cmxKWlZwX2xQWFdvMGNEVU1IMzVBbFc0WDlST3cwVG5Fb3E5WjEzVjhkUWFmQW5kY3djRFJ4M3kyb0NtNUF6SmhaR29wNDQ2QXhwcXR1bl9sai1yclU4djl2QjdhX015Y2FzQTdOSGN5djhXR3pBRkUzZ3ZucGF5MUtPZ212ODM5SUpXclRTUWx6eG84d0cwS2ZzV3NieXYtcFVqZVZ3dGotNTFHWjVPT2NRN2tkdkxJclZuRDJ1TVdRakljcFdPTklSM1BieHhhQ3lRc0dWZnhMOVVzOWF1V1RFRWVRV2V30gHUAkFVX3lxTE5vdzdPT1Jpc3J5bWZEdE1NdzBnRkd0NlBGVUYtQUp0dHJPcDNVSldMcWs4TzczV2ttMzJUbWRzM1NuYXljMlcyUnRVc2FMSG4zYS1PSkk2bkhGUk0wQ0hsN25SQlVIWG56QTF4WTRLbXIwOFlVbzJPR1FydElSNl9iMWtkUFZzUzA4TTJZNlhWaUxLQVRpUTRwRFp1NFEwV01aRTRvUkRlbkhfc1I1S1RBNWZuQ0pCcnY5SXFBZ2hTUmg4dXpPVzdFa2QtRm00eVZlaFJDMXc0NGtrSThDREhTanpsLTBIT0tsd29QNTdlSEJzVXJKRkFmekwyZWMwd0U4YVYyYWZwOUpVZzV6MVVVUzNsXzN5Tk5JelZoVS1hSXhnc0ZVM0NkaWxGd19zdVFsaU1FdU5hUHE4Wi1NeGpmcWRTT3BrUXNDalpyQTJ5b05XdEk?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-25T00:00:00.000Z",
-     "seen": "2026-12-25T08:37:37.643Z"
+     "seen": "2026-12-25T09:37:37.304Z"
     },
     {
      "title": "الزمالك وبيراميدز فى الجولة 13 بالدورى.. موعد المباراة والقناة الناقلة",
