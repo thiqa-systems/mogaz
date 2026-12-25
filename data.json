@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:55:30.778Z",
+ "updated": "2026-12-25T03:05:31.143Z",
  "minute": [
   "تتناول الأخبار الاقتصادية في مصر مستجدات أسعار الذهب واللحوم وتطورات سعر الدولار بالتزامن مع العطلة الأسبوعية للبنوك.",
   "وفي القطاع العقاري، تتواصل التحركات لتوفير وحدات سكن لكل المصريين ومناقشة ملفات حماية المشتري، إلى جانب متابعة حادث انهيار عقار في أسيوط وتوجيه التعويضات.",
@@ -10,7 +10,9 @@
   "at": "2026-12-25T02:45:31.170Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-25T03:05:31.143Z"
  },
  "markets": [
   {
@@ -19,10 +21,10 @@
    "unit": "ج.م",
    "group": "fx",
    "home": true,
-   "value": 53.88,
-   "change": null,
-   "asOf": "2026-12-25T00:02:31.000Z",
-   "source": "ExchangeRate-API"
+   "value": 53.83,
+   "change": -0.11,
+   "asOf": "2026-12-25T00:17:22.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "gold21",
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5513,
-   "change": null,
-   "asOf": "2026-12-25T02:55:11Z",
+   "value": 5522,
+   "change": 0.66,
+   "asOf": "2026-12-24T18:44:57.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6295,
-   "change": null,
-   "asOf": "2026-12-25T02:55:11Z",
+   "value": 6305,
+   "change": 0.66,
+   "asOf": "2026-12-24T18:44:57.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4726,
-   "change": null,
-   "asOf": "2026-12-25T02:55:11Z",
+   "value": 4733,
+   "change": 0.66,
+   "asOf": "2026-12-24T18:44:57.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44106,
-   "change": null,
-   "asOf": "2026-12-25T02:55:11Z",
+   "value": 44179,
+   "change": 0.66,
+   "asOf": "2026-12-24T18:44:57.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,10 +74,10 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3637,
-   "change": null,
-   "asOf": "2026-12-25T02:55:11Z",
-   "source": "gold-api.com"
+   "value": 3647,
+   "change": 0.78,
+   "asOf": "2026-12-24T18:44:57.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "euregp",
@@ -83,18 +85,18 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 57.68,
-   "change": null,
-   "asOf": "2026-12-25T00:02:31.000Z",
-   "source": "ExchangeRate-API"
+   "change": 0.27,
+   "asOf": "2026-12-25T00:43:08.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "saregp",
    "name": "الريال السعودي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.37,
-   "change": null,
-   "asOf": "2026-12-25T00:02:31.000Z",
+   "value": 14.35,
+   "change": -0.11,
+   "asOf": "2026-12-25T00:17:22.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -102,9 +104,9 @@
    "name": "الدرهم الإماراتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 14.67,
-   "change": null,
-   "asOf": "2026-12-25T00:02:31.000Z",
+   "value": 14.66,
+   "change": -0.11,
+   "asOf": "2026-12-25T00:17:22.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -112,9 +114,9 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 173,
-   "change": null,
-   "asOf": "2026-12-25T00:02:31.000Z",
+   "value": 172.82,
+   "change": -0.11,
+   "asOf": "2026-12-25T00:17:22.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -122,10 +124,10 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 68.88,
-   "change": null,
-   "asOf": "2026-12-25T00:02:31.000Z",
-   "source": "ExchangeRate-API"
+   "value": 68.86,
+   "change": 0.22,
+   "asOf": "2026-12-25T00:43:08.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "egx30",
@@ -136,19 +138,17 @@
    "value": 50761,
    "change": -0.09,
    "asOf": "2026-12-24T12:25:08.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "source": "Yahoo Finance"
   },
   {
    "id": "eurusd",
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.07,
-   "change": 0.24,
-   "asOf": "2026-12-25T02:35:10.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "value": 1.0704,
+   "change": 0.28,
+   "asOf": "2026-12-25T03:05:10.000Z",
+   "source": "Yahoo Finance"
   },
   {
    "id": "brent",
@@ -159,8 +159,7 @@
    "value": 88.22,
    "change": -2.68,
    "asOf": "2026-12-24T18:43:37.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
@@ -170,8 +169,7 @@
    "value": 7431,
    "change": 0.71,
    "asOf": "2026-12-24T18:41:06.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "source": "Yahoo Finance"
   },
   {
    "id": "btc",
@@ -179,10 +177,10 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49360,
-   "change": 4.73,
-   "asOf": "2026-12-25T02:55:35.163Z",
-   "source": "CoinGecko"
+   "value": 49305,
+   "change": 4.91,
+   "asOf": "2026-12-25T03:05:56.000Z",
+   "source": "Yahoo Finance"
   }
  ],
  "indicators": [
@@ -2493,6 +2491,20 @@
    "title": "مصر",
    "items": [
     {
+     "title": "بدءا من اليوم، تعديل مواعيد تشغيل عدد من القطارات وإيقاف أخرى بالوجه القبلي",
+     "url": "https://www.vetogate.com/5798480",
+     "source": "فيتو",
+     "time": "2026-12-25T04:02:22.000Z",
+     "seen": "2026-12-25T03:05:31.143Z"
+    },
+    {
+     "title": "أسعار الأسماك اليوم الجمعة 25 ديسمبر 2026.. الجمبري الجامبو يسجل 1100 جنيه والدنيس يصل إلى 575 جنيهًا",
+     "url": "https://www.cairo24.com/2553376",
+     "source": "القاهرة 24",
+     "time": "2026-12-25T04:00:46.000Z",
+     "seen": "2026-12-25T03:05:31.143Z"
+    },
+    {
      "title": "في مثل هذا اليوم، ميخائيل جورباتشوف يعلن استقالته من رئاسة الاتحاد السوفيتي",
      "url": "https://www.vetogate.com/5798356",
      "source": "فيتو",
@@ -2514,13 +2526,6 @@
      "seen": "2026-12-25T02:55:30.778Z"
     },
     {
-     "title": "فتح باب تسليم دفعة من شقق سكن لكل المصريين بأكتوبر الجديدة",
-     "url": "https://www.vetogate.com/5798064",
-     "source": "فيتو",
-     "time": "2026-12-25T03:48:16.000Z",
-     "seen": "2026-12-25T02:55:30.778Z"
-    },
-    {
      "title": "بعد حادث الطريق الدولي بالإسكندرية.. شركة ملابس تنعى 4 من عمالها وتؤكد دعم أسرهم",
      "url": "https://www.cairo24.com/2553673",
      "source": "القاهرة 24",
@@ -2528,32 +2533,25 @@
      "seen": "2026-12-25T02:25:30.887Z"
     },
     {
-     "title": "التحقيق مع عنصرين جنائيين بتهمة غسل 100 مليون جنيه من الاتجار بالمواد المخدرة",
-     "url": "https://www.cairo24.com/2553580",
-     "source": "القاهرة 24",
-     "time": "2026-12-25T03:13:06.000Z",
-     "seen": "2026-12-25T02:15:31.203Z"
+     "title": "تطورات مفاوضات الأهلي والتعاون السعودي لضم إمام عاشور",
+     "url": "https://www.elbalad.news/7231078",
+     "source": "صدى البلد",
+     "time": "2026-12-25T03:00:00.000Z",
+     "seen": "2026-12-25T03:05:31.143Z"
     },
     {
-     "title": "أزمة جديدة داخل الزمالك بسبب تأخر صرف رواتب العمال والموظفين",
-     "url": "https://www.elbalad.news/7231079",
+     "title": "ماذا نقرأ في صلاة الفجر؟.. سور مستحبة في ركعتي الصبح واظب عليها",
+     "url": "https://www.elbalad.news/7231052",
      "source": "صدى البلد",
-     "time": "2026-12-25T02:23:49.000Z",
-     "seen": "2026-12-25T02:25:30.887Z"
+     "time": "2026-12-25T03:00:00.000Z",
+     "seen": "2026-12-25T03:05:31.143Z"
     },
     {
-     "title": "ترامب يهدد إيران: إذا لم يحسنوا التصرف فلن يبقوا طويلا",
-     "url": "https://www.elbalad.news/7231077",
+     "title": "ماذا يحدث لجسمك عند تناول كوب من الزبادي يوميا قبل النوم؟.. فوائد مهمة للهضم والعظام",
+     "url": "https://www.elbalad.news/7231046",
      "source": "صدى البلد",
-     "time": "2026-12-25T02:16:00.000Z",
-     "seen": "2026-12-25T02:25:30.887Z"
-    },
-    {
-     "title": "الحرس الثوري للأمريكيين: عصر حاملات الطائرات العملاقة ولى",
-     "url": "https://www.elbalad.news/7231076",
-     "source": "صدى البلد",
-     "time": "2026-12-25T02:08:03.000Z",
-     "seen": "2026-12-25T02:15:31.203Z"
+     "time": "2026-12-25T03:00:00.000Z",
+     "seen": "2026-12-25T03:05:31.143Z"
     },
     {
      "title": "هل ترتفع أسعار البنزين في يناير 2027؟ مدبولي يحسم الجدل ويكشف موعد القرار المقبل",
@@ -2596,6 +2594,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "انخفاض أم استقرار.. خريطة أسعار الذهب لجميع الأعيرة الجمعة 25 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxPLWlkOXVFcjM5ajBmUC1XN21ieUlFUUFGbnRkTTJzRmNfdE8xdXFzdjNLMF9NVlRka21PLXc0dF9nNU8ya2JfcHM5OUFvZjVhaHdIUDhaTkIyV05TUndGOWNnWVB6Q05UWmxiVlA4U1RYSGJ6SWkzOWdSYmtSUjVkal9aWnZWajF5djdCOXljejJsckJDMXZlSUFwSmZkTmF0Mi1JajJUQ2pYdVZvZGdXZ1R0SzdmRjRlNUdHSzQ3bUFJLWhITW9qb0dOcDBwUm0tNGkwbFZ6Vk1pSFRqWjY4Tm1mWmdUS21xVXJsX0tpXy10bnRLVmVjZzRVV2w0eEtNZldGNjJIb1MxSXU5MkhjNFZLRG9QQ2d4MEtNei1OODNLVlZyXzNTYzBpTG15eHNmRjc0bGlWb0YwZ3ROS1lRR0txYWpoalk4OG1MSmkwQTFXUVBmSXRhbC1sMllMcTlKZ1FHNlZOdlRrUUVxcGYzZHNTS0NmMXFUN29YMHJUeGNkQVI0dl9BdGhCUUhINGZ1UWRkLTdYWlpra2U1OGk3ME96QVhsT3YxRWV1V0ZrNEpYNF82NzRHUTd2V3FMOHBWbWJhMFIyU05ycEF4SnVtN2hYdHRUcnFOT3Btd1lWN3ZucGJUTURVLS1B0gHkA0FVX3lxTFBxeHRyN1JVOTZXUjI2RHFRYWloOHF2MDdHcEN3N3BVR3ZxQ2tBcjdUWGdseEYxY2ViNjduQjB1REhDeFNYQy1LaDRmRjY4eVl4QU5UNlN0YXpKQzhhVGtSS3lsdUxpTEZtUmRUSmI2aHBDU0JXQ3NvNWJQbm81azlBdEI1NkNQRXdMTHFnRV9UTkkyaEkxY0s5UVpMT3NfUF9qLV8yV1M5QmJUcXZDZW5KLVFkMTRWTEI5bDF4RjlSSDVoZmtpbWprckR0bEhvTFVvV2dWSUFUV3lybFpLcFNEWDZxUmM0VnVIeFFmZmQ5b0Nsa1JOSjdyVVg2VDRsM3RoMXZFRUpEcVRyLXJZYU4zTnlyWFJXZnhuUmRPUEd0WG1wZ3F0UzE2eTJmcGFoeEw3Ukd0cTZGWncxaHZ6aURwRGtEY1Bxa0UxMWJsQmxXQzEyRGdlYjMycGhJSDNhRzVwc19YWWZXTEJUSE9BRUZVLWRCRldKSVBBSlhNbXVCRWFMbVV4SE10bnpOZGZ5ZGRHemFTMHFHTDk5MEE4c3RMRG9NZkh2Vm1zVzZWNTVEbXdPcGd5UGtQaWxaR3RnMHRfU0VMR0ZqWklhU2R6VDZ0Y1lvNFFTZ0V2Wnc4VHNGeE5mWW8?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-25T03:00:00.000Z",
+     "seen": "2026-12-25T03:05:31.143Z"
+    },
     {
      "title": "سعر الدولار اليوم 25 ديسمبر 2026.. اعرف آخر تحديث الآن في البنوك",
      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxOeUF6Um9IS0ZiOFFoX1Q2VjFNeGtaSDd0UFA3bndaWGtvQVVMRXYxOE51WWJpVGw4M2QtTEUzVlpicTJOQlJWUEI3RUplWEFCNjltMG9NM2lVa0w2UkxoYTdUUm5USjJzbi1pSW5MT1hpSkNiSlpPbUNrTnFBeWwyRUVLanZ1LWNEb250TXB3WlpUU2JTTzc1NzVNQU9NRmh2R0F1ZFFBR0paZTNYT1dOenhpYTBHS3gxaERoRGRuNVJUci1jTEdlZDBRMlNOZTd1ejdEajI2WWVTaDlyUTlGU1dTNzVVeVZNbHNmUGw5Q1ZOMkZ6eExaS2g4eVpaeEozbmYyOVFmV3RBSmtaOU5tWWl1UzZZUnk3OHpaSjgxOTNfWGhQbHhhZ3pkWkQwOUo1QlRnWmxsZlRwQ2hvaXAyRmNRTTdSOVFGYnNGRXREVVVVaHNEYVpfYXc1VllOTThPdWItdzFCMlVLSmtjQmhxaTVUd1VQemlfR1BrSXdfYnRNemFtVkdvNGtvWlYxZERMX0owRU1XWFRJTV8tRkpFWVJSNnVXZV9LVkkzMzJOQWg1LVhNaTFHWWd2T1pOLTVpZkMwTmRJMXZWWGtFUVZzZw?oc=5",
@@ -2641,14 +2646,6 @@
      "time": "2026-12-25T01:00:00.000Z",
      "seen": "2026-12-25T01:05:30.462Z",
      "impact": "يوفر استقرار عيار 21 عند 5605 جنيهات مرجعية سعرية واضحة للمواطنين والمستثمرين المهتمين بأسواق الذهب المحلية."
-    },
-    {
-     "title": "استقرار سعر الدولار مقابل الجنيه فى بنوك مصر",
-     "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxOMzJfaWpBNTJWOVRqTC1zM2o0dTBnc1NOemJobFl3Q1k4WnJjUkJKUjhXaHRHWUxlTy1DSWFQNWpwUE9wUzBBSGZkc1NWcHRvS2dwd1E2WDNRc2VLNTc1Mk9ZXy16aTV4THJ3OE0wcWFSa0trTi0zNVJweTdLSWNyalNTeW9GWXNBX1hEWmJuVm9BNzZsanA5ci1sMDBUZDc2c3dzUU9DQl9GdzdWODAwWDZpVE52VFJiMC1seEJ4UEVrNWJWSUhBXzhSVFNUdi16bVUwMDZLcTRpNjFSOVVMbVhVUm5qV1BsanhzX01VS0h6TE55SHFmQnlwQnA0M2xybFI2TmJnUGVHSEQxM0ZCVzE0N1YxdjlZNW9rYUswTW1aYldMZklod1RpbFJMamR0UnQ5NE9nQnB4emNNRXN1ZWg1YkhQSUVVNTVCdU5MTjNIc3FQRnUta19CWVpYWHZIQms3ZXVrVUZVVkgxcVNvYVRjYUZ2cGVCc2RkOFN3ZE1aMTBDcTFuc0pDVWvSAYcDQVVfeXFMT1ZLSjZSaWRlbzNhVFc3bmt4U2Z3Zmk3Rk9TdkZfTGFzcE9sUnJNZ3JVUVc0d1gzUXdvTThoUjFROHdWbjI4Q0FSdTdxdHVpaGtlNS1NYXhCUmpINjNfMXlKQWRfc19oTXJQcjcwS2U4aHNBMTRQeXVvU01sVkJNcWJVYWJWb2s4WjJvYzBoZzBtbWNJOE52aGxiVngxdUpXWkQ4SUZNa0pCcHREWWhYa2lKUXptZm1lNWJObHJCSk9ROS1SQTFiemE2MVBvVmtOck5xZXB3QU1fRVRtbTlzUjJCdkZ3Mm9MTmdTbGM2MFBuelJJSEpqQ1NsOTYwVGdYOFQ2NlFWZ2VnR0piMmxwY0tSRmNYWGdUZjUxZE83Qnk0T2NGb1VBOWhtV3B2WnA0eXRlSU9ZQXJtVkMtV2lBM01RRXFSdE5mRVI5dVRSWTRZYnc0N1FFUE1ZcDhXbjh3MDdtWHJ1bDI1cUlRU0tyenFXeFNOcWNDeW9MRmNXdVVzLUtpTE5QTQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-25T00:00:00.000Z",
-     "seen": "2026-12-25T00:25:30.641Z",
-     "impact": "يؤثر استقرار سعر الدولار في البنوك على تسعير السلع المستوردة والتخطيط المالي للشركات داخل مصر."
     },
     {
      "title": "الرئيس الفرنسي يطلب من نظيره الإيراني وضع \"حد للأعمال العدائية\"، وبزشكيان يقول إن طهران لا ترغب في الحرب",
@@ -3048,6 +3045,13 @@
      "seen": "2026-12-25T02:45:31.170Z"
     },
     {
+     "title": "سوريا: مقتل 3 أشخاص وإصابة 7 آخرين بانفجار سيارة في منطقة المزة بدمشق",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261225-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AF%D9%85%D8%B4%D9%82-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%B2%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D8%AC%D8%B1%D8%AD%D9%89-%D8%AA%D8%AD%D9%82%D9%8A%D9%82",
+     "source": "فرانس 24",
+     "time": "2026-12-25T02:20:48.000Z",
+     "seen": "2026-12-25T03:05:31.143Z"
+    },
+    {
      "title": "أفغانستان تعلن قصف موقع استخباراتي.. وباكستان \"تسخر\"",
      "url": "https://www.skynewsarabia.com/world/1913464-%D8%A3%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D9%82%D8%B5%D9%81-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D9%88%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%B3%D8%AE%D8%B1",
      "source": "سكاي نيوز عربية",
@@ -3077,11 +3081,11 @@
      "impact": "يؤثر استهداف منشآت الطاقة إقليمياً على أسعار الوقود العالمية وما قد يتبعه من تأثيرات اقتصادية محتملة."
     },
     {
-     "title": "البابا ليون يدعو خلال قداس عيد الميلاد إلى الوحدة في عالم مضطرب",
-     "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261224-%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%D8%A7-%D9%84%D9%8A%D9%88%D9%86-%D9%8A%D8%AF%D8%B9%D9%88-%D8%AE%D9%84%D8%A7%D9%84-%D9%82%D8%AF%D8%A7%D8%B3-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9-%D9%81%D9%8A-%D8%B9%D8%A7%D9%84%D9%85-%D9%85%D8%B6%D8%B7%D8%B1%D8%A8",
-     "source": "فرانس 24",
-     "time": "2026-12-24T23:31:27.000Z",
-     "seen": "2026-12-24T23:43:27.654Z"
+     "title": "«سأدمرك»... تفاصيل مواجهة حادة بين راتكليف وبولتي داخل منتجع ترمب",
+     "url": "https://news.google.com/rss/articles/CBMinAVBVV95cUxPWDdMR1NwcVNpeWtkbEQ5NXZFUnZtZ2Z6dWl0LTFYbFY0ZC1qc0FTc3NQQWxiVHdXS1hDT18teWF6WWZBbDdMV0U3Y0ZHZXpjNmY4cC1QeVRWek1RWFhESkFlU2dfQzBfVXpnUk50ajF5Wkt6T1BtWXRhdnYwSVpEUTdhaG5sdW9yN2xNTk83bEVYTUc2ZEVqTm1BV3Z3ZkRydDU1d1RmTFV1dUhXVndlNUJ5cVc3Z0NIWW53dVI5bXd0WkJvX2VUY1YtTWMyWURObGY5QmlYRUdIV2stSzY0bTNVUnNqRWw4S1V0c0c0NWR3OXMzb292c253LVVVZUxVc25VYU44aWNUZlQzcmcta0RSdzVsQ0JKVXBKT2t1bk81WDh4YTd1N0RWWkR6djVBdTc0dWlycFJ4Ui1iSjVVY1l0bnNiRzJsS1ZtRlY0ZmVNdmdPakM1VUJFNU5Ya2lmWEVhX1VOTUhnZkZKZ2ctRVc0dFNfYk5RODRMUFpRVGNvRDZyVU5EZUIxSkpSRjFGTERGSHpPRFZIczJhS1paQ21UZlFhdlRBSzYxdjdqZjczUlhlSkVyVGs0eWtQYlFsLWF4Nm5vb3JUV2otVnZfODc5cHVtQ0Y5M0dMQWF0bkpMbnRUWkVJa3hHNWloNUttd0hfMUhkVlVOLVNHR2E0ZHZ0LWYyMmhSZ2FGcTZxbmE3VG5wd3o0cmM4RlI1a0FiYmN2OV84OGVhR1pJUjhUTDdXdjI3TkIzU2U2RHkwU0pvZHB1N0s0RkJaajZOekdhU01VUmZ3dUlUcXhzWDhINHRRVGZfcHNPdm4tNV9kbXFkdm5tX1ZfeUlGdm1Ga1B5cFhoclB0b3lDQ2V0NUlvY0c1THVGaHN6R1k4ZQ?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-24T23:43:12.000Z",
+     "seen": "2026-12-25T03:05:31.143Z"
     },
     {
      "title": "ترامب يعلّق على تقرير عن \"مسيّرات إيرانية تعمل برقائق إنفيديا\"",
@@ -3124,13 +3128,6 @@
      "source": "الجزيرة",
      "time": "2026-12-24T21:41:58.000Z",
      "seen": "2026-12-25T01:05:30.462Z"
-    },
-    {
-     "title": "كواليس جديدة عن خطة نتنياهو لمهاجمة إيران في الساعات الأخيرة من منصبه",
-     "url": "https://arabic.euronews.com/2026/12/24/netanyahu-israel-iran-eisenkot-trump-zamir-knesset",
-     "source": "يورونيوز",
-     "time": "2026-12-24T21:30:57.000Z",
-     "seen": "2026-12-24T21:33:28.083Z"
     }
    ]
   },
@@ -3165,6 +3162,13 @@
      "source": "BBC عربي",
      "time": "2026-12-24T21:11:13.000Z",
      "seen": "2026-12-24T21:13:27.962Z"
+    },
+    {
+     "title": "حروب بلا ملاجئ.. هل يواجه العالم لحظة أوبنهايمر أخرى؟",
+     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNTHRXVHNXbHpRZGYwUzVrYVUzRkNULV9EbGpjNXJVNFV3ZVhFRExMWGNYbTk0blc2ZUdlbldnUEV6dk9IdkNoaGxKN3MwZnptRmNhaEtiMmxkUlEyZWo0QUxkQ25hdXdJcDlQOFJ4VG5kN2R3dmhaQ2o1dTA5X2hZY0Y1NGZiLU16akxYYWxLUU8wR01mRDFJcEJjOUdueHNLQlFWR0kwaXgtUE8tQUVxQWl4VEFidHJCbi14YTQ5YnhJUUsxSWJpeXkzRXM3bFVPOW1TQ3RjcWx5RWwwLXZUZHhJTnF4ZWNZcjAzZENoQUpqR09UTzROMDF3YV96bDNaR2xHakJHMXlZOHRuZ2xGYkQzb2lnelYtWW9vbUhfRFZfTXp5bEpzb1JxdmRJZTVjczQ4d3YwbTl2LXVSMUdmWkowMFg3QUtQSFE?oc=5",
+     "source": "الجزيرة نت",
+     "time": "2026-12-24T20:52:19.000Z",
+     "seen": "2026-12-25T03:05:31.143Z"
     },
     {
      "title": "الخريجون الدوليون من الجامعات الأمريكية يواجهون مستقبلاً غامضاً في الولايات المتحدة",
@@ -3230,13 +3234,6 @@
      "source": "عرب هاردوير",
      "time": "2026-12-24T17:57:16.000Z",
      "seen": "2026-12-24T19:43:28.135Z"
-    },
-    {
-     "title": "هل وقعت في حب \"شات جي بي تي\"؟ علامات تكشف تعلقك العاطفي بالذكاء الاصطناعي",
-     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPV25MVEI0NkVnNDRCNG9OdWl3dVQ0TjVEWWVRaFMyYk1OMHZCQTFlQVJVWk96Y1RPWnFqRTE5aFlJdEt2ajFsa3FEQ0IxbkpWYU9ob2lxNHU1ZUpUSEhmdEVBbmxzLVBUcTdDVU1uaHBxcmxDVF9DRkpZUmJiOTFTRV9hYmJ6RG4wZFotMXJmNlhsUDNvU2xvYktMczNhMnJ3TDhJeThrZFl1aF9MQkY2N3dYTEsyY1B3cEZqTG4tVVN0Zkk0YWpBOXpLY2J4ZVlDUWc4NFJKaWhWdUEzV2x6UTF3akJCWGlIQWNVa2hmc0pHZ2hFZDZETGl3S0R0NWJHc1pRaDBLQkU4Ylg2eG1LNUJraUpfRU9PbThVNVVrYjBDdlQ5VmdsTXNMdllJR0xlLV9LazhqZGNfLUtXZDNmX1JhNTFDLVhqZ1E3UWFKR2xZM000Y0VpR09B?oc=5",
-     "source": "الجزيرة نت",
-     "time": "2026-12-24T16:53:12.000Z",
-     "seen": "2026-12-24T20:43:27.800Z"
     }
    ]
   },
@@ -3363,10 +3360,5 @@
    "error": "HTTP 403"
   }
  ],
- "marketErrors": [
-  "eurusd: HTTP 429",
-  "sp500: HTTP 429",
-  "brent: HTTP 429",
-  "egx30: HTTP 429"
- ]
+ "marketErrors": []
 }
