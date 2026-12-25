@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:41:34.073Z",
+ "updated": "2026-12-25T17:51:33.566Z",
  "minute": [
   "تضمنت العناوين تحديثات اقتصادية في مصر شملت أسعار الدولار والريال القطري والذهب ومستويات سيولة أسهم العقارات بالبورصة.",
   "كما أُعلن عن خطط لطرح 100 ألف وحدة سكنية جديدة بحلول يناير 2027 إلى جانب متابعة أثر انهيارات وتشققات العقارات بمحافظات مختلفة.",
@@ -10,7 +10,9 @@
   "at": "2026-12-25T17:31:33.385Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 9
+  "impacts": 9,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-25T17:51:33.566Z"
  },
  "markets": [
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49338,
-   "change": 0.31,
-   "asOf": "2026-12-25T17:41:49.000Z",
+   "value": 49367,
+   "change": 0.37,
+   "asOf": "2026-12-25T17:52:07.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -244,8 +246,7 @@
   },
   "sources": [
    "القاهرة 24",
-   "بانكير",
-   "alamalmal"
+   "بانكير"
   ],
   "auto": true,
   "items": [
@@ -281,7 +282,7 @@
     "ar": "دقيق معبأ",
     "en": "Flour (packed)",
     "unit": "kg",
-    "price": 28,
+    "price": 27.62,
     "basket": 2,
     "asOf": "2026-12-25"
    },
@@ -1619,7 +1620,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-25T17:21:33.485Z",
+  "at": "2026-12-25T17:51:33.566Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2510,19 +2511,19 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-25T15:51:03.847Z",
-   "articles": 3,
+   "at": "2026-12-25T17:52:09.712Z",
+   "articles": 2,
    "items": 8,
-   "changed": 0
+   "changed": 1
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-25T15:51:06.428Z",
-   "headlines": 7
+   "at": "2026-12-25T17:52:13.029Z",
+   "headlines": 6
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-25T17:21:33.485Z",
+   "at": "2026-12-25T17:51:33.566Z",
    "arabic": 53,
    "total": 205,
    "errors": []
@@ -2533,6 +2534,34 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "بعد 30 عامًا.. معلق إنجليزي شهير يكشف تفاصيل اتهام أليكس فيرجسون له بتسريب أسرار مانشستر يونايتد",
+     "url": "https://www.cairo24.com/2553923",
+     "source": "القاهرة 24",
+     "time": "2026-12-25T18:51:01.000Z",
+     "seen": "2026-12-25T17:51:33.566Z"
+    },
+    {
+     "title": "تعطل إصلاح نظام التبريد بمحطة الفضاء الدولية خلال مهمة سير في الفضاء ليلة عيد الميلاد",
+     "url": "https://www.cairo24.com/2553922",
+     "source": "القاهرة 24",
+     "time": "2026-12-25T18:48:14.000Z",
+     "seen": "2026-12-25T17:51:33.566Z"
+    },
+    {
+     "title": "أبرزها بيراميدز أمام الزمالك، مواعيد مباريات الجولة 13 بالدوري المصري",
+     "url": "https://www.vetogate.com/5798820",
+     "source": "فيتو",
+     "time": "2026-12-25T18:46:00.000Z",
+     "seen": "2026-12-25T17:51:33.566Z"
+    },
+    {
+     "title": "بقيادة محافظ الفيوم.. نجاح «فيوم الخير» في مرحلتيها.. 55 ألفًا و899 مستفيدًا و563 شكوى بـ14 قرية",
+     "url": "https://www.cairo24.com/2553913",
+     "source": "القاهرة 24",
+     "time": "2026-12-25T18:44:03.000Z",
+     "seen": "2026-12-25T17:51:33.566Z"
+    },
     {
      "title": "شبكة عالمية تتوقع مواجهة برشلونة وريال مدريد في نهائي دوري أبطال أوروبا",
      "url": "https://www.vetogate.com/5798817",
@@ -2548,53 +2577,25 @@
      "seen": "2026-12-25T17:41:34.073Z"
     },
     {
-     "title": "رافينيا: أستطيع تحطيم رقم ميسي التاريخي في الدوري الإسباني",
-     "url": "https://www.cairo24.com/2553917",
-     "source": "القاهرة 24",
-     "time": "2026-12-25T18:37:44.000Z",
-     "seen": "2026-12-25T17:41:34.073Z"
-    },
-    {
-     "title": "الخارجية الكويتية: ندين الاعتداءات التي شنتها جماعات مسلحة من الأراضي العراقية على البلاد",
-     "url": "https://www.cairo24.com/2553916",
-     "source": "القاهرة 24",
-     "time": "2026-12-25T18:33:24.000Z",
-     "seen": "2026-12-25T17:41:34.073Z"
-    },
-    {
-     "title": "نادي فينورد الهولندي يكشف حقيقة اهتمامه بالتعاقد مع إبراهيم عادل| خاص",
-     "url": "https://www.cairo24.com/2553914",
-     "source": "القاهرة 24",
-     "time": "2026-12-25T18:30:23.000Z",
-     "seen": "2026-12-25T17:31:33.385Z"
-    },
-    {
-     "title": "حكيم يحيي حفلا غنائيا في أبو ظبي يوم 29 يناير",
-     "url": "https://www.vetogate.com/5798746",
-     "source": "فيتو",
-     "time": "2026-12-25T18:27:55.000Z",
-     "seen": "2026-12-25T17:31:33.385Z"
-    },
-    {
-     "title": "جريشة: لجنة الحكام فقدت مصداقيتها.. وأطالب بإعادة تشكيلها ومنع مسؤوليها من الظهور الإعلامي",
-     "url": "https://www.elbalad.news/7231710",
+     "title": "محافظ أسيوط: دعم مزارعي القمح وتكثيف الإرشاد الزراعي لزيادة الإنتاجية خلال الموسم الشتوي",
+     "url": "https://www.elbalad.news/7231714",
      "source": "صدى البلد",
-     "time": "2026-12-25T17:39:45.000Z",
-     "seen": "2026-12-25T17:41:34.073Z"
+     "time": "2026-12-25T17:51:13.000Z",
+     "seen": "2026-12-25T17:51:33.566Z"
     },
     {
-     "title": "محافظة البحيرة: ضبط 3.6 طن مواد غذائية فاسدة ومنتهية الصلاحية ومجهولة المصدر",
-     "url": "https://www.elbalad.news/7231690",
+     "title": "رفع 1200 طن مخلفات من نفقي الفكهانية والريس بالعمرانية وبولاق الدكرور",
+     "url": "https://www.elbalad.news/7231718",
      "source": "صدى البلد",
-     "time": "2026-12-25T17:39:01.000Z",
-     "seen": "2026-12-25T17:41:34.073Z"
+     "time": "2026-12-25T17:50:29.000Z",
+     "seen": "2026-12-25T17:51:33.566Z"
     },
     {
-     "title": "محافظ القاهرة يعلن استكمال تطوير مصر الجديدة وتشكيل اتحاد شاغلين للحفاظ على مظهر الكوربة",
-     "url": "https://www.elbalad.news/7231704",
+     "title": "وزارة الاستثمار: 112 منتجًا تفتح باب التصدير أمام 99 مُصدرًا جديدًا",
+     "url": "https://www.elbalad.news/7231717",
      "source": "صدى البلد",
-     "time": "2026-12-25T17:38:40.000Z",
-     "seen": "2026-12-25T17:41:34.073Z"
+     "time": "2026-12-25T17:49:43.000Z",
+     "seen": "2026-12-25T17:51:33.566Z"
     },
     {
      "title": "مجلس الوزراء يستعرض أبرز أنشطة رئيس مجلس الوزراء هذا الأسبوع",
@@ -2637,6 +2638,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "الجيش السوداني يُعلن صد هجمات من قوات الدعم السريع انطلاقاً من إثيوبيا، ومصر تدين انتهاك حدود السودان",
+     "url": "https://www.bbc.com/arabic/articles/cq3ddxedp22ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-25T17:46:55.000Z",
+     "seen": "2026-12-25T16:10:58.125Z"
+    },
     {
      "title": "سعر الذهب اليوم في مصر يعود للانخفاض بحلول التعاملات المسائية",
      "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxPV1FPX2d1cWlYWS1wTTlvUU1tbHJCS1VXRFlycW1ac1lkX2U0MXd0RlJNUmVvaHBsbFIxc3RsaUNRU09Ndm5oNUNmS1dPT1V3eXQtV2NXZnlkRi1lczQ1QkRBNGdLZy10NERKLWgtRWJYdWRqellmeTNXUl9oYmpGQ0R4cjd1bHEzWHQtdXFKZ3gyVjhhLXFrYTNrekJHSnBLVUQ2ZUMwUEhZRG43cWI3VkY1X0RFSFg4TWJqOVh2SlV3aXZIZVdQWnhuZks1UzBUSkVWN285ajFsT1Uwa2lqdkRfdWs1X2prbHJXamw3bGxuNXk3VHEzTkFQSFJGQkllbE9sSEVQZ3ZmMVdLZXpXWWIydFVqd2NCNHhia2JWTWNBaENBeVhnbG05RUVZTUJLMVZ6Q0F4Mm1Fa2VYTGcxZ2FkbXZiR3dvSno3MVZmbWFKdHU3elFwdTRhSFdkTHg1aUt5ZEJtc2haT3dFRU1JTXdlYktiMEgzUndDaGdLN1RlaUsyakZVMUk2bk03c3h6UFNrOWRzMFFQcHZNckRYblZQSENieXpibEZmdVNiRFNFenJudHpRaUltSnJfOUpEMkJwN0c1R05XT011MW5Qa0xDQ3hpdW5weER3alVlSUFWOXVBS0FFVDMyQm0zYXVHQXc5QnpHaDNFdGVKd2plUTNDMGI4Q3psTnNKc19XdndkMlNZRGhiUk8tbm9obHk4NzRqaNIBqgRBVV95cUxPd1FXRmw1ZVZlUDNGVEYyNnBESG5yYXVaOTJKTmRTaHhNaE9qaE40LW5kd0FmT3JhdXY0dG1CNVJVcE9fUFRHSXhCZkVJNTFEd2lyTDBkYzZYb2lLbUhpRHB1R3lMaWs3OVVUbUo5LXdhRDlwUGxILUF0V0RVbTFOVkNRVUFPVUdGNU9MR2FVRlBYd0dlQ01Edl9YVUR0NGdzN1lmbzRNajE3N3FVOXRSWVZ2LThONHUzSVRBVzlyWkM0UElmMFpIRE84M3VDUlNBMGxCd0pjRnBwNkJYWHZ5NG5YVnR6SWlJWXc5UUlXUHA0LVdOZUtXOC1QbjQydDltNUlIMHc4M1pIMmJ3SFFJcXlMWU81eHdqeTBrTC1TS3p1czVJWk5ULUxNSlpjRV9pdVhrcWpOZDFyRjZvaTlPbnBWV19aRlRpZTA3dkQ1bUhvcUdlMVlwdVpHUHVJaVpkSlhONG9OUUhkRkNQYVNMLV9sVzBBRHQtM2d6Uy1GSG1OZVNWbFZSNmJwOW9qNHlLMk44NHZ4bmhVejBOTi1GZHlNeFVaVGVnYXMxdTg0U05IMXZ2TngxZTRydlM0cjdFZmljb1BFZWxyZDBRMEl3RTNmUC01bzdJU0R6ajBjX1BFR3MxZ1VLRmN5SGRwVGhwVUhFbTF3M1EtQkJDRTdxMFpQUGd1UVhBVXNhNWMyLWVTeWxReEtZZzFtSHQ5ZzhWYUVWdENyb3V5Zw?oc=5",
@@ -2706,13 +2714,6 @@
      "time": "2026-12-25T16:11:11.000Z",
      "seen": "2026-12-25T16:20:57.517Z",
      "impact": "يهم المهتمين بالادخار والاستثمار في الذهب معرفة منحنى الأسعار بعد تسجيل الجنيه الذهب خسارة أسبوعية بنحو 1400 جنيه."
-    },
-    {
-     "title": "الجيش السوداني يُعلن صد هجمات من قوات الدعم السريع انطلاقاً من إثيوبيا، ومصر تدين انتهاك حدود السودان",
-     "url": "https://www.bbc.com/arabic/articles/cq3ddxedp22ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-25T16:09:06.000Z",
-     "seen": "2026-12-25T16:10:58.125Z"
     },
     {
      "title": "سعر الجنيه الإسترليني اليوم في البنوك المصرية.. 68.76 جنيه أعلى سعر للشراء",
@@ -2993,7 +2994,7 @@
      "title": "خمس جوائز في دورتين.. الدكتور حميد الرجوي يتوج بجائزة «أفضل شخصية قيادية في تطوير القطاع العقاري لعام 2026» في دبي",
      "url": "https://news.google.com/rss/articles/CBMingZBVV95cUxOUGM2WjRnVi1VOGpxTVFFbE1VTjBzNlllemtKUWptbmlJcTB3ZG1TenlzR1lKbTdQUW4zVWxzaGNjalBVNV9IRjdoaHBtOGh4WE5aWjh3QUp0VFNmTVI1OTZEZU1VcDhNNVdWWG1Ld2xWSDJMcXptdlhQbVVPWWFXeGx1R1c4NlVfYU1oZXZ0N2x0bnNseEdVLUp5ZXNrQXVCU0lhMThaV25aNHhtckdWNUF2Z1FFMHF3MW85QjY3YUhvVDZuYU9IYTZDMWRYZjFmeEY3aVAwaEduSVZkWjRlLWdSU3ZmN0pxMnZtMW1KT0pSdUlCRkZfX3RMSkwxNGJKV2J4MkgycEJ2cGRRSzFTUmlvSmYxNEdpc2JGN3IyWk5WbjUxX0t0NFdGaWVnRk9kcnpYRnVGZXpJd2dMaGk2SE9OX01IcTZNdTUzWExXQ3czZEMwZmZlaTlxNkV1dU1UZDVOV2NrNXNNOExZZ2tGZU51SmE2MnVlQUV2Vmp3d0hHdTREZWlqajZwWnVyakFiNXA0YlA2Zlo2SkFramVpYUM0dmFvb2xKVjZfR0dBeUFjdEVEOTJYa1VHd2FNTWt4bzZJMEFJMnZkZXotbGxWWVJiVFc4UTEwdmoxcHpDdm95eXlXeFhhUHdZZmhmUDNqNkJCSzAyWjV5WUM0cnJwMHF1MVA4YnZzbEpfTXRkR1I5c3BHcDRoLXZKc09pNl9ETXpBb1FwRDUzODBkZlRvZmt2V1B6Sm0yYUNSVE9xemFtWjZJWlRDY3pZMWNpY1BZS0RET29VYzQyMUpDQjJYN25UY1d6bGtwSzZaWTVhX19ralRJS0l2OF9HOVFIMndoTTFrTkFheElhWnFDQ0xyX1QxZFJRUjZNWmxiOXphcTdrblZJNDJqdHgwWFlPbHJsTFpleHptbmZsR2l0czlMUjFrdkRxcmNBVW50NF9CY3hQd3I4dm0wWGxuQUUwTGlIaXU3QjQ0Q2xiSm5QZW03bUs0cFV4d2NMb3IzU015ano1emJWX0Q4bURKMkRxNFB0M3I3WHJHYWhpVXhNM3c?oc=5",
      "source": "جريدة إسكان مصر",
-     "time": "2026-12-25T11:42:21.000Z",
+     "time": "2026-12-25T11:43:13.000Z",
      "seen": "2026-12-25T11:50:58.268Z"
     },
     {
@@ -3070,11 +3071,32 @@
    "title": "العالم",
    "items": [
     {
+     "title": "كوريا الجنوبية.. تصادم ناقلتين يتسبب بتسرب نفطي",
+     "url": "https://www.skynewsarabia.com/world/1913705-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B5%D8%A7%D8%AF%D9%85-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A%D9%86-%D9%8A%D8%AA%D8%B3%D8%A8%D8%A8-%D8%A8%D8%AA%D8%B3%D8%B1%D8%A8-%D9%86%D9%81%D8%B7%D9%8A",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-25T17:50:40.000Z",
+     "seen": "2026-12-25T17:51:33.566Z"
+    },
+    {
+     "title": "بعد سنوات.. إسرائيل تكشف ملابسات مقتل جندي في غزة",
+     "url": "https://www.skynewsarabia.com/middle-east/1913650-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D9%84%D8%A7%D8%A8%D8%B3%D8%A7%D8%AA-%D9%85%D9%82%D8%AA%D9%84-%D8%AC%D9%86%D8%AF%D9%8A-%D8%BA%D8%B2%D8%A9",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-25T17:46:27.000Z",
+     "seen": "2026-12-25T17:51:33.566Z"
+    },
+    {
      "title": "وسط تبادل الاتهامات بانتهاكها.. هدنة عيد الميلاد بين روسيا وأوكرانيا تقترب من نهايتها",
      "url": "https://arabic.euronews.com/2026/12/25/russia-rejects-christmas-truce-extension-ukraine-kyiv-europe",
      "source": "يورونيوز",
      "time": "2026-12-25T17:30:31.000Z",
      "seen": "2026-12-25T17:31:33.385Z"
+    },
+    {
+     "title": "البابا يصلي من أجل الضحايا المدنيين في غزة والسودان وأوكرانيا",
+     "url": "https://www.dw.com/ar/البابا-يصلي-من-أجل-الضحايا-المدنيين-في-غزة-والسودان-وأوكرانيا/a-80296275?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-25T17:28:00.000Z",
+     "seen": "2026-12-25T17:51:33.566Z"
     },
     {
      "title": "محمد بن سلمان يؤدي الصلاة على مشاعل بنت عبد العزيز",
@@ -3102,13 +3124,6 @@
      "url": "https://arabic.euronews.com/2026/12/25/israel-us-embassy-palestinian-territories-huckabee-trump-jerusalem",
      "source": "يورونيوز",
      "time": "2026-12-25T17:00:20.000Z",
-     "seen": "2026-12-25T17:01:33.665Z"
-    },
-    {
-     "title": "الكويت: هجمات المسيرات على أراضينا الخميس انطلقت من العراق",
-     "url": "https://www.skynewsarabia.com/middle-east/1913707-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D8%A7%D9%86%D8%B7%D9%84%D9%82%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-25T16:54:05.000Z",
      "seen": "2026-12-25T17:01:33.665Z"
     },
     {
@@ -3140,13 +3155,6 @@
      "seen": "2026-12-25T16:40:58.261Z"
     },
     {
-     "title": "واشنطن: هدنة عيد الميلاد بين روسيا وأوكرانيا لا تزال صامدة",
-     "url": "https://www.skynewsarabia.com/world/1913691-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B2%D8%A7%D9%84-%D8%B5%D8%A7%D9%85%D8%AF%D8%A9",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-25T16:08:44.000Z",
-     "seen": "2026-12-25T16:10:58.125Z"
-    },
-    {
      "title": "عاصفة قوية تشل حركة الطيران الأمريكي وتحذيرات من استمرارها حتى عيد الميلاد",
      "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261225-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D9%82%D9%88%D9%8A%D8%A9-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%85%D9%86%D8%A7%D8%AE-%D8%B3%D9%81%D8%B1",
      "source": "فرانس 24",
@@ -3159,13 +3167,6 @@
      "source": "DW عربية",
      "time": "2026-12-25T16:03:00.000Z",
      "seen": "2026-12-25T16:10:58.125Z"
-    },
-    {
-     "title": "\"تصعيد له تداعيات خطيرة\".. مصر تعلّق على عبور عناصر من \"الدعم السريع\" إلى السودان عبر منفذ حدودي إثيوبي",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/25/egypt-comments-e-crossing-rapid-support-elements-sudan-ethiopia",
-     "source": "CNN بالعربية",
-     "time": "2026-12-25T15:55:58.000Z",
-     "seen": "2026-12-25T16:00:57.622Z"
     }
    ]
   },
@@ -3290,6 +3291,13 @@
      "seen": "2026-12-25T17:21:33.485Z"
     },
     {
+     "title": "كولر: لم أتلق عرضا من الأهلي.. ويجب أن أشعر بالحماس لخوض التجربة",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15QjU5RTJ5ZlF4dV85SXpYZmNjQkVxMXVTcGNqOHJDLXRQYXpzOWxJZXJWZ0llT0s1QWQxZ2x2SndFSGQ5NFZYQXFEWHpzZ29W0gH2A0FVX3lxTE1Oc2ZVbDI3ZG9IRnE4MHl4ODZkRzg4aHFjNTE2ZkpXNW1sZEdURU5nNDBCb2F1TllfQWIyV0lET3dEQUxFRjQzQ1RLTXdzdTZtei1uR1pRMTktcG5nOXFOb2p6Vl9HVFBqd21STmUtVW9sVWliZmlqVkIxMTVvcl9JRVl5bFRWNHRiQVR1a25JRTVQLUthczlaWV96NGxXNTZqLTZseXhDNkZOMzVHamkyX2VmRWpYZW56Z2l4b2tpRlI4b0RDYXl0YjNWUF8wUGtvWlo1cm81SF9EQUFKbjU3WG1LeXJjVDYtdzRNdW4xaFVzUWdCbWpNQUJicTRsbURVMDBPSFAwaGVHb2t3UHhEeUEzeTdiZ0lKVlJFdDU1UjhyVHp1MEZQblpNa1FmT3VhU25EdXZsdjVoRXFSU0VxMVl1bHp5aGpFRV9fQlRWWVNxbXNsZ2ZFaGFJU3BxZTU5RTk4VzRuM1pENVJuZWZYOVB4RDRtbmdiOW9oMllwSC1GX21sOXNxZjlCQjFQdnR6YzVaZF9uSXVwX3VOUHRrd1BlQWdFenFHWU1MSmlJQTRKN2FPemVCRWhablVzcGpZU3RVa2ZrM1JEN3VIMDBWaUVqOXJVemFwX1Q5Q0NsaktKcU9kQ1B6YnNqeHlYQVZNc1QteUE?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-25T15:55:00.000Z",
+     "seen": "2026-12-25T17:51:33.566Z"
+    },
+    {
      "title": "تقارير: 500 ألف دولار تفصل إمام عاشور عن الانتقال إلى التعاون السعودى",
      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQNGxUXzVNb19yRGVGa0xQekhiU1R1anhudmxnb1UzMUZYSXVTQmVMYUl3ZVdNcEdpQmFVLVROSExFd0lyTE9IVWpUZFBKUVR6b0c0M1RzMWdKdW9iRmFpUjV3SzNxN3VVWE5Ha0JuNkhFRHhKOUlnXzZWR1dkUXUtUlp6WVVQTWg2LTlrNmQwcWtIdjZSRldOU0JlT0R4cmUzVHIwNnVzZGFSZUI0dlhBU1VZRTQ0WlR5cmlCaFBnRWpERFpvZHJQZDVkOWYwSkItZ1JVRmNPRDB1RXpCenoxYTNvVWN2NDBlMnFTVlY2TkVyT25TNXJOLWtyNU1VTm1SSUtzU1hKZ3dIa0ZsempXQmVPT05VTy1ydTBiZVRRcDBhMnhXeTFEVGJNaV9FUEh1UThEU2pQNnE2V0kxOE1qYmMxdlNyT2I5a1FUQUFRLW91Y1I2SVVtaElQLVRKdWo1cWpJUmRZWmtQblJrRTgxdUlnYllGY3RjdGJ6OENmcFc4aVp5eU5FQzZkZUZoQXJXQjN1a2pUcGNfSmdsQUFIV1plYUFteFBvQTVV?oc=5",
      "source": "اليوم السابع",
@@ -3339,25 +3347,18 @@
      "seen": "2026-12-25T17:11:34.108Z"
     },
     {
+     "title": "ترتيب الدوري المصري بعد تعادل الأهلي وسيراميكا.. بيراميدز يحافظ على الصدارة",
+     "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNSWpMQlJXeTluLUJDWXZEWm5DejdoMlBYZ3dOTks4MExPQU44RWlvNGFMb0pnTHZwejV2cEMzWmRFNmk3Yk1ZWXo4V0pfZmVLcGs4M0RfeFNaOVBSUy1XZDk1aHY5LUM2dGZyb3dQd1Nqb3pDVDEzUkJRSW1LeDlPYW0wdHhMaVhHSEFhbHVKZThSSWRURGgtNXRyNTZlNV80Z2c4UVFHelpibFZXcWhXSklRRkwzanBRUDE3Nk9vS2RZRGpBbThFTEx2TFJhRllzMEVrRC14WmtXcDF1QkJRMEN6LWVua0ZjemxjME9IVEY4ZTZmc1lxUVppaVFvTzJNMGFGLWljYTkwcEhxUk5JOW5Nd2pydHdCc3dPbWdWcnJ4ME9hT0p4UWZqMlVfdlh0TzlWSUhuNnlJMTZOOEtxT2RMX1MxaTAwbHdueWQ0aW9haGd0NFhEQUtJRHNwNTI4RlJUdktkaG1XVWZMUEs0MGtzXzE0aGYydWVuWW9BLWZqbVFOWDBUY0NEdkJqbU10a0FLbnp2Q216Y3ZJZVFodnRkNkN0eEkxM1pLYXBQWHRoRlkxMmZ6SG9Zb3B6QmFiZE1xQVl0eXhkZXhKSmhzRDBRVFV1bWMwNnlSRkkxeEVWcUZCSWV0cTI4MTdxZWpJNUV6OWU5alFzV0QyTTZZZnFHc2JPNUo2bG9IZ3VpMmZxdUxlMHlXVW14NUZIN09mOXJyN3F5NNIBogRBVV95cUxOS1NkQmhZdjdmNE5YYk9aX0VFN2w0d1ZXWkJ5cnFScks4NURnU1cxRGQ2aVltOEFCZ0FtXzJsNmZjbUZycnZPSW9wa0ZxcV9RTTVpSEpJdmRYR09ZY3lvbnEzTi1uanMtcEVTb3Z6enNhbTRPQklpSThuRmdKRG05endYZUQyVDJPdEQwZmtRSzlaSGpEMllsdG1rS25Xc0tZdkFDcGNYZFNTdGhiMVB4VzBOYTdMREhMQXd6aV8taURHUU40SE1WWWthTmpudjZPZlZQV25rel9Bc0p4QlduUmh3ZEpHVllCaWtLcGU5NWF3WHBzMXZVV2puaHZSTXFuZVVxM1dEd1h1YWgxWnNYdG8zZG9FRzdtRlA3eS1UbVRZRXdQdGw0bnpfcEE5bGdXMjQwU3dIU0NYNzgySi1Id1d4VVpnOXNPWmpHSGJwTFlSbzNkTGZoX1F6c2VKblZoRUtyRk9NMUx4Rm1FQjN6MTd4dzNSSDhEbmU0LUQ3UW52YjFUYnBMUnAyQ2RmY2hDdDhXZWZETDJER2FlZGUtbU5MblNCSkZfN0o2MXU3cHN5RGpxVW44U0hhVlVUY3JadnRtZ0tTdVVPR21UQmVUZHdObTdEVEN2dUdaZTZUQzRtQXh5RmZTVUx6RUF5QTdFV2RWMVJhVFRDQThnWlV0UVA1YWV5V016RFhhQ20zXy1wTi1ENmVuSk1QVEpjd3ZiZ3c?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-25T14:00:00.000Z",
+     "seen": "2026-12-25T17:51:33.566Z"
+    },
+    {
      "title": "\"بشرى للجماهير المصرية\".. عملاق أوروبي يستعد للتعاقد مع إبراهيم عادل",
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9seG11S05qa3pYeW1wS19KTlIzQnNLbTZMOEEyUVdGcnI2emNjWmx6dG5HWWw4ZWhEVDRYUHhUMFA4b1g0OGJSOUhR0gFPQVVfeXFMT3VTUDBBN1hISTdCUWdqLW1JS2p1V3BXVmJ4WTlTTVFqYTZVZUk5cXYyNWVfRDI4VnktZjhhdU1yTVB1VDd4dVg5Q2U3Wkhkbw?oc=5",
      "source": "بطولات",
      "time": "2026-12-25T13:41:07.000Z",
      "seen": "2026-12-25T16:40:58.261Z"
-    },
-    {
-     "title": "موعد مباراة الأهلي والاتحاد السكندري في الدوري المصري والقناة الناقلة",
-     "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNWXc3OUFjcXdjTTVEOGNiUkc4M3JtQ0RGbmJKdGJwU1B3eGpjUjNxMDdOQ2s1WThMRFVMX2YxZGZYV3A1Y3czYktJVXpRNnNIeW51eU85dW82OU5RMjFfM2V2OVNDdkRBRmQzY29WM2hVWmhTZDVUQ0UwSFBkZVhyU0JTeDBUTjUyWkhfX0piRzdQc3ZuanRPejFjNUF0NWxMczAzRHVIczlFaDc1MDR3MWpyZHN1Z1RsR1VBUGhwdWpmbXJFS0ZIZXBINHMxYks0OC1JQ2Z2OWQ1NmlQemcwU1FvelhfbG1RaUFDSV84cGQ2NFdnZEp1WV85cjlPWlByeEoydEV1OEZwV0xRcmxGQXBmYjI4RjRQclNzN3BZMjFJc2xhQlBNMGRUbk52WlY4eVg5WEFLMGJWNUFDNF9jeUhQTEpTME9GeWhmRU5YUjdhYXFwUXZDMko2cm9tQjdwN1RHb1RCRDh2Uk9XcUd6SEhsTGY4ejFKQkZhakw1Ym5uUlZvdGlnUEhfODlnNUxOR0RUUGt3a0tsNzJuOVlRenZNQmlpTll0NHdwVWNtcFJkMU5jQ29UYnlhZW1FV1NDaV9haGRwVGJUS1VneWdFbml1MU9udDdpMG8xSjdQWkdPdzh0a1lxZXVlOHB3NEs2YzhmRk0wcDZTNkRTbjFOeWhnZEhhMHc5T2QwZlI2bzdDT1U3Um1YNkZjYld6aE01ZjhmNUZOVzRmX1kwX2FZaWRLSGxkSW5ZbTNTclJXcXI3QWFrWXUw?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-25T13:40:00.000Z",
-     "seen": "2026-12-25T16:20:57.517Z"
-    },
-    {
-     "title": "في الجول يكشف سبب عدم انضمام حمد لمنتخب الشباب.. موقف ثلاثي الزمالك",
-     "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxNMlRMN1ZfY1NTV0xlcmVXaXRrc1VDNWVfSE5jVXo5VTBEb3piLUVSWWhvMnY3d0NCZmVmcjRWdF9Mcjd4eXB2QlgtTnMzNjhqT0t3X3E3d29EOUVoS3FObHZCWmVyLW50UU1wU0dXMHdCN3h0dTVPRS1PbjctNWxYRWNRZW5tb3hTTWxfQmdXZmNtb19jNjFTcFVpaHlkUUE3THZMRlprU1Q5YjJnejh6TDlOZVBXMlp6NmUwMXRwYUY1TGxBMDBiMVZ3NEVobTJLYV9sQksxVDFtSVJqVTkyT3l6SmpQYWVZOGVMV2RqWnR2YnlVZnlfa0xCaEJRV3RpaVV3cGc2dlkxa2tFVTVUbHRqcDEtOEhyaVV0VDJQM25kZHhsM1EzdFRFS05fQUFqczA1ZzNGRktiMko3MXdPcXNmb096dDBBN0MyOUJhaDZCc21haDlvTXBESDFMdGtiTXZFcU5GaWkxUXRPMm8yakRTUV82a0ItaGxoSmVCS0JELTkwOG9DYU9vTEU4TlR6M201OXpWa2pKdF94QllZWkNRU3lxcGRBd0dVSy1JdVBaSzZLMGpXN3RvUWU5YVE2bXBBU1A1NjNTQVB1RmNJdVdISjJPRmZrcU1xdXpkTV90V1NONDRXdk5fWEttMmV0QVNHX0ZjZ1cxbktyR3k3V1RPaHlFbFlpNktucHJRTmLSAZYEQVVfeXFMTS1UbXIzV25LbkZ3bGJIemZUODJ5bFQ2MWhVanJuX19DWEN5NlNYUzNWbGNoN0lwOTBCQi0xcG5RZEdDZDNVUDRiQks5am1MTkZ4XzBubUVqbXh3LXFqNkdXblFfNlhNcWQtZlh5U2hIWVoxQTdDR3psMm5yZEQ1Wm1oQnF1YVdCdDJyWnNHZzBORjZHVktQSFJha3l0dHBiRC1OeENJWDJqYTk0WVd4NTdJNTNfd1NBUWRaRHFyRHBMUWpXM1E1eTI4dUVVQndRbTkxQ1JiYWk2cWNQOV8yTUxCZHNJZEhNRjNGZUFqVlQtNnhfY1BwYzFHV1dQbXl5bHhGSFNMQWJFUDJvcFEzVkZlaU5zSHdEakhrY2dkNGh2NGNiMFN2b1JZRGFvWndkdFFjakp0Yjg5Zk1oWUtoblV1SFJYVU5ZOUJzbXk3SkFYdlI5R1pYOEptY0FFLTQ5Uzdab1ZmMjdnTGFzMy1obUJUZTRyZ05PZEVwZFV2ZzNUc0lzT1d4RVNGV3U5SkdfeUdZTkhEY05XVXRFczRUcTdtd3ZSVkduMlJPMFBjeDZVdGhfNzhzN0tJX0FHRVc3SkwteHRlLUpwUXQ0N3ZiaWFxNVAzY1A3NUI4OVBFMW84NXkxZWd6WDF0M181Zkg5NEhaM3JtU2wwWTBkT1A3V3h3WlVIQnRndmppZkR0SkhiREhudFFn?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-25T13:33:00.000Z",
-     "seen": "2026-12-25T14:20:57.928Z"
     },
     {
      "title": "تدابير إيرانية لضمان عبور سفن صينية مضيق هرمز بأمان، وماكرون يطالب طهران بإنهاء \"الأعمال العدائية\"",
@@ -3388,12 +3389,12 @@
   {
    "section": "egypt",
    "feed": "اليوم السابع",
-   "error": "The operation was aborted due to timeout"
+   "error": "no items"
   },
   {
    "section": "egypt",
    "feed": "اليوم السابع",
-   "error": "The operation was aborted due to timeout"
+   "error": "no items"
   },
   {
    "section": "tech",
