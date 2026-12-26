@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:48:05.068Z",
+ "updated": "2026-12-26T17:58:05.117Z",
  "minute": [
   "تناولت الأخبار الاقتصادية في مصر متابعة أسعار الذهب وسعر صرف الدولار بالبنوك، إلى جانب تفاصيل طرح عملة الـ2 جنيه المعدنية.",
   "شهد القطاع العقاري مناقشات برلمانية لتنظيم السوق وقياس أثر قانون التصالح، بالتزامن مع ارتفاع مبيعات العقارات وتصدر أسهمها قيم التداول.",
@@ -10,7 +10,9 @@
   "at": "2026-12-26T17:38:04.905Z",
   "model": "gemini-3.6-flash",
   "key": 5,
-  "impacts": 9
+  "impacts": 9,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-26T17:58:05.117Z"
  },
  "markets": [
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49371,
-   "change": -0.97,
-   "asOf": "2026-12-26T17:48:06.000Z",
+   "value": 49342,
+   "change": -1.03,
+   "asOf": "2026-12-26T17:59:34.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -433,6 +435,9 @@
     20813
    ],
    "vwen69": [
+    20813
+   ],
+   "1i4h3po": [
     20813
    ],
    "k3v867": [
@@ -1677,11 +1682,11 @@
     "n": 1
    }
   ],
-  "total": 383,
+  "total": 384,
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-26T17:28:04.268Z",
+  "at": "2026-12-26T17:58:05.117Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2584,7 +2589,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-26T17:28:04.268Z",
+   "at": "2026-12-26T17:58:05.117Z",
    "arabic": 53,
    "total": 205,
    "errors": []
@@ -2596,31 +2601,38 @@
    "title": "مصر",
    "items": [
     {
-     "title": "بينهما مصرية.. مصرع سيدتين وإصابة 24 شخصا جراء سقوط شظايا اعتراض صاروخ بالسعودية",
-     "url": "https://www.cairo24.com/2554377",
+     "title": "السجن 5 سنوات لمتهمين وسنتين لـ 3 بتهمة السرقة بالإكراه في سوهاج",
+     "url": "https://www.cairo24.com/2554384",
      "source": "القاهرة 24",
-     "time": "2026-12-26T18:46:46.000Z",
-     "seen": "2026-12-26T17:48:05.068Z"
+     "time": "2026-12-26T18:55:10.000Z",
+     "seen": "2026-12-26T17:58:05.117Z"
     },
     {
-     "title": "دي زيربي يوضح سبب غياب عمر مرموش عن المشاركة أمام بورنموث في الدوري الإنجليزي",
-     "url": "https://www.cairo24.com/2554376",
+     "title": "ضبط 6 أشخاص في مشاجرة بالأسلحة البيضاء بالمنوفية بسبب المزاح",
+     "url": "https://www.cairo24.com/2554383",
      "source": "القاهرة 24",
-     "time": "2026-12-26T18:44:58.000Z",
-     "seen": "2026-12-26T17:48:05.068Z"
+     "time": "2026-12-26T18:53:53.000Z",
+     "seen": "2026-12-26T17:58:05.117Z"
+    },
+    {
+     "title": "ميسي يخطط لبناء مشروع مستدام مع نادي إلدينسي الإسباني",
+     "url": "https://www.cairo24.com/2554380",
+     "source": "القاهرة 24",
+     "time": "2026-12-26T18:53:10.000Z",
+     "seen": "2026-12-26T17:58:05.117Z"
+    },
+    {
+     "title": "كواليس جديدة وراء رحيل مصطفى محمد عن كونيا سبور التركي",
+     "url": "https://www.vetogate.com/5799436",
+     "source": "فيتو",
+     "time": "2026-12-26T18:50:41.000Z",
+     "seen": "2026-12-26T17:58:05.117Z"
     },
     {
      "title": "«أنا نائب عليك وعلى حكومتك»، مواجهة بين وزير النقل ونائب بقنا بسبب محطة السكة الحديد",
      "url": "https://www.vetogate.com/5799413",
      "source": "فيتو",
      "time": "2026-12-26T18:44:02.000Z",
-     "seen": "2026-12-26T17:48:05.068Z"
-    },
-    {
-     "title": "بعثة أثرية تسجل مئات القطع المنقوشة بمقبرة بادي آمون أوبت بالأقصر.. وتكشف التشابه مع معبد حتشبسوت",
-     "url": "https://www.cairo24.com/2554378",
-     "source": "القاهرة 24",
-     "time": "2026-12-26T18:43:55.000Z",
      "seen": "2026-12-26T17:48:05.068Z"
     },
     {
@@ -2631,32 +2643,25 @@
      "seen": "2026-12-26T17:48:05.068Z"
     },
     {
-     "title": "ياسر جلال لرئيس الوزراء: أليس في مصر من يصلح وزيرًا للثقافة؟",
-     "url": "https://www.vetogate.com/5799417",
-     "source": "فيتو",
-     "time": "2026-12-26T18:37:09.000Z",
-     "seen": "2026-12-26T17:38:04.905Z"
+     "title": "بعد قرار وقفها عن الغناء في مصر.. نقابة الموسيقيين تستدعي جنات للتحقيق يوم الاثنين المقبل",
+     "url": "https://www.elbalad.news/7232887",
+     "source": "صدى البلد",
+     "time": "2026-12-26T17:56:53.000Z",
+     "seen": "2026-12-26T17:58:05.117Z"
     },
     {
-     "title": "مبادرة صحة المرأة تستقبل أكثر من 74 مليون زيارة منذ إطلاقها.. وحاتم أمين يكشف تفاصيل الخدمات",
-     "url": "https://www.elbalad.news/7232850",
+     "title": "من بقايا المحاصيل لمصدر رزق.. زراعة الأقصر تتحرك لفتح باب جديد لزيادة دخل المزارعين",
+     "url": "https://www.elbalad.news/7232876",
      "source": "صدى البلد",
-     "time": "2026-12-26T17:45:58.000Z",
-     "seen": "2026-12-26T17:48:05.068Z"
+     "time": "2026-12-26T17:51:57.000Z",
+     "seen": "2026-12-26T17:58:05.117Z"
     },
     {
-     "title": "حاتم أمين: أكثر من 70% من حالات سرطان الثدي تُكتشف في المرحلتين الأولى والثانية",
-     "url": "https://www.elbalad.news/7232853",
+     "title": "بالقوة الضاربة .. قائمة بيراميدز في معسكر مباراة الزمالك",
+     "url": "https://www.elbalad.news/7232879",
      "source": "صدى البلد",
-     "time": "2026-12-26T17:44:43.000Z",
-     "seen": "2026-12-26T17:48:05.068Z"
-    },
-    {
-     "title": "سعر العملات العربية الريال السعودي والدينار الكويتي مساء اليوم",
-     "url": "https://www.elbalad.news/7232862",
-     "source": "صدى البلد",
-     "time": "2026-12-26T17:44:03.000Z",
-     "seen": "2026-12-26T17:48:05.068Z"
+     "time": "2026-12-26T17:51:14.000Z",
+     "seen": "2026-12-26T17:58:05.117Z"
     },
     {
      "title": "أحمد مالك يودع 2026 بصورًا مع منير: \"من البداية يا أستاذنا العظيم\"",
@@ -2699,6 +2704,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الذهب اليوم السبت في مصر خلال التعاملات المسائية",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YR0NXc19tMGItWlJ0N2VIRTB1LUdIX1ZLYm1RWURYOHFYRHBuQ0l0dHIzZWxYZHRNZV82M0dMcWI1SVMwVHFzWEVNdlU2WUg0Tk5QLTRn?oc=5",
+     "source": "بوابة الأهرام",
+     "time": "2026-12-26T17:55:00.000Z",
+     "seen": "2026-12-26T17:58:05.117Z"
+    },
     {
      "title": "أنصار حزب الله يقطعون الطرق المؤدية إلى مطار بيروت، وجعجع يدعو السلطات إلى تحمّل مسؤولياتها",
      "url": "https://www.bbc.com/arabic/articles/ck1lln9230rzo?at_medium=RSS&at_campaign=rss",
@@ -2797,13 +2809,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-26T16:07:23.000Z",
      "seen": "2026-12-26T17:48:05.068Z"
-    },
-    {
-     "title": "الدفاع المدني السعودي: مقتل امرأتين وإصابة 24 إثر اعتراض صاروخ فوق الرياض",
-     "url": "https://www.bbc.com/arabic/articles/cm200w28pj07o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-26T16:06:05.000Z",
-     "seen": "2026-12-26T15:28:03.722Z"
     }
    ]
   },
@@ -2820,10 +2825,10 @@
     },
     {
      "title": "طرح 200 ألف وحدة سكنية في 2027.. تفاصيل جديدة عن الإسكان الاجتماعي والإيجار التمليكي",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb08zZUFSSHRabTJ5UkxaN3c5QUotYWNFVi1lcVhiRXZCOWk3TkMzS2oxZHA0UktldnIxWmhKNjh1MmRLYmFnZUE4MDBQM21xWDFQV3JMa25aRzZ0d2lFTUdEbjdIRDJnckQ5ZEtoMEVrYWpvNlgxb3E1V3llOFoxVW9raDlQMnRXWll1dTRVazJrMzVIQ012Y0ZNLUFVX2p2TWJfZzEwbzZkYlNJTXpueV9DZ3pYc1I1d3YtcDJGVlZYSjA5aklHT3BtT0VmdDBneUtReFNFTk1yanRMUDdoSEg3bUdXZw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNekQxbGtvVGpudXQ0RWtadlRZTThVNkxsR0drWkFNa1BEMVlTdGtzTlpHTnFXZWEtMDQ5Q2xVaTU2bTNuaV9lY3B6bTBmbVN2T0FPOGVJTUdmdWFuaDF4VVc4MWFYaFBaSGpHZ2FTdGoyblNSdmxCU0lEOXh3ZUkwSGtWUURWRzJ5RzQ4cjdrcEREMmY1bVRlekZYc3ZSS1VqZGVzZUdFY09fU0RpY2tJNWMtd1ZXRWxPSlc5ajFyZVE4RHhsanFVbW9FYnI0UUlCWUpldWx3WGNzYmZsVlNDYQ?oc=5",
      "source": "الجريدة العقارية",
      "time": "2026-12-26T17:02:08.000Z",
-     "seen": "2026-12-26T17:48:05.068Z"
+     "seen": "2026-12-26T17:58:05.117Z"
     },
     {
      "title": "قبل الطرح الرسمي.. الأوراق المطلوبة للتقديم على شقق سكن لكل المصريين",
@@ -2917,6 +2922,13 @@
    "title": "وظائف",
    "items": [
     {
+     "title": "الوظائف بمصر حتى 2030.. 45 مهنة تتجه للانكماش و66 تنمو أسرع.. 5 مهن تضيف نحو 50 ألف وظيفة سنويا لكل منها.. زراعة المحاصيل الحقلية وبناء المنازل ضمن الأكثر تراجعا.. والعمل: الذكاء الاصطناعي فرصة لزيادة الإنتاجية",
+     "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNNnFNVEJ6blVVaWVHRmJxUVBQNEZtSk5kbFhZLUZJVWl1VG1wZVRVVUY2TXVMUElaVVVNclJreXUxUUhYcmZBLV9HeDBqZzBMemtQRWlMWUotVXZTeEpHbU5oN3RwMWNnQng5ek1wc1lISkZwRl9CUEZtWUQ1N1hOOEYxXzlMdm9qQWp1R253ek9TdzBqTWY3clpyQTV0N3I1dEQ3TVkzSU8zbktBV0JNRzhtdEczXzZVV0RiUzV6ZG5Ha29DVERWamtFUDh4TkstMFVTcFAySURaQmR4emVQdHVzTHVLSE12OTE2ekRFYlBCQ2NGb2R3dWJCN3h6d2gtLVg2YmkySUJ3cmtJX1BxMzFyWlp0SnJWbmpsRFBJNFZxZUoxVFdzSHpCY0ljRFVzNHBpUGdBdGt1TEJSbXFIR3RERXFJc0NTRlFya0UxQXc1WWphRzRwM2JpY3VlclpUalVJcGVqaG1LTDFuOEt0UC1jTFpYUnZRdlEybU1LODUwRGJDeFhFWV930gGEA0FVX3lxTFAtTE12MW15ZmZmc2s5RnJ6NG8xczA0RnFZZ2ZiaHk4QWtrQjh4a3VGMnFFNzBSX2JxNE9idXlMU1g5T3FiTGtyOS0yNkNHb1VWZUU1YXRCZGw4SHFLRHdJem1mSXg3SG1yVEtSN3VWenZQbFJwemV0MzV1c2xiek9nY1VLZ1lMbUhvbzNZbkFDemJKemR4UTRHT3RIalBkSFU0T25SNlBzTXRSSUQ4QTFCRUdBRW5SeDFfZUo3eFRnNUF5TEgtaXR0Q1lUZzdFdXhwV2g1SEZpc0xGM1BWcS13WTRXaFFUMFp4azlsRnZPN2Y5VU9EVUhJZmdCMkM5b0kzQlN4Zi1RTGYtZENhcEFySUxITXJGMG0yaDlnZjZCVm55SHRwVGxSc2FoZlVmN1ZrQ0dkQmtreUt3UjdRejY2eXBXTVZvRFkyVk01b2RTRGhQdUNqTnQwTGFuN1duWkFjdjFWQURLVkJZVWxTVmdrYVE2NG1PUVRsQUt0T2k3MHZtNGo?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-26T17:46:00.000Z",
+     "seen": "2026-12-26T17:58:05.117Z"
+    },
+    {
      "title": "خطوات الاستعلام عن موعد ومكان اختبارات وظائف وزارة النقل عبر منصة التوظيف",
      "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNRWlEem0zbTdXQ0p4VC1HRW8yWGRCSnBQZXBuYlZOR2hWaHJsY0VMZjRHdndIU2dTcEtDbTQ0Znc2MXE4NFdyTTlYZ0pVTzlyN3RpdHFRczhmTkxqTGJZVjhkRTNrZWloREJfc2FMOE1xQ1VDU3EwdzVWOFdSZmMtZHl6Wl9uLTMxX09BM1JOLVJRNTFPZmVIdXlwbkQ5bExsbjJhV2F2Z2gzSjhjdWNXakhCMTdxU1pDN2lVRnJSSDY2VlZWSXBKZkEwZXhsa0E5QXo1cU9tMzFqUEpOZ3VuV1dUVU1Ed2Z4UXBZeUxtOWpoWXZldWQ4Tzltb3VkZDktRHdrR09VZmh3SHZRYk1nRDhBd3J3anZGZmtyMXhkVDk0VUFPdUh2bVZRcEJUeGpIZW9Fd2xfWF9kTjVFUjFqYllhcFl6VE9TYUdnSklidkRPNFgtZjFxMkJ6VUluQzU0QmZmTXJaYkt1WW5SQlpVMkFNM3MwMjZvTXl0aTNoQWJlOTlfRG02NlRkTTd2X3lDcnlycUJ6dUR3Mk1SdHpfQnA4RWxFZzZJU3d5a0RmRkpUR2ZpYW1CY2NHYldZQ0VPejZuNGxaeDRBb25nMFU3WWNxaThGRTQxZlRUdFU4OVhENnBZQjEtQ0RsMjJDY2l4NklBSXNrX0l2SU91ekxV0gH6A0FVX3lxTFA2UUpWOXFPSmJ4bHEyY1ZYeUdlQnhGaGlmVGdnVXhwV3RnT3FsVVVVd2dIN1g5WFQ5Q0lPekpncVBQdk9jblFTckxxeWdJbmc2b0hJZE9qTnRxSzlKNTUyLUh2LXJHeTRPZEFobGZ1NTVham1hYTBoVGdwX0pMWW5SYnhhOXJuRjBHdV90UXI0MTd4X1RMMjFfdmlkTmQxTDBCTENodmlvbUt1UUY3QUFtbmJqYnhiNUJtWmw0SjJMeHZDQmc1LXh3Z1EzUHhLTUdFZzJncU9SdXV6ZTVIR0o3cHFTSFRCbVN0NGpKUjlUcUNVMmljTFJGLXJNeDdZNUkxUExCcGdWVjl1UGJqc1J3ME1jOHRrM25WTEdyM3V5QkNvZHdwUFlwaEZDTm0wQ1lGWlNZMk9SMDJQcDhHTzdEWlBTZ3VYSmZudkxtYU5vbnJfWThwNEREMk55NDJpMlJNZm1RYVdQTFFNdHFITS1zYnI3SEdsODVnNERyd1pHNTE5WU40OW9UdUg2M0Zybm45NVBMYTk0ZmNGcVB3WHJWSGwycFNqaWs0RkplS2JOZVpUSmNUdktVQThVb3Y3ek1xY0JseG9oQ0ZLR0ZnSDFseTl0RHo2b1k5QktDUTNhTUZBZDdlZG0xTUlUSElTdTJNZEhldVlKTWZn?oc=5",
      "source": "اليوم السابع",
@@ -2936,13 +2948,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-26T16:00:00.000Z",
      "seen": "2026-12-26T16:08:04.074Z"
-    },
-    {
-     "title": "رواتب تصل لـ12 ألف جنيه.. وزارة العمل تعلن عن وظائف هندسية وإدارية بالجيزة",
-     "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPc0tHcXZOOWxYdFRUN1BUVWJTMXJJZ0pUZGtjRXBGRXJvRjdUN3h4OXpVZUpoMS1YeVR5Z1ZGOVhldHNWWXR2RmdhX2dZUTNEMjJsaTdEYm5mRDc0Y0Y3eVlIa0NXNWFfRDRjbkxselNhMU5MaWZrYmdTdXNMOHpwNUdpR1NNWGNfUTNLV2dPWXlOLTVTVWwtR0ZtazB2TW16cngzOVFJYk0wOWxsWVMxWGU1MXdvb2d4MGhwQWNNTlZmRzNIYWlqMnRYU1VDc016RHo5X3ZMaDg5bVBZZEViUF9OeGRxX0pLYVZtZmk1cGZoaDRxTDRhQjRobVdGa2ptdU0weW0ybDdjSDNrRGFUdVE1Zll6eFJzbjFZc2NEQUpTd0JJQ2RyczhFQzhTaUNnOVRYZS1OVjE1ZFhEZm5WQXhiOG9MbWxTTXUtbExZODVpX0xfMXl6dDBMRjYwQmxMdG53cE5jVHVWLWhGcE43d1o1Z0ZrQ0JoN3ZWcGlvN19aTHpCNlhWZ1o3dEc3clVhVEx3cG1KemVmQdIBlANBVV95cUxPR0J5d054UVkwNHZJUEFqNWdmWEV0VjJ2enpTUVQzRS1hN1UyR25kcTdhZVVsSGtOMl91TkZRUDNITF90b0hMdDRsWHpmYzBub3dsY2dGSklKWXk3UmVOOXpmWGhXSUdWaXRqVUk0M2ZkbjRlUFZRNmJpQ21TdXlzQVRNWFdOYmtZNTQ5VzZvb3dqVjZtcXZWdWZZVzAtazdkSkFaSTgtS25jQXQ1WWprVkEtQUZBOHVsWGlJVjJhYk5mN2N1S3ZLYXBHMnlJelJmVUxFb0RxNmtVWU44clhyWnFkdllGWVNidnZlU0lkY1kzMVA4OS1OeFZ5d0xrekVXRjEtdTlHemJIY3R0UWRLal9HOXpmdDRBUkQ0ZzZ3RDQ5V1VsR2hqOGVvT2Q2bktDWXgyaklITkphMXVSQUd6RE04cWQ1NGJYbi1nNWRucWJGNDNITklPN3FmRk43X0JwVy1ZMmpiZndwODh2cXFXX0RycHRIeTB4WHJMejJaeEh0cFVmSU9lRFdvbEZfRUdtbmNmaw?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-26T12:44:15.000Z",
-     "seen": "2026-12-26T12:46:50.221Z"
     },
     {
      "title": "أحدث وظائف وزارة العمل 2026 بمرتبات تصل إلى 30 ألف جنيه.. 5 أيام فقط متاحة للتقديم",
@@ -3121,12 +3126,11 @@
      "seen": "2026-12-26T15:38:03.656Z"
     },
     {
-     "title": "محمد هاني العسال: «اقتصاديات الطرح المرحلي» ستكون الآلية الأكثر اعتمادًا لدى شركات التطوير العقاري لإدارة خطط الطرح الجديدة خلال 2027",
-     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNVjV1N2lEcDBvMTQ2ejc3ZE5lbWlOOUJRZ1ViTE12X1lIYS1iQ09UVlc1azBMblRKMTZhQl93Wk95ZEs0WGduZU51MHl0MlFlYm82MlJlQmZQV29sd2Zhd1pac1JuY0tHZTN5XzI3Q3E0cFU0QjZNWmp1UFVJQnFEZnYxMHczRHp3SDZnZkk0UUJheXZ5b3p3QWVabEI4SHpIRjZaYi0xaFlnVnA5ZGJFellVVXlxemxTb29JSFdJMmY4MlJSTHZ0MWFjbjl6MXRsd2lLb2pKM09wZG81TzhQMGVoN2tlNE8zTTFGTnl4M0ZZQzluSVptVnJrWmhEem5kcjlGM05UMjRHUWJlMkdmSUU1RUtIS0xsUHRNLUlySWNZYWpubkMxUHE0eDFRNWRCMzlvbGZQZ2FGcXlROHNKNQ?oc=5",
-     "source": "بروبرتي بلس",
-     "time": "2026-12-26T08:27:25.000Z",
-     "seen": "2026-12-26T08:33:59.202Z",
-     "impact": "تفيد آلية الطرح المرحلي لشركات العقارات العملاء في فهم كيفية طرح الوحدات وتوافر خيارات سداد مختلفة."
+     "title": "الإسكان تستعد لطرح 200 ألف وحدة جديدة في 2027.. تفاصيل",
+     "url": "https://www.banker.news/170682",
+     "source": "بانكير",
+     "time": "2026-12-26T09:40:00.000Z",
+     "seen": "2026-12-26T17:58:05.117Z"
     }
    ]
   },
@@ -3205,6 +3209,13 @@
      "seen": "2026-12-26T16:28:04.183Z"
     },
     {
+     "title": "الدفاع المدني السعودي: مقتل امرأتين وإصابة 24 إثر اعتراض صاروخ فوق الرياض",
+     "url": "https://www.bbc.com/arabic/articles/cm200w28pj07o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-26T16:06:05.000Z",
+     "seen": "2026-12-26T15:28:03.722Z"
+    },
+    {
      "title": "الحرس الثوري يُعلن انفجار ناقلتي نفط بمضيق هرمز السبت",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/26/irgc-two-oil-tankers-explode-strait-of-hormuz",
      "source": "CNN بالعربية",
@@ -3220,18 +3231,11 @@
      "seen": "2026-12-26T14:58:04.129Z"
     },
     {
-     "title": "بينهما مصرية وسورية.. وفاة سيدتين وإصابة 24 شخصًا إثر سقوط شظايا صاروخ حوثي بالرياض",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMa3pnd3VaT2RGbGhkcWt0Q3AyR2lfZXViOThpaUFObk1xdW9FUHF6QnFlanlnTW04TWE4WlRmSm9odzZwM1d3VnV6Q0FpMU1ya05vTWRVTndXMHpZNVJr?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-26T14:37:00.000Z",
-     "seen": "2026-12-26T16:08:04.074Z"
-    },
-    {
-     "title": "الجامعة العربية ترد على تصريحات رئيس الأرجنتين ضد الفلسطينيين",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/26/arab-league-argentine-presidents-remarks-palestinians",
-     "source": "CNN بالعربية",
-     "time": "2026-12-26T14:36:49.000Z",
-     "seen": "2026-12-26T17:38:04.905Z"
+     "title": "عندما تنفصل \"حبال الجاذبية\" ثم تلتئم.. علماء يعيدون النظر في معادلات آينشتاين",
+     "url": "https://www.aljazeera.net/science/2026/12/26/%d8%b9%d9%86%d8%af%d9%85%d8%a7-%d8%aa%d9%86%d9%81%d8%b5%d9%84-%d8%ad%d8%a8%d8%a7%d9%84-%d8%a7%d9%84%d8%ac%d8%a7%d8%b0%d8%a8%d9%8a%d8%a9-%d8%ab%d9%85-%d8%aa%d9%84%d8%aa%d8%a6%d9%85?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-26T14:38:34.000Z",
+     "seen": "2026-12-26T17:58:05.117Z"
     }
    ]
   },
@@ -3276,10 +3280,10 @@
     },
     {
      "title": "ماذا يحدث لجسمك عندما تتناول البروتين بكميات كبيرة؟",
-     "url": "https://www.skynewsarabia.com/technology/1913819-%D9%8A%D8%AD%D8%AF%D8%AB-%D9%84%D8%AC%D8%B3%D9%85%D9%83-%D8%B9%D9%86%D8%AF%D9%85%D8%A7-%D8%AA%D8%AA%D9%86%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D8%AA%D9%8A%D9%86-%D8%A8%D9%83%D9%85%D9%8A%D8%A7%D8%AA-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9",
+     "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNRlNHQkM2aDF5QVZra2UzVU5aMHhlYXBHLXFGbTNmLXZ3T050NURNa3pheGl5Y0JUQlhVRUUwY3ZzaDd6YU5ySmFDdnFWdGNaWHVEb3U5UXl4c0x2Q2JHNG4zYV9PcGNPdVNpeFZsSnh1aFBVM1ROSWFuTXpUTURkNF96YTlDU1psdWZQLWM5anQ1U2xCLUZUY2ZmVGg3a1ZrRUQxS2Qta19lTF9QRW1pNXNCRExPSEhONVBqZHdfS0gxR3RXTmNsQy0tdndRek9GaGh1VzBtdkhidHRQWGJXRG9mcVhfbVUyNzhCS2tYRGdHbzJib1huNkktYm5aUXBWVXY1eHRmdlFfWGs4Y3JHa3B2azM2a2xjeHJoSnROTHJNdFIzZHhNTEd1NXg1VzhYWWs5RHRFUTAtaW5YTG5zOU1oRDgzeUt0Y2pHcHAwYzdDeXhHQjluZ2R1dUlZMzdsbFdVc1ZxQWJONFNfeFQweTFNNmZ1SG41LTBvaXQwVVRjdkZmTUtYZkNkcUtuN0IwTFgzdVdNTEEtOFdSN2fSAaMDQVVfeXFMTmQyd1llQUlreV9UOEJVeGtqM1I4ZVpSd0N2bzhYa1dkOU8wNnlwRTM0TW5nNFp1WWlZU0NEY1ZMS1kzQ0FQdWFMNVdwaXBUWVRCU3M3N08xTXRaMWhUUE5xWTExZHloUFNmT2RtUjZ6MnZ3c0VzNlV4SVJ0a296eDhsYXAxdUE5MGZHRS00LTR2bTlCVXMtcEFPZGVMdnhhT2IzV3E4cGFYQ2RvRGJ4bTRWeEFjZTk4clhKZ19wdHp0WUdYakJ0TlpSN0JlZ3VkSHZiVjJkZzAtYS1tWG1XcTZwS1ltVjBDaVhOckVuN0lRSnVqX2s5cUZpeS1faXJzLWQwb2h3UFFtQ2pFZ2cxMG45X1h2UGlidzN1aEsyZG94cGZPamFBOGJZUFNFak05d0lTVktyTU8tRkhLdFhWd192eDVNOU1MY0pnNnlyZFZLSzQ4eG44WHlEVXk2a25ndzZ0MFNmUV9NT2drSGd0dEtVR3ozbFFFSkZwMThCTU1VaUN0eFZjU3RHSWtCbWF4S0gwblB4WmNDVXlWWEtDZkhHVWs?oc=5",
      "source": "سكاي نيوز عربية",
-     "time": "2026-12-26T15:09:40.000Z",
-     "seen": "2026-12-26T15:18:03.479Z"
+     "time": "2026-12-26T15:11:50.000Z",
+     "seen": "2026-12-26T17:58:05.117Z"
     },
     {
      "title": "العراق يرفع التأهب القتالي.. ويحذر من محاولات إثارة الفوضى",
@@ -3346,18 +3350,18 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "رحيل جماعي وصفقة ضخمة وتعقيدات عائلة مبابي .. ملفات حاسمة تحدد مصير ريال مدريد في 2027",
+     "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxOeTZqcWZaSkhaN1RwY1FqRnJUR0NaTDF1U1ludkp0clVrOWJhcGx1NnBadEpUelZCWThoMzlGRVlZVS1qQ3RiNnpXLXh3MWtFcHhQYjN0elN2MDJPR2g4N0RselFqTzRqaHNVZ3RfNUs4UVFITzZjQkY4MnNRWm16SlZUY3UwVnZuaVVYWTdXZEUweUFIRkhTZnJrdTRXNUl5YXRhSmIyUVZldTI1T0tDZW5lRGl6emI2M0hscnZieEoyS2p0aWhjUXFZQTlQdnlDM0FhdEVFbXpMYVExdy1NaWJ1UXRORzBwTnVKSnVpNndxYW1xMXpPcF9LdnY4cWVUMnl5OVVBNno2T0pNcTB4YWl0YjlnZi1EZi1DRmlSSmRPcFhzMC1rYUdfZzQ4YUdmdk5xMnpMRjlUSmNRdllOS2xBRld0QW40b2J1RjdVOS1Fakp4M01ScXd5M3JqaEQ0ak9PbGZrTmQ0Umt5ZVFfOW9EVjMxT2VHWTBidHRVMmpfS0Y4dUtYeFZVdXd6LWJNM0JqOHZBSjUzOEtycTg4S1hiSWZwME5VckUxcDRJcTJSWERNRUR5QnNWMDktODRFYkNybFpLaUpEUHNmV1VyN1VhbDZyQkRnNGpMY0xzUXJCTTRWcjNkYg?oc=5",
+     "source": "Goal.com",
+     "time": "2026-12-26T17:55:39.000Z",
+     "seen": "2026-12-26T16:18:03.395Z"
+    },
+    {
      "title": "الأهلي يعتذر عن المشاركة في كأس السوبر.. ويوجه رسالة للاتحاد المصري",
      "url": "https://arabic.cnn.com/sport/article/2026/12/26/al-ahly-egyptian-super-cup",
      "source": "CNN بالعربية",
      "time": "2026-12-26T17:39:05.000Z",
      "seen": "2026-12-26T17:48:05.068Z"
-    },
-    {
-     "title": "رحيل جماعي وصفقة ضخمة وتعقيدات عائلة مبابي .. ملفات حاسمة تحدد مصير ريال مدريد في 2027",
-     "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxOeTZqcWZaSkhaN1RwY1FqRnJUR0NaTDF1U1ludkp0clVrOWJhcGx1NnBadEpUelZCWThoMzlGRVlZVS1qQ3RiNnpXLXh3MWtFcHhQYjN0elN2MDJPR2g4N0RselFqTzRqaHNVZ3RfNUs4UVFITzZjQkY4MnNRWm16SlZUY3UwVnZuaVVYWTdXZEUweUFIRkhTZnJrdTRXNUl5YXRhSmIyUVZldTI1T0tDZW5lRGl6emI2M0hscnZieEoyS2p0aWhjUXFZQTlQdnlDM0FhdEVFbXpMYVExdy1NaWJ1UXRORzBwTnVKSnVpNndxYW1xMXpPcF9LdnY4cWVUMnl5OVVBNno2T0pNcTB4YWl0YjlnZi1EZi1DRmlSSmRPcFhzMC1rYUdfZzQ4YUdmdk5xMnpMRjlUSmNRdllOS2xBRld0QW40b2J1RjdVOS1Fakp4M01ScXd5M3JqaEQ0ak9PbGZrTmQ0Umt5ZVFfOW9EVjMxT2VHWTBidHRVMmpfS0Y4dUtYeFZVdXd6LWJNM0JqOHZBSjUzOEtycTg4S1hiSWZwME5VckUxcDRJcTJSWERNRUR5QnNWMDktODRFYkNybFpLaUpEUHNmV1VyN1VhbDZyQkRnNGpMY0xzUXJCTTRWcjNkYg?oc=5",
-     "source": "Goal.com",
-     "time": "2026-12-26T17:37:45.000Z",
-     "seen": "2026-12-26T16:18:03.395Z"
     },
     {
      "title": "فيديو.. هدف عكسي غريب يخطف الأنظار في الدوري الإنجليزي",
@@ -3423,6 +3427,13 @@
      "seen": "2026-12-26T16:18:03.395Z"
     },
     {
+     "title": "الزمالك يعلن خضوع حسين لبيب لعملية جراحية",
+     "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPLWZLUGdKSGpTOFFGOW5YZDlzZWdMaEtIdGs1VDU5bUl4X1lwQUN0b3diLTAzOU9yem9sR2tEMFdIZ2RnRFJXNmdjM09ZTXFNUzdkOUdES3pLOVgyT2hWS3c4bUsyOXM0Wlp3ci10TTAxRUViRGJ6ZTg0MVhTUnV0NEdUYkZ4QW1NNW15SnEwanFPdEhkY3ZzcV9sQUJoR01keThMdENDMWdleHpla3ZYTEdjMG1PUWxLYTk3QldMejhrODdmU3B5eDE4QmJ4VFBYcTBxTWQta3lQVEtGbE9MaHJabm1WUi10RUFxcFNIVXJRZWxfcXpONm9HU2lkNzV1VnBUekxHM0pId2pvaHB5a0pjaHNHTkh5Q2hTWlVxWEhrek9sYTRjdHY4QXpud042SkdLRG50YXJlT01BQkNvWUczUFlBU2RMcTBDOFRVVWtQVC1jS1l2bFVrUTBuRmhPZjBuQnlxZHJSS2hYZW8taE930gH3AkFVX3lxTE5SaF9kaF9xaExDRDdHc2ZPX0ViSmxYbTV5clllUzAyRjFVWkVVTUFab1lBbUZJRE91SFM4bGF1RHdSVWl0NHVLSTdBOXhoelk3aHhRX1MtRVJRWGRxNW1NOVR3Wm5JWEk0UGQ1V21LUlNwYkVVVEtIbWszdHR3cEFSbGJ2TldmamNKeUpkZ2JJSEFIQTFvcFZjUWhVd1hDX2ZQcmh5a25YWEJUdjRTczZFZ0VSZFRLZWp6RFJLUVZTSnQwdmNseGgwZ0pJRThXbjlxNWE0ZnkzOWYzQjlRbDZsTFVMZEVGY1duR0c2Y2NTaVhheVJDR3BLNU5ya0RlWXU2ZExJZUJjZGFNa3Yxem5JdFFwRGswNEF2cExLWUxRZmN0ZjZzUEw2THBfUWs2UW9Qc09PSVdqaXJBTjlEazNuX1NSWUduV1otaFdKMGR3bS1WSkt1TlFJa1cxNnVLcUpsUzhjT3ZJa0pnSGtUb05xS3JlN09UTQ?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-26T15:43:00.000Z",
+     "seen": "2026-12-26T17:58:05.117Z"
+    },
+    {
      "title": "\"أمر سخيف\".. بوستيكوغلو ينفجر غضبًا بسبب موعد مباراة النصر والوصل",
      "url": "https://arabic.cnn.com/sport/article/2026/12/26/ange-postecoglou-date-of-the-al-nassr-al-wasl-match",
      "source": "CNN بالعربية",
@@ -3435,13 +3446,6 @@
      "source": "Kooora",
      "time": "2026-12-26T15:29:49.000Z",
      "seen": "2026-12-26T16:58:03.679Z"
-    },
-    {
-     "title": "\"مشفتش أغرب من كده\".. عضو مجلس إدارة الزمالك يعلق على عقوبات رابطة الأندية",
-     "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxNa2lGN2c1b0tPbWx6bUtOMWF4RmQxZzhqcnZIckp0U1BudHdsLU90WkN3TS13NF9JVmdINE5nR0VPQ2hZU0dxdU9oaFNFUGJPVGVlN01IMUw4VWJUUUJjQmFxd2h5bW43TnlrMGw1N2htYUlmc25rd2RGTDNfTl9Rb0U5QnJZYUtSN0xnekRTaEdTSWdiblo4aENQVXlnU294WEtGdVJuLWJNcXQyMHdXTGJEQ2VTZkFTSHpmejVVa2h6b2VOR0tFUzFxQXRFMWFURXVfME53YmxuRm5nR0ppTG9PbTUyV3JwZnlXQkx6RGlQYzJ5X2pJbzhzTHFyQzU1cWlLYmxiRkMtVHgtcUdmTUc1b19KM2JnVmo2X3dVVWgwdHNJYXlBRXBCcXh6Q2I0WUt0RHFLVVNLWjZycjEtb2JkZHA1WGttdmNTOFBtUWs2a0ZpQmVCdEhOM09sTkZJMDhnTU1rMkZ5WUpJc2c1czhBa2dqZlJ3VGFzRnNMRXgtUGNVMlgtc19sMWd2bXJNTi13WDJTZnFMZTExX0ZTZjNYVk0tU0xjRHllamhtdzV6by1rRmlZN2JlblRsbzJ1QW9LUF9WSGlGUmJNSmktTy1OaElIT3doazlLSnduQWRBQXRzc1g4QjV2QV9MaTRNNDdQT25NVVlIQzRacUJUWmFLN1A2QVl3UkZ0clR2VjVWeWc2NHYwOWtzR1p1MWZxdk9TWVBoV29QbTl3WG9UWlJR0gG3BEFVX3lxTFAzekpkR2NkRWUwbEI2b2F2RzlTdjEwX0VOSy1GYjZPY1dKNHY2WmEtU2l6RTUtVlRIa2JBYmV5ZTZnZHpxQ3BrZURLRTM2VktQMmlCajJmMmloemg5cVBoTnQxbFNxMlV1VHV4Z0VzM282WXdBM1ZodnE4azNkdnFJWUlYeXQ4M04yZ0M1Q24xeFlvaXFUQzFNQlNWN283YVZsQnVMa3FBTlBYWTU1c1VTUGVKOHJha2p4QlVoVS1LVmJDczdVSjVMUThuQjlDNGgwZEhYVzVzdGRBVm44RlJ2M3o2UDhUZFEwTDBNU3FJTXpBZTJFUk0wVzVGX2psYUhWd0dXY0ZrejZ1ZkxMaWNVa09SRUxZaDc5TU5mZC1UcjVobk9sUTFKZzM3RXJHXzRDS3RTWWFkZEJhU3Fja0xWcDE3NE5BTFpjVXlBNHVSUlprbm03ejRTOFEzN1F4NHlqWXlnc1lmZFJuOGlXUGp5dWhZZzJBSXc3ZjdRbjM2NGlYbVZoM3pSNEhsTlhONE1fTVJEQ2pmWkF3VDN4QmFYcGpod0djVUs4NFJ1cTQ0aFhwVktNWWhsakpCVTV0SHYwYkpWbGVpYndJcTdmdzNVOUJsUUd1OExYMVgxNXphQWVmbDBBbkFNREJyeWRON1BwSFBMSlQ1VVFfV094d09QaC1IYWtuNXdRRmhlWVpTNU5iXzVmbldDVVlxQ3k1ZDNQZ2pLV0NITFUwM0JDVTFFcFNGMC1iVQ?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-26T15:22:00.000Z",
-     "seen": "2026-12-26T15:58:04.007Z"
     }
    ],
    "ai": false
@@ -3456,11 +3460,6 @@
   {
    "section": "egypt",
    "feed": "اليوم السابع",
-   "error": "no items"
-  },
-  {
-   "section": "realestate",
-   "feed": "www.bing.com",
    "error": "no items"
   },
   {
