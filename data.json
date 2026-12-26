@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:16:50.508Z",
+ "updated": "2026-12-26T12:26:50.333Z",
  "minute": [
   "شهدت السوق المصرية تحركات في أسعار العملات والذهب، حيث بلغ الدولار 53.83 جنيه بالبنك الأهلي، بينما تراجع الذهب بنحو 170 جنيهاً خلال أسبوع.",
   "أعلنت تقارير عقارية عن استعدادات لطرح وحدات سكنية جديدة تشمل 100 ألف شقة وتفاصيل مبادرة بيتك في مصر لعام 2027.",
@@ -11,7 +11,9 @@
   "at": "2026-12-26T12:06:50.463Z",
   "model": "gemini-3.8-flash",
   "key": 2,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-26T12:26:50.333Z"
  },
  "markets": [
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49192,
+   "value": 49193,
    "change": -1.33,
-   "asOf": "2026-12-26T12:16:50.000Z",
+   "asOf": "2026-12-26T12:31:29.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1662,7 +1664,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-26T11:56:50.718Z",
+  "at": "2026-12-26T12:26:50.333Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2565,7 +2567,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-26T11:56:50.718Z",
+   "at": "2026-12-26T12:26:50.333Z",
    "arabic": 53,
    "total": 205,
    "errors": []
@@ -2576,6 +2578,27 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "الأهلي يقترب من المشاركة في السوبر المصري بالدوحة ويترقب حسم المستحقات المالية",
+     "url": "https://www.elbalad.news/7232484",
+     "source": "صدى البلد",
+     "time": "2026-12-26T12:25:06.000Z",
+     "seen": "2026-12-26T12:26:50.333Z"
+    },
+    {
+     "title": "محافظ الدقهلية يتفقد منافذ بيع الخبز بطلخا ويوجه بتوفير كميات كافية للمواطنين",
+     "url": "https://www.elbalad.news/7232470",
+     "source": "صدى البلد",
+     "time": "2026-12-26T12:25:04.000Z",
+     "seen": "2026-12-26T12:26:50.333Z"
+    },
+    {
+     "title": "بـ ChatGPT وGemini.. قراصنة كوريا الشمالية سرقوا 400 مليون دولار",
+     "url": "https://www.elbalad.news/7232483",
+     "source": "صدى البلد",
+     "time": "2026-12-26T12:24:47.000Z",
+     "seen": "2026-12-26T12:26:50.333Z"
+    },
     {
      "title": "رغم برودة الطقس ليلًا.. 519 سائحًا وزائرًا يتوافدون على سانت كاترين من 10 جنسيات",
      "url": "https://www.cairo24.com/2554172",
@@ -2600,25 +2623,11 @@
      "seen": "2026-12-26T11:26:50.600Z"
     },
     {
-     "title": "البرلمان العربي يطالب بموقف دولي من توريد السلاح لميليشيا الحوثي",
-     "url": "https://www.elbalad.news/7232472",
-     "source": "صدى البلد",
-     "time": "2026-12-26T12:15:03.000Z",
-     "seen": "2026-12-26T12:16:50.508Z"
-    },
-    {
-     "title": "برلمانية تطالب بمعايير موحدة لجداول الامتحانات: طالب \"الحكومي\" ليس أقل من \"الخاص\"",
-     "url": "https://www.elbalad.news/7232471",
-     "source": "صدى البلد",
-     "time": "2026-12-26T12:15:03.000Z",
-     "seen": "2026-12-26T12:16:50.508Z"
-    },
-    {
-     "title": "زلزال مرتقب في ميت عقبة.. 5 لاعبين على أبواب الرحيل.. و9 عقود تشعل صراع التجديد في الزمالك",
-     "url": "https://www.elbalad.news/7232459",
-     "source": "صدى البلد",
-     "time": "2026-12-26T12:15:00.000Z",
-     "seen": "2026-12-26T12:16:50.508Z"
+     "title": "حصاد وزارة العمل: جولات ميدانية ببدر والمنوفية والفيوم وفرص عمل فى قبرص",
+     "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxOM3YtVGc4VnpPNXp3MC1memVGd0ViZUNYN2xZYnlVSVQzdy1Na18tSVZIZ0o3eDJZVk0yV2hFdE1iMTVRZy1zcDRSNGp0SWN1RnRqeWpWT3lHdS0yUk90N2hfMGhMYk95MjF0NDlsZEZSa2xkRTNVeWlKclJSMDMwaXEwdUVVU21ZVVZnRU1PaDkwd19pcHRvRk94UWRqSEE0STNTWEpFMU1NemJXTVZHazZGejV2MUZ0VW12N2ltWEF2TU5wc25uamZBckstNnZsUzE5Qy1WUXRuNzg4RHFqY2d4YXM0dXBRZm11OW5KYzdMaUtLc3VTTWQyYTM2TzZJWTFzaFU5UFhEUmg4a2RwQkRDVElyQXBpX3YwMHhRTnN4dkY2S1l4VUN1eUViemNCblgxbmVqRDJmTHFSVS1Ha1Y1N1ZEeWdkWTRxeFREVWV1b1pib1dGbXhNSzNHUkVhS3VTQ2I0LS1rV3BXQzcyTDZ4ZVJTalRmWnZLMFJWV0lXZHZLNmRyNGtoNjB6aWN6aXBkeU1KZkJBS3Q2N3NNdk1UUXIxel80NmJVSnJQbzZFQlN6YlpFcEtvSmZKNkp1WU9YZk1rWEEzZnNJaUpTSXB3MU1CRWZEVmZ0b2g3Mzl2MVJwWDNDT01vSW04SGFtb1V3d2hpYS04NDk0TGNpVnJ1MEFaSFdFS2haLVFXY9IBigRBVV95cUxOQ0REeWhsNHFfaGhWZ09GUFREbFNJTVdGQWFaY1k0Q3BrNHBTTkFXRzNuRDVRd2tULUVuT2VMbzN6LUlTLS04TWNvdnhQYWNLSVpwT2pxS2xlSHNaNThIYUlsMlJWV2hiV2pLY0xzazBCUHdBbjRQU1lUT2VoODlueFBfNmswZmNBMG8xRTZ5ZUJhZ3NfR3JxOGRtU182MlVuTFJZQnV0bmRKVzFGeWJvdU1OQXdMZFNKcXNpSlZoTVl1RE5BTXUtTHl5ZTE3V0wwb0hCZ010Sm0wMmQ4T1poNW56cnNnY2cwc21UYWxSSnZjaHRoRldXOFFWSFk5U1VyUnBwTDVDc05aWV9QbW5DRzlkYjdYckFZQTdaOWdjeWhWUWZGc3NreGVRTEl1WnNBNllHTjI2Qk8xTFNzb0s5Q1l4V09TdTdqZDJVQUtaSl9PSjV6NHNMcVRIUmpWRS1VcnkwRnFFU1hUSkRyN29QSXBuZmFRQmx4dmtYV1otc2FNR2tTcE5ndEJYYV9hU1ZSRTcwVXdRLVpZODNrQV9BSjFDXzk4SGFHdlFQN2RXYkRrN21IUXJnMTVtSWtoRXk1UzJXeldlRE5uLWVUbm1rSFJXaWZpR04yNndPYjhqX0F0WmdrbEdBTld0T0Z0ZERPMzV3RTFXRk9LaDRzZ2g0Z3FNOVkyZkVUSEE?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-26T12:14:00.000Z",
+     "seen": "2026-12-26T12:26:50.333Z"
     },
     {
      "title": "ماذا يحدث في كوبري أكتوبر بمنطقة رمسيس؟.. نائب المحافظ يكشف لمصراوي",
@@ -2669,13 +2678,6 @@
      "time": "2026-12-26T09:17:16.000Z",
      "seen": "2026-12-26T08:23:59.275Z",
      "impact": "هم الأسر المصرية المهتمة بمتابعة الخطط الحكومية والتشريعية الخاصة بالتعليم ومواجهة تكاليف الدروس الخصوصية."
-    },
-    {
-     "title": "انخفاض الحرارة مستمر.. الأرصاد تكشف توقعات الحالة الطقس ودرجات الحرارة",
-     "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxOcjJWYU5YN0szSHJFaS1EV3JtS2VqdEJ1TFpXbkV4VWItSVNPVi01QmdtY2hYZHFrU0JNNU5SNS1YUjBWNFkwbEk4R052Z0NId3V1aGNKX1YtbWg4M0lETnAyZXFEV0JNZkZ3bVpjclZlMlRjMXZuTmhpNXBYaTU1cXB4b0FNTlVoQlpCWVIwdGU5bEpOUktFXzh1UnNWMWI3MC1raTJlS0xOSmduTVNYZllmOGxRLWFSLXVsYUxYV05BZUl1Z1UyX3pnRW9CUWJKZU9BY3BJNXl6anpic0paRjZDR1VhdG1rNkxSNzVpSGlsMHBQMVBIM05xTFpIUXY0UjE0Q09zbWc0aFNsQlhwcm5yZDZhaEpPNmxCbXQ5clRPd2hoVmxFcFBlWmhVeGxlOTJra2pTTFRmTC12Z2VUckpYUktMQkxXNVlFR0tvdzR1a3lQLWZxZUt2S1ljTVh4LXQ3aU5VLXowWHFhTjJreW9NUzhOZEk2cGFud1FkMjJsc1c0M2FxaXJhMnlWR3hFdjA5UmRfaFlySzZNUTltZlpfOHQ4QlRXc1VCR1pFVnFOQUd1Q2pWU2R6UU11QVF6ajJoM3V2SFgxN0dtSVU1clhUbW53ZVR5VEZFYUM4THZVeG9RNnhGTGVJTy1JOE1CSFVpYWV2MlZ2alBGNkE1bFo3YWhtbFRIaHpreGtKOXliRm83VU13bHJ4VTQ5N2dEUEFpREhNUjd4WDUxUmJuVUZCUi1GV3lMWWZQc0h5b9IBugRBVV95cUxNRlh3RUpRZGZrN1BHRDFEOXo2LWVNU2J1a0RDeVI0M0hVY291STlSc2owNXhmRFBkWGtQYmFEb1dWNm9laVdRZEdCMmw4QTR0VGNiTVNlc2JXSXRMelZkVVp4Nk43Y2swZ3V5M3UzakdwTFBGZEVxMzY4UlNrazJFN1VaZ0NoTDFmYlFVVDJUejQ5bk81T295UWZBRFZ3RnJ3cS1IcE5yQ0hUVWEwUWtLOXlacGp4MDNLZEFFU0VoN1JsVG1qMUw4VFhCVVFQMXRQYUZvQm9ZUENtZUFoem1lZWlUY0tqOVhRV2VxX1hmUGxlUHY3U1lEWmRfMFhnQzVFcXlhX0c1WnFyMHZTa3JhQkU2OTJCV0lUQzllVzA3eGx5cjRVSWJJN21NaGR6bTVlcHRLWHlmV0dZRk85SXJqcEJLOXc5U3paOVRRTl9pbGs2bFRHa3pQNjA4QXFvVmxfZ2RFaEZwLVFIRXpDZFZ3a1NTLUlqdzZDMFI5RlVZZTVpc1JHTWZHOEsxd2ktQTNlRGwtbElJQWpwdDl6OHJ4Q3RUVmxhMGIxa3hCSDFJU0VxcENIb0hpaF9zOHAxUHp0T1Rhbm44cDdKY3U5cDlzSzNmN2NnZ3VkelY1NFJhUmNSM09sT0FDM2FvWk44RW55TXNWbHJ6OS1RQlNPWUlPZEFtb3B4djJqLXVLVXBRenBKRFJpSEYzb0t5dV9ZNlNUT3hpMWpGQ25PSHBaN1NFZXBzUFdoZE9fRkE?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-26T08:00:00.000Z",
-     "seen": "2026-12-26T09:56:50.953Z"
     }
    ]
   },
@@ -2683,6 +2685,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "أسعار الذهب في مصر دون تغيير.. تعرف على سعر الجنيه الذهب",
+     "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQQUpaZkljb3Z5eU9YZElEV1oxOFNoTnJpa1lKcHZSR25TTkpBeHZlNWNkMy1qdS1fUVUyTWIyN2h3RjlqblZidVVjQXdGREpXTllsSXIwOU1QQ0xsbG1hNmdaNVNLNzdOVExLVzRRUjZyazVMbG1aVUF1ckNaWjhkaXBQSWpJX2kzVTdjc2NfRFRjM2lHR3ZWS25zanZwRkU1bjdYR0JEVkg5TDlxVUJScUIyeDNGQXpGSXpWMGR3VHFSbnRfaWZxWE9FemptWkltU2VWYThyZVVwZTBWXzBJLWNiMUtjWGR6clVCZXFYaWV0WlktTGlidE4zWHRRTWZScmdEV0lhek05QUxRQVhJRTZlSzFIbUpsdkdzM0tUWGZMZ0cyR0RYVmNJeFY1RVZXVktqRGNpanZBQ3NadXdLY3pSZVcyamEtOVlkWnhqbTVmY05waVNoOG9lOUNuM0EzTWRQNWtuX093SlhHVjZDcGpudFI5Y0hOZE9sYkN6N2dBUjBqWUNzclM0M3FvZ3RXMkwwNTRENTRtREhpTmcw0gGaA0FVX3lxTE1UM2YySDlSMXZQc043VHREMmpBajNqSExXc3RPaEczR2l0bE5EMjU2TG1WV18yZDlGWE1VVzZlYjhmOUVYSnRlX3RWa01ES3ltX0psR0p3UE1OeHZKdVlqN1hIM2NkQ25YTFR2dktPc25BYmRPbTlJLU5Cd1B4TkZjY0xGVmdPd1JuRVNvcHA0OWNjaTRXNTZibWJkWXBlZkx0amVhdWNKdkwtNHlLQ0QtTEpZZWczRnh6WFRrRUlXTjhvaHp5aXh0MktfWnlsbTZNeUQ5bFNEeFBhSHRteGtHS01jOEljU0lpZHRaR3pVdnhsaEZDc0lhdWE0eXg4LUpha2dpWEs0RnFURGhtT1hiSWdoVUlDcXpIaXIydVBrUGprYXdKcVVEd0c1cFprSzBvb1RmVm5JLWc3SUw2OXAzV0VIWTJfSjVCLWR5OXFTTFZETklpRkp0ZFRXbzhfWVlLTERaazB2ZkZjOE1HTExOc1I1bzktdnp3REszRVc1bGdHTVlfeGNIVV80dDRFZmdwVnR2RC1xNVpn?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-26T12:22:00.000Z",
+     "seen": "2026-12-26T12:26:50.333Z"
+    },
     {
      "title": "استقرار أسعار الفضة في مصر.. وعيار 999 يسجل 79 جنيهًا",
      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPOVRxbjJTc1dQZ05kTDBPdXFPTGxoZXc3YlJzRW94bEREU1p0NWhOaHMwWVUzVTVHamZHaEx3bDVKR1FwU2ozVV9GVzdkSU9VaU5UbG54VENUeVEyZExMMGR5VUxNazkyQXJTcDJjTHZCRXY1MnR5OXJyRlNoNXNZUGRiRTREdHBWendBVTRsQ1NyYThwcHpYell2NHQzT2Q3V0EwOUdHYTNZLWdGbzdxYnRGZTV5WTZydTY2czdsWG0wNGpEcDdWVFZxQXN1WjJVekIzWXBjOURqc1ViR0pFOGRubTIyZFpEYXdmRWtjUlZpcHhGeURqT3hwbUtKc2JLOWtyRUpDUnFwM2lJbGQxUHlJM1p5UjNUdVo1cGJMWDlLMUwtNFJubFdB?oc=5",
@@ -2781,13 +2790,6 @@
      "source": "المصري اليوم",
      "time": "2026-12-26T11:25:00.000Z",
      "seen": "2026-12-26T11:26:50.600Z"
-    },
-    {
-     "title": "ديلويت: غلاء الوقود يقود طفرة السيارات الكهربائية في ألمانيا",
-     "url": "https://alborsaanews.com/2026/12/26/2016173",
-     "source": "البورصة",
-     "time": "2026-12-26T11:19:21.000Z",
-     "seen": "2026-12-26T11:56:50.718Z"
     }
    ]
   },
@@ -3118,6 +3120,27 @@
    "title": "العالم",
    "items": [
     {
+     "title": "تحذيرات وتهديدات.. كتائب حزب الله تصعد ضد حكومة الزيدي",
+     "url": "https://www.skynewsarabia.com/middle-east/1913816-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%88%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%B5%D8%B9%D8%AF-%D8%B6%D8%AF-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-26T12:19:04.000Z",
+     "seen": "2026-12-26T12:26:50.333Z"
+    },
+    {
+     "title": "لماذا تتمسّك موسكو بهدن قصيرة وما فرص التفاوض؟",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%AA%D9%85%D8%B3%D9%91%D9%83-%D9%85%D9%88%D8%B3%D9%83%D9%88-%D8%A8%D9%87%D8%AF%D9%86-%D9%82%D8%B5%D9%8A%D8%B1%D8%A9-%D9%88%D9%85%D8%A7-%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D9%88%D8%B6",
+     "source": "فرانس 24",
+     "time": "2026-12-26T12:15:43.000Z",
+     "seen": "2026-12-26T12:26:50.333Z"
+    },
+    {
+     "title": "غزة: جدّة تتعلّم القراءة والكتابة في خيمة لتساعد أحفادها على الدراسة",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D8%BA%D8%B2%D8%A9-%D8%AC%D8%AF%D9%91%D8%A9-%D8%AA%D8%AA%D8%B9%D9%84%D9%91%D9%85-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D9%88%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%D8%A9-%D9%81%D9%8A-%D8%AE%D9%8A%D9%85%D8%A9-%D9%84%D8%AA%D8%B3%D8%A7%D8%B9%D8%AF-%D8%A3%D8%AD%D9%81%D8%A7%D8%AF%D9%87%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9",
+     "source": "فرانس 24",
+     "time": "2026-12-26T12:11:15.000Z",
+     "seen": "2026-12-26T12:26:50.333Z"
+    },
+    {
      "title": "لقاء كوشنر والحية في إسطنبول يشعل الجدل.. نفي أمريكي وفلسطيني لما كشفته تقارير إعلامية",
      "url": "https://arabic.euronews.com/2026/12/26/washington-hamas-deny-kushner-al-hayya-meeting-istanbul",
      "source": "يورونيوز",
@@ -3160,26 +3183,11 @@
      "seen": "2026-12-26T11:26:50.600Z"
     },
     {
-     "title": "بيرو: البحث عن عشرات المفقودين بعد انهيار أرضي في سان غابان",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D8%A8%D9%8A%D8%B1%D9%88-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%8A%D9%86-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%A3%D8%B1%D8%B6%D9%8A-%D9%81%D9%8A-%D8%B3%D8%A7%D9%86-%D8%BA%D8%A7%D8%A8%D8%A7%D9%86",
-     "source": "فرانس 24",
-     "time": "2026-12-26T11:15:22.000Z",
-     "seen": "2026-12-26T11:16:50.358Z"
-    },
-    {
      "title": "كيف يؤدي الحمل إلى تقلص حجم الدماغ؟",
      "url": "https://www.bbc.com/arabic/watch/cw777jer7e4yo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
      "time": "2026-12-26T11:10:48.000Z",
      "seen": "2026-12-26T11:16:50.358Z"
-    },
-    {
-     "title": "السودان: اشتباكات قرب الحدود مع إثيوبيا",
-     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83%D8%A7%D8%AA-%D9%82%D8%B1%D8%A8-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D9%85%D8%B9-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7",
-     "source": "فرانس 24",
-     "time": "2026-12-26T11:07:03.000Z",
-     "seen": "2026-12-26T11:16:50.358Z",
-     "impact": "يهم المتابعين في مصر لتأثير التوترات الأمنية الحدودية في السودان على الاستقرار الإقليمي المحيط."
     },
     {
      "title": "أجمل هدايا عيد الميلاد: هيلاري سوانك ترزق بمولود في سن 52!",
@@ -3194,13 +3202,6 @@
      "source": "BBC",
      "time": "2026-12-26T10:41:15.000Z",
      "seen": "2026-12-26T10:56:50.504Z"
-    },
-    {
-     "title": "رادارات تركية في دمشق.. قلق إسرائيلي من تحول موازين القوى",
-     "url": "https://www.skynewsarabia.com/middle-east/1913797-%D8%B1%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D8%AF%D9%85%D8%B4%D9%82-%D9%82%D9%84%D9%82-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%AA%D8%AD%D9%88%D9%84-%D9%85%D9%88%D8%A7%D8%B2%D9%8A%D9%86-%D8%A7%D9%84%D9%82%D9%88%D9%89",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-26T10:29:44.000Z",
-     "seen": "2026-12-26T10:36:50.939Z"
     },
     {
      "title": "\"إخوة الوطن ونظراء الخلق\".. مقتدى الصدر يوجه رسالة للمسيحيين في العراق",
@@ -3329,6 +3330,20 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "الموعد والملعب وطاقم التحكيم.. إليك أبرز المعلومات عن مباراة الزمالك وبيراميدز",
+     "url": "https://arabic.cnn.com/sport/article/2026/12/26/zamalek-pyramids-egyptian-league-match",
+     "source": "CNN بالعربية",
+     "time": "2026-12-26T12:21:19.000Z",
+     "seen": "2026-12-26T12:26:50.333Z"
+    },
+    {
+     "title": "بقيادة محمود بسيوني.. طاقم حكام مباراة الزمالك وبيراميدز في الدوري المصري",
+     "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxPQXVtbnZ5MldTMDkxamlzb3dRdEVJeW5sckFPOGUxWkV4YXQyaUpjRWYzTm1qRzRlbG1RSG5Tanh4RVB4N3JVeTdNS3ByU0RQY0doQ3NsTmtyNjA2RmpBWHdyNkQ2TzRYRi1uMFVlTkcwSXFqTmN3c3ZKY2plS0RXcVBxSXBMSjJSaGhVWFM5NjM0S1pZUlhwQUZDMTRQN2NDWDNNdkpxeXpCNG02S0w3Q0hwVlpaVUlFUnlidzhhNXdadmd5QThSa3NGSGFYdWJkcEt4eTd6SGhoODczU2h2SjNYQU1zLVR0SVhRaWM1aUcySlYzTDMzYmx2NWwzMEFSY3VsVFRqOEdFODBjUWxLeGFKbzIwVzhRYXZJa1RKZE0yZFE3WlctaTB5YVExMFBfcmJZZTdzQU5aUkkzOVBGVHAyVUZkemNmZ2FIbWpTR3hEbFNWU2tNVVpPMU9PejhIUE42UF92OEl1VFBKZTAtMURMR1J6UklwUTRGZExqVkJKXzYyaWhRdVZqMFFaNWU2ZHBveW95bS11YU1EblRjcTg3WGZxZTRObm1GREV0b3d5dUhEelpTZUtUQmVkMG5weEtFS1pLNTZmVlliU29ybmlZdGZIRjBkNzlnVHRSVFVKSnBrNnRFUDFNNVNacWZZLTViN08zMDZ1a2ZONERWUURrNmpWdGJCUjl6NFRwcG4wd3pxUHA1aWMtWVhLUEhSS2dRbTJTaHpXZDRpV2o3OHBiSXlkcWJfUWhlbVhTMV95My1aS0ZIMXN0T0NrYlNHMFptNE1DYXdKT0hZb002ZtIB5gRBVV95cUxPUUh6eXJINUx6UjJnVUtTLV9NUmJKUWJfaEVoNjBCbC1uaV9RbEVfRkFHd3VyQ3RFRGdvM1c3eG11RFdrSlgzYlNUbTg1Szkta19BbnVxZElCOU91RHZwbW1ZLV9faElfWTViN0ItOHZzcUxnTHFEaW5yblV3XzZVcWYyVXV6NFdWLUYxeGQxckFDRTdJUkpVY0M0SngwSWVJRTYxTjl2OG1QTDFody1wQVpwRFBYZ1dheXpYbDJWcy1XNVg2TUg3S3Z6YWMzY19KWjlKTGVUZ1VhTE8wZmx1bXN5MzF4TmFWdFIyZzRBcFNtZ3Frc1VaVTRtNUpPaE5qeGtQTnBPOExRc3Rhc0ctUU1FdUdYMzFRM1dheDgtZ3RCRDNrV0hyMFBQQVZETFI3S3RZd2JJTkFERWVzSlprQlF4RllWbEh4RnM3Q0MyRHRkdTJZYktUYW5tcnZ4OHdsT2pncUR0bnRKX0lCcUkxQ3N2WFotdGNWVDN2SWVTYXJBNGF0WlRZSGRoT3ZXNTVpbUVJUnhOeVQ1NlMxU3N4aXN0alRHckRNaUVTcW5hUDZYWHRzZG5kSGIxS3dWQm5RUjI5N3lqZzF0cjdyWHJqZ2tQOGR3R1V3dnJ2bWkxbjhnaW43WTVJTHJlZUo4dnVrd29zdjNFLWFjUWxhMDdMZkhnVllTdTRJZ0xZLTJ2NkVJUmU5OERTNm9sN2ZhVmpJZGZRc1N5R2xtXzBpVFpzNzR4SlQ5bkJ2d2Z6Wms5TnpxUVNWeGFHMjZ1N29kQVJLQUxaN2tUb1F2dkNiMGRQbjZ6THdDUQ?oc=5",
+     "source": "يلاكورة",
+     "time": "2026-12-26T11:23:00.000Z",
+     "seen": "2026-12-26T12:26:50.333Z"
+    },
+    {
      "title": "رافينيا يفسّر سبب رفضه المقارنة بميسي.. ويكشف عن لقبه المفضل",
      "url": "https://arabic.cnn.com/sport/article/2026/12/26/raphinha-messi-barcelona",
      "source": "CNN بالعربية",
@@ -3392,13 +3407,6 @@
      "seen": "2026-12-26T10:46:51.017Z"
     },
     {
-     "title": "\"الحكم خلّص كل شيء\".. سليمان: الزمالك يُعاقب لأنه فاز بالدوري.. ومصلحة بيراميدز أولًا",
-     "url": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxPSGFqelBYNE1OQVhUMEtTZzYzUUxxR3lVNC1xYnZzYTJBNzk5WjdyVjJLbVd6Wkh6Q2tCaUdCOHRfN3U2cFZDZ1BpWEhpM183YmVHQk9UVU4xb2JfN1UyOWoyTDNaTDkzbG9hd0V0TnRGY3RqZjRweDVxY25mZmdJdnlPSktrQ18zQ2hSa3pRdUdMSEcxX0JQNjJvYS0wQjYweHB2WXpvemFOTnExYlNjeHZ4NWFua3NqcW5iVUN6clhPWHlmM21hWXBGMVplSmNnU0o0bkk4d3BZX1dDcTJyVWpzMWJUWUFtcWdUeVFMcjFROHlXVVpYYV9pV2J0eVEtcWJqQUtiWjN1a1llR2UzX3ZhaDE4QW1VUF93UUxRczBXTGZIREN1ZjlPTThrZVh2WUpYQlUtYi04alNSQUMtUzZNekhGYjczNXROLXRIOTctUlVDcWZWY3F5MEZ0Z1V4VEY0Zm1kck8zVG44bUN1Q1QtN1prQVp1WG93c0tIOURDaVNIaW1rc0J5VW1yZEFsNFpMVTczdXVRWElJUTJNWEtoX051dThkN1dHaGg5NFhHYzF2QjJneWhnSktLeWVNTTRuWWNtTGt6a25RZ3laazZDQm9GRXdDal91ak16Yll6WFZjcTljWUVqS0dzclhrZWVUTmd5eHF0OURTZ2puS0JDWnoxUml2OTJ0RjNDdUlXR0pMWjloOHVQUUstN3NHSE11QXQydWRIbXptZ2w3bzBuY2J1ZzJrMUJ6Mnp2ZHp1X29BX2E1c0xLYWNmRUhZbXBQT3pNN25CMDd0RENPV25STnJ1OTNYMFJHV0JrNjZ0UVhQU3hKctIB_gRBVV95cUxNc3VXRWVrdUxPUXVSdmRPNG1HVjFtOU5pRkp0dmNRNmRJVlY1N05SR2E1VmVlTGNJNUt0bDl2SmlRWmZhS2Z6RXAwY0ozT21YNjJjcjJPd0tadk5qZmNiSGNSY2VGT1FNS19TY0JKb3lmV3c1OEYyUk1leGsyLTJFVlk0WGdHcFZVbklHcTM5WWZZeTVoemVrbkpoU21zZDhrY05kRkN1QzRsMlFRNUVzNnE3SEV6b0p2U1ljZ0ZudU96OG5ZVzF5c1E2aXBDNHVpR09DR3M0eTlHOVJpcjlZeDJCaXpkYjRUNnMzMmp4Y1diX1hWVWtSVmVUY0VxeVNRZTZ4dWlONkZXSE5aZ2xoTWxBc3lpN2NVTmZoXzBoSDBJWUhsWGdEVzQ3YXluc09HdnB2TzFUdUMySV9ObkFhQjNtUlBjRU9qRFUzZVBUdWNtekdPTnhoWnU5ZGNSREYtOHVUeldkQXZacmw0UDdxdzZsLVVSbmNJTkpyVnpEMjU1QkhvUTcyS255TldBTUl1c1d4ODEwWWRNM1BXVUE2RkJGWmVtZWt4TlBYQ0tNVHppWmVpQW9GX19odjdTckdfYzVrODRYa0VNLWgyXzdmb3FkNzNxZXpYa2J2NV9rMVlzZkdfVHlBOThXZEpBS2MxUDk5Q1J3VnAyckxsY2hUamNCOHkxZndRZTlyTHhBQ2E3VmZqb1pHbzRneVJyRllNZFRoRUYwbW5OZFF6TUtDWTJnaVhseWJMX2o4YXpEZDJzTmZ4cEx0NWVEc1NkRFlkVTAxcTVTOU56V3dGSENQS043bHBLZHJYOFBiTWFCblRCbkhaWUFHSS16Qi1fQQ?oc=5",
-     "source": "يلاكورة",
-     "time": "2026-12-26T08:52:00.000Z",
-     "seen": "2026-12-26T09:46:50.874Z"
-    },
-    {
      "title": "الخليج بعد حرب 2026: حين تتحوّل الجغرافيا من نعمة إلى نقمة",
      "url": "https://www.bbc.com/arabic/articles/cqn77mk7267xo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -3418,13 +3426,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-26T07:30:00.000Z",
      "seen": "2026-12-26T10:16:50.363Z"
-    },
-    {
-     "title": "فائق بلقية.. أمير تطارده حكاية أغنى لاعب في العالم",
-     "url": "https://www.skynewsarabia.com/sport/1913749-%D9%81%D8%A7%D8%A6%D9%82-%D8%A8%D9%84%D9%82%D9%8A%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1-%D8%AA%D8%B7%D8%A7%D8%B1%D8%AF%D9%87-%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D8%A3%D8%BA%D9%86%D9%89-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-26T05:13:05.000Z",
-     "seen": "2026-12-26T05:23:59.894Z"
     }
    ],
    "ai": false
