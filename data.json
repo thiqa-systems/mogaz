@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:14:00.487Z",
+ "updated": "2026-12-26T04:23:59.720Z",
  "minute": [
   "شهدت الأسواق المصرية انخفاضاً في أسعار الأسمدة مع تسجيل فارق قدره 12 قرشاً في سعر صرف الدولار بين البنوك واستقرار لعيار الذهب.",
   "تصدر قطاع العقارات سيولة الأسهم المقيدة في البورصة بالتوازي مع إعلانات عن طروحات سكنية ومتابعة لأوضاع السوق العقارية.",
@@ -10,7 +10,9 @@
   "at": "2026-12-26T04:03:59.464Z",
   "model": "gemini-3.8-flash",
   "key": 3,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-26T04:23:59.720Z"
  },
  "markets": [
   {
@@ -20,8 +22,8 @@
    "group": "fx",
    "home": true,
    "value": 53.83,
-   "change": 0.09,
-   "asOf": "2026-12-25T06:26:37.000Z",
+   "change": -0.11,
+   "asOf": "2026-12-26T04:18:59.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -31,7 +33,7 @@
    "group": "gold",
    "home": true,
    "value": 5522,
-   "change": 0.86,
+   "change": 0.66,
    "asOf": "2026-12-24T18:44:57.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
@@ -42,7 +44,7 @@
    "group": "gold",
    "home": true,
    "value": 6305,
-   "change": 0.86,
+   "change": 0.66,
    "asOf": "2026-12-24T18:44:57.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
@@ -52,7 +54,7 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "value": 4733,
-   "change": 0.86,
+   "change": 0.66,
    "asOf": "2026-12-24T18:44:57.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
@@ -62,7 +64,7 @@
    "unit": "ج.م",
    "group": "gold",
    "value": 44179,
-   "change": 0.86,
+   "change": 0.66,
    "asOf": "2026-12-24T18:44:57.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
@@ -93,8 +95,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 14.35,
-   "change": 0.09,
-   "asOf": "2026-12-25T06:26:37.000Z",
+   "change": -0.11,
+   "asOf": "2026-12-26T04:18:59.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -103,8 +105,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 14.66,
-   "change": 0.09,
-   "asOf": "2026-12-25T06:26:37.000Z",
+   "change": -0.11,
+   "asOf": "2026-12-26T04:18:59.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -113,8 +115,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 172.65,
-   "change": 0.09,
-   "asOf": "2026-12-25T06:26:37.000Z",
+   "change": -0.11,
+   "asOf": "2026-12-26T04:18:59.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48912,
-   "change": -0.56,
-   "asOf": "2026-12-26T04:14:02.000Z",
+   "value": 48789,
+   "change": -0.81,
+   "asOf": "2026-12-26T04:24:05.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1646,7 +1648,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-26T03:53:59.404Z",
+  "at": "2026-12-26T04:23:59.720Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2537,19 +2539,19 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-26T02:22:36.340Z",
+   "at": "2026-12-26T04:25:00.707Z",
    "articles": 3,
    "items": 8,
    "changed": 0
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-26T02:22:39.087Z",
-   "headlines": 6
+   "at": "2026-12-26T04:25:03.472Z",
+   "headlines": 5
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-26T03:53:59.404Z",
+   "at": "2026-12-26T04:23:59.720Z",
    "arabic": 53,
    "total": 205,
    "errors": []
@@ -2561,24 +2563,38 @@
    "title": "مصر",
    "items": [
     {
-     "title": "تمثال الطفل حورس «حربوقراط».. قطعة أثرية من العصر الروماني بمتحف مكتبة الإسكندرية",
-     "url": "https://www.cairo24.com/2553881",
+     "title": "في ذكرى رحيله.. حكاية فريد الأطرش من الهروب من سوريا إلى عرش الموسيقى والغناء وقصة حب لم تكتمل",
+     "url": "https://www.cairo24.com/2553837",
      "source": "القاهرة 24",
-     "time": "2026-12-26T05:11:48.000Z",
-     "seen": "2026-12-26T04:14:00.487Z"
+     "time": "2026-12-26T05:23:47.000Z",
+     "seen": "2026-12-26T04:23:59.720Z"
+    },
+    {
+     "title": "مديرية العمل بالأقصر تنجح في تسوية نزاع عمالي وتكثف جهودها للتفتيش على محطات الوقود",
+     "url": "https://www.cairo24.com/2554075",
+     "source": "القاهرة 24",
+     "time": "2026-12-26T05:23:43.000Z",
+     "seen": "2026-12-26T04:23:59.720Z"
+    },
+    {
+     "title": "تُستخدم في أواني الطهي والأقمشة.. مراجعة علمية تكشف علاقة المواد الكيميائية الأبدية بأورام الكبد",
+     "url": "https://www.cairo24.com/2553856",
+     "source": "القاهرة 24",
+     "time": "2026-12-26T05:21:47.000Z",
+     "seen": "2026-12-26T04:23:59.720Z"
+    },
+    {
+     "title": "حلويات ووجبات دسمة، كيف تحمي صحتك خلال الكريسماس؟",
+     "url": "https://www.vetogate.com/5799010",
+     "source": "فيتو",
+     "time": "2026-12-26T05:18:53.000Z",
+     "seen": "2026-12-26T04:23:59.720Z"
     },
     {
      "title": "اليوم، أولى جلسات استئناف لاعب الأهلي السابق على حكم حبسه 3 سنوات",
      "url": "https://www.vetogate.com/5798944",
      "source": "فيتو",
      "time": "2026-12-26T05:09:25.000Z",
-     "seen": "2026-12-26T04:14:00.487Z"
-    },
-    {
-     "title": "سعر الدرهم الإماراتي أمام الجنيه اليوم السبت 26 ديسمبر",
-     "url": "https://www.cairo24.com/2553843",
-     "source": "القاهرة 24",
-     "time": "2026-12-26T05:06:47.000Z",
      "seen": "2026-12-26T04:14:00.487Z"
     },
     {
@@ -2589,18 +2605,11 @@
      "seen": "2026-12-26T04:14:00.487Z"
     },
     {
-     "title": "من سوريا إلى صعيد مصر، حكاية القديسين أولوجيوس وأرسانيوس",
-     "url": "https://www.vetogate.com/5798856",
-     "source": "فيتو",
-     "time": "2026-12-26T05:01:04.000Z",
-     "seen": "2026-12-26T04:03:59.464Z"
-    },
-    {
-     "title": "رئيس شركة مياه مطروح يتابع خطط تطوير الأداء ورفع كفاءة الخدمات والاستعداد لموسم الأمطار",
-     "url": "https://www.cairo24.com/2554033",
-     "source": "القاهرة 24",
-     "time": "2026-12-26T04:59:02.000Z",
-     "seen": "2026-12-26T04:03:59.464Z"
+     "title": "أمي أهم دافع .. محمد عبد المنعم يكشف أسرار بداياته الكروية",
+     "url": "https://www.elbalad.news/7232053",
+     "source": "صدى البلد",
+     "time": "2026-12-26T04:15:00.000Z",
+     "seen": "2026-12-26T04:23:59.720Z"
     },
     {
      "title": "إصابة 11 شخصا في استهداف صواريخ روسية لمبنى سكني في كييف",
@@ -2617,11 +2626,11 @@
      "seen": "2026-12-26T04:03:59.464Z"
     },
     {
-     "title": "بعد العودة للملاعب .. محمد عبد المنعم يرد على المشككين برسالة قوية",
-     "url": "https://www.elbalad.news/7232051",
-     "source": "صدى البلد",
-     "time": "2026-12-26T04:00:00.000Z",
-     "seen": "2026-12-26T04:03:59.464Z"
+     "title": "برنامج التحول الاقتصادي يستهدف خفض مدفوعات فوائد الدين إلى 43% من إيرادات الدولة",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5vMk9LSnNlUmZubWRXQ3NYc1dMdjJLN2JqU0o2TjlTQ3JDN2diYk1qcW1KRVBsZW1VVUdUSkVUaDZiYVh1?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-26T03:20:57.000Z",
+     "seen": "2026-12-26T04:23:59.720Z"
     },
     {
      "title": "لميس الحديدي: محتاجين نروح لرئيس الوزراء نقوله سعر البترول نزل.. رجّعوا للناس شوية فلوس",
@@ -2645,18 +2654,11 @@
      "seen": "2026-12-26T01:12:15.015Z"
     },
     {
-     "title": "برلمانية: برنامج التحول الاقتصادي خطوة مهمة نحو بناء اقتصاد أكثر قوة ومرونة",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5rblV1ZXZLR3o1OUlkV2hreTEwdEMzUkFoUnc0Z2ZyRHVHWEN6eXB6b2lJZG1EcmU5R2lVejdRcWNiUnVG?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-25T18:29:12.000Z",
-     "seen": "2026-12-25T18:41:34.307Z"
-    },
-    {
-     "title": "«أنا صائم لأننا في شهر رمضان».. فيديو نادر لـ محمد منير يرفض تناول الطعام ببرنامج ألماني يتصدر التريند",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40dnppMFdDTzNGTjlpR0N6TmZ6Ql8wUGNwQzhaRmRpVFVUc0ZWdWZGeWtxdFhOczVKTXBhOENPVjNiUmxlWHdaYVFMQUwwLXEyUjdHSmdlcnhVNlNpTzAw?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-25T18:26:00.000Z",
-     "seen": "2026-12-26T02:12:14.968Z"
+     "title": "«شفيق يا راجل» الجملة الشهيرة التي كللت نجوميته … محمد نجم.. التقى الشيخ الشعراوي فغيّر في أفكاره وقناعاته وامتنع عن العمل في السينما",
+     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOT3ZaWFJSS09nWHlEd0dmdFRPb3BIX3BiUW43R3daTkNsRXRCbVJKdmNOMTZqNEhyUjZuME1JaDV1WmE0eGxhYnhHYnFLQS1Ya1l0S0cydnFYMHR6c0hQdUJ4cmxZekYzN2lrNWVUN04wUERsdVhxUDV4aXJkeUFkMGI0aThRS2xhSGV3Q1g3RXJjaVN1RV9lbjJxcTgxamFnT0lvWVE0VC0tNWx0aUJvY0p1YmdqcnRDdnp3d0Ribl9pVG9maHdoR3BiMVZrV3R0c082MFJJbVNzcld3NF8yMW1tSkVLYmRaYnFpb3BGNWptWXozb2RZMWFmWjkyczJMclRSSlhTV3F1Y003ajdsSWRvdEw0QVVndnREem9EUzQtcEhMQmJvYVlQaDI2djg?oc=5",
+     "source": "صحيفة الوطن السورية",
+     "time": "2026-12-25T19:53:31.000Z",
+     "seen": "2026-12-26T04:23:59.720Z"
     }
    ]
   },
@@ -3100,6 +3102,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "الصين تدعو واشنطن إلى \"الكف عن التهديد باستخدام القوة\" ضد كوبا",
+     "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOQ1dhTkwwN2xOTUR4YjhzaHl0UXJuVmctN0I1N21ZZkQ0TkItU3B4cHdzUjZFbzlZcGkzV3puaUhsYXV2RjhSUVlCQTVBT0dhTXJ1RjM3cC1XTHFDdWhPYUlFTmZMR2xTeE5EbTVaMzhnaU04LVE3MDcyWHNKaDJZSXl5VDlGdVRVWXd2WEV4blRvbHBVV2RJYXNlNTNkZXpuS2Z4Z2FXOGxtNW5ueXNpRWh3bDVaWnNNZEMxMnBtOFBUQlRCRlJCYnJJdi1LUjM1NzlJbGFTNUFVNUtIMUpXYlcwVlBWeERxZlgwOUV4Rk1KcWpkb0s5LVFyZFQ5Nk9jU0pSV2F5WUV1amF2bUZQOFpBc3VOMzg3UkN6WlRBN3FzUng0VThHNXo0RkNXQ2FYa1plemYtS0RTLS1DaFMydkgxSGZkdF9jdnVIMkN3dDRaQlBacUE3N3d3bUlaVVRubzl6bWJhdkNiQndqVHlEWFo2Snk2WmhFbE91cEcweFNSeXFCNEtYZFRRSGFqS01tY1hnOVh5ZU9FcnRtcUlyX0RNUkc3OGJrczB0THduMHZOQ2ZqcHVReklKUm1PLVBtM21lRktyY2VjbVFkZzVwcGNoRkVoV09wTWRqN3ctd2gtbS1hbVB3TXJKeUdHOFVNcWxkYXF3MlFhcWhvTHFpWnB3VE9GYk5FdFVQRXlHQW8zaG04N1lZaHRzY09iTU3SAaQEQVVfeXFMUExhd2ZScWtxU0FlTE14YVFrVlJzd1JTYVpqM3NORlVJczl6a2RkLUFwUVUtZ1o5QTE2TTVEa0pIOW5iOVpmVjU1dVlNSUg0ZjZlbllOTGQ2UWdYczVNT1pLelpuLVlIeVlDMWpKRVEtZVVtaVllR3dYbzJtNGtQaGY4LUZJWWZzeHZkMWVvaUttN1dCUjJFbUlzQ1R3Vl9oY2Jheml1UW82Ul9raWhROTFmajFtOE5MNDBkaXBEY2hua2xVdFg2UmdOS3JqSmVSTFNUM3VpSEI3bEFEem5MTW40VUNOVGVqdjFqUmZWd01LS3BDY3NFbXJMSms4N3Z6MHJLWFF1dGNQTzZVWEZRdkxxNTZTOE5qMFBtZXZVdGdWenNZRWh1ZUMtVG00SHI5MlVBZDQ0Z0o0S25wRVM5bWZxWGZxX1FKd3Z1WGdxNmpUOFRQSjc2TWNLT0pfel9sVWRqUnkzLVB0RzJfYU1ZeFZIeEZLSzRTV2RFVV8wZVJuWjlfYlZoZGRGZHk2M3N3VEhfWWpNT0xYNVQ3YTN0TFpzMGd4M3RPSE00cTBhaVJ0cnBZZkpaQlVFbDdPNmhXOUoyTzVpbnZ5LVBfcWQ2YUI1bTYxY1drWm5JNDllSE1FU01KZDlBQk1aLWZoNndxYU1ncHF2SDNGbjNXU1hHRWJwbDNLbi1nSmFnMi1XTWNCZ25rZzNwd2lybUhOUExMRnNCbnE?oc=5",
+     "source": "العربية",
+     "time": "2026-12-26T03:14:07.000Z",
+     "seen": "2026-12-25T22:11:34.118Z"
+    },
+    {
      "title": "عراقجي: لا مفاوضات جادة مع أميركا لوقف إطلاق النار",
      "url": "https://www.skynewsarabia.com/world/1913741-%D8%B9%D8%B1%D8%A7%D9%82%D8%AC%D9%8A-%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D8%AC%D8%A7%D8%AF%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D9%84%D9%88%D9%82%D9%81-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1",
      "source": "سكاي نيوز عربية",
@@ -3136,6 +3145,13 @@
      "impact": "ينبه المستثمرين وقطاعات التصنيع والتكنولوجيا في مصر لاحتمالات تأثر سلاسل توريد الإلكترونيات عالمياً."
     },
     {
+     "title": "بوكو حرام تباغت دورية لجيش تشاد وتوقع عشرات القتلى والجرحى",
+     "url": "https://www.aljazeera.net/news/2026/12/26/%d9%85%d9%82%d8%aa%d9%84-24-%d8%ac%d9%86%d8%af%d9%8a%d8%a7-%d8%aa%d8%b4%d8%a7%d8%af%d9%8a%d8%a7-%d9%88%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-114-%d9%81%d9%8a-%d9%87%d8%ac%d9%88%d9%85?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-26T00:53:46.000Z",
+     "seen": "2026-12-26T04:23:59.720Z"
+    },
+    {
      "title": "\"وقّعنا شهادة وفاة السلاح خارج الدولة\".. ماذا قال رئيس وزراء العراق عن الفصائل المسلحة؟",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/26/iraqi-prime-minister-armed-factions",
      "source": "CNN بالعربية",
@@ -3164,25 +3180,11 @@
      "seen": "2026-12-25T23:02:15.186Z"
     },
     {
-     "title": "معادلة ترمب الصعبة لإسقاط النظام في كوبا",
-     "url": "https://www.aljazeera.net/politics/2026/12/26/%d9%83%d9%88%d8%a8%d8%a7-%d9%81%d9%8a-%d9%85%d8%b1%d9%85%d9%89-%d8%aa%d8%b1%d9%85%d8%a8-%d9%85%d8%a7%d8%b0%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%ad%d8%b5%d8%a7%d8%b1?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-25T22:40:29.000Z",
-     "seen": "2026-12-26T02:22:14.921Z"
-    },
-    {
      "title": "ترقّب حذر في بنغلاديش.. الشيخة حسينة تعتزم العودة إلى بلادها الاثنين",
      "url": "https://arabic.euronews.com/2026/12/25/sheikh-hasina-return-bangladesh-benapole-border-awami-league-india-execution",
      "source": "يورونيوز",
      "time": "2026-12-25T22:15:04.000Z",
      "seen": "2026-12-25T22:22:14.366Z"
-    },
-    {
-     "title": "الصين تدعو واشنطن إلى \"الكف عن التهديد باستخدام القوة\" ضد كوبا",
-     "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOQ1dhTkwwN2xOTUR4YjhzaHl0UXJuVmctN0I1N21ZZkQ0TkItU3B4cHdzUjZFbzlZcGkzV3puaUhsYXV2RjhSUVlCQTVBT0dhTXJ1RjM3cC1XTHFDdWhPYUlFTmZMR2xTeE5EbTVaMzhnaU04LVE3MDcyWHNKaDJZSXl5VDlGdVRVWXd2WEV4blRvbHBVV2RJYXNlNTNkZXpuS2Z4Z2FXOGxtNW5ueXNpRWh3bDVaWnNNZEMxMnBtOFBUQlRCRlJCYnJJdi1LUjM1NzlJbGFTNUFVNUtIMUpXYlcwVlBWeERxZlgwOUV4Rk1KcWpkb0s5LVFyZFQ5Nk9jU0pSV2F5WUV1amF2bUZQOFpBc3VOMzg3UkN6WlRBN3FzUng0VThHNXo0RkNXQ2FYa1plemYtS0RTLS1DaFMydkgxSGZkdF9jdnVIMkN3dDRaQlBacUE3N3d3bUlaVVRubzl6bWJhdkNiQndqVHlEWFo2Snk2WmhFbE91cEcweFNSeXFCNEtYZFRRSGFqS01tY1hnOVh5ZU9FcnRtcUlyX0RNUkc3OGJrczB0THduMHZOQ2ZqcHVReklKUm1PLVBtM21lRktyY2VjbVFkZzVwcGNoRkVoV09wTWRqN3ctd2gtbS1hbVB3TXJKeUdHOFVNcWxkYXF3MlFhcWhvTHFpWnB3VE9GYk5FdFVQRXlHQW8zaG04N1lZaHRzY09iTU3SAaQEQVVfeXFMUExhd2ZScWtxU0FlTE14YVFrVlJzd1JTYVpqM3NORlVJczl6a2RkLUFwUVUtZ1o5QTE2TTVEa0pIOW5iOVpmVjU1dVlNSUg0ZjZlbllOTGQ2UWdYczVNT1pLelpuLVlIeVlDMWpKRVEtZVVtaVllR3dYbzJtNGtQaGY4LUZJWWZzeHZkMWVvaUttN1dCUjJFbUlzQ1R3Vl9oY2Jheml1UW82Ul9raWhROTFmajFtOE5MNDBkaXBEY2hua2xVdFg2UmdOS3JqSmVSTFNUM3VpSEI3bEFEem5MTW40VUNOVGVqdjFqUmZWd01LS3BDY3NFbXJMSms4N3Z6MHJLWFF1dGNQTzZVWEZRdkxxNTZTOE5qMFBtZXZVdGdWenNZRWh1ZUMtVG00SHI5MlVBZDQ0Z0o0S25wRVM5bWZxWGZxX1FKd3Z1WGdxNmpUOFRQSjc2TWNLT0pfel9sVWRqUnkzLVB0RzJfYU1ZeFZIeEZLSzRTV2RFVV8wZVJuWjlfYlZoZGRGZHk2M3N3VEhfWWpNT0xYNVQ3YTN0TFpzMGd4M3RPSE00cTBhaVJ0cnBZZkpaQlVFbDdPNmhXOUoyTzVpbnZ5LVBfcWQ2YUI1bTYxY1drWm5JNDllSE1FU01KZDlBQk1aLWZoNndxYU1ncHF2SDNGbjNXU1hHRWJwbDNLbi1nSmFnMi1XTWNCZ25rZzNwd2lybUhOUExMRnNCbnE?oc=5",
-     "source": "العربية",
-     "time": "2026-12-25T22:05:44.000Z",
-     "seen": "2026-12-25T22:11:34.118Z"
     },
     {
      "title": "حزب الله العراقي يتبنى هجوماً بمسيّرات استهدفت الكويت",
