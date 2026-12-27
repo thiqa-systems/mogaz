@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:48:25.825Z",
+ "updated": "2026-12-27T00:58:25.972Z",
  "minute": [
   "سجلت أسعار بعض السلع الغذائية كالزيت والعدس انخفاضاً، بالتوازي مع استقرار أسعار صرف الدولار والريال القطري والجنيه الذهب في مصر.",
   "شهد السوق العقاري المصري نمواً في المبيعات بنسبة 3 إلى 4% خلال أول تسعة أشهر من 2026، بالتزامن مع توجه برلماني لتنظيم السوق وتزايد حذر المشترين.",
@@ -10,7 +10,9 @@
   "at": "2026-12-27T00:38:25.338Z",
   "model": "gemini-3.6-flash",
   "key": 4,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-27T00:58:25.972Z"
  },
  "markets": [
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49331,
-   "change": -1.05,
-   "asOf": "2026-12-27T00:48:26.000Z",
+   "value": 49256,
+   "change": -1.2,
+   "asOf": "2026-12-27T00:59:03.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1693,7 +1695,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-27T00:28:25.963Z",
+  "at": "2026-12-27T00:58:25.972Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2596,7 +2598,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-27T00:28:25.963Z",
+   "at": "2026-12-27T00:58:25.972Z",
    "arabic": 53,
    "total": 205,
    "errors": []
@@ -2607,6 +2609,13 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "خبير لـ \"فيتو\": مصر تمتلك خبرة متراكمة في إدارة العجز المائي رغم زيادة السكان",
+     "url": "https://www.vetogate.com/5799602",
+     "source": "فيتو",
+     "time": "2026-12-27T01:54:26.000Z",
+     "seen": "2026-12-27T00:58:25.972Z"
+    },
     {
      "title": "مصطفى كامل يطمئن الجمهور على حالته الصحية بعد تعرضه لوعكة عقب مؤتمر أزمة أصالة",
      "url": "https://www.cairo24.com/2554590",
@@ -2630,13 +2639,6 @@
      "impact": "تفيد نصائح معهد التغذية الأفراد في اختيار أطعمة لتعزيز المناعة والوقاية من نزلات البرد الشائعة."
     },
     {
-     "title": "تفاصيل 20 تقريرا يحيلها مجلس النواب إلى الحكومة",
-     "url": "https://www.vetogate.com/5799033",
-     "source": "فيتو",
-     "time": "2026-12-27T01:35:28.000Z",
-     "seen": "2026-12-27T00:38:25.338Z"
-    },
-    {
      "title": "إصابة شخصين برش خرطوش في الوجه والصدر خلال مشاجرة بين عائلتين بسبب خلافات الجيرة بالفيوم",
      "url": "https://www.cairo24.com/2554589",
      "source": "القاهرة 24",
@@ -2651,25 +2653,25 @@
      "seen": "2026-12-27T00:18:25.745Z"
     },
     {
-     "title": "أحمد عبد الباسط يكشف كواليس أزمة السوبر المصري.. وسيراميكا كليوباترا الأقرب لخلافة الأهلي",
-     "url": "https://www.elbalad.news/7233235",
+     "title": "حسن المستكاوي: رحيل حسام حسن عن منتخب مصر «تأخر».. وبيراميدز الأقرب للفوز بالدوري",
+     "url": "https://www.elbalad.news/7233243",
      "source": "صدى البلد",
-     "time": "2026-12-27T00:35:23.000Z",
-     "seen": "2026-12-27T00:38:25.338Z"
+     "time": "2026-12-27T00:57:57.000Z",
+     "seen": "2026-12-27T00:58:25.972Z"
     },
     {
-     "title": "مؤمن سليمان: أحاول محو ذكرى خسارة نهائي إفريقيا 2016 من ذاكرتي.. وتعرّضت لهجوم غير مُبرّر",
-     "url": "https://www.elbalad.news/7233237",
+     "title": "«دعواتكم ليا كانت بتوصل لي».. شيرين عبد الوهاب تشكر جمهورها في حفل بيروت: «أنا بتنفس بيكم»",
+     "url": "https://www.elbalad.news/7233246",
      "source": "صدى البلد",
-     "time": "2026-12-27T00:34:03.000Z",
-     "seen": "2026-12-27T00:38:25.338Z"
+     "time": "2026-12-27T00:56:59.000Z",
+     "seen": "2026-12-27T00:58:25.972Z"
     },
     {
-     "title": "مسقوفة بالصاج.. النيران تلتهم مخزن إطارات سيارات في سوهاج | تفاصيل",
-     "url": "https://www.elbalad.news/7233234",
+     "title": "انقلب على رجاله .. بن غفير يُهاجم الشرطة التي أشرف عليها ويُشعل المُواجهة في تل أبيب",
+     "url": "https://www.elbalad.news/7233247",
      "source": "صدى البلد",
-     "time": "2026-12-27T00:31:55.000Z",
-     "seen": "2026-12-27T00:38:25.338Z"
+     "time": "2026-12-27T00:55:34.000Z",
+     "seen": "2026-12-27T00:58:25.972Z"
     },
     {
      "title": "محافظ الدقهلية يزور مصاب حادث القطارين ويوجه بصرف تعويضات لأسرة المتوفى.. صور",
@@ -2712,6 +2714,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الدرهم الإماراتي أمام الجنيه المصري اليوم الأحد 27 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxPbV9RSXdILW9sOXRuVjA3V193M2V6dlNuZUJ5SGFUamtOa0Y0SVdXdHBYSHpuZTRpa0phMUFtVldIUnB5LXNYR3BlVjJNY1pkUTJNbm5URXdMcTFLLWw4WFF0aVJNSDN6Mk11di1KbW5lRjVWMU5hQXpUOU92OFhfeWNiWmhSSU5MZzFCM3ByQjNUakViczcteS04SHUyeFpFckE4dWgwYWhLcm5LanJ3VmQydG9SZmVwdEY1NWhQU1hxTVhxT1FRMzVXMmhSZ3c5aHFBQVZpMXBzOFVHSXRaSk81alR1TDhwMkRsd2k2d21EYmhWQmhhbG0tMzVzMlJ6cVBrNXVXdEhaNkE1NU9qenNCdDRoNVRaVVhyZHFmVEdUM2FURjk4WHpuSEw3ZnBfR1pYVWdyNzJzUnVaRG9ZVGs4UHI5MTRENmhudlg4aC1OY3FKRGs2MHpMQmw5QXdFMFhtUmVFMlZIaVhrNGQtLS1JcG9zQ005ejFuZ3RrcldDUHBmRnBzSkdXcXJaenJONG9Ua1JZdklkdGM5cW42U05uVWJid292bUFvc1Q2TVpFM3Zmd1lRdDF4ZVBqRTMzQ0lDcEE1Q0cyU2paWVFVZzJTdHVQWnlvc3lBUjBORTNGMVRKRzREZy1qeXk1SVo0dHBNd1NNQUloYzY4LXRKR3Fn?oc=5",
+     "source": "الجريدة العقارية",
+     "time": "2026-12-27T00:52:40.000Z",
+     "seen": "2026-12-27T00:58:25.972Z"
+    },
     {
      "title": "سعر الدولار مقابل الجنيه في البنوك اليوم الأحد 27 ديسمبر 2026.. استقرار الأخضر",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9HV3FDbVNXemhWQ2RGTHJUN3Zmbmt1bGw1SnYydW1Xcm93ZVdFel9CRW9QSjVJVngxdHk5eXFOVnFDYUpG?oc=5",
@@ -2808,13 +2817,6 @@
      "source": "البورصة",
      "time": "2026-12-26T21:52:19.000Z",
      "seen": "2026-12-26T22:08:25.729Z"
-    },
-    {
-     "title": "أسعار الذهب في مصر ترتفع مساءً.. عيار 21 الأكثر مبيعًا يسجل 5630 جنيهًا",
-     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNc2VJbGpob3VZeGZlRGs1VkFDVWhpTE5hZmw2VDNPU1ctM1RqMF9UdFJxSmtodHVkMmpvcjFyaGY5RXlzS09GVXhnV3R6a29XSWZWUktkRm1hSG5zZnhjb3F6SWc4VW9uWENJeWJzM1N6WldsWXNFeGVBdlFTb2ZPN2pUdE01NVkySkNneE5DYVVyX19OVDZDUlZmS1ZuRVRMVW9qVGRFdDBrczRCcmJLVUxaOGVPcjVGTmZVSkFlODNZSW11YlNrUG4zZThDREdUQnVsaG9fZWN2TnA5NTBmTXpzSUprX3dvV0FhUF92Rk93SS0tWXlWLTNQUnhxQ2stYjhseEdQdXRMckgxZkxSUmNiVEpIM080a0FyekctM2dWTEliODh2cUNqYW50aVVwNC1LVDl3?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-12-26T21:44:35.000Z",
-     "seen": "2026-12-26T21:48:26.085Z"
     }
    ]
   },
@@ -3252,6 +3254,13 @@
    "title": "تكنولوجيا",
    "items": [
     {
+     "title": "نائب وزير الدفاع في عهد الأسد في قبضة الأمن الداخلي",
+     "url": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxOTGRfVlRqVmZ5V0dvdjRIMGpYR1hjeHpYdUZqZkJnV254cHNWVXhMMEYwYU1iQzl0YWtOM1hoYWEwZHNkWUg3SUVna0RaSjlkdjJQODJFMkRkSkJUQ3o3MmhmRUJTd3ZVUWh0RXhHRlg2TDIxazYtRWlYOFJjWlB3MUZqeXY2MUx6OVh5eG5haEU3YWtTWGFHQzRlaDdOVkhZSDljaGR0S3lfQ3VndUN3NXN2RVZjb3kwcEdtWWQtcHl0VE1UWkUtQXdtaDdLQk40dEY4V2JpVXdOQURiLUZQcWNUZ0plRllmNXlLRlRTOHhlWXVVdm1xZWtoSng4LWt6VDhwQmtzY1U0SmphcDc3OXRILUEyLXVYcTBNeGE0c3pwdEZuTkJfNzh5bWFwdFVJYVpWYkd2cUozZEljV29ITUVxckZFVXBUVzR3RHdTRFRBMlpoSk9jbjFHakYtTUFlZDdFcnZXTmhRNE5ZdlJEU2hubUVQZHRtWlotRExQX2RBejRINmIwWHBZSDE5Mlh4cXZtU1B3WXY4bFJ2RkhXWmxJUURXb3NhUHptaHFCMmRtLWQ2VkJrZVBJZVJSci1yVno4SjJpS2NzdTlzTVZQaDFuNUhQamFCU09fcHNBdUdRc2hCamxQb2F5ZWlEWWlGSnJNREtkZUxyd0ROd2plQzdWQUhjYV82d0NxWEttVzcwVjhhMHZ5LUdva2laZDNUM1pwbUE0ajNRSlc5UEFTWnU1cUpzZ2p3LTlsby1acXlDeUdHdXp2OVBoUkxQeVRPVkZjc29yX1JKQ0dvSGJHa3hR?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-27T00:44:36.000Z",
+     "seen": "2026-12-26T17:48:05.068Z"
+    },
+    {
      "title": "تل أبيب تشتعل.. إصابة 13 شرطياً في مواجهات مع أنصار نتنياهو",
      "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOdmtzd1BrUG16MXNkcFc3WEVZMlNJY2VIckR4VzFJMTFURmE2VU51SGprZGctMjlTYlpOYXZTcWRDcl9LblItdXpLUnFoQ0dQMzYwLUUwa3o1U0JzMjJ3SElfTTJIbVdCOTF0R3lrZDhMZWxrVlQ4RlRJQllYdkFDZF9NQ2hkR0psczZPZ05zRjB0ODllR2xoa0p4dzJvQ1Y0RzluUXpqaUE1WWF4QkszRW8tRkNNNFU0cHNBZmk5Q0duTHRkQzNzdGRlR1dkeTl4UkJHTmZvRWVfSmtfX3NKX3U3ZTREMF9fb1NWemxBWjc2VUNqTW1rYkdSWmkxd054NGpxbk5jWGtndEZ6XzhvNmpYMlB6dzhEVjByeDBQczdiRnZDXzlFTzZZRUZ1ellnWF9pT3pIYUZjcWxseW9DZmxPT1o1OFhMbmZUTzdDQTJwWTZ2NW5GMHVwTl9LOEVlVDVjQmlFdWo5M0JVaGlSaUZwc1d0OHpLSUdrbnM4YW9aT3h4eG1xeElTM1huMWlodTJHN3J3Tk1jN1Jad1VwOVpYODY5amVBTHI2RVBPX056TXBwNnJiUnFYUFMxV1JyM3RCdWs0THl5SEhNWDlmdDJR0gHXA0FVX3lxTE96d2drdmNJVGpwS3daZ3JmU3FneHQ5eWtKTmZIcktLNXFhWTVMeFA3Q0tPd1BWMWR3LUk2aXdDeElNWDNNMkt3dzBPT2xPYS04MWxsTWhwSThPNmgzWjJwUF85dHkwaC05REp3V3VoYU1CTE1ZN2k5NUdMY1JkRmlvX2wxcFVBOThpWUw3VHBWRFA5OGk0UGNPV0ZQOXBlSk1Gcmc4bnBpSjhUV1ZTZWhYWDZIckhTWUJibGhsS1c2cUZma2xCRDJRREVwWTdZZ05rbEJfYWoxcnl1ckl3My1lb3NVRElwZl9CRXRxOFlWVlM0MGlEUVVnR2lyTUZ6by1MRVR2cEw4U3E2T0hoMFNZSnpWOVhvdHlQaWNoVURKYXZWYW5KR0I4LWlfQUcySzluQ0lNTWNabnVwSGpVcWhBeEl6MGR5ei11YTBiTXlvR3dEMlA5N3JuTE5Iam1lNHZIbVNmRWg0cVFwcUJlVFZOb3JKZWZ4TnFZdFpSSmN3OGZKSGRhb1Zkc3NoREtOV0o0YS02RjRIZVBZYmd6S1lfODA3dmJfX05tMmsyLTBDWXBSeUJPOE4yUjFrNVpaZ1RWNUl2bFVQOFphNVA2R3F2NXFiV2VvTQ?oc=5",
      "source": "العربية",
@@ -3343,13 +3352,6 @@
      "source": "عرب هاردوير",
      "time": "2026-12-26T16:26:17.000Z",
      "seen": "2026-12-26T17:38:04.905Z"
-    },
-    {
-     "title": "نائب وزير الدفاع في عهد الأسد في قبضة الأمن الداخلي",
-     "url": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxOTGRfVlRqVmZ5V0dvdjRIMGpYR1hjeHpYdUZqZkJnV254cHNWVXhMMEYwYU1iQzl0YWtOM1hoYWEwZHNkWUg3SUVna0RaSjlkdjJQODJFMkRkSkJUQ3o3MmhmRUJTd3ZVUWh0RXhHRlg2TDIxazYtRWlYOFJjWlB3MUZqeXY2MUx6OVh5eG5haEU3YWtTWGFHQzRlaDdOVkhZSDljaGR0S3lfQ3VndUN3NXN2RVZjb3kwcEdtWWQtcHl0VE1UWkUtQXdtaDdLQk40dEY4V2JpVXdOQURiLUZQcWNUZ0plRllmNXlLRlRTOHhlWXVVdm1xZWtoSng4LWt6VDhwQmtzY1U0SmphcDc3OXRILUEyLXVYcTBNeGE0c3pwdEZuTkJfNzh5bWFwdFVJYVpWYkd2cUozZEljV29ITUVxckZFVXBUVzR3RHdTRFRBMlpoSk9jbjFHakYtTUFlZDdFcnZXTmhRNE5ZdlJEU2hubUVQZHRtWlotRExQX2RBejRINmIwWHBZSDE5Mlh4cXZtU1B3WXY4bFJ2RkhXWmxJUURXb3NhUHptaHFCMmRtLWQ2VkJrZVBJZVJSci1yVno4SjJpS2NzdTlzTVZQaDFuNUhQamFCU09fcHNBdUdRc2hCamxQb2F5ZWlEWWlGSnJNREtkZUxyd0ROd2plQzdWQUhjYV82d0NxWEttVzcwVjhhMHZ5LUdva2laZDNUM1pwbUE0ajNRSlc5UEFTWnU1cUpzZ2p3LTlsby1acXlDeUdHdXp2OVBoUkxQeVRPVkZjc29yX1JKQ0dvSGJHa3hR?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-26T16:04:24.000Z",
-     "seen": "2026-12-26T17:48:05.068Z"
     }
    ]
   },
@@ -3357,6 +3359,13 @@
    "id": "sports",
    "title": "رياضة",
    "items": [
+    {
+     "title": "مواعيد مباريات اليوم الأحد في الدوري المصري والقنوات الناقلة",
+     "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxNckQ4VjEyTy1IbVJnOExtSWJXbG1GYTlLYVJhNFB3ck02Z2htcFFlVmhweEZqOUtIRkYxakVNSTE4X1JYRllRMTJqejBkZF91X0I1NlZtTmlUWmhoV0VJcWZSWExNQUs0M3dqRUp6ZV9tVGVScl9uOUFiREw1S0xoYWFVdFl5YmlRYVBOamhTV241cDN0b1F5Qzl2UU5yMWxiS1BYRTRhVmxyaG1jZ1Z4a09iY0FkaG5OS3dzeWVCMm1PQjFySmVVZkNKSk5Yc0ZoTGNUbDVYUjFhZjJmaEluMTZ3R2t5aGNIWEZldGlzWUlxanhxN0M2bXVlSDhwTTRxd3FvbDVsdDMwWDMyR1B5WUY2ZDVsRkNOTWduVWQ4cWJIX1RjblBGb1NQSVliNGRqRkVlOTRBVEFrVm5GaGxtWkE1V2liZGZXUUVwT2ZYQjNpUEh6X1R5cHhhWFZfMktVN0dha0NIU3dZQWtzLUduV2JwSlZ3M0hpMzJQNFRVdW5sUndGaWJqNGtRWUgyekhZeENuR21rdmg5cHMtUFQ2eWxJRGxMY0hlcGNidm5OdjJzMkJNYXJuTnhzTHdQSVlRR1JDbUlPTEpfNWpFU2RDcV9JWnFhOTl0b1E0LUNzVkdNY0RUdXkxMW9NR2pDdExiMWo4Z09lOE1YRkE5X3RGVVU5UEFfZ9IBgARBVV95cUxPT3lGSzVyZEItUGRoSjBsTENhVUdTMTZIMzNQYnNQQ2oxTEc4VjNmUTVLV3NhQnBFNGVzU0FTcDFISEViVkJFLWF3R0szY1F1X1hrLWVBQ293R3JSZFk3ajhwY2NaS2JMWFg4NkRiWHlQU0JSdWlFNGhReE91aWc2am9wYVVDbHBELXdoUVYzQzQ5NHJYTnZ1VktFeEw2Q2FSOTFaclZMYWNVYW5uV3dfQ1pzUUViektjWWoycWZfUUxLeFBHUXpteHNiTUM0bjhiSmJ0aVp0eGdqVWIxb0lSRURYSGZRNWU1Vkx1SFhLc2xoWDRKZ3piVFJlMi02eXdNTnFjNnJueFF5N3lXcjR4RlM4VU83RXhpRXJiMVFxbUhCbEFVT1pxbFlwUm52cy1hb2JjX0ROaU1GTWdSUncwdnZ1ZmU3S1Zpd0cwNHcyc1VVbWNib1JpV1FfUTFXRHBZUVhLZ1BITnhzUG5taks2MDYweFROM21PZXk0b0RvMFF4MFFqTnd3Tk5SLWluTmJ2cDZ5Q3ZCZmZlQVBPczZ2UFFBUzc3NDZOTzFoZjdRc2VOMmtLUEhBZVZQSnJkLWQ4OGRMZC13SGxaUmpDWE9hUi0wMTJ0aXBPOXBaUkg1VzlNNVdWbHl5WGV3WUFUR2g5OWNLQmU3T2JQZHowTDZQLQ?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-26T23:00:00.000Z",
+     "seen": "2026-12-27T00:58:25.972Z"
+    },
     {
      "title": "مانشستر سيتي يهزم نيوكاسل ويستعيد وصافة الدوري الإنجليزي",
      "url": "https://www.skynewsarabia.com/sport/1913865-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D9%87%D8%B2%D9%85-%D9%86%D9%8A%D9%88%D9%83%D8%A7%D8%B3%D9%84-%D9%88%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D9%88%D8%B5%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A",
@@ -3407,6 +3416,13 @@
      "seen": "2026-12-26T21:58:25.418Z"
     },
     {
+     "title": "بسام يكشف كواليس اشتباكه مع ياسر إبراهيم.. ومفاجأة اتصال الخطيب",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tRXFjRzBBdEpuWTh1MzFFQjQyQ3gzbUhmOXA0WVJvTWFoNHZ5aW1QdlVGNDdfRXJpT2RZYzlsbkk0MzVXSzg4Z2xZOG1OUW8y0gGDBEFVX3lxTE1LQzJRb01BTjBUbnNUandGdEhVWkozMkVnT2liRVMzVlJIMlBoUUFlcWZUY0E4NEs5WWNOQWZUS0pvOF9vMEE3UkRKTUhhaUpCcEhjMkNGVlU5RWdIMVRtckFEelloOUxqc2VINGR6ck5vVzVoblY4VWM3OWZ6SDgxMnVMZlBkWHhWMzM3cEl0Ry10MmlaMjRNYXZZa2VtdVFqanl5Z25PN19oS3lQbWpidjA0OGtQV2ZORllNTU96OXY2NlV3dEROU01CMkltb1BCNFNhODFqMHpnM3VyckhWanQ2eW9SZ1lRMFJuM0R6RXZ0UVJqZzV5RnEtaEJ1WmtDdGpKOU5fWkRUWllEYlQ5UVFBeDhHUTgwdHM2RExxWEJPUzJ5YzdWZ0pMdmZtUTJLb3RKRTQ3VFhjVXVMQjZLUldoTHVOOXliV0t2emlFUDVGTGFGU2VUa2o3OVZQUXlBNEppUV9EbUtCZVJqX1hzR2J5bTJ1RE5IbHh3UDdDekE1SnU1Skk0RFFRcDBURGxDOXRxWWV5M0JwZkFlQWRBN0hVamFUQ3BfOXdfMEFucFJkOThCeE1xT2FVZGdtSnljR0RhSlZoMXpob1A2dlA2aFVVQ2FxZy02bzR6dThOU19SckNpRWJGM19XMTl5b3ZIQ0lUS3MteTdkendkaUFyR2pr?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-26T21:08:00.000Z",
+     "seen": "2026-12-27T00:58:25.972Z"
+    },
+    {
      "title": "الأهلي ينفي وجود مفاوضات مع التعاون السعودي لضم إمام عاشور",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqNzlnbzJjWUYwLXVNYk9Sc0ZwVS1qajNZSWZuYXlpTXhDVlZmc0RyUFNJVnRhbHU5OFo5Z1llZ2M0b29EU3BwbmJBWEJUX21V0gHrA0FVX3lxTE9yVDgwSHhxODdsaGFJRm54ejh6VWxlbGd5ZnlteEEzNW5MZzZkb2M1dzlGeXo2OVJjUnppNlZvM3JEeTZjaTY2TG12MkhCUlA3QVBzZFhCQkl1emtQX1lMSjZHRENzOTRBLTZUY2c3bERkSUJYS0VjbDkwU2JyX3hFak9PVnZPY1Ytd0FPdExOSGRnQTZXb0o1ak9PbkJyTDV0cHQ2NXhtVUpQQkNzSVg3Yk1LX2dEcnEzV3FGNHpId1hlLWI5NXI2cG16Wkp2YUticmkzZ0F1ZGNZYUlGNjNLMFR6LW0yOGlIejNkeC1CaTZpQ0tPdW00X3lJd2J3anRIeHBHMGtYZkxWSzR2eDBJY3pyTlRRWFZDaWJDZE9GRXpON01DMkwwZ192U2JfZjZ0eHk1ZkZWX1BRQWoyUThKYS1lT2JDeG9wdXlUajVFVzZkQ1lMRFpvNFgwR3ptRGNkUzFGZEhQUXNETTl5akpKQ2tfVTdqOGxTQnVhSDBpSWhmd0IwS3ZST0xxUkpqODFMYnJtLXRTaE1RekJtcC1ZM0ZLX2J5elB2bHJ6ampLS2ZmRlptSTNuTFlxTmFpWDI2TXBIX1cyZE1kY1ZLb083TG14VTAxSXJSb3J4X0p3eVowYTRVRGt5SkJJ?oc=5",
      "source": "FilGoal",
@@ -3440,20 +3456,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-26T20:23:00.000Z",
      "seen": "2026-12-26T20:58:26.232Z"
-    },
-    {
-     "title": "الرياضية: الأهلي يوافق مبدئيا على إعارة إمام عاشور للتعاون.. ويحدد شرطا ومهلة لإتمام الصفقة",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EbDlPRGxNU0VQdGhfVGpmR2hFSFY1d3hBY19pTGNvc2tUclRranh4WEJhUS1lYnFIQmFwRTZ3UFRmUTY5MEpLcTl3cTcxR2Fi0gHABUFVX3lxTE9RVHlpYnpTbjZjZUdnTHAtc0RjRy1kQUhmT0trVXdmLW42bTZYelRBWWlaUWJXVTZISjZyNDV5SDFhMTZBOFIxX19DeG1oR3l4VU9BOWZHRE0ycXlYX1BvZWk4LVIzeFQwT2RvOUhxdzRTWjdaMHZFSlQwNktzWUlpZ1VEWGJmaDJLZjBRaFczQ3dxMmhrb2RyWGhPaDdGcFpzOUpxeFM3ellyck9Nb2RDWGdTTTZzTUlVeXhJeWhRdFFmS0ZFUzB1dlZWTVgzM0VzeVVYLWNvYnpJeWVkYlpzZ1RVZzJMbWJzNk1RelZXUFRGT3lsbjNaeWpRTEl3X0RhTDNoRG1wekNsUGdITi1YMndELWpzMHRka1BuQVJQY0ZESzlRdW1UcTFOaWNHSTJhT1h3TEN4X2hnYXZOeTF3Q2ZuUm54U0Qzb3ZGTUJUTE44eFN1X1ZDaTh6ejF2TGc2MVFjeUE2VVp0cENqOXFvZFBQcHQzZ3dJTXBBSTl6MENQeWlnVTUxQnBRbGNDbjJmeFpmQ3Q3RmZCSnpjY2NCU2dubTZNbVphdFdpY1FPNUFQTWRCQ05CZlFFMlhBMk40LUkwTFFQaWdPYlZIOHhvU19hRFJ1SGJSSndhcVlOSG5QaHJmM1p0Wm1hRHJCczJWUGVVQXBIbXVCWXZYX0UzOEdaOWVFRWpwZndoTXJXRUdVNVI2VndpcTZnVTlVWHp5U2piRzN0WjhNTlZvUUJwNGQ3dHVvZVY4c0VlZVRjdlZYTUlLN0JORVY2amZUOWZaUzlaUVZKMXI5Z1pGLVdqY1FMekdYUERxSnNBRk9Dd0dxbUtWZzh6Zmt5enFpWHpqY2dXUXBJU0VSa2ZRRFZZbS1SR2U0aG56YjR6eUljOUJocnJTdHlwN1h2cjRpM2pkRXN2TklNUHo5UFJydGhC?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-26T20:23:00.000Z",
-     "seen": "2026-12-26T21:08:25.755Z"
-    },
-    {
-     "title": "مدرب توتنهام عن عمر مرموش: ما يقدمه لا يليق بطموحات السبيرز",
-     "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNNGtQTzBSeGRSWjQ3Nm5jWHVxSUNqQ29PU21xQnNseG5scDQ5TGIxN2pwbXBPa1BNWnFFRTV1MjNsM0hvdW91SFhlUE10dXo3Sy1ScUxQWjZwTnR6Xzl3LWh4WFZRWWlKRFBzelk3c2xIT28xNUdYNEg2Z2ZpUkNMRnVkY2ctRHZEWUhtcnAtQ0JkQjF5aHJ0S0pCTjBmOUZ6Wkh0NzMzUkRhcUZOU1NQRlUyQTVKeFlTb28tZ0s5amhvS1g5NWo5ek05ZTZsU3N0LVduV3hNNTd5VVA3UUNoTjNzZXBLY250d2Q4N3VCWWItM3RXZDhiN19sa185UTVmenhaaTVYRU5pS0VaTkJFZzZFckpocU9nNnFxQVNYejZ6WGs3S0NsU2ZKMnBFLUFCWHNkdHBkVURRT2t0OTJXUFhmQlRIU0d1ZjJTckRybHdUUjE1ZzhLV2Z6cEpGY2NHVU84MUZpanVvczF2T2lxY3I2VUdqT1F2VUZrYUFld0xRZ0ppLVlfSC0tS3k0WTN6Q2JhcHUtdkxFZUpKQXRCbGI0ZzFuYkI3NmF2Z2xDY9IBqgNBVV95cUxQeDhYZjUtYUYxU3V2NC1QRi16VTY5ZWlicmYtaC1GeHNHRHlIWW5uQTN3VU94M3VkZko1TWFGa1NBem1CS1NpazhsdG1jRk52bTAtckpENVJaT2ZyNENRQlZLTlRRWGtXcXRoUktqRDdBUmdpUXNrMjJtdmpFUVEyalBUYVBlcURfb1IwWml3OTA4OWJPSVV2VEdocmsxakNsc29YVklwLXVtcVNtRTl0X0IySHQ2T09Tcmtqa1ZEbjN0TXhFbDdvS00tdG1ZWU9Pd05FRVQtRU5kajh2ZGxVMlJ4TnQxazV4eW14dTVDaGdhM1R5TkoyVm9oSHR1UUVCbTlPc1B2NWkxdHhTYnhfZzNGUmluV2o2ajdETG13U1AxNllCZjdfdW1BSUkxTFdrbHVJZUY4NXdFc2dRcHRfQXZhczUtekdxQmlhRWlENHk5S1ZkNWZVZ0pSVXVRdDZ5b29uNjFjeF9FVXUyTlU5SnNUSUpJNjIwWGlOdXVHWldJSnB5Z1RtclcxdUcyWlo0RE1kbGlNWThaNmJpd3kxT05SbGg2b3NtVXc?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-26T19:18:00.000Z",
-     "seen": "2026-12-26T21:28:26.215Z"
     }
    ],
    "ai": false
