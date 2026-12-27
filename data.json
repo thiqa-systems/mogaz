@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:40:10.794Z",
+ "updated": "2026-12-27T17:50:11.345Z",
  "minute": [
   "تضمنت الأخبار تحركات اقتصادية ودبلوماسية شملت زيارة رئيس الوزراء المصري للبحرين لجذب استثمارات جديدة وتعزيز التعاون المشترك.",
   "سجل القطاع العقاري في مصر ارتفاعاً ملحوظاً في حجم التمويل العقاري الممنوح خلال الأشهر الأخيرة، إلى جانب تسليط الضوء على احتياطيات الذهب بمنجم السكري.",
@@ -10,7 +10,9 @@
   "at": "2026-12-27T17:30:11.181Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: The operation was aborted due to timeout; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-27T17:50:11.345Z"
  },
  "markets": [
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49902,
-   "change": 1.23,
-   "asOf": "2026-12-27T17:40:11.000Z",
+   "value": 49955,
+   "change": 1.33,
+   "asOf": "2026-12-27T17:51:18.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1719,7 +1721,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-27T17:20:10.477Z",
+  "at": "2026-12-27T17:50:11.345Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2622,7 +2624,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-27T17:20:10.477Z",
+   "at": "2026-12-27T17:50:11.345Z",
    "arabic": 53,
    "total": 205,
    "errors": []
@@ -2641,25 +2643,25 @@
      "seen": "2026-12-27T17:10:10.392Z"
     },
     {
-     "title": "حصاد 2026.. هيمنة أفريقية وإنجازات عالمية تزين عرش كرة اليد المصرية",
-     "url": "https://www.elbalad.news/7234047",
+     "title": "تأجيل محاكمة 10 متهمين بخلية داعش مدينة نصر",
+     "url": "https://www.elbalad.news/7234062",
      "source": "صدى البلد",
-     "time": "2026-12-27T17:38:31.000Z",
-     "seen": "2026-12-27T17:40:10.794Z"
+     "time": "2026-12-27T17:49:20.000Z",
+     "seen": "2026-12-27T17:50:11.345Z"
     },
     {
-     "title": "ريال مدريد يتردد في التعاقد مع مايكل أوليس بسبب المطالب المالية لبايرن ميونيخ",
-     "url": "https://www.elbalad.news/7234053",
+     "title": "شركة كبرى لصناعة الطائرات تعلن إفلاسها بعد 19 عامًا من تأسيسها",
+     "url": "https://www.elbalad.news/7234058",
      "source": "صدى البلد",
-     "time": "2026-12-27T17:37:58.000Z",
-     "seen": "2026-12-27T17:40:10.794Z"
+     "time": "2026-12-27T17:48:17.000Z",
+     "seen": "2026-12-27T17:50:11.345Z"
     },
     {
-     "title": "الرئيس السيسي يوفد مندوبا للتعزية في وفاة الفنان محمد منير وإبلاغ أسرته خالص",
-     "url": "https://www.elbalad.news/7234054",
+     "title": "جامعة المنيا الأهلية: اعتماد مواعيد سداد رسوم التيرم الثاني واكتمال منظومة المعامل",
+     "url": "https://www.elbalad.news/7234038",
      "source": "صدى البلد",
-     "time": "2026-12-27T17:37:27.000Z",
-     "seen": "2026-12-27T17:40:10.794Z"
+     "time": "2026-12-27T17:45:51.000Z",
+     "seen": "2026-12-27T17:50:11.345Z"
     },
     {
      "title": "خبير اقتصادي: زيارة مدبولي للبحرين تستهدف جذب استثمارات جديدة إلى السوق المصرية",
@@ -2699,6 +2701,13 @@
      "seen": "2026-12-27T16:20:10.599Z"
     },
     {
+     "title": "رئيس مجلس الوزراء المصري يزور مجلس التنمية الاقتصادية",
+     "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxOT2F2eTN1MGR6Tk15cTY3bEZ4LWYyVmY2a2RSWmd0dlNHYTlnRWowVlBrekFXTXgxaklUX25DZW5id0RjTEI2bHRfNVVvOXU2R1NGcjZxWXRTcXlZU1ZyQTFoTGtQanRmRFFNMUJySThONHljRmlZVDltdXVTR2hfWmdOb3RCRGx1ak9pTUl6b1JfcFZienJqUVhCNFZuR0g3ZEVrbGdad3FEMzZ6RVA5SndPbkFwaWJfZUVEY1pfV19jTmhTRFNTV1FZbktZWUVvQjY5enNjdkJiMEhtNm1Xb2JTYm55eXVMN055TGdEdUd6bjJsaWUxcURhSmhPek9EdmhGMHZ3dzlKUXcwcHNYNkpFRXF5VWQ0a3U3UUpSRlhFX29VdGxYQVVaWDljWmMtZnlhV3Ztckt0MUFzUHd0b2duUlNwTkgtRjFKU0dNU1FMSzdOeGpZcXVRMWR2V202Ti1JWGFVRUNWalMxazhwWDlMb0R6ZG40ejhCNXdWUWl3RkZSaUdjTXJxTU1FNHZjN1NsYmphS2U2NExKaXY3b3FsQnRud0RCRldJd2xCaEpRbVdUa2hXalVlSjJiRHg1Qkc4NmFyZVo5VTZ0dHQyTzJON3l6d9IBVEFVX3lxTE5tdjVXS0hUVlFjazdPS2JSbWN0ZGM1U2Rmc1owdVhiYzMzQ3hVa1pNcjhEc0J3SGZEckZtMGVkNktyR1hKaE1aQVBDQ2ZpV1hmSjVrUA?oc=5",
+     "source": "صحيفة الوطن",
+     "time": "2026-12-27T15:49:26.000Z",
+     "seen": "2026-12-27T17:50:11.345Z"
+    },
+    {
      "title": "بيان مشترك بين مصر والبحرين يتضمن الاتفاق على توسيع التعاون التجاري والاستثماري",
      "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxPQkt3MXZJODhSTXZvVzQ2cU5SYk1BMjZUUzhDSVRMYVg1TVBBR2Q2VG44cEVYU08zWHNUVDdtU0k0RUZPbXpvX3NQeHB4Sm9JcTdTTWdlamdsbGVxN2hRYnZDVkVCSDU5d3MxZVlhRzdnbjhlS2xqbzJFdHpyV3BGbnU0Q0xsUVEtN0NzS3JRWWtyS0tjaHRQRzgzNEI3b3N1UW0zWGgyY2VSRXI1Z3VFdTNTNExHc0FRR04wSlpnckt5eWp3Y05odTFzbmtCalFwSmRjYjVDdWVoZ1o2amVrLXRtRTY4bDBCYmNUenZXZ0pMbEY1R0xwb0t0eDZxTU5Ydl9rajhZRG9mN0RBX1Jfd1JPRkUwRm5tTVcyU2d0OF8wLXNoWFVWMjNScE5vTS1NYjg4T2NPVFNzMkJHUmltWHhXYmF3ZENZNml6aThjbnQ4V2dxZElCZ2hXUkR6MGZrbkcwYUVDMThyR00xMHNrdVFrWG9JdzNJUUlBZk1aODd3RXI0S01HeWxyNWtUV2hsZWdqUHdsbE1SSzF2ZjViMHNCUjUzdHA4Q0ZoSmRSY3dxbHZiSlJMZFVOOXY0ZEU3YkRVd3AtZFpVRDNtc0txT3pJV20tblY3SURGcEhPck45V1ZoQmdNT2ctVVZFZDNJM20xdmctb9IB8gNBVV95cUxPNzRWb1htTFEyUUNNNVdSenVDaEpqVG9ISi1mLW9OY0hrc2JwcmRreFhjVkxyYTlyVW5ZRU9WbmlZV2h5WkdWTHV0M3VHYWpjVzdoRXE1SzFBby1aV2hsS2FhZXU3ODZvN3dseFlMRmhFSk5iOUEydU42b1RGYVM4MEJJWk9Zbkx0SkM4Zy1PMjRoMmdQVnFwRmdhVFpMaUxNUTd3Zmh3MmRTVnFBV2dacmdyQ1VVWFFZSE9acG1ScF92SU14eUt5Sngwc28xclZjRTFYZkNwdnI5VmJxZDBoaGtReWxOZ29ycTBuZjk0eGtGUS1ZLWtUYXQ3anhJTDJ6NlR4b1JrUzhyNVZaLWkxRWxMTHRuUU9PclFaeUlsa3l6SkhWeGNBMG14QUlnTFVSUUtxNVZlZGdGMV9yQ2Y2eS1fcUU3UWVRRC10N0h3ZXBIQS1rQkx2Y1BVemh3NVNoTXF3OFhtc21sUXlNQldKQ0hyZEZ0bzZxTkFpUUJUMUtYbjFkck14ekM5c1hXbVNBdGJaXzdqbFExRjhFbVNrSUsyYll1dlBqZnFtVEM2V1Q5bkpQcTV2NDJrVDQtQjRnc3hvcnl5VFhvSTRvRzAyeDFmMGxCQko4RE5ld0xZV1g4eWVxdUc4cUM2VkRXVXU0OWc?oc=5",
      "source": "اليوم السابع",
@@ -2725,13 +2734,6 @@
      "source": "Masrawy",
      "time": "2026-12-27T15:24:53.000Z",
      "seen": "2026-12-27T15:40:10.625Z"
-    },
-    {
-     "title": "بيان مشترك.. تفاصيل زيارة مدبولي للبحرين والاتفاقيات الجديدة بين البلدين",
-     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNbmUxaHllbTlfYWdoYmJZNFVhWHhmaEhuOExiQVVjR2RIMEFfUHV3c19PcmtTTlNMaUt3eWhmQno1Um1kVWRwRDgxQnBPQWwzVUd2WXg2RXROUjBjNWJXX0Ezc3lPQlM4Q241akx3TmJhU3JaZnQxQndDMzVqUmM3cGk5aHloZ0d4Q1l1Yktra3lRYklrRzhXT0h5RmRmQlA3NWVPUENjTFA5eXNXaUUxR1JBd3VMbEZUX2hBOUp0cDNnNFlaRmRYTmFLa2tSLXBNTFVMOURzX2dmX3lSa3lTOVk3U2xaREdMaHc0OVBHdEFZd0RWNm5nczZIUjl5b0lVT1dhWk42UEFVblFCdldtNkp5YWRDa2ZWNDVRRFNiRXY0dkE1SUpRYng4djJaZDBsOTRtV0ZOQldOZkdJWHRKZw?oc=5",
-     "source": "قناة صدى البلد",
-     "time": "2026-12-27T15:18:32.000Z",
-     "seen": "2026-12-27T15:30:10.807Z"
     }
    ]
   },
@@ -2739,6 +2741,20 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "العراق: كيف يمكن احتواء التصعيد الجاري بين الحكومة وكتائب حزب الله؟",
+     "url": "https://www.bbc.com/arabic/articles/c6rmm7vn7elko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-27T17:43:40.000Z",
+     "seen": "2026-12-27T17:50:11.345Z"
+    },
+    {
+     "title": "«الذهب رايح فين؟».. أسعار المعدن الأصفر خلال التعاملات المسائية اليوم الأحد",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tSGtEYVROTzNtVTA4NkpSOVBjZktlLV9vdTd4TVZHeXJZWmZaVW1vSzB6bWllYzFtTHFaTnRLa1U3Y29FeUJha3IwY0Zlb1VNM2FXQU5SOFUzVnJt?oc=5",
+     "source": "الوطن",
+     "time": "2026-12-27T17:36:55.000Z",
+     "seen": "2026-12-27T17:50:11.345Z"
+    },
     {
      "title": "سعر الدولار الأمريكي اليوم الأحد 27-12-2026 أمام الجنيه المصري داخل البنوك",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93Qm03dzVCNG9KR09tQTZYRTNreU5Kal9WTkNWbHhYV2VzcW1kQ0c2QzhVdEtPdU95TVNhWVVlWmpvVm1lLTZob3dYMzlzODB6bzlORzVBQUNOUWdyV3hj?oc=5",
@@ -2826,21 +2842,6 @@
      "source": "BBC عربي",
      "time": "2026-12-27T15:53:57.000Z",
      "seen": "2026-12-27T13:50:11.251Z"
-    },
-    {
-     "title": "سعر الدولار أمام الجنيه في البنوك مع نهاية تعاملات الأحد 27 ديسمبر",
-     "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxOMzh3SFNXX1ZWTWFDS2o1SE1zVThBcW1wdkVLS0ZhSFluLXd6QVEzM2tJMjZveEpndXhobFRyQ0ZFd1I2YVljVmtNV2JLTlU0aThuX2RqYVhhMkpRNzhVTGZoT3l4aXVGU29lcktXdVlvWDJ1X1dZMTdrd3ZIb3BUX1Q4WHhCUGdrVlVBeVJMazM3dEhFUTluOGM4ODZSWVFTRGVTYkc3ZzlodUVCdjhPWVRJMmdGVDFKS0lybGFEdzJyeFc2c2k1eTZLc0lPNU1uZFBQNklHeDZ5NmhucTFidElsZ2lNQTM1UWhyR1lRbDZZTy1SSFJfcDJ5MXlDU3JITUdfUnVQTnJFelcxYllIYlBXcGJuTUpMczdPbk05N1Baei1mamZ5Y09HZFZWcnNMcU5pTENreFFKSkJ2OUZ6Rkc4Vk14M3NHV2ptLTlwNm84dUUxSkxUWlc1ZjJPQ19jNTd5ZDUtY0pOZVg2T2xYMmoxcC1scVY1cVRBbUR2X2w3Q3d4OW5SdGtybVlsNTFEY09pdjJGNXhHWFNOSGNjRUJvXzc1cVQ2bnV5dmw4RmN5b0VHckVLamVKWXR6enFIZ19QSzU1eFV1QXRsWVAxajNjdFRFczRNRjg0N0ZBUWkxVkVITWlPdzR1N0x3b3Iyb1U3SmpCY2kxUXdMaFlaenhVMmpuUjJh?oc=5",
-     "source": "مباشر بنوك مصر",
-     "time": "2026-12-27T15:53:44.000Z",
-     "seen": "2026-12-27T16:00:10.999Z",
-     "impact": "تساعد متابعة أسعار الدولار في البنوك الأفراد والمستثمرين على تحديد تكاليف المعاملات والواردات."
-    },
-    {
-     "title": "خفض استهلاك الوقود بمحطات “القابضة” إلى 153.48 جرام لكل كيلو وات/ ساعة",
-     "url": "https://alborsaanews.com/2026/12/27/2016416",
-     "source": "البورصة",
-     "time": "2026-12-27T15:53:43.000Z",
-     "seen": "2026-12-27T16:20:10.599Z"
     }
    ]
   },
