@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:41:16.729Z",
+ "updated": "2026-12-27T23:51:16.889Z",
  "minute": [
   "تفاوتت أسعار الذهب في السوق المصرية حيث سجل عيار 21 مستويات حول 5625 إلى 5630 جنيهاً مع تسجيل عيار 14 نحو 3753 جنيهاً.",
   "شهد القطاع العقاري المصري اهتماماً موسعاً مع توجيهات رئاسية وتأكيد على دوره في توفير ملايين فرص العمل.",
@@ -12,8 +12,8 @@
   "model": "gemini-3.8-flash",
   "key": 1,
   "impacts": 10,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-27T23:41:16.729Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: The operation was aborted due to timeout; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-27T23:51:16.889Z"
  },
  "markets": [
   {
@@ -33,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5519,
-   "change": -0.17,
-   "asOf": "2026-12-27T23:31:51.000Z",
+   "value": 5513,
+   "change": -0.28,
+   "asOf": "2026-12-27T23:42:23.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -44,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6301,
-   "change": -0.17,
-   "asOf": "2026-12-27T23:31:51.000Z",
+   "value": 6294,
+   "change": -0.28,
+   "asOf": "2026-12-27T23:42:23.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -54,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4731,
-   "change": -0.17,
-   "asOf": "2026-12-27T23:31:51.000Z",
+   "value": 4725,
+   "change": -0.28,
+   "asOf": "2026-12-27T23:42:23.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -64,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 44155,
-   "change": -0.17,
-   "asOf": "2026-12-27T23:31:51.000Z",
+   "value": 44104,
+   "change": -0.28,
+   "asOf": "2026-12-27T23:42:23.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -75,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3645,
-   "change": -0.05,
-   "asOf": "2026-12-27T23:31:51.000Z",
+   "value": 3641,
+   "change": -0.17,
+   "asOf": "2026-12-27T23:42:23.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -148,7 +148,7 @@
    "group": "global",
    "value": 1.0702,
    "change": 0.26,
-   "asOf": "2026-12-27T23:41:42.000Z",
+   "asOf": "2026-12-27T23:51:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -157,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 87.62,
-   "change": -3.5,
-   "asOf": "2026-12-27T23:28:19.000Z",
+   "value": 87.56,
+   "change": -3.57,
+   "asOf": "2026-12-27T23:42:17.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -178,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49171,
-   "change": -0.26,
-   "asOf": "2026-12-27T23:41:47.000Z",
+   "value": 49263,
+   "change": -0.07,
+   "asOf": "2026-12-27T23:52:20.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1741,7 +1741,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-27T23:21:16.343Z",
+  "at": "2026-12-27T23:51:16.889Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2644,7 +2644,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-27T23:21:16.343Z",
+   "at": "2026-12-27T23:51:16.889Z",
    "arabic": 53,
    "total": 205,
    "errors": []
@@ -2655,6 +2655,27 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "السفير عمرو رمضان: 10.5 مليون أجنبي يعيشون على الأراضي المصرية (فيديو)",
+     "url": "https://www.vetogate.com/5800292",
+     "source": "فيتو",
+     "time": "2026-12-28T00:50:24.000Z",
+     "seen": "2026-12-27T23:51:16.889Z"
+    },
+    {
+     "title": "عمر جابر لـ جماهير الزمالك: من غيركم مكناش هنقدر نعمل ربع اللي عملناه.. وهنحارب لآخر نفس",
+     "url": "https://www.cairo24.com/2555172",
+     "source": "القاهرة 24",
+     "time": "2026-12-28T00:43:38.000Z",
+     "seen": "2026-12-27T23:51:16.889Z"
+    },
+    {
+     "title": "فيتو تكشف: بلاغ وراء ضبط عصابة تهريب المواد المخدرة عبر مطار سوهاج ومفاجأة في فحص هواتف المتهمين",
+     "url": "https://www.vetogate.com/5800288",
+     "source": "فيتو",
+     "time": "2026-12-28T00:43:25.000Z",
+     "seen": "2026-12-27T23:51:16.889Z"
+    },
     {
      "title": "محمد عبد الجليل: بسيوني أدار مباراة الزمالك وبيراميدز دون أخطاء مؤثرة",
      "url": "https://www.vetogate.com/5800285",
@@ -2670,13 +2691,6 @@
      "seen": "2026-12-27T23:41:16.729Z"
     },
     {
-     "title": "حرب عالمية ثالثة، ترامب يحذر من عواقب تشريع الرقائق الإلكترونية",
-     "url": "https://www.vetogate.com/5800287",
-     "source": "فيتو",
-     "time": "2026-12-28T00:31:31.000Z",
-     "seen": "2026-12-27T23:41:16.729Z"
-    },
-    {
      "title": "اجتماع دبلوماسي عاجل في القاهرة.. مصر تحذر من عدوان خارجي على السودان: أي اعتداء عليه سيمثل اعتداءً مباشرًا علينا",
      "url": "https://www.cairo24.com/2555168",
      "source": "القاهرة 24",
@@ -2684,39 +2698,25 @@
      "seen": "2026-12-27T23:31:16.623Z"
     },
     {
-     "title": "لأول مرة.. بيراميدز يحقق إنجازًا استثنائيًا أمام الأهلي والزمالك بالدوري",
-     "url": "https://www.cairo24.com/2555167",
-     "source": "القاهرة 24",
-     "time": "2026-12-28T00:26:59.000Z",
-     "seen": "2026-12-27T23:31:16.623Z"
-    },
-    {
-     "title": "من كريت إلى القسطنطينية، رحلة جسد القديس تيطس الرسول التي صاحبتها معجزات الشفاء",
-     "url": "https://www.vetogate.com/5800163",
-     "source": "فيتو",
-     "time": "2026-12-28T00:20:51.000Z",
-     "seen": "2026-12-27T23:21:16.343Z"
-    },
-    {
-     "title": "حجز 45 مركبة بدون لوحات وسحب 210 رخص وتحرير مئات المخالفات بالعبور",
-     "url": "https://www.elbalad.news/7234198",
+     "title": "انقلاب سيارة في أخميم بسوهاج.. وإصابة قائدها",
+     "url": "https://www.elbalad.news/7234457",
      "source": "صدى البلد",
-     "time": "2026-12-27T23:35:13.000Z",
-     "seen": "2026-12-27T23:41:16.729Z"
+     "time": "2026-12-27T23:49:11.000Z",
+     "seen": "2026-12-27T23:51:16.889Z"
     },
     {
-     "title": "عمر جابر لجماهير الزمالك: من غيركم مكناش نعمل ربع اللي عملناه",
-     "url": "https://www.elbalad.news/7234448",
+     "title": "الخارجية تدعو سفراء الدول الأعضاء بمجلس الأمن لاجتماع عاجل بسبب السودان",
+     "url": "https://www.elbalad.news/7234452",
      "source": "صدى البلد",
-     "time": "2026-12-27T23:32:54.000Z",
-     "seen": "2026-12-27T23:41:16.729Z"
+     "time": "2026-12-27T23:48:44.000Z",
+     "seen": "2026-12-27T23:51:16.889Z"
     },
     {
-     "title": "تحذير عاجل من الخارجية: أي تهديد خارجي لأمن واستقرار السودان يمس صميم الأمن القومي المصري",
-     "url": "https://www.elbalad.news/7234447",
+     "title": "مصرع سيدة صدمتها سيارة نقل أثناء عبورها الطريق في جهينة بسوهاج",
+     "url": "https://www.elbalad.news/7234449",
      "source": "صدى البلد",
-     "time": "2026-12-27T23:31:41.000Z",
-     "seen": "2026-12-27T23:41:16.729Z"
+     "time": "2026-12-27T23:41:58.000Z",
+     "seen": "2026-12-27T23:51:16.889Z"
     },
     {
      "title": "سفيرة البحرين بالقاهرة: زيارة مدبولي تعزز الشراكة الاستراتيجية بين البلدين",
@@ -3267,6 +3267,13 @@
      "seen": "2026-12-27T20:01:16.267Z"
     },
     {
+     "title": "عاجل | مراسل الجزيرة :3 غارات إسرائيلية على الضاحية الجنوبية لبيروت",
+     "url": "https://www.aljazeera.net/news/2026/12/28/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b1%d8%a7%d8%b3%d9%84-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-3-%d8%ba%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a%d8%a9?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-27T20:32:05.000Z",
+     "seen": "2026-12-27T23:51:16.889Z"
+    },
+    {
      "title": "إسرائيل تُشنّ غارات جديدة في لبنان بعد يوم من اغتيال قيادي بحزب الله",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/28/idf-lebanon-hezbollah-strike",
      "source": "CNN بالعربية",
@@ -3287,13 +3294,6 @@
      "time": "2026-12-27T19:12:50.000Z",
      "seen": "2026-12-27T19:21:17.266Z",
      "impact": "تؤثر قرارات لجنة تحسين مستوى المعيشة بشكل مباشر على القوة الشرائية والبرامج الاجتماعية الموجهة للأفراد في مصر."
-    },
-    {
-     "title": "ليلة موسيقية تتحول إلى كارثة تودي بحياة 21 شخصاً في الكاميرون",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yMFQxeDRtdXVuZjJiQzFkcjF0am9NQzkxX2w4bTBjQ1drb0s3cTRDblExZ3ZJeUd0SWV6Z215WVBOTGdLeExGWU16MnBhSDI5WWp6VGdyb3EwMGlvLXfSAWNBVV95cUxPcUhnUE1OdmxSaVpxY1MxeVBZM1BhZUZOMVlCU2g4OFVQYzVtRWg4QVp3dHNadXFTMGZhcThCNGVaSjFCc2FRT0NXQ0lxOVZfdkNzLWJLUUtLM3luZkd3WmdzT1U?oc=5",
-     "source": "BBC",
-     "time": "2026-12-27T19:08:47.000Z",
-     "seen": "2026-12-27T22:11:17.049Z"
     }
    ]
   },
@@ -3409,11 +3409,25 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "وفاة لاعب نيجيري في حصة تدريبية بعد أسبوعين من زفافه",
+     "url": "https://www.skynewsarabia.com/sport/1914030-%D9%88%D9%81%D8%A7%D8%A9-%D9%84%D8%A7%D8%B9%D8%A8-%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A-%D8%AD%D8%B5%D8%A9-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D9%8A%D9%86-%D8%B2%D9%81%D8%A7%D9%81%D9%87",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-27T23:37:35.000Z",
+     "seen": "2026-12-27T23:51:16.889Z"
+    },
+    {
      "title": "نهاية حقبة تاريخية.. 4 أسباب دفعت الهلال للتخلي عن سالم الدوسري!",
      "url": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxNV05FRUpFZGcyd0J2RnRxTWtpLUdwYldGYU9nSzgxclV5bElYcjQzek5EWEZ0NF8zZjNBaUwwQktsS3pBd0RsMlF2M0ZhRngzcEMyMjJ1V05jTVJWVFFOS3NYTmZJR2Y4dVVNQlhrRjBINUw1cVlOQXJUUzQ0bUtHcjE4T0NQMTdEYnFmVUtPcUd3WGlnVWQ5anFrZVlNSzlSakQwU0N2SV9xdWFjUEtVSUc5UFc1M1l2WVlZZlVWY3lLSkJkNXo2RVNmNkF2di1XTmlzMGhtaFk3UEdfUUIwU3NGSENWWmJ4SHdjSXFNXzBKNlBJdXIycV94NGRPblFpeHh2bUJNZ2JNTlIxOEZLd2xOcTlOZDJ0UVFzQ1ZMSnpZZXNWVFpQQkswdWtZRHhrd1pBYktCdlF6MjV6ODY2el9GUUd1WkptY3BlUUkxWHl6Zm5LVUtyVEQwc0FBR0tpS2xPREZPVFhTdVZfNzlpMGVfZDBRVkZDM2pkMFVsdS1mYVNCSTc3a0xXaXRxb2J1Y2o3NGd5eTdEZmZfTXJvRDlwTUxaRWpFaUdjS1NyQlRnUGs1cEU2WDV0THB0NnpBRUpYdDE2RmE5NGN1NjRBdEF5OG5STGJubUhmTkxzVnJwb2ZxV3NfUGtFanJ1UFBRbGN5OG4xV2FBcTB1OTJ0UUpWaUZ4cTFKVTB1V0RRWnA0QTV3S3RjWUFRTTlsUk81VklmVHNGSVdZOEY0OFU3X19IcFdyQjlleDFmdlk2ZnhiM1FwWGpvS2hPcTVxdy11d3VRd2Y2T0U2Zw?oc=5",
      "source": "Kooora",
      "time": "2026-12-27T22:26:58.000Z",
      "seen": "2026-12-27T23:11:17.025Z"
+    },
+    {
+     "title": "أرتيتا يفتح النار على لاعبي آرسنال.. ويعترف بالأخطاء القاتلة",
+     "url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxPRzM5aGxGWjF6ZGp6aXNCb29YeUFNWU9jcDFXLXRfamNidkZ3T200N3RMSHpYUmw0R3A1R2lCMVc2QmlBZHZUbDRwVnNvdzdvTVZ5SVRyck4ycVpOdjFKY2ptWC1xMng5eEd0RkxSVGIxLTB0RlRrYzBhSk15UEpGcjYtSTJFamY3UExyNnpSQ1lhNkxyNHJZcFltTnJkN0dNbjBKNVZIMWxfTy0zY1plNk1xTVAyczVqeHZ3SlBzMVVNd29hRmdkZEFjQnVSbnM5aXRxRGRXNjl0MkxlSjlmUzJDQ0lNclVlbU9CSDJ3T2VRaDY3d0d2X1VVX3VQTkpVaTVOcnhNYnBHdnB0dTFkcHhCVWFFc0YtdUdTUFJIazN2WkZUcmlmR0h5ZHRTa0Q2TVVzQ0FxQkdqZmNZdmZXeGtqQUtSRXVnUkt3QTVJNzBNMWZyTlZPMFB1LWNiWVVjenlCa2ZMS0YxVWhiaFFMeF9YNzBuUm1rNnRvOHo5VFBwNjBTaXNCQU1qc3ZSeks3dThoLVhaWHI3RThiSjcwdXpMUVgxa3VmNFBJUzRmNWhOcHZZZ1p2eTJJRFlDLWxtSjk2aF96bUlId1BOeEtjN3Y3NjhYeGxadE9Ed1Bva0xkOGx2Ui1HbFUyaW9DeG1BVGdIQkZlSk1GbWNCcWZNNmZOUkRLSUU3UHlEWmtrRDJUU2VoVHdaNW9xRUEzeFE5WE90emlQd3A2aVBEbzBjcy1CeHF4MjRBSk9VdEU3dGRTMTMwbWhzSEN5ZHd5RzZmaWU4VFFkdzRMNGg0UEtkRWRBR1Uxdw?oc=5",
+     "source": "Kooora",
+     "time": "2026-12-27T22:02:46.000Z",
+     "seen": "2026-12-27T23:51:16.889Z"
     },
     {
      "title": "أرسنال يتعثر ومانشستر يونايتد يغادر مراكز الهبوط",
@@ -3486,25 +3500,11 @@
      "seen": "2026-12-27T22:51:17.181Z"
     },
     {
-     "title": "بوستيكوجلو: النصر نادٍ كبير ولكنني لم أشعر بذلك!",
-     "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxObFVvc2FuUm9LcHg0NlM3cW9jTWxET2xPUmhTei1VaFRjZ3ItdzlMU0c4bWNoc1F6Z3dlaVRPVW1wcEYzOENubmNtR0ZPX2xCTnhSOFNMY2pCZU9WYm42RWtVMzFsWVF1VUg1a2JoS1BGcVJWcVlKSEswMVZTU2ItOWZCeEliQXgwUTQ4cUgzMEtFOXFrUGR2dGZ1OHhXWE1zWEhJX294M3JHSHhDaktxRHBsdGZqbHhzM3dKM2x4cklkVkdQVllhWWJoak05Zmx5eGVrSHNyNFpsTGVWRXFrWEdMck5WZmQ1dlhTcEhsaWVVeTctNTBwLTRwZUFFbnc3NnZmc1lvYnhxWElPMkljOWNXVjRkREVzMVRIVjA5MlhCNjdlM1dQcTY4N3B2dmJrR0VlUlVmd0NNY3k1Rl9qVmFiRjkxOVRZSDB4dWtoNzNvWUY4UEp1ODhsbjR1cEd0eFZ5OG15OXBLVEJ6NG9xUnBDQzFpenl3Q2JGcUc4cUVqVEV2YUE1U3BYQnd3V2V6b1FUbGR3dDlrS1JzdTNWckxuOEdBNm5rZk10b0FrRTV2OXRkTkYwZF9XbTlNRDVJa0JSQ3JBekNIRC1ISWtrNTJLSzRVYWt0N09zeXRub3FhSTUxVG5USk44UjU2b0lFSGx0dV9CV2hVUmc?oc=5",
-     "source": "Kooora",
-     "time": "2026-12-27T19:16:00.000Z",
-     "seen": "2026-12-27T22:11:17.049Z"
-    },
-    {
      "title": "فيديوهات | تصدي أحمد الشناوي لركلة جزاء عدي الدباغ - بيراميدز ضد الزمالك (الدوري المصري)",
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DWE42ZHhFclZZclUtV25ORzZOQXFpV19tOTlFam51cHBzODk4cFRqSkdYek11N3RiSmRvendrVV9IMTNybDdiM21JSHA?oc=5",
      "source": "FilGoal",
      "time": "2026-12-27T19:04:00.000Z",
      "seen": "2026-12-27T21:41:16.954Z"
-    },
-    {
-     "title": "نهاية صيام طويل ورقم قياسي.. لماذا كان هدف راشفورد أمام نوتينغهام استثنائياً؟",
-     "url": "https://arabic.cnn.com/sport/article/2026/12/27/goal-marcus-rashford-nottingham-forest",
-     "source": "CNN بالعربية",
-     "time": "2026-12-27T19:03:36.000Z",
-     "seen": "2026-12-27T19:11:17.236Z"
     }
    ],
    "ai": false
