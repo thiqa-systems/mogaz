@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:49:29.142Z",
+ "updated": "2026-12-27T10:59:28.938Z",
  "minute": [
   "عقد رئيس الوزراء المصري اجتماعاً موسعاً مع ولي عهد البحرين في المنامة لبحث التعاون المشترك.",
   "شهدت الأسواق تحركات في أسعار العملات العربية والدولار مقابل الجنيه، بالتوازي مع تغيرات في أسعار الذهب بمصر.",
@@ -11,7 +11,9 @@
   "at": "2026-12-27T10:39:28.818Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.8-flash key3: HTTP 503; gemini-3.8-flash key4: HTTP 503; gemini-3.8-flash key5: HTTP 503; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-27T10:59:28.938Z"
  },
  "markets": [
   {
@@ -136,7 +138,7 @@
    "home": true,
    "value": 50988,
    "change": 0.36,
-   "asOf": "2026-12-27T10:34:25.000Z",
+   "asOf": "2026-12-27T10:45:56.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49699,
-   "change": 0.81,
-   "asOf": "2026-12-27T10:49:31.000Z",
+   "value": 49757,
+   "change": 0.93,
+   "asOf": "2026-12-27T11:00:59.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1704,7 +1706,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-27T10:29:28.495Z",
+  "at": "2026-12-27T10:59:28.938Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2607,7 +2609,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-27T10:29:28.495Z",
+   "at": "2026-12-27T10:59:28.938Z",
    "arabic": 53,
    "total": 205,
    "errors": []
@@ -2619,11 +2621,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "موانع ترشح رؤساء اللجان والمراقبين الأوائل في امتحانات الدبلومات الفنية 2027",
-     "url": "https://www.elbalad.news/7233571",
+     "title": "وزيرة التنمية المحلية : سرعة التعامل مع شكاوى المواطنين بشأن النظافة والإشغالات ومشكلات المرافق في 5 محافظات",
+     "url": "https://www.elbalad.news/7233575",
      "source": "صدى البلد",
-     "time": "2026-12-27T10:47:25.000Z",
-     "seen": "2026-12-27T10:49:29.142Z"
+     "time": "2026-12-27T10:58:50.000Z",
+     "seen": "2026-12-27T10:59:28.938Z"
+    },
+    {
+     "title": "اعترض على حجم رغيف العيش.. ضبط عمال مخبز تعدوا على شخص بالجيزة",
+     "url": "https://www.elbalad.news/7233580",
+     "source": "صدى البلد",
+     "time": "2026-12-27T10:58:06.000Z",
+     "seen": "2026-12-27T10:59:28.938Z"
+    },
+    {
+     "title": "افتتاح معرض \"من الأوديون إلى سيد درويش\" بمتحف الإسكندرية القومي",
+     "url": "https://www.elbalad.news/7233578",
+     "source": "صدى البلد",
+     "time": "2026-12-27T10:56:39.000Z",
+     "seen": "2026-12-27T10:59:28.938Z"
+    },
+    {
+     "title": "مدبولي ينقل تحيات الرئيس السيسي لملك البحرين..ويؤكد التوافق الكامل بين البلدين إزاء القضايا العربية والاقليمية",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wMXNDTVd4OXZHVHhIei1kS1hJZzVKUkwzZEw5STJ0U19FcTBDZVBjcTQzM0duam1FZjY0Q1VhV19sSTExRjZRLUlvblIwZnljR0pXUUdn?oc=5",
+     "source": "بوابة الأهرام",
+     "time": "2026-12-27T10:52:00.000Z",
+     "seen": "2026-12-27T10:59:28.938Z"
     },
     {
      "title": "مدبولي في المنامة.. استقبال رسمي ومباحثات مرتقبة مع ولي عهد البحرين",
@@ -2637,20 +2660,6 @@
      "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxNSjQteVBTcS01cUJaZjE1RllGR1JGdkNsaG93ekFsWkpRekRZRk5vNjhaVkp2U2Z2b0xYS2U2Vy1LeXY0WkFicFFLNWRucC1nQTNKUDlPMUtfNGlYZTdKcDZRSl8xc1RYcGx5MTlXbENIcmxVRnlCd2xhc0NrSndhYVp3cVpGNWE2T3FjeVZOeXRjTC1PdHpXcXZxSWNSRkl3QXA0dEQ3WlhDUlVrd1NjWldGdXRLamZ2bDNaR0I2dmZhMkRfVmZaRTBpOTVRcm5PVjZnTnJwcE1SV3FpSGt1XzRIUW5vc3lQVzFvY1dESU44cWlZMUR2UXl4ZGpxNzc5VmJFN3dGYXBXU0tLVUxrZXgxb2k1bDlqbTlldmV0NEVTVjg1Z04tN0VORHV2ZlJLVXRvb3dwRjJJTTREWWtRQzQ4S1BXSGVQR0R6RnVzYl9zSkxxSjQ1WDJYZk55NDRPTC1pLUFDQ1h6LWpsd3ZpWGV6X1Joa1lLQnJVenItZGNjZmZZZ2xFa01iNWQ2V2dIZHhwNG1WRVZNS3hHdkZkb2RmLUNtdjZtMGlmOWxXX3JBNFUybFhubUVWT2N6UVE4bi1EYTF2akh2R0pmMjNwZkJubTlYRGNHajVIb3d3QVJESmtGZDM4MXlEdG43RHBZRkxlbmlCNWxHbTU1ZlVMMFlGY1Z5SE05QktUSzBKT2daWVViQVRnOUpuQ0VvY2UxbU5QWGMxLUdDTjJHcWN4MXRIUlAtUjJfWnNjeQ?oc=5",
      "source": "مباشر بلس",
      "time": "2026-12-27T10:47:07.000Z",
-     "seen": "2026-12-27T10:49:29.142Z"
-    },
-    {
-     "title": "محافظ الغربية ينعى مفتي الجمهورية الأسبق نصر فريد واصل: أحد أبرز علماء الأزهر وابن سمنود",
-     "url": "https://www.elbalad.news/7233544",
-     "source": "صدى البلد",
-     "time": "2026-12-27T10:46:40.000Z",
-     "seen": "2026-12-27T10:49:29.142Z"
-    },
-    {
-     "title": "محافظ الغربية يتفقد المركز التكنولوجي ببسيون.. ويستمع إلى مطالب المواطنين ويتابع ملفات التصالح",
-     "url": "https://www.elbalad.news/7233563",
-     "source": "صدى البلد",
-     "time": "2026-12-27T10:46:37.000Z",
      "seen": "2026-12-27T10:49:29.142Z"
     },
     {
@@ -2673,6 +2682,13 @@
      "source": "بوابة أخبار اليوم الإلكترونية",
      "time": "2026-12-27T10:43:02.000Z",
      "seen": "2026-12-27T10:49:29.142Z"
+    },
+    {
+     "title": "رئيس الوزراء: 315 مليون دولار حجم التبادل التجاري مع البحرين",
+     "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxNNWg1cXhvMGN0SWVxbHFKV2tnVVhZOTM2Q1AyaFZLQnV5S2R3N1VpSldfampDaElhZjVsemlORkxNMUJwQzF6ZnFfS0xqM1FRVVlKSm5JcWlQeVVkVEhaY0dNRk0wVDdJb0lncXkxZDdmOG12T09lZ2dXeFp1YkZXSURya29VcEszUXRKMThLQmp4S25fNnA1UXIxTVlyQWE3amdiWDF3bWRZa0tjeERwSkh4Q2FIeEVlckcwWnJHQVhONnhMUjZGMjVxY0lpeHZxR2R2MHdWWVZQekNTamNfNWhhTFlSTlZOZUktQXRjVTA2emxrS2V4M1NOOE9UdjZlQnJYYTJ6djJBaVNGN1dfOFRMYlg5WnpKOEhReEhtNVpVM2t3UnpGb2RLSWdMdUU3UVpVdjJDS3U2MXgtQWlaT1pjSU8wSTdqc0FNYi1rMkZPNGJObVdCblQweTdtTFZWSFBqTWxZYVN1RXNIdU5oMFNIWHBiLW1LcWoxYW1NQ1FrT0c0QzkzTjJmZnJUcllibExsVy0yOEFxZGZoYkhQY0c0M2N2R2M4MGxDUnRWNlBIZk9pdlNJRWpYcGlFaTNNQ19WRktobko1R3N0U2tLUzZrSzB1bWNQWFB6enhmeHc4aFg4Wkw3UmROdEhoNDVreTJVVGE1djZ2X1JjbmfSAYMEQVVfeXFMTS1ZVkE0d3BpSFZEYVZQR29jREl4V0RxS3JRalNRa3haUzdObWVrWlBhbFB4WkxvbjE0cTJhYU1IVWhNOVpmd21LNndpTk5FNUtqZ21oTkJDUHBCWTVMOFVmN09EczQzLVhNZEpsZWtWQUc5OXU1LTUyNVlYaElUdVhyS3l2NS03dGdvLWNMY0RrQVNwWUY0X1dBTENYbFhOdWJ3WWFJM2RpYnVsSTRnV1N0b3dqYWNncmVWNUE0SF9HaUJHbHlDZXh2RWxaR09HQVBsTXc2MGNHQVBsY3g3NXVSak9rS0h5RnlVZTZKZ29KQlFLTU10RlppNXR6QVNmbk80WGlrQUJ0eFl5RVcwbDZ4OHdGZDNzeHJNLUh0dVFPcE9PQm1iVjAwVkJ4TjNqTzUtcnAyMlh3OS1pNVhuY3NfN0lVTTN4UjJDMUl4Y2NsWGMtSFV1YktVSW1zNGJBa09BLUY4aEtFaS0wTUJIc3N2Y0FHV3I3Zmg0YjU0SUFPaUxvcks3ay1pN1QybDFldFFUanhCNmdITWYzT3BLcUMxWEZaRTNvd1dFMklDa2pRVFZDWmFOSWtMR3FpdlNCSnlEbkhEb3hIVVNmNks2LWJ6RWN0UUtWd0czY0FhenlhcXcxQXpPaEU5SjZ4NDB2NTJ1ekJZcmF3dDlBUm0tZ1FSTUE?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-27T10:41:00.000Z",
+     "seen": "2026-12-27T10:59:28.938Z"
     },
     {
      "title": "مدبولي: أمن دول الخليج جزء لا يتجزأ من الأمن القومي المصري والعربي",
@@ -2701,20 +2717,6 @@
      "source": "فيتو",
      "time": "2026-12-27T10:23:00.000Z",
      "seen": "2026-12-27T10:29:28.495Z"
-    },
-    {
-     "title": "مراسم استقبال رسمية لرئيس الوزراء في قصر القضيبية بالمنامة قبل لقاء ولي عهد البحرين",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NLU9QdEFZZllrVlRNNjlLMDV1VTV0OWFVNnI5RXcxaFlCbzBIUllsYmpJLXkyZFM3QmNQU2pYU09hT1RrZE9sbE1nSWtqejdqVmY4WXdZdlBHamJNUVJN?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-27T10:20:00.000Z",
-     "seen": "2026-12-27T10:29:28.495Z"
-    },
-    {
-     "title": "«مدبولي» يلتقي ولي عهد البحرين على رأس وفد وزاري رفيع المستوى",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBhT1lsUUwwTURHTUM0M1NYUHR1SEt0bjZFUW9ueW5sX2RuLUtJZ012azVBb1NXb3dYOUNzUE9mQ1VvU3ZB?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-27T10:12:40.000Z",
-     "seen": "2026-12-27T10:19:28.490Z"
     }
    ]
   },
@@ -2723,11 +2725,32 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "غارات إسرائيلية جديدة على شرق لبنان غداة اغتيال القائد العسكري لحزب الله",
+     "url": "https://www.bbc.com/arabic/articles/cjg44z9v7rz3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-27T10:52:19.000Z",
+     "seen": "2026-12-26T20:28:26.272Z"
+    },
+    {
+     "title": "من بينها أبو ظبي: خمس مدن سياحية رائعة تستحق الاستكشاف",
+     "url": "https://www.bbc.com/arabic/articles/ckwyqnp3p10eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-27T10:47:26.000Z",
+     "seen": "2026-12-27T10:59:28.938Z"
+    },
+    {
      "title": "الجنيه الذهب يخسر 1280 جنيهًا في أسبوع.. وانكماش العلاوة وراء الهبوط المحلي",
      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOQUhwMm9yZVhWVmo3YkxBMDYzTWJ2NUpPd01XMzFDTFRoV2N6ZUZqWVV5eHJWZ0d4MUdrcGRGeTNiZVZsY1pyTW42ZkFyVUpVNzZyNjBTR2hTUHF2bk1QQkpOeWVBbFNTZEVxcElRSE8wajg2NEJVNk4tODNfZ2tLX2tST3JXV3RBTnhVNFhiMHBnYTJIOUM1cVIyNU9aNkxJOE1TU0NzSEc2T05Ia25OWG9ydFdMSWVib3Y3Z2ZtS092dDNLM2Q2M0NoOFdGYlhMa3RIdVp2TmxCaDZHMDVSb1ZLZjJ3U2ltMDZndzd1VzBJbFNrZElfTDktbnE1VFFqcURKd2VOeW04Ny11WTRKeElWR3JpbTFHUGt4TW44cE5vMWNLNVJLa1dLY0RDYWV2N1BraEt2Tkp3YjFGQ0xrZzNTamtWemF4dUtSc0JwWU1xMDA?oc=5",
      "source": "أموال الغد",
      "time": "2026-12-27T10:45:32.000Z",
      "seen": "2026-12-27T10:49:29.142Z"
+    },
+    {
+     "title": "كيف تموت اللغات، وماذا يحدث لأهلها؟",
+     "url": "https://www.bbc.com/arabic/articles/cyvl965dm66o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-27T10:39:49.000Z",
+     "seen": "2026-12-27T10:59:28.938Z"
     },
     {
      "title": "قرب 54 مجددا.. صعود أسعار الدولار مقابل الجنيه بمنتصف التعاملات",
@@ -2806,29 +2829,6 @@
      "time": "2026-12-27T09:45:00.000Z",
      "seen": "2026-12-27T09:59:28.326Z",
      "impact": "مواصلة تراجع سعر الدولار أمام الجنيه تؤثر على أسعار السلع المستوردة وتكلفة المعيشة والأنشطة التجارية."
-    },
-    {
-     "title": "الذهب في مصر والعالم يواصل التراجع للأسبوع الثالث.. والشعبة توضح الأسباب",
-     "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxQeG5Va3BXSDFQQzFPRlZ2bk5UQWJTUlVNd21BUUpvdjh3Wm04a2M1eU1zVU9mVGtsLUFJZWlQMmVZUm9STEowS0NjY1VLQ0lROFJjVklESjRWVXMtMVhraEk3SmRiNThGMDlnX2Nva2RtQVQ4aHhGM3EzMTRtU2paMU9YVG1CWU5HXzdLTGFNTXFJTmFSR2xSRTJYeldnR0VBeEllbUtUSE9RQThPaDJmb3pVY1VqNWFGOXFoeThENGVNTWpMV1B0M0RibHB1bEhld1g4a3BEUlAyV1lyWVZCZWhnTFpxclUwVDN3STQ5aGxoaWdpdHhqYmJRSmVraXFtM25iT2MtQW9rRnRwdHNia1RBWmFiU256RXYtUEExTHoxbHI0TmpweG1pbHNqc0RvTFhrXzRmcUpTeHBmT200NnpONG80LTVhT1EtVU9PYS13WDhuQXVxWl9DVTMxeldqV00zSzU4QWtwVkxsZ1hkQkgzRkJPSUtlQUxoN2VVbFZvWVlla0RpaW5GaktGTEZIakE0bTlWbVBDVW84bS1vUDdrUHcwU3p4dWpOQzdhWTRvYTRmekl4WkcyQXR5ZHRjVmNKbm5ZTG16RVpucTM5V19tTkJlZjFzQnljU1I5NWdyN0lpa2podTk0VGZuMU1pQUpjaExwVklkWWZuYWRCcHhUdDd4bWU1VTRkSUlwazJNbVdtdHd1cXctWWlMTE5vT3BqRnJZODJTbXNZS3gza3h2ZG10S25IYXVfY1BYbFJta3R3OWlyT18yM25neDdZSU5IWDN5U19Gclg0RVJtRTU2QmtQUTjSAewEQVVfeXFMTm5NSjBOQmlNS3RLLTVqcmVSUlV6Ynp0bUNDckx4cFZlR3NZX2JteFNKRllJUTJhSVNTVUZKMlFIU2RkTHlnU3NHRWFxb21JczdxZ3VQY3lJNmNNRHZDRndzOVVNeGlwaVBaQXNVNmJnQTBKMktzZzAwbUF3bDdNM0N1TGk4ZVpRSHMzQW00SXYxaDJFamhtYktnVzNGVmJ0Z0JsNGFrS3BaakExMlFOWmFSd2NTQXg3ck1DamtDUng3UjQ0Z2V2TTR4SjBfWk9FTlFMalVrR2pNVGhMOGVLNklUclQ4YTVxS3Jjc0Y3c3dKT2piTHR2eWRib3BTZ1lEMmJ4ZS0zc0Vkc0FfZUM1YmFrZ0Fva1FJb2Q3bDZhb1ZzNVBoRmJMcWFwVjJEMjlGZ0g3bzdLY0hneUROeTJLaXB4dXB3eXVfVlRrVXZTNFRCYmU2ZFpmV0RFMzlZbXU1VnJWSjJXaGxDZmFna2Q1bGpQTDIwa09XcS1ibEpyclRyLTJvSTRad2ZrS0Z0TjUtR01Ua0N3a3BydW5OQzVtZS1vSmJJRDNpcTlYS0ZkYjlwODV2Ylh3ZVgtLTB4VkZEVlNjLVIyUWs5WlIyeDBxZjNTUzVuc1dlQ21YUFM5XzZ6dkhMZkpzcjcwUjRYVmZEVUY1bzB5RU83NjZDYWNIQjZGVEkzQWZRZWRabFVjMVhLbllEdXdzdFlqQ3Z6ajl4c190X1RYUEU0bHpSZHJvODM1dndCendUc20wUUlIOU9rNUxrMVktMUx6NVhnSjgwQmhBeEFPUGZ6S2VQLXFNb3Nsa1VKSWFBU2Q0N08?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-27T09:37:43.000Z",
-     "seen": "2026-12-27T09:49:28.394Z",
-     "impact": "تفید الراغبين في الاستثمار أو الادخار بالذهب في مصر لمتابعة أسباب تراجع الأسعار محليًا وعالميًا."
-    },
-    {
-     "title": "سعر الدولار اليوم يُسجل 53.77جنيه فى سوق الصرف المصرية",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBGQ3BqNGRpbTZscklZcVdVV1JtcWRjWVpaTmp3S1lVWUtGZUwtTFVTS2dpbEJmbUpuRDdNMmgwOG50Tmg2?oc=5",
-     "source": "بوابة التكنولوجيا المالية",
-     "time": "2026-12-27T09:36:04.000Z",
-     "seen": "2026-12-27T09:49:28.394Z",
-     "impact": "توفر للمتعاملين في سوق الصرف المالي بمصر سعر صرف الدولار المحدث أمام الجنيه."
-    },
-    {
-     "title": "سعر الجنيه الذهب اليوم الأحد 27-12-2026.. وزن 8 جرامات عيار 21 الآن في مصر",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tczlMMjVZcUprVHlVN3p5alBYQW5qQm1DZHZxOGRxRVhQRWZfa0dWQ19xRHpnNzl1S0hkNXVGZ0Uxd0NMVTg1TlhucVJNMS03TER2dGdYemoyV0ktNWlV?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-27T09:34:00.000Z",
-     "seen": "2026-12-27T09:39:28.468Z"
     }
    ]
   },
@@ -3169,6 +3169,13 @@
      "seen": "2026-12-27T10:49:29.142Z"
     },
     {
+     "title": "لبنان: حزب الله يعلق اعتصام طريق مطار بيروت قبيل تشييع قائد عسكري",
+     "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261227-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B9%D9%84%D9%82-%D8%A7%D8%B9%D8%AA%D8%B5%D8%A7%D9%85-%D8%B7%D8%B1%D9%8A%D9%82-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%82%D8%A8%D9%8A%D9%84-%D8%AA%D8%B4%D9%8A%D9%8A%D8%B9-%D9%82%D8%A7%D8%A6%D8%AF-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A",
+     "source": "فرانس 24",
+     "time": "2026-12-27T10:39:02.000Z",
+     "seen": "2026-12-27T10:59:28.938Z"
+    },
+    {
      "title": "نيران وانهيار مالي وهزات سياسية: نبوءات نوستراداموس القاتمة لعام 2027",
      "url": "https://arabic.euronews.com/2026/12/27/flames-financial-collapse-political-upheavals-nostradamuss-grim-prophecies-2027",
      "source": "يورونيوز",
@@ -3239,13 +3246,6 @@
      "seen": "2026-12-27T09:29:28.977Z"
     },
     {
-     "title": "بعد اغتيالها قائد حزب الله العسكري، إسرائيل تشن غارات على لبنان",
-     "url": "https://www.bbc.com/arabic/articles/cjg44z9v7rz3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-27T09:03:29.000Z",
-     "seen": "2026-12-26T20:28:26.272Z"
-    },
-    {
      "title": "كيف يمكنني تسلية طفلي في الإجازة بدون أعباء مالية إضافية؟",
      "url": "https://www.bbc.com/arabic/articles/c8e9n08l98go?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
@@ -3271,6 +3271,13 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-27T10:06:07.000Z",
      "seen": "2026-12-27T10:09:29.035Z"
+    },
+    {
+     "title": "جيس وفنار وعلّام.. نماذج عربية تنافس عمالقة الذكاء الاصطناعي",
+     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSHRsTEVieFVKY2VTbk9icXRXT09kUU9fbkVydnY5bVF4VloybFhKWGFWNmVBcXRGV3JNLU9qY0w4QjUzZXJ2UWNtaUt4U0NQZXZpeXNrellFU3U5Ujc1Q2pyODNIMThqMU13bE9xZ1hJYm9xZVE5VElDY0V5OEJPdkNYY1ZJWnNxbWlPWmpBaDdjb1lVLWNheTFudkdKdzdTMmpmY3lldjl3ajcyeVZjXzJUeW12cllFVDdHLVVaY1U1TjU0bTRkbUU2bk05M3c3RkVVZ0NQYVowOVBvWVlkWEZnMWNEc1kwZllRSzM4R2x2b1RIc2kyOFRnd1czeHFZc0x5T0pBSWFPeURUenV3cDlwSVFZNmN5VmxoTXlZd3dzTnRtR2t1WHRCWmx2aFNHQk1JR2xucU5kLVE?oc=5",
+     "source": "الجزيرة نت",
+     "time": "2026-12-27T09:43:16.000Z",
+     "seen": "2026-12-27T10:59:28.938Z"
     },
     {
      "title": "ألعاب الذكاء الاصطناعي للأطفال... تحذير من مخاطر تفوق فوائدها التعليمية",
@@ -3350,13 +3357,6 @@
      "seen": "2026-12-27T09:49:28.394Z"
     },
     {
-     "title": "جيس وفنار وعلّام.. نماذج عربية تنافس عمالقة الذكاء الاصطناعي",
-     "url": "https://www.aljazeera.net/tech/2026/12/27/%d8%ac%d9%8a%d8%b3-%d9%88%d9%81%d9%86%d8%a7%d8%b1-%d9%88%d8%b9%d9%84%d8%a7%d9%85-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d9%86%d8%a7%d9%81%d8%b3",
-     "source": "الجزيرة نت",
-     "time": "2026-12-27T01:43:00.000Z",
-     "seen": "2026-12-27T09:49:28.394Z"
-    },
-    {
      "title": "خلال مؤتمرها العلمي الثاني.. جامعة السويس تناقش مستقبل الإعلام المصري في عصر الذكاء الاصطناعي",
      "url": "https://www.msn.com/ar-eg/money/general/%D8%AE%D9%84%D8%A7%D9%84-%D9%85%D8%A4%D8%AA%D9%85%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D8%AA%D9%86%D8%A7%D9%82%D8%B4-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%81%D9%8A-%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A/ar-AA2kptbh",
      "source": "المصري اليوم",
@@ -3426,6 +3426,13 @@
      "seen": "2026-12-27T06:09:01.762Z"
     },
     {
+     "title": "تشكيل بيراميدز المتوقع أمام الزمالك في الدوري المصري",
+     "url": "https://www.elbalad.news/7233435",
+     "source": "صدى البلد",
+     "time": "2026-12-27T02:50:00.000Z",
+     "seen": "2026-12-27T10:59:28.938Z"
+    },
+    {
      "title": "أون سبورت تنقل مباراة الزمالك وبيراميدز في الدوري المصري.. اعرف التفاصيل",
      "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxNVXY5RGdoOFgwSWdtR2o0b1E1R3F1SzM3LV9vTTRwdjMxejVQb1N1bE1nSHU0S2Y5VFFrSTNJWFFIaExBbVg0dzBfdmRub2NhNVIwR2VVMkFUZTh6TFVnUHZtQ0dqelJ3NThmSi1aRGg5QTdYckVMaE9oZXhLeDFJTWpjZmE3dDhQZVVWWGpoeDZPQUtJRWZQenYtQTFIWld5OWJwQzJhVF94LTVNa2pIaW9BNFlMSlRtWFBJOXdyX25WclBDNDNHV1VsQ2R4Y21NaldjbHNLTTJMdXdVNXA0SHlwME1ocElweDlqVXh0QzlFS0d4NHFydElPRWFrZ1BmN3FXaEtybndxSER0c0E3eG5rNHQyUUg5YXl5ZmJuSG1vQ21iQU5abUQ2cHNMdDdPLVZHWVM2QmhwNkxscUFSX1N2ZFFpdXJ5am5nVFV6NmQzcUgzQjZFVG4xeER0LWhjbmpHeEp4UFNfN3lENGtBbW95bEhTUEM5aWdNX3p6cWkwbVFCVlpmbUV5N3lteGh4OWVtUTRQWTZaeVFwWDlrXzU0VnhhbGlYYlRyaC13UEI2SnhfUnhhNXpIV0wxTEM1SmcwWFZMQXQxVHFVR3ZIQkVCOENETGRpeVEzTldzWnNBS2h6MzNRZU9jX3FDQ3JyemU4akxQUXJMcFRVcm5MdWh2UElJVk3SAYIEQVVfeXFMUHZHRTlWY041STJ6dTd1eUdEYWJZWFdVRENKNWZGYjNST1JPcW9NLU1XZE5LMGpBU2Z2cmhnVHAyZ0Q0eU9fZXhLLThKNkNIbEVwdjdaWmRPeWV5bF9Za0l6Y2N5Tlg0OEZmQTZNcUhxSTlmTFdnalhmbXQ2b2E1eXJ4SDg1cS00QjA0cVRwQ0cyandiX2dJWnNPQzJuT085cjg0QkpVSGdmNEJfSENTcl9ZOXdhNUQweWFMSk9qam15a2NMT2ItcHV2dml0VjZWeDNoeWJPaUl5eERnS0tibUZwWDRGbklNTW5iR2V5RlM2VEdsSTlDMzNzNHNtTkxVNTNFQVFPRlVmLUtYcEtqcEtfOGNhWkpwMjdyU2pQUGloMzV5bkZKZ1Q3b2ROVUxGRHdxbmwxOThLR1BVeWZsaFN4OFNrOVQtOEZhYjU4QTBSV0RpUVN0S1F0N3pNSW9RM3N5UVRDalgxSGxiX0FldlgxbC1HMUJDOThWeUtHdWFKSXlRMUFqOER2d2xTX2FBZ25HREVNUUNtaE1xelctVk5jUU8zMFdDQ1pydm8weHhxYjItS0JVYVNFb2dQa3h1eU9wTFBjeURHSDdENkZrVncyZEdKOE1DQ0RXdEE3VVNtUFg0ekpwTjEzWk8yUUptVjRwX3dtSndZUUstWFluRWZPdw?oc=5",
      "source": "اليوم السابع",
@@ -3459,13 +3466,6 @@
      "source": "Goal.com",
      "time": "2026-12-27T01:00:00.000Z",
      "seen": "2026-12-26T16:18:03.395Z"
-    },
-    {
-     "title": "تشكيل الزمالك المتوقع أمام بيراميدز في الدوري الليلة",
-     "url": "https://sport.elwatannews.com/ar/1/1/1325007/%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9",
-     "source": "الوطن سبورت",
-     "time": "2026-12-27T00:39:00.000Z",
-     "seen": "2026-12-27T09:39:28.468Z"
     }
    ],
    "ai": false
