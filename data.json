@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:03:42.344Z",
+ "updated": "2026-12-28T07:13:43.298Z",
  "minute": [
   "تشهد الأسواق المصرية تراجعاً في أسعار الذهب محلياً بالتوازي مع الانخفاض العالمي بينما يستقر سعر صرف الدولار مقابل الجنيه.",
   "يبدأ تطبيق زيادة أجور القطاع الخاص والعلاوة الدورية مع بداية شهر يناير، وسط متابعة لتطورات السوق العقارية وتوقعات أسعار الوحدات.",
@@ -10,7 +10,9 @@
   "at": "2026-12-28T06:53:42.741Z",
   "model": "gemini-3.6-flash",
   "key": 3,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-28T07:13:43.298Z"
  },
  "markets": [
   {
@@ -21,7 +23,7 @@
    "home": true,
    "value": 53.83,
    "change": -0.11,
-   "asOf": "2026-12-28T07:03:26.000Z",
+   "asOf": "2026-12-28T07:10:26.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5481,
-   "change": -0.86,
-   "asOf": "2026-12-28T06:53:42.000Z",
+   "value": 5478,
+   "change": -0.91,
+   "asOf": "2026-12-28T07:05:31.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6258,
-   "change": -0.86,
-   "asOf": "2026-12-28T06:53:42.000Z",
+   "value": 6255,
+   "change": -0.91,
+   "asOf": "2026-12-28T07:05:31.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4698,
-   "change": -0.86,
-   "asOf": "2026-12-28T06:53:42.000Z",
+   "value": 4696,
+   "change": -0.91,
+   "asOf": "2026-12-28T07:05:31.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43849,
-   "change": -0.86,
-   "asOf": "2026-12-28T06:53:42.000Z",
+   "value": 43827,
+   "change": -0.91,
+   "asOf": "2026-12-28T07:05:31.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3620,
-   "change": -0.75,
-   "asOf": "2026-12-28T06:53:42.000Z",
+   "value": 3618,
+   "change": -0.8,
+   "asOf": "2026-12-28T07:05:31.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -84,7 +86,7 @@
    "group": "fx",
    "value": 57.58,
    "change": 0.1,
-   "asOf": "2026-12-28T07:00:41.000Z",
+   "asOf": "2026-12-28T07:10:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -94,7 +96,7 @@
    "group": "fx",
    "value": 14.35,
    "change": -0.11,
-   "asOf": "2026-12-28T07:03:26.000Z",
+   "asOf": "2026-12-28T07:10:26.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -104,7 +106,7 @@
    "group": "fx",
    "value": 14.66,
    "change": -0.11,
-   "asOf": "2026-12-28T07:03:26.000Z",
+   "asOf": "2026-12-28T07:10:26.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -114,7 +116,7 @@
    "group": "fx",
    "value": 172.96,
    "change": -0.11,
-   "asOf": "2026-12-28T07:03:26.000Z",
+   "asOf": "2026-12-28T07:10:26.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -122,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 68.78,
-   "change": 0.1,
-   "asOf": "2026-12-28T07:00:41.000Z",
+   "value": 68.81,
+   "change": 0.14,
+   "asOf": "2026-12-28T07:10:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0693,
-   "change": 0.17,
-   "asOf": "2026-12-28T07:03:41.000Z",
+   "value": 1.0684,
+   "change": 0.09,
+   "asOf": "2026-12-28T07:14:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.35,
-   "change": -2.7,
-   "asOf": "2026-12-28T06:53:45.000Z",
+   "value": 88.47,
+   "change": -2.57,
+   "asOf": "2026-12-28T07:05:29.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48371,
-   "change": -1.88,
-   "asOf": "2026-12-28T07:03:33.000Z",
+   "value": 47872,
+   "change": -2.77,
+   "asOf": "2026-12-28T07:15:31.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2659,6 +2661,27 @@
    "title": "مصر",
    "items": [
     {
+     "title": "أسعار الخضروات والفاكهة اليوم الإثنين 28 ديسمبر 2026.. قائمة الأسعار بالكيلو في سوق العبور",
+     "url": "https://www.cairo24.com/2554926",
+     "source": "القاهرة 24",
+     "time": "2026-12-28T08:13:16.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
+     "title": "قبل مواجهة اليوم.. الاتحاد السكندري يبحث عن كسر عقدة الأهلي المستمرة منذ 2018",
+     "url": "https://www.cairo24.com/2555171",
+     "source": "القاهرة 24",
+     "time": "2026-12-28T08:12:33.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
+     "title": "«الحفيد» و«ريا وسكينة» و«أنا وهي وبس».. أعمال خلدت اسم عبد المنعم مدبولي في ذكرى ميلاده",
+     "url": "https://www.cairo24.com/2554879",
+     "source": "القاهرة 24",
+     "time": "2026-12-28T08:12:14.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
      "title": "أسعار الفاكهة اليوم، ارتفاع الكاكا وانخفاض 7 أصناف منهم البلح والمانجو",
      "url": "https://www.vetogate.com/5800065",
      "source": "فيتو",
@@ -2680,47 +2703,32 @@
      "seen": "2026-12-28T07:03:42.344Z"
     },
     {
-     "title": "تطبيق زيادة أجور القطاع الخاص وعلاوة 2027 الدورية اعتبارًا من أول يناير",
-     "url": "https://www.cairo24.com/2554902",
-     "source": "القاهرة 24",
-     "time": "2026-12-28T07:18:26.000Z",
-     "seen": "2026-12-28T06:23:42.419Z",
-     "impact": "تفيد العاملين في القطاع الخاص بمصر بمعرفة موعد بدء تطبيق زيادة الأجور والعلاوة الدورية اعتبارا من أول يناير."
-    },
-    {
-     "title": "اليوم.. عزاء المخرجة إيمان عرمان بمسجد عمر مكرم",
-     "url": "https://www.cairo24.com/2555017",
-     "source": "القاهرة 24",
-     "time": "2026-12-28T07:15:34.000Z",
-     "seen": "2026-12-28T06:23:42.419Z"
-    },
-    {
-     "title": "استئناف المتهمين في قضية رشوة وزارة التموين على أحكام حبسهم.. اليوم",
-     "url": "https://www.cairo24.com/2554941",
-     "source": "القاهرة 24",
-     "time": "2026-12-28T07:15:00.000Z",
-     "seen": "2026-12-28T06:23:42.419Z"
-    },
-    {
-     "title": "أسعار البنزين والسولار في مصر اليوم الإثنين",
-     "url": "https://www.elbalad.news/7234404",
+     "title": "140 مشروعًا تنمويًا وخدميًا بالشرقية بتكلفة 3.6 مليار جنيه خلال 2026|تفاصيل",
+     "url": "https://www.elbalad.news/7234540",
      "source": "صدى البلد",
-     "time": "2026-12-28T07:00:00.000Z",
-     "seen": "2026-12-28T07:03:42.344Z"
+     "time": "2026-12-28T07:11:07.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
     },
     {
-     "title": "لا ضاع حق وراءه مطالب.. طريقة تقديم شكوى أو تظلم للطلاب والعاملين بجامعة الأزهر",
-     "url": "https://www.elbalad.news/7234395",
+     "title": "فى ذكراها.. هروب ومحاولة انتـ.حار ناهد صبري من أجل الفن",
+     "url": "https://www.elbalad.news/7234539",
      "source": "صدى البلد",
-     "time": "2026-12-28T07:00:00.000Z",
-     "seen": "2026-12-28T07:03:42.344Z"
+     "time": "2026-12-28T07:09:36.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
     },
     {
-     "title": "متحف السويس القومي يحتفل باليوم الدولي للأشخاص ذوي الإعاقة",
-     "url": "https://www.elbalad.news/7234246",
+     "title": "إسرائيل تشتعل.. إصابة 127 شرطيا ومخاوف من اتساع العنف بالاحتجاجات",
+     "url": "https://www.elbalad.news/7234536",
      "source": "صدى البلد",
+     "time": "2026-12-28T07:08:15.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
+     "title": "كمال ريان: زيارة مدبولي للبحرين تعزز التضامن الخليجي وتفتح آفاقًا للشراكة",
+     "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxPNEhUanZIU1lwS29OT3Y4SE5MbGp6bzZkeEJ6X1QzZEVDQW5qTWlpRjFILWtJaFM5UlhoUWpEbEJEeFczbmFvUExMaTd5NW13SEFtVnJBMlFLbWd1NmtkNklRQTZhRnhOUzhVRUVOYWZSNnU4dm5PNnBwTzAwUnpnTmNxR0VYb1lSY1dQMUlIcU5fMmRIRllHVmdTdGhzMHBEYTBINTQ0bmE4X1RNbE5rU0owV005c3Z6UngydGRDbHlmaVZ5dC1vVEVmWk96eUZNWnk5SENNSVExeFBSRGpQR0l2bENJV3Fsc3hiZjJydzdobHVWQ05LRktBdjd1OTFPcmlJa2tSTjNFYjdHTEtiejFzT3FNNEo2SDFsVFVXemVMSkx3SmF1aUtCZzRnUHZ6OGhkVGtKaGctYVA3ZDFJaUJxeF95ZGZhMjFFTXlHTnRVY21oenFTV2Y3QWR3V2Fnb2QwYjd2ZEloV0l4dTAyT044d2drOUtQUG42TkExYTZsZjVoMGRoTUZHVk1ncWp6QlVoUU8wUnVMMVQwdnFvUkV0ZlhsSEIteHVCOFdjdm9pVUxIbHBPRnFoOHJ4ZmtIUzZEVG1KSmM5MV9ZbUg4akl6dFp5UGI0WGs5bnItRllENFhUR28tbUNCRjNRcGR5cHZlazJzckVPOXV6ZFVWenpQZ011a3NwRHJEelZJVWpGZW9qamF4SThsZkRmMWfSAZoEQVVfeXFMTXd1T3dpMkE1SUJ6YmcwTWl4czVtdzRsUGpNLS1xa1czYzF3bmR1SHUyXzhYSGJMNG82UkVJcTlPVHYzdTFFMlczM29XYUdPUzFmOUJWTmcwTW10QmlIaFRoMWxsMEx5WjhLbm5IQlZNVmlRZzdkemxHb0VmOGFpZmo2Yk5MSllOaWlvUnRiWlJ0UloxMHNLeGxFSEhpNWZPclVpamxqdTZTZW5HYVc0Uk5EVEs1N1BEZ3N0WjI2ZVNmVExHUzYwNldfbGRUSE5CMHVjTm5ZTUQtMHNtTFRHOXh0cUw2LU5KOVNCeTVaOThyNjRuUGQ5R1RQWmstWDJUSGgtWk9aTDhmd04tYzA2U3M2NzA0NUJBNERkZDJSYnVkOTc0Y0Z4eGNuYzJCSTVDaFJ4TVJwWWpTbHExTi1BYmJXV090NHVHMjNKOVUwLWFNTkZCS1Y5ZWtidHpGeURJR0puQmcwTUxfMmk2Y19PNjFWaExhRWE4VkJLRnVDcFg0X0UtRlBhM3hRQ3h1V0ZWRWxiN2FsTVlrTjRVZkE0LUJEVkhPLTZHdnZFZzV4c3o4VnFZaUpnYUxiUERPUElVaHBVRmpUZmNJVmhjY2hvbHhpQUk4S1d2UnJ1S1R3Q2xib0ZQN2licnAxbWtUdEY3a3lJRnRTd1JyMnBEV0NMalpJb1ZkRFlhenZwRjJpWU5oZjBHa0ZFcVZVZw?oc=5",
+     "source": "اليوم السابع",
      "time": "2026-12-28T07:00:00.000Z",
-     "seen": "2026-12-28T07:03:42.344Z"
+     "seen": "2026-12-28T07:13:43.298Z"
     },
     {
      "title": "6 وفيات و14 مصابا.. \"تسمم جماعي\" بحفل زفاف في مصر",
@@ -2744,18 +2752,11 @@
      "seen": "2026-12-27T23:01:17.146Z"
     },
     {
-     "title": "حالة الطقس اليوم الإثنين 28 ديسمبر 2026.. شبورة صباحا وأمطار ببعض المناطق",
-     "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPV1RzcDY3OEtUbkJfM24wMWhBb2p4VmUtS21oa0FvZTBseHpsbWc0QXVfWjBkRWFBRHdzZ3ZBZm0yRUh3c2lWYjZNMDBHNGN5TjlQTjJTMEZpZUFQcXMza2FLdURUOGpxQjJ0bUlHTWlNR0JTYXZhV2dMQ3dGZDBXSWhrckhNWlNhYzZxMkpLM1dxZ1FMQjNlY0ZPeGl5RUF3T3ZUUkNWNU91NlhCUjA5UWozV2JQOWNNeWVPdWZETVdiandGM2NZdk00YTJyX1J1NE9xTUNpUWI5Tnh4MGlVbmV4VFd3VXllRHRjZ2cxYXV3ZENtOEV6elZ6cFFkNE1jbXlXNzdaTHFsczZueTJVZ283d2lDdEszdHp2SFdqUmtVNW4xTnJsd2JHc3U1UFN1WUxoQnhaWURienVUWG1QSnNVeFRMZEhOcWJ0MUlGRVFjeENGelJYTkJsX2tDYXh3azBfT2xGdklicGgtU1piS0cySW8zRWpYT3RTUy1QUklNYWpqNjdIaXhRX1pNaG03NjVEd1VUbVVJRGlCQVhVVDRueUtoQWJKM3VOc3o2ZHJ6eFpYdG42MnJoaVptMnVuU3Q3QVRCONIBwgNBVV95cUxObHNKWFJiaUl0bEpXbmYxRWNZd2ZGUk1JYkZET2tfSUhOX1UtR0RSVm5UWXhDc28xQVRSeEtKbm5lSWZvanBYU0RwTU9pdENKQ0xCS24weVREME1HenJLSS0xUEY3dWp2ZDhaUHk0WjhRM28zbFRabXkzdXc5Z0tQdlhWQ0pZbU1iMGNSLW15NHhsMmZhWWpTbTVFMEU0MDVqczlJMnNKTVFxc3FBUEFaWnNidWlPR1d4NVIzNFEwR1o1azQ0cUxRNUkzc21oQlp4M05tUjNrQ3dFVEJBdFRCWERRLUc1SWtDUHJvc19va1ZpelBDMGlYaVNiLVljUWpUM0JodjlJODR5dER5SGhqTERwMXQ2T3djampleTBEcnlZaEZsTHNGRUVOZ0VJbWFvYnJYbGNtNkpERXI4ek9NZDl0TUFIZWVZbW1vUk9PTlNCUG5MdFRyLVJDb3pwcUFkZDkxaHp0and3SlRpZ21SM2tkSGRTd0Y5N1l1RGtnS1JjRFVsTTBMZ0x1aUp3ajV1TU1NdVFYWTZyeV9wMHg1TTFEQXNsMTd3amJLOEcybVZDSzFGcEpvWjJhaWRRa2lGaFE?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-27T22:00:00.000Z",
-     "seen": "2026-12-28T05:43:42.289Z"
-    },
-    {
-     "title": "رئيس رابطة التجار يكشف تفاصيل أزمة نقل سوق 6 أكتوبر إلى سفنكس",
-     "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPUk5hZldNQVFZb2V1S2xrcENzcDdKaHZFOGVTdENxdFpiZFM4TGNTckRNcWZaT1Z2Zm14TlY4VzZ3Z2dkblJqRUhtRWphcWhaR2hTS0JKQ0FGc2NhLWhWNWtkX0FsaWdfQkUwRVFTc3ZualVEZHZ0Zk93bWxOZTlxNzl2blozSEhMVDlzNlRvRUdwcGdDZDF2eWJfdi1Xc3FINV9pYjlxek15OWtsYm1idWo3WnhOTmEzYUl4dkpRY2ZscFhzVTEyMVpqVUpad1hwa1NGNnFCQnZ3dGJidFd4ZTA2XzFPRURxZ0RuaXNraUQ3UW1TSzRCQ1BrTEZSMzFMZWJFWkJ5UzBMWU5Kd0tmQzdWRkZ3amphSkdoeEkzd2VFNTFxZ2p6VzdlTjIwRVBuLWprV2NFMThpMGJvajJsT1htemkwbWZlbWtXcXhDTkJ3c3dtcW43cHlYcm1FWGhFa0p4bF9xYTZBUEhhdkxyQkhCQ3c4T0w2UHYxLXdudzEwYUtmSHc4V1ZKS0NCMGZnY2tTZHdpU3Exa0tFdGVDVzd0UTg1Qy1iNkdyRDBsandHLUVXVklPU3VDRmZLcm5WVmNzSzRjVkI2WElyYWhPMnNLaUhCVUZJQ3ZFc1NQMWM4Y3Z2VHNYQjd4cmplYnF6ZllIVy1nWjBLcW9xR24tMnVNTEhRSWV6UUhhbWdn0gGTBEFVX3lxTE1Za1VuaXhjYndRM1VHaEEzRTY5cXBFQ0VPWXh1X1AxVF92UGdZcGxMT0Vrem02Xy1felB1eFJ4eGk5YWNldlJqY3QwUEgwTmZqek80cHdtTEZOSmwxQkJPZmtjZGNtTVJPZEc5Y2JyQWhSMGFvQ2xSZW9VTkoyUWFkWExyaHM3anNja1RZMkZFUG5PQkdpQ2Y1clU0bWNRVkF3NlhoNVVXalFHMEdFZXNlLUdnQ2pKSW00b0s4RWI5cDBDbEY0em9UTHd6MTIyVmRMVjJJZG4waENDMHA2eUtfalVuanVUVzlGMXlpZnBVc1NZVlNZZ2c2R3lZcmVpVXhqTXc0TlRWOGlGN3VGbzVsUGJiRmRSMlhYYnFXTnlGMkRqOVpuM005VjBKX0s2aXNwbWgzaFpyb1ZPeGhQa3V3NUtVTXNnNlc1d01uVmZacC1INlZqUmZTWXlFM1lBc2cyNUlnckpCczl5T1BHdUwzVThkbWZlWlctM3l6emxGUXJLV1lwVTBtTmR3YmNBY3hJOV8tQXd0dnZodUVtQ01LNTY4cXp0dnJyUHh6UnZuVG43TFN2dlE4bEhEZVBWdFZEbTQ1akhlamw4YkNlQklTYlAyWFVzRHQ3NnEzMDlzQXFJRnNCUzM2NXJSSjF5YlBiemZJMlBLRjR1UkpJSmp3SWxjSnc5dUlQanRFVkZ0VVBjVQ?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-27T21:12:47.000Z",
-     "seen": "2026-12-28T00:52:45.682Z"
+     "title": "39 إشارة من سماء مصر تقول إن انهيار الوادي الجديد الأرضي سيتكرر",
+     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQMmt6Mk8wcHlrem43S3JxUjFwTGc4WjlEUTZRNXRoYXJ0MzEtVTRqUTJOX1JlcXRrUF9sYllHV3V6Q3VTd0prNUtNSktFODFWSlhtd1VTT1l3MVFyUmhNbGpfaVlPc0g0ajJ2Qy1tWEp0anRJMDhLUlJRLUQ3MEd1UXJqeHJYOHBjSFY1cFVhNHdEc3ZBWjdtUTBiaGwyX3NJcW5QNU5BN3piOC1lRkhGX0VlcmpGbTVXalEyUDFXVVZnaFh1dGdiNmpRSUg4MUZ6a2RoYy1iNlJXX01tYnpTcWw2a2NQbHgyaHZWYzgyU0tTOUh1T2Jsak9SdG1pRGZZSTdiSFI4YnVOQmVGSEhaSUtXWmJjOVZaWnB1ZDhheTd2UzRZMjluQWZXbGlIaDFrWUplaw?oc=5",
+     "source": "الجزيرة نت",
+     "time": "2026-12-27T22:45:47.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
     }
    ]
   },
@@ -2763,6 +2764,62 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الذهب عيار 14 اليوم الإثنين 28 ديسمبر 2026.. تراجع 5 جنيهات للبيع واستقرار الشراء",
+     "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxQWE1WY1pUbzR1MENDOWczT3ZhcjFkYjVZMy0wNmRJRTZyb080MWxKV3BzeDg0SFllNUYwNDg2RkpZZWtJb3NDVUpjU3NJdW1zNW5ZX0xVempISUdvNHJFUEtHbUg3eHRRbG9HZFJiQjBMbGRqc1BBdF9DeEJYUDFfYWhpT1VxNDZkOS1RUFZNN3ByYjJpSXY5XzUxNE9GaW56cDMzMTdrN25tWlpENEdqM1M1Y2F0MmxwcWhsTDZNbml2WmxoMlh0WjdVV29CQVZQdEFJVkdRYnNKcWNMNmZwX0ZUb2F2Z0xfVnE1ZUpYcFJLcjFvS2FrVUE4MGJ5ZXRaOVlJOUlPQU51YTNhaG9XRjBUcHdya3A4Ni01YTZWNzhZaU5GQWZFZjB5VXJWOXQzWk9weUdPVEdYSHJpY3FBTEhhX0tIQjA0WWJtNzlaS1ZjRmZiTnFYa2xJV05hUG9fVDhnd0dRcTR4YmJfbFZyRXBuVEtRWUJnN2JPOU5YdkZRcXIyVFBqbEVoV2pWYWxKbms5RE9naGFjRnE3NFhmdUpGMkx4WERnZ1dPZXRubkJRUXlhTlEzM0J0X0VLWHA5UWxPOVMwQ3ZnT2E5ZWJQSl91VWl6VF9CWERqSEg3TG9rQ01yUDBUbTFSVjdMc3A5aHdPTGNldWl6N2lKN1hsbk1WRGkwZHNIbmZmTmExWkNrSUdydFNfOUlubEZ1c3ExVV85Z1BEUmRPdTB6b1hPaWZhYUFXOWp6TmJwMzRsbnI5aDY2c0lfNEVldWpaczVR?oc=5",
+     "source": "مبتدا",
+     "time": "2026-12-28T07:12:24.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
+     "title": "أسعار الذهب اليوم الاثنين في مصر.. عيار 21 يواصل الانخفاض",
+     "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxOMkQ4cXVpSnMwSUdjM3FaTUNrVEJfRjNPRFdTWEpRSjZvNlBqY3BiQnExY18xbDA4WmQ5Qmc1QkZIbm9mb3B3cC04NmV6b2kzLUw0QTNPei1KVndKYnBPcmt1am5YRlpQNGd5ekpTUVJqUW5pemp3Q1BqWXRrQmllbGJEQ3lmRWtGcFpiZUN0dFBJTUtmdlVtQlJPY3dFcTd3ZXc2VDFqTmZoMlN6QmlQVFptYjQxNXM1dUxkRFR6X1ViZlJtemgwcDFPR0xfNDg0M09MZjd0bHdkUjd1aDlZY3lpRUJ5RDh1NmY0eUZHWkdlVTJxTFRnQXA1ZG5sY1FXWjFnRFZDR1BILThYelJJMFBROWY4LUlDN2QtM24wRm00VTZ0ZjkydDJycmFWV2FRUmJQSWxVSEw1TGJCdmRQSlE3N1k4WXZkaVRDbVptNUVUYUNlZzJFZkFvYkd3S3BmTEJ1NU5aZWt4c1dsNU5WYy1WWWVkM2trbUZMbWpuV0tzay0tTlUtR0ZPNHQ3T0U3eFNMS0ZQVEo5RnpZWHo2dURYWG1zU1RKck8tOHdiZEtxMXZ3NUFCVTlTblhFbVNUWUNwa2ptOUVWeWRFb3kxMzVONA?oc=5",
+     "source": "CNN الاقتصادية",
+     "time": "2026-12-28T07:11:02.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
+     "title": "سعر الذهب عيار 18 اليوم الإثنين 28 ديسمبر 2026.. تراجع في محلات الصاغة",
+     "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxONXY3UHF5X2Q5enItazd3aGtrdG1LUG5TeFd4YVllMS1rZlZhaHo1a1BtQjNnWGxqOVF3MDNsR0U4ci1aN1hycnRBUHJPWDJxVUVXand2Zzg0RUZHRWZWQ3RjTVVFTnVCcE5WVzlqb3h1eGZOaTdScl9wNDNmeDBERUhvYUJ4OWlKM29QTVdFV0dYUnNTTkc2ME52TXVkalJTRGEzeTFEOEEtR2hSUmNwcmdxYi1rRVZqMlNFeDlnWGNyVTJ2WnUxcGd3UTI5b0ZSbk9MTkx4R2EwaTBWY1d1bms0V2NhTHRpS19NU3B6WTJTNWUxeUpiMWFDZ0FiNmFCXzhCYmNNOEc0bmNVN0dadFRaV09WVDBlNFNmYVNXM2pEbnJGSHE2VnFGU09KVURKWXZOZW5sV3NjaC1xWkhHTjhVVDhwUmxoNVlJQ043VGhBVjVmeFFOWDZ6eURLa1Z4dlZRRXJ0YUl6XzdTazYyLTIwNEZfSDc3aGZtR3pzZ1BZc0FLY3RaUmRBYlFacXpKeTZ6SzR0WVhHQ3puV0lRTy1JTGMwX0JLVHdiZjVQckxFcEk4QkpOWEYzUXhsVy1XSDBYXzRSaTlwYUc0ZFFhN0hKZ0VxRm84dVBvXzJidXJISDdpY3NuQUppOFQ?oc=5",
+     "source": "مبتدا",
+     "time": "2026-12-28T07:10:31.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
+     "title": "سعر الذهب عيار 21 اليوم الإثنين 28 ديسمبر 2026.. هبوط جديد في البيع",
+     "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQeXpnNkpxOWQ1bXpkU19yMGRDTzhaU1pNaDRCRmNZMmwtUjZOOUItQzJvbmFkNlVOZzR4ZHRfUWRoNWV6XzFyV2xoN3Vnd3E0M3ZrTVYwT1ZPZFNYSjdPNXA2T0J5R0pUa1RqTTBFMk5CbXlxTkVRblVXUzExVWxQcW9FbExWTmxYOUtaNG16WDFFWVlxdnFObGYzTXVxSUN2Yy03bkNYZ3QyWUZmWjBrX3B3cHZOTldyQ0FNOC1oNVZIaTVEQk1YbTFCbU5NOTVTODllQXNoeGsyYXpwa281NWF5XzRlbWdMYkJSREdPQjdhQjdpZDM0c25GODdfOXJUZWgtQlYyQ0xxN2puMFZZSFpidkhQY1BqdV9fWFR1V3o3VXh6N1JzX1NDd24tanNROEU2Y3JzM2tmemVLNFdwa3pWOVQycTlJTEpkSzI3U2hPa0RrUnIyX0tLZHdHd2NDeUFMcGVaSU40T1J4VVhUU2tOcU5JRU5RRkZrUk1RODl6VVhxTFBnVnlhN1pqQXVneUZUcm84YloyMHpNbm1PbFBVa0tFWFMteUNsczFSU21QSElNQVZWRnJHdXNwVmRJdHpqdWpQSmpialhjaG85WF9GOTI?oc=5",
+     "source": "مبتدا",
+     "time": "2026-12-28T07:10:28.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
+     "title": "مفاجأة بـ عيار 21.. أسعار الذهب في مصر اليوم الاثنين 28 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1neUtoeFlyRGFXVE0xUE1KRDVZeDY1eHUwVVliSHVBem9GQXNqbVI4UXpsYW5YYVo1TTMyZEVoTmFNSXBPdUJz?oc=5",
+     "source": "صدى البلد",
+     "time": "2026-12-28T07:05:00.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
+     "title": "أسعار الذهب في مصر مع بداية تعاملات اليوم الاثنين 28 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQZWR0UU9wY09tWG1Kalhwdk5JN2dSS2pqcVc3dkV0VVdjRWVSbzU2NDdTckhjbGloWkpMRXVwRFREX295ZFJoaWF6WHBTcFkwNVJYSlpjalh5clJ2LU1iN0V1SHFCdXZic0NESFJ2OE5GUjhkc2VGVDRXZDBJZEpGOWpFYlFtTl8ySFRuM1BoSHNmRDdKWkdXUDdaMzBsX3JkcHU1MzR6WU5Mb1JJRFFZZS05MXVMcThfQ2NpUlJkelNkSEJTdUlfRXROS0haN05FZV9LM2RtRklnVHBrZGN3dkdNd1FkX041SVFJSXBUNVUyZU1JQ3RpMXh0Qi1XS2FDM1RzY0M2TDUzQ1JaZHFXd2g4Ykw3OXhsWHZKeXlScVV2d0Q5U3FVV21ockNjdWgyNUJsVUYtYU5jVDhlUzlBSHdBT0tDMExNMjd4RGFGVW5Rb3FRWW1aN2pBeVVuZmFzTDNyMkx0cjZjTjdYOEItWWdUUGhvYTBOYzllUHMxTmwtQlZmTHZZWk5hYkRvVEl5cFd4Z2NKNVI1NmNrQ3pYLUtSZXlQeGtDWDNiQVh5SmFlbkk5TzhzaFJHcDZZU2JZMzlDNDNZeTg4a29wVGVZYU95RVo2TWVOXzNVeDFB?oc=5",
+     "source": "مباشر بنوك مصر",
+     "time": "2026-12-28T07:04:56.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
+     "title": "سعر الدولار أمام الجنيه في البنوك مع بداية تعاملات الاثنين 28 ديسمبر",
+     "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxPX2kxRjhsRnNfU2pvX0FmQklEV25sREVIeEJqamY2T3N1WlAxN0NvTlNQM1pNVWlJSXJJRzlEaXRmNVY3STZ1NGxaSmRSTEwxeVNqU3FYWGVCZktFdjZXNzF0RzRUckc0ZXU4UHJZRHhOUkRobHBTUU1lU0JzamdSNzdURHhsODVCMEVGZ2dhWDc0OE1QXzBodXd4NFVCT29uZ01mQTJfaGtxU2VyS2xtUE10dkEwa1JTU3BDRUhPbVRPbC1pdUJzRGRCSUlUeXIyT3Y2Ym53c1ZPZk94VFhrczFyd1ktcWdJOF96V3JPNENQMXJub3pLSFBhbjF5anE3SXc1QkJwRUw3LTdNRGY5bkpXSkd1VDVmMWo1VnVGTmZKWkJHeUtmSVQ4bDlXNlo5MjFERUcycjJZTzdCM2lVZURYb1poWkkwaVVianV4VjZjbWhEUE9XNzRsUE42eGd3YXNFYTQtTkRMMlVyY2Nib3IwTUhVX0p6N2JabmZESTJ2Y1lRYXNzTVdJb2g3Q1lqbXo5NGY2RlJqMEwxRl9lSWtleDlpUW9scHFuYkR1WFZtYnFvLXhsb1JIZmtaSWZOejY0d3dsRW9FUC1sazBoVTgySXBlaTFOajJuS0lTY2dweUtaNkMycVVmOFI3eERfb0F3OE43TW1aQzFuSXBVSmdlbzVLODV1RGFvbV8tQVR0LVlVZERXUw?oc=5",
+     "source": "مباشر بنوك مصر",
+     "time": "2026-12-28T07:02:44.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
+     "title": "توقعات أسعار الذهب في مصر اليوم الإثنين.. هل يواصل عيار 21 التراجع؟",
+     "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPOGhUS2MwRDI3UXVzdTIteHRPRmdtbXdmU01UazVUTFp3aFdKLVBrOFk3Mk5iVWtGUHR0b21NcUVSeEJLNGRhcFlXNGpTcGtjZWc1dVpJc3lXd2NXcmhXSGhpdWRIZDJpelJYMG44eVd0RjEwS3dnMVg2bHZjWlc0VXpDSGFKRmZWRXdaa3FfU0JIem1pMEJsVGhYa3l3NEpaMjI1T1BkblVMdHh0NHhMMkxlcjMzdVlBOXdhNHFxNEdqOXpmdEJFaExRV2lrSGZsWm1QZDdNOUJiSzZHc3NpcjZyUkdlOWE4QnhiM3FMaFl1MWVFM3dVTDd4NjRUX2xxVXJ5OUZrSHlSdW1HRW1IQnRkbDBiZ2JsME5qcFEtWlRMRkhUbjZJZG9TT3dqYnBaMjgtZGlvMDVEcnJ0V0h6Q2Q1S2Y4RVl0SENUaVo5NGFKalJHZXJGZnFDbnhETHd5MC14YjV5M05XMVM1YjRGQWNuNmlESjBfSlRFVHlxN3BXSmN6UlpqWEJtWl9JckNVTE1XR25NRTJ3Yy1GN2pZeFdNdmZ4Qm5TSGRiVUdPMy1HN196QThueXBCNGoxZ0kzSHpOVzZBb9IBwgNBVV95cUxOc3VFVjlpMHVrSC1Ndk1XZnAxXzRyTTk4RC1uaTZUSUpneGlUTVNZVDRXMUlGSUlJOUhRRFdkWm5CWm0zWW8tdzR4Nmp1YjFVRjFZMFJKeHA3b2hQcHNjRnNuUzRBQ2t1RF8xSGJKell4UFplQnQ4OG1EVFVwVEhaem4wLTJTMTFON05Vc2NuUTQwMmVmb0R3Q3BxNktmYUNCclI4Q3poQ3FwVk1GQzAtTEd4eGpmeE1ybERxeGdqVW1FTkJQNUo4VmRtdXoxZUZKbTRuWTJ3Q1ducmE1cGlyTTZSLUNiUFhTYmpYR2RObzdpMnNWMlEwTW9ZRHJaU2w2RnZ4bE8xMlRjUDA2Q2hsZUd0enBTUmZxZnIyTFBkMVBrcDlZbnExNmRGRjcwMWR2MGctZ091dlN4akdDQy02dUN1RlVxQUVoZGRlRFozbmoxdEM5X3VhTGJkdTd1VUt0T3ZjZllmN1hDTURUY3QzTFJkcnh4dGdPN2hnTzktaWlORVhld1hJNmVidHBrSWIybC1zYTFvMXB5VFRBTllIWnV2TjdSWU5JMHhLQVZ3Snc1WWtmT2x5WDByLUs2Y203cWc?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-28T07:00:00.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
     {
      "title": "الجيش الإسرائيلي يؤكد عدم شن غارات على الضاحية الجنوبية لبيروت ليلاً",
      "url": "https://www.bbc.com/arabic/articles/crwyyw5xyx89o?at_medium=RSS&at_campaign=rss",
@@ -2807,65 +2864,6 @@
      "time": "2026-12-28T06:02:41.000Z",
      "seen": "2026-12-28T06:13:42.826Z",
      "impact": "يهتم به الراغبون في الشراء أو الاستثمار لمتابعة التراجع في سعر الذهب عيار 21."
-    },
-    {
-     "title": "اعرف سعر الدولار بكام فى البنوك قبل بدء التداول اليوم الاثنين",
-     "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNM291a1VONGVsaFVseVc5eWhROUJ4T2pyc3FYOUx0V1lwbG0tY0dpcHJTRm9yRXZZbVRoVnNxVHRVX2JYZnFuTTR2aTdaOXE4MnB3ODNkZG5iSlM4Szg4bzhrcXNZV3FTVHFoRVJmaEZDVGIwZTJteEYxS0dURU43UkpCYWxVNFc0aEF1dUc0b3gtVE1Pb2hnUFpuTzRNQkhKWlpBTlBTS29odkVPcjM1VHhZTXl2R1Z0cFRsUVZxMFRDeXRhVndnU002WG03R2tZUzhSZVNoTm9YWHJpNmg3cjhSTjYyUEF1SlpCUmtCQ1NFVDFqRWVZV0w4b0xiZWRqa1ZWRmVuNDRZNGdZN1hmN1NzOXRpeWlqNG5lUDhBdW9DVXE1eW51M3VKMmtjTzJ1VTRXb1Y1RUg3bmVMUlBXOW4xcEUydHFrWC1BeU04QkR1ZC1EMXh2UVhtMDBFVXlhbmV6TkNxcnRtYlZaSjN6U0xrTEpCdUhBeFMtWUZzVlVYZ0RaSUV3Q19XNWJ0WlhXUnlaeTFadm1FeUhwcjNhcDFsdlFCTG9TcHJwcDNiYnJXbFdXX2ZKa1A2TXgtdnNaQm9oQm5XRQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-28T06:00:00.000Z",
-     "seen": "2026-12-28T06:13:42.826Z"
-    },
-    {
-     "title": "سعر الذهب في مستهل التعاملات الصباحية اليوم الإثنين 28 ديسمبر 2026",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00VUZFY3FpbTB0V0hUa2ktNllMdVQwNEpWbEQ4VU1vaWxwR1pZand0WG1MVHVqV0hvM0lyTU9KOVNueU12NEpr?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-28T06:00:00.000Z",
-     "seen": "2026-12-28T06:03:43.327Z"
-    },
-    {
-     "title": "سعر الذهب اليوم الإثنين 28 ديسمبر في مصر.. عيار 21 يسجل 5630 جنيها",
-     "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxNRVpPX1FENFhJRGZOVWJkSTRRUUZyN0VLOWhyaW1ZOU5OTk16SEtrUTNqYXlqUDB6Mm92SEpuQ2VKanA2MFpRcHJNRi1jaUVLNDJYT25oeGpYbV9ZMXNBVlZtQndyZmxsQzZuaGpnbnVDOEZMLTlWN0Z6Sk5WUmY1elQ4Q20tamplWlVzS2lpRzI5bXAwbXRwYWo3NXVCWWF1VXhQOU9DRXo0UVB0RDRPcm1QYUZBWURwZlR3eVFGZnVmdEJacHNfRTVkQzBKM3FBeVFIQjhTUEhyVEN0VlRIM0t0dU9lN0dQV0NYd3Q0TG12RXJ1dklsR0U2R2l4dGk5OC1KbUFuVGNJcmhsdmVMNFp3Y1NhUERMTklKckNyTkxUaTRIZ3dHVElXUzcxYTdUUThvOVdLaW4yWHdnMnBfSC1MejZXMWpXRUJOcUJMelNoclBoSDBZUG5sQ3lBOUxLQ2Vjb3hxZEI1NmdKdUU1Mmg0d3Uxc2JQb2ptZU1hQ0o2bDh4TnBVTm9NLWNTN3RjNUE4TFBReEctYWZIeWpTbnQtdVVkZUx2b0VUVWczM1ppN05ZbWRtaGFjWWNqVGgyeTcwQXlGQUhWbHY4?oc=5",
-     "source": "مبتدا",
-     "time": "2026-12-28T05:45:30.000Z",
-     "seen": "2026-12-28T05:53:43.203Z",
-     "impact": "يقدم للمواطنين والمستثمرين السعر المحدد لجرام الذهب عيار 21 عند 5630 جنيهاً."
-    },
-    {
-     "title": "مرشح \"قائمة الطلاب\" رئيساً جديداً لصربيا",
-     "url": "https://www.bbc.com/arabic/articles/cmvgg83vwg7wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-28T05:40:32.000Z",
-     "seen": "2026-12-28T05:43:42.289Z"
-    },
-    {
-     "title": "سعر الدولار اليوم الإثنين في البنوك المصرية.. أين تبيع العملة الأمريكية بأعلى سعر وتشتريها بأقل تكلفة؟",
-     "url": "https://news.google.com/rss/articles/CBMihgZBVV95cUxQcXVQc19mRVRPLUdGUlNqeTRaR2FhQmpCZjJLcU9qMUFnRnRHcHltc1F6MlZtUlZBYi1Tamh0VHVyTjRVeFR4VGtRZDlkZWFrZEFTREpYcTR1TmJpdExQQXB3X0VEZzR1RklQenBTeHkzY192M0VXNHF2UmpvTTFLYk85d3VWMUtZVVFuOHgyb01Ba2JPUHhIeFBXRUc1UjdFbmJsbFQ2Q2VDak1ETkplVXA4LVdVNkFQVXBkaHZTdEdwdzBfNTRZQ2M4aGN0bEMtdThYXzQ3M1U0Q1ZRT0I4bi1FMHc3THBsbXBTeTFHZXhVd1JwUUdiSDZHandvcUNtQVBGYVBBdTU2SFEwNTZyYkdoWkhWWUdpdEF1Sm5TZ1RxVFVBMjkzM3VrMzM0Y0ZKR0ZxT0tnbTEwMHZzTFJvVW5Jck9ub2xaVGRscXF1enpLbFl5V1VJNkk1SFdKUFBoMWprREptTk5vdHg2NW1meVl2VmNhV0dOTVRVQkhsUDRQR210OWxBcko1eU9FMktKSkFvQU10R3NJeDRDY1FDQk93ZHJXUTd6elh6cGdxY25QX1ZkUlREM3lrRmQ3a3I3QldQRWZ5WUlZTzI5YXMySnFzQmE4Yk13TmpuM3VRcFJsajdsa1NMUFBDcjBnQWJUR01Ia1ZmYUFPc2wyWS1DcTFySDFLTEFTTlNqa3J1QUJOZ3FpV0o1R290M3dkWXplM3FqVlBMQTNYN3hrbkhuTzdWcjRWODR5VkotbURFSGN4TnBuYnZudUE3NHRzSFNwSDRMbDZRRlJWc1VvYzVQQXU1dVVhaUVVRFNiM1NFUHpDbEpZdEtFeDlyWWpRX1RjMk9mQ3pOdkRYT3ZuMXRkeGZ5Y1VIZTFrcXRSVmU5Ym56d2RCQ0xIZTJVN2lwTkxGOHBWdkw3bW4wYmhnZEdkQkVIaHBoT0ViYkdGYjQ5RkxpbnQwLXhIaG41ck51WEMyQ3o5Nk1NQTBONjBDVTNsS2JFa2pfdE9qVmtGX2lFZnBBeGtWVWc?oc=5",
-     "source": "مبتدا",
-     "time": "2026-12-28T05:36:56.000Z",
-     "seen": "2026-12-28T05:43:42.289Z",
-     "impact": "يفيد الأفراد والمتعاملين بالعملة الأجنبية في تحديد أفضل بنك مصري لبيع أو شراء الدولار بأقل تكلفة أو بأعلى سعر."
-    },
-    {
-     "title": "سعر الذهب اليوم الإثنين 28-12-2026 في مصر صباحًا",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMdzc0OXg0ZnF1UEpIN0tObU5BQ3pZZGtKWmotSGRmaHAzbjd0TzlDZWppZGpDRHBhVjVaenNPb2ptRFJtMkE3bWVLZndFRFhiYjBOSnp3?oc=5",
-     "source": "بوابة الأهرام",
-     "time": "2026-12-28T05:34:00.000Z",
-     "seen": "2026-12-28T05:43:42.289Z"
-    },
-    {
-     "title": "هل أصبح الطعام الصحي \"رفاهية\" لا تستطيع بعض العائلات العربية تحمّل كلفته؟",
-     "url": "https://www.bbc.com/arabic/articles/c60rklz2eqkwo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-28T05:05:04.000Z",
-     "seen": "2026-12-28T05:12:45.961Z"
-    },
-    {
-     "title": "توقعات بخفض الفائدة 5% خلال 2027.. مصر تسدد 2.3 مليار دولار لصندوق النقد.. الأدنى لأجور القطاع الخاص 8500 جنيه قريبًا",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81d3kzakJXOHk3RmFialdHV1V3blBFazZHa045amdVT093VmRKdFN4VkpjMmVUQzZuXzBBMG1xNnJsRzZSSkp5ZkRaSFNlZzBC?oc=5",
-     "source": "ايكونومي بلس",
-     "time": "2026-12-28T05:02:18.000Z",
-     "seen": "2026-12-28T05:12:45.961Z",
-     "impact": "تساعد معرفة توجهات الفائدة والأجور وتسديد الديون الخارحية الأفراد والمستثمرين في تخطيط ميزانياتهم واستثماراتهم المستقبلية."
     }
    ]
   },
@@ -2873,6 +2871,13 @@
    "id": "citizen",
    "title": "خدماتك",
    "items": [
+    {
+     "title": "رابط وخطوات تقديم تظلمات شقق الإيجار المدعوم سكن لكل المصريين 9",
+     "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQMTU1QmlHaHlTVHpJZEZWVGoyMFJYMVMxUXBUN3gzWUF1bE9kaGIyTlJ3TEdmZGFjczZUZVZDRzNYZk5iQU94UWhNRXhLTkloYzdjSFBDUTZ3SmdRRTRpU1Q5ZTJnNG5Fd1lOWmVBZ2YxUl9kZzVvdnBOX0xCZW5fS0ZnYmF5TXZiWGdYQlFzX0RxT1dJRGRxMFJfWlRzWmlBd2YwaHItNWhhQTlxcVowT0RKNUJXRWRlaTR3ZTBUVDllaVdEbklrYVlnaUp2YVlONllIZjVLX3ZUTmQ4LTdYRk9iSk9lQWU2MTFqMUQ4Ni1hUkRCTU5IMkhQMTVidEFkRlhadjFPZU1CWjA4UXZHSEpQdEZzVVZVMW45SEh0LU5qd3NrSnFOR0JIdkxETTdhaE0yeFAzR204OGZUdEozaWRwRkEwZUc3V3YwamFZZmpUSkd5RmVpWmRjRkdNZVVENUhtMm1zcE9zVi0tMXktb3lMR2VacWd1UC1ndXB0M0hmdzNRUjVTd0dySFZHbEZBbXE3ZDZXOEM5X1lpV0lZNVNEdXlPVC1ZUHdOYUpiRkVWMWE3QVRyakFPUGdiSmp0VHZSUjVRaE9zVHEzT2RxUUI4SnlnazNBSy04dElJYlN5eU0tVjhSOWZUUkN2UE9sLTNsY09iOWlpYXVfRmE3d1pOVjhsc3B6VEtJQXdPMzU1UGJpOFkyRTFGTXFRM0VxZTVoaktGRVVsQ0XSAbAEQVVfeXFMUExNNUdHV2VUNHY1NzFzdFRpZEROZ0V3SVBrYXBuRE0yajVfZVRIbzF3VkxUSzF2Ri14U1VSV2Uxa1BVYV9ySTA5UkY5N2k1NGJiZDNFeGFfR0FqaWlOTlIydnlGdGo5ZkdCc3NYSXlvalVLSXhEbms5YmtNQS05TlBTbmF1NXY3SnpzT3Jac01Nb0JkSlhFMGpfd2Vub0F6S2RaRkc3Ujk4RXR2S2Q3SzIwejFnTXRxOUZSOUpCWjZNRDAtNFhSYjhEcWJRdmxQbWUyb1BJbzdhMDBHUmMwM0dYWXduRWk1TGI3YXVJeS04aExTdUxXV2NkdHRPQmZuT3NpNWVXZ2sxTmxTbHR1OFBKZEdwdm9CbU9nRjdncS1uZERWNmlTdnZySDBjQnVrV2pFMEpHNXlYYkowZ0g1VnA4OHpRRTllYVh6TW8tTXZGODlrdEliNUFRZWZRX3RjRFZiUHhXRl9KeGdCc2pVcEJydTd4emktV1liamdKeW5DSHJnR19IeHFtaUtVX1JCcXRhQk1kZVllNkdZclY5Y0RveThFampMSlVSaEtpeGpuVUx4QUE3RS1qMnJyd1lHZ0NBazdLRTNjWjBzeGxKR0JSdFZjNG9DTmtfQ3BkVjk5TWdSaVk5ZjF4SUdvN1VwQmFtVG52VE1aXzA2aEVJMWlxTkV6LVlwbEdIVVBqdzkyQzQxc0RTOERJMlVLeWlTelFKV0hDcEVzTUl3b1BEd0M?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-28T07:00:00.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
     {
      "title": "بالرابط والخطوات.. طريقة تقديم تظلمات شقق الإسكان الاجتماعي قبل انتهاء المهلة",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5tSnAyRWtQRjhkYUR6ZWhWSEJXNWVDX3lwVWhEcWpmYXExS3J6d0Jadl9vYTlkSUFnRXdvNl92cG5oTmFr?oc=5",
@@ -2963,13 +2968,6 @@
      "source": "الشرق الأوسط",
      "time": "2026-12-27T18:15:54.000Z",
      "seen": "2026-12-27T22:21:16.522Z"
-    },
-    {
-     "title": "كيفية الاستعلام عن شقق الإسكان الاجتماعي بالرقم القومي.. الرابط والخطوات",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVnBBUzZPY2ZMU1RoMzJHaDhnZ2hkMWtYZGFkN3RxTDJwT3NnSVlPMlMzekpCM1J5YnJlZVlmM09VSjZ4VFR4VERhT3p0cUtVeTNTODdFTmQ2MDdPeWt6NF9ZWXJVbnRSNm00MFM2SUdaQnkwMUY0Z1Z1aUtlY3VLaGZaLXZ4VHQ3WXl5Qmpjb2VPbElHQ1lhcV95SEpKR1VkRW9qVWxKeTdRUUF1VmgyaGQ5RkxKN21TbUlVNGtn?oc=5",
-     "source": "قناة صدى البلد",
-     "time": "2026-12-27T18:14:28.000Z",
-     "seen": "2026-12-27T18:31:16.545Z"
     }
    ],
    "ai": false
@@ -2982,7 +2980,7 @@
      "title": "فرص عمل جديدة بالقطاع السياحي في مرسى علم.. رواتب تصل إلى 30 ألف جنيه شهريا",
      "url": "https://www.elbalad.news/7234496",
      "source": "صدى البلد",
-     "time": "2026-12-27T23:03:00.000Z",
+     "time": "2026-12-27T22:10:00.000Z",
      "seen": "2026-12-28T06:23:42.419Z"
     },
     {
@@ -3092,6 +3090,13 @@
      "impact": "تتيح للمقبلين على شراء العقارات في مصر الاطلاع على توقعات المطورين بزيادة أسعار الوحدات حتى 15% في 2027."
     },
     {
+     "title": "السعودية تضخ 13 مليار ريال لدعم مستفيدي الإسكان منذ بداية 2026",
+     "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxNbDlxMVFVZDFLNGVqaXVHLVU3SzM1T01SR3drNTNPeEhJdWtZTC0tWTA0VkhTbVc0OVo2anJvUFFXX2FoRnBBV25XSU13Rnk3aVRMQ2RDVkZSd1p3VGFrNjg3a2hSbnl1SkZyQjZxRTBoTEU0cTllOVdJcXdGeWdlRzBSOEVEYlJMb2wxQjZNTzJUV085a0N2R3RUS0NfT2VJSHU0ZWpuWXhOREdEVkVENVJBcWlJU2NaTUZiNV9KaFpwaG56NTN5Vk1DVWhCMjk5ZnFzd1dSQXBfUm5sNkhuZVY0NGhFa25wQXhyZFBiM3Atc2k5aW8zQldwWGRVaGpRVll5X0lFS0d3N2hqVE15dzV1Y2JFbUZBcXNpXzBXSy1ncmMzdnh3RXdob0pwQTQ0OFhzLTBBVlVDUFZXVWZ5ck5YdWVnR2dpS3BKaVQ1dWI5N3p6bmNrMnplY0lLRG5ZNzk5MDRiR0FvUWhmbFNySERIOTgtcHBXNmdYT01fTzRORXV2eGUxcDd6YmpvZ1JneEpIWkp5QmR3WU9jX1QwZDZQVjlITE9qY2VBNG9ibkFiUDRlMkRGY0hsS0VyUkgwOWRQb09nRDBFdU9VZ0h6cnZNWHdnZ3R0RnZqM0dCQ3pydw?oc=5",
+     "source": "الجريدة العقارية",
+     "time": "2026-12-28T05:57:51.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
      "title": "تعلن شركة الجادة الأولى للتطوير العقاري عن استلامها لعمولة وساطة عقارية بقيمة 13.24 مليون ريال.",
      "url": "https://news.google.com/rss/articles/CBMi3gVBVV95cUxONmFaZEYtaHdHYWRDNzhrRHE5LW9rajRPbUxhUlBfU0JRMDdJLWVkUmk1TjVjWmJvTXJYeGRUUGxxeWJsLWZvUGc0QkZBZ1pxZXFyWDgzX0VHM0puQi1IZXNHOG9Bd01JWFBtR0w3SWFPZFY2UXAtVDBHd3lyd2s2RG94bkZpSS1WZFBtenNsMzZKWXVIVXo3enBWaFJSLUFZVnM4TU96bVV0amtkWFZWUDFZc0NFLU5ZSkZMdk1Ob3ZNNWdPTkpHa2xCaEF5bzJLcjh4NW5JNjFJUU4zTm1Rc016MmFLeHBWa2dadFdPYndSYkJGMzJuSENjR184cVFMS3hMN01sMnNDVFBTVFJGUmlUVWY0VURHaUo3NTRQT1BYTm5SaVRQTTBwMUIwaDM3RTdGbGc5a2lhbkk1TnJXUzhRQU9ZaVFZdXAyWnlRd0Z3SXQwR0toSldfSW93RmZJT3ZoOXViUmNsUGhtWDVFWV9pQ01TbWZMN1NMRVhtU0tSMExRQjdlMDdlT3JiS1k1Z0g0MHRpREJrREowTmM5U1U1WUNTdDl0UXdPaDRzQ1g3TFJOWmJPQXZZMTRjOWlXcVhGOGxHR3M3YVBjVjBJVlBwUE1iSUV4ay1YeWtERDg0TTB0Nzhfc29XZmEta21Mak8tVUdGYkRUUHk0dHFmSXd5TDJseTlRcDRRY2NoTHN5X0ZUQnV2VXJJN3hBMGIwMC02cU1CbEJNUC03ZzlrcGt4eWxFNHRxcVRBSXlJV3BSbjBtZVhmcGFPbUhyWHNTVDY1MHlYMEJWa0xVZGdlVEcwbmwwY3dNRHhXaWxDMlk3SjIwdklqNkZMbE9kWFQ3ZWFsaGVWajd3ZUJjUTR2WWZ4cnhSQVhTY1B0MjNOS0txcEp3V216b0RwYWFRTHhCeFMteG0zSEJfcVJhaWpmeEJXeE43azJxSFR3aGJJTlM1N2FhbTdCeUNDdnNHUQ?oc=5",
      "source": "مباشر",
@@ -3102,7 +3107,7 @@
      "title": "بالرابط والخطوات.. طريقة تقديم تظلمات شقق الإسكان الاجتماعي قبل انتهاء المهلة",
      "url": "https://www.dostor.org/5827061",
      "source": "جريدة الدستور",
-     "time": "2026-12-27T23:03:00.000Z",
+     "time": "2026-12-27T23:05:00.000Z",
      "seen": "2026-12-28T00:12:45.534Z",
      "impact": "تساعد الحاجزين لشقق الإسكان الاجتماعي على اتباع خطوات تقديم التظلمات قبل انتهاء المهلة المتاحة."
     },
@@ -3170,27 +3175,19 @@
      "impact": "يفتح التعاون العمراني بمشاركة القطاع الخاص مجالات استثمارية جديدة لشركات التطوير العقاري في مصر."
     },
     {
+     "title": "رابط وخطوات تقديم تظلمات شقق الإيجار المدعوم سكن لكل المصريين 9",
+     "url": "https://www.masrawy.com/news/realestate-news/details/2026/12/28/3100320/%D8%B1%D8%A7%D8%A8%D8%B7-%D9%88%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%AA%D8%B8%D9%84%D9%85%D8%A7%D8%AA-%D8%B4%D9%82%D9%82-%D8%A7%D9%84%D8%A5%D9%8A%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%AF%D8%B9%D9%88%D9%85-%D8%B3%D9%83%D9%86-%D9%84%D9%83%D9%84-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86-9",
+     "source": "مصراوي",
+     "time": "2026-12-27T16:00:00.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
      "title": "خلال أكتوبر.. التمويل العقاري الممنوح من الشركات يرتفع 13.1% إلى 3.5 مليار جنيه",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RWnlLMlA4X3RzZktjSW44S1JuWWhscVFTUGZkV2F6QTY4WUpKY3lQTTVYOVVRS1BjODV2WWFjNk13aVY3dkRoVjdXVmkzd0Fi?oc=5",
      "source": "ايكونومي بلس",
      "time": "2026-12-27T15:15:59.000Z",
      "seen": "2026-12-27T15:20:10.566Z",
      "impact": "يهم الراغبين في شراء عقارات متابعة نسبة نمو التمويل العقاري الممنوح من الشركات وارتفاعه إلى 3.5 مليار جنيه."
-    },
-    {
-     "title": "«إسكان النواب» تفتح ملف قانون التصالح في مخالفات البناء لرصد معوقات التنفيذ ومعدلات الإنجاز",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85V0wyT0oxWTBESGdraFdESlNsZmxzRXFiUUtJWnd1RUtzLXRoektJU0JzZjlyVjJCbnZVbHVXcmFGOVlJeW54cTAxbDBYeTJ5dThHRTc1dzlHMFFpeUhv?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-27T14:53:00.000Z",
-     "seen": "2026-12-27T22:31:16.447Z"
-    },
-    {
-     "title": "جنوب سيناء تشتري 115 وحدة إسكان اجتماعي.. ومقترح لإنشاء مجتمع عمراني متكامل",
-     "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxNaHR3U0ltZHhWTUV4VTVyVEFMNEh5V210TGNiTklubnFhWG9MTnBRRG92SHZBOExpRjJLcFdVT1hjQy0tZUUxb3FKYWNqUnU0Z1hXR2xfcllnWVRTeXBFTlQxc19UOE51OWFjVVJoLVJKQkQycEZOVG9mZ2l6WFMzbmdRR3pwZktic1ZJbndQMllWVVN0N0RUZTZVT0psRXItX0VVT182QVAwODlxaVJrX2FfMzBzbWNkZ0pNT1lmZ0lUSmRSd3ViTzhaSGdROWNvVnNYOUNtSGR2TEVOb0pLS0xUMWdzdlYxZWdpRldyYmJKM2syZ1dGa0RBNFlObFV3cEc5eGxjeE5YX1NnQnZjN2RBWk9kaTJiNEZKWGxtb2NoQ2dTZUtjRFRpX0tTTUtXdjQyY3NSMWthTThWYVN6X2pmdW5uR3VySEpCRUFQcjVQSENkQ0hHaXc3Z1E3bFZxRVR3SGNRRGpFTm9EbTJDQzZ0YVVyLV9HUEhxWlFJbUNJaU1zOC02MDVaLWxKSmFDWHlPNFNLNFVZOHhjeXo2aUhSZDFJS2FkVHdGR3RuTjVmbzktVVl3UUZSMHRHVXpQMjBoZWZXNTdabmJQa3V2a1hRd3hGSTEtTS1TeU13MkM4SWNkZ1p6bUFpSW5zX0pETl9maUtUV0o0czRzdllDTWsxQXdEdzVwMWFWdVowZTlPTzdfUU1LLXZOaHlZcjg3TXVjRHZ3OEtaWFVkTzVfLUY5Q000Smh5LXc1ZQ?oc=5",
-     "source": "مباشر",
-     "time": "2026-12-27T14:29:17.000Z",
-     "seen": "2026-12-27T17:40:10.794Z",
-     "impact": "يهم الراغبين في الحصول على وحدات إسكان أو الاستثمار في المشروعات العمرانية بمحافظة جنوب سيناء."
     }
    ]
   },
@@ -3199,18 +3196,25 @@
    "title": "العالم",
    "items": [
     {
+     "title": "حرب إيران تكشف نقاط ضعف الجيش الأميركي.. تقرير سري يحذّر من نفاد الذخائر وعجز واشنطن عن مواجهة الصين",
+     "url": "https://arabic.euronews.com/2026/12/28/secret-us-air-force-report-reveals-iran-war-failures-warns-military-vulnerabilities-china",
+     "source": "يورونيوز",
+     "time": "2026-12-28T07:05:33.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
+     "title": "بيرو تعلن الطوارئ الكهربائية حتى مايو 2027 بسبب مخاطر انقطاع التيار",
+     "url": "https://arabic.euronews.com/2026/12/28/peru-declares-an-electrical-emergency-due-to-the-high-temperatures-caused-by-the-el-nino-p",
+     "source": "يورونيوز",
+     "time": "2026-12-28T07:03:57.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
      "title": "انتخابات وصراعات سياسية قد تربك الأسواق المالية في عام 2027",
      "url": "https://arabic.euronews.com/2026/12/28/the-elections-and-political-battles-that-could-shake-markets-in-2027",
      "source": "يورونيوز",
      "time": "2026-12-28T07:00:12.000Z",
      "seen": "2026-12-28T07:03:42.344Z"
-    },
-    {
-     "title": "انفجارات تهز الضاحية الجنوبية لبيروت في منتصف الليل.. حزب الله يكشف السبب وينفي وقوع غارات إسرائيلية",
-     "url": "https://arabic.euronews.com/2026/12/28/dahiyeh-explosions-hezbollah-ibrahim-moussawi-beirut-lebanon-israel",
-     "source": "يورونيوز",
-     "time": "2026-12-28T06:50:51.000Z",
-     "seen": "2026-12-28T06:53:42.741Z"
     },
     {
      "title": "من نتنياهو إلى آيزنكوت.. العقيدة الأمنية تتجاوز الحكومات",
@@ -3227,18 +3231,18 @@
      "seen": "2026-12-28T06:43:43.271Z"
     },
     {
+     "title": "تونس: \"ملكة الحدادة\" حكاية إكرام التي صنعت شهرتها بالمطرقة والسندان",
+     "url": "https://www.dw.com/ar/تونس-ملكة-الحدادة-حكاية-إكرام-التي-صنعت-شهرتها-بالمطرقة-والسندان/a-80065163?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-28T06:43:00.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
+    },
+    {
      "title": "قاصرون في احتجاجات أنصار نتنياهو.. الانقسام يصل إلى جيل جديد",
      "url": "https://www.skynewsarabia.com/middle-east/1914067-%D9%82%D8%A7%D8%B5%D8%B1%D9%88%D9%86-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A7%D9%84%D8%A7%D9%86%D9%82%D8%B3%D8%A7%D9%85-%D9%8A%D8%B5%D9%84-%D8%AC%D9%8A%D9%84-%D8%AC%D8%AF%D9%8A%D8%AF",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-28T06:35:41.000Z",
      "seen": "2026-12-28T06:43:43.271Z"
-    },
-    {
-     "title": "تطورات الشرق الأوسط.. آيزنكوت يطلب من ترامب نقاشاً استراتيجياً بشأن إيران ومواجهات متواصلة في اليمن",
-     "url": "https://arabic.euronews.com/2026/12/28/eisenkot-asks-trump-for-a-strategic-discussion-regarding-iran",
-     "source": "يورونيوز",
-     "time": "2026-12-28T06:30:41.000Z",
-     "seen": "2026-12-28T05:22:45.709Z"
     },
     {
      "title": "احتجاجات عنيفة في تل أبيب.. ورئيس الوزراء آيزنكوت يتوعد بالتعامل \"بيد من حديد\"",
@@ -3262,6 +3266,20 @@
      "seen": "2026-12-28T06:23:42.419Z"
     },
     {
+     "title": "مرشح \"قائمة الطلاب\" رئيساً جديداً لصربيا",
+     "url": "https://www.bbc.com/arabic/articles/cmvgg83vwg7wo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-28T05:40:32.000Z",
+     "seen": "2026-12-28T05:43:42.289Z"
+    },
+    {
+     "title": "هل أصبح الطعام الصحي \"رفاهية\" لا تستطيع بعض العائلات العربية تحمّل كلفته؟",
+     "url": "https://www.bbc.com/arabic/articles/c60rklz2eqkwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-28T05:05:04.000Z",
+     "seen": "2026-12-28T05:12:45.961Z"
+    },
+    {
      "title": "\"مصر ضمن منحة السعودية\".. توقيع 5 اتفاقيات لتمويل المشروعات الصغيرة",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/28/egypt-ksa-sign-5-agreements-to-finance-small-projects",
      "source": "CNN بالعربية",
@@ -3275,27 +3293,6 @@
      "source": "العربية",
      "time": "2026-12-28T04:40:00.000Z",
      "seen": "2026-12-28T06:03:43.327Z"
-    },
-    {
-     "title": "الشيخة حسينة تصل إلى الحدود الهندية وتؤكد عزمها على العودة إلى بنغلادش \"لإعادة الديمقراطية\"",
-     "url": "https://www.france24.com/ar/%D8%A2%D8%B3%D9%8A%D8%A7/20261228-%D8%A8%D9%86%D8%BA%D9%84%D8%A7%D8%AF%D8%B4-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D8%AD%D8%B3%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D9%83%D9%88%D9%84%D9%83%D8%A7%D8%AA%D8%A7-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D9%81%D9%89-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%B9%D9%88%D8%A7%D9%85%D9%8A",
-     "source": "فرانس 24",
-     "time": "2026-12-28T04:37:50.000Z",
-     "seen": "2026-12-28T04:42:46.069Z"
-    },
-    {
-     "title": "رداً على تسريب رسالة فانس.. طهران تتحدث عن رقم واتساب",
-     "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOaVZhcUc4bzk3OS1RRFk2aHFVMUtvVWtWNktYLVl5eU52ckVTR2xwQ0kyREh0UGFDbmx5bmpvTEZJdmZzVjBtQWNCdHFuTXN3VldmNEFiWHotUTh4d1ppWHBQVjZFdnF4U1czdE1keWd4LTFic3B1TjRLbEJ1RWFuMnNzUGhpY2twRV9sQTZlaUNPN2RuY0c5bUFWX2dNT2FqQ21QcHRxTUo0VTB4ZWU1cjlhRjU3WVk3OFozR21qVm1jd1AzWW9VMW94NkcxUWFWMjRaMkNUaWlkNmVvVWVpMUg1cWxGVFZCLXFJTUNQU3k4YlNyU01sNDJCeHVNSERRc05OdEFKMEJLMVFGTkVsbHdQb0Z5MHp5eHI2MGlRVmEtSmg1Z2tYY2ktZ3ZKUGhfVElMalZRYWU1NThZdjhfX3gxRzllSXRwbVdOMzI2QV94cnR5UVJLeUtWZzVVTVd1STJqeVQ3SjFTdG9ubk5aOGM3OS10OWRuYzJlUWpWQVE0em55Z3ppRTJDaTJmOE0xenR1Z1hzaEQ0aDczdU5Bb01HT2QyT3ZD0gGuA0FVX3lxTE94NDFodlVtejNpTW9UWnhWREctYUtMZHliU09rSmhYSy1vMXlzMENsSTVXbmpURC1iSml5ZXFHVVk4MFZmUFg2UldrdmFRcjdsNzlELTZmZlV4TXUtNnBSSHltN2JQeTFhbXM0V2hhaUFHTm9nZU1qTFBvWXR3SVVLTjJWeW50WmJPLTFBUmZQRVhqa0pLYjFfRkQ0MHdHTnJEeVJtazBqek1Uc01NSEV1SE5SVF9kT2dPMVdpUHJkeU9GbXZXY2N4Wm5CLW9jZ1EwdV9sWGUyNFNLQTNtbVVfaU9jVEtucW50UkdVTEFOVTAzdFRiWUJUNmNCQk1uOFRVNUZST0FHSTlyeHpmeVNXMGlvbHJSTmp5RjFuR181b2RSTWlqUXpTRUpLMlB3bF9VQjhSZ1dja190NWlmdk8wbHNSSEZuRlNGTjhvcGNXeVA5NDdUOHljZWl2dm56cy1sU2g4YVlFSTE2c1JPMWRkMGt5OTFfUy1tRVdaVXpKUEJwYkhXZlotOXZLQTlGRU5aYU12ZFdpMUlZNlRSelkwNmRGTUFDVmFQSUxxeXc?oc=5",
-     "source": "العربية",
-     "time": "2026-12-28T04:18:00.000Z",
-     "seen": "2026-12-28T06:13:42.826Z"
-    },
-    {
-     "title": "مشرعون أمريكيون يحذرون ترامب من التدخل عسكريا في كوبا وتكتل كاريبي يعرض الوساطة",
-     "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261228-%D9%85%D8%B4%D8%B1%D8%B9%D9%88%D9%86-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D8%AE%D9%84-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%AA%D9%83%D8%AA%D9%84-%D8%A7%D9%84%D9%83%D8%A7%D8%B1%D9%8A%D8%A8%D9%8A-%D9%83%D8%A7%D8%B1%D9%8A%D9%83%D9%88%D9%85-%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7",
-     "source": "فرانس 24",
-     "time": "2026-12-28T04:16:54.000Z",
-     "seen": "2026-12-28T06:53:42.741Z"
     }
    ]
   },
@@ -3319,10 +3316,10 @@
     },
     {
      "title": "الذكاء الاصطناعي قد يخاطر بصحة المرضى كي يرضيهم",
-     "url": "https://www.skynewsarabia.com/technology/1914051-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D8%AE%D8%A7%D8%B7%D8%B1-%D8%A8%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%B6%D9%89-%D9%8A%D8%B1%D8%B6%D9%8A%D9%87%D9%85",
+     "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPTmI3WlRWRnZvUzhSTWVTWVQ3eWJmS3ZtbFFISXBlRGlKZXltenEyTmx4RXhDZDFoN0VhMjhscGhHMXBLSDJ4RnEzT19CY0hKcjZCaDFuMmprT0szTFdzNlBVeWZURGdmMFJndnNXNWltbWFxenZQaHZWelZJc3RDQnFqV0tMR1JBdllLZndudGt5LV9UbEZLS1VDRnpFdGk1MTg3QlNJWGM1bWxYdTBkXzVGMzVRS2JyN09ocG9sNW9lbXJteksxVDV4SjBDYjN5aktORERWdk1QaWp3emN3SFZpQjdSZzBhM0c2a0VKOTd0ZlhSczVDTkc5bEMzVzc1RzQtR0tObkFvc3N1TWlJZENWNWRrdFBxWkQ1SVdVUzNhME4tSE5DSUwtcGwyaThQcmdWUjZ3ZTBZLTY1U1RKN0JjTmJaaUswdHpkdTA0eV9YQ1p0eDlETExCaXNZYnVJVWR0bTVCY0JsVFd0SU1TYzZvYTk3LTdoNDF4OXZhcDg1U3lY0gGKA0FVX3lxTE90aWRMcl9uSGpSWEFfR25aNWNueVVjdWpwMFJaUmRfZFZaVjJtemlXb1lwV2hsRUpyTy1rUThFWXBrSGM2N3BXclpRa2dqMXpRd21DNnk3cW1VcFBBWXp3b3E2Zy1TSmVmdHA5QlVHbU8yTkMyWVNMTFJGSWpjcHpFVm1qUkNWQU1ycmR0eTF0YWJPYlNuUG9wNUdzdENKdmdzVGpfemZ1TnlxQVVBZ2hBY2QyUHlRN3hnOWJULS00N2cwaU1jQmpfN2VoWEN4Mlo0cHMtcngteWhWZmtRajlrTFdvbV92SFFWUkMzRGxvQUk4R01YYVhPaDV0TkJHbVUxWEhHMld2RzFyREM1UllUcFF4OW9IbHJKbVU0VU42QW9XcHd4cENpRjhIYmtUVVo4QVRnb2lzUGc2X1Y3RzhCMm1tMFVET21GMmJnYnpNYmU5NU1fRXd4MDZKMHVDWWZqeHk5eWZlRVRmNFN1eDUxX1lSU1RYQ0NRZ3JfbkpxeGhHM25PM19aVmc?oc=5",
      "source": "سكاي نيوز عربية",
-     "time": "2026-12-28T04:21:34.000Z",
-     "seen": "2026-12-28T04:32:46.103Z"
+     "time": "2026-12-28T04:24:21.000Z",
+     "seen": "2026-12-28T07:13:43.298Z"
     },
     {
      "title": "الاقتصاد العالمي 2026: النفط والذهب واقتصادات الخليج في الصدارة في عام الصدمات الكبرى",
@@ -3445,13 +3442,6 @@
      "seen": "2026-12-28T03:42:45.827Z"
     },
     {
-     "title": "موعد مباراة الأهلي والاتحاد اليوم الإثنين فى الدوري والقناة الناقلة",
-     "url": "https://www.elbalad.news/7234486",
-     "source": "صدى البلد",
-     "time": "2026-12-27T23:03:00.000Z",
-     "seen": "2026-12-28T05:33:42.760Z"
-    },
-    {
      "title": "سعد سمير: أشكر وائل جمعة والشناوي لاحتواء الأزمة عقب لقاء سيراميكا والأهلي",
      "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxQQUlPZkU3dllWZTN4SWo5czNWOUp1Tk9JWDBMMkV3R1dPUUotV1ZxNldpbEt2WXN4cTEwaEVsNDZneFl0R3dMR3Bad1FCYmd5WkdlVC1jQmxNT3lCWWEySkdPbEZDX1pIdUVPWFFkNHJLdl9ROG9hMVJyRkx2MUhsMnJTVG9GR25ucUlGQlFzNXV0RnczeHp3M1p6Y0VCOGVKZ09Gb3FTbUhzNDFnQ3NSZmFwcng2dDNTT2tNbnkxWmwwenZBY0Vua3Ftb0Q0b0oyYU5IeEVQSFlzdS1CdVJTaGpsTFF0aDMxTmdYd183eU9OWFpscGphOXlNWEE1SW92RE9HTDRZVnJHYUNFR3hoN2hwaW90QkxHZFJicE1pV01VSUtXUnFpdWFwSW12TVNFTlRPZ2RFaEtqY0prQ0ZHWDN1RGZrME5ZZGRzM2tTMERXQzBKYy1QRWJSbmU4SVZWai10Q1p5RTNEcXhPUnZEdDU5eXprcVNsV3l0NUJLVm9NQjAxOF9VZEswMDFIZjZYWHFBclEyVUlvUno4Q1VmNkRMUF9Fa3A5R1BxMXpGN2Z1bXhXRl9aQUUzY2MwRzBZWGhvZ082RkRjbjlpV1V0NkhKcmplbzBlSjFKbEZMU2ZiRVdxc002d2NzYXdNaExTS0dBNExielo3czNFdFpOVlZYV0JQZGRmbmtlU25WUGlRd1ZkWlljRXZ3QV9FZ0p4WUE4U3pfQ3VOQ0tKcm1ySm53bk1DNVlVVF90NFladnhpZm5GWUJOWGpGd2JhbWxF0gHWBEFVX3lxTE9KOW5FeTJJd00yb3ZELUc5eF91VFRLTGw3UlA5cW5lRjgxX1dxUUdPNjVGTUxibDZOUENUUXozSHpFSk1OYTBlMkJ3M190QnpMdURyOHQ0OUhkQ3h3RDl2clQxR2NuYUJsaHNMUHBzeVE1a3BDYWh6eWtLczhtdUVucEk3Yk5iOGRjSVQtNkdTRTE0UzZDTEtWRlRpMXQtN0Y2a3RHaUZLZVpHaU0ydWNmLXJEdFR5R2VxZ0ozbThHTmE3MDUzajVTaTVFdGpFazlfdVgzM1RpLWpmQWQ2TWJvSm1yTDJ5YU5FWUlPTTJVTXBVUmE5eXo4M1hJVGkzWVRFRGFUZE5FUzk5ZjhOSnN1N0puU1N5N1FQSndENWNIU0gwaW8wa2JGSnJ4RWhhc3Y1aVhfanBlelF0dElwV3Jnai16YTZxQ01jVnprbkRGNHpZZm5udHBtVnpBc1ZtWXgtUHdrM1FtVEpUUWg4azNTRE5hallNV1d2WWpUdDc0aGU0OW5WRnQxTzBfeU1LLXNQbmJBcVBLN0RlT2FBRTNaQjZySFdwd0pkeTFOR1ZGNlNkZ3E2azAzSjBxV3pPWXdRSGJIejZZeWQwUWdYYjZ0MzlDczh5ZTlkeXFqdDByY2FFXzJLNzBFZHU1WldicG00bU5FbVBrbEE3UHVpRGpZRGxXaXEybTlWd2phSUpLUDBsbl80SUZ3R1BXREVxWndaSGxJYzVNU1JlbDk2VFg0cl9GMnVDaDlfUnhTQ0t5eVBJVWlSTnBvd2RJMzl5QmtQZXBQZEE?oc=5",
      "source": "FilGoal",
@@ -3485,6 +3475,13 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-27T21:41:09.000Z",
      "seen": "2026-12-27T21:51:17.183Z"
+    },
+    {
+     "title": "موعد مباراة الأهلي والاتحاد اليوم الإثنين فى الدوري والقناة الناقلة",
+     "url": "https://www.elbalad.news/7234486",
+     "source": "صدى البلد",
+     "time": "2026-12-27T21:30:00.000Z",
+     "seen": "2026-12-28T05:33:42.760Z"
     },
     {
      "title": "ثنائي الزمالك يغيب عن مواجهة دجلة",
