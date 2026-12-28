@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:22:46.043Z",
+ "updated": "2026-12-28T02:32:45.936Z",
  "minute": [
   "شهدت السوق المصرية متابعة لأسعار الدولار والذهب وتطورات قطاع الإسكان الاجتماعي والسوق العقارية.",
   "واصلت الأجهزة التموينية والأمنية في المحافظات جهود الرقابة وتمرير حملات التفتيش والتعامل مع الحوادث اليومية.",
@@ -10,7 +10,9 @@
   "at": "2026-12-28T02:12:45.402Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-28T02:32:45.936Z"
  },
  "markets": [
   {
@@ -21,7 +23,7 @@
    "home": true,
    "value": 53.83,
    "change": -0.11,
-   "asOf": "2026-12-28T01:12:52.000Z",
+   "asOf": "2026-12-28T02:31:28.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5486,
-   "change": -0.76,
-   "asOf": "2026-12-28T02:12:39.000Z",
+   "value": 5483,
+   "change": -0.83,
+   "asOf": "2026-12-28T02:23:40.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6264,
-   "change": -0.76,
-   "asOf": "2026-12-28T02:12:39.000Z",
+   "value": 6260,
+   "change": -0.83,
+   "asOf": "2026-12-28T02:23:40.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4703,
-   "change": -0.76,
-   "asOf": "2026-12-28T02:12:39.000Z",
+   "value": 4700,
+   "change": -0.83,
+   "asOf": "2026-12-28T02:23:40.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43892,
-   "change": -0.76,
-   "asOf": "2026-12-28T02:12:39.000Z",
+   "value": 43863,
+   "change": -0.83,
+   "asOf": "2026-12-28T02:23:40.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3623,
-   "change": -0.65,
-   "asOf": "2026-12-28T02:12:39.000Z",
+   "value": 3621,
+   "change": -0.72,
+   "asOf": "2026-12-28T02:23:40.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -94,7 +96,7 @@
    "group": "fx",
    "value": 14.35,
    "change": -0.11,
-   "asOf": "2026-12-28T01:12:52.000Z",
+   "asOf": "2026-12-28T02:31:28.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -104,7 +106,7 @@
    "group": "fx",
    "value": 14.66,
    "change": -0.11,
-   "asOf": "2026-12-28T01:12:52.000Z",
+   "asOf": "2026-12-28T02:31:28.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -114,7 +116,7 @@
    "group": "fx",
    "value": 172.96,
    "change": -0.11,
-   "asOf": "2026-12-28T01:12:52.000Z",
+   "asOf": "2026-12-28T02:31:28.000Z",
    "source": "محسوب من سعر الدولار"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0692,
-   "change": 0.16,
-   "asOf": "2026-12-28T02:22:46.000Z",
+   "value": 1.0691,
+   "change": 0.15,
+   "asOf": "2026-12-28T02:33:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 87.76,
-   "change": -3.35,
-   "asOf": "2026-12-28T02:12:34.000Z",
+   "value": 87.82,
+   "change": -3.28,
+   "asOf": "2026-12-28T02:23:46.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48611,
-   "change": -1.39,
-   "asOf": "2026-12-28T02:22:45.000Z",
+   "value": 48638,
+   "change": -1.34,
+   "asOf": "2026-12-28T02:33:49.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2652,6 +2654,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "الأرصاد تعلن درجات الحرارة اليوم الإثنين، القاهرة 19 والصغرى تصل إلى درجة واحدة بتلك المنطقة",
+     "url": "https://www.vetogate.com/5800263",
+     "source": "فيتو",
+     "time": "2026-12-28T03:30:53.000Z",
+     "seen": "2026-12-28T02:32:45.936Z"
+    },
+    {
      "title": "هل جينات الاكتئاب ترتبط بأمراض القلب والسكري؟",
      "url": "https://www.cairo24.com/2555120",
      "source": "القاهرة 24",
@@ -2687,13 +2696,6 @@
      "seen": "2026-12-28T02:22:46.043Z"
     },
     {
-     "title": "ناصر عباس يكشف مدى صحة قرار الحكم بإلغاء هدفي الزمالك أمام بيراميدز",
-     "url": "https://www.vetogate.com/5800283",
-     "source": "فيتو",
-     "time": "2026-12-28T03:15:02.000Z",
-     "seen": "2026-12-28T02:22:46.043Z"
-    },
-    {
      "title": "هل يخشى بيراميدز مواجهة الزمالك أكثر من الأهلي؟.. دودو الجباس يرد",
      "url": "https://www.elbalad.news/7234482",
      "source": "صدى البلد",
@@ -2718,7 +2720,7 @@
      "title": "6 وفيات و14 مصابا.. \"تسمم جماعي\" بحفل زفاف في مصر",
      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPZXhaMC1fZWJybmlHZ3N5Y2NwS2RWblBCMWNBN3V5RVFkbnI4bXFFczlZUGYyQUVDeWJseGtCQl81dlE4NGh5N0hmQUpaVEw2ajE5UUxBRy1iWVhhUFNDeXhsZ1hjdnB2M2xVOEM5NTAzY2lKeVc1WXl4OVA5bmx1cG5IM2c4YWtHRGV5VGlQSjZhaFZ3NDI0Z2l1V25yNnllc3FWSVdxai0wMEktU21IYldUUXAzaEhvdzRwYW0tc3dFWDh6ZFhMR0dRNEtZRTBQVjlYMlM2eERXeWdUOE5QcGk1dTI5a01FZTNPVXJ6Y3VGM2JGOHRPVzV5UF9pY0dlaHlRVkgtQVIwcF90ZFBBWGNpSTdzZXU5YzI0b0Z0STM1U0NMMktra1YzWklSZXhkUnFWdDBXOGFKM1VIQ19rUkM2eVQtak9OU3FBUlhsVk0wS3A1bGlmWWxCSWtSeGNfeXJR0gHoAkFVX3lxTE5PM0c3T0txZzVCOWphV1hmME5xUERSYnJtejJhQXVabEtOV3cwblBJbXczTGprWTIyOWVxRjl6MlJKWUFzem96QkdMbWpTNWctR2xVX0xGWi13bEZGUGRYdTBKdnZjSWlrc3lrZHFpM3E0c2VsTUtlb0stQjluYXZqeElFcVl3MTJtSmdOUFBjTko5XzZ6RnhaZ1lUV1l0b0pRZnlBaGFBUEJUVm1VQUhyaWhUZUxacWxvcm1RWHV6eUVobnVwWG4zTldhS3MtdTBBZExXVmx5dDcyaHF6Y2dlZ01PRjhRV25GU3oxekJLcFBsN2p2TGNjZXdfclppOTdGRnlZYUVUT3AwVEdjd3dUMGhLTFZvV0I2THNjZjhJSzBiNjF2RU9WRGxVa0llUGpreE1adzd5SE9fdlFhTVFHT2NMS2t6S0ZJTW5nYUVpelJGLXQtYlBGN1BUQ3lUakxDWU5WVnMzeA?oc=5",
      "source": "سكاي نيوز عربية",
-     "time": "2026-12-27T22:58:25.000Z",
+     "time": "2026-12-27T23:25:56.000Z",
      "seen": "2026-12-28T01:32:45.854Z"
     },
     {
@@ -3080,7 +3082,7 @@
      "title": "بالرابط والخطوات.. طريقة تقديم تظلمات شقق الإسكان الاجتماعي قبل انتهاء المهلة",
      "url": "https://www.dostor.org/5827061",
      "source": "جريدة الدستور",
-     "time": "2026-12-27T18:22:00.000Z",
+     "time": "2026-12-27T18:32:00.000Z",
      "seen": "2026-12-28T00:12:45.534Z",
      "impact": "تتيح معرفة مواعيد وخطوات التظلمات للمواطنين المتقدمين للإسكان الاجتماعي فرصة تعديل موقفهم قبل انتهاء المهلة."
     },
@@ -3244,6 +3246,13 @@
      "seen": "2026-12-28T00:12:45.534Z"
     },
     {
+     "title": "ليست روسيا أو الصين.. ترمب: هذا هو أكبر عدو للولايات المتحدة",
+     "url": "https://www.aljazeera.net/news/2026/12/28/%d8%a3%d9%83%d8%a8%d8%b1-%d8%b9%d8%af%d9%88-%d9%84%d9%84%d9%88%d9%84%d8%a7%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d9%87%d8%a7%d8%ac%d9%85?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-27T23:17:17.000Z",
+     "seen": "2026-12-28T02:32:45.936Z"
+    },
+    {
      "title": "الرحلات في المرتفعات الشاهقة.. هل يمكن لمرضى الربو والقلب خوضها بأمان؟",
      "url": "https://arabic.euronews.com/2026/12/28/high-altitude-risks-asthma-heart-disease-patients",
      "source": "يورونيوز",
@@ -3284,13 +3293,6 @@
      "source": "الجزيرة",
      "time": "2026-12-27T22:24:52.000Z",
      "seen": "2026-12-28T02:02:45.628Z"
-    },
-    {
-     "title": "المدعي العام في بنغلادش يتوعّد بتوقيف الشيخة حسينة فور عودتها إلى البلاد",
-     "url": "https://arabic.euronews.com/2026/12/27/despite-death-sentence-hasina-prepares-return-bangladesh-authorities-arrest-border",
-     "source": "يورونيوز",
-     "time": "2026-12-27T22:15:06.000Z",
-     "seen": "2026-12-27T22:21:16.522Z"
     }
    ]
   },
@@ -3522,7 +3524,7 @@
    "error": "no items"
   },
   {
-   "section": "economy",
+   "section": "citizen",
    "feed": "www.bing.com",
    "error": "no items"
   },
@@ -3533,6 +3535,11 @@
   },
   {
    "section": "jobs",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "realestate",
    "feed": "www.bing.com",
    "error": "no items"
   },
