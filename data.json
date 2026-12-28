@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:38:17.390Z",
+ "updated": "2026-12-28T22:48:17.413Z",
  "minute": [
   "شملت الأخبار المحلية متابعة تداعيات حادث انهيار عقار في أسيوط وسط استمرار عمليات البحث والإنقاذ.",
   "وعلى الصعيد الاقتصادي، أتاح البنك المركزي أذون خزانة جديدة ودولارية للتداول بالبورصة مع تراجع في أسعار الذهب والدولار.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 4,
   "impacts": 10,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-28T22:38:17.390Z"
+  "error": "gemini-3.8-flash key1: The operation was aborted due to timeout; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: The operation was aborted due to timeout; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-28T22:48:17.413Z"
  },
  "markets": [
   {
@@ -145,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0675,
-   "change": 0,
-   "asOf": "2026-12-28T22:39:41.000Z",
+   "value": 1.0673,
+   "change": -0.02,
+   "asOf": "2026-12-28T22:49:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -177,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48589,
-   "change": -1.32,
-   "asOf": "2026-12-28T22:39:43.000Z",
+   "value": 48651,
+   "change": -1.19,
+   "asOf": "2026-12-28T22:50:25.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -458,6 +458,16 @@
    "w11q98": [
     20815,
     9
+   ],
+   "1uwws8j": [
+    20815,
+    9
+   ],
+   "jl9cay": [
+    20815
+   ],
+   "17aoqbs": [
+    20815
    ],
    "z4a9rd": [
     20814,
@@ -1738,13 +1748,13 @@
   },
   "top": [
    {
-    "ar": "فني",
-    "en": "Technicians",
-    "n": 11
-   },
-   {
     "ar": "أمن",
     "en": "Security",
+    "n": 12
+   },
+   {
+    "ar": "فني",
+    "en": "Technicians",
     "n": 11
    },
    {
@@ -1798,7 +1808,7 @@
     "n": 1
    }
   ],
-  "total": 420,
+  "total": 423,
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
@@ -2717,6 +2727,41 @@
    "title": "مصر",
    "items": [
     {
+     "title": "الدفع بـ 10 سيارات إسعاف إلى موقع العقار المنهار في أسيوط",
+     "url": "https://www.cairo24.com/2555763",
+     "source": "القاهرة 24",
+     "time": "2026-12-28T23:45:38.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
+    },
+    {
+     "title": "أخبار الرياضة اليوم: الأهلي المصري يفوز بجائزة النادي التاريخي المفضل لدى الجماهير بحفل جلوب سوكر.. الونش يدعم أحمد حسام برسالة مؤثرة.. الشربيني يجتمع بلاعبي منتخب الشباب والجهاز الفني",
+     "url": "https://www.vetogate.com/5800949",
+     "source": "فيتو",
+     "time": "2026-12-28T23:45:38.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
+    },
+    {
+     "title": "يا فرحة ما تمت.. الموت يخطف عريس سوهاج بعد 15 يومًا فقط من زفافه",
+     "url": "https://www.cairo24.com/2555761",
+     "source": "القاهرة 24",
+     "time": "2026-12-28T23:43:28.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
+    },
+    {
+     "title": "شبهة جنائية في وفاة مسن بزفتى.. والأمن يضبط نجله داخل مسجد",
+     "url": "https://www.vetogate.com/5800976",
+     "source": "فيتو",
+     "time": "2026-12-28T23:42:58.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
+    },
+    {
+     "title": "أسعار الدواجن تقفز 7 جنيهات خلال أسبوع.. والكتكوت الأبيض يقود الزيادة",
+     "url": "https://www.cairo24.com/2555758",
+     "source": "القاهرة 24",
+     "time": "2026-12-28T23:40:05.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
+    },
+    {
      "title": "الهلال الأحمر يساند الحماية المدنية والإسعاف في حادث انهيار عقار بأسيوط",
      "url": "https://www.vetogate.com/5800977",
      "source": "فيتو",
@@ -2724,60 +2769,25 @@
      "seen": "2026-12-28T22:38:17.390Z"
     },
     {
-     "title": "استجابة لـ القاهرة 24.. محافظ بورسعيد يقرر نقل مها هانم المردنلي إلى المستشفى لتلقي العلاج",
-     "url": "https://www.cairo24.com/2555757",
-     "source": "القاهرة 24",
-     "time": "2026-12-28T23:37:41.000Z",
-     "seen": "2026-12-28T22:38:17.390Z"
-    },
-    {
-     "title": "أسعار الذهب في الإمارات اليوم الإثنين",
-     "url": "https://www.vetogate.com/5800960",
-     "source": "فيتو",
-     "time": "2026-12-28T23:30:56.000Z",
-     "seen": "2026-12-28T22:38:17.390Z"
-    },
-    {
-     "title": "شبورة وأمطار وانخفاض الحرارة، الأرصاد تحذر من طقس الأيام المقبلة حتى 3 يناير",
-     "url": "https://www.vetogate.com/5800948",
-     "source": "فيتو",
-     "time": "2026-12-28T23:30:56.000Z",
-     "seen": "2026-12-28T22:38:17.390Z"
-    },
-    {
-     "title": "برنامج الصورة يختار مايا مرسي أفضل وزيرة في عام 2026",
-     "url": "https://www.cairo24.com/2555752",
-     "source": "القاهرة 24",
-     "time": "2026-12-28T23:30:36.000Z",
-     "seen": "2026-12-28T22:38:17.390Z"
-    },
-    {
-     "title": "عصام عبد الفتاح: لم يستقل أي شخص من لجنة الحكام",
-     "url": "https://www.cairo24.com/2555749",
-     "source": "القاهرة 24",
-     "time": "2026-12-28T23:24:09.000Z",
-     "seen": "2026-12-28T22:28:17.746Z"
-    },
-    {
-     "title": "علامة من علامات الكرة المصرية.. وائل جمعة يساند محمود الخطيب",
-     "url": "https://www.elbalad.news/7235616",
+     "title": "توقعت أحداث المونديال.. عمرو أديب يفاجئ خبيرة التارو بسنت يوسف بفطيرة بالسكر والقشطة",
+     "url": "https://www.elbalad.news/7235640",
      "source": "صدى البلد",
-     "time": "2026-12-28T22:34:29.000Z",
-     "seen": "2026-12-28T22:38:17.390Z"
+     "time": "2026-12-28T22:46:07.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
     },
     {
-     "title": "صبري فواز: أنا مشخصاتي.. ومش مقتنع بتصنيف الممثلين إلى كوميدي وتراجيدي",
-     "url": "https://www.elbalad.news/7235651",
+     "title": "أخبار التوك شو| لميس الحديدى تختار مايا مرسي الأفضل في عام ٢٠٢٦.. وتحذير عاجل من الأرصاد بشأن طقس الساعات المقبلة",
+     "url": "https://www.elbalad.news/7235631",
      "source": "صدى البلد",
-     "time": "2026-12-28T22:33:56.000Z",
-     "seen": "2026-12-28T22:38:17.390Z"
+     "time": "2026-12-28T22:44:38.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
     },
     {
-     "title": "كامل الوزير: لو قعدنا كل شوية اللي يغلط نفصله ونسجنه مش هنلاقي حد يسوق القطارات",
-     "url": "https://www.elbalad.news/7235652",
+     "title": "أحمد عبد الباسط: مشروع سامي قمصان مع الأهلي ناجح حتى الآن",
+     "url": "https://www.elbalad.news/7235662",
      "source": "صدى البلد",
-     "time": "2026-12-28T22:31:31.000Z",
-     "seen": "2026-12-28T22:38:17.390Z"
+     "time": "2026-12-28T22:43:32.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
     },
     {
      "title": "كسر بخط طرد رئيسي بمحطة صرف صحي فى الإسكندرية وأنباء عن وجود ضحايا",
@@ -2829,11 +2839,32 @@
      "seen": "2026-12-28T22:38:17.390Z"
     },
     {
+     "title": "شركات صينية تراهن على رقائق “هواوى” لكسر هيمنة “إنفيديا”",
+     "url": "https://alborsaanews.com/2026/12/29/2016685",
+     "source": "البورصة",
+     "time": "2026-12-28T22:10:33.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
+    },
+    {
+     "title": "شركات السيارات اليابانية تراهن على مصانع الخارج لتلبية الطلب المحلي",
+     "url": "https://alborsaanews.com/2026/12/29/2016654",
+     "source": "البورصة",
+     "time": "2026-12-28T22:07:31.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
+    },
+    {
      "title": "ثبات سعر الدولار مقابل الجنيه فى البنوك اليوم الثلاثاء 29 ديسمبر 2026",
      "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPOGdPY1dPRmh3bmlOcnhGWWhvblNvY040SVJ2MWFXVVBRZHBzX09BUHBBRGRrMDVjcXh1bUtHRmhNMVQ2Sm05aGpmcjRHZWZXc09ORWV2N1dpMjZqa0tOTVN4OTU3SUZpekY3Z3F6cFJLN01NVFpMcHRwYzEtYjE4RWJCVGJjOG1BN2MwVk0tVGdPLVZZS1VvRWNzUFhkU2VrZVRQM2Uwa2dqUGhSZS1VY1JVaGVfSzkybVJwN0JDRHlMclJLQmJXR1BVam5BX3ZNSzBBU0s5aGNIdk1Eal9qRkdGcTZUUTQ5WkxDS3hpQW55UDhoS3ZGb0ZVeWxNN3VyUHJYdmIwc1lOME5SOWEyZWN2clh6cDNNa0Q2Sl9CaFRIeEVUaVVHUXBxZjJzbUdtcUpUZVo3dlZDT1ktbG5HVE1yajUyRzdZUGNmT2g1TVdxcXI2elA3RV9EcTZ5RHgwbVpnQzNQWlRVSjR5ZjVWZ1NtMm0xd1d4SkNJN256cENVR0o1MF9IUXZTVFNhVWhYM1NEM2sxX09FODVEYjFiNkFtZ2QyUHhVcDBsOWNFdklaQ3Z5SmxfcnlpVG1tb3JaNktmeUh4VjJGT0VyVmZqMi1WUWXSAdQDQVVfeXFMTzhnT2NXT0Zod25pTnJ4Rllob25Tb2NONElSdjFhV1VQUWRwc19PQVBwQURkazA1Y3F4dW1LR0ZoTTFUNkptOWhqZnI0R2VmV3NPTkVldjdXaTI2amtLTk1TeDk1N0lGaXpGN2dxenBSSzdNTVRaTHB0cGMxLWIxOEViQlRiYzhtQTdjMFZNLVRnTy1WWUtVb0Vjc1BYZFNla2VUUDNlMGtnalBoUmUtVWNSVWhlX0s5Mm1ScDdCQ0R5THJSS0JiV0dQVWpuQV92TUswQVNLOWhjSHZNRGpfakZHRnE2VFE0OVpMQ0t4aUFueVA4aEt2Rm9GVXlsTTd1clByWHZiMHNZTjBOUjlhMmVjdnJYenAzTWtENkpfQmhUSHhFVGlVR1FwcWYyc21HbXFKVGVaN3ZWQ09ZLWxuR1RNcmo1Mkc3WVBjZk9oNU1XcXFyNnpQN0VfRHE2eUR4MG1aZ0MzUFpUVUo0eWY1VmdTbTJtMXdXeEpDSTduenBDVUdKNTBfSFF2U1RTYVVoWDNTRDNrMV9PRTg1RGIxYjZBbWdkMlB4VXAwbDljRXZJWkN2eUpsX3J5aVRtbW9yWjZLZnlIeFYyRk9FclZmajItVlFl?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-28T22:03:21.000Z",
      "seen": "2026-12-28T22:38:17.390Z"
+    },
+    {
+     "title": "بيث كويت تكتب: ما أبرز التحديات التي تواجه رؤساء الشركات الأمريكية في 2027؟",
+     "url": "https://alborsaanews.com/2026/12/29/2016656",
+     "source": "البورصة",
+     "time": "2026-12-28T22:02:36.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
     },
     {
      "title": "سعر الذهب عيار 14 اليوم الثلاثاء 29 ديسمبر يصل إلى 3727 جنيهًا",
@@ -2897,35 +2928,12 @@
      "impact": "تؤثر على تقييم المعاملات المالية بالعملة الأجنبية وتكلفة السلع والمستلزمات المستوردة."
     },
     {
-     "title": "زيادة حجم الأعمال تختبر قدرة شركات المقاولات على حماية هوامش الأرباح",
-     "url": "https://alborsaanews.com/2026/12/28/2016631",
-     "source": "البورصة",
-     "time": "2026-12-28T20:46:26.000Z",
-     "seen": "2026-12-28T21:47:55.999Z"
-    },
-    {
-     "title": "تحالف «القاهرة ودمشق» يدشن خريطة التكامل الصناعى",
-     "url": "https://alborsaanews.com/2026/12/28/2016706",
-     "source": "البورصة",
-     "time": "2026-12-28T20:37:08.000Z",
-     "seen": "2026-12-28T20:47:55.295Z",
-     "impact": "تدشين خريطة التكامل الصناعي بين القاهرة ودمشق يعزز من فرص الاستثمار والشراكات في القطاع الصناعي."
-    },
-    {
      "title": "مفاجأة في أسعار الذهب اليوم.. خسارة أكثر من 3 آلاف جنيه وعيار 21 عند أقل مستوى في ديسمبر.. وصل لكام؟",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00ZUFVcm84MEFKM3VQcmJpSFpCWERCYVpjUGd3UXRHXzZMYk5CSHpNMHQ0WEt3cmN6N2dfQzVDdFBvMlU3Yl9R?oc=5",
      "source": "صدى البلد",
      "time": "2026-12-28T20:31:00.000Z",
      "seen": "2026-12-28T20:37:55.859Z",
      "impact": "يؤثر هبوط أسعار الذهب وانخفاض عيار 21 على قرارات الأفراد المالية وتكلفة الشراء والادخار."
-    },
-    {
-     "title": "الدولار في بنوك مصر.. ثبات الأغلبية وسباق الفروق السعرية في ختام 2026",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2VzdxRHNfOTJLV183MXlOTF8xZUxubkxWTFplTVM5STBMMXhVeTNKNTZMMHdEZ3IzY2ZnbTZRblRhdFFKODBn?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-28T20:16:00.000Z",
-     "seen": "2026-12-28T20:17:55.405Z",
-     "impact": "تساعد مقارنة الفروق السعرية للدولار بين البنوك المستثمرين في اختيار جهات التعامل المالي المناسبة."
     }
    ]
   },
@@ -3039,25 +3047,25 @@
    "title": "وظائف",
    "items": [
     {
-     "title": "برواتب تصل إلى 16 ألف جنيه.. 490 فرصة عمل في التخصصات الإدارية والفندقية بمدينة نصر",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5sNWV0MjN1UzR3dmVWNHFVYU1QWWh3djF4SjVDV3dKVDdwMHBFbzBWVHpFb3lkOTZIckpuT0dTeHROVDd2?oc=5",
+     "title": "عاجل.. وزارة العمل: 1450 فرصة عمل جديدة في مجال الأمن والحراسة برواتب تصل لـ10500 جنيه",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0taHJhdk9WU0htZVVQVTFlWEE1YkJHekZ6c19UczZtQlZuaXhoZmlKSTZYUUF5M2hTb1dEVUZWX2dzSDVi?oc=5",
      "source": "جريدة الدستور",
-     "time": "2026-12-28T21:36:12.000Z",
-     "seen": "2026-12-28T21:47:55.999Z"
+     "time": "2026-12-28T22:46:24.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
     },
     {
-     "title": "وزارة العمل: 560 فرصة عمل في مجال تصنيع الأجهزة المنزلية",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5pSXQ3TzVWN2hqS0l2WmhaWjJleEtIemtXVDI1Y1FVTTFNVWZfamZOTGdJZlZVWU9OQ1BNMlBsX2xTakFD?oc=5",
+     "title": "عاجل.. وظائف خالية برواتب تصل إلى 15 ألف جنيه في عدة تخصصات.. الشروط والتخصصات المطلوبة",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB6RXdnVFZ6OHVUbnFQR3lIT2ltbUNEd1pPdEhLLWVEX24zQkxmY2FHQTB5dERiR3U2ZGlrUVFkTEl4Zjhv?oc=5",
      "source": "جريدة الدستور",
-     "time": "2026-12-28T21:35:23.000Z",
-     "seen": "2026-12-28T21:47:55.999Z"
+     "time": "2026-12-28T22:46:22.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
     },
     {
-     "title": "وزارة العمل: 1000 فرصة عمل لأفراد الأمن برواتب تصل إلى 10 آلاف جنيه",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBMSHpyX2pTdF9iTTZhbjBPa3VYMktEZU9nVDNNS0ZMaU56QXk0UjBJbFE3Y01xbEllMVlPNFpFZzlldnJT?oc=5",
+     "title": "عاجل.. وزارة العمل: 305 فرصة عمل جديدة في قطاع الصناعات الغذائية",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBNeExUZW5KcENITzNwVnlOOUZUd05hUGxjVEhna0ZmbnVGODdYanM4SEtGM1FSVWxWTXVVWFBRYWUwSGo2?oc=5",
      "source": "جريدة الدستور",
-     "time": "2026-12-28T21:34:52.000Z",
-     "seen": "2026-12-28T21:47:55.999Z"
+     "time": "2026-12-28T22:44:08.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
     },
     {
      "title": "وظائف وزارة العمل 2026.. فرص عمل بالقطاع الخاص برواتب تصل إلى 15 ألف جنيه",
@@ -3368,6 +3376,20 @@
      "seen": "2026-12-28T22:28:17.746Z"
     },
     {
+     "title": "Nothing تكشف عن هاتف Phone 4c في الهند بسعر 23999 روبية",
+     "url": "https://arabhardware.net/news/nothing-phone-4c-specs-price-india",
+     "source": "عرب هاردوير",
+     "time": "2026-12-28T21:42:40.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
+    },
+    {
+     "title": "مستخدمون يعيدون تفعيل أنوية CUDA المعطلة في بعض كروت RTX 40!",
+     "url": "https://arabhardware.net/news/rtx-40-disabled-cores-unlock",
+     "source": "عرب هاردوير",
+     "time": "2026-12-28T20:42:50.000Z",
+     "seen": "2026-12-28T22:48:17.413Z"
+    },
+    {
      "title": "طريقة تحديث متجر بلاي 2027: الخطوات وحلول المشكلات",
      "url": "https://www.tech-wd.com/wd/2026/12/28/update-google-play-store/",
      "source": "عالم التقنية",
@@ -3432,26 +3454,11 @@
      "seen": "2026-12-28T19:47:55.484Z"
     },
     {
-     "title": "البنتاجون يزيل شركة الذاكرة CXMT من قائمة الشركات العسكرية الصينية",
-     "url": "https://arabhardware.net/news/pentagon-removes-cxmt-1260h-list",
-     "source": "عرب هاردوير",
-     "time": "2026-12-28T18:05:27.000Z",
-     "seen": "2026-12-28T18:47:55.845Z"
-    },
-    {
      "title": "ما علاقة الصين بتراجع ترامب عن توقيع مشروع قانون يشدد القيود على صادرات رقائق الذكاء الاصطناعي؟",
      "url": "https://www.bbc.com/arabic/articles/cw622e3j41j5o?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
      "time": "2026-12-28T16:37:26.000Z",
      "seen": "2026-12-28T16:47:55.680Z"
-    },
-    {
-     "title": "لعبة Alien: Isolation مجانًا على Epic Games Store حتى 29 ديسمبر",
-     "url": "https://arabhardware.net/news/alien-isolation-free-epic-games",
-     "source": "عرب هاردوير",
-     "time": "2026-12-28T16:34:54.000Z",
-     "seen": "2026-12-28T16:47:55.680Z",
-     "impact": "يهتم به محبو الألعاب الإلكترونية في مصر للحصول على اللعبة المذكورة مجانًا خلال فترة العرض."
     },
     {
      "title": "ناشط ينهى إضرابا عن الطعام أمام أنثروبيك بعد 26 يوما احتجاجا على تطوير Ai",
@@ -3577,6 +3584,21 @@
   {
    "section": "egypt",
    "feed": "اليوم السابع",
+   "error": "no items"
+  },
+  {
+   "section": "citizen",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "citizen",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "realestate",
+   "feed": "www.bing.com",
    "error": "no items"
   }
  ],
