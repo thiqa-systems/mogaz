@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:42:46.069Z",
+ "updated": "2026-12-28T04:52:45.762Z",
  "minute": [
   "شهدت أسواق الذهب وسعر صرف الدولار تحديثات جديدة في البنوك المصرية اليوم الإثنين.",
   "تتابع القطاعات المصرية ملفات الإسكان الاجتماعي والقرارات العقارية وتظلماتها وإزالة الإشغالات.",
@@ -10,7 +10,9 @@
   "at": "2026-12-28T04:32:46.103Z",
   "model": "gemini-3.6-flash",
   "key": 5,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-28T04:52:45.762Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5467,
-   "change": -1.11,
-   "asOf": "2026-12-28T04:32:46.000Z",
+   "value": 5488,
+   "change": -0.73,
+   "asOf": "2026-12-28T04:43:13.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6242,
-   "change": -1.11,
-   "asOf": "2026-12-28T04:32:46.000Z",
+   "value": 6266,
+   "change": -0.73,
+   "asOf": "2026-12-28T04:43:13.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4686,
-   "change": -1.11,
-   "asOf": "2026-12-28T04:32:46.000Z",
+   "value": 4704,
+   "change": -0.73,
+   "asOf": "2026-12-28T04:43:13.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43738,
-   "change": -1.11,
-   "asOf": "2026-12-28T04:32:46.000Z",
+   "value": 43905,
+   "change": -0.73,
+   "asOf": "2026-12-28T04:43:13.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3610,
-   "change": -1,
-   "asOf": "2026-12-28T04:32:46.000Z",
+   "value": 3624,
+   "change": -0.62,
+   "asOf": "2026-12-28T04:43:13.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -82,9 +84,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 57.58,
-   "change": 0.1,
-   "asOf": "2026-12-28T04:40:44.000Z",
+   "value": 57.57,
+   "change": 0.08,
+   "asOf": "2026-12-28T04:50:44.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -122,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 68.8,
-   "change": 0.13,
-   "asOf": "2026-12-28T04:40:44.000Z",
+   "value": 68.79,
+   "change": 0.11,
+   "asOf": "2026-12-28T04:50:44.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -145,7 +147,7 @@
    "group": "global",
    "value": 1.0688,
    "change": 0.13,
-   "asOf": "2026-12-28T04:42:44.000Z",
+   "asOf": "2026-12-28T04:52:44.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.16,
-   "change": -2.91,
-   "asOf": "2026-12-28T04:31:39.000Z",
+   "value": 88.23,
+   "change": -2.83,
+   "asOf": "2026-12-28T04:42:40.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48326,
-   "change": -1.97,
-   "asOf": "2026-12-28T04:42:44.000Z",
+   "value": 48303,
+   "change": -2.02,
+   "asOf": "2026-12-28T04:53:17.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -240,9 +242,10 @@
   "source": {
    "ar": "بوابة أسعار السلع – مركز المعلومات ودعم اتخاذ القرار",
    "en": "Commodity Prices Portal – Cabinet IDSC",
-   "url": "https://www.cairo24.com/2554754"
+   "url": "https://www.cairo24.com/2554864"
   },
   "sources": [
+   "القاهرة 24",
    "القاهرة 24",
    "نبأ العرب"
   ],
@@ -262,7 +265,7 @@
     "ar": "أرز سائب",
     "en": "Rice (loose)",
     "unit": "kg",
-    "price": 28,
+    "price": 27.89,
     "basket": 0,
     "asOf": "2026-12-28"
    },
@@ -280,7 +283,7 @@
     "ar": "دقيق معبأ",
     "en": "Flour (packed)",
     "unit": "kg",
-    "price": 28.45,
+    "price": 27.62,
     "basket": 2,
     "asOf": "2026-12-28"
    },
@@ -307,7 +310,7 @@
     "ar": "عدس معبأ",
     "en": "Lentils (packed)",
     "unit": "kg",
-    "price": 72,
+    "price": 71.15,
     "basket": 1,
     "asOf": "2026-12-28"
    },
@@ -1737,7 +1740,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-28T04:22:45.379Z",
+  "at": "2026-12-28T04:52:45.762Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2628,19 +2631,19 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-28T02:44:11.968Z",
-   "articles": 2,
+   "at": "2026-12-28T04:53:21.337Z",
+   "articles": 3,
    "items": 8,
-   "changed": 0
+   "changed": 3
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-28T02:44:15.485Z",
-   "headlines": 7
+   "at": "2026-12-28T04:53:24.975Z",
+   "headlines": 9
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-28T04:22:45.379Z",
+   "at": "2026-12-28T04:52:45.762Z",
    "arabic": 53,
    "total": 205,
    "errors": []
@@ -2652,19 +2655,32 @@
    "title": "مصر",
    "items": [
     {
+     "title": "محاكمة 5 متهمين بالانضمام لتنظيم القاعدة في قضية «خلية النزهة»",
+     "url": "https://www.cairo24.com/2554923",
+     "source": "القاهرة 24",
+     "time": "2026-12-28T05:50:45.000Z",
+     "seen": "2026-12-28T04:52:45.762Z"
+    },
+    {
+     "title": "بعد يومين.. عمر خيرت ضيف أولى حلقات عندك وقت مع عبلة",
+     "url": "https://www.cairo24.com/2555122",
+     "source": "القاهرة 24",
+     "time": "2026-12-28T05:50:21.000Z",
+     "seen": "2026-12-28T04:52:45.762Z"
+    },
+    {
+     "title": "سعر الدولار أمام الجنيه اليوم الاثنين 28 ديسمبر 2026 بالبنوك",
+     "url": "https://www.cairo24.com/2554861",
+     "source": "القاهرة 24",
+     "time": "2026-12-28T05:49:24.000Z",
+     "seen": "2026-12-28T04:52:45.762Z"
+    },
+    {
      "title": "اليوم، استئناف المتهمين في قضية قتل رجل أعمال وتقطيع جثمانه بالتجمع الخامس",
      "url": "https://www.vetogate.com/5800281",
      "source": "فيتو",
      "time": "2026-12-28T05:30:54.000Z",
      "seen": "2026-12-28T04:32:46.103Z"
-    },
-    {
-     "title": "حملات مكبرة لرفع الإشغالات بالطريق الدولي في مرسى مطروح.. وإزالة الحواجز من الكيلو 1 حتى حي الزهور",
-     "url": "https://www.cairo24.com/2555163",
-     "source": "القاهرة 24",
-     "time": "2026-12-28T05:04:10.000Z",
-     "seen": "2026-12-28T04:12:45.312Z",
-     "impact": "تساعد حملات رفع الإشغالات في تسهيل الحركة المرورية وتنقل الأفراد بالطريق الدولي بمرسى مطروح."
     },
     {
      "title": "جامعة الطفل 2026، موعد فتح باب التسجيل للدفعة الحادية عشرة والشروط",
@@ -2682,18 +2698,11 @@
      "seen": "2026-12-28T04:02:45.638Z"
     },
     {
-     "title": "صندوق أوشابتي مصري ملون من أسيوط.. حارس صغير يحمل أسرار رحلة المصري القديم إلى العالم الآخر",
-     "url": "https://www.cairo24.com/2554874",
-     "source": "القاهرة 24",
-     "time": "2026-12-28T04:50:20.000Z",
-     "seen": "2026-12-28T03:52:45.651Z"
-    },
-    {
-     "title": "مانشستر يونايتد ينهي صيام الانتصارات ويحقق أول فوز بشباك نظيفة هذا الموسم",
-     "url": "https://www.cairo24.com/2555067",
-     "source": "القاهرة 24",
-     "time": "2026-12-28T04:46:40.000Z",
-     "seen": "2026-12-28T03:52:45.651Z"
+     "title": "اليمن.. التحالف ينفي استهداف القصر الرئاسي بصنعاء ويحذر الحوثيين",
+     "url": "https://www.elbalad.news/7234501",
+     "source": "صدى البلد",
+     "time": "2026-12-28T04:46:52.000Z",
+     "seen": "2026-12-28T04:52:45.762Z"
     },
     {
      "title": "تضاؤل فرص لحاق الونش بمباراة الزمالك والشرقية إنبي بسبب الإصابة",
@@ -2707,13 +2716,6 @@
      "url": "https://www.elbalad.news/7234495",
      "source": "صدى البلد",
      "time": "2026-12-28T04:18:14.000Z",
-     "seen": "2026-12-28T04:22:45.379Z"
-    },
-    {
-     "title": "محمد بركات يحذر لاعبي الأهلي: مباراة الاتحاد صعبة ولا بديل عن الفوز",
-     "url": "https://www.elbalad.news/7234481",
-     "source": "صدى البلد",
-     "time": "2026-12-28T04:15:00.000Z",
      "seen": "2026-12-28T04:22:45.379Z"
     },
     {
@@ -3081,7 +3083,7 @@
      "title": "بالرابط والخطوات.. طريقة تقديم تظلمات شقق الإسكان الاجتماعي قبل انتهاء المهلة",
      "url": "https://www.dostor.org/5827061",
      "source": "جريدة الدستور",
-     "time": "2026-12-27T20:32:00.000Z",
+     "time": "2026-12-27T20:42:00.000Z",
      "seen": "2026-12-28T00:12:45.534Z",
      "impact": "تتيح خطوات التظلم للمتقدمين لشقق الإسكان الاجتماعي فرصة تعديل موقفهم قبل انتهاء المهلة."
     },
@@ -3194,6 +3196,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "ترامب يدفع نحو التطبيع بين إسرائيل وسوريا.. ويحذر طهران",
+     "url": "https://www.skynewsarabia.com/middle-east/1914053-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D9%81%D8%B9-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D8%B9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%8A%D8%AD%D8%B0%D8%B1-%D8%B7%D9%87%D8%B1%D8%A7%D9%86",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-28T04:47:32.000Z",
+     "seen": "2026-12-28T04:52:45.762Z"
+    },
+    {
      "title": "\"التحالف\" يرد على مزاعم الحوثي باستهداف القصر الجمهوري في صنعاء",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/28/cjfcspox-denies-houthi-claims-striking-presidential-palace",
      "source": "CNN بالعربية",
@@ -3218,7 +3227,7 @@
      "title": "ترامب يعلن سببا غير متوقع لاندلاع \"الحرب العالمية الثالثة\"",
      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOWjZNd2pBX0lua01GX2FKVXAtb3lRLWtIZG9QZWZ2b2hjRjg5VXNsOVFyQzY1ajVRbEUxa3lxQlI0U0dVcnFlOFdMLXZheHJYZXVFWkxLTmJhYm5URE01N0VJXzZFZWVFbVZfazQtWk91Z2QtZ1V4S3pDTTJlRGROeEYza2lZem1Gc3JpTDItRjN0M2w0RGMxc3h1WE4tRjI1MzdKcHNCNW9GeVd4V3hXZ0IwVzNuRUpWd1B0MmVBRXd1djBMazFEeXZPa3ZYUGFja0JqdW80RDY1VEJqSVMxb1BQZHN1T2YzQmpydzlwQXQ1NDlBbmpwMXBWMWJ0eVpNa09mdmIzS09La1J1Y01qT0hlbDM0ckR2NzRtNlhFZlQzTTlaSDdaTWlkanUzdkFCOFJrdmhWTzlsVGw3ejh6T3FHTTZpU1gtQ3BZaGtNUnNMQlNtaWxidmQ3Zy1TQ2xvbWk1TnM0dXZLOUtQWG4xdThjeFExcWxvNzZoZHprSU5nTjdEbVFNc3BfbXRrYXJlMGNGZi1xREpSTHBWS1BlSFhobHhEdG9GcUMxcERjblF6Y2VuUkVkXy1GeHBqbzJydzR6QTV1SHfSAc4DQVVfeXFMTVZ6QmhJbmoydzRlT0t6VU9zZDEyWE4xYkZKbW9NYnNzRk1MLV9HSk05X2JJMFdEcmRaUHZqaVFiczZNQlJ4dDdBVEFSekVEbG5MT2tfZlJhbTRlTFo4bmlEdm1OUlpkNFE5aUdnYXZwMW1fMWlKOXpwZjJYaFFsTFVGSDhoVWQzX1k0SFhBVWlBTzFLcTE3LVdGMFJLaThIdDF6VGNSeDRrY3JNLUZQX2I5d3B6cDNDMk1VOFd0eVFzTXAyVjBZX3pHWlRfaUdTZ0wzc3ZFQXNNMUxUN3kxSmd0b3JsM2VIazlSdk9PTHhQNFFpSTlCdzRkSU1RcWFEVFNHaWxfZWFCbWtVeWtpamd6ZVZzd3lqQmFrMU40ZjVHV1ltZEtTQmFncktKVGxnenAzRFA5akk4RU9tamYyc1VNN2xlU1dmay00VkRaWXFKbHdUaHltR2U5dkp4TlBnMFZ5d3JqMU1pcS1iUUxUR0tHc29za01PLThndzhxQ21rdjlyeE8tdlNnbmlMU3FRcTRCYlRkbjBtVURtMnRxbGFZZTBZMjNlTXVKeFltSTBta2NUdW5zc1lyV1FqUF9Lb2xKN044djR6N0EydDhn?oc=5",
      "source": "سكاي نيوز عربية",
-     "time": "2026-12-28T03:30:10.000Z",
+     "time": "2026-12-28T03:44:43.000Z",
      "seen": "2026-12-28T04:32:46.103Z"
     },
     {
@@ -3234,13 +3243,6 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-28T02:32:52.000Z",
      "seen": "2026-12-28T02:42:45.786Z"
-    },
-    {
-     "title": "نائب من حزب الله: انفجارات الضاحية مصدرها \"مصنع أحذية\"",
-     "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxPcVA2cWlIRDZzZDN2TzVhTXUybGw5Nm1GRHhzTUp4WkVicFN5Zk0zcmkta2w1UlVKTzM4a2JPbTY4bU9SWndLd2paWHBHU1lhY3VEcjhObVNmZ3dIaGVVdVppcjJEZWp0dDJjbjFkLUZzdFc1MkRXbGUzRU1MZTN2b2FoeFgxVndmam9rVUp5NTE3LTVlTFJTM2MzMUtNRDAzWWdvMHo5ZGUxRWFoQTV2Uko2RDVEbUZpMmNCbFdNSWJNSUR1Q1hCTnFxQTBMSDd6NW5PU3JJbUs5cTZEMlozTGoxT2FtWlNxMHpZS1N5X1hYMFdBSzBtdl9FQ1RrczNPMlB0MnkzY1pSazdfMVhqTFFPNm9nUU5PQmlSUy04NlpmQ3ZBc3AtQ3I1NnZwaUNOemtHN1NEc2dsZGhmMHkyWlctczZzUmQ1dnVJVjJKMVNFcXFoY2hESGY2d3ZyZ01LRi1xWW1zTU1nUnJuMnJELVNVbnd3U2tfSGhNYWtHSFZZLTZfSTBvSFdZRGJONVNBd3d5eml0dWY1ZnZrWnVvWHA2ZjJocmVNZWpuZmNxYXDSAbYDQVVfeXFMTktFTFgxYUxPY1d5V1VKMDZjT2FJVm5FSUVHNkJWcUs0NEFvZUlDMmZ5cUE4SG0zRE1Tb3d3MnNDT0VsNWxQYzNYS3J2UzRtZFduWVNBTEpIcEtiYlJhSW1ZZzZfNTJSUER5TDNMeC1XOEFmUzJwUm5seWVKRmRJaUttUXZxai1EdGVjaHFDM0t2MWFzRG91S3I4R092aW1VdFhia0V5dHFJMWVjaDNXaThwVlJ3MVFpNm83UjBiZUVNZEV2NkxHMGxFLW5Vc0ZRdE9kOUpUMFlyQnRXSlVSbjVDZmE0YWdjQ0ZKYU0tNnM3ek1meVhESkFnLTN1dGRBbFBxYkJ6Mng0dlgwWVdYclZPVHdrcU5RLWhNT19FWUlJMFdhcUwxaXNaa21LMTIwd1lNTmhkRjN6VU5kOEkxZnhjX2RLczlLYUtHLURqZWpRWEZGU1BiUng5VVZRNFkzNWJCeHRXWU1DbzNZYUNhTVVGOFVSbV9KYXRtRWxaa1p6ODZnVzkyei0tVC0zSDZxWXlndDFQQnZ3SHVuSmdvRzdLc3hMUWltMm5EZTFTZnJWV0tHbFln?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-28T01:43:35.000Z",
-     "seen": "2026-12-28T04:02:45.638Z"
     },
     {
      "title": "\"أفنجرز\" يتصدر و\"جومانجي\" يفاجئ الجميع.. سباق الإيرادات في عطلة عيد الميلاد",
@@ -3509,11 +3511,6 @@
  "failed": [
   {
    "section": "egypt",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "egypt",
    "feed": "اليوم السابع",
    "error": "no items"
   },
@@ -3523,7 +3520,7 @@
    "error": "no items"
   },
   {
-   "section": "citizen",
+   "section": "economy",
    "feed": "www.bing.com",
    "error": "no items"
   },
