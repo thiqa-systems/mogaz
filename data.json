@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:27:56.211Z",
+ "updated": "2026-12-28T16:37:55.830Z",
  "minute": [
   "شهدت الأسواق المصرية استقرار سعر الدولار عند 53.95 جنيه للبيع وانخفاضاً في أسعار الذهب بمقدار 25 جنيهاً لعيار 21.",
   "تناقش لجنة الإسكان بمجلس النواب إعداد تشريع متكامل لتنظيم السوق العقاري وحماية حقوق المشترين والمطورين.",
@@ -11,7 +11,9 @@
   "at": "2026-12-28T16:17:28.915Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 6
+  "impacts": 6,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-28T16:37:55.830Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5462,
-   "change": -1.21,
-   "asOf": "2026-12-28T16:18:09.000Z",
+   "value": 5452,
+   "change": -1.39,
+   "asOf": "2026-12-28T16:40:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6236,
-   "change": -1.21,
-   "asOf": "2026-12-28T16:18:09.000Z",
+   "value": 6225,
+   "change": -1.39,
+   "asOf": "2026-12-28T16:40:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4681,
-   "change": -1.21,
-   "asOf": "2026-12-28T16:18:09.000Z",
+   "value": 4673,
+   "change": -1.39,
+   "asOf": "2026-12-28T16:40:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43693,
-   "change": -1.21,
-   "asOf": "2026-12-28T16:18:09.000Z",
+   "value": 43615,
+   "change": -1.39,
+   "asOf": "2026-12-28T16:40:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3607,
-   "change": -1.1,
-   "asOf": "2026-12-28T16:18:09.000Z",
+   "value": 3600,
+   "change": -1.28,
+   "asOf": "2026-12-28T16:40:47.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0676,
-   "change": 0.01,
-   "asOf": "2026-12-28T16:27:44.000Z",
+   "value": 1.0673,
+   "change": -0.02,
+   "asOf": "2026-12-28T16:40:44.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 87.6,
-   "change": -3.52,
-   "asOf": "2026-12-28T16:17:58.000Z",
+   "value": 87.49,
+   "change": -3.65,
+   "asOf": "2026-12-28T16:30:49.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -165,9 +167,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7392,
-   "change": -0.52,
-   "asOf": "2026-12-28T16:28:08.000Z",
+   "value": 7396,
+   "change": -0.47,
+   "asOf": "2026-12-28T16:40:47.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48228,
-   "change": -2.05,
-   "asOf": "2026-12-28T16:28:04.000Z",
+   "value": 48354,
+   "change": -1.79,
+   "asOf": "2026-12-28T16:40:47.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2693,6 +2695,20 @@
    "title": "مصر",
    "items": [
     {
+     "title": "تأكيداً لفيتو، عاصم صلاح مدرباً عاماً للبنك الأهلي خلفاً لأيمن الرمادي",
+     "url": "https://www.vetogate.com/5800739",
+     "source": "فيتو",
+     "time": "2026-12-28T17:37:11.000Z",
+     "seen": "2026-12-28T16:37:55.830Z"
+    },
+    {
+     "title": "بعد اعتذار الأنبا موسى، البابا تواضروس يصدر قراراً بتعيين الأنبا أثناسيوس وكيلاً لمعهد الرعاية",
+     "url": "https://www.vetogate.com/5800481",
+     "source": "فيتو",
+     "time": "2026-12-28T17:32:46.000Z",
+     "seen": "2026-12-28T16:37:55.830Z"
+    },
+    {
      "title": "محافظ مطروح يوجه بتحويل مقترحات بناء الإنسان إلى مبادرات تنفيذية",
      "url": "https://www.vetogate.com/5800734",
      "source": "فيتو",
@@ -2700,39 +2716,25 @@
      "seen": "2026-12-28T16:27:56.211Z"
     },
     {
-     "title": "الفنان ياسر جلال يزور استوديو فاتن حمامة في ماسبيرو",
-     "url": "https://www.vetogate.com/5800732",
-     "source": "فيتو",
-     "time": "2026-12-28T17:24:32.000Z",
-     "seen": "2026-12-28T16:27:29.274Z"
-    },
-    {
-     "title": "النفط يحافظ على استقراره قرب 91 دولارًا للبرميل وسط تصاعد التوترات الجيوسياسية",
-     "url": "https://www.vetogate.com/5800736",
-     "source": "فيتو",
-     "time": "2026-12-28T17:24:09.000Z",
-     "seen": "2026-12-28T16:27:29.274Z"
-    },
-    {
-     "title": "تأجيل محاكمة عمرو واكد و17 آخرين في قضية التحريض والأخبار الكاذبة",
-     "url": "https://www.elbalad.news/7235197",
+     "title": "ابتلاء من ربنا.. جنات تنهار بالبكاء خلال التحقيق معها بسبب أزمة محمد منير",
+     "url": "https://www.elbalad.news/7235208",
      "source": "صدى البلد",
-     "time": "2026-12-28T16:26:12.000Z",
-     "seen": "2026-12-28T16:27:29.274Z"
+     "time": "2026-12-28T16:37:23.000Z",
+     "seen": "2026-12-28T16:37:55.830Z"
     },
     {
-     "title": "الإسكان تعلن تطورات شقق سكن لكل المصريين وظلال وديارنا",
-     "url": "https://www.elbalad.news/7235198",
+     "title": "هشام حسين يطالب وزارة السياحة بردود واضحة بشأن مشكلات موسم الحج",
+     "url": "https://www.elbalad.news/7235205",
      "source": "صدى البلد",
-     "time": "2026-12-28T16:24:57.000Z",
-     "seen": "2026-12-28T16:27:29.274Z"
+     "time": "2026-12-28T16:36:12.000Z",
+     "seen": "2026-12-28T16:37:55.830Z"
     },
     {
-     "title": "ترامب: إيران في \"مرحلتها الأخيرة\".. ولم نقاتلها منذ شهور",
-     "url": "https://www.elbalad.news/7235200",
+     "title": "تأجيل محاكمة 71 متهما في قضية خلية التجمع",
+     "url": "https://www.elbalad.news/7235206",
      "source": "صدى البلد",
-     "time": "2026-12-28T16:24:45.000Z",
-     "seen": "2026-12-28T16:27:29.274Z"
+     "time": "2026-12-28T16:32:46.000Z",
+     "seen": "2026-12-28T16:37:55.830Z"
     },
     {
      "title": "رئيس الوزراء يتابع جهود تأمين الاحتياجات الاستراتيجية من السلع والمنتجات البترولية",
@@ -2797,6 +2799,27 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "أسعار سبائك الذهب اليوم الإثنين في مصر.. قائمة الأوزان بعد تراجع عيار 24",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBva21Xa3hUanFyMEowUTYxNEFQVFVjWl9Td2x4WGpMYkZSUWlMS0ViQUZXa0gwY0ZVZ1hWa2hEcDZPM19OUFlqcFNTYlFyMXF1M21kMWNB?oc=5",
+     "source": "بوابة الأهرام",
+     "time": "2026-12-28T16:35:00.000Z",
+     "seen": "2026-12-28T16:37:55.830Z"
+    },
+    {
+     "title": "«زراعة النواب» توافق على تمويل من «الإيفاد» بـ470 ألف دولار",
+     "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQTV9DSUFjNGVZZDUzN2ZqczJHRkEyTG1aUkpKOVN5OVJaUzRSSnNoNllMZGpKRWpmRTJuWVRCdWRKbmFKZjFPdWotUVBTRTlLN3Rna1g3WjR6alpMdXdGQWgzNUxLLW0tOU5MUVU4U2FHS2RYZUhfTjVoOU4zQzZ2eVhCX3BhR3FDTFgtaEJKUFhkTWZBVnNteWZhRmpfdkUxaXVNblRDRUZwbUN1bmtISUNMT2djMmlqZERrOUtScm15T2RSWGpEMDlCd2V4VVRFV3c5dmJnOGtkbnRxRmNLQTFQLXRfNDlDTUJHaFN3a3hURFU4Ym5XM1RlaENyeFpWcjNhNjAwTzdOUHBETnU4YXBhSkRydmZtLWFidDdIMFZuVnp5Wi1xc0lnTktuUjZtZ3p6dFNLZlo3eEJ6TTNzaGhzeXpCVk1iWXdaWUZFNHBxQXBJRU1kT3lzTk4xd2t5S2l6anZnc2lkU1FpZ0VrUWl0Wkh2N1lUeG8zcXVkdU5mQQ?oc=5",
+     "source": "جريدة المال",
+     "time": "2026-12-28T16:30:45.000Z",
+     "seen": "2026-12-28T16:37:55.830Z"
+    },
+    {
+     "title": "رئيس الوزراء يتابع تنفيذ التكليفات الرئاسية فى ملف التعليم",
+     "url": "https://alborsaanews.com/2026/12/28/2016662",
+     "source": "البورصة",
+     "time": "2026-12-28T16:27:04.000Z",
+     "seen": "2026-12-28T16:37:55.830Z"
+    },
     {
      "title": "وزير الخارجية يلتقي الرئيس السوري في دمشق",
      "url": "https://alborsaanews.com/2026/12/28/2016669",
@@ -2875,28 +2898,6 @@
      "source": "العربية",
      "time": "2026-12-28T15:49:00.000Z",
      "seen": "2026-12-28T16:27:29.274Z"
-    },
-    {
-     "title": "صفقات بـ5.1 تريليون دولار في 2026.. هل يتكرر الإنجاز؟",
-     "url": "https://www.skynewsarabia.com/business/1914236-%D8%B5%D9%81%D9%82%D8%A7%D8%AA-%D8%A85-1-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-2026-%D9%8A%D8%AA%D9%83%D8%B1%D8%B1-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D8%A7%D8%B2",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-28T15:39:33.000Z",
-     "seen": "2026-12-28T15:47:28.965Z"
-    },
-    {
-     "title": "ما الذي قد يحدث بعد أن شنّت الولايات المتحدة \"ضربة دقيقة\" على كوبا؟",
-     "url": "https://www.bbc.com/arabic/articles/cr0qqwxq01e7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-28T15:33:54.000Z",
-     "seen": "2026-12-28T15:37:29.301Z"
-    },
-    {
-     "title": "تراخيص المركبات الجديدة تقفز 38.8% خلال نوفمبر.. و«إم جى» تتصدر الملاكى",
-     "url": "https://alborsaanews.com/2026/12/28/2016627",
-     "source": "البورصة",
-     "time": "2026-12-28T15:13:21.000Z",
-     "seen": "2026-12-28T15:27:28.386Z",
-     "impact": "يوضح للمستهلكين والمستثمرين في سوق السيارات بمصر حركة نمو التراخيص وأكثر العلامات تجارة."
     }
    ]
   },
@@ -2924,6 +2925,13 @@
      "source": "صدى البلد",
      "time": "2026-12-28T15:48:00.000Z",
      "seen": "2026-12-28T15:57:29.032Z"
+    },
+    {
+     "title": "أشارت للصفقة مع مصر... إسرائيل تراجع سياسة تصدير الغاز بسبب الذكاء الاصطناعي",
+     "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxQcXI0TnotaUNXRE8tamxXNDl6ZkNjcGlHNVZaU0gzU0NDLTc0allGTm42dmhhVG5lcTIxaXpZTFBlZ2xTWDMxS3h2ajVqT0RGVFFmOFFPMUdyNGFEeTczZTM2WmF4YUZldDVwQ3RfTmlnZTVYTkVjV0FFTVBISk5VZUpTcDFqOUtxU25QVnYxSC13MFZLd2F1Q0ZiNU9adDRDZ0NWTFJnZGtYd1lVR09NcDlsYnZQdTVEdng1ek5vY2NiQUNuZFNvTTNhZGtvV3hieFgyV1lMMFV1MmRpXzdjLWN1NlJ0Y20tb3MzY0J4ZGJnamc2MDNUOTNlNUZjZkVQOFAxNmx0a2JDUGY5MjFoWmRxUVU0eTNxWjUtTjVUVXJWdXYtWmZQXzVnRjRpS3JVbmhhZm5hSDR0M1pCaktHOTAxMHVNdmU0aU5PUlJxRy1lcGdNb3JNSy1ReGdSZHM0ZWl2ZHpnbmtCa2hRaVBRTXNwQlhXYlI1bWh1a0o3RWFQWEZpYU1PanMycmFyTVdIeXNIY2M1TjQwUm90V2o0UWw5Nl9VRWp6eTFNZUhiLVp0cV9BX0g5aWlhUURmX0hQRUZNVVJETWNvWlVTNGxMMGJrRG8xRF9UUWg0ZDVzN2xFSlZTREJONjRBcUJEUGJkazJ0SUhPNUF3bXgtZldnU2pEcTBwRGMxYkhpbUFxZ3BuZ2RGMGJLWnFCSXNCbEYzSFNQXzBQSnJqejFOWVBpWG0wV0JNSlotT0FnZWpocUFUM3ZTRjR2eEk0NENtWEZiQTVLRlVtcUcxSEpIMGpvOFJnX3VOMW5lZllYem9zVHpCVUZSSGlVXzExc0dqdENs?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-28T15:33:28.000Z",
+     "seen": "2026-12-28T15:17:28.500Z"
     },
     {
      "title": "مشروع قانون بالنواب يفتح التصالح في مخالفات البناء حتى 2026.. وإعفاءات للوحدة السكنية الوحيدة وتيسيرات للعقارات القديمة",
@@ -2959,13 +2967,6 @@
      "source": "الجريدة العقارية",
      "time": "2026-12-28T15:15:23.000Z",
      "seen": "2026-12-28T15:27:28.386Z"
-    },
-    {
-     "title": "أشارت للصفقة مع مصر... إسرائيل تراجع سياسة تصدير الغاز بسبب الذكاء الاصطناعي",
-     "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxQcXI0TnotaUNXRE8tamxXNDl6ZkNjcGlHNVZaU0gzU0NDLTc0allGTm42dmhhVG5lcTIxaXpZTFBlZ2xTWDMxS3h2ajVqT0RGVFFmOFFPMUdyNGFEeTczZTM2WmF4YUZldDVwQ3RfTmlnZTVYTkVjV0FFTVBISk5VZUpTcDFqOUtxU25QVnYxSC13MFZLd2F1Q0ZiNU9adDRDZ0NWTFJnZGtYd1lVR09NcDlsYnZQdTVEdng1ek5vY2NiQUNuZFNvTTNhZGtvV3hieFgyV1lMMFV1MmRpXzdjLWN1NlJ0Y20tb3MzY0J4ZGJnamc2MDNUOTNlNUZjZkVQOFAxNmx0a2JDUGY5MjFoWmRxUVU0eTNxWjUtTjVUVXJWdXYtWmZQXzVnRjRpS3JVbmhhZm5hSDR0M1pCaktHOTAxMHVNdmU0aU5PUlJxRy1lcGdNb3JNSy1ReGdSZHM0ZWl2ZHpnbmtCa2hRaVBRTXNwQlhXYlI1bWh1a0o3RWFQWEZpYU1PanMycmFyTVdIeXNIY2M1TjQwUm90V2o0UWw5Nl9VRWp6eTFNZUhiLVp0cV9BX0g5aWlhUURmX0hQRUZNVVJETWNvWlVTNGxMMGJrRG8xRF9UUWg0ZDVzN2xFSlZTREJONjRBcUJEUGJkazJ0SUhPNUF3bXgtZldnU2pEcTBwRGMxYkhpbUFxZ3BuZ2RGMGJLWnFCSXNCbEYzSFNQXzBQSnJqejFOWVBpWG0wV0JNSlotT0FnZWpocUFUM3ZTRjR2eEk0NENtWEZiQTVLRlVtcUcxSEpIMGpvOFJnX3VOMW5lZllYem9zVHpCVUZSSGlVXzExc0dqdENs?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-28T15:03:56.000Z",
-     "seen": "2026-12-28T15:17:28.500Z"
     },
     {
      "title": "لتلبية احتياجات الذكاء الاصطناعي.. إسرائيل تعيد تقييم سياسة تصدير الغاز",
@@ -3017,6 +3018,13 @@
      "seen": "2026-12-28T15:47:28.965Z"
     },
     {
+     "title": "معلومات الوزراء: مصر تستهدف توفير 3 ملايين فرصة عمل وخفض البطالة إلى 5.5% بحلول 2030",
+     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQalREQS1vMkpXV2F6bXBaUWh6STBEaWl4ajhoX1hFMS0yQVhGSHdFNFItQ0RfbXJlWlFMV05iZlJvLXo0Z0h4cW1tb1NNU0VYVlZCZmdfa2xuMVFNTWx1QkE3WHRWWjBnbDJWSHVReTA4Q3lXam1ram9fTEgyQkxSVjU4QnNqTklFYldROVdoVGNUTlNlb0x2UmI5SmV4eGtpZ3VxMkkxeWZ1MmZRS2laRXE3dnBuWnNVNm5sZ25kSnNqek1hdUdaUC12VWFDVFh1cGhXSmZVbFhsdkxELVR4VldacTZxdmdMX3NpYVlDclNKRXBuWTNqNmNKaTNzaERGblplVmMyNHJnSVNkQ0ZWMkdwYXNHY0ZnYjhhZF9GTW8yakxqczNCajY0UFMza0tRYlhNamw5cEI0bkdsdnNrUEZ6T0JRVTZuaVRxelB5cG1NaXU4MUxzQzN4TUVmcDNrbkEwdVpNSmlFNHJJeTZGVQ?oc=5",
+     "source": "بوابة أخبار اليوم الإلكترونية",
+     "time": "2026-12-28T14:48:45.000Z",
+     "seen": "2026-12-28T09:23:42.505Z"
+    },
+    {
      "title": "بالرقم القومي وكود التقديم.. كيف تستعلم عن نتيجة اختبارات الوظائف الحكومية؟",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1aVW55Q1VUSVZhcUkteHZCSkF5RWtoVUlFRmg5VzNXekpIUFREUTczZHgtSDBKSWRtOUttQW5ydm9OcDkt?oc=5",
      "source": "جريدة الدستور",
@@ -3050,13 +3058,6 @@
      "source": "Masrawy",
      "time": "2026-12-28T10:34:42.000Z",
      "seen": "2026-12-28T10:53:42.945Z"
-    },
-    {
-     "title": "معلومات الوزراء: مصر تستهدف توفير 3 ملايين فرصة عمل وخفض البطالة إلى 5.5% بحلول 2030",
-     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQalREQS1vMkpXV2F6bXBaUWh6STBEaWl4ajhoX1hFMS0yQVhGSHdFNFItQ0RfbXJlWlFMV05iZlJvLXo0Z0h4cW1tb1NNU0VYVlZCZmdfa2xuMVFNTWx1QkE3WHRWWjBnbDJWSHVReTA4Q3lXam1ram9fTEgyQkxSVjU4QnNqTklFYldROVdoVGNUTlNlb0x2UmI5SmV4eGtpZ3VxMkkxeWZ1MmZRS2laRXE3dnBuWnNVNm5sZ25kSnNqek1hdUdaUC12VWFDVFh1cGhXSmZVbFhsdkxELVR4VldacTZxdmdMX3NpYVlDclNKRXBuWTNqNmNKaTNzaERGblplVmMyNHJnSVNkQ0ZWMkdwYXNHY0ZnYjhhZF9GTW8yakxqczNCajY0UFMza0tRYlhNamw5cEI0bkdsdnNrUEZ6T0JRVTZuaVRxelB5cG1NaXU4MUxzQzN4TUVmcDNrbkEwdVpNSmlFNHJJeTZGVQ?oc=5",
-     "source": "بوابة أخبار اليوم الإلكترونية",
-     "time": "2026-12-28T09:17:37.000Z",
-     "seen": "2026-12-28T09:23:42.505Z"
     },
     {
      "title": "الوادي الجديد تعلن عن 15 وظيفة بديوان عام المحافظة بنظام الندب أو الإعارة",
@@ -3114,6 +3115,13 @@
    "id": "realestate",
    "title": "عقارات",
    "items": [
+    {
+     "title": "النائب أحمد الشناوي يفتح ملف فوضى التطوير العقاري: كيانات وهمية ومضاربات أراضٍ",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5ya3JYTGJrSGJOcjJXMjV2YWtybF9MRlBaQ0dOcDZEMU5pOWJYdUUtVENzLWtoaEdGNEJLRnlCd2JaNWpN?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-28T16:26:59.000Z",
+     "seen": "2026-12-28T16:37:55.830Z"
+    },
     {
      "title": "وكيل «إسكان النواب» يطرح 7 محاور لإعادة تنظيم السوق العقاري",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaVktXNVk3a21ESzdVeU84N2FMLVMtVk1zYjJNZm9la3BwSE5zbHJYUWxTekpLSW93M0E0ZEdBWnB1R0Q2OTZ1bWhVVTFWUVNOeHYzWjFfWHoyMEs3a1E4?oc=5",
@@ -3211,13 +3219,6 @@
      "time": "2026-12-28T12:37:54.000Z",
      "seen": "2026-12-28T12:47:28.927Z",
      "impact": "يفيد المستثمرين والمهتمين بالسوق العقاري في مصر للتعرف على التوقعات المستقبلية وتأثير اتحاد المطورين على المنافسة."
-    },
-    {
-     "title": "HSBC يصعّد ملاحقة القروض العقارية المتعثرة في هونغ كونغ",
-     "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPT2JlNDlzaGQtNjZzcFUzY09vTFBYeGIwelBjNkRXQmZxN2tBdW1hQTVXcG9WdGduQzZRSzhldmU5dUo3anVRWkJJalJYNW1MWlp5X09QRmhjREgzNVhadEpwME1hVmpLLXkyRzYyb3lEZ25nMXVyLTBuNVVWSjVrVnhzcmpyNVlJMXYtcjNBSmUyLW02dG1jcWVOeVYyOFNucnU5ckVqb3AxNy1BbXFZblprYjNmSDktSFUxM3huMDhlTUhhV0lhZ3lCVGE4VGNBRDdXTUpTbF9sNFczRHJaN0NLTVBHWlZmTnlkMklhZnpMNVBGMTVJZkFKR2ZnZzFmTEg2Zy10TERBMUhOSEdxNGQzQkxYc25Ma0JYVEZ3akZBUUptWi15a3k1a1BvbnBIV2doUWVpajQ1NGtiZFVCWS0tYnRpUFJvN1Fjd1htU2x4ajFmenR2TmQ2TkRkTzRoVXdjMmFJRVZlVVk0Y0pIMHhNQVlJUXZ0VG4tVm9OSjZMaW02RW5xaDhXRjR2R19QZ2VpRGtyY29aT3hBZjYtdVdNMVg2MHRwSkHSAa8DQVVfeXFMUHNXQ0laWlNpT3Eta3J5ay1sTHpHS0I5WDl3aUdXeGFBelZpSXJ2ZDdLcm9JVTJRSzQ4TDBDRXhybVpyczZZR0VuMGw0NHZRNWU3all1Ukw1WV9mUWItTEh5bUlicE9Cd3RJQnd6YWl1enVHTU4wSTJPbzhPeDV1NEJYc1l3VEgyZFhxS0syUklOVFBiR0hHZi1kM2p1WXhtcVlabVl0Xy1YU3I2VWxvbVpQLXBpenJlWi1ONmpzM1c1d1I3OFJqeGVBdWNyRnRBcnNUcHh3VmtmaGZxSDFmTDdQaFZIZEV5RUMzdm0zWk92UGFVbm5tLXliZFoyR2ZFZzJoRUI1M1dCeTZDd3dpS3BYaW9MeDVhakFZTU02R3BFRDI1cDBmLVdVcFRldXVWbHZmeXFQMWFMRUhnamlTb3E3RWJYaG83cGI5VHVSN0FyRTZSY0NZUHNVQW9PX1Y1dmVYODVzR21GYXZFT21hUGp1NVdzWmFYbEdMdEp5STc3dl9ZbXBVQURENkFjOW5HZ2UySEh6NG0ySU0zd1V2cW9LUFgwa3Mxc05MeXpnb0U?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-28T11:32:11.000Z",
-     "seen": "2026-12-28T12:27:28.308Z"
     }
    ]
   },
@@ -3225,6 +3226,13 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "بعد عقدين من العمل الدولي.. غوتيريش يتطلع إلى حياة طبيعية في البرتغال بعيداً عن السياسة",
+     "url": "https://arabic.euronews.com/2026/12/28/antonio-guterres-united-nations-public-life-portugal",
+     "source": "يورونيوز",
+     "time": "2026-12-28T16:30:31.000Z",
+     "seen": "2026-12-28T16:37:55.830Z"
+    },
     {
      "title": "شومر زعيم الديمقراطيين: لقد أوصلتنا مغامرات ترامب العسكرية المتهورة إلى حد مهاجمة دولة مجاورة",
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261228-%D8%B4%D9%88%D9%85%D8%B1-%D8%B2%D8%B9%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86-%D9%84%D9%82%D8%AF-%D8%A3%D9%88%D8%B5%D9%84%D8%AA%D9%86%D8%A7-%D9%85%D8%BA%D8%A7%D9%85%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D9%87%D9%88%D8%B1%D8%A9-%D8%A5%D9%84%D9%89-%D8%AD%D8%AF-%D9%85%D9%87%D8%A7%D8%AC%D9%85%D8%A9-%D8%AF%D9%88%D9%84%D8%A9-%D9%85%D8%AC%D8%A7%D9%88%D8%B1%D8%A9",
@@ -3268,17 +3276,17 @@
      "seen": "2026-12-28T16:07:28.703Z"
     },
     {
+     "title": "ما الذي قد يحدث بعد أن شنّت الولايات المتحدة \"ضربة دقيقة\" على كوبا؟",
+     "url": "https://www.bbc.com/arabic/articles/cr0qqwxq01e7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-28T15:33:54.000Z",
+     "seen": "2026-12-28T15:37:29.301Z"
+    },
+    {
      "title": "3 شركات أمن سيبراني أوروبية تقفز أسهمها حتى 288% بفعل طفرة الذكاء الاصطناعي",
      "url": "https://arabic.euronews.com/2026/12/28/europes-unexpected-ai-winners-three-cybersecurity-stocks-that-soared-by-up-to-288",
      "source": "يورونيوز",
      "time": "2026-12-28T15:30:41.000Z",
-     "seen": "2026-12-28T15:37:29.301Z"
-    },
-    {
-     "title": "رقعة المواجهة تتّسع في اليمن بـ 1023 عملية.. والحوثيون يعلنون اغتيال قائد عسكري بارز",
-     "url": "https://arabic.euronews.com/2026/12/28/yemen-conflict-escalates-houthis-kill-senior-military-commander-saudi-arabia",
-     "source": "يورونيوز",
-     "time": "2026-12-28T15:30:01.000Z",
      "seen": "2026-12-28T15:37:29.301Z"
     },
     {
@@ -3315,13 +3323,6 @@
      "source": "CNN بالعربية",
      "time": "2026-12-28T13:28:32.000Z",
      "seen": "2026-12-28T13:37:29.677Z"
-    },
-    {
-     "title": "\"سنتخذ إجراءات لردعه\".. تحذير مصري من شن \"عدوان خارجي\" على السودان",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2RWV1Jhb2dxWlFNNHQ3WXRlSzZoaVRRbUpJdHZBbWZqci1vNUZnUDlLcFZPRjc1YU9fa3I2SUo4MmVQT3Q5Y2xLWlFxZmhaV21talhXR2xWdl9qOTlYN2ltWEdFczZHTnhoRXRkU01kWDFWUE9rTmloNlpRa3hxNndsbFRhWmFYSFJPMzgxQ0EydktiaUs1ODJZMnFxYXRnd3ktUzM2Q2NBdnFxaUtSMWlEbEk3eG1wOS1CanZGWEZVSlZwd0NWY0xkZw?oc=5",
-     "source": "CNN Arabic",
-     "time": "2026-12-28T13:22:12.000Z",
-     "seen": "2026-12-28T13:17:28.889Z"
     }
    ]
   },
@@ -3380,6 +3381,13 @@
      "impact": "يهم مستخدمي هواتف آيفون لمعرفة مدى استمرار الدعم البرمجي لأجهزتهم وتحديد حاجتهم للتحديث."
     },
     {
+     "title": "\"غوغل\" تنهي ميزتين مهمتين في Gmail اعتباراً من يناير 2027",
+     "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOU0pTeFBOdkljRzV2ajdVV1JVY3BZN18xdXNmcEkta2lMaEJnTzI0WW5mTmp3SUxna2l3cDdMNUVNTFVUampYUWE4dEt0dHlyNjV3Sy1NRmZBVXFjVTRuVS15OU00VzhvSmNlUXpBRE5BMWgyZXhyZDl5RnpULVlTbV8yNjVPZmdOZ3lKUm5PU085SklnZ3UxajVrOTZraU5WdjZHYkJrdTdUbGFidHZsajhYWDdOb21fWjNrRnRUeHV3LWV6Q1RpTm1ORTRVdzhsQ3RTZVlUREUtaklHZE1DbTRwTGlycUZPZi1BbTYxd0pLNVRQQUFwd25xZXRLOXhsdlFscEo5bmRRcUptOW5rWFhScXNHcmhtR09TZm5Bb3BmeEE5cjZja3hHYmJ0SjlSZGFYSGJWNXRtQ19QNVFXOVhObTBDU1BfbnpBM2FMdzZDdVVfMkRlY2FNNkVjTkJTWXpLSlpuQ2JLSEUybkJpQzc4YU9XZXR6eUNxRThGQVZjdi1WOF9fOTE3cWpBbmNzS0dIQ21JcUNWX0NsMHFOYXE4Z3RoZ9IBqwNBVV95cUxQN2c4Xzdoa0h3VVZrYjR5OGVHaWRidWFnTktMSVlwV2xpc3Q2NDhLS3RRTTR4dUx2eVFfR2FSS2dNNk0xbzJLNFRyS3lXRDVPSUQ5M2cyVE1oOU1mbWNfUklwV0V0OXlEVHdVYy1mQVp3eXZSek80SHZONnQ5UkhlRXdfSzVEaXhjd0V0VExrNW5WYnlzalRSbUQ5SlVDdDdCSERZR014a1RIN3BrUmUzTktkS2EtZmVqZzVuVktKQnBKcGRCaW1jOWFyMkdIcDh6RjNBWW8wUmNmc0RoMGtSNWVWWmRMWGMwU0xlZVBwSVFaYWdlemgybVNyaHRKRmtYdEd1V2FIZmlKYVo1NTFrMkFDeWxqLXZQUkxOV1hQTEJiSkh2QkJhbUlfTl9fQVRjYjRBbGo1aGczRktiZ2dGWDVuQzUwVmR3UWtEUDZDdE1YRmxPY1M3dHpGdGoxdU5FMjkzbGNhMDZ5RzlGbllaOXdFajBGTkd3OHIzTTBkVl9FRWpZQndKT0liX3ZzdThOcDlBUnBaUUd2LTloSWRQN1B1Tzh3dndlRFZR?oc=5",
+     "source": "العربية",
+     "time": "2026-12-28T12:45:00.000Z",
+     "seen": "2026-12-28T16:37:55.830Z"
+    },
+    {
      "title": "سنغافورة تتهم Megaspeed بالتآمر لنقل 576 خادمًا بشرائح NVIDIA",
      "url": "https://arabhardware.net/news/singapore-megaspeed-charges",
      "source": "عرب هاردوير",
@@ -3421,13 +3429,6 @@
      "source": "الجزيرة نت",
      "time": "2026-12-28T11:30:00.000Z",
      "seen": "2026-12-28T16:17:28.915Z"
-    },
-    {
-     "title": "الشيخة حسينة المحكومة بالإعدام تظهر من منفاها وتطالب بالعودة إلى بنغلاديش",
-     "url": "https://www.bbc.com/arabic/articles/cwn88xp5kx8mo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-28T11:20:04.000Z",
-     "seen": "2026-12-28T08:23:43.293Z"
     }
    ]
   },
@@ -3493,10 +3494,10 @@
     },
     {
      "title": "رحيل أيمن الرمادي يضع البنك الأهلي فى ورطة قبل مواجهة بيراميدز بكأس مصر",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1vM0paQzZyZzFoQzlDTFR5cDRiN09FbE9rUC1PeEtkMDQzdVBXNmlyc3kydnppOUJtVXpocXBhSzRhXzDSAcIDQVVfeXFMUGxvQVp1QkRqb2Q3Y2hCN2kzVEdiRlFENXBOUk82aUlwNE1RYjF1Mkc0ZU5EakwzT1BuMWdIMUc5eEJnZ0s2a0ZDc1FOVEt6YmRQVkxMLUJ0NkYydDN5MW1OdXlqZ2hRZmhCTGRuMGFUd1RxcTNTWFg1enFsckN4ck9EZldpWExGYjBzNmtoQlIzdlB1OTV3TUVLUmtqLUZVZkpJX2pkN3VhUEN3UndYbXpVdkV6eTNoWFJVc2V4UmFWQWU0cUEwNU8tZlZCLWRHX0NWaDVzbkw4MlpTbWhUXzE5Yy1nRHBJTXFseGxPZEU3STliRXEwRGJlUmdDdTVsM01oUXhtbUFXMVFtOVNRRG1PVjJxMEIyM0ZzSHJRcWRhVjdtYVcwM1pJb2YxX0FJXzZJN2t0eTVjTF9ZTUZBb0xnNmVTM0QteXQ4cVVnc29JeUFobmFmUkVFSDJacVlwOXpfT2RUWjc5bWI2cVpvZ19WeG1XY0hiWUVNUlJBUWdnU3NLZVlLQm9mY3FXemwxdW02eWxvZ0pycjhZYW5yR1I1MGxMSmN2TjlQdUQ0MG5ra1NEdDNsd3JLRWg5WU5jblZ3?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxONmk1NnZOMVR6YnJSSWM5eWp2VndxanNMal9yamJ2TFdtd1pPdnRqMDM4cXA3SkZfaFNhNHg0LWxJYVVXY3RZNi0wWjluNmphNVBDMHJtcG10YXQtR0hObVRkNmNwcFBJckpvZkktOXZCMzVENXRLb1BKOEZ1cnZBRWNBSENyTGw2RXAyb3pmMXkwYkJfYTZHUnZJRnVHaDhHZFRScmFZd2xlY0JrczZPeEpIbVcxSFJkdWFZX1pFc3V5VFd1TzNsSV9ZUWVNbnFwdTNSYThvaE5hWkZzNC1NQzVCNHlGYy0ybnBob3lUYjdZLUpMT2hyVVhEV09qamY4aGZqYU1vMGdrMHZzN3M2VzlxWmtUMWZhc3BzTTJoZ0dtQlRmQlBUUkRWNmdPaGlVUjQtMV90elpUNHJscXVhVjNMQkF2QkNXMUlveTEzcUUtWm5KZ2I5NFJIMF9vUC1Eamc4S2hROHdGTElqQW1vbHFETHM0U25ZdldPWVVjNnR0X0RDVlZTS29FMDhWZzlUNmdtbkFJZUZKTUxXYzlGeGcwcVRNTkhyNUN5R2ljWlo5ZS1xUUlSZV9kTWVmT0VpLVJmT1RQNNIBwgNBVV95cUxQbG9BWnVCRGpvZDdjaEI3aTNUR2JGUUQ1cE5STzZpSXA0TVFiMXUyRzRlTkRqTDNPUG4xZ0gxRzl4QmdnSzZrRkNzUU5US3piZFBWTEwtQnQ2RjJ0M3kxbU51eWpnaFFmaEJMZG4wYVR3VHFxM1NYWDV6cWxyQ3hyT0RmV2lYTEZiMHM2a2hCUjN2UHU5NXdNRUtSa2otRlVmSklfamQ3dWFQQ3dSd1htelV2RXp5M2hYUlVzZXhSYVZBZTRxQTA1Ty1mVkItZEdfQ1ZoNXNuTDgyWlNtaFRfMTljLWdEcElNcWx4bE9kRTdJOWJFcTBEYmVSZ0N1NWwzTWhReG1tQVcxUW05U1FEbU9WMnEwQjIzRnNIclFxZGFWN21hVzAzWklvZjFfQUlfNkk3a3R5NWNMX1lNRkFvTGc2ZVMzRC15dDhxVWdzb0l5QWhuYWZSRUVIMlpxWXA5el9PZFRaNzltYjZxWm9nX1Z4bVdjSGJZRU1SUkFRZ2dTc0tlWUtCb2ZjcVd6bDF1bTZ5bG9nSnJyOFlhbnJHUjUwbExKY3ZOOVB1RDQwbmtrU0R0M2x3cktFaDlZTmNuVnc?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-28T12:54:00.000Z",
-     "seen": "2026-12-28T16:17:28.915Z"
+     "seen": "2026-12-28T16:37:55.830Z"
     },
     {
      "title": "3 غيابات تضرب الاتحاد السكندري قبل مواجهة الأهلي الليلة فى الدوري",
@@ -3513,6 +3514,13 @@
      "seen": "2026-12-28T16:17:28.915Z"
     },
     {
+     "title": "خبر في الجول - ممدوح عباس يتبرع بـ 41 مليون جنيه لدفع مستحقات الزمالك المتأخرة",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvRGVjazg3bkdQeFg1LWdMSE5jZXp5aEkwMTUwVk4wRmtPa0MxWlRmcUZmR3huc29tOEV3RGVkaXMzVjdjYWE1ZjhxNHVidWo40gHTBEFVX3lxTE1pOGdfUktSNm1ZbWxTeW1HX0VmX2dqUDdPUUktWHJqbkNXSUw5bFd2VmhLNFEwcENMaGlabDYtNVZuMkcxdFhYQWtjTmZlNFk0QlI2SEozSlc4bGNyanJnclVhak51WUNHZkNKWGxpSWdqUnRrcGRudDd4TmQ3OTctY2VxR29pNmJVQzlTWHVXUTBJdlRkYl9XVi1aWC1RWldPeUhMQmRUX09YRkNhY05iTzZwak9KLWh6T1V6c3dNa1VWXzVYTXB4N0h0ZTVzRTBIUWhuUEp6WXJuN3BBend6SU52ME84Tnk4VVNrVGVWX3hIcU8zVFJrLVhzeDV0R2Q5em5SVzJERzBjSWZ1empPb05YUVlzYTJDb3J2U25hNGxwanRQMEQ2ZEhfOERBT2IzYko1MEZ4NWNjLW1XSzBsZTNaRnZlTUlubndaWl8zaVF4b1ByRENueC1VdzFmRFd1eFVWNWFndU81QWUteldlbjZIVmVqNWlKeE5laDA1X0hPZWstV2tDbzhmOXotRzVKdFZYaGJQcy01VGZ2TTUxd3VKZzFLYWc1WFI5Y0VZTWZHSXN3NzF2cU1ZOTR1UThidDd6bmh2amZXMDlndTRJRWhRdERwNE1iaW5BbmxzVU45bFktSGdPcXgzWG9sNlU1MnY4RW84ZUVKZ2dGNkNtUExrQmoxaXllY0Rja0dWRHlLb2otaldqZThuSzVRby0tSmtlcWlaa0V3SjQ2d1dOZWRjVGFxNlBNSmRodndEX2FnUVdNLV9mRnR1OU9mb3VGSDA?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-28T12:38:00.000Z",
+     "seen": "2026-12-28T16:37:55.830Z"
+    },
+    {
      "title": "موتسيبي يحدد موعد الإعلان عن مستضيف كأس أمم إفريقيا 2028",
      "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxQTjlRekxDR2kxMHZIdXVBYy1ndnRWVWxLUEZVclQ0WEVpNm9DZTBmNW1LR25TZnh1RXJ3TUlRdFBZLTVrS19PZThjLTFLZDRmNjV2dXNxNF9XN3BIbTdTYkNpclJXT0NreVlnc3ZSaW45NjZrYm5NT3NDZUNleXlCXzJRT0RPa0FmT0JTMmJCREdPMVROekJhVThxdldsZy14UE40OTVuZUVBdmdodGRXZFlNMVRmNm5YOHpUR1RSLWFEWGdvaHlvY2ZaaDJiVlQxb2JETlpQbXM4dF9PVjdUd2J4QS1McG53blhvQkZpeHRFNUZIZFF2N3hrTFB3WlZIRHBWM3hsUmpUdjE2dzMySUNxUVowaDl6bHFlWjB0dDlHR0JXdDBpdzExNFdVazB4YXhDWGVTdVdJWTdJaHMxRnRoZ2ttZVlXdHEtR1JPYjQ2QVJjSmFYT194MWVfSW5tSmJxbTlIU1J2dXB2ckhlcUhlLVlldUc2MlJib3JHbGdDZnJYak13S0FEMFFlN1BHeWwzYVFWNUdtY0VPLUROOUlnQ3BTcTg5TnR0NS01emw1OVJ6b1F5WnRXbXRnVUxwb2drVnJ5R0IwamFtSTlsbkVOSC0tQjByc0gweVhOOFNlMXZNQWd0aDZBMzJSUzZ1Z3I5VXJfV1VncVJjdG04TnB6dmRXUFZjYjE3TkZneUplYVNHS2N6OThxTDVyOUd2NnViVXBQcFBvQTBucl8yM0ZyR1BoR1lHQnVSRTRVX2hsd2pHeW5ySTU1V1gtQTRVX0d1ZERYam1wOFVvU2J1WFlHMXMtaXYyaER2SjNaYXVSMzBqME5FNnQ1WDZTRHdGMHZXWXNHZUZHbkVvcml0elp1SjBfLWM?oc=5",
      "source": "beIN SPORTS",
@@ -3525,13 +3533,6 @@
      "source": "صدى البلد",
      "time": "2026-12-28T12:08:00.000Z",
      "seen": "2026-12-28T14:17:28.865Z"
-    },
-    {
-     "title": "مصدر في الزمالك ليلا كورة: ممدوح عباس يدعم النادي بمبلغ مالي لسداد المستحقات",
-     "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxOck9nOE9PQVN4Zjg2VWZTN0xjMEJpMUhjTzQzX0wtemxpaXNETjRmbXg4ODhLR3dTMVYybEVPM25QRi1yT041dFQxSzY2R1JYVUp0MkR2WGsxamhybUlFVVozU0JubExiWVFIT3Rqdjl2UnExTUJGbXZJdVZYQWR6NFhBcnRZMjJIakEwNS1kOUZENUhzSjQ2aHdmcGRBbjg2Qjg3cFZZNXZ6MTF2N0JQNzczQ2tyUUlmZzdfcllITG5jQndPX2lEblMtVGZ3UktWY184S0todHFvZGJuUUl3cmhva1A2ZlNpLW91ek9VMlJENjhFeFBfYkhfMnVjMXpRbmd3VHpKMkJqRThpeXBNaEdiMHpEY2FtZmpTeDZmUDg3UjExOGRYSTVRTnl3YmlzQ2h5X2ZiaTU3WUNaQWRkSHU0V0MtQ0YxYmVuZGhZNmNvT0ZNLUJMU3dQS2UzV1F1LWgwaGVEaDlPamZXNzdVMC12dmVtcGFRMWZFZ3pXWW9FTm1vTlhjNHFid096bHFRN1U4Q1ItX0xfckxUOTEyYjN5S3c1VndwYzdmbWkyRWNwd3Jka2hRQmozaTBrelJlX1FVNU0xbENvTWxxODhObzR2TWVyYnFMTXRDWWEtVmlURVNDck1DTjVQOE1BaTVIcnFPeXJfY3hEWUNIalNYOUt1NUp0UDQ5RjZlQUJLTUJ0Y2t0Y0ItdURCZGd5c1BlOEltbmVRUThxVFlLY1BwbTFNRlk4SnBSYXJ4ek1SRmVSdEZvTXVtbk9sV1pVbmRpWTY1akdmRnNmbW1JbHVReVJraU9pU215dXRPejJpay0wZ2PSAfgEQVVfeXFMTVZHcHl2SVJoSDUtZ05wVzBGblViQWF1XzVVd01GcDFZR2VHanRodDcxZlRhdEU4TkxCaDVvMVBmTkQxeDlpSk5wUVVlXzlRQ3ZwQjRKdVNJOE5FVHBJY2JhU0FZS3ZNb1RZcmpSaGx4T2lyRmtkOTVGVTJEU3o0Z3pTY1NWT25BdGtDRlFQZTJPTmx3akhWWE9BTi1lcTN4azIwUEsxU0gzblVkVWVuOTVsZWYxZHU1VWQtUnhRY216ZnE5N0VjUEZNeHhHa2daNDlxbmowc0YxYm5oUnd5dEZTYklRRlNSbUVqMVZqdEZ1dkk4RFZ6LVdTQkJ4SWcxaXhBb2U1dnpmTmNaaXNkNG1mMS1KNi1MR1FMbW1yM0toQXBocGE5SGd2TW1ZTEZrVkpiaDZnZzkzUEpGVmhLWVB2UXlsLTBXOWw0bXVCRHk3ZTI0MDhrS01BendiY2o2MFp5WGZYaWpxOE5PcmhSa1NEdjk0cG1xejZvVXBwN29tSmhra0pHVUxWc3JENFllM0U5UmdGVnpBYnJ4UVAwY3VMX0hvMGk0VmUwWG9xRTRYbDFpbkV0VXU5aW5DOWFkdmlMUWhSQkw2Q1I2Y0xWWWQwU1Z5ekNGR1JxY1Iwam40dFp2VXo0cW1taHFxUW9RTUZ6RWtyb254Y01zNWZac2cwSFdwM19oVWZHeFNINDc4V09HcWYxVnNoRDNKcnl6QnZYZzdQRHItN01GS190RGZPSktVZmQtaExNQ21GdFFwTG9aQTdVaUtWeVlQVWduTDRHc3NBeGNySmMzUTRUdmJFdGVQMnk4R2F4TFotY3BHcjlvRGlEZTk?oc=5",
-     "source": "يلاكورة",
-     "time": "2026-12-28T11:46:00.000Z",
-     "seen": "2026-12-28T13:37:29.677Z"
     }
    ],
    "ai": false
@@ -3546,6 +3547,16 @@
   {
    "section": "egypt",
    "feed": "اليوم السابع",
+   "error": "fetch failed"
+  },
+  {
+   "section": "jobs",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "tech",
+   "feed": "www.bing.com",
    "error": "no items"
   }
  ],
