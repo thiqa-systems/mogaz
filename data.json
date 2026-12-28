@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:48:18.114Z",
+ "updated": "2026-12-28T23:58:18.146Z",
  "minute": [
   "تواصلت جهود الإغاثة والبحث عن مفقودين في حادث انهيار عقار بمحافظة أسيوط.",
   "شهدت الأسواق المصرية استقراراً في أسعار صرف الدولار ومستويات أسعار الذهب، إلى جانب إعلان الضرائب العقارية رفع حد إعفاء السكن الخاص إلى 8 ملايين جنيه.",
@@ -10,7 +10,9 @@
   "at": "2026-12-28T23:38:17.322Z",
   "model": "gemini-3.6-flash",
   "key": 3,
-  "impacts": 6
+  "impacts": 6,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-28T23:58:18.146Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5476,
-   "change": -0.96,
-   "asOf": "2026-12-28T23:38:23.000Z",
+   "value": 5479,
+   "change": -0.91,
+   "asOf": "2026-12-28T23:49:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6252,
-   "change": -0.96,
-   "asOf": "2026-12-28T23:38:23.000Z",
+   "value": 6255,
+   "change": -0.91,
+   "asOf": "2026-12-28T23:49:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4694,
-   "change": -0.96,
-   "asOf": "2026-12-28T23:38:23.000Z",
+   "value": 4696,
+   "change": -0.91,
+   "asOf": "2026-12-28T23:49:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43807,
-   "change": -0.96,
-   "asOf": "2026-12-28T23:38:23.000Z",
+   "value": 43829,
+   "change": -0.91,
+   "asOf": "2026-12-28T23:49:02.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3616,
-   "change": -0.84,
-   "asOf": "2026-12-28T23:38:23.000Z",
+   "value": 3618,
+   "change": -0.79,
+   "asOf": "2026-12-28T23:49:02.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0673,
-   "change": -0.02,
-   "asOf": "2026-12-28T23:47:43.000Z",
+   "value": 1.0675,
+   "change": 0,
+   "asOf": "2026-12-28T23:58:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.02,
-   "change": -3.06,
-   "asOf": "2026-12-28T23:23:17.000Z",
+   "value": 88.07,
+   "change": -3.01,
+   "asOf": "2026-12-28T23:45:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49111,
-   "change": -0.26,
-   "asOf": "2026-12-28T23:48:24.000Z",
+   "value": 48968,
+   "change": -0.55,
+   "asOf": "2026-12-28T23:59:02.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1810,7 +1812,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-28T23:28:18.025Z",
+  "at": "2026-12-28T23:58:18.146Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2713,7 +2715,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-28T23:28:18.025Z",
+   "at": "2026-12-28T23:58:18.146Z",
    "arabic": 53,
    "total": 205,
    "errors": []
@@ -2724,6 +2726,27 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "تفاصيل موقف كريم فؤاد من الانتقال إلى البنك الأهلي",
+     "url": "https://www.cairo24.com/2555787",
+     "source": "القاهرة 24",
+     "time": "2026-12-29T00:57:03.000Z",
+     "seen": "2026-12-28T23:58:18.146Z"
+    },
+    {
+     "title": "هيئة بحرية: استهداف ناقلتين قرب عُمان خلال عبورهما مضيق هرمز",
+     "url": "https://www.vetogate.com/5800996",
+     "source": "فيتو",
+     "time": "2026-12-29T00:53:07.000Z",
+     "seen": "2026-12-28T23:58:18.146Z"
+    },
+    {
+     "title": "بعد محمد رمضان.. تعديل بوستر خالد كمال لمسلسل فرق شاسع في رمضان 2027",
+     "url": "https://www.cairo24.com/2555784",
+     "source": "القاهرة 24",
+     "time": "2026-12-29T00:51:24.000Z",
+     "seen": "2026-12-28T23:58:18.146Z"
+    },
     {
      "title": "الاتحاد الدولي لكرة اليد يهدد رسميا بتجميد تونس دوليا بسبب عزل كريم الهلالي",
      "url": "https://www.vetogate.com/5800993",
@@ -2746,47 +2769,25 @@
      "seen": "2026-12-28T23:38:17.322Z"
     },
     {
-     "title": "نائب رئيس الضرائب العقارية: رفع حد إعفاء السكن الخاص إلى 8 ملايين جنيه وخصومات تصل إلى 30%",
-     "url": "https://www.cairo24.com/2555777",
-     "source": "القاهرة 24",
-     "time": "2026-12-29T00:24:30.000Z",
-     "seen": "2026-12-28T23:28:18.025Z",
-     "impact": "يفيد ملاك العقارات والمستثمرين في مصر بتخفيف الأعباء الضريبية على السكن الخاص وزيادة حد الإعفاء إلى 8 ملايين جنيه."
-    },
-    {
-     "title": "بطلب من روسيا والصين، مجلس الأمن يعقد اليوم اجتماعا طارئا بشأن كوبا",
-     "url": "https://www.vetogate.com/5800988",
-     "source": "فيتو",
-     "time": "2026-12-29T00:23:34.000Z",
-     "seen": "2026-12-28T23:28:18.025Z"
-    },
-    {
-     "title": "الرئيس الكوبي: هافانا لم تبدأ حوارًا مع واشنطن عقب الهجوم لكنها مستعدة للتوصل إلى تفاهم",
-     "url": "https://www.cairo24.com/2555775",
-     "source": "القاهرة 24",
-     "time": "2026-12-29T00:18:49.000Z",
-     "seen": "2026-12-28T23:28:18.025Z"
-    },
-    {
-     "title": "إعداد خطة تنفيذية.. محافظ بني سويف يناقش نتائج الإصدار الخامس من مؤشر التنافسية",
-     "url": "https://www.elbalad.news/7235683",
+     "title": "وزير البترول: ربط الاكتشافات الجديدة للغاز يستغرق عامين",
+     "url": "https://www.elbalad.news/7235661",
      "source": "صدى البلد",
-     "time": "2026-12-28T23:47:52.000Z",
-     "seen": "2026-12-28T23:48:18.114Z"
+     "time": "2026-12-28T23:54:36.000Z",
+     "seen": "2026-12-28T23:58:18.146Z"
     },
     {
-     "title": "لا تتجاهل برودة القدمين ليلًا.. 5 أسباب صحية محتملة ومتى تستدعي القلق؟",
-     "url": "https://www.elbalad.news/7235691",
+     "title": "صبري فواز: النجاح أحيانًا يسجن الفنان.. ومنير كان يمارس حريته ويجرب دون خوف",
+     "url": "https://www.elbalad.news/7235659",
      "source": "صدى البلد",
-     "time": "2026-12-28T23:45:01.000Z",
-     "seen": "2026-12-28T23:48:18.114Z"
+     "time": "2026-12-28T23:53:27.000Z",
+     "seen": "2026-12-28T23:58:18.146Z"
     },
     {
-     "title": "كوميديا ومفاجآت الحلقة 21 من «بيت بابا 2» وإشادة الجمهور برؤية المخرج",
-     "url": "https://www.elbalad.news/7235687",
+     "title": "ماذا تغير في الأهلي بعد عودة سامي قمصان؟ وائل جمعة يجيب",
+     "url": "https://www.elbalad.news/7235670",
      "source": "صدى البلد",
-     "time": "2026-12-28T23:44:24.000Z",
-     "seen": "2026-12-28T23:48:18.114Z"
+     "time": "2026-12-28T23:52:43.000Z",
+     "seen": "2026-12-28T23:58:18.146Z"
     },
     {
      "title": "عبد المنعم مدبولي.. صانع البهجة الذي ترك بصمة خالدة في المسرح والسينما",
@@ -2803,6 +2804,13 @@
      "seen": "2026-12-28T22:58:17.352Z"
     },
     {
+     "title": "إرجاء مؤتمر «التحول الاقتصادي» بمصر عقب «ملاحظات ومقترحات»",
+     "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxNbWtQUHF2OE4zVENZMXVESl9aUUxOU3Q1bFdLd21KSHE3b3RUMFE4TTVjdGI1UHlpVWRYSnNwX2F1STE2alZ6WVVQbjZJSmxMYUtXQXAwdTFwaDF4dDc2bW5HQlMyQXpZaU1veXdYbVhKbEc4V1FRXzk1UU1JdWNvNkVPRHRoMzBKeWg2Njl0ajFhbzdpT1hRRkNncC1PYnpnc3JaLU5PRTZnNktRSENNNU1iVGVlbmNQUjlKVldlcGpOeDltTnFHaUxFT21vNHhIM0pBaTJtZTBlUUVxT1NlX05UMjhPSElwVW1UYWJKZVpESDhTMnozUHZvTUcyMjRZck9uSlM4QTVxbl8waEVNbEhHRC1VYU9zc2lZQjdUMlVzNnEzTGJSejZGbXpjUzk0ZDN0UEZwX3NRNkVPUUNNczBVWnQ2a0FQSG4ydlRWcUFFTzBjUndFNnJra2o1VEIxMmFQWnBYanlYcVJFTm1ldndRRHUwLTdfNHItc3BjN0FaOExtdjhaSHo2elEwMU1wVGVma2VmM2hfYjk1WTdpX2lMRVR1d0JraEl1a0dhc3VLS2tScmE4WUExdWdmZklQZVNuVVF4SFBaM1VTaUxQUG0xTlpkS09va0xzM1dRZ3JNR0VNdkQ3Z0cyQ3VKcXFfMzYxVXQwMF9CSTJaWFhXSWwxRVQ5bVRBRUQ5SVBVVHdxMVdCaGhBa1hKZ21wSjAxWmJtQU9SMXZHSmxtVEhsMzdFNzNLMkNYRF9kdlRFaXVqNkg1WC12OTF3OWRGa1I5eWw2c2tSYmJfcTAyRUVCZ3hsY0Qta0NDdTRLdnIzWU9Odi1vWW5kd2ZaRHV0TE0?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-28T21:40:04.000Z",
+     "seen": "2026-12-28T23:58:18.146Z"
+    },
+    {
      "title": "كسر بخط طرد رئيسي بمحطة صرف صحي فى الإسكندرية وأنباء عن وجود ضحايا",
      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNMmdiS3Q3OFVYc3E0eU40TWl3b2tOUGdDODg4YkVibXc3ZUwxcFFSOVVZblh3OGdLUWM0bURUZ3JsV3RITXJKak1UZkJMY3owb044SXBMdjRoWUNkbDNIZ09pXzVhMk5QQXltb29oYlZVbVJzZVNELTlGSGVOY2NZU250ZGY0YnRrdjBKbjBaWThQSVV1eUpjTENPeTRKc0ZjTFp1WEptQmR4UWg3YVdGekJ1c1BCQ09SdzdaaDNCT2dFRVV3OFRtY1lfcWxDRE9TVkZfNE1lVDlsYVh6ZUpxRV82RlNMT1hwTWJ4bG9FMjR3WGMwRTRLVzhTTEFEZTI2MTZUdDNGRi1xNHJvb3hLZWoydzZZU1JzMk9IRDV2b0xCQVdYLTJ6RzNZRTNQbktFZHVmLXA4YVh5bm0ybTNGcHV6NmlNdDdoSTNwckl1NlBmSTkxTmUyZDUza1N3cGh4bjEzZm1Nc25fUzZLUzltd2pSWDE5c3ZMdzhJQWp3VWZHaUtmamZsdng4UXlXUFMwQXBEMUY1SVhDLVhWNWFrVWxuWHR5WmllYXFRV00tX1FQZmM0eDktQ09nWm5zWHPSAboDQVVfeXFMTUZ6ZF9UMEtDVnlpMDRxeTc3QW11SDNvNzlENXJkXzhYU0tUcGM3SHRTZjE0RnFwckJGVEtKV3VZN0ZiYmluR1BoY05qczRRN1c4alBOaWgwd0xMMUVZSzZtUFV4NklBLTJFMDR2a2QwM1EyUzlTQ3ZfVEtPbUJtQmVmT2VtNXFZVkdyWENVdUZoMTc1bWNEclNTUThaQ3lpT3ZaZENvbldkaVI4RjJXV3dTVkgyYmJ5THAwS1N2REpKQjJCeHBJRnlRSWY0X2FEYWJYSzc3VXh6UXRFb0NISkNrUFFTU2RxMk4zR2o5UnZ5aDhMSTRoT0w3VmM1ejdiemxZSzk5WkNwMG1uZlpFM0NlRzFtb0l5cnA0ZFgxb0NyVEIzTjhWeWpWRHBoX2JBdjRwWlRjY0ppT011ZnZCbVhfU1lDejRjUnZhV09KVTRZX2I2M1Y3akczMndTQW9hc2R5aG16MFFzbHNGM3RfWUVrd0s5NXFRYzNIZkppUmpaWndGdHIxQjluVUdFSkFWbF9TamZfUDFtUHl4R08tQUw4eEQ0ZnljZjdwZHpsQzE5MGNRcjA1ajNtUQ?oc=5",
      "source": "اليوم السابع",
@@ -2815,13 +2823,6 @@
      "source": "الوطن",
      "time": "2026-12-28T20:53:21.000Z",
      "seen": "2026-12-28T20:57:56.234Z"
-    },
-    {
-     "title": "لمدة 4 سنوات.. قرار جديد من مدبولي بشأن مركز التسوية والتحكيم الرياضي",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ORUgxSWhjM2JDQk16SU9QUWE1WlRmOURnay1zanRUVGJFRERLR2ZGYTRUdGZibGxIYXJmdk02ellySmxpamEwSUJlYnFfTTgtN1ZCSFR0NDdQdkczd1dN?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-28T19:09:00.000Z",
-     "seen": "2026-12-28T19:17:55.301Z"
     }
    ]
   },
@@ -3380,6 +3381,13 @@
      "seen": "2026-12-28T22:48:17.413Z"
     },
     {
+     "title": "مليون مسيّرة وآلاف الروبوتات.. الجيش الإسرائيلي يطلق فرعا جديدا للحرب الآلية",
+     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNW5zZFpaZHZJRWQyZjhmckhST3FnNGxDWnhROFZjR0dIMEJSWC1XZlpLZGtVbzJpZjJaTzVza2gzM01PNnZhLXcyRHE4QWs1UVExNnNnZjF4aG5rU0dJMzU0eDRGaDFqOHdBQ2k2aHc0eVNNVVVoSnZESDhvUGc0VzdwaVc4VzV2QTJ4OENYRlBiQkdYTm12RXo2NzdYeVNWaENkck40TVQxNVdsMzUtNl92LXpaVlU5MGpXdDE0UnBlWGt6eFNnZXJjZGtiT24xUVVOVDR2TGlqeGRyckVvaGZhaFZZQ2VRM1hMV3dwZzlaOHZEN2NfV1h3NXNKalAxVENXT0pxaFhMdUZwS2t0RF9JUndjTncybjZGNHgxN0xIenNMOVJNWnNoY0lDOFlTTXhSRVV6NlhGWDRCbk5GNk13?oc=5",
+     "source": "الجزيرة نت",
+     "time": "2026-12-28T21:38:22.000Z",
+     "seen": "2026-12-28T23:58:18.146Z"
+    },
+    {
      "title": "مستخدمون يعيدون تفعيل أنوية CUDA المعطلة في بعض كروت RTX 40!",
      "url": "https://arabhardware.net/news/rtx-40-disabled-cores-unlock",
      "source": "عرب هاردوير",
@@ -3457,13 +3465,6 @@
      "source": "BBC عربي",
      "time": "2026-12-28T16:37:26.000Z",
      "seen": "2026-12-28T16:47:55.680Z"
-    },
-    {
-     "title": "ناشط ينهى إضرابا عن الطعام أمام أنثروبيك بعد 26 يوما احتجاجا على تطوير Ai",
-     "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNSndHdTlDR1Awc2c4NnN6Y0xUOWU3YXB4OUJXVFA2amFlV0VkQU5iTGZmNng3MEJ6Y1Fkb0hBQUJURVVaYndGeXJKT2xLM2ZlTmNmVUJ6V3pUd1phek5xNS0tQ0p2Ynk3V2ZJQ2NnVmZBSWRKUTRjTEE1dmZQa0lteFdaYkZNNk1fUFVCeWd5VGE1TlJjSGdhQnRkR3hKN2htS0dkVEVVTkgzVTFDV1V5RTNTN2QzbzJVTXNCb3g0dzRTNW5qYjgzTkRZNHlCUGtqdks5dUxjOENnRFRpSFhabFBjbEp1OXMtZndoOFRSZXdMeENCOUtLQmkzdWkwZFRXZFBHUldTNkRfaW9sZjFPcnFqYjFIVkw4VTQ3VHlsTGY4amRjS1o2QVZ6Q19pNE4tMC1IU3RBb254MjlOaXBFZmcwdFhZNldXWFNpRHF3OEhMWXlBbS1NRzBhS1RsbE0tU0JmY014am05Rk82SWJJWE5lSUhEWjVUcm5DNlNYMjRjYjJsTFhEMEhDcW1yWXRDRC1KcTZxSDdTaHdnbjY2UF9DenJUWVZjUHJGeXg5ZkxsQQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-28T15:57:00.000Z",
-     "seen": "2026-12-28T18:17:55.624Z"
     }
    ]
   },
@@ -3500,6 +3501,13 @@
      "seen": "2026-12-28T23:28:18.025Z"
     },
     {
+     "title": "كرة سلة - سيدات الأهلي يتوجن بلقب دوري المرتبط أمام سبورتنج",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MVUg2ZU1Cc2MtLTRHcnYxSlV4OGdBM1hYMTN2Z05haW15dk1kUjlLWmZJUThGMmQ1LUdIQy1XYWhSak1FZVdUam8zalBxQTVF0gHjA0FVX3lxTFBlbzdfTVh1NUxOLTQ4Qno0em95WlFJa3Q5RUxYM3BodVhjWGMyYk1OQWVhOE9QX2dkbUpJYzMtYmhUYTNtb01aTkpSSUhndWRLZFBvZVM4SmE0cmNWQ1dtam0yajVKTVIwZlpveEJQNTBZTUI4SmROQ2FzVkhkb1BRUmVDSXk3ZTFUU2p2N3pRZ0hmeEdka21LS3E1bjYtenpMbmNwbjF5cF8xZVQxNDZkd0JHMExmaFU4bEZSV1puUXV6RE52ZEc3UmlvTzFoSWlhNlE2N3VEdFgzYWI5Q3l2ZnRLdmxlbW1TdkNKRDZmeTFCQXdRU1ltdC05bm9PMGdEaVg4ZGRqZ2FlV0JnT3RTa25adTBYQzZIMjdCYXJRNDdoRXlKVnRfRGVxQ2JaZjdHRkhOQXQ1Y3dEU0l1TFlCNVJvOHZpNWdLbzkxR3FzRlh5MklheDgxRGNjV1FXakE5ZWgtN1F2VWV6RXZidTY5MkZvcjYyZkhGRHppdkM2RlRBNzgwVVpjNENKaWRkT3lDV0hoM3psXzRwWklJSDJXZ3RlUVlGeTRDQ2R2Q05QVWVqZDZKaThTNkRmcGtyRER4OUNrUnd2eFI3d3NkUXYxODd5UTQxUGZFNHlVMXdqdWxtdw?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-28T21:04:00.000Z",
+     "seen": "2026-12-28T23:58:18.146Z"
+    },
+    {
      "title": "مؤتمر قمصان: لم نرغب في تكرار سيناريو سيراميكا أمام الاتحاد.. ولا نعلم من سيلعب اللقاء المقبل",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QQllzSHcyTTU3azdPaTRnc214RGRsQVJIc2hxTGlqc2NqVkpUcUhabS1CdmtTSUtlSktWTER1bE5PVjUwb1drQUZwUU43M3dY0gHDBUFVX3lxTE4wYkdNRDVtRENCNW1ySFNtemJFWUVLcjZyUTVWbkdrWVFKQVFNZTFsY0RsbkQwQVZ2QnhuNUdSYllMbjA3QjNoS1ZkbDdkdlB4aXZmN1JVU2c0SVJuSXEzZ2pNVEExNGFXMXAzLVQyRGhKT2xpMV9lU013emFDZHJQQTBUSEozRk9xdExITlVIX29zRzRBSTBFNnhuRkZmY0NMM1RzZ19MZm5HaXFCekRqcUpqZnduUC1xLWh5SmNOTXNTdHhRTDBMOWxjZm1LUzljbnpmVlhUZ3dlUXdDSF9jTWo5ZTdCcDZXTEdYMG93S0cydkR5TXozMVRkUTRUMUM0Tk9kRDQ5RmRXbGlGZE93a0ZCcFdSRzJrMkpEd1BlaVBtSVZvSHZ4ZnE3NUl6SEY1Y1dpcmFLYnhpLWNyaVNaWEhVM1NnMFk0dnNNbGt0WmZweFhDWXM3eXZvbTB1S19NdkxOQnZ5bFFwc0tUUEpSSzY3S0VDODdLOWtnb19fYkthOHR2d1pXcU44WURpYTg1a3BXZjFjTVRhdGh6OGE4WDR5TExFdjBfbFMtM2ZkMk9oVklwLVJZaGs4U0JWOE40VGxnc05zbk1zSDZna05DbktNUTg3a0ItZ21pTW9UaHczOW41cTdBaFJTTUZOLTY3Z0JSUmFVYzltbEVSZW5YS3VfWTdadHhlTEYzX2tqVVJwcUxrWkE1cjFDWUhpT2FQNTQ3WFRKXzNKUUVCUF9XNHQ5Y0xkaU1tRWE3VnhRNFMwOU43b3BWWk1nVG1qOVZFZmRwN2RxT1NtbXRCR3R0anNGWlJoQzVkYklEVDlybXJLOEhsbVFsQUs4UzJhWVZNR3J2QkZEWHlfbk5HMXNrZHhiaHp2dGFwWXc3ME94ZTJNMnpLem40T0hCcnV5b3pMaDBhUEFHSXUyYndzUFU5amFn?oc=5",
      "source": "FilGoal",
@@ -3526,13 +3534,6 @@
      "source": "يلاكورة",
      "time": "2026-12-28T20:46:00.000Z",
      "seen": "2026-12-28T22:18:18.034Z"
-    },
-    {
-     "title": "في غياب لبيب.. 5 قرارات من مجلس إدارة الزمالك",
-     "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOelhMS2RJdU5YUTlXMzlYaGdhb1R0TDAtM1VkdjRybDRjVTFvYjJCdTFaYjBCTUVIXzVfS0hCZ0hReFVzQ0JCbXZJTTRtS2Y2dDIwTDdJN0g3c0J0VnNOWk8zZEl5WkNPc1o3aG9FUVo2cnJqS2lycTVrYzhqQllveHBmTWRqTXpvbWMtX1VuYXpfM1dZbkE5Y3lLdndvbVlGVE1xbHpWZ0xxemJsXzNSOUdBUTdMZGd0QW1UQlo3Y3NtR0xIOWhFOVRIcFlEVmRONm5PWXZGOElEeDFXUWVTQTQybUZwWUc2RGt3aTd0d0hROHVpcVVHZ2NCTmFPUDZNLW10Si1ZcU5qS1h1eDJsMnZHNVVkdkFmdEJlNHBQbHRZc1ltdWhVRWVKVXRtSklnSGJhRVF0NUNEQmx0MV9hVkVuYzVZeDdoSzVNSEdRd1ZVb0o2dTdtRGhqWFMtZmtRbF9CUXFtVnh6WmdDVVHSAfMCQVVfeXFMT3BkeXhnamd3WDZ2MjJOZWt2ZDMxeVg2eHpzWU1jVEI5ZzJ1OFloQzI2Y0lxdlRMVVI0YThncHlLSU5taGtwdWxGa2ZPVm0zUUhWalV6ZGNzVUMzS25sM05naUdsYzJHSDgySnpic2dTYi1VcFFTMGVWN2JPbGFhSm04Q0xLWkRvV2h6endocGRUNDZNREFfMHF3dmNxeXQxZlU0dGpXVFV1X2ZYWm5QWDJsTG5jZVhoc1V5c2JqdGc4a1REMzQ5WHV3VUp5QnlEZmJsT2E3anFzYi05SFFiejl1eU1fU2xYaE92NzRDQkdVUVVZOWo5Y19tOXFqWE5QUUlfb3hfVkM2MGVYX0dOc2JyeDFtak5NeVlJeWFDMXExZVU4RkxiMHFYRlhuUWFDdGZxSUZGZjFjS3ByUHZwT1FQLVlnWHdvS2swVGNmMG51SnJVa21pdDJqRW5ONGo0SC1HYTFiaUpJdG8tazlzNk9NMEk?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-28T20:43:00.000Z",
-     "seen": "2026-12-28T23:28:18.025Z"
     },
     {
      "title": "بديل يدخل الصورة.. سمير عثمان والغندور على أعتاب الاستقالة من لجنة الحكام",
@@ -3583,6 +3584,16 @@
    "section": "egypt",
    "feed": "اليوم السابع",
    "error": "no items"
+  },
+  {
+   "section": "tech",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "tech",
+   "feed": "عالم التقنية",
+   "error": "The operation was aborted due to timeout"
   }
  ],
  "marketErrors": []
