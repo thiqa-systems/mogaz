@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:07:55.727Z",
+ "updated": "2026-12-28T19:17:55.301Z",
  "minute": [
   "شهدت السوق المصرية تراجعاً في أسعار الذهب وتركيزاً حكومياً على تدبير الاعتمادات للسلع الاستراتيجية ومتابعة سيناريوهات سعر الصرف.",
   "سجلت مبيعات منظومة تداول القطن 1.228 مليون قنطار، وسط إعلان عن خطة لطرح عملة معدنية جديدة في مارس 2027.",
@@ -11,7 +11,9 @@
   "at": "2026-12-28T18:57:56.084Z",
   "model": "gemini-3.8-flash",
   "key": 3,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-28T19:17:55.301Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5449,
-   "change": -1.44,
-   "asOf": "2026-12-28T18:57:57.000Z",
+   "value": 5456,
+   "change": -1.32,
+   "asOf": "2026-12-28T19:08:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6221,
-   "change": -1.44,
-   "asOf": "2026-12-28T18:57:57.000Z",
+   "value": 6229,
+   "change": -1.32,
+   "asOf": "2026-12-28T19:08:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4671,
-   "change": -1.44,
-   "asOf": "2026-12-28T18:57:57.000Z",
+   "value": 4676,
+   "change": -1.32,
+   "asOf": "2026-12-28T19:08:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43594,
-   "change": -1.44,
-   "asOf": "2026-12-28T18:57:57.000Z",
+   "value": 43646,
+   "change": -1.32,
+   "asOf": "2026-12-28T19:08:03.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3598,
-   "change": -1.32,
-   "asOf": "2026-12-28T18:57:57.000Z",
+   "value": 3603,
+   "change": -1.21,
+   "asOf": "2026-12-28T19:08:03.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -83,9 +85,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 57.48,
-   "change": -0.07,
-   "asOf": "2026-12-28T19:05:42.000Z",
+   "value": 57.49,
+   "change": -0.06,
+   "asOf": "2026-12-28T19:10:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -123,9 +125,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 68.78,
-   "change": 0.1,
-   "asOf": "2026-12-28T19:05:42.000Z",
+   "value": 68.79,
+   "change": 0.11,
+   "asOf": "2026-12-28T19:10:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0672,
-   "change": -0.02,
-   "asOf": "2026-12-28T19:07:42.000Z",
+   "value": 1.0675,
+   "change": 0,
+   "asOf": "2026-12-28T19:17:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 87.91,
-   "change": -3.18,
-   "asOf": "2026-12-28T18:57:41.000Z",
+   "value": 88.01,
+   "change": -3.07,
+   "asOf": "2026-12-28T19:08:08.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -165,9 +167,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7410,
-   "change": -0.28,
-   "asOf": "2026-12-28T19:07:52.000Z",
+   "value": 7416,
+   "change": -0.2,
+   "asOf": "2026-12-28T19:18:13.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48421,
-   "change": -1.66,
-   "asOf": "2026-12-28T19:07:57.000Z",
+   "value": 48492,
+   "change": -1.51,
+   "asOf": "2026-12-28T19:18:04.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2698,25 +2700,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "وزير الصحة يكشف خريطة انتشار متحور كورونا الجديد في العالم.. ويوضح دلالة ارتفاع الإصابات",
-     "url": "https://www.elbalad.news/7235393",
+     "title": "افتكروا «خليج الخنازير».. موريس نهرا: عداء الولايات المتحدة لكوبا بدأ منذ انتصار ثورتها عام 1959",
+     "url": "https://www.elbalad.news/7235400",
      "source": "صدى البلد",
-     "time": "2026-12-28T19:06:33.000Z",
-     "seen": "2026-12-28T19:07:55.727Z"
+     "time": "2026-12-28T19:16:38.000Z",
+     "seen": "2026-12-28T19:17:55.301Z"
     },
     {
-     "title": "أحمد موسى: المؤسسات الدولية تتوقع تحسن أداء الاقتصاد المصري في 2027",
-     "url": "https://www.elbalad.news/7235399",
+     "title": "د. سويلم:توظيف تقنيات الذكاء الاصطناعي لدعم الإدارة الذكية للموارد المائية والحفاظ على نهر النيل والمجاري المائية",
+     "url": "https://www.elbalad.news/7235403",
      "source": "صدى البلد",
-     "time": "2026-12-28T19:06:26.000Z",
-     "seen": "2026-12-28T19:07:55.727Z"
+     "time": "2026-12-28T19:14:38.000Z",
+     "seen": "2026-12-28T19:17:55.301Z"
     },
     {
-     "title": "آبار البترول المغلقة تعود إلى الخارطة.. هل تنجح التكنولوجيا في تقليل فاتورة الاستيراد؟",
-     "url": "https://www.elbalad.news/7235395",
+     "title": "اقتصادية النواب توصي بحماية عملاء شركات التمويل الاستهلاكي",
+     "url": "https://www.elbalad.news/7235411",
      "source": "صدى البلد",
-     "time": "2026-12-28T19:05:02.000Z",
-     "seen": "2026-12-28T19:07:55.727Z"
+     "time": "2026-12-28T19:14:06.000Z",
+     "seen": "2026-12-28T19:17:55.301Z"
+    },
+    {
+     "title": "لمدة 4 سنوات.. قرار جديد من مدبولي بشأن مركز التسوية والتحكيم الرياضي",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ORUgxSWhjM2JDQk16SU9QUWE1WlRmOURnay1zanRUVGJFRERLR2ZGYTRUdGZibGxIYXJmdk02ellySmxpamEwSUJlYnFfTTgtN1ZCSFR0NDdQdkczd1dN?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-28T19:09:00.000Z",
+     "seen": "2026-12-28T19:17:55.301Z"
     },
     {
      "title": "بحضور محافظ البنك المركزي.. مدبولي يتابع جهود توفير الاعتمادات المالية لتأمين مخزون السلع الاستراتيجية",
@@ -2789,13 +2798,6 @@
      "source": "جريدة المال",
      "time": "2026-12-28T16:11:46.000Z",
      "seen": "2026-12-28T16:27:29.274Z"
-    },
-    {
-     "title": "رئيس الوزراء يعيد تشكيل مجلس إدارة مركز التسوية والتحكيم الرياضي المصري لمدة 4 سنوات",
-     "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNQ2pjMVR4YzExYVN0YUN2T0RqeFBrNlZnWmt6dHBCaVQ4bUdMQWNyNW1xOUFCaktjb2FtZFpjNjRGbS0weWNSal9YeUhoNW5iU0IyQWFWbllNQUZEUWcxYmg3S0V6YTFseHdqdl9VbmdJU3hRUE9hYVVkdEtFSjNzeUVxdjFkV25idG5zWG5LLVNlaWE1ZHFNQzlSd3NfMUNqQ1UyZmRTVTVrRVVrOUZ6TTctWm16Y3ZjWmpOOWQ1SEx0aTVvQU1lMDVWWVNDSVlZS2pwaW5uNTZsNF9WWmtJYk84VmJRZ0Zwb0JLd3BkRURmQm1ZbVY1OTMtZ2x5T1dQLUVXY01RRmQySTdYRC1NZUZQWi1ma1ZuZmlSWEd3bkhoREpPVkNDclFJWkJINUpMVURCV2ppa252YjlJM2JCRE53UFNkYW5TdFNDaExrSTY1cTNPS2c?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-12-28T16:11:46.000Z",
-     "seen": "2026-12-28T16:17:28.915Z"
     }
    ]
   },
@@ -2803,6 +2805,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "الرئيس الكوبي يؤكد أن بلاده \"لن تهاجم الولايات المتحدة أبداً\"، وترامب يهدد بالمضي \"حتى النهاية\"",
+     "url": "https://www.bbc.com/arabic/articles/c9p882d3d7rko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-28T19:09:25.000Z",
+     "seen": "2026-12-28T08:03:43.189Z"
+    },
     {
      "title": "أسعار الذهب في مصر الآن.. ارتفاع مفاجئ بعيار 21",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10Ry1PV3RLaFJtOVhnMnBNZ0ZtcTFMTjkzbUtwNHhBZDZEdE1BYjM2SnV4RTdoZjg0cUV3UjNaSENTbWZWRm94SjlyVDFBM2k0NlNod2JUR0JOVEFD?oc=5",
@@ -2823,13 +2832,6 @@
      "source": "صدى البلد",
      "time": "2026-12-28T18:56:00.000Z",
      "seen": "2026-12-28T19:07:55.727Z"
-    },
-    {
-     "title": "ترامب يعلن نجاح الضربات على كوبا ويتهم نظامها بالتجسس على الولايات المتحدة",
-     "url": "https://www.bbc.com/arabic/articles/c9p882d3d7rko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-28T18:46:13.000Z",
-     "seen": "2026-12-28T08:03:43.189Z"
     },
     {
      "title": "1.228 مليون قنطار مبيعات منظومة تداول القطن منذ بداية موسم 2026-2027",
@@ -2887,6 +2889,13 @@
      "impact": "يوضح تراجع أسعار الذهب للمستهلكين والمستثمرين حركة السوق الحالية اتخاذ قراراتهم المالية."
     },
     {
+     "title": "استقرار سعر الريال السعودي في ختام تعاملات اليوم 28 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVUY4MGNnZV9KM29LMW9LS0t2TUtaOEFNRmhSLUJ2Rko4NjNaMnVlaHRraW9vOURuWTYyc2YwaURyYXhTUW9Gc0hSYkNuZE5xY29VX21oY083RlBTR2pfZm1nbC01ZEJwYUlkbVEwUjZhQ0xBU21UbG1paGhtdjY5bjBIU19YSUNSSkZsVHhZeUozalRmd1JnRUlRWDZaU2JfWUkxbzFDWVVkUDVWRnVBSENXS3dTMzNFSDJ0cE1RRUh2NERhWE82eUw2VTNSUE5jSW1kbVg1cEY1R0h3UVA0dElLTzJVTUF1Q1pnRzg0RHNxUTVwc2taeHdOZGFTdjNiNEJ5THFBamRfZ0huZmxKZlk4VTlrYU1NWFhpTVdfdXpEMVJUb3lUcnRUaU5mZkxzOHdKMkZrY1pfdGRLUDkxU3pwVWF0SDh3a014ZXhKUjdOclo2QUVmdnpVeVhyUkt0Yk8yMkRKcE1SZXZRckhoRUIyOE5UWVk?oc=5",
+     "source": "بوابة أخبار اليوم الإلكترونية",
+     "time": "2026-12-28T17:48:45.000Z",
+     "seen": "2026-12-28T19:17:55.301Z"
+    },
+    {
      "title": "الحركة العرضية تسيطر على البورصة وسط ترقب عودة السيولة الأجنبية",
      "url": "https://alborsaanews.com/2026/12/28/2016658",
      "source": "البورصة",
@@ -2900,13 +2909,6 @@
      "time": "2026-12-28T17:39:18.000Z",
      "seen": "2026-12-28T17:47:55.367Z",
      "impact": "يعكس أدوات التمويل المتاحة بالعملة الأجنبية والعوائد المقدمة على أذون الخزانة الدولارية في السوق المصري."
-    },
-    {
-     "title": "البرتغال ترفع أسعار الوقود مرتين خلال أسبوع مع زيادة ضريبة الكربون",
-     "url": "https://alborsaanews.com/2026/12/28/2016701",
-     "source": "البورصة",
-     "time": "2026-12-28T17:27:14.000Z",
-     "seen": "2026-12-28T17:27:55.556Z"
     }
    ]
   },
@@ -3238,6 +3240,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "احتجاجات في روما وبرلين تندد بالضربات الأميركية على كوبا",
+     "url": "https://arabic.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
+     "source": "يورونيوز",
+     "time": "2026-12-28T19:11:39.000Z",
+     "seen": "2026-12-28T19:17:55.301Z"
+    },
+    {
      "title": "وزارة الصحة في غزة تُعلن ارتفاع حصيلة القتلى منذ بداية الحرب إلى 75 ألفاً",
      "url": "https://arabic.euronews.com/2026/12/28/gaza-health-ministry-announces-death-toll-has-risen-to-75000-since-the-start-of-the-war",
      "source": "يورونيوز",
@@ -3250,13 +3259,6 @@
      "source": "يورونيوز",
      "time": "2026-12-28T18:59:50.000Z",
      "seen": "2026-12-28T19:07:55.727Z"
-    },
-    {
-     "title": "سلطات بنغلادش تمنع رئيسة الوزراء المخلوعة الشيخة حسينة من العودة إلى البلاد",
-     "url": "https://arabic.euronews.com/2026/12/28/bangladeshi-authorities-bar-ousted-prime-minister-sheikh-hasina-from-returning-to-the-coun",
-     "source": "يورونيوز",
-     "time": "2026-12-28T18:30:33.000Z",
-     "seen": "2026-12-28T18:37:56.046Z"
     },
     {
      "title": "رونالدو يتوج بجائزة \"الأعظم\" ويوجه نداء للسلام",
@@ -3562,6 +3564,21 @@
   {
    "section": "egypt",
    "feed": "اليوم السابع",
+   "error": "no items"
+  },
+  {
+   "section": "citizen",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "realestate",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "tech",
+   "feed": "www.bing.com",
    "error": "no items"
   }
  ],
