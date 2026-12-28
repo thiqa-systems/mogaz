@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:58:18.045Z",
+ "updated": "2026-12-28T22:08:18.028Z",
  "minute": [
   "شملت الأخبار المحلية متابعة تداعيات حادث انهيار عقار في أسيوط وسط استمرار عمليات البحث والإنقاذ.",
   "وعلى الصعيد الاقتصادي، أتاح البنك المركزي أذون خزانة جديدة ودولارية للتداول بالبورصة مع تراجع في أسعار الذهب والدولار.",
@@ -10,7 +10,9 @@
   "at": "2026-12-28T21:47:55.999Z",
   "model": "gemini-3.6-flash",
   "key": 4,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key3: The operation was aborted due to timeout; gemini-3.6-flash key4: The operation was aborted due to timeout; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-28T22:08:18.028Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5463,
-   "change": -1.19,
-   "asOf": "2026-12-28T21:48:08.000Z",
+   "value": 5462,
+   "change": -1.2,
+   "asOf": "2026-12-28T21:59:57.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -41,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6237,
-   "change": -1.19,
-   "asOf": "2026-12-28T21:48:08.000Z",
+   "value": 6236,
+   "change": -1.2,
+   "asOf": "2026-12-28T21:59:57.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4683,
-   "change": -1.19,
-   "asOf": "2026-12-28T21:48:08.000Z",
+   "value": 4682,
+   "change": -1.2,
+   "asOf": "2026-12-28T21:59:57.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43704,
-   "change": -1.19,
-   "asOf": "2026-12-28T21:48:08.000Z",
+   "value": 43698,
+   "change": -1.2,
+   "asOf": "2026-12-28T21:59:57.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -72,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3608,
-   "change": -1.07,
-   "asOf": "2026-12-28T21:48:08.000Z",
+   "value": 3607,
+   "change": -1.09,
+   "asOf": "2026-12-28T21:59:57.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0671,
-   "change": -0.03,
-   "asOf": "2026-12-28T21:57:46.000Z",
+   "value": 1.0672,
+   "change": -0.02,
+   "asOf": "2026-12-28T22:11:46.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.05,
-   "change": -3.03,
-   "asOf": "2026-12-28T21:44:25.000Z",
+   "value": 88.07,
+   "change": -3.01,
+   "asOf": "2026-12-28T21:59:30.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48642,
-   "change": -1.21,
-   "asOf": "2026-12-28T21:58:13.000Z",
+   "value": 48649,
+   "change": -1.19,
+   "asOf": "2026-12-28T22:12:16.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2715,25 +2717,32 @@
    "title": "مصر",
    "items": [
     {
-     "title": "لديه لاعب من طراز أوروبي، وليد صلاح الدين يكشف مكاسب الأهلي بعد الفوز على الاتحاد",
-     "url": "https://www.vetogate.com/5800947",
-     "source": "فيتو",
-     "time": "2026-12-28T22:58:10.000Z",
-     "seen": "2026-12-28T21:58:18.045Z"
+     "title": "سلامة الغذاء تضبط 200 كيلو لانشون فاسدة في الأقصر | صور",
+     "url": "https://www.cairo24.com/2555741",
+     "source": "القاهرة 24",
+     "time": "2026-12-28T23:06:10.000Z",
+     "seen": "2026-12-28T22:08:18.028Z"
     },
     {
-     "title": "قائمة سموحة لمواجهة زد في الدوري المصري غدًا",
-     "url": "https://www.vetogate.com/5800950",
+     "title": "بعد اختفائها من مركز الرؤية بالإسكندرية، ضبط أب اصطحب طفلته عنوة وتسليمها لوالدتها",
+     "url": "https://www.vetogate.com/5800961",
      "source": "فيتو",
-     "time": "2026-12-28T22:57:40.000Z",
-     "seen": "2026-12-28T21:57:55.610Z"
+     "time": "2026-12-28T23:06:01.000Z",
+     "seen": "2026-12-28T22:08:18.028Z"
     },
     {
-     "title": "مطاران أحدهما سوهاج الدولي، كشف هوية فتاتي عصابة تهريب المخدرات وعناصر في الخارج لتوفير المواد الخام وتصنيعها في أكتوبر",
-     "url": "https://www.vetogate.com/5800952",
+     "title": "روتين طبيعي للعناية بالشعر بعد استخدام أدوات التصفيف الحرارية",
+     "url": "https://www.vetogate.com/5800962",
      "source": "فيتو",
-     "time": "2026-12-28T22:57:01.000Z",
-     "seen": "2026-12-28T21:57:55.610Z"
+     "time": "2026-12-28T23:03:46.000Z",
+     "seen": "2026-12-28T22:08:18.028Z"
+    },
+    {
+     "title": "الاقتصاد المصري في 2027 بين فرص التعافي ومخاطر الركود التضخمي، الصناعة والصادرات كلمة السر",
+     "url": "https://www.vetogate.com/5800916",
+     "source": "فيتو",
+     "time": "2026-12-28T23:00:48.000Z",
+     "seen": "2026-12-28T22:08:18.028Z"
     },
     {
      "title": "زراعات وهمية.. الزراعة تكشف تلاعبا في القروض الزراعية وتحيل الوقائع للتحقيق بالفيوم",
@@ -2750,32 +2759,25 @@
      "seen": "2026-12-28T21:57:55.610Z"
     },
     {
-     "title": "الزمالك يعلن توجيه الشكر للمدير التنفيذي للنادي.. واعتماد خطة تسويق عضويات فرعي الزمالك في حدائق أكتوبر وأسيوط الجديدة",
-     "url": "https://www.cairo24.com/2555736",
-     "source": "القاهرة 24",
-     "time": "2026-12-28T22:55:14.000Z",
-     "seen": "2026-12-28T21:57:55.610Z"
+     "title": "دعاء النوم في رجب.. 4 آيات قرآنية تجلب الرزق سريعا بالصباح",
+     "url": "https://www.elbalad.news/7235627",
+     "source": "صدى البلد",
+     "time": "2026-12-28T22:03:56.000Z",
+     "seen": "2026-12-28T22:08:18.028Z"
     },
     {
-     "title": "الأرصاد: ليلة ماطرة على محافظات السواحل ومناطق بالوجه البحري",
-     "url": "https://www.elbalad.news/7235605",
+     "title": "أفضل طريقة لتحديث ios 27.3.1 الجديد على آيفون",
+     "url": "https://www.elbalad.news/7235619",
      "source": "صدى البلد",
-     "time": "2026-12-28T21:57:51.000Z",
-     "seen": "2026-12-28T21:58:18.045Z"
+     "time": "2026-12-28T22:02:21.000Z",
+     "seen": "2026-12-28T22:08:18.028Z"
     },
     {
-     "title": "مفتي الجمهورية يستقبل مفتي الأردن وقاضي قضاة فلسطين بمطار القاهرة الدولي",
-     "url": "https://www.elbalad.news/7235623",
+     "title": "نقيب الفلاحين: الأسمدة المخلوطة لا تحقق نفس فاعلية اليوريا",
+     "url": "https://www.elbalad.news/7235615",
      "source": "صدى البلد",
-     "time": "2026-12-28T21:57:50.000Z",
-     "seen": "2026-12-28T21:58:18.045Z"
-    },
-    {
-     "title": "رئيس اتحاد شركات التأمين: نوفر وثائق للحماية من الهجمات السيبرانية",
-     "url": "https://www.elbalad.news/7235621",
-     "source": "صدى البلد",
-     "time": "2026-12-28T21:57:25.000Z",
-     "seen": "2026-12-28T21:57:55.610Z"
+     "time": "2026-12-28T22:01:47.000Z",
+     "seen": "2026-12-28T22:08:18.028Z"
     },
     {
      "title": "ابنة عبدالمنعم مدبولي تحيي ذكرى ميلاده برسالة مؤثرة: في الجنة يا بابا",
@@ -2819,6 +2821,27 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "ثبات سعر الدولار مقابل الجنيه فى البنوك اليوم الثلاثاء 29 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQQ0FfU3JtS05RZUpab0RlaXhyYlBPUmlOSnpHcUhiRzJfOG9ZcXpvY19nYVl1RFp2bXZTUFlmQU0wYm1TNFZrZU5fRGxZMG9Bdy1IT3ZrQXQxT0x0OUozbU40Z2RNUEVwbUFJay1LNHJILXZlaFpoRnQ5ZUdnVWJTVFpnUldTYWNFVWJtT3VrQmVFODY3Y0RNcE4wUTJQZXhJc01aXzdxNEY5bElncl9MU2c3aDlwREZsLWctVnVyVTdDRWV4VTU3aGZVR0NyMlpRa0E0RUZjS2Z1T04yNnpoLWticERhWE9Ed29vOWhqRXUtT1RENFh5OXlHQU1fbTZZZzI5dEFVWWlGbVhSWlBCdW5oaU1JcXBnMTdsQ1FLT2djUUp0T0MwRVNteFRHenN5cloxRW05cGJMSU1SUURfZHNKdzVpM2xWVUdqSjUzTEJBNG8zV2FZdE8wWlBKTHZrQXFJVEo4Q2l2ZlhhOFVTZlhtOVN6azhPNnF0c1JhYXFBcmRlVlNEWkdLbzNuU1RkLVhNdklEa3BLU3RwOXh1a2hvYnVPaWloSVJyUFRMNVJfVUZOb3ZvMmx0MDl4dEtFdjBCbDF4aDBfTFBBa0RrQjhhU2Npbk40QVE?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-28T22:00:00.000Z",
+     "seen": "2026-12-28T22:08:18.028Z"
+    },
+    {
+     "title": "سعر الذهب عيار 14 اليوم الثلاثاء 29 ديسمبر يصل إلى 3727 جنيهًا",
+     "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxQZktWRTQ4WW45TUpHN3RUbUVNSHFfdDNDXzZXc29uRVg1a0RDbmE4LUI2VjVJV2dfMTFOaDFJTDUyVXZjUlhyWkl1dzVqalc1aUdPQklaN3FvSTZBM2dOUnlpT0pHOTNobmhyNTM1MGJzeFFCdzVwYkxieVJkdEplaEdNckxtdHA1UVVzVllGWjFETUVJbi1Ldk9CbDItNWNXajlEazRwU2czZ290SU5NeFNQajRCRk8zOHZpZXhQNEFOY3k2UnZqNVJWbkVfTnNSS3Fmb3dLNWVDdTZ1TkJNM1NqTWpMd0U3RWcyRHJwaGtsaFFGVklpbnNTazdYNmtudVFqa2JFcGcwRHF5OVBNZkotd05vcUx1c3A5aU9QdWxBakI3SmdSOGZYd19xRmFCOUJIRmVUbnRoT05wWXNfSC1ScllJSG96OE12T2lqZkdrckxXbmhMQVRZZTBYeDQ1ZmtoU0k0WXVnbFJld0N0eWRyVmQyRWVGN2w0RkNxQXZId3VrcGpVZWFsYy1ISmgxV0JtUQ?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-28T22:00:00.000Z",
+     "seen": "2026-12-28T22:08:18.028Z"
+    },
+    {
+     "title": "رسميًا بعد الزيادة الجديدة.. سعر الدولار مقابل الجنيه المصري اليوم الثلاثاء 29 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrR3RJRS0zUzFhOVFTNGhGQjR4UDBUbGhXZUpNa0V5SHBYS24wZ3dwRGduQklKSVMwbmxJOURMUkNLTjV4SG9ZalBRYmQ2VWl0OUt0bU9BYkdYbHh2QjA0?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-28T22:00:00.000Z",
+     "seen": "2026-12-28T22:08:18.028Z"
+    },
     {
      "title": "ارتفاع تكلفة الأموال يضغط على أرباح شركات التمويل غير المصرفى",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SWm1rd050QTIxLUl0Q0FKYVJldF8tRHJ6ZHYxMkNUNDR0WThVYkw2V21COE01UkktXzlZOGJUOEZVYlBuNVJmRXVJWWV6eHpmQU1kVnNn?oc=5",
@@ -2904,29 +2927,6 @@
      "time": "2026-12-28T20:16:00.000Z",
      "seen": "2026-12-28T20:17:55.405Z",
      "impact": "تساعد مقارنة الفروق السعرية للدولار بين البنوك المستثمرين في اختيار جهات التعامل المالي المناسبة."
-    },
-    {
-     "title": "الرئيس الكوبي يؤكد أن بلاده \"لن تهاجم الولايات المتحدة أبداً\"، وترامب يهدد بالمضي \"حتى النهاية\"",
-     "url": "https://www.bbc.com/arabic/articles/c9p882d3d7rko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-28T20:12:12.000Z",
-     "seen": "2026-12-28T08:03:43.189Z"
-    },
-    {
-     "title": "سعر الذهب الآن.. آخر تحديث للمعدن الأصفر في الصاغة",
-     "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxOOGdPVFd0ZTVkZkcxMFJrbHlCd2FtekIyNmhlY1pzQ1RXenZQWkJxNVdDY2NyS085aWNISDRDbVU4ejZORFByb0l5YWpLSHBsYk9aMVlBZ2Noc3J2b1NPeDBrZjlqQTlqSk16blI4eEhKUjVYUmpCNHFXSTFZN1lqTWNfR1F1Y0ZOQVl3LWllUS1fa1Q1cGJNM0gxWmpWSURKZDl6cWZ6d09XQnByVUp0ZFdsSzFVYU1FQnlMYlI4VEROZW9LQ090cWN1LWZDcHZMUTdwejl4WGU1QkpxQWFFY3dHZmRfQVZPeWJlcjhJTVVaemRxeXZLVEY2Z0RjYlVNUklmUTRScjYwT3pHeG16MGp3T1ItQ3lubjdySGlxYnRlSTd3X3BBU0xBN1hoWUpKRGRRVU5VSjJ6X3pEeDRKbS0tTWpfdnVmRFM1a3BqOENuY3FXVmRsLVZBQWlGVVpGb1ZSRGpvTHZScWVtekcwUlhjQlYtbE1JLWpMOHJ3MXlIbHFxYzd1akpESWZGNjQ3SDJyZTZmWUxxUVpM?oc=5",
-     "source": "مبتدا",
-     "time": "2026-12-28T20:05:38.000Z",
-     "seen": "2026-12-28T20:17:55.405Z",
-     "impact": "تهم الراغبين في الشراء أو الادخار لمتابعة أحدث أسعار الذهب في الصاغة."
-    },
-    {
-     "title": "استقرار سعر الدولار مقابل الجنيه لليوم الثانى على التوالى",
-     "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOYTJzQzhTWUZ1dUx5X1VwTF9FVndqSkJMazBacllWUHBpQXpkb3NXbnh4em9Bc0JmZkRibHQ1Y1F6VE11U2EyV3lYT3hKSTY3YmVXcXR6c2tqWEFTajZweV9BcjMwZjQ4ZFAyTVJNSjZNci1ZZmVzRVl2b1NQR0pXTHM3MEpoVEM5UmQ4YkViVllfUVJkYkpjeGdNVTVSOWhYQ0IzdndZVkRfeC05WUhyNDhsZVkydUhnNWtoVTlIV3ZNdlpodnhWYU5nak90TFBMSUVDMHFNZzlrVURNMWVmeWoxN0R4N3ZidEZPOVVnNFdOVk9lQ3BpTm9iM1hGQk9zUHJ6NURnTzV5Sm5xWWNIT29nMS1HRG1LSC1QQVBhdnk5YWhQZHlKNE9LdnFISWFuaDhXZExyNnFoOWZwSHlHbmkwbmJQLUpoc2h5cTFJcXpTZWNYNUZMOHczS0hjNEItYkZITkszdDM0eTNldWN1NFdUQWJ6VEFEQzdZNFNsU1l4T1BEUEpwM29Tckw0azJTWHVOV0pNU1pyUTNJSS1rdl80XzhTcUJJNTlPd0tsbWthb29kR3FDUHJPeEczMW5Ub1FoN1luc2Y0RTJpT01lZ0xDYVhMMXJYalBOaDUyZWV0d0w3QlI0Q3FZbGZod9IB6ANBVV95cUxPQ3k4WmUwbVF0SjVFeFBHTmh5aWh4MFIzUjdRSEtYdEFwNURPSW1wWTNFQWtQWGxPQk1wenlhaFpHUmdiWGNzci1HVHFCa09YYjQ4clFoMzVyek1qSEQzUlRGN2IzZlY3UUljaWFZOGpHTjRWSHFOeEZheEhIMkRUQi1nSkVmUFl3YWdmRFVXQ3NYRkRwVWdiRHNjNndoMTZuNl9NRkpncXYzT29ZMlRBczV6ejlEUzhEQS1zQkNiTlh5OHVkTlNxZmdSaDFLYk9jRnMwTlV0TEVmTWYtNF9UVzJLd1hqS0RPaXd2bEtvRmVWdVE1VXk1MVNpQ0NOZXB2S1k4Z29FTWZPUUViRS0tMG12NkxUamZpakZUQzl2M0FpbzEtcmwzcGVwZS02dXY2UmZ1azZjMlRzWURjUjJfd2dIYllZdHd6c19oVjJGTWZLOUhMMVFFNzdsSHg4UjVkWUluRWs0eDI1YV9oa09lOFZBU2VjVWNlVTgxZEppVzZ2UWIyODluM3ptc1hqazhXRVZuVGkwQlVzb2ZLVzV4Q3ZBTzk3b1J2bDVrSFlIa2h2bjdJc05qZ2JYbFFhN3ZBQ29WZWRxVV9WYUxCOFJWUndWT0NkQnItUTkxX0NfWWdTWmNnSklscQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-28T20:00:00.000Z",
-     "seen": "2026-12-28T20:07:55.300Z",
-     "impact": "يهم المستوردين والمستهلكين لمتابعة استقرار تكلفة الصرف وتأثيرها على أسعار السلع في مصر."
     }
    ]
   },
@@ -3259,6 +3259,27 @@
    "title": "العالم",
    "items": [
     {
+     "title": "تقدّم علمي في فهم آليات تفكك \"المواد الكيميائية الأبدية\".. هل بات التخلص منها ممكناً؟",
+     "url": "https://arabic.euronews.com/2026/12/28/scientific-advances-in-understanding-how-forever-chemicals-break-down-is-it-now-possibl",
+     "source": "يورونيوز",
+     "time": "2026-12-28T22:00:53.000Z",
+     "seen": "2026-12-28T22:08:18.028Z"
+    },
+    {
+     "title": "بعد ضرب كوبا.. ما حدود قدرة الديمقراطيين على \"كبح ترامب\"؟",
+     "url": "https://www.skynewsarabia.com/world/1914276-%D8%B6%D8%B1%D8%A8-%D9%83%D9%88%D8%A8%D8%A7-%D8%AD%D8%AF%D9%88%D8%AF-%D9%82%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86-%D9%83%D8%A8%D8%AD-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-28T22:00:43.000Z",
+     "seen": "2026-12-28T22:08:18.028Z"
+    },
+    {
+     "title": "من أمجاد بيليه وبيكنباور إلى التوقف الثالث.. ماذا حلّ بكوزموس نيويورك؟",
+     "url": "https://www.dw.com/ar/من-أمجاد-بيليه-وبيكنباور-إلى-التوقف-الثالث-ماذا-حلّ-بكوزموس-نيويورك؟/a-80306525?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-28T21:52:00.000Z",
+     "seen": "2026-12-28T22:08:18.028Z"
+    },
+    {
      "title": "هل تشكّل كوبا تهديدا فعليا لقوة عظمى بحجم الولايات المتحدة؟",
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261228-%D9%87%D9%84-%D8%AA%D8%B4%D9%83%D9%91%D9%84-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7-%D9%81%D8%B9%D9%84%D9%8A%D8%A7-%D9%84%D9%82%D9%88%D8%A9-%D8%B9%D8%B8%D9%85%D9%89-%D8%A8%D8%AD%D8%AC%D9%85-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
      "source": "فرانس 24",
@@ -3323,13 +3344,6 @@
      "seen": "2026-12-28T21:47:55.999Z"
     },
     {
-     "title": "عام جديد ومخاوف قديمة.. كيف ينظر الألمان إلى عام 2027؟",
-     "url": "https://www.dw.com/ar/عام-جديد-ومخاوف-قديمة-كيف-ينظر-الألمان-إلى-عام-2027؟/a-80309582?maca=ara-rss-ar-all-1125-rdf",
-     "source": "DW عربية",
-     "time": "2026-12-28T20:32:00.000Z",
-     "seen": "2026-12-28T20:47:55.295Z"
-    },
-    {
      "title": "مجلس الأمن يعقد اجتماعا طارئا بشأن كوبا",
      "url": "https://www.skynewsarabia.com/world/1914271-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%8A%D8%B9%D9%82%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D8%A7-%D8%B7%D8%A7%D8%B1%D8%A6%D8%A7-%D8%A8%D8%B4%D8%A3%D9%86-%D9%83%D9%88%D8%A8%D8%A7",
      "source": "سكاي نيوز عربية",
@@ -3337,25 +3351,11 @@
      "seen": "2026-12-28T20:37:55.859Z"
     },
     {
-     "title": "\"لا أحد يستسلم هنا\".. الرئيس الكوبي من أمام السفارة الأمريكية في هافانا: لن ندخل في حوار تحت الإكراه",
-     "url": "https://arabic.euronews.com/2026/12/28/cuban-president-outside-the-us-embassy-in-havana-no-one-surrenders-here-and-we-will-not",
-     "source": "يورونيوز",
-     "time": "2026-12-28T20:30:03.000Z",
-     "seen": "2026-12-28T20:27:56.075Z"
-    },
-    {
-     "title": "الضربات الأميركية لكوبا تستدعي تحركا روسيا صينيا",
-     "url": "https://www.skynewsarabia.com/world/1914268-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%84%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B3%D8%AA%D8%AF%D8%B9%D9%8A-%D8%AA%D8%AD%D8%B1%D9%83%D8%A7-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%B5%D9%8A%D9%86%D9%8A%D8%A7",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-28T19:43:08.000Z",
-     "seen": "2026-12-28T19:47:55.484Z"
-    },
-    {
-     "title": "إلى أين تتجه التوترات الحدودية بين السودان وإثيوبيا؟",
-     "url": "https://www.bbc.com/arabic/articles/crjww4w7z7e8o?at_medium=RSS&at_campaign=rss",
+     "title": "الرئيس الكوبي يؤكد أن بلاده \"لن تهاجم الولايات المتحدة أبداً\"، وترامب يهدد بالمضي \"حتى النهاية\"",
+     "url": "https://www.bbc.com/arabic/articles/c9p882d3d7rko?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
-     "time": "2026-12-28T19:42:55.000Z",
-     "seen": "2026-12-28T19:47:55.484Z"
+     "time": "2026-12-28T20:12:12.000Z",
+     "seen": "2026-12-28T08:03:43.189Z"
     }
    ]
   },
@@ -3384,6 +3384,13 @@
      "source": "عالم التقنية",
      "time": "2026-12-28T19:56:10.000Z",
      "seen": "2026-12-28T20:27:56.075Z"
+    },
+    {
+     "title": "إلى أين تتجه التوترات الحدودية بين السودان وإثيوبيا؟",
+     "url": "https://www.bbc.com/arabic/articles/crjww4w7z7e8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-28T19:42:55.000Z",
+     "seen": "2026-12-28T19:47:55.484Z"
     },
     {
      "title": "حادث أمني يوقف منصة Ansible Galaxy ولا موعد لعودتها حتى الآن",
@@ -3455,14 +3462,6 @@
      "source": "Masrawy",
      "time": "2026-12-28T14:59:26.000Z",
      "seen": "2026-12-28T20:37:55.859Z"
-    },
-    {
-     "title": "هجوم سيبراني يستولي على 235 مليون دولار عبر استهداف مزود خدمة",
-     "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxPVmlIXzhBWEdvZ0ZDdFEyMktBT0xxaVFIRjhqNno1ajdJcGtwNld3R0lzUjJ5cllweVo5LU9jbU1wVk5vYmptY0VjaHRIaVo1NHBSelQzV25JRFpHTzRRZkgySGtET2w0V29uUnFqZG5yT0lrdG1GWlJNeXBJSVBPcUMyeE9Ra2tVTm5CajV1U1FCZlBPYlRlQ2RLNm1GcU9sRm5URUVGNlR2QXhFUS1DazhVd0lqUmlyTkh0R1Y1d1Y0WWtqQUp5SUctbjJuamtSZUt0RlFHeGhoRzhUMVJ5YzAtNDJvMVpsNWpkU21VRWNQdXFpQnI0d19XbU9TRDBiT095SEdnb3VxQlZIRHhZcnhxOVZ2N3BtOHU1RjhIXzEyeERQZEFjS2M1MzB4Y2poT1RNSENEdTBBaDcyTVNnLW05cnYtUG1qaExZV2tJTEZqWkhpdDBSckxqMDlRX1RNWk00UFo4SlVSS0tsSE5NUThBN2dGSWttV0N2cEI4LTIwQVVCR2hHY083MDdYSzJLdjJ2UldRa0F4aG90cnc5cDRpb0Q3aUp1ZUllQzNIOGdjZ0d0bnBNQTFlZEc3dmh4bS00ZEpRVmt4LW_SAcYDQVVfeXFMTjgwWGVQS1JFaEU0YUxxdHA2bHpTLVEtNEtRSzdzR1dRYXYwMExiczljbzJJNDhkQkh4RktpcGgwblM5LWt2eVFkTXJNTFBsR0ExdU1tOE9jemdsWWFIN05fLXNMSTZnQ2s1ZUtKZXc1U0JERnlWRWJYMTZlUzA2LTdfcnVRSmhnT2RmZC02YU5kVzJvWlQyZ19KR0ZQZkM3X0ZBbFU3OEFBVEJUQ1VYMXhIWlVTRC1HdnpnaUNSNFhxS0o5bVhZOGtKTENJMTNYa2I1aTdXTXNaa0ZyN294TGhMRHMzUy1RRXA4Z0Q1Q3ZSUTRBYUQycHhQc3M5RXhSSlBSMFNxeVdvMUQ4V3hjUy1rdVd3T2lMSC1GRXdyQksxVmR5dGhsWjljVzJITGlpaDhFRWoyS2hGWERDdVE0Y0h4UVJ2TTREMEFqYTNseXlJYVZ3WDZkeXp6UjFkSjYyNlR3Z2FxUlp6WlhGNFFRaGRQay1TaWdlUFg5MWsyb0pMLTNVMzcybVI3bERQSmpnbHlzZFFqa3pvb3hBSHY4VGFGWlgxel82My1wWlZtT29zbHhaY2Nob3JDd2VhZEVySFhpSEFRZw?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-28T14:44:00.000Z",
-     "seen": "2026-12-28T15:37:29.301Z",
-     "impact": "يلفت انتباه أصحاب الأعمال والمستثمرين في مصر إلى أهمية حماية الأنظمة الرقمية لتجنب الخسائر السيبرانية."
     }
    ]
   },
@@ -3527,6 +3526,13 @@
      "seen": "2026-12-28T20:37:55.859Z"
     },
     {
+     "title": "\"بعد شهرين أو ثلاثة\".. رونالدو يتحدث علناً عن اعتزال كرة القدم",
+     "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNNlhSMHdMWmRCVTNIR3A0c19UMHdiWDR6OHZWQU5VN2hVczdRdTRCcnVrZjRmc25wYzdDbjFuT0JZaXk4RmRIYVFRRUVoYkFhdXJOVVRqZ0d4U2pNV3VsNHB0dmpNenFoTmFNTHQxUGpqTmxsbVhNZ3JLZ3FoUmpNblNUUzJVYnpwcGZ2OFh4WU82UTdYb214UUV3cUJCQWpobk40b3F3VGYyT3VjSWhnR2lJSGJHQnRMNDBrZVRUWGpqYjBkRWxjQVMyY2ZMc1YwemRDZy1NNkhTT2VqZ3lfNEQ1SVR6V0xzV28xWE9yNHBqa1h6YnFmNUk2STQwVi1iSl9KWlhMS2RYNWNjRjJrNlR0SGI2ejc5VmFSSUN0VzN1LTR3ZnFhYWZGRUZuSXJBWXEwS21JLTBRNWhYNFltanBCYkl4SVcxWWhIdWN3M3Q2NE5BOE1SM0U1X2tjQ0VJM1RWTXVtbGVFSy00eVNHTTFFRDNtRGlXQ3h5YVR6RGs1YWtmMXdJS1lZRTAzQUQzbVhRTFBHVDRPZ0FnVUp1QWFWcG1YeGRRc3BIdXpXX3ZtUjlIM2hZbzBzTkRZOFNaeXNUUUVfNG0wdkdsb3B0eXBJNnhxNWJMQk1N0gHgA0FVX3lxTE5QY1RYZkwzVFEyTTIzLXVUeXFPVFQ0TWdfSEdYNGp5Ny1YcWk2WDNVbkh5a2trOVF0SkdTekhwblV6WlpEUklkSEkyZ0tEWnl5V2JZZWxkdXAycTVmREZsOENpZXdvUkdZeHg5UGFNaE1DMjFhT0VTQ21icGpsRTMwVVVOQlNPZllnRmVJblBrU3M2MjVFblpsQmN4aFhSZjNPa0xlVGl0X01PaXlOcndyendQblNGWkF6RlZ6ZHowRHczQ3NEemdWY2c1ZWs5d1I0R0x0ZE5KdjJwTEt0V2xkSVUtRlhCU3RsajNxRDNFS0k4TmI1MFVWbURINnhQRGlJclQxd2VEVnMyajhQMzBwVkxLQWJWdG5DT1VIT244NXlla0hEd0NocGZrQWJIQjBjSzVwTV9HYUdBVnRTNEh2TEwxRTgtOHQ5NW9tYlNZQWNyYmszdWhGdVNVbHIzLUFkQTkyWTEwdTNYc1AtY3pXZUZKdHVnb0k4SEVIc18yY0dsOTlTbkhsemZwQnpiY2pOUmQ2S1dDQ1FuU2pROXlVN3ZZSjViVDNPbzlhVFVTbXJYLXpxSE1rUmZHX3UzRThpa1FvRkVadTNPbFQyeU1CUjFCWHFCVGJnTlhzOGNMTQ?oc=5",
+     "source": "العربية",
+     "time": "2026-12-28T17:53:00.000Z",
+     "seen": "2026-12-28T22:08:18.028Z"
+    },
+    {
      "title": "الأهلي المصري يخطف الأضواء من كبار أوروبا",
      "url": "https://www.skynewsarabia.com/sport/1914261-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%AE%D8%B7%D9%81-%D8%A7%D9%84%D8%A3%D8%B6%D9%88%D8%A7%D8%A1-%D9%83%D8%A8%D8%A7%D8%B1-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7",
      "source": "سكاي نيوز عربية",
@@ -3560,13 +3566,6 @@
      "source": "Kooora",
      "time": "2026-12-28T17:09:04.000Z",
      "seen": "2026-12-28T18:27:56.121Z"
-    },
-    {
-     "title": "أفضل ناد تاريخي.. حفل جوائز \"جلوب سوكر\" 2026 أ",
-     "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOV3FlSWxPZFkyN1JiSmxYZ3JoeTlPdjBFb0tmend1eXBxZ08tbEVmV2N5Ylo4c0dNNWN3TTRxXzZ4cDRVUHBCNjVrWkpxdkd1dm1Da0dmX2J3c2JCc0J3Z2pFS0NZZk9USlF5UGlsUU5lajdmdUZGUEE5OGFEczJUbTlwTWdhVUV3Ymg4Z2NobXpfVmhyY05iVnE3S0Q3V3YyMGtLODBjaDNvdGJwOHBsbXQwdWlHbXlwOE9BX3lKNEVMbHc1VTQ3bXZybDhuUmpBZXZnTU1CSHduelVsQ2YzTTdnWXdpVnliMUg0Ynd1U1pJZXlsY3hLd2dDRXZNTG1QTTZKQXNsU3h4c0dKUWNZbUtRbU16dzJnZFVqaTBRd1JZQXJJWm1NUFJ1alA0Tl81Q01HTzN0TDQ4MzE0eW85dWtxbkR3d1phNFpLOWlXNUxCZWI5dTQtcHhkNklLY2VM0gHmAkFVX3lxTE9vc0FCbmtnQXVHWUxJUnpLWjM5VXpiRll6cFJUaDhRSzBLV0J1MERZQWxqUEwwZnFfVzVBcXNqT2VLVG9PN0dONUdJLUg4bkJVS0t2cUFsQVVubXVIUlBHLUpCcEV3bmFCNkJaaWJwTnhkMWFwVUtuU1ZidkNzakh6cVMwOVBNWGNYZ0t0dUExMjMxT3Z2bjdwMXByNWdCckxMWkRnY1FkTldzbU9JVzdiWUdTcTZRbTJVU29tWEF1WkYzdDlWSFBpUUZyeG1acDVRREtfeHZ4X2Fvd01zTGxtdWFRcV9IWE0wUy05SHhET2NEMndOM05UaXhMc2hIbmhzb2dGNFp2MHU3cXM2cDVIV0VscVFFUjZxdXdlN2VSYWtQUFl5aW5uQV9xYlFON2xnV3l4ajgzVTA1UHNFcVgzSHNuVWJJS2RLQzZwYUg0TjhXTlBKN2RETjR2cXJZenkwbnV6bEE?oc=5",
-     "source": "يلاكورة",
-     "time": "2026-12-28T17:06:37.000Z",
-     "seen": "2026-12-28T21:17:55.286Z"
     }
    ],
    "ai": false
@@ -3581,16 +3580,6 @@
   {
    "section": "egypt",
    "feed": "اليوم السابع",
-   "error": "no items"
-  },
-  {
-   "section": "jobs",
-   "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "realestate",
-   "feed": "www.bing.com",
    "error": "no items"
   }
  ],
