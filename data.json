@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:18:17.963Z",
+ "updated": "2026-12-29T01:28:17.450Z",
  "minute": [
   "سجلت أسعار الذهب والدولار في البنوك المصرية مستويات جديدة تزامنا مع متابعة التطورات الاقتصادية.",
   "تواصل فرق الإسعاف والحماية المدنية التعامل مع حادث انهيار عقار في محافظة أسيوط والبحث عن مفقودين تحت الأنقاض.",
@@ -11,7 +11,9 @@
   "at": "2026-12-29T01:08:17.592Z",
   "model": "gemini-3.6-flash",
   "key": 3,
-  "impacts": 8
+  "impacts": 8,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-29T01:28:17.450Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5486,
-   "change": -0.78,
-   "asOf": "2026-12-29T01:08:23.000Z",
+   "value": 5483,
+   "change": -0.83,
+   "asOf": "2026-12-29T01:18:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6263,
-   "change": -0.78,
-   "asOf": "2026-12-29T01:08:23.000Z",
+   "value": 6260,
+   "change": -0.83,
+   "asOf": "2026-12-29T01:18:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4702,
-   "change": -0.78,
-   "asOf": "2026-12-29T01:08:23.000Z",
+   "value": 4699,
+   "change": -0.83,
+   "asOf": "2026-12-29T01:18:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43884,
-   "change": -0.78,
-   "asOf": "2026-12-29T01:08:23.000Z",
+   "value": 43861,
+   "change": -0.83,
+   "asOf": "2026-12-29T01:18:30.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3622,
-   "change": -0.67,
-   "asOf": "2026-12-29T01:08:23.000Z",
+   "value": 3621,
+   "change": -0.72,
+   "asOf": "2026-12-29T01:18:30.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,7 +148,7 @@
    "group": "global",
    "value": 1.0678,
    "change": -0.19,
-   "asOf": "2026-12-29T01:17:44.000Z",
+   "asOf": "2026-12-29T01:28:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.73,
-   "change": -2.28,
-   "asOf": "2026-12-29T01:07:51.000Z",
+   "value": 88.82,
+   "change": -2.18,
+   "asOf": "2026-12-29T01:18:12.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49073,
-   "change": -0.33,
-   "asOf": "2026-12-29T01:18:20.000Z",
+   "value": 48981,
+   "change": -0.52,
+   "asOf": "2026-12-29T01:28:47.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1816,7 +1818,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-29T00:58:17.847Z",
+  "at": "2026-12-29T01:28:17.450Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2719,7 +2721,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-29T00:58:17.847Z",
+   "at": "2026-12-29T01:28:17.450Z",
    "arabic": 53,
    "total": 205,
    "errors": []
@@ -2730,6 +2732,34 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "مائة عام من النغم... اليوم دار الكتب والوثائق تحتفي بأم كلثوم",
+     "url": "https://www.cairo24.com/2555801",
+     "source": "القاهرة 24",
+     "time": "2026-12-29T02:27:39.000Z",
+     "seen": "2026-12-29T01:28:17.450Z"
+    },
+    {
+     "title": "وفاة زوجة كينيونيس مهاجم نادي القادسية السعودي بشكل مفاجئ",
+     "url": "https://www.vetogate.com/5801018",
+     "source": "فيتو",
+     "time": "2026-12-29T02:26:33.000Z",
+     "seen": "2026-12-29T01:28:17.450Z"
+    },
+    {
+     "title": "مبرر ترامب لضرب كوبا.. مسيّرة \"عاجزة\" سعرها 40 دولارًا",
+     "url": "https://www.cairo24.com/2555800",
+     "source": "القاهرة 24",
+     "time": "2026-12-29T02:22:49.000Z",
+     "seen": "2026-12-29T01:28:17.450Z"
+    },
+    {
+     "title": "شبورة وأمطار تصل إلى القاهرة ومفاجأة عن الحرارة، الأرصاد تحذر من طقس اليوم",
+     "url": "https://www.vetogate.com/5800964",
+     "source": "فيتو",
+     "time": "2026-12-29T02:20:13.000Z",
+     "seen": "2026-12-29T01:28:17.450Z"
+    },
     {
      "title": "اليوم.. فصل التيار الكهربائي عن 4 مناطق بمدينة نجع حمادي في قنا",
      "url": "https://www.cairo24.com/2555744",
@@ -2745,32 +2775,11 @@
      "seen": "2026-12-29T01:18:17.963Z"
     },
     {
-     "title": "استقرار أسعار الريال السعودي في البنوك اليوم الثلاثاء 29 ديسمبر 2026",
-     "url": "https://www.cairo24.com/2555423",
-     "source": "القاهرة 24",
-     "time": "2026-12-29T02:13:13.000Z",
-     "seen": "2026-12-29T01:18:17.963Z"
-    },
-    {
-     "title": "أمام أنظار كريستيانو ومبابي وأباطرة العالم.. الأهلي يفرض اسم مصر على مسرح كرة القدم العالمية",
-     "url": "https://www.cairo24.com/2555715",
-     "source": "القاهرة 24",
-     "time": "2026-12-29T02:12:31.000Z",
-     "seen": "2026-12-29T01:18:17.963Z"
-    },
-    {
-     "title": "الجيش الأمريكي: تدمير قارب إيراني حاول زرع ألغام في مضيق هرمز",
-     "url": "https://www.vetogate.com/5801014",
-     "source": "فيتو",
-     "time": "2026-12-29T02:03:54.000Z",
-     "seen": "2026-12-29T01:08:17.592Z"
-    },
-    {
-     "title": "خطوة مفاجئة من أرسنال بشأن التعاقد مع فينيسيوس في يناير",
-     "url": "https://www.vetogate.com/5800989",
-     "source": "فيتو",
-     "time": "2026-12-29T01:50:52.000Z",
-     "seen": "2026-12-29T00:58:17.847Z"
+     "title": "صبري فواز يحتفي بعبد الفتاح مصطفى وعبد الرحيم منصور: شعرهم مشاهد وسيناريوهات مرسومة",
+     "url": "https://www.elbalad.news/7235646",
+     "source": "صدى البلد",
+     "time": "2026-12-29T01:18:08.000Z",
+     "seen": "2026-12-29T01:28:17.450Z"
     },
     {
      "title": "تحليل دم يكشف سرطان الثدي المبكر بدقة 95% ويتنبأ بانتكاسة.. ما القصة؟",
@@ -2784,13 +2793,6 @@
      "url": "https://www.elbalad.news/7235624",
      "source": "صدى البلد",
      "time": "2026-12-29T01:14:52.000Z",
-     "seen": "2026-12-29T01:18:17.963Z"
-    },
-    {
-     "title": "علاء الزهيري: شركات التأمين جمعت 124 مليار جنيه أقساطًا وسددت 60 مليارًا تعويضات",
-     "url": "https://www.elbalad.news/7235618",
-     "source": "صدى البلد",
-     "time": "2026-12-29T01:09:55.000Z",
      "seen": "2026-12-29T01:18:17.963Z"
     },
     {
@@ -2865,11 +2867,17 @@
     },
     {
      "title": "أسعار الدولار تحت سقف الـ54 جنيها فى البنوك اليوم الثلاثاء",
-     "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxQaGhrOUU0a2hkc2Y2cUpKOVpOUTNXNHV5c2NZR3pwVkFQc3JhM05lOGIzOFNnQnM0eUJlelFoV2RDZ1duZk5YZUlWckdsYndZTXhsZkNIaVZ3NllXT1pUd0doU3FodlRKMERzWWFNSVFrMW1HMm1uRHUwSVJ0OFk5QUNHaGU1SGtxNm45cTU0TzBDbVg4RDRHcE1CZlZSdWFhT3laZEtweWxBLW9IT2N4NVFjc21URnMzZ1h4dUgwM3lvWjE2ZFZMamdhYUswaWRaamtwdWZQM3htYjR4Wlp6ckxwa09QUnVVdk9yWHJKbko2V294NGxzN1VOY2ZpUU9uTGZIVktGSUw0b01CMW8tQ0Q4ZnIwcUxEVjV3Z1hmMXdxaWN3aGZMQjBWNmN6WWFSVG8tbG5Rd3ZwUWpQRlhKcnIzakJQMUdhSjl6b3ROTThMMGZXeFZyVHY4Q3BJOHFxcWRmRk9tLTlWbnI0Vkl5UFFsLUN3MUZJV0NWNDVOazRiU3JWS2ZQTTNTcEVZSlNQVDRDTGlVSFhia3VKcGpaaEIwb2xVWDI2TF9BRm9mS0J2TFBFR3VtdC1XcWxuNFpHY0NVN2JpY21nY1I5YUJWQllqMHlReThab0oxQngyWkxuUdIB3ANBVV95cUxNOTg2dHZSVWsyRVU2VWNNZHE2TlJFWlRyWDVlQy1qN0E0Ul85WkYyZnVoUzRCZHF1OFAzZGUxV3NTdWNJT2NLRFVaMk14YVlKRF83bnZqUjU0TmV1MXFrR24tTjg5Y1ZZWTd5Q3ZfMzI3eUxid29yRGRyT2RGQ0FyQUZXQTlKclY4Qm43bmYzUnZ0SUJLWVFlNFZCY21pbzR5QmZlekRSYWlrelRXdWtTbFkxcjliTC1KbEp0VmdMUzFwcnBLVklrVWY4WUo1SmM1V1pSdTBGRnVwUERxMlgxWVR3QjJXdE95WWczVVdSUXptYUN1Uk5lRUp0SUxhbE9EWkZpQnlBZW40UVo5ZHhQLTRvNV9VMktWbTAtUzRfeXljTVJHSTNIaWFEbTdwMnFjdGYySzFIMzFmSk1FUnd1aVFvYTcwcHZGZU1mR214NzY0WEp3YTRfOUs0N1dtZ2JmSGlyNUF3R2tBemQ1WjNBVEZkc3RXQjVSN01vMDE2VUNndGpiVGthbDJoQy1QckhyX3V5YkNqSVFVdDlWU0Nsemp5V04yZHVHRzJNV1g2SHJvUk9OYjlDZ2NDMnVFSmQyRmZRcDRyODVJN044Um1LVWxGUWpsYTFUNkY4eQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxNOTg2dHZSVWsyRVU2VWNNZHE2TlJFWlRyWDVlQy1qN0E0Ul85WkYyZnVoUzRCZHF1OFAzZGUxV3NTdWNJT2NLRFVaMk14YVlKRF83bnZqUjU0TmV1MXFrR24tTjg5Y1ZZWTd5Q3ZfMzI3eUxid29yRGRyT2RGQ0FyQUZXQTlKclY4Qm43bmYzUnZ0SUJLWVFlNFZCY21pbzR5QmZlekRSYWlrelRXdWtTbFkxcjliTC1KbEp0VmdMUzFwcnBLVklrVWY4WUo1SmM1V1pSdTBGRnVwUERxMlgxWVR3QjJXdE95WWczVVdSUXptYUN1Uk5lRUp0SUxhbE9EWkZpQnlBZW40UVo5ZHhQLTRvNV9VMktWbTAtUzRfeXljTVJHSTNIaWFEbTdwMnFjdGYySzFIMzFmSk1FUnd1aVFvYTcwcHZGZU1mR214NzY0WEp3YTRfOUs0N1dtZ2JmSGlyNUF3R2tBemQ1WjNBVEZkc3RXQjVSN01vMDE2VUNndGpiVGthbDJoQy1QckhyX3V5YkNqSVFVdDlWU0Nsemp5V04yZHVHRzJNV1g2SHJvUk9OYjlDZ2NDMnVFSmQyRmZRcDRyODVJN044Um1LVWxGUWpsYTFUNkY4edIB3ANBVV95cUxNOTg2dHZSVWsyRVU2VWNNZHE2TlJFWlRyWDVlQy1qN0E0Ul85WkYyZnVoUzRCZHF1OFAzZGUxV3NTdWNJT2NLRFVaMk14YVlKRF83bnZqUjU0TmV1MXFrR24tTjg5Y1ZZWTd5Q3ZfMzI3eUxid29yRGRyT2RGQ0FyQUZXQTlKclY4Qm43bmYzUnZ0SUJLWVFlNFZCY21pbzR5QmZlekRSYWlrelRXdWtTbFkxcjliTC1KbEp0VmdMUzFwcnBLVklrVWY4WUo1SmM1V1pSdTBGRnVwUERxMlgxWVR3QjJXdE95WWczVVdSUXptYUN1Uk5lRUp0SUxhbE9EWkZpQnlBZW40UVo5ZHhQLTRvNV9VMktWbTAtUzRfeXljTVJHSTNIaWFEbTdwMnFjdGYySzFIMzFmSk1FUnd1aVFvYTcwcHZGZU1mR214NzY0WEp3YTRfOUs0N1dtZ2JmSGlyNUF3R2tBemQ1WjNBVEZkc3RXQjVSN01vMDE2VUNndGpiVGthbDJoQy1QckhyX3V5YkNqSVFVdDlWU0Nsemp5V04yZHVHRzJNV1g2SHJvUk9OYjlDZ2NDMnVFSmQyRmZRcDRyODVJN044Um1LVWxGUWpsYTFUNkY4eQ?oc=5",
      "source": "اليوم السابع",
-     "time": "2026-12-29T00:00:00.000Z",
-     "seen": "2026-12-29T00:08:18.162Z",
-     "impact": "تداول الدولار تحت مستوى 54 جنيها بالبنوك يؤثر مباشرة على تكاليف الاستيراد وأسعار السلع بالأسواق المصرية."
+     "time": "2026-12-29T00:03:23.000Z",
+     "seen": "2026-12-29T01:28:17.450Z"
+    },
+    {
+     "title": "مصر تطرح أذون خزانة لأجل عام قيمتها 750 مليون دولار",
+     "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQVFRic3pmMmNjbldZUV9oQUZvRVk0X1dLcHY1ME9TQVZTZXZ3czkyRUZmUE55ak9CZGVIakdybC11dThWb0d6QTNrd2J5dDYxcVA3WW8tc3VYcTd0S0x4NWJQY190WUozMUVjUXlfQWFzN0J5b3hCcFFtNHFTck44YUlXeXdDQlplUVkzTy1GMDR4ZmZpTjJnR0wwZjlRaVlmUUo1bnNjbGxOcUNXaDVNMXl0OWptTXFLY0c2NkhBeVViWm9aemhGS3AyQ1BLQkJST19iajhVckM3WF9fd2VlZTQ2WUFzbjVHcHI2dDVtbTU3QmE1eXJVLUpCSVZlaEp5LW9DRnBZa2ltQjJBZlBOUUlBc0VmTGhVUUVaVGwwZXl4RG1FWHY0ZERkb0Izd043NG1UbGYtcDYzSHFoSU9jZTg4OTkxSDhqRkUwUk5SVkFmR0JKRVhzRmszYlRTVFhjS3p3UHViNXM4Ym1ZODZmUWphS0R2RjJfRmZESUJpOVBJTjI4MjJPRUhMMkRBWG44WDJLTVYwS2ZxMFplWFpwWERTNWFmQUZOUl9UR0ctZXrSAbYDQVVfeXFMUDVWVlA3dHFSTWdkcVFELW1nMHJfeEtFbXBILWpwWDFZd1Ayb3VNeFpKMzdqaFZvTGh6MFRGZERUc3lKUVNISkVtdXQtZWNPWDFBRWVNc2lHZG9kVWFPTVkwcnQ4SGJzSE5FclpjNmdSOHFleGJ2YldlZzRfb2Vobk5oNlo5WDlhTUpLdXByaGwwdDVvYmQ2TEtoRmhKb1hKZV9nSEQ4VEJ5cEFDU3N6Wkh4c0tIZlNiaTZ3THR6dE5zQUUxOUlzakFYS2F0N2pUdEtKX05WYjE3aWtaUzItbEJJT2tQX3BsdjVsZFg3Szc0dnVFWHk1Ym1lX0YtamZ0NFdZc0VOcExfR2VmMFdRUmtsTWNXQjlNb3I5WDhWVW5qVkxsY09TblpkR3l5TjRqQTFkU3MwN0M1cUN5ME01VG95clhKV2dYN3NpQ0VCZDZwME90NThkWERVY0dIbEx6am1XMVVBWHVSa3B6Y2pjV0xybS1DZkRWLWNiVGpOUzJwTmNVLUlkSG5JdEdfck5XeF90eU1EWi1YblFhcWZKSUc5cDJJU1lOcWwyOWRWUjl0ZGRLcGRn?oc=5",
+     "source": "العربية",
+     "time": "2026-12-29T00:00:03.000Z",
+     "seen": "2026-12-29T01:28:17.450Z"
     },
     {
      "title": "الجنيه الذهب اليوم الثلاثاء فى مصر يصل لـ44760 جنيهًا",
@@ -2928,14 +2936,6 @@
      "source": "جريدة البورصة",
      "time": "2026-12-28T21:56:23.000Z",
      "seen": "2026-12-28T21:57:55.610Z"
-    },
-    {
-     "title": "​ إتاحة تداول إصدار جديد من أذون الخزانة المصرية بالبورصة غداً",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1paS1YNlp4Z3FIaXljLVhTajNNcFJKekRsXzhFVU90QTBkZUpKUGQ2NXl2NEY1WWkzVWlMYmw0bHo2X015dkplSDl6cVhidGxya2dDVGtn?oc=5",
-     "source": "بوابة الأهرام",
-     "time": "2026-12-28T21:32:00.000Z",
-     "seen": "2026-12-28T21:37:55.628Z",
-     "impact": "تتيح للمستثمرين والأفراد خيارات أدوات دين جديدة للتداول المباشر عبر البورصة المصرية."
     }
    ]
   },
@@ -3267,6 +3267,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "إيران تؤكد تلقي رسالة أمريكية للتفاوض.. والجيش اللبناني يرجح حريقا وراء انفجارات بيروت",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261229-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87",
+     "source": "فرانس 24",
+     "time": "2026-12-29T01:22:42.000Z",
+     "seen": "2026-12-29T01:28:17.450Z"
+    },
+    {
      "title": "هل تستطيع كوبا الرد على الضربات الأميركية؟",
      "url": "https://www.skynewsarabia.com/world/1914167-%D8%AA%D8%B3%D8%AA%D8%B7%D9%8A%D8%B9-%D9%83%D9%88%D8%A8%D8%A7-%D8%A7%D9%84%D8%B1%D8%AF-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9",
      "source": "سكاي نيوز عربية",
@@ -3300,13 +3307,6 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-28T23:03:31.000Z",
      "seen": "2026-12-29T00:38:17.589Z"
-    },
-    {
-     "title": "غزة: 75 ألف قتيل منذ اندلاع الحرب واستمرار الضربات الإسرائيلية رغم اتفاق وقف إطلاق النار",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261228-%D8%BA%D8%B2%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-75-%D8%A3%D9%84%D9%81-%D9%82%D8%AA%D9%8A%D9%84-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%88%D9%82%D9%81-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1",
-     "source": "فرانس 24",
-     "time": "2026-12-28T22:30:41.000Z",
-     "seen": "2026-12-28T23:28:18.025Z"
     },
     {
      "title": "ألمانيا.. ضبط متفجرات في شقة بجوار ملابس رضيع يشعل جدل الألعاب النارية",
@@ -3397,7 +3397,7 @@
      "title": "روبوت لإنعاش القلب... ينفّذ ضغطات الصدر لمدة 45 دقيقة دون توقف",
      "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxNb3IzQ1NiNUplLUhYUWhMVTM2aEUwbE5rVnhFRkhSSDExNmVfMVZ6SVY1bWFZQjRydmNGekp0LTc2anJ5QUEwa2ZmWGpVX21YWllzQUo0R2ZTYzNkOW82SXZEdS1Na0llZXhyUVp6bXZqRDBmS05KSkZWdjlYdVVpY0Fxc1pnc1lNQUtDeGRBc2wtbmR1Yy1iTUR0ODVvUnowYXpXaDU0dUJveThLTmhVVzlkaDdKYzJzbFRGalRPZ1NzMHVWQkZ0UkxTV0REN2xOenVManRVSE5Dc29lX0hTRTFlZXcwam55RGx4MFhOOTZScWtVQ1JocWFrX3BsaHdURnZtQ3J0Q3ZBcmFQa0dTUUg0VGFscy13R19nakdUWFl4eEs5YkMzLTA0Y3NBbWJ1RVMwN3FfRTMwVFNtdXNTZzJZZjRyamllVWp5eDdueGJtdkI4ZnRKOGZNZnRpb3J0eXVfSnVXSXFtallia3BKZlRSNjNORTAwdGEwQ1BMT0VmU1lPeE9yZjNJV0dvUEJmcGhpdkE4aWVZQk9uc2FoMEc5Q043Ukk1M0Z4VnZON1hERlAyMjdkZzF1VndCbEdlNlJiN3RzV2F6US1NakdweGNvQnRvTkh1ckF3Ri1rSGFSRlpoY1JBVzNiVWJvWkg1VzNOdF9lSTh6alk5emMzMEVwcGFRMXROZzhfS09PNTJnUQ?oc=5",
      "source": "الشرق الأوسط",
-     "time": "2026-12-28T22:09:18.000Z",
+     "time": "2026-12-28T22:53:59.000Z",
      "seen": "2026-12-28T22:28:17.746Z",
      "impact": "ابتكار روبوتات إنعاش القلب يمثل تطورا في التكنولوجيا الطبية يعزز جودة خدمات الطوارئ في المؤسسات الصحية."
     },
@@ -3490,10 +3490,10 @@
     },
     {
      "title": "موعد مباراة الأهلى القادمة بعد ثلاثية الاتحاد السكندرى فى الدورى",
-     "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxQT1VubUZ5bXIxUlJ4MmdUVDZQX1NNUjdoTXA4cUNqa1ZMM1gzMnRwQWxudWFJdkV5MmxBdUl6Nm1wS0ZtT0ZwYXgzZGdoelRJaElwb1E4amNyOVhiN25mZXNQY1RuMDk1Q3JZQmhqUXNIbmE1YWpiTExiN2MxTXE1TDJhc3k5NUhGX2tEWTVkU0M3Sk9yYXZuRUk2OHJKcm9ZMWZIMFlSUlFpTmZFUEVxdWVYVlN6NEhucXNtRGl5QnFqNmZmTzRwSHg1WFBLUW0ybUZoYjhFSS1pZU8wNjNYXzZMeTFtMks4M0Izc09YRk5zMGhBVHl2U0xaaEM0eTBGSEJXMmZRVHZHeEFJeHNQc3RSWXZlTjBFRWJMV045X1dTR3lPSVhkUEZpTlJuRGVZRkVNMUF3d2RIWHU1bkw2S0dCbHRjR29aSHBjR3RWUzhXd1RCaFlLeDJ4X29zMFBLMU1YLTVxWFNvVzhDaWl3ZWtIWDBHQTBtS21fNXFJYXI4VnFJci10eHJZMDlPOXJPTGNOZEs0S1R6R3FWQTdSNkpKOFdWWlhiWC1SaHZuaWt3WVdmMDF0SzhNYmhxTjBqb3lLbEFDMmV4YjFTS0p0UkpSaDNDY0E4RGwwUXNLblN0VjZXSTd3ZF9mT3pwRlBZQnYzYWgwWWJVOGZQZEFrRHNCYU5WVEstUGNXV1JqWEYzM0k2MlVvWmpGLVlKRVE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxQT1VubUZ5bXIxUlJ4MmdUVDZQX1NNUjdoTXA4cUNqa1ZMM1gzMnRwQWxudWFJdkV5MmxBdUl6Nm1wS0ZtT0ZwYXgzZGdoelRJaElwb1E4amNyOVhiN25mZXNQY1RuMDk1Q3JZQmhqUXNIbmE1YWpiTExiN2MxTXE1TDJhc3k5NUhGX2tEWTVkU0M3Sk9yYXZuRUk2OHJKcm9ZMWZIMFlSUlFpTmZFUEVxdWVYVlN6NEhucXNtRGl5QnFqNmZmTzRwSHg1WFBLUW0ybUZoYjhFSS1pZU8wNjNYXzZMeTFtMks4M0Izc09YRk5zMGhBVHl2U0xaaEM0eTBGSEJXMmZRVHZHeEFJeHNQc3RSWXZlTjBFRWJMV045X1dTR3lPSVhkUEZpTlJuRGVZRkVNMUF3d2RIWHU1bkw2S0dCbHRjR29aSHBjR3RWUzhXd1RCaFlLeDJ4X29zMFBLMU1YLTVxWFNvVzhDaWl3ZWtIWDBHQTBtS21fNXFJYXI4VnFJci10eHJZMDlPOXJPTGNOZEs0S1R6R3FWQTdSNkpKOFdWWlhiWC1SaHZuaWt3WVdmMDF0SzhNYmhxTjBqb3lLbEFDMmV4YjFTS0p0UkpSaDNDY0E4RGwwUXNLblN0VjZXSTd3ZF9mT3pwRlBZQnYzYWgwWWJVOGZQZEFrRHNCYU5WVEstUGNXV1JqWEYzM0k2MlVvWmpGLVlKRVHSAZoEQVVfeXFMTTBuaDdrZk1qUGdYaEZreUZRMHA0bEZPR3UxSUhndFFrN3dDU1NiNjFtWER4cHpPSzBIV3RnWXMxeVVvQ3NCUGRDRW5SRWJqVHE3RGx4WFRsNVFveldpT05sdDZGWU5DVFlHcUJIZUdpdVVRbk1XXzNfakVGQzBCTTZvVkU4U1hPZ01nOGhJazVxZEJrTlN5M1NCUnJkSFZLMWF5Z3kybmIycEpQeVJsNm1JdGowcHdkUXFDV1ExMnh2R2gwZ04tOFVRenlPZ3JObUMxTGpvUWRPa2tEdmVZbVR3cDJ4dGtLamk0RlpGMDVXYllVdHMtYk9qdkVzd0lzWXc4ZUZ4N2RuWWJ4THhJVTFFeFQyWEVQQW5hZ0tLTDZWNWM3TzBnaWFuMF9ESUVKbUxDWmhVWDhDS0pzTDhPdHZGcWswRFRxVk16MlBzT1Y1VFpmYXNOd19CZlBpb05YU2JUalBnUXdIMlFmS1N6d0xseXBfWF9obUZYTVpTQUNBU3dFVlU5cnJKWWU5dDRhUC1KQzZubkFSSjZ1bTlVQThId0VSd3VDYnR3c0FGN050VmdqeDhUZlVNWTE3MExoeENVMHZDNDkzbFQxS3QzWWNfZy02YXNqR09ZS2hxT29ldGc2NFpseG04MjNpT1NTczRKdnl1R0I0eTBubGIwTE1lc1dOdDYxclJUY1NMbHdiTFMwMVhOaUJlZw?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-28T22:12:00.000Z",
-     "seen": "2026-12-28T23:38:17.322Z"
+     "seen": "2026-12-29T01:28:17.450Z"
     },
     {
      "title": "أخبار | أفشة: لم أتخيل أبدا شعور ارتداء شارة قيادة الأهلي",
@@ -3592,6 +3592,21 @@
   {
    "section": "egypt",
    "feed": "اليوم السابع",
+   "error": "no items"
+  },
+  {
+   "section": "citizen",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "citizen",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "sports",
+   "feed": "www.bing.com",
    "error": "no items"
   }
  ],
