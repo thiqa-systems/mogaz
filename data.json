@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:58:17.711Z",
+ "updated": "2026-12-29T02:08:17.920Z",
  "minute": [
   "متابعة ميدانية في مصر لحادث انهيار عقار بأسيوط وتوجيهات بإخلاء المباني المجاورة ومتابعة جهود الإغاثة.",
   "شهدت الأسواق المصرية تبايناً في أسعار بعض السلع الغذائية مع استقرار الدولار بالبنوك وتسجيل الذهب عيار 21 نحو 5595 جنيهاً.",
@@ -10,7 +10,9 @@
   "at": "2026-12-29T01:48:17.940Z",
   "model": "gemini-3.6-flash",
   "key": 3,
-  "impacts": 7
+  "impacts": 7,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: The operation was aborted due to timeout; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-29T02:08:17.920Z"
  },
  "markets": [
   {
@@ -30,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5480,
-   "change": -0.87,
-   "asOf": "2026-12-29T01:48:22.000Z",
+   "value": 5481,
+   "change": 0.35,
+   "asOf": "2026-12-29T02:00:13.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,8 +44,8 @@
    "group": "gold",
    "home": true,
    "value": 6257,
-   "change": -0.87,
-   "asOf": "2026-12-29T01:48:22.000Z",
+   "change": 0.35,
+   "asOf": "2026-12-29T02:00:13.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -51,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4697,
-   "change": -0.87,
-   "asOf": "2026-12-29T01:48:22.000Z",
+   "value": 4698,
+   "change": 0.35,
+   "asOf": "2026-12-29T02:00:13.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -61,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43840,
-   "change": -0.87,
-   "asOf": "2026-12-29T01:48:22.000Z",
+   "value": 43846,
+   "change": 0.35,
+   "asOf": "2026-12-29T02:00:13.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,8 +75,8 @@
    "group": "gold",
    "home": true,
    "value": 3619,
-   "change": -0.77,
-   "asOf": "2026-12-29T01:48:22.000Z",
+   "change": 0.45,
+   "asOf": "2026-12-29T02:00:13.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -82,9 +84,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 57.52,
-   "change": -0.29,
-   "asOf": "2026-12-29T01:55:45.000Z",
+   "value": 57.53,
+   "change": -0.28,
+   "asOf": "2026-12-29T02:05:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -122,9 +124,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 68.89,
-   "change": 0,
-   "asOf": "2026-12-29T01:55:45.000Z",
+   "value": 68.88,
+   "change": -0.02,
+   "asOf": "2026-12-29T02:05:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -145,7 +147,7 @@
    "group": "global",
    "value": 1.068,
    "change": -0.17,
-   "asOf": "2026-12-29T01:57:45.000Z",
+   "asOf": "2026-12-29T02:09:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -154,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.57,
-   "change": -2.46,
-   "asOf": "2026-12-29T01:47:22.000Z",
+   "value": 88.61,
+   "change": -1.71,
+   "asOf": "2026-12-29T01:58:32.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48993,
-   "change": -0.5,
-   "asOf": "2026-12-29T01:58:09.000Z",
+   "value": 48654,
+   "change": -1.18,
+   "asOf": "2026-12-29T02:10:17.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2730,6 +2732,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "على طريقة أحداث فيلم \"التعويذة\"، حرائق غامضة تطارد أسرة داخل منزلها بالشرقية (صور)",
+     "url": "https://www.vetogate.com/5800998",
+     "source": "فيتو",
+     "time": "2026-12-29T03:05:15.000Z",
+     "seen": "2026-12-29T02:08:17.920Z"
+    },
+    {
      "title": "نقيب الفنانين بالمغرب لـ\"فيتو\" بعد التحقيق مع جنات: ننتظر بعض المعطيات لكي نتخذ قرارا بشأنها",
      "url": "https://www.vetogate.com/5801020",
      "source": "فيتو",
@@ -2758,13 +2767,6 @@
      "seen": "2026-12-29T01:48:17.940Z"
     },
     {
-     "title": "أنواع الدوخة وأسباب الإصابة بها",
-     "url": "https://www.vetogate.com/5800995",
-     "source": "فيتو",
-     "time": "2026-12-29T02:39:58.000Z",
-     "seen": "2026-12-29T01:48:17.940Z"
-    },
-    {
      "title": "محافظ أسيوط: تشكيل لجنة هندسية لمعاينة المنزل المنهار والعقارات المجاورة وإخلائها احترازيًا",
      "url": "https://www.cairo24.com/2555803",
      "source": "القاهرة 24",
@@ -2772,25 +2774,25 @@
      "seen": "2026-12-29T01:38:18.250Z"
     },
     {
-     "title": "خبير عالمي: توطين التكنولوجيا والسيادة الرقمية ركيزتان لبناء مستقبل الذكاء الاصطناعي",
-     "url": "https://www.elbalad.news/7227818",
+     "title": "اتحاد شركات التأمين: التأمين الإجباري على السيارات يغطي الوفاة والإصابات",
+     "url": "https://www.elbalad.news/7235641",
      "source": "صدى البلد",
-     "time": "2026-12-29T01:56:01.000Z",
-     "seen": "2026-12-29T01:58:17.711Z"
+     "time": "2026-12-29T02:06:45.000Z",
+     "seen": "2026-12-29T02:08:17.920Z"
     },
     {
-     "title": "مبادرة جديدة لدعم المشروعات الصغيرة وتعزيز فرص رواد الأعمال في مصر..تفاصيل",
-     "url": "https://www.elbalad.news/7235689",
+     "title": "احذر ظهور بقع بيضاء على اللسان.. ماذا تكشف؟",
+     "url": "https://www.elbalad.news/7235714",
      "source": "صدى البلد",
-     "time": "2026-12-29T01:55:11.000Z",
-     "seen": "2026-12-29T01:58:17.711Z"
+     "time": "2026-12-29T02:00:00.000Z",
+     "seen": "2026-12-29T02:08:17.920Z"
     },
     {
-     "title": "صبري فواز: الثقافة أمن قومي.. والتعليم الحقيقي ومواجهة الاستقطاب طريق علاج المجتمع",
-     "url": "https://www.elbalad.news/7235664",
+     "title": "واحدة من أفضل مبارياته.. إبراهيم فايق يتغنى بمستوى زيزو مع الأهلي",
+     "url": "https://www.elbalad.news/7235693",
      "source": "صدى البلد",
-     "time": "2026-12-29T01:54:33.000Z",
-     "seen": "2026-12-29T01:58:17.711Z"
+     "time": "2026-12-29T02:00:00.000Z",
+     "seen": "2026-12-29T02:08:17.920Z"
     },
     {
      "title": "وزير الاستثمار يستعرض سياسات تيسير التجارة خلال زيارة «مدبولي» للبحرين",
@@ -2833,6 +2835,20 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "53.83 جنيه سعر الدولار فى بنك المصرف المتحد اليوم الثلاثاء",
+     "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxORmZIWFIzLWtlT3ZmYmFoX2NfdlNUcFJ3Y29uWGJCa09QZzVkbHNNU2d1UjltZlNNZ0paMUhKd3JGdXhFbHF6bU9QQ3hGTkkyVkFvSTdLaVAzd213T0lEQXM0R0tyZUhuMG54cFUwNUJqekU4TjRQTm81RXp2c05hd0JIRkVEbFA4Nk1DbjNiUHp6cWNwb2VYaDdKZjZTOHBBek84djFKV0lhQWticlhSbHY4OEt1TW5ka3JmRm1mUEtnNVV3clFtNzVOLXV2OWR6MFFvVWJlY1JTYUNLWUJ4N1JIZ2VZdGl2WmRNX0h4Q1N4eHVSQ2ljLWZ2azR2OTdmeTdBR2xaeDgxX0I1RmhSS0E5VER1X04yZDVRV1RWRi1hLWZfSTNVM0F3aGR0WHFHWFluaVdweWUtZnYwS3BiNXVGbkIwMm8tcDl3ZFM2Ympob0FCZ0ZwRzl3bE83MHAzV0FWMS1aUTg5d01Pc3JGS0doNjJ3UnJkWjNMdElDbTdMdjN0cHRubGc4TDnSAYcDQVVfeXFMUGF1SE9jSzFld3dwVHFvU1JydC04dVBxWG1GY3gwaHRHT3FjdEYtQVJfaVpkVVEweDFpWWVOOG9kT1lTZWdKMUhXMG9PeHFuSDY3N2ZCazQ1ZTRMYVY5eVBXWkpUTG9SckFjOXJ4cHpiMlEtT1UzRDF0NDBTM3dlSDlFajhZMS12WlBVdnRPNHZqM1hQMEF5Qnh0cDhYNGZlNFRaM1dGcnJSS2tsUFBrVTgxZGQzc1IyX1doZGdILWcybEZITWdDX1AwMWVPNThlbFdNTVRXNk44OUxZOGtPMEF4bkxYNERHaGtNLWJ0eERoUXNPa2xLQXc5SVZzSU5FSXFEbXNxZmtIYmItcVEzV1hnbW9MNEtTZjJfUVY1WDlRajU5eVo2aVJ6UkdfM0VVRHc3bS1yZTR3N05VUFFPLUZzMnE2WDBtZFh3eUNtanlSRUZzRWpwQ0thQVlpU0VQdVZWX3c0MVJKVHF0SDR6NVIzMm1HNG5xem05QlhyS25pVVhrUEdiMA?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-29T02:00:00.000Z",
+     "seen": "2026-12-29T02:08:17.920Z"
+    },
+    {
+     "title": "استقرار مفاجئ في أسعار الذهب اليوم الثلاثاء.. عيار 21 يبتعد عن 6 آلاف جنيه",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5jaXlqaE1HOXVVWnA5XzlHQ2hfOGY2VXIxSEthZ18zbGdtZVR1MWdScXI5N0JqNXhIRHlucWVFZG9jWVdXeXpr?oc=5",
+     "source": "صدى البلد",
+     "time": "2026-12-29T02:00:00.000Z",
+     "seen": "2026-12-29T02:08:17.920Z"
+    },
     {
      "title": "«فيتش» تتوقع خفض أسعار الفائدة في مصر 500 نقطة أساس خلال 2027",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUemFUbFBjN3NKZnNrYVlURWZGQkNaTE13WmxvYlpfdjNfY0pvVVVfZmd0TEJ5ZHMzYjhsZk9fS2x2bnU4Rm50UVdTWlNPMzBMOGJSbkhSTURGQ2FDRkpV?oc=5",
@@ -2879,12 +2895,11 @@
      "impact": "تعكس للمواطنين والمستثمرين في مصر مستويات تداول سعر صرف الدولار في البنوك الرسمية."
     },
     {
-     "title": "الجنيه الذهب اليوم الثلاثاء فى مصر يصل لـ44760 جنيهًا",
-     "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxNQVdEMWR1b1pyVG9sVnZzMkRyOUZkRmwyNWhVdWI1QVVKSnZqTnl2Qnl5em5CZGk2eVoyRldZZEd5aXprc0JIWnJNbmhHR1IxWlRrd3pHNHBlWFlLQVM5Q0RNQmxVeFc2ei1yTmxJVEZkQzRPMGhMa0tsU3BmbWV6MDJBcFl5cVQyWkJqcGNqX0VRQk1fbXJzWmVPSmJfTGcwMkQ3Y0t6VHVPYWt4ei1aRWRKSDF0MGZROE9BTk9FdFlhS3lSQ3E1V1B2Mmtsc0xmZHRrMDRmMUlraGdBNGNWSkFDWlprZlUwbFhOVU1GMElRZFplUXB2NktTSVE0c2FkZEVLaGZ6aC0xNnBMLTR2Y3Q1cEQ5cXBKT1hoNlFLenZvZC05T3kyQ2FyLTJwSXpjdEl2YjY0WWRWUlZRQi04eWw2SmUzeHFFSXpaV0c0Q0hrcTlzRzhyN21CSGdKRTVfMXVGUElaODZaa3lqRmpKazF0dFdYbk9pdWJGZzZvdE1MQkJVU0QyMndkSGdES1VfNERHNllWQVFhM1EyRnFVY18zYmtkMlIzakpBOdIBpwNBVV95cUxNT1NQQzFNVWIwNjItX3dVdVluRGFrYkMxTl9mRGpybFhTdVh0OVhpQWNTRDFORjk4dkdyTW1laFZsSENpVUFOYWRhbnhaV253bGF0M19wbzMxbmloTVNRZUpkQkNUTW1zeXRHRWtxMWI2ZVU3b21tdENibjJkSUNqNTNjS3R2Wm1nN2plOW1PRWZZczJHTUxPSFhEZTN2dF9IclVxc3FGWjlCSHFwNzBwT0VLLUQ0bmtTOGJsOFpZOUlkbDY5QWtrN1ZoVy1OSWgtNnoyOERVbXQ2akZ6Z2Y5WkxrM083aEV2SmVPYTRzb29peHBKbjJxVk9HRHB6RjI4RGZlSEtsR18teEtIY2JWMGZ4Z0R6N3J3dmdDNmdpN0hBOGdxSi10TXJOUzBueGdJMTV4YTlFNkpOSzBUa0JjbnJlRHQ1RU1tYnJxYVBqcV9oOWZVV1FpY3FHcEsyQ25CcktZbUd2WGR0aS1lRkM4VWRGVFZWSnZnMU94dTlxUVpNdHhqaE95ajVwUm8zYTNrLVhBcmJEWVd6ZEZwRUNjNkRYYmZqcW8?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-29T00:00:00.000Z",
-     "seen": "2026-12-29T00:08:18.162Z",
-     "impact": "سعر الجنيه الذهب يهم الراغبين في ادخار واستثمار أموالهم في الذهب بالمرونة ومتابعة تغيرات الأسواق."
+     "title": "مصر تطرح أذون خزانة لأجل عام قيمتها 750 مليون دولار",
+     "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQVFRic3pmMmNjbldZUV9oQUZvRVk0X1dLcHY1ME9TQVZTZXZ3czkyRUZmUE55ak9CZGVIakdybC11dThWb0d6QTNrd2J5dDYxcVA3WW8tc3VYcTd0S0x4NWJQY190WUozMUVjUXlfQWFzN0J5b3hCcFFtNHFTck44YUlXeXdDQlplUVkzTy1GMDR4ZmZpTjJnR0wwZjlRaVlmUUo1bnNjbGxOcUNXaDVNMXl0OWptTXFLY0c2NkhBeVViWm9aemhGS3AyQ1BLQkJST19iajhVckM3WF9fd2VlZTQ2WUFzbjVHcHI2dDVtbTU3QmE1eXJVLUpCSVZlaEp5LW9DRnBZa2ltQjJBZlBOUUlBc0VmTGhVUUVaVGwwZXl4RG1FWHY0ZERkb0Izd043NG1UbGYtcDYzSHFoSU9jZTg4OTkxSDhqRkUwUk5SVkFmR0JKRVhzRmszYlRTVFhjS3p3UHViNXM4Ym1ZODZmUWphS0R2RjJfRmZESUJpOVBJTjI4MjJPRUhMMkRBWG44WDJLTVYwS2ZxMFplWFpwWERTNWFmQUZOUl9UR0ctZXrSAbYDQVVfeXFMUDVWVlA3dHFSTWdkcVFELW1nMHJfeEtFbXBILWpwWDFZd1Ayb3VNeFpKMzdqaFZvTGh6MFRGZERUc3lKUVNISkVtdXQtZWNPWDFBRWVNc2lHZG9kVWFPTVkwcnQ4SGJzSE5FclpjNmdSOHFleGJ2YldlZzRfb2Vobk5oNlo5WDlhTUpLdXByaGwwdDVvYmQ2TEtoRmhKb1hKZV9nSEQ4VEJ5cEFDU3N6Wkh4c0tIZlNiaTZ3THR6dE5zQUUxOUlzakFYS2F0N2pUdEtKX05WYjE3aWtaUzItbEJJT2tQX3BsdjVsZFg3Szc0dnVFWHk1Ym1lX0YtamZ0NFdZc0VOcExfR2VmMFdRUmtsTWNXQjlNb3I5WDhWVW5qVkxsY09TblpkR3l5TjRqQTFkU3MwN0M1cUN5ME01VG95clhKV2dYN3NpQ0VCZDZwME90NThkWERVY0dIbEx6am1XMVVBWHVSa3B6Y2pjV0xybS1DZkRWLWNiVGpOUzJwTmNVLUlkSG5JdEdfck5XeF90eU1EWi1YblFhcWZKSUc5cDJJU1lOcWwyOWRWUjl0ZGRLcGRn?oc=5",
+     "source": "العربية",
+     "time": "2026-12-29T00:00:03.000Z",
+     "seen": "2026-12-29T02:08:17.920Z"
     },
     {
      "title": "سعر الدولار الآن مقابل الجنيه المصري في البنوك قبل بداية التعاملات المصرفية",
@@ -2921,20 +2936,6 @@
      "source": "البورصة",
      "time": "2026-12-28T22:02:36.000Z",
      "seen": "2026-12-28T22:48:17.413Z"
-    },
-    {
-     "title": "ارتفاع تكلفة الأموال يضغط على أرباح شركات التمويل غير المصرفى",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SWm1rd050QTIxLUl0Q0FKYVJldF8tRHJ6ZHYxMkNUNDR0WThVYkw2V21COE01UkktXzlZOGJUOEZVYlBuNVJmRXVJWWV6eHpmQU1kVnNn?oc=5",
-     "source": "جريدة البورصة",
-     "time": "2026-12-28T21:56:23.000Z",
-     "seen": "2026-12-28T21:57:55.610Z"
-    },
-    {
-     "title": "​ إتاحة تداول إصدار جديد من أذون الخزانة المصرية بالبورصة غداً",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1paS1YNlp4Z3FIaXljLVhTajNNcFJKekRsXzhFVU90QTBkZUpKUGQ2NXl2NEY1WWkzVWlMYmw0bHo2X015dkplSDl6cVhidGxya2dDVGtn?oc=5",
-     "source": "بوابة الأهرام",
-     "time": "2026-12-28T21:32:00.000Z",
-     "seen": "2026-12-29T01:58:17.711Z"
     }
    ]
   },
@@ -3153,6 +3154,13 @@
    "title": "عقارات",
    "items": [
     {
+     "title": "8 أيام من الفرح ونهاية تحت الأنقاض.. قصة وفاة عروسين في عقار أسيوط المنهار- فيديو وصور",
+     "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxPWGFlaUplVG95NE9CcGxSbWprWURPVHN6UWFxRG1rZUEzVnZxb2U0YW5YZXJWR1hmZzdid2hFVGNIOFdwRl9fWnpvSGYtYnRzMDlabTVNaFZZYUFnQnZRaVVvNkV4X1lxVUM2VzZYT1RPc3hRVFpNX2dwanR2dVVpbzFmZ21HOE54YlNRNThFNkw4VXpUd1V4NGFxdHVSeVlIYXRWUzRhQnh6VTZqckdocTJfdmZQLV9Nd3RIX3BGbm9xSUt6X0pDNHpPeUp0bXBmalNrbld0RHVwTm5sQ21FNnljNWoxMkNHVF90SnIzSGwyVkQ4N3BnZFBKSUt0SHlzSHAtUGZrd2E0MlJvRUNfT0tUdXhLMS1nUlB3b0VNNFc1MDhxc2J3eFhjYzZVcVR3X2d5TFFpQ3E3RnJtcnM5VmlJUmlPck9mT2xDQi1IbkJ4enhPUE1PLWxmcFBzNzY5dUhBRHF5NUFnVV9vVUxlcHBoYTlqV2pRTlZsaTJ4NWVRQjM5Rk9YRml4cjBVcENsV29lWlpWaldwZmt5ZmxiQlY2ZmZ0T29UUE5nclJ2NFJpd1JCVzhoTkFXQ1o3N3AydjhOMG9VUGZPM0V1Umx2R3pUTGhFSXVtSlVHV0FqVUg2REtId0pSN194M1dwWGFxanc4LWI0dWFlRXJ3amMwWV9Vdm02WWRfTTJIcVpLWmJKOVdENUl3V1A2S3BGYVg1MXBBVGFqV29wbk9zNERmTEs2UzZ2NWVPcDFZV2JfVUppM1BTZjRpbzl2VDVybk1Jd0pRSEpyNi0zbzJF0gGrBUFVX3lxTE14Q3Z6N3IwSEhVclJIOGxpNElMZVBtX1BUSXdwY2NnTzVtOXhkcEN4RkRHSDhoZ0ZIc3BCNHI1Z1ZiQUU3ZkNCa3V3ek9uZTFGcVlKU2tpbEF2SkczYjlpaFNSczhReWZNdEJaZXg0ay1qWllGWWg3dFlBT3lPZlptaTJ6enlVQUhIUnVCd0ZZVnI5TzMxcUE5dzZFWXRrZzJWTVYxVGRwSEJfU1ZqbDlnZnVpNXg2UFVLVVAxLWNXZmVxQm0zSGtxTFhOU3NIVno1cnQxeXk1ZjFtSHRrVG5qT0ZtSDNQdlNYU2tjeC1YWFl0cnJ2b0loR0lnRUtjM3ktdmE3bHZWd051NVJlZ2Q3ZlhZcXU0MGJVaDdLWnVZLWdiTWJ1VTFWVUd0NHo2NEx3RmdYUmpPdnBaM3JjOW1scXQxeW5Ob3dnU3VieDI4MnU5ZzFTYXpqNFZNdXB2eGNsVVpGRlZ4bk9nbUtjU21RNVpORFVIMlFCZXh6ZXQxSjBiMTZWU1YtWS1mZ0plbi1wX1RJWW9xNnhvVHdiSEZZcks5QTFZWGVIY0lRT3F3dnpHUEhpZTMtdjFtdENsRjRxUlNkT1ZleWFCemp0OWZNampJanJ3Mm0yZHdaS1ZVSVRtMHZTaE1aWGJKcTU4Qm9odW50aGs0NzAzRDMtNEZTNFgzblYxVFh2Q0xGY20tYVlRRmsxVW9Xc1o2YzQ3Qy1Bc056SzNwZlZNdHJhNlYzeHhlYk5lTnRNUkFDaXJMak8xaFpMVm9JODBOLS1JNG0xanJrbXhrbmJPRHZzUENLb3ZMczN5elRKUXloUHFya2FpT1R1VGFCWVA5cHVIYkw2Rm1LWlkwU2MzSE9wYW82U3dPdFlFZmlmN0JlSU9FME9HXzlva2RUUVFZ?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-29T01:49:00.000Z",
+     "seen": "2026-12-29T02:08:17.920Z"
+    },
+    {
      "title": "محافظ أسيوط: إخلاء العقارات المجاورة للمنزل المنهار.. وهذه حصيلة الضحايا والمصابين- صور",
      "url": "https://news.google.com/rss/articles/CBMixwVBVV95cUxQYU9ZbjBiQkVudjdxLXRUOTlNb0pVWkV1YXk2RnJvODRaN3BzUlgtemZFaHc3YzZ0QW10cXhxN0pYaEdJZWhUMmp2MDRlZnM0ZTlRdml4dlJCekVBR3VWaTlzS2VjbHZlMkdYYi1Kb3dzRldUNnFlMy0wLTNVckw5ZEZCSTJYWHViXzdwSVYzcGFIdFI4NnFtelNQVUdTMmg2b2JaMElkVjZaN0V1RVJ1VE1TOUYwZjhtWWtYNFB0SWZWVlRMTHlyZ0dJUlNuWkJYbWpZcWRURGlkTkZ5Z0NnZG8zaUItdTdQVENCX3VzcEdabS1iTE5IS1BDME5MME5DZDUxTno1Y2MtMzVyb01Oejdvd2I0d2JPMWJGaVhtYUNLTXA5UjhkVkR3a1dSV3FBVUtsX05LMEMyQ1NJMzdKYkk3bGEyRE9Xb05vWjkxdy1KNkxGa0M4a2FUNFNVMUxhU1NrR1ZoajJFTlMtQ2RpU2lKUFBXZ21ZeUNzdkJYdkdKYXptc3BQVXgwZGJhU1VuTlFsZnEyeWE0YWpSdEIyT2d2VnZ6anRSQ3dJTDRVcUFsR09GMjc2WkZubUZZLWlMcWoxOEdlZW1TcTloVlpmSEJZaExlZDNRbWpJdklIQVgwWE1fakVWdzc4VU42bmxBb05EQXo5dzI0VW9rY2ZzVUNyVTAwSzk3U25zbktfdGtYZ0lxSGJZV2VTdjd2YmVJUkt5MlNILTJ4YlhHckJXSkgxaW1mN2h2WW43SVhYdkFJZ1ZNdlN4MUJROEJKS3dUcC1XZUctUGdsXy1qX1B2UzBCdUxrUmFJcU9rcUd2SWRqcm82WmhzWFpXMXc5cHpxSThlMmpGWEE4Q2FCdW5BRHo4ZE9rd3l4dkFLLWlWOENuMmg0S21ISmdybzQ5WU16bWZHU3I1VC03cXY5Q2JjMjFXbW5Vbk3SAcwFQVVfeXFMTkdKMVNTQTlXOWF3NmJZb3dNemwwXzNLWXRaRXEtTzVmQzlnRFVFaGhXaFREOHhwSDJDSlkzM3ZEQ1MtdUxGbUlpdmdWdTBwLXcwSnUtaUQtdmJpeG1TYlFoUGcweng5NnZJWGF1NlZaQU1qeGNwZ21NV0NIdE1OUGNYbmxTZ0dob25Tc1pXUHNoUmR3MnlwU2pmM2o4X0RYeE92TUt4SW9QbGhvQllnNzkyNDI3TFJFZ0hHaWtmZU5zOHh3cGRIWUVOVGl3Yzdkdm9MaVpnVlQ5LXo1bzJkdks5Q0JKOWItTGRyWFVpOGVUc2d6MmQ3cW01aDlfNUE1QXhaWlFiZldhSDNBSThoaEZaU0lrYWJmU19WTVNKSXRSME9vMG1tWW9aSWtNcDJjWXFGOW5wZnpvbzA5ZXlqa2NubFZOSmhlYjZDbE1YX2dRWi1ORDJ3R2YyMUlBbFBLTWYxaWNoeXU4eGt1R3FQMW1vRE4xOWoxRG4tejViaVNpa2MycXdRcm5SdGpYZDN4RHVXZlZpWDdYUHdvRlgwZVgybjgydjVUMnh5ZWlFdktIYVlDdDJ2ZGl5SF9ZUmpUMnFleEg2QzJrdUp2SHNOYURHOXRWZUhKVXVMMTRmUEJIQ1VnVDM1RVlBWkVDSEpfS1JoODNQYXVsX1pwSDg4VGJZbFBvNFJhVjVxSW9zLUJlLXVTRWJ1MVVFSGpnVTdvMVdNWHdDQnlDa2Z4ZVZjbkxmZnZfTFV6eDJVZjhvalJLWGsyUEpzNmxlaG1UdC1scHZNZ1ljRU9LbU45SnhfYWw1Q0k2OUg4eWJSQ1JkWDhTaERrQ3B6b21CN3BWTzhyV2NoaWlCdjd2SkM5MldGTTNNZU91c0lfWUVKcEJNbVNlckNsTFp3ejNoV2xYbkN2WDdRbmhENEVzV29sbk9sX2V5cVl2QTdlWjI4TXk?oc=5",
      "source": "Masrawy",
@@ -3166,13 +3174,6 @@
      "time": "2026-12-29T00:12:25.000Z",
      "seen": "2026-12-29T00:28:17.816Z",
      "impact": "حادث انهيار العقار يبرز أهمية فحص السلامة الإنشائية وتراخيص المباني للمواطنين قبل الشراء أو السكن."
-    },
-    {
-     "title": "البحث عن عروسين تزوجا منذ 8 أيام تحت أنقاض عقار أسيوط المنهار -صور",
-     "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxPLTNLTEtCUXBBN2xWLU5ibGM1dGgyemlaY2RZelNOQ3ZTWll1amZvcUN5VGMwa3Y3WjZHeGlTY2J1bVVhVDEwRXNwT29KZW5SSllzbjNfNDdzMWtwVnprWnFPR2pzX3lHMFk5MHZWWEFuS1VoTDc4b052SDhuZkN2cnY1akxfb1VWUnZMUGhtWEI1djdLREgwZjdVTjZoVGV3Z1R2MktLdHR6ZmlRTzRDelc0RnFyVEdSY1VNcGZydEJBdHRPNm5kUzdmMUt4eHEyZXJPVkwtNXJEUWs2Sk1CUC1KaXlxOVlMQXYyc0dyRVVsVHZZd09nVU9DdVctRDIyd25tQnZfUHBjRDNtV2ZZMUFyU3pPOVlvNU1nemkxS3BlSmNIX0liSFpXVE9qRkhidnltWXpya3lsbllKdnFuaFpTcFlwSlBVR05wR3BDMVFiMlg4U0JJSk9jV2tHbDFQb0x1Rmd0U0JWMHZ6V0w2RkJKYl9KSks0blgwcFpWZGdCZ3dHZWxUOWlwRzhaYVNodFp2bzN4UXJOM2FZWXd2cnF0eU9vTEhsNHliRHhLNGY5Z1dUd3FVQjcwSVhlQzVQck9QVEp5UnZRVVRSa0JFUnRXUFdQa1owekFJM1lmMXNsSkpBZThjV0FYbzdzVTJnNkFOdm5OcVVVMW1fX25iMno2OVM2eXJyakNzZTZtZ005Skgzb3JkaHNGX3luZFJqTmRzaDhMUEtQSUXSAbAEQVVfeXFMTTR3YlhveVRQWktkTnZIUW9iQ2JRY0lGclFRTVV6czkwcUlZNDJaeXhfUWpmRUVFZUVPdHZiMDFvUzFrUEhDTFZPalFfQm43djBQYVA2OWNFS2k3UkxxNkNxTVFyeXdoVzNBWTdUWkxlMmplNnRzMkNjSlMyU19BOXdCdnl3V2VpNEdndWM4NFRvanBTbXY2NU5lNWE0YXJJaWhmbkNST1JPUmNaNlJieElhLXJaSS1nQmhicmx0Sy0tTlJaQmE3dVNfdUNIeldiQjJJR3lUWGRkU1B6ZnRRRlhPUVBtcC1ZT1JRY3VCUEhwVXlKbE9RTVlQTDZtb3R3TTdVdk9ncmxJNS1za0duTnl6OU5jSmxuYm5DWEczeUZqZnlXZDdCbHpXb2ZENzV5U2dpYTdGLWc2M1RNSXVHRWZRemFwTllPRTZIQV9HRTJlNlNKMzRwOXdkel8xTWpSekQteDJiZ0p6VFcta3otTy1EbjVxTVZLQloySWZzXzQzcWJlU1U1eTNlbS1hOW9vOUhjTmQxempCYmdNYW0tanhUWUNMdDR0TTE1dy1veFJYVmQySzY4SFJFT2xPa3JDaUhZYXhYMHVRc3g1QUp4TC1XQnNOckIxaFNvaUd1d1haLWNNbVRXZ3BvQUV3dkRXaDdzVXIxUmVjVUVWUzJCaEVuSDZnWWVuaXh5VXpvNHVhVktzc0FFT0c4TjFPMURleVJzYnp6Z0YwMlpXczlsWTY?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-28T21:56:13.000Z",
-     "seen": "2026-12-28T22:18:18.034Z"
     },
     {
      "title": "الهلال الأحمر يساند الحماية المدنية والإسعاف في حادث انهيار عقار بأسيوط",
