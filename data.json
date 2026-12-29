@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:16:15.133Z",
+ "updated": "2026-12-29T22:26:14.783Z",
  "minute": [
   "شهدت الأسواق الاقتصادية في مصر متابعة لتطورات أسعار الذهب والدولار، إلى جانب تسليط الضوء على السياسة النقدية وتدفقات النقد الأجنبي والسيطرة على التضخم.",
   "وعلى المستوى المحلي، أُعلنت تفاصيل حالة الطقس المرتقبة وتطورات انهيار عقار بأسيوط، بالإضافة إلى قرار يخص تصاريح انتظار السيارات أمام عقارات القاهرة.",
@@ -10,7 +10,9 @@
   "at": "2026-12-29T22:06:14.544Z",
   "model": "gemini-3.6-flash",
   "key": 3,
-  "impacts": 9
+  "impacts": 9,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-29T22:26:14.783Z"
  },
  "markets": [
   {
@@ -143,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0622,
-   "change": -0.71,
-   "asOf": "2026-12-29T22:15:46.000Z",
+   "value": 1.063,
+   "change": -0.64,
+   "asOf": "2026-12-29T22:26:46.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48152,
-   "change": -1.66,
-   "asOf": "2026-12-29T22:16:09.000Z",
+   "value": 48197,
+   "change": -1.57,
+   "asOf": "2026-12-29T22:27:36.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1863,7 +1865,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-29T21:56:14.894Z",
+  "at": "2026-12-29T22:26:14.783Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2766,7 +2768,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-29T21:56:14.894Z",
+   "at": "2026-12-29T22:26:14.783Z",
    "arabic": 53,
    "total": 205,
    "errors": []
@@ -2778,11 +2780,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "غدًا، جلسة إعادة محاكمة متهمين بتهمة تزوير مستندات بيع قصر «السفارة السعودية»",
-     "url": "https://www.vetogate.com/5801663",
+     "title": "رصف 5 كيلومترات وتطوير 102 عمارة، «فيتو» ترصد ملامح التطوير الحضاري بمنطقة الإسراء ببورسعيد",
+     "url": "https://www.vetogate.com/5801667",
      "source": "فيتو",
-     "time": "2026-12-29T23:14:09.000Z",
-     "seen": "2026-12-29T22:16:15.133Z"
+     "time": "2026-12-29T23:24:27.000Z",
+     "seen": "2026-12-29T22:26:14.783Z"
+    },
+    {
+     "title": "أخبار الحوادث اليوم: كواليس تهريب المواد المخدرة عبر مطار سوهاج وقرار النيابة.. تفاصيل جديدة بواقعة اتهام موظفة بالحي بالاستيلاء على 187 ألف جنيه.. لغز العثور على جثة سيدة بالقاهرة الجديدة",
+     "url": "https://www.vetogate.com/5801666",
+     "source": "فيتو",
+     "time": "2026-12-29T23:20:54.000Z",
+     "seen": "2026-12-29T22:26:14.783Z"
+    },
+    {
+     "title": "السيطرة على حريق نشب داخل ورشة أحذية في الشرابية",
+     "url": "https://www.vetogate.com/5801669",
+     "source": "فيتو",
+     "time": "2026-12-29T23:18:19.000Z",
+     "seen": "2026-12-29T22:26:14.783Z"
+    },
+    {
+     "title": "بعد بيان أسرة محمد منير.. اتجاه داخل الموسيقيين لغلق التحقيقات مع جنات وإنهاء أزمة فيديو أصالة| خاص",
+     "url": "https://www.cairo24.com/2556392",
+     "source": "القاهرة 24",
+     "time": "2026-12-29T23:18:02.000Z",
+     "seen": "2026-12-29T22:26:14.783Z"
+    },
+    {
+     "title": "كراسة نجيب تكشف كواليس دخول نجيب محفوظ عالم السينما",
+     "url": "https://www.cairo24.com/2556389",
+     "source": "القاهرة 24",
+     "time": "2026-12-29T23:17:38.000Z",
+     "seen": "2026-12-29T22:26:14.783Z"
     },
     {
      "title": "التصريح بدفن سودانية سقطت من الطابق الخامس بعقار في دار السلام",
@@ -2792,53 +2822,25 @@
      "seen": "2026-12-29T22:16:15.133Z"
     },
     {
-     "title": "سعر الأرز اليوم الثلاثاء بالسوق المحلي",
-     "url": "https://www.vetogate.com/5801054",
-     "source": "فيتو",
-     "time": "2026-12-29T23:12:44.000Z",
-     "seen": "2026-12-29T22:16:15.133Z"
-    },
-    {
-     "title": "غدا، الحكم في إعادة إجراءات محاكمة متهمين في قضية رشوة آثار إمبابة",
-     "url": "https://www.vetogate.com/5801657",
-     "source": "فيتو",
-     "time": "2026-12-29T23:12:21.000Z",
-     "seen": "2026-12-29T22:16:15.133Z"
-    },
-    {
-     "title": "تعطل السلالم الكهربائية بمحطة مترو العتبة يتسبب في تكدس الركاب.. ومسؤول يرد",
-     "url": "https://www.cairo24.com/2556385",
-     "source": "القاهرة 24",
-     "time": "2026-12-29T23:09:31.000Z",
-     "seen": "2026-12-29T22:16:15.133Z"
-    },
-    {
-     "title": "السيطرة على حريق داخل شقة سكنية بجوار محطة بنزين في قنا",
-     "url": "https://www.cairo24.com/2556386",
-     "source": "القاهرة 24",
-     "time": "2026-12-29T23:07:11.000Z",
-     "seen": "2026-12-29T22:16:15.133Z"
-    },
-    {
-     "title": "محافظ أسيوط يترأس وفدًا رسميًا لتقديم واجب العزاء لأسر ضحايا انهيار عقار حي غرب.. صور",
-     "url": "https://www.elbalad.news/7236891",
+     "title": "حسن موسى: أعضاء بالزمالك سرّبوا أخبارًا ضدي لعدة شهور لأهداف خاصة",
+     "url": "https://www.elbalad.news/7236916",
      "source": "صدى البلد",
-     "time": "2026-12-29T22:14:38.000Z",
-     "seen": "2026-12-29T22:16:15.133Z"
+     "time": "2026-12-29T22:20:00.000Z",
+     "seen": "2026-12-29T22:26:14.783Z"
     },
     {
-     "title": "حسن موسى: شايل الزمالك من 3 سنين ومش عايز أكشف تفاصيل تزعّل ناس كتير",
-     "url": "https://www.elbalad.news/7236913",
+     "title": "البرازيل تختبر قوتها أمام بولندا والسويد وديًا في مارس 2027",
+     "url": "https://www.elbalad.news/7236921",
      "source": "صدى البلد",
-     "time": "2026-12-29T22:11:45.000Z",
-     "seen": "2026-12-29T22:16:15.133Z"
+     "time": "2026-12-29T22:18:46.000Z",
+     "seen": "2026-12-29T22:26:14.783Z"
     },
     {
-     "title": "بيراميدز ينافس الأهلي في سباق ضم عمرو قلاوة",
-     "url": "https://www.elbalad.news/7236915",
+     "title": "الحوثيون يعلنون تنفيذ أربع عمليات عسكرية ضد السعودية استهدفت 3 منشآت نفطية ومطارًا",
+     "url": "https://www.elbalad.news/7236920",
      "source": "صدى البلد",
-     "time": "2026-12-29T22:10:51.000Z",
-     "seen": "2026-12-29T22:16:15.133Z"
+     "time": "2026-12-29T22:17:06.000Z",
+     "seen": "2026-12-29T22:26:14.783Z"
     },
     {
      "title": "متحدث مجلس الوزراء: تشكيل مجموعة عمل لتنفيذ خطة واضحة لتشغيل القطاعات المستهدفة بالطاقة المتجددة",
@@ -2882,6 +2884,13 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "واشنطن تقول إنها لن تسمح بأن تتحول كوبا إلى \"حوثيي الكاريبي\"، وهافانا تنفي امتلاك أسلحة هجومية",
+     "url": "https://www.bbc.com/arabic/articles/ckeddl1jen8qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-29T22:18:30.000Z",
+     "seen": "2026-12-29T15:35:51.674Z"
+    },
+    {
      "title": "عيار 21 يسجل أقل سعر بالصاغة.. سعر الذهب اليوم الأربعاء 30 ديسمبر 2026 بعد الانخفاض الجديد",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PS0VpWXhjVmtNRzlxTnNnOFhDcmxsUEZJTG94a3F3YldVU1c4ZEVMc0hrVG9MRk1rRC0yLTdGWDNWcXZ1d3VvT3pKTFpleC1ITko5aDJRVGxHV2VIbG00?oc=5",
      "source": "المصري اليوم",
@@ -2896,6 +2905,13 @@
      "time": "2026-12-29T22:03:00.000Z",
      "seen": "2026-12-29T22:06:14.544Z",
      "impact": "تغيرات سعر الدولار مقابل الجنيه تؤثر على حركة التجارة وتحديد أسعار السلع وحسابات المستوردين والمستثمرين."
+    },
+    {
+     "title": "ما بين سعر الفائدة وتحركات الدولار عالميًا.. إلى أين تتجه أسعار الذهب في مصر خلال 2027؟",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9WYkJiMEVGckNQeTlIMks5SWZoTEczM3M0YUo3b3RxLV9VS1Qzd2Q5aGhjNnhOUUpPNlZ6cVBxZmlfaDZiMkE?oc=5",
+     "source": "القاهرة 24",
+     "time": "2026-12-29T22:01:59.000Z",
+     "seen": "2026-12-29T22:26:14.783Z"
     },
     {
      "title": "ثبات سعر الدولار مقابل الجنيه فى البنوك اليوم الأربعاء 30 ديسمبر 2026",
@@ -2968,21 +2984,6 @@
      "source": "المصري اليوم",
      "time": "2026-12-29T21:00:00.000Z",
      "seen": "2026-12-29T21:06:15.118Z"
-    },
-    {
-     "title": "انخفاض أسعار الذهب في مصر مساء اليوم وعيار 18 يسجل 4800 جنيه للبيع",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBzcGNiTEhpc2RwU2N5TW5sRjdBNnJESXJXQkNNZGRUZEtqOHRybm1fUGpGZTU2WEo5bkFXbFZKRVFwdHBnSVE?oc=5",
-     "source": "القاهرة 24",
-     "time": "2026-12-29T20:46:57.000Z",
-     "seen": "2026-12-29T20:56:14.443Z",
-     "impact": "يهم المترقبين لأسعار الصاغة متابعة تراجع الأسعار وسعر عيار 18 لاتخاذ قراراتهم المالية."
-    },
-    {
-     "title": "صادرات الحديد المصرية تنجو من «فخ الكربون» الأوروبى",
-     "url": "https://alborsaanews.com/2026/12/29/2016950",
-     "source": "البورصة",
-     "time": "2026-12-29T20:45:13.000Z",
-     "seen": "2026-12-29T21:46:15.161Z"
     }
    ]
   },
@@ -3017,6 +3018,13 @@
      "source": "Masrawy",
      "time": "2026-12-29T18:48:00.000Z",
      "seen": "2026-12-29T19:05:52.079Z"
+    },
+    {
+     "title": "مشكلات تقنية تعرقل تفعيل قانون الضريبة العقارية الجديد بمصر",
+     "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxQTWd0cW5jdVlRRXZwdHh3bTBocmY5R2dOZjAzMGJtdmZrcndYbmJiZmRqeU43U2lwLS10OW5SV2pqc3pYZlJqWUxUWlJBS0Q0al9PNVUxRVZ6VkpLQUg1ZFMzNUVoVmV3ZnJ1NnplWGJHR2hQTnpGREZOZGV3YzAzdC1OdTF3Ul92RXA0bE9UMlVEZHY4MC04bXZ4bVowakxZcUFuR2pVVFU3Skx0ZS1GTVlkY3oxc1pDTDZMSzI4VXdwQjlaMmE0b096eUQ1TjBJOW8xLTVVcklULWNiaFpnS0JTcVZaSlJWQzZTakQ4Q2JMTlhpZ2g2SlU2QnFtcVNOUVpicUV6d0VfOXRUTi0zdklwUi1iWEIyOWFmR2tQUktVRXBvMElERlQwSHhKOVFxZThIUnBDMzMwd0pEWldLX2xLcnpMTl8yeWJvLWg4MlhjU3dFZkpLREIyaHdZM0Y2ZkoyTEVLQzh4VVBqWHk5M0c2WGtDdWlsdHo1TzhpOHhmdFVFTzg1LUpEWElyLWswZ21yajNmSFNpTTE1UDRYNFpsNG1QUUZSRXVoRVFzT2JhLUpOUGpDT0V4X1FxdHFyQWRNNjJrUmdrdkF6ZnlJanBFajd6RC1Da3pGcVFXX1dEYV9tNUJ4YzZ5STBtcmo4Z2JlTVhydm1ZQmQtTENvSVF3dFg1c1ZHQ0txOWFfVVVaUXhaQzBWbmQ1QWoweFFWSFIyeQ?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-29T17:32:29.000Z",
+     "seen": "2026-12-29T22:26:14.783Z"
     },
     {
      "title": "الإسكان الاجتماعي في فرنسا.. 6.76 يورو متوسط المتر و4 أنظمة رئيسية",
@@ -3078,15 +3086,8 @@
      "title": "شقق سكن لكل المصريين وظلال وديارنا.. خريطة المشروعات الجديدة وتفاصيل التنفيذ",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCbXlvSmI2WHhvVlpFNWtaYXBYZGlfYmQ5V3p5UzdXY3ZZRml5Ymg5SXJFZi14d09HNDhVQ1lvQTdUM1gwUDZz?oc=5",
      "source": "صدى البلد",
-     "time": "2026-12-29T13:00:00.000Z",
+     "time": "2026-12-29T13:00:55.000Z",
      "seen": "2026-12-29T13:05:24.544Z"
-    },
-    {
-     "title": "سكن لكل المصريين.. 404 آلاف وحدة سكنية لتلبية احتياجات المواطنين (صور)",
-     "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPdnVpelpzUnlmNjViSHRwT0ZpaTB3eHViaTVLb3pnaElqa0xkdWR0b3VNZ2N4aFhtR2d3ZEt0d251YVJRbXY4OEpoY1lYb0c5Tkt1VGRwQllONV9ydnRuaEkwOXdGTVFEVjNadl92Si11ekJ6LVRXcU1RaWVfdW9JQ1BjXzZIWXk3czBuMm9fN3paQVAwNVBuWDFLbkxoRy1uLThmLWc1OWFncFNXXzVjR2dhZXM5dXQ2X1hWRW1JMktzSk1WemFrMmJLSGQ1VGlaS2x5ZlM2bkRMNXN5NUxZM292Y05zQktOa0ZrVHN6ejhCZGpCMU5PX0ZxUXB3d2JMVnBEbzk3QXk4OUZMNS01ZmZrVzYwZnJ5QWR3WkN4cGE0N1dNUWRpWnVfbnNzdzlzTjZKRlV3akxTTlN2RG12eE5FRWdkTlo2ZVRoV0FZV0E1SG5PaFBXMHlOSGJzeFJMQnlrNEt0X0dlUmNFb2p2aENLN1FJN1FaYUdDWE95bjItOG1iMWF6YXRDY0RHM0xCSmlmVE83UktpWlZoUllRZkI0QlIyRFRnRTVaNVRYU0NnNG50bGt4X1ZFNWRKMEpHU095QWFISlNSM0NEeTF5dlR2MUF6dEJxWW1meE5jWVVYZ0V6YWpZY1g5Y00wZ0cxUURoZ1QxcnE2VG5JWHpESjRQTkFDRnMzNlI0?oc=5",
-     "source": "مبتدا",
-     "time": "2026-12-29T12:53:00.000Z",
-     "seen": "2026-12-29T12:55:25.003Z"
     }
    ],
    "ai": false
@@ -3314,6 +3315,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "ليفركوزن: مقتل 4 عقب انفجار بمبنى سكني والاشتباه بعمل متعمد",
+     "url": "https://www.dw.com/ar/ليفركوزن-مقتل-4-عقب-انفجار-بمبنى-سكني-والاشتباه-بعمل-متعمد/a-80317631?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2026-12-29T22:14:00.000Z",
+     "seen": "2026-12-29T22:26:14.783Z"
+    },
+    {
      "title": "زيلينسكي: روسيا تجهز 70 صاروخا لهجوم كبير على أوكرانيا",
      "url": "https://www.skynewsarabia.com/world/1914465-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%AC%D9%87%D8%B2-70-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D8%A7-%D9%84%D9%87%D8%AC%D9%88%D9%85-%D9%83%D8%A8%D9%8A%D8%B1-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7",
      "source": "سكاي نيوز عربية",
@@ -3383,13 +3391,6 @@
      "source": "BBC عربي",
      "time": "2026-12-29T19:58:09.000Z",
      "seen": "2026-12-29T20:05:51.981Z"
-    },
-    {
-     "title": "واشنطن تقول إنها لن تسمح بأن تتحول كوبا إلى \"حوثيي الكاريبي\"، وهافانا تنفي امتلاك أسلحة هجومية",
-     "url": "https://www.bbc.com/arabic/articles/ckeddl1jen8qo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-29T19:53:02.000Z",
-     "seen": "2026-12-29T15:35:51.674Z"
     },
     {
      "title": "فيديو متداول لـ\"ظهور عبدالرحيم دقلو مع رئيس وزراء إثيوبيا مؤخراً\".. هذه حقيقته",
