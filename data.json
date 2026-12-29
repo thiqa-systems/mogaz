@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:18:17.436Z",
+ "updated": "2026-12-29T03:28:17.951Z",
  "minute": [
   "تتصدر الأخبار العالمية إدانات ودعوات لخفض التصعيد بين الولايات المتحدة وكوبا مع انعقاد جلسة طارئة لمجلس الأمن.",
   "تتابع القطاعات المحلية في مصر تداعيات انهيار عقار أسيوط واستمرار الحملات التموينية على الأغذية فاسدة المصدر.",
@@ -12,8 +12,8 @@
   "model": "gemini-3.6-flash",
   "key": 4,
   "impacts": 8,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-29T03:18:17.436Z"
+  "error": "bad JSON: Expected ',' or '}' after property value in JSON at position 1409 (line 17 column 4)",
+  "errorAt": "2026-12-29T03:28:17.951Z"
  },
  "markets": [
   {
@@ -34,8 +34,8 @@
    "group": "gold",
    "home": true,
    "value": 5483,
-   "change": 0.4,
-   "asOf": "2026-12-29T03:08:20.000Z",
+   "change": 0.38,
+   "asOf": "2026-12-29T03:18:46.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -44,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6261,
-   "change": 0.4,
-   "asOf": "2026-12-29T03:08:20.000Z",
+   "value": 6260,
+   "change": 0.38,
+   "asOf": "2026-12-29T03:18:46.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -54,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4700,
-   "change": 0.4,
-   "asOf": "2026-12-29T03:08:20.000Z",
+   "value": 4699,
+   "change": 0.38,
+   "asOf": "2026-12-29T03:18:46.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -64,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43867,
-   "change": 0.4,
-   "asOf": "2026-12-29T03:08:20.000Z",
+   "value": 43861,
+   "change": 0.38,
+   "asOf": "2026-12-29T03:18:46.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -76,8 +76,8 @@
    "group": "gold",
    "home": true,
    "value": 3621,
-   "change": 0.5,
-   "asOf": "2026-12-29T03:08:20.000Z",
+   "change": 0.48,
+   "asOf": "2026-12-29T03:18:46.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0669,
+   "value": 1.067,
    "change": -0.27,
-   "asOf": "2026-12-29T03:17:42.000Z",
+   "asOf": "2026-12-29T03:28:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -157,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.91,
-   "change": -1.38,
-   "asOf": "2026-12-29T03:08:04.000Z",
+   "value": 88.98,
+   "change": -1.3,
+   "asOf": "2026-12-29T03:16:12.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -178,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48885,
-   "change": -0.72,
-   "asOf": "2026-12-29T03:17:28.000Z",
+   "value": 48912,
+   "change": -0.66,
+   "asOf": "2026-12-29T03:28:56.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1818,7 +1818,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-29T02:58:18.142Z",
+  "at": "2026-12-29T03:28:17.951Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2721,7 +2721,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-29T02:58:18.142Z",
+   "at": "2026-12-29T03:28:17.951Z",
    "arabic": 53,
    "total": 205,
    "errors": []
@@ -2732,6 +2732,34 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "لإعادة الانضباط بالشوارع.. حي منتزه أول بالإسكندرية يزيل التعديات على حرم الطريق العام",
+     "url": "https://www.cairo24.com/2555792",
+     "source": "القاهرة 24",
+     "time": "2026-12-29T04:24:52.000Z",
+     "seen": "2026-12-29T03:28:17.951Z"
+    },
+    {
+     "title": "اليوم, محاكمة أمير الهلالي (مستريح السيارات) بتهمة غسل الأموال",
+     "url": "https://www.vetogate.com/5800983",
+     "source": "فيتو",
+     "time": "2026-12-29T04:24:28.000Z",
+     "seen": "2026-12-29T03:28:17.951Z"
+    },
+    {
+     "title": "استقرار سعر الدينار الكويتي أمام الجنيه في البنوك اليوم الثلاثاء 29 ديسمبر.. 174.77 جنيه أعلى سعر للشراء",
+     "url": "https://www.cairo24.com/2555671",
+     "source": "القاهرة 24",
+     "time": "2026-12-29T04:23:19.000Z",
+     "seen": "2026-12-29T03:28:17.951Z"
+    },
+    {
+     "title": "إنصاف للمجتهدين واستمرار لهيمنة الكبار.. حصاد الدوريات الخمسة الكبرى لعام 2026",
+     "url": "https://www.cairo24.com/2555494",
+     "source": "القاهرة 24",
+     "time": "2026-12-29T04:21:51.000Z",
+     "seen": "2026-12-29T03:28:17.951Z"
+    },
     {
      "title": "الكشف عن قيمة عرض ميلان الإيطالي للتعاقد مع إندريك من ريال مدريد",
      "url": "https://www.vetogate.com/5801006",
@@ -2747,34 +2775,11 @@
      "seen": "2026-12-29T03:18:17.436Z"
     },
     {
-     "title": "طريقة عمل الديك الرومي بتتبيلة مميزة لاحتفالات السنة الجديدة",
-     "url": "https://www.vetogate.com/5801005",
-     "source": "فيتو",
-     "time": "2026-12-29T04:03:53.000Z",
-     "seen": "2026-12-29T03:08:18.042Z"
-    },
-    {
-     "title": "مجلس الأمن يعقد اجتماعًا طارئًا اليوم الثلاثاء بشأن الاعتداء الأمريكي على كوبا",
-     "url": "https://www.cairo24.com/2555807",
-     "source": "القاهرة 24",
-     "time": "2026-12-29T03:34:20.000Z",
-     "seen": "2026-12-29T02:38:17.345Z"
-    },
-    {
-     "title": "تموين البحيرة يضبط أكثر من 16 طن خضراوات منتهية الصلاحية ومجهولة المصدر في أبو حمص",
-     "url": "https://www.cairo24.com/2555790",
-     "source": "القاهرة 24",
-     "time": "2026-12-29T03:24:58.000Z",
-     "seen": "2026-12-29T02:28:17.901Z",
-     "impact": "تهم المستهلك في مصر لمتابعة جهود الرقابة التموينية وضبط الأغذية منتهية الصلاحية بالأسواق."
-    },
-    {
-     "title": "استقرار أسعار الدرهم الإماراتي أمام الجنيه في البنوك اليوم الثلاثاء 29 ديسمبر 2026",
-     "url": "https://www.cairo24.com/2555431",
-     "source": "القاهرة 24",
-     "time": "2026-12-29T03:23:54.000Z",
-     "seen": "2026-12-29T02:28:17.901Z",
-     "impact": "تهم المسافرين والمتعاملين بالدرهم الإماراتي لمعرفة أسعار الصرف المستقرة أمام الجنيه في البنوك."
+     "title": "وفاة شخص وإصابة 5 آخرين في إطلاق نار داخل معبد للسيخ بولاية كاليفورنيا الأمريكية",
+     "url": "https://www.elbalad.news/7235743",
+     "source": "صدى البلد",
+     "time": "2026-12-29T03:26:48.000Z",
+     "seen": "2026-12-29T03:28:17.951Z"
     },
     {
      "title": "متحور كورونا الجديد يقلق العالم.. ماذا نعرف عن أعراضه وطرق الوقاية منه؟",
@@ -2789,13 +2794,6 @@
      "source": "صدى البلد",
      "time": "2026-12-29T03:10:00.000Z",
      "seen": "2026-12-29T03:18:17.436Z"
-    },
-    {
-     "title": "إبراهيم فايق يكشف مفاجأة بشأن تجديد عقد بن شرقي مع الأهلي",
-     "url": "https://www.elbalad.news/7235699",
-     "source": "صدى البلد",
-     "time": "2026-12-29T03:00:00.000Z",
-     "seen": "2026-12-29T03:08:18.042Z"
     },
     {
      "title": "وزير الاستثمار يستعرض سياسات تيسير التجارة خلال زيارة «مدبولي» للبحرين",
@@ -3485,6 +3483,13 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "11 أسطورة في تشكيلة مالديني.. ماذا قال عن ميسي ورونالدو؟",
+     "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxOSnd2eEdNYnV4dDZXX1lVU2NZXzkzdXBmRnBHQVhFU2FHcjJZQTlSTmhxcEZaZW1WaENZXy15Ym03V2JiTFdwVkJlaUg3ZHR1QU9lWkZscS1RS3Q1RER4QU5MaU1yMndSZTFXQ1JoU01fWU5qZDJaTm1INGwtS3lhVU9rTER2aUdzQktRRUFEVGNFT0ZRbHJGNGZSRGNoZkVwLTJnc256NkZJVk1yazdWOVdKWjUyZVA1YWV6YmhRNUJiMHdwUTFZN3pJVG12Qm9MYk5ZMGJ2ODhFUUVfaFdmRHBnXzFaU2pSMWZQWkF3R0hIXzFkcFQ2NXJvajRxTkVEVnBKOTZMN05XOGFIVk5fUnZMX0loc3pmQXcyM2xKLUhuN2J6bldLallkbllBTnIxNldOZ2RGZnlHT2ptQlFucEl3YTBMTVplTEZ4YTNybkFzYWVjdG1SdmRhcnYwQU9LZTI0aDFUUGcxQklTY3lzclJ1d0hIWGd1X3lHalhKdGdVYWJzcURuRV9EZTgtN1BiMndTNXBlNUFEY0R3VjctVjAzdnNiT2tUMHNCSENUZlAwcGFWWVZrYXFldUZubU45UmJOU3VxTDhrbHB4OTh0MS0xcjlSbnZzOFJxLUJJd2NQYS1uM1E3SEdJZkpkamdhSlV1UG1ZV1BpUGtqQ0E4cExYc2pzR2lBRmUtU3JuUkJ2c3NnVGlxU2tR?oc=5",
+     "source": "Kooora",
+     "time": "2026-12-28T23:06:55.000Z",
+     "seen": "2026-12-29T03:28:17.951Z"
+    },
+    {
      "title": "تقرير المؤشر العالمي للمدن الرياضية.. ما مراكز دبي والدوحة والرياض؟",
      "url": "https://arabic.cnn.com/sport/article/2026/12/29/world-sports-cities-index-results",
      "source": "CNN بالعربية",
@@ -3562,25 +3567,18 @@
      "seen": "2026-12-28T22:18:18.034Z"
     },
     {
+     "title": "3 أندية ومباراة نهائية في الدوحة.. مفاجآت جديدة في ملف السوبر المصري",
+     "url": "https://www.elbalad.news/7235694",
+     "source": "صدى البلد",
+     "time": "2026-12-28T19:28:00.000Z",
+     "seen": "2026-12-29T02:38:17.345Z"
+    },
+    {
      "title": "نجم السيتي عن رودري: لا يفقد الكرة.. يملك عيونًا خلف رأسه",
      "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxOQzhqTEVpb2wwdW14UFVSM0dMMU1OWHppTW1RZUhBVEFoVVlxc3ZVYmR0RDJSZzJsSGRpY3BZWjViTDJZcm5VMDEzaldjcklEdFRlVmJlR01Ea1k2dGo2TGVfbmU3bXdGQmU0LWNCSXc2TE1FNV94a3JELXNMbU94TFpkMzVRNVRVV1ZWaUhjaEtkV2g3M3lOWUVGbDBUNGZKb0Foenh6dUY1eElJZGhfZ21KOWVFLU5ySDh6eE1SOEotakVVVDAzNTJ5SzYzaUJOS2JnMW1BbnlPLWVqaG1iM0ZXNWhUcEh5MEVKX3BTSnpqdk1HMFJmNTJDZlUyV3BnWGktMGpDM0psdU90R1pCcFM3dEQwZEFkNFF1SUo5NDlDeUV2azZWTFdkTk1LNzVMaDhZcWdqN0NKZzJ5bWRXMVF3UWJkLUZGSUZfT0JXWTFPZ3g5X21zeEgwblE3TzlvMUxWUjFoVlJJUzNNM3V4MmI3ajlxajQyQ2F5RElpV3l6RzRhcFpVRGoxUmxxQU9uNUhFVFdXdjQ1a3plWlFGWS1OZjBqOWp2ZHl3cmN4TGxJYkJwb2w4ekw5MkM3ZENFRGpaaHlVNkRwNU5tc3hEVDVlYkc0dV95SVpqb1lyVERoMUpOTTNBczZCR2U4QjVqdFR0XzNjNTk0ODhuTXhxdHYtcHMzd2VWYUY5bzlhOWIxenNYakNhajNiNTlZMnRaYmxZZm81QVk?oc=5",
      "source": "Kooora",
      "time": "2026-12-28T19:06:24.000Z",
      "seen": "2026-12-28T22:18:18.034Z"
-    },
-    {
-     "title": "3 أندية ومباراة نهائية في الدوحة.. مفاجآت جديدة في ملف السوبر المصري",
-     "url": "https://www.elbalad.news/7235694",
-     "source": "صدى البلد",
-     "time": "2026-12-28T19:03:00.000Z",
-     "seen": "2026-12-29T02:38:17.345Z"
-    },
-    {
-     "title": "رونالدو يتوج بجائزة \"الأعظم\" ويوجه نداء للسلام",
-     "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPRGx6TG9vTFNla3dXd19SdTdaRHYzaWM4cGphMVozaEh2ckhoN1cwYU5haHAxb0kwU0t3SVBsTGtuTzhRTXNpeHJpWU84TGdOZTVFWGZuemFzUlFXOEtKVnhfamloRW1zcVFHbXZxWnAxM2QyRVRLYkp3U2w2MEhHaGREQzc2WUdiNkYzdnY1ZE1icTdwYjE2aXJWVDNFVGE4ZmlvUTh4ZXhiaURuTG5SQnNhMXJrQkJNbnZOYWhYYjRHejJpVWJwbTdYbUpaSjJxSUtyRDBnQ3BDOEpENWtLb2thNzBSTTduMkhIWHFzcE5FQVFHYXBVUzJlcktuenI0TUY4RHZZV3dUeGdLbjNvVHNRSXhrWlRnMnoyUjMzS25uSjlqb0xoN0VmSGsxbHlCNlZsYUJHYTRGSm1XUVhJWFlsYlQzMTJxdzNra1Z0Z1ZlUUJTQkMxUjFhQVhzcm9oZkI5UzVGVXlXanlPZzNtcWFiY1FuSGFVWWd1MTBGVGt6cUVMMnU0aktHTk5TbTjSAZQDQVVfeXFMTmJaZUp4YWlWQkRhTnYwSTZ6ZEdqRWJVS3o3S1VVUzZGUF9nZVVqMWw5cmUxX2pyQkNxSThRbzhhdkVDYmswZkxqeUpqS1JNdjdpS09xVnRpaG9RWFlEUFh1SlVhT1JyWl9ieTUzcS1hTkJrMnBxaFFmZVcwWnJ2cDR1ODB5cmdvMXFrVHNSNDZkT3NvdENGZEEzRk96ZVJTeGhhbFpyNVU4ekk5YW1sSXZ6ZHp6UVhhT2Q4RHNCMXYxOUZkR2h3REU4QU5TZjVTenFrRzdONkxKVS1wZzFKdERiOWlzdkNEa3RUWS1HVVVUSF9VUEhIa2l2NS1oNjl6SWI0RmpPZkVZT05uVFNmZGdPTko3QXVnWDVnSnV0OGJ3cnYwa0hlaFNIS1NOeGFETGhKclBkWjBEdHpXaVVwS2s0VndIZE9BbVdQOVBVazdiY184N2dteUt0VWF0Sk9SR0pMbjlsOTZiZHQ0ZHVaN1FPaDBPWng1WnNCUXprTHpFemdxWUc0dWJVNmhnWW9EQjFmdFM?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-28T18:47:40.000Z",
-     "seen": "2026-12-28T20:47:55.295Z"
     }
    ],
    "ai": false
@@ -3598,12 +3596,17 @@
    "error": "no items"
   },
   {
-   "section": "economy",
+   "section": "citizen",
    "feed": "www.bing.com",
    "error": "no items"
   },
   {
    "section": "citizen",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "realestate",
    "feed": "www.bing.com",
    "error": "no items"
   }
