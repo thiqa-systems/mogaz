@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:25:52.091Z",
+ "updated": "2026-12-29T19:35:51.422Z",
  "minute": [
   "تراجعت أسعار الذهب في مصر خلال التعاملات المسائية وسجل عيار 21 نحو 5590 جنيهاً.",
   "بدأ البرلمان المصري صياغة قانون لإنشاء هيئة مستقلة لتنظيم السوق العقاري، فيما تقرر منع تجديد تصاريح انتظار السيارات أمام عقارات القاهرة.",
@@ -11,7 +11,9 @@
   "at": "2026-12-29T19:15:51.586Z",
   "model": "gemini-3.6-flash",
   "key": 4,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: The operation was aborted due to timeout; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: The operation was aborted due to timeout; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-29T19:35:51.422Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5377,
-   "change": -1.56,
-   "asOf": "2026-12-29T19:15:52.000Z",
+   "value": 5373,
+   "change": -1.63,
+   "asOf": "2026-12-29T19:28:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6139,
-   "change": -1.56,
-   "asOf": "2026-12-29T19:15:52.000Z",
+   "value": 6134,
+   "change": -1.63,
+   "asOf": "2026-12-29T19:28:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4609,
-   "change": -1.56,
-   "asOf": "2026-12-29T19:15:52.000Z",
+   "value": 4605,
+   "change": -1.63,
+   "asOf": "2026-12-29T19:28:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43014,
-   "change": -1.56,
-   "asOf": "2026-12-29T19:15:52.000Z",
+   "value": 42980,
+   "change": -1.63,
+   "asOf": "2026-12-29T19:28:47.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3557,
-   "change": -1.29,
-   "asOf": "2026-12-29T19:15:52.000Z",
+   "value": 3554,
+   "change": -1.37,
+   "asOf": "2026-12-29T19:28:47.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.063,
-   "change": -0.64,
-   "asOf": "2026-12-29T19:25:42.000Z",
+   "value": 1.0626,
+   "change": -0.68,
+   "asOf": "2026-12-29T19:38:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 87.02,
-   "change": -3.47,
-   "asOf": "2026-12-29T19:15:28.000Z",
+   "value": 87.14,
+   "change": -3.34,
+   "asOf": "2026-12-29T19:28:59.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -165,9 +167,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7384,
-   "change": -0.47,
-   "asOf": "2026-12-29T19:25:55.000Z",
+   "value": 7385,
+   "change": -0.46,
+   "asOf": "2026-12-29T19:38:55.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47774,
-   "change": -2.43,
-   "asOf": "2026-12-29T19:25:53.000Z",
+   "value": 47739,
+   "change": -2.5,
+   "asOf": "2026-12-29T19:38:56.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2800,25 +2802,32 @@
      "impact": "تسهم منظومة وزارة النقل الجديدة في تحسين متابعة إيرادات الهيئات الحكومية مما يدعم كفاءة إدارة الأصول العادلة."
     },
     {
-     "title": "بورصة الدار البيضاء تنهي تداولاتها على وقع الارتفاع",
-     "url": "https://www.elbalad.news/7236720",
+     "title": "ياسر ريان يحدد احتياجات الأهلي في يناير.. 3 مراكز تحتاج إلى التدعيم",
+     "url": "https://www.elbalad.news/7236726",
      "source": "صدى البلد",
-     "time": "2026-12-29T19:24:58.000Z",
-     "seen": "2026-12-29T19:25:52.091Z"
+     "time": "2026-12-29T19:31:00.000Z",
+     "seen": "2026-12-29T19:35:51.422Z"
     },
     {
-     "title": "مصادر يمنية: غارات جوية تستهدف منطقة رأس عيسى شمال الحديدة",
-     "url": "https://www.elbalad.news/7236719",
+     "title": "توتنهام يتفق مع أوسيليو ليكون مديرًا رياضيًا مشاركًا",
+     "url": "https://www.elbalad.news/7236716",
      "source": "صدى البلد",
-     "time": "2026-12-29T19:24:05.000Z",
-     "seen": "2026-12-29T19:25:52.091Z"
+     "time": "2026-12-29T19:30:57.000Z",
+     "seen": "2026-12-29T19:35:51.422Z"
     },
     {
-     "title": "رئيس جامعة الأزهر: الأبحاث المقدمة تفتح آفاقا جديدة لتطوير دور المؤسسات الإفتائية",
-     "url": "https://www.elbalad.news/7236721",
+     "title": "بورش 911 GT3 RS 2028.. هل ينتهي عصر التنفس الطبيعي؟",
+     "url": "https://www.elbalad.news/7236278",
      "source": "صدى البلد",
-     "time": "2026-12-29T19:21:33.000Z",
-     "seen": "2026-12-29T19:25:52.091Z"
+     "time": "2026-12-29T19:30:00.000Z",
+     "seen": "2026-12-29T19:35:51.422Z"
+    },
+    {
+     "title": "متحدث الحكومة: نستهدف إنشاء محطات شمسية في 7 آلاف مصنع",
+     "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxPQk84TEJlb3htX2t4SG5sOUp1R1J6Yjc2endtOUFKb2NDQlNBWkVBbEIwVnVfbmU3RHM5NlJnalMyeHpDNVFyTjZBaUxvU2VQWU9JUFFqS2dMUFBtd1RxTjJaQUpiWktWMmpBQkFGUi0zbzVwSWVJd0N2VWxxY0RPenI2NkRIZ01Wc2dhbXlYT1RiVWRMdFZNMGE2OVg1c3hDVlZrQTdlbDlzcldTTWtSQ0JYRXd0VW1YVDBDMUlZOVEyOVVJM1dkN1o0ZXMySWptQmJkTFQ2aTdKSmxlRTFKSW5qSm43dHFOU1czd1JyeGctZnIxTkhrMDN2V185ODBTU21YVnZoZm12M0xPQ2dxUjJtNURMcmRFdlh5c3U3SEZnUXNkeGtmbjRQVGhUVGlIdzNMb05ZVktnVHJFT2JtZkFBbHVhVzZQMlZnaDBObVpWeE1vM0ZHNTd0bHNYdUtfMlpBd0IwMWV6eXFLTFBzZjYxem5iSEV1ekNMcXRSRFNaNkl2M1l5XzZ3S3g4QU9od3cxOU9IMWNCRERCTUdaei1rS2ZmS3lwWWdFNHRNZXkzbUU3TFNNRnBfRkgwZnJ1OXFobm1BazMwZTlmR19RSWFaTUptbzZVV3V30gHgA0FVX3lxTE81cjA1by03ZFpLTUxzbExFZjF0UjYtN1NUbFJpZkxFMDFlOUJKRmR0QUlOX1l2RTNNc3dfb19HZEI1cXVZNVJyeUxpYVBCS3NacG9aRFhnVEpUNjdBWHVfOWs1TUJIbWpsOU5BS2x6TGpUWFAyZnJmUnNIbGRueFI5cGdBYkxITFNoZUdVWlZvQXEyYzZqNVVxVkY1RHo5Umd2RWw4ZzhHVjh5UHdUMkhITjdVSGZPa3RIMGRITWZwS3RuTDFkMHpVbWZMT0Z2a0FqaFZZNGlRN2VIUERsNnlER2hXbXcwUFh2VzNjUC1na3M1UEczQzJ0VDlUeVhjMGgyTzJ5bm5LSkdTTnJqajRkUllMQjBpb2lUcjBHTU5kUHJIZWpXUkc3cVRkcVZSa3lkNzZaRjZwV3phQnltWFRZS1hVTjdvLS1INkppSk9tQlMwbGFPRGk5anFIU3JjT0tLbHpvX1hPb0hjUzlxVGU0aWNkY3NtRHN1alZTM2J0d2QxdUwzZGdpc0QtWjNtYk5pWTJUSXdLbW9kZkVrVUM3cEZnNC1OMnJ3Z01sTEVDNmlUM25tWjMzR2RzQ2NrVG1aWk1hYW9ta1lIMWZLUnoxY1RHenUxdFFtWThhQ29oaA?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-29T19:22:21.000Z",
+     "seen": "2026-12-29T19:35:51.422Z"
     },
     {
      "title": "\"متحدث الوزراء\": مدبولي يشكل مجموعة عمل من 6 وزارات للتوسع في استخدام الطاقة المتجددة",
@@ -2855,13 +2864,6 @@
      "source": "الشرق الأوسط",
      "time": "2026-12-29T17:33:32.000Z",
      "seen": "2026-12-29T19:25:52.091Z"
-    },
-    {
-     "title": "مدبولي يستعرض التصورات المقترحة لتطوير شارع الهرم عقب الانتهاء من تنفيذ أعمال الخط الرابع لمترو الأنفاق",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBjUjVXRGFaeFFuUDBYUkZPSEI5WlJHbDQ5VE0wV3pCaFJBdmVSSDBNcEFMdGRnbkltUXdGUmlCdFdnUGNU?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-29T17:24:43.000Z",
-     "seen": "2026-12-29T19:15:51.586Z"
     }
    ]
   },
@@ -2876,6 +2878,13 @@
      "time": "2026-12-29T19:00:00.000Z",
      "seen": "2026-12-29T19:05:52.079Z",
      "impact": "يؤثر تراجع سعر الذهب عيار 21 إلى 5590 جنيهاً على قرارات الأفراد والمستثمرين المهتمين بالشراء أو الادخار."
+    },
+    {
+     "title": "اختراق 51 ألف نقطة يفتح الطريق أمام EGX30 لاستهداف مستويات جديدة",
+     "url": "https://alborsaanews.com/2026/12/29/2016920",
+     "source": "البورصة",
+     "time": "2026-12-29T18:58:32.000Z",
+     "seen": "2026-12-29T19:35:51.422Z"
     },
     {
      "title": "تحرك سعر الذهب اليوم الثلاثاء 29- 12- 2026 في مصر",
@@ -2898,6 +2907,13 @@
      "time": "2026-12-29T18:42:00.000Z",
      "seen": "2026-12-29T18:55:51.266Z",
      "impact": "تراجع سعر الجنيه الذهب دون 45 ألف جنيه يهم الراغبين في تقييم محفظتهم الاستثمارية والسيولة المالية في مصر."
+    },
+    {
+     "title": "535 مليون دولار صافى مشتريات الأجانب والعرب بأذون الخزانة",
+     "url": "https://alborsaanews.com/2026/12/29/2016957",
+     "source": "البورصة",
+     "time": "2026-12-29T18:39:56.000Z",
+     "seen": "2026-12-29T19:35:51.422Z"
     },
     {
      "title": "ما هي حركة \"النجباء\" العراقية المسلحة التي أمر الزيدي بفك ارتباط أحد ألوية الحشد الشعبي بها؟",
@@ -2944,13 +2960,6 @@
      "seen": "2026-12-29T18:55:51.266Z"
     },
     {
-     "title": "وزير التموين يترأس اجتماعًا موسعًا لبحث آليات ضبط الأسواق",
-     "url": "https://alborsaanews.com/2026/12/29/2016962",
-     "source": "البورصة",
-     "time": "2026-12-29T18:01:00.000Z",
-     "seen": "2026-12-29T18:35:52.015Z"
-    },
-    {
      "title": "سعر الذهب اليوم الثلاثاء 29 ديسمبر 2026.. عيار 21 بدون مصنعية بـ5590 جنيه",
      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPS00xRTVrdWxNTkFYYUN6NXdiQm5haFNWak5CUWJ5OXQ0dlB1Vngyb016bmNsWFNBVEhGOEtITGJIZ2tWaVVzT2QydGlDT0ZXLVE0eTBkRHBLNS0tY3BFM0NUaXZJWUhZZXMtck5xTW1hbFM2OVp5cFlNN1lCQjZ1c2ZLYlhLRUR0RVRSS0xoSnRPOGlOaHdGeG5IZ3NDZ1ZmaVlRdEhtaTRKQTFCYmZLeFdOcjRtY0JzYndUdGRvOERDekxxZlNraW1Ua2NSNWY2V2JwSHlfLVRNNWJvQlV5QXd1Nm5fUXFTNkQzT1NJamFuVUpsaG90aW9wVVoydTV4VDV0VUpCcHRPOGo5Q21icEIwN1NKSzdnai1JaTNYZkN5dkF2bTU3UDU4dWV1X09LUW1Jd2x3VE5jczAzMnFPOS1TQzU5UGh3bTdOQTB3bHlSTWtZQ1pnaGtZWlJPd2tETTBPRWdyYmJ5X3VfNkhpbGliaWNvaDNvTzdMdXMwVWkzTXp5NjhhTWJB0gGEA0FVX3lxTE1tc1FJc2xNM0I4TGNscnN6dXMxYmxuWm01aEU3ZnFtT2d3R0U4cTBieU5oS1k2aDduNDh6Z09CVlgwUTN6VkFGYkZRZGpxUUtmT3htZXI0STJaT1FnY193OHhtU0FjV0FJWVc0Wk1tRkZ0aTN1UFcyT29iZC1FazJfTHRLdlN0N0g4bHBqYUlZbGw0Vmw4M0NIRG5tNWN2VFdmS3RmckFkaHBpQ0RGWXBjUVBPeEJBd1dxSnZMaDVCY0tjMWIyZlMtMGVWRE12VC1pVkdIN3FZU2RBci1ScEhSM1hUZmQ4MnY5ZTdadk9hNUNoSjZ6R0lXTnJSV3dUMHJNQ09BSS1pV2Q5bDI1NXAyT01ndmtvY3E5dkMtWllLSXVnVzBtXzgtM3RndzIxYzAyZXlXUjNzLWFTYkpoc0F0RWVtT3ZzZ19zUmY0TEhld0NIUFowaTVhaTJCWDdCLU5YWTE0TmhudkZiVjBQNy10a2QySnVXa2MxVWVUTzUzRlptXzk?oc=5",
      "source": "اليوم السابع",
@@ -2964,13 +2973,6 @@
      "source": "Masrawy",
      "time": "2026-12-29T18:00:00.000Z",
      "seen": "2026-12-29T18:45:51.833Z"
-    },
-    {
-     "title": "هل يؤدي استخدام ترامب القوة مع خصومه إلى عالم أكثر اضطرابا؟",
-     "url": "https://www.bbc.com/arabic/articles/cme88y629ky2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-29T17:56:04.000Z",
-     "seen": "2026-12-29T18:05:51.230Z"
     }
    ]
   },
@@ -3303,6 +3305,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "الملك فيليبي السادس يكلّف زعيم اليمين المحافظ ألبرتو نونييث فيخو بتشكيل الحكومة الجديدة",
+     "url": "https://arabic.euronews.com/2026/12/29/king-felipe-vi-tasks-conservative-right-wing-leader-alberto-feijoo-form-new-government",
+     "source": "يورونيوز",
+     "time": "2026-12-29T19:30:09.000Z",
+     "seen": "2026-12-29T19:35:51.422Z"
+    },
+    {
+     "title": "قطع طرقات وتصعيد أمني.. تجدّد احتجاجات مناصري \"حزب الله\" وسط تعزيزات عسكرية في بيروت",
+     "url": "https://arabic.euronews.com/2026/12/29/lebanon-beirut-hezbollah-protests-aoun-army-explosions",
+     "source": "يورونيوز",
+     "time": "2026-12-29T19:30:06.000Z",
+     "seen": "2026-12-29T19:35:51.422Z"
+    },
+    {
      "title": "تحذير أمريكي في مجلس الأمن: ترامب لن يسمح بتحول كوبا إلى \"نسخة من الحوثيين\" في منطقة الكاريبي",
      "url": "https://arabic.euronews.com/2026/12/29/us-warning-at-the-security-council",
      "source": "يورونيوز",
@@ -3310,26 +3326,11 @@
      "seen": "2026-12-29T19:15:51.586Z"
     },
     {
-     "title": "سوريا تفتح خطاً جديداً مع القاهرة وعمّان.. تحالف عربي قد يغيّر موازين المنطقة ويقلق إسرائيل",
-     "url": "https://arabic.euronews.com/2026/12/29/syria-opens-a-new-channel-with-cairo-and-amman",
-     "source": "يورونيوز",
-     "time": "2026-12-29T19:00:32.000Z",
-     "seen": "2026-12-29T18:05:51.230Z",
-     "impact": "فتح مسارات تواصل بين سوريا والقاهرة وعمان ينعكس على العلاقات الإقليمية وفرص التبادل الاقتصادي في المنطقة."
-    },
-    {
      "title": "كوبا تشدد قبضتها الأمنية بعد الضربات الأميركية",
      "url": "https://www.skynewsarabia.com/world/1914456-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B4%D8%AF%D8%AF-%D9%82%D8%A8%D8%B6%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-29T18:54:49.000Z",
      "seen": "2026-12-29T19:05:52.079Z"
-    },
-    {
-     "title": "ترامب يهدد بقطع شريان مالي عن الصومال.. مليارات الدولارات وتحذيرات من تداعيات كارثية على الأسر",
-     "url": "https://arabic.euronews.com/2026/12/29/trump-threatens-to-cut-off-a-financial-lifeline-to-somalia",
-     "source": "يورونيوز",
-     "time": "2026-12-29T18:30:12.000Z",
-     "seen": "2026-12-29T18:35:52.015Z"
     },
     {
      "title": "ملك البحرين يزور مصر.. والسيسي: الأمن القومي العربي \"وحدة واحدة لا تتجزأ\"",
@@ -3351,6 +3352,13 @@
      "url": "https://www.skynewsarabia.com/middle-east/1914453-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D9%82%D8%AA%D8%B1%D8%A8-%D8%AD%D8%B3%D9%85-%D9%85%D9%84%D9%81-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D9%85%D9%86%D9%81%D9%84%D8%AA",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-29T18:00:52.000Z",
+     "seen": "2026-12-29T18:05:51.230Z"
+    },
+    {
+     "title": "هل يؤدي استخدام ترامب القوة مع خصومه إلى عالم أكثر اضطرابا؟",
+     "url": "https://www.bbc.com/arabic/articles/cme88y629ky2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-29T17:56:04.000Z",
      "seen": "2026-12-29T18:05:51.230Z"
     },
     {
@@ -3393,13 +3401,6 @@
      "url": "https://www.aljazeera.net/arts/2026/12/29/%d8%b3%d9%85%d9%8a%d8%b1%d8%a9-%d8%b3%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d9%8a%d8%b1%d8%a7%d8%b1%d8%a7?traffic_source=rss",
      "source": "الجزيرة",
      "time": "2026-12-29T16:07:29.000Z",
-     "seen": "2026-12-29T19:15:51.586Z"
-    },
-    {
-     "title": "خلاف على الراتب أشعل ثورة.. فيفا يقر 7 تغييرات جوهرية تعيد تشكيل سوق الانتقالات",
-     "url": "https://www.aljazeera.net/sport/2026/12/29/%d8%ae%d9%84%d8%a7%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b1%d8%a7%d8%aa%d8%a8-%d8%a3%d8%b4%d8%b9%d9%84-%d8%ab%d9%88%d8%b1%d8%a9-%d9%81%d9%8a%d9%81%d8%a7-%d9%8a%d9%82%d8%b1-7?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-29T16:00:00.000Z",
      "seen": "2026-12-29T19:15:51.586Z"
     }
    ]
@@ -3629,6 +3630,11 @@
    "section": "egypt",
    "feed": "اليوم السابع",
    "error": "no items"
+  },
+  {
+   "section": "sports",
+   "feed": "news.google.com",
+   "error": "HTTP 429"
   }
  ],
  "marketErrors": []
