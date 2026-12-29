@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:29:32.430Z",
+ "updated": "2026-12-29T03:39:32.433Z",
  "minute": [
   "تتصدر الأخبار العالمية إدانات ودعوات لخفض التصعيد بين الولايات المتحدة وكوبا مع انعقاد جلسة طارئة لمجلس الأمن.",
   "تتابع القطاعات المحلية في مصر تداعيات انهيار عقار أسيوط واستمرار الحملات التموينية على الأغذية فاسدة المصدر.",
@@ -12,8 +12,8 @@
   "model": "gemini-3.6-flash",
   "key": 4,
   "impacts": 8,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 503; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-29T03:29:32.430Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-29T03:39:32.433Z"
  },
  "markets": [
   {
@@ -33,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5484,
-   "change": 0.41,
-   "asOf": "2026-12-29T03:22:31.000Z",
+   "value": 5477,
+   "change": 0.28,
+   "asOf": "2026-12-29T03:33:37.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -44,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6261,
-   "change": 0.41,
-   "asOf": "2026-12-29T03:22:31.000Z",
+   "value": 6253,
+   "change": 0.28,
+   "asOf": "2026-12-29T03:33:37.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -54,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4701,
-   "change": 0.41,
-   "asOf": "2026-12-29T03:22:31.000Z",
+   "value": 4695,
+   "change": 0.28,
+   "asOf": "2026-12-29T03:33:37.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -64,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43873,
-   "change": 0.41,
-   "asOf": "2026-12-29T03:22:31.000Z",
+   "value": 43818,
+   "change": 0.28,
+   "asOf": "2026-12-29T03:33:37.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -75,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3622,
-   "change": 0.51,
-   "asOf": "2026-12-29T03:22:31.000Z",
+   "value": 3617,
+   "change": 0.38,
+   "asOf": "2026-12-29T03:33:37.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -148,7 +148,7 @@
    "group": "global",
    "value": 1.0669,
    "change": -0.27,
-   "asOf": "2026-12-29T03:31:42.000Z",
+   "asOf": "2026-12-29T03:42:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -157,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 88.93,
-   "change": -1.35,
-   "asOf": "2026-12-29T03:22:02.000Z",
+   "value": 88.89,
+   "change": -1.4,
+   "asOf": "2026-12-29T03:32:06.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -178,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48996,
-   "change": -0.49,
-   "asOf": "2026-12-29T03:32:31.000Z",
+   "value": 49145,
+   "change": -0.19,
+   "asOf": "2026-12-29T03:43:34.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2733,6 +2733,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "احتجاجات أمام البيت الأبيض تنديدا بالهجوم الأمريكي على كوبا",
+     "url": "https://www.vetogate.com/5801031",
+     "source": "فيتو",
+     "time": "2026-12-29T04:33:51.000Z",
+     "seen": "2026-12-29T03:39:32.433Z"
+    },
+    {
      "title": "لإعادة الانضباط بالشوارع.. حي منتزه أول بالإسكندرية يزيل التعديات على حرم الطريق العام",
      "url": "https://www.cairo24.com/2555792",
      "source": "القاهرة 24",
@@ -2768,11 +2775,18 @@
      "seen": "2026-12-29T03:18:17.436Z"
     },
     {
-     "title": "تغير المناخ يحذر المزارعين من أمطار اليوم الثلاثاء ويوجه بـ 6 توصيات عاجلة للمحاصيل",
-     "url": "https://www.vetogate.com/5800974",
-     "source": "فيتو",
-     "time": "2026-12-29T04:08:23.000Z",
-     "seen": "2026-12-29T03:18:17.436Z"
+     "title": "رئيس اتحاد الشركات: نقل الأولمبياد للإسكندرية بمناسبة مرور ٦٠ عاما على نشأة الاتحاد",
+     "url": "https://www.elbalad.news/7235742",
+     "source": "صدى البلد",
+     "time": "2026-12-29T03:35:18.000Z",
+     "seen": "2026-12-29T03:39:32.433Z"
+    },
+    {
+     "title": "اتحاد الكرة في ورطة بسبب الأهلي.. إبراهيم فايق يكشف كواليس أزمة السوبر",
+     "url": "https://www.elbalad.news/7235697",
+     "source": "صدى البلد",
+     "time": "2026-12-29T03:30:00.000Z",
+     "seen": "2026-12-29T03:39:32.433Z"
     },
     {
      "title": "الديمقراطيون في الكونجرس الأمريكي يؤمّنون النصاب اللازم للتحرك ضد الضربات العسكرية على كوبا",
@@ -2780,20 +2794,6 @@
      "source": "صدى البلد",
      "time": "2026-12-29T03:27:44.000Z",
      "seen": "2026-12-29T03:29:32.430Z"
-    },
-    {
-     "title": "وفاة شخص وإصابة 5 آخرين في إطلاق نار داخل معبد للسيخ بولاية كاليفورنيا الأمريكية",
-     "url": "https://www.elbalad.news/7235743",
-     "source": "صدى البلد",
-     "time": "2026-12-29T03:26:48.000Z",
-     "seen": "2026-12-29T03:28:17.951Z"
-    },
-    {
-     "title": "متحور كورونا الجديد يقلق العالم.. ماذا نعرف عن أعراضه وطرق الوقاية منه؟",
-     "url": "https://www.elbalad.news/7235726",
-     "source": "صدى البلد",
-     "time": "2026-12-29T03:10:00.000Z",
-     "seen": "2026-12-29T03:18:17.436Z"
     },
     {
      "title": "وزير الاستثمار يستعرض سياسات تيسير التجارة خلال زيارة «مدبولي» للبحرين",
@@ -3567,18 +3567,18 @@
      "seen": "2026-12-28T22:18:18.034Z"
     },
     {
-     "title": "3 أندية ومباراة نهائية في الدوحة.. مفاجآت جديدة في ملف السوبر المصري",
-     "url": "https://www.elbalad.news/7235694",
-     "source": "صدى البلد",
-     "time": "2026-12-28T19:31:00.000Z",
-     "seen": "2026-12-29T02:38:17.345Z"
-    },
-    {
      "title": "نجم السيتي عن رودري: لا يفقد الكرة.. يملك عيونًا خلف رأسه",
      "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxOQzhqTEVpb2wwdW14UFVSM0dMMU1OWHppTW1RZUhBVEFoVVlxc3ZVYmR0RDJSZzJsSGRpY3BZWjViTDJZcm5VMDEzaldjcklEdFRlVmJlR01Ea1k2dGo2TGVfbmU3bXdGQmU0LWNCSXc2TE1FNV94a3JELXNMbU94TFpkMzVRNVRVV1ZWaUhjaEtkV2g3M3lOWUVGbDBUNGZKb0Foenh6dUY1eElJZGhfZ21KOWVFLU5ySDh6eE1SOEotakVVVDAzNTJ5SzYzaUJOS2JnMW1BbnlPLWVqaG1iM0ZXNWhUcEh5MEVKX3BTSnpqdk1HMFJmNTJDZlUyV3BnWGktMGpDM0psdU90R1pCcFM3dEQwZEFkNFF1SUo5NDlDeUV2azZWTFdkTk1LNzVMaDhZcWdqN0NKZzJ5bWRXMVF3UWJkLUZGSUZfT0JXWTFPZ3g5X21zeEgwblE3TzlvMUxWUjFoVlJJUzNNM3V4MmI3ajlxajQyQ2F5RElpV3l6RzRhcFpVRGoxUmxxQU9uNUhFVFdXdjQ1a3plWlFGWS1OZjBqOWp2ZHl3cmN4TGxJYkJwb2w4ekw5MkM3ZENFRGpaaHlVNkRwNU5tc3hEVDVlYkc0dV95SVpqb1lyVERoMUpOTTNBczZCR2U4QjVqdFR0XzNjNTk0ODhuTXhxdHYtcHMzd2VWYUY5bzlhOWIxenNYakNhajNiNTlZMnRaYmxZZm81QVk?oc=5",
      "source": "Kooora",
      "time": "2026-12-28T19:06:24.000Z",
      "seen": "2026-12-28T22:18:18.034Z"
+    },
+    {
+     "title": "\"أوقفوا الحروب\".. رونالدو يوجه رسالة لقادة العالم من حفل جوائز غلوب سوكر",
+     "url": "https://arabic.cnn.com/sport/article/2026/12/28/ronaldo-calls-for-an-end-to-wars",
+     "source": "CNN بالعربية",
+     "time": "2026-12-28T18:44:02.000Z",
+     "seen": "2026-12-29T03:39:32.433Z"
     }
    ],
    "ai": false
