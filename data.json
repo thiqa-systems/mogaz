@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:37:40.619Z",
+ "updated": "2026-12-30T02:47:40.640Z",
  "minute": [
   "سجلت الأسواق استقرارًا في سعر جرام الذهب عيار 21 بمصر عند 5590 جنيهًا، بالتزامن مع تراجع أسبوعي لسعر الدولار في البنوك.",
   "صدر قرار في القاهرة بوقف تجديد وتراخيص انتظار السيارات أمام العقارات السكنية.",
@@ -11,7 +11,9 @@
   "at": "2026-12-30T02:27:40.666Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 503; gemini-3.8-flash key3: HTTP 503; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-30T02:47:40.640Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5388,
-   "change": -0.19,
-   "asOf": "2026-12-30T02:27:42.000Z",
+   "value": 5384,
+   "change": -0.26,
+   "asOf": "2026-12-30T02:38:51.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6151,
-   "change": -0.19,
-   "asOf": "2026-12-30T02:27:42.000Z",
+   "value": 6147,
+   "change": -0.26,
+   "asOf": "2026-12-30T02:38:51.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4618,
-   "change": -0.19,
-   "asOf": "2026-12-30T02:27:42.000Z",
+   "value": 4615,
+   "change": -0.26,
+   "asOf": "2026-12-30T02:38:51.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 43101,
-   "change": -0.19,
-   "asOf": "2026-12-30T02:27:42.000Z",
+   "value": 43071,
+   "change": -0.26,
+   "asOf": "2026-12-30T02:38:51.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3564,
-   "change": -0.01,
-   "asOf": "2026-12-30T02:27:42.000Z",
+   "value": 3561,
+   "change": -0.08,
+   "asOf": "2026-12-30T02:38:51.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -84,8 +86,8 @@
    "unit": "ج.م",
    "group": "fx",
    "value": 57.16,
-   "change": -0.51,
-   "asOf": "2026-12-30T02:35:45.000Z",
+   "change": -0.5,
+   "asOf": "2026-12-30T02:45:46.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -125,7 +127,7 @@
    "group": "fx",
    "value": 68.48,
    "change": -0.44,
-   "asOf": "2026-12-30T02:35:45.000Z",
+   "asOf": "2026-12-30T02:45:46.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,7 +148,7 @@
    "group": "global",
    "value": 1.063,
    "change": -0.43,
-   "asOf": "2026-12-30T02:36:45.000Z",
+   "asOf": "2026-12-30T02:48:46.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 86.41,
-   "change": -3.31,
-   "asOf": "2026-12-30T02:26:03.000Z",
+   "value": 86.3,
+   "change": -3.44,
+   "asOf": "2026-12-30T02:35:17.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47963,
-   "change": -2.05,
-   "asOf": "2026-12-30T02:37:31.000Z",
+   "value": 47921,
+   "change": -2.13,
+   "asOf": "2026-12-30T02:48:58.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2795,6 +2797,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "روبيو: من غير المقبول ألا يتمكن الكوبيون من اختيار قادتهم ولن أكشف عن هوية من نتحدث إليهم",
+     "url": "https://www.vetogate.com/5801724",
+     "source": "فيتو",
+     "time": "2026-12-30T03:45:49.000Z",
+     "seen": "2026-12-30T02:47:40.640Z"
+    },
+    {
      "title": "هيئة المجتمعات العمرانية تطرح فرصًا استثمارية خدمية بنظام حق الانتفاع",
      "url": "https://www.vetogate.com/5801670",
      "source": "فيتو",
@@ -2830,12 +2839,11 @@
      "seen": "2026-12-30T02:27:40.666Z"
     },
     {
-     "title": "نصائح للأمهات للتعامل مع نوبات القلق لدى الأبناء قبل الامتحانات",
-     "url": "https://www.vetogate.com/5801692",
-     "source": "فيتو",
-     "time": "2026-12-30T03:22:31.000Z",
-     "seen": "2026-12-30T02:27:40.666Z",
-     "impact": "تساعد الأمهات والأسر في مصر على اتباع إرشادات للتعامل مع التوتر والقلق لدى أبنائهم قبل الامتحانات."
+     "title": "زعيم كوريا الشمالية: مازلت أحمل «مشاعر طيبة» تجاه ترامب",
+     "url": "https://www.elbalad.news/7237008",
+     "source": "صدى البلد",
+     "time": "2026-12-30T02:39:42.000Z",
+     "seen": "2026-12-30T02:47:40.640Z"
     },
     {
      "title": "دعاء حكم تكشف شخصيتها لـ «صدى البلد»: أجسّد دور طبيبة نفسية في مسلسل «ابن الغربة» | فيديو",
@@ -2847,13 +2855,6 @@
     {
      "title": "حسن موسى يكشف كواليس رحيله عن الزمالك: قرار إبعادي «باطل» واجتماعات المجلس عليها علامات استفهام",
      "url": "https://www.elbalad.news/7236972",
-     "source": "صدى البلد",
-     "time": "2026-12-30T02:30:00.000Z",
-     "seen": "2026-12-30T02:37:40.619Z"
-    },
-    {
-     "title": "«مواقف وطرائف» .. إعلامي يكشف حقيقة مفاوضات الأهلي مع «بيزيرا»",
-     "url": "https://www.elbalad.news/7236948",
      "source": "صدى البلد",
      "time": "2026-12-30T02:30:00.000Z",
      "seen": "2026-12-30T02:37:40.619Z"
@@ -2880,18 +2881,18 @@
      "seen": "2026-12-30T01:06:15.049Z"
     },
     {
+     "title": "موعد افتتاح جنينة الحيوانات 2027.. التشغيل التجريبى فى الربع الثانى",
+     "url": "https://news.google.com/rss/articles/CBMijARBVV95cUxNc1V3dzJyc3N2OHZsSEhzQ205ZHZRSUg3RlJPdDBJSFBWLWlnWE4tLVc4dGJLVHIyWmE1UEx4UFcyN1BLQzNaNTNObjBqQmYtalprQVpTSnRZUzJHVjh0dnY4VF9qbTl5anM4RlFLMVljdUJnaVZlaTVtU0NzMWFMb0NPN3ZHZHgySlpOR0ZJS2M2Qnl1NjFqSHZfWEtEd3JCbUw0cHpXM0tIZWNfbExxV0tmcklMQmlPcEFHS2hMS2pXWFRDVWZ6dkhJcXFnbVQzM0tueUZJTzZmRVl2NzFPbnlycDc0NXZzYWZVaDE1UVdEcjVwUGljcHJGOERCeU9iX3dQa0tFM0J1a2YwRWt5SERBcWFkbXNIbzd1a0RBOTZRUTlwci03RHNVaEdjYVlhX1ZwYldiVEFWcHJMcFRpZnFfdzYyZHZ2Ny02OW1SeV8xdEVMQ1otTkxCRC1nUkRzLVZNV05ta3JLSEJESkFNM1RkNGF1UVkxbFBmaXBKc3JVa0NOTkg4NFBlbVE5NmN4UGZsTDItZTlmbHExYXh2dmRuMEtDMm1Xa1hqcUdFQ0dIOWNZdThIN1U0WkZCWmZwMFdLMWJkaDg3dWY4ckdYUzFfelRuamNXVFVaS1dPbkRhcUhibm5CT3lSRzB0MGNXTlBYLWVRTGVwOHVXTUVMTlRnQmpabXg1WE9iRg?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-29T20:33:00.000Z",
+     "seen": "2026-12-30T02:47:40.640Z"
+    },
+    {
      "title": "أمين الأعلى للآثار: العثور على مقبرة الأمير خع إم واس سيكون كشف القرن الـ21",
      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQZFhGcjVmM2Y0QjY3cTJwNXpNY1N2d2FKQ2Roai1FRlZndUtWemgxMndOaUE4dlZNaEJyaWdIUVpnd2dCMlhqSzN3d2JsNkpvMUNlWmZXaUFsLXpuMndWZ0Y5YW5wbWxNZ3E3VUVIaWstY1ctU3FiN2MtVzFBcXVUWkNxXy0tOVZPcFNIRGYtU1U2OXRWTEZXVDNZaU9GQmVYWGJQb25KQmQ1d0JLaTFBaGJGWTZOUU1NaUF2cVhZMU1tU2ZmaTJNNGk3YVJrNHBYVmJneWl6X2dkV2U0Ykp2Y0NHNGROcmJER1o3c1M1NXFtRWtJUUEzWVV3RTNFZXo2bm84emFYcUxOYWt0NVlFZnBIdnExYXFNS3Q0MVptelZGN0wteThpTDlGUUd5WFY1cUxqTEZSNHBEc2ZlcDNKQWlXdmxnbzlvZTZic3pNZW54OHFvWU4tQ2R2Z2ZRN2NPbjZNLTdLbjlUZXJiOENrV2ZzeFVTRjR4YjdWWC1DNnlEMmZsbGE4QlhBZlBGZ3IwaVhBUkp1MXc5d2RYTndOQkViRF9rRnZQZ1dJN1ZQaFVtdEJRT1NWRXFhMktLbknSAboDQVVfeXFMT2JrSzByN18zVnBkVXU1YzlkYlRWeHBjTUpOblNramJ0c0FaSmhNamttd2VWLUhib2NaWm9WMGVHb0JfUW5fTkpJOWs0UkM4ZEwtOFdtYjFZLWt0aTRFUDByVEU2NzlTanFHNjZiVFFTa01lQW94bzhiZ3Y0VVBZcFR1b0pEN1FPQzkxQ1VQa3RFZ1hXQkJnTlhSOG1JclZTa3dacl9XMndROFNaM1pCZ01ucDl4T0gycEhXTlRTNDRFLXJmY0hDMWl2Zm0wcUFBQ0tJTEJBZm0waTM5bUkwakgyXzJWSHJTejZRUThBaWd2M0lIcnFyODR2R2l0MHhYdjZCUFpGWVhZNldyNWtkLXFHR0lUVjFxclFQOWs2NXMxVEhPQkdSOUd3SGFFdUxvV0s5TUVGWE1uVmxtdlZmYWRpSUVvMklwc3RxajJKSkJIc3piaGQtQnZqNktteFRkLTczMkVrUzNsbzFVZDZkZzZvdUl3bGZqWFQ3Z0drR2pCTDFtMkptZzdINDNqdUUzRHZpdUxnQjg4ek1nWWNLUmdsTTYzaXB4MkNRbEJrQnJaVXZNVHJ5UlNnUQ?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-29T20:01:00.000Z",
      "seen": "2026-12-29T20:56:14.443Z"
-    },
-    {
-     "title": "التنمية المحلية: وقف تجديد تصاريح انتظار السيارات أمام العقارات بالقاهرة",
-     "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxPTFE0WXUzb0dlZ08xUkRFYmw0S2U4bE5ncWVRX1NuVTJBRzlZUU8yWmpuUGR6X29ld2RVbUV0bEZNYU95c0RRak1lYjhCRTQzYTN4cFpBQ1hHUnV3bkNmcWlhbDlWUlZqUElLWkdWeUhVMDlOb3pRWVoxY3NvWVJGQnozRy1JM0g0X245SVk0d2t3allWdXhicVVjRmFJRUVLSWdZYXJnUFR2Y294Y3JVLTdRQ0dKaFc2emoxUUw4aEgxNWItQUdhSFBvRWFNZXBoSzdQVjgyTUVYR3R2aGlmbzJNYXZJMmpRV2tVTjVUS0Q3Y0ppaW1fa1FEWVNPSnpBM3N1MGNkVjQ3OV9xMk1JYXZqT0ZvTG96UTFrc1hLTm42MkMtOUdxbmpPbi13ZWxMc3NiQTJBcDYyUEpUZjlvd2h3NDVFdVdlU2hqVExSazAxM2EwR053bDVFYXUxRS1VdEFieTNxa3BsaXpZR255S0VIOTdtRXVGb2M0OUtHOV81THM3TGIwTDUzVWtWSDBSZUVOZ3pEN0tNbHVfZmJDb2V6dVRwXzZxdG9lcjBhb0xmZnpvN2dlSkVvcHI2MmVVUndIb3AtMkpFZlVUUTJLVDZaR3NzMllic2FZbEpfd1N0a2FhRXdsanF0eFJOUkVZQXB5TnVQWXhId2cxVnlXSTduZjE3T215RG5COFozSGFLRDJ0Rkh0Ri1SRWEzRU05TkVKdFd1a3hMRy1rMXlydkFyVW5XMEE0UzBVR3RUQWx6Y0RnU1dzM3ZDbFZpSzVVUXFFVVVuZ9IB0gRBVV95cUxNZ1RnLWRhUjg1SGxZclBTRHdvTVQ5LUEyN2lzTGtfWHVveUdQSEJxSXFpaG0zRGNsWVgydE5xZ0V3MDhWNENISXhWdGlmVmFyRzVtTmpGRjhhQVM1aTI0U1Q2cUxHaXNza3NXNTMxZmUtMkM4SG5jak5VMVFfdFMtYzNKcmsxM0VkdVVQQzJQYS14eGx6UXBJS2lLTDZsRG80V3ZLbUFFNnQ5c1NJVFpsN2IybEU5NVRLdWg5OVFrclhwbS1xREE0NnI1ZEtNclZnOUxtUGt0NVd3NWZoS2hhMlYyT29EdXlvcFg3RlVPTy04ellHZ1hBbVAzaVNnR3pCZ3JYV0tPX3J1VXJQMmxHNGRCUTlTTnBqSXRlem90X052TmN5NFN0MmJXQjN6a3NhNjVQVDN3N0tKLXpXOGZHTlVxdFk4aktUMmU2ZGRKTThUemxIM3BlejVUdEJyOVoyQU1vc1BqbVl4VU5teWlTOGtrTnVORjBvZXA4bURzSUNmUlF6ZDNNU1B0YW8zRHJtT0o3b2E2emNnbzdmTk0xSkhpRFREaUlRREpjZ2FfaXYtQWtPbmdIbXEza1pUdnhfeWdLN0pOM2V0emNhSlh0cXZpdnpPMllPM1h2VlpZNDUtaUotNnJXV0l6OUExTVZXdG02blJacnh4YmdvNnhXcTBQR1pVMjlQVGtjRjJsRWJDbHdzRDVLaUw3QUJvc3UyTG45UGVRNVhEcHZ1c3pMVGhzdGtJcUJDZ3Z0N0RMWDl1MTZRZEJMVXpIdUFBMHVXVXc?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-29T19:59:00.000Z",
-     "seen": "2026-12-30T02:37:40.619Z"
     }
    ]
   },
@@ -2899,6 +2900,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "استقرار سعر الدولار تحت سقف الـ54 جنيهاً فى البنوك اليوم الأربعاء",
+     "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxOd3hGejNTNDFia1BtWEZEblg3MEtZYlgyNzZrUjlhTXN5cFBra3BPcnJ1T2ZITDQwR2owWF85amJQM3hxZkNXTDNzNzZYTmI3M0cxNWpwXzgyQnFneEZuV0wwY0duOWxyUGJhb1NRYUo3d2hmRUtOdzk0OFZpY2RxOXZDZ2tRZ3NPVEFWNDFwdEo0MXBaVWV2YVg5bGZTN29xeEd0MFNjSXl5SG96NUdyNXdDZTNXM3lGdklyMHVCbnNDdmZ3b3Nkd2ZSRlh3anFna3Z6bjZTOVFlVFczc25ZYk1KaDdON3JaY2hpU2NockRNbUZYa3BhYmpPTDRzSmViLXdfdU13SjIzOElvdkZqa05FNVIxY1RqWW9uUG9hbHVacFBiSkxXN3RHNmI2bXpra0Z6azh0T0pQMW1GSmRyNWJOSTRpcG04NGVwRG9YbTBaVnhfLTVVUW1qYnQtTUFEVjZ2VE8wQnVlcENPRFcwUDBWdWU1SzZWRERtUjc0R0JvT3BicmhtQ2VBMEdQTGFoVl9UaGtnZHBrakFBdUllYkRmbVUyZGRVUmxxRjBHMFgzODhMZHpFWldSMUV3aUI1YXg0WlpkOS1qXzZE0gHMA0FVX3lxTE53eEZ6M1M0MWJrUG1YRkRuWDcwS1liWDI3NmtSOWFNc3lwUGtrcE9ycnVPZkhMNDBHajBYXzlqYlAzeHFmQ1dMM3M3NlhOYjczRzE1anBfODJCcWd4Rm5XTDBjR245bHJQYmFvU1FhSjd3aGZFS053OTQ4VmljZHE5dkNna1Fnc09UQVY0MXB0SjQxcFpVZXZhWDlsZlM3b3F4R3QwU2NJeXlIb3o1R3I1d0NlM1czeUZ2SXIwdUJuc0N2Zndvc2R3ZlJGWHdqcWdrdnpuNlM5UWVUVzNzblliTUpoN043clpjaGlTY2hyRE1tRlhrcGFiak9MNHNKZWItd191TXdKMjM4SW92RmprTkU1UjFjVGpZb25Qb2FsdVpwUGJKTFc3dEc2YjZtemtrRnprOHRPSlAxbUZKZHI1Yk5JNGlwbTg0ZXBEb1htMFpWeF8tNVVRbWpidC1NQURWNnZUTzBCdWVwQ09EVzBQMFZ1ZTVLNlZERG1SNzRHQm9PcGJyaG1DZUEwR1BMYWhWX1Roa2dkcGtqQUF1SWViRGZtVTJkZFVSbHFGMEcwWDM4OExkekVaV1IxRXdpQjVheDRaWmQ5LWpfNkQ?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-30T02:01:26.000Z",
+     "seen": "2026-12-30T02:47:40.640Z"
+    },
     {
      "title": "ماذا حدث لـ أسعار الذهب اليوم الأربعاء في بداية المعاملات الفورية؟",
      "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxNM1kyZENBRkVKemRNX1pDaWE1eXp3WDR0UjBFbjVNZnQ4ZEFRZUp0dm11am94eVRNTTJmSkxxMDRBWkhDOWhTbm94UTUwenZRdTRyeEQ1cFRtVWR0WjF0dlpwcjRHcU9SNVJpS2lHWVBNOHR4Y0FxSWNpVDV3N2RtSDZ1eUxvWW9zZllIcFJRTHhTRzhUbUxBQ3k1cWE5RktzbFBoZ3FsbVhaWkpqX3AwenlkaFlBanV2RVViX1A4djN3MUd2dXpjTDRZTW9vOUZpcmdlZTRsQjBFRDF4UHdsVTdvNHlfRk5WM25uQml6U2t0Y3JnSlB3OGgyLWFOQ0ZmS3FFX1dHTzNya2ZFR3MwQTdKcnJiV3dwclhfZnp3YTVEOXZlTzJrMTdpcE4tLWEwcV9PTkt5QjVGU2ZwN0ZVeVNhX2loQmU2bGtpaC1wdzZBdUpaODBKQmlVb0VnN2E0SkNoS2p1OTZoTXUxajV1ZGtNVGVtVG1KWG9abG5KaEl2Zml0SnZMX0hEdDJBTE5rMmJvQzctcVM4dGR2QWdkUnpZYTY5d0syUmh5V2Q5UGp0VDhjVDNUX2VJSno4QTZhTHBIUXdPck03cFFyc3NoZ0lqbk5LTGpCZzRLWmdENXZISU05Zkg5b0c0ckczb3M2ckNmc2lPLW1seDBUZ1E1dmdFYmNMclo1cmVaanBCd2N5b2lfWFNDdFVYbHZVWGs1MDd0c3c5MENUNVYtNGthUjk3cnBGS1ZlZF8yWlBPVdIBxARBVV95cUxNeDFJZjNTbUhQdWJkaTBEZlc0WUQ3RHNZdVlyc2pEcFpxb2xrVlZsMUhfSlpmSlZvM3ZKeUxNTHZBUzhkZk04cVVlM0VMa1MtVjE5b1pqN3JWLS0wRUFzdlRuMUhkLXFXM1czNHdpR203Z2RpQ2hpak95QXd4YzBBUnJzcGJtR1JwaUU1Vng3Rzd1RnRuRDJnNzJDanlRT3ZVYkZnMVgwajBMUG5BbWZiRno3MHdkY201Q2JNbERuTWV4Sm9qazVhWjFrRzZjdU5qcDR6a0xjN1I2X2ItRlZXeE5laWoyQ0FVdHVidHlET3lObXdEa1RFRHd4UFA5eXJQT2FnTFlZRGNjaVlCZy1uUWVGa1RfWVV6bHRDS2txV2pHMk5GbkExZFJSdWV1eFMxalk5OHl5M01wZlRpVE50UXdEQUZ1Zi1RWFJSb0lwb2k3VWdDUXNsN1FJWEV0TUZiZEdLeHdmLW5NVDNrVlpBb1M3b041REZpWl9hcHNUVzd1TFlVZDBURGRFRy1mTmd4UG56VThLaTIwbmFYSTVFR3FzQXlpbzdjYVp3eUtmWXd6Ymk2ZFlSQWdCNWR5czRkNkVlZ3ExT0JqeUx6QnhiVVMydGgtWlAwMGdRc3Q1emFfVWRrTkkyNU10c1NlWE4tOWpvdEc3UERwdTZaN0JNWEt4cjVpSGpOQ2VmalJzb1pwZTdic2RzUG5tRUE3dlgxSkI4eldtLUZiQThDSk5mWXhZWXROclR0cXFMTUVQa3I1cFVa?oc=5",
@@ -2944,14 +2952,6 @@
      "source": "BBC عربي",
      "time": "2026-12-30T00:10:10.000Z",
      "seen": "2026-12-30T00:16:15.116Z"
-    },
-    {
-     "title": "الجنيه الذهب اليوم الأربعاء في مصر عند 44720 جنيهًا",
-     "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNMXZYU1p5Uk1pLVJua2lpVWQ2NFZUQVhFRTlBYTRhclM1RG9TQVI0U29jMXBjTC1VMHozWkd1ajYtS1liQ1F2ZVV3MVBEQWpWYVR4QWRzT1dJX0ZhQTlwVWFYSXdZU1JHZVBZWEoycGdvcDlrdVlaRm5Yamc0Y1pmU2duN1NMekVDQVVWWjJCNTI5d3RCNlZrTE5xY29FN28zRHN4REdNdmlGT3c5b29waEJMVTUwZm1hNk5pNFdBWlFkRmlmOU9xYkFQMWlTYnU3ZzVqSWdaOEtVcy1jZXNLR2dCMUc2MTZZcTRlZkhWWFhXcnNtSEg5MVR5NHljMEFtdW9OcDlxN2JXUktTeUp1UmVleVk3RjZFejlXekJmb0JsS2FwT1ZuVEQ1WGdFWU8wWTNZSl9wQ0dmUWpkVS1CMHY3Zngwelh4cFc1MVFyS1ZSY21pUWl3Ul8tTDNUNHhxZ25WRy1oMDd1a25TV0FIQlJoQVNRWkFYR1ZyZG5vMUlza1hTcU1CQjlGMVJQd2Y4NC1UdU01UdIBlwNBVV95cUxNMXZYU1p5Uk1pLVJua2lpVWQ2NFZUQVhFRTlBYTRhclM1RG9TQVI0U29jMXBjTC1VMHozWkd1ajYtS1liQ1F2ZVV3MVBEQWpWYVR4QWRzT1dJX0ZhQTlwVWFYSXdZU1JHZVBZWEoycGdvcDlrdVlaRm5Yamc0Y1pmU2duN1NMekVDQVVWWjJCNTI5d3RCNlZrTE5xY29FN28zRHN4REdNdmlGT3c5b29waEJMVTUwZm1hNk5pNFdBWlFkRmlmOU9xYkFQMWlTYnU3ZzVqSWdaOEtVcy1jZXNLR2dCMUc2MTZZcTRlZkhWWFhXcnNtSEg5MVR5NHljMEFtdW9OcDlxN2JXUktTeUp1UmVleVk3RjZFejlXekJmb0JsS2FwT1ZuVEQ1WGdFWU8wWTNZSl9wQ0dmUWpkVS1CMHY3Zngwelh4cFc1MVFyS1ZSY21pUWl3Ul8tTDNUNHhxZ25WRy1oMDd1a25TV0FIQlJoQVNRWkFYR1ZyZG5vMUlza1hTcU1CQjlGMVJQd2Y4NC1UdU01UQ?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-30T00:02:23.000Z",
-     "seen": "2026-12-30T01:47:40.327Z",
-     "impact": "تحديد سعر الجنيه الذهب يساعد الراغبين في الاستثمار والادخار المحلي على متابعة حركة أسواق الصاغة."
     },
     {
      "title": "عيار 21 الآن بعد الانخفاض الجديد.. سعر الذهب اليوم الأربعاء 30 ديسمبر 2026 بالصاغة",
@@ -3335,6 +3335,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "الحوثيون يردون بعد تدوينات السفارة الأمريكية عن تعز",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/30/houthi-response-us-embassy-x",
+     "source": "CNN بالعربية",
+     "time": "2026-12-30T02:40:23.000Z",
+     "seen": "2026-12-30T02:47:40.640Z"
+    },
+    {
      "title": "مجلس الأمن.. واشنطن في مرمى انتقادات دولية بسبب ضربات كوبا",
      "url": "https://www.skynewsarabia.com/world/1914485-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%85%D8%B1%D9%85%D9%89-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D9%83%D9%88%D8%A8%D8%A7",
      "source": "سكاي نيوز عربية",
@@ -3424,14 +3431,6 @@
      "source": "يورونيوز",
      "time": "2026-12-29T22:00:17.000Z",
      "seen": "2026-12-29T22:06:14.544Z"
-    },
-    {
-     "title": "مصر\"توسع شراكتها الاقتصادية\" مع سوريا.. ومصدران يوضحان لـCNN التفاصيل",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/30/egypt-expands-its-economic-partnership-with-syria",
-     "source": "CNN بالعربية",
-     "time": "2026-12-29T21:25:47.000Z",
-     "seen": "2026-12-29T21:26:14.594Z",
-     "impact": "توسيع الشراكة الاقتصادية بين مصر وسوريا يفتح آفاقاً للشركات المصرية والمستثمرين المهتمين بالتبادل التجاري والاستثماري."
     }
    ]
   },
@@ -3440,11 +3439,25 @@
    "title": "تكنولوجيا",
    "items": [
     {
+     "title": "سامسونج تحول Galaxy Buds4 Pro و Buds3 Pro إلى معين سمعي في أمريكا",
+     "url": "https://arabhardware.net/news/samsung-galaxy-buds-hearing-aid-us",
+     "source": "عرب هاردوير",
+     "time": "2026-12-30T02:03:48.000Z",
+     "seen": "2026-12-30T02:47:40.640Z"
+    },
+    {
      "title": "سبيس إكس تخطط لإنشاء شبكة إنترنت على سطح القمر",
      "url": "https://www.skynewsarabia.com/technology/1914479-%D8%B3%D8%A8%D9%8A%D8%B3-%D8%A5%D9%83%D8%B3-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D8%B4%D8%A8%D9%83%D8%A9-%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D8%B3%D8%B7%D8%AD-%D8%A7%D9%84%D9%82%D9%85%D8%B1",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-30T01:10:33.000Z",
      "seen": "2026-12-30T01:16:14.976Z"
+    },
+    {
+     "title": "ماسك وألتمان وزوكربيرج أمام الكونجرس في 9 فبراير بشأن الذكاء الاصطناعي",
+     "url": "https://arabhardware.net/news/ai-ceos-testify-us-house",
+     "source": "عرب هاردوير",
+     "time": "2026-12-30T00:41:51.000Z",
+     "seen": "2026-12-30T02:47:40.640Z"
     },
     {
      "title": "ثغرة في glibc تمنح صلاحيات root على Linux | الإصلاح صدر في 8 ديسمبر",
@@ -3455,26 +3468,11 @@
      "impact": "تنبه مسؤولي تكنولوجيا المعلومات والشركات في مصر بضرورة تحديث أنظمة لينكس لسد الثغرة الأمنية."
     },
     {
-     "title": "ثغرة ConfusedTCP في نواة Linux تسمح بتعطيل خوادم عن بُعد",
-     "url": "https://arabhardware.net/news/confusedtcp-linux-kernel-flaw",
-     "source": "عرب هاردوير",
-     "time": "2026-12-29T22:41:20.000Z",
-     "seen": "2026-12-30T00:46:14.406Z",
-     "impact": "تهم القائمين على إدارة الخوادم في مصر لاتخاذ الاحتياطات اللازمة وحمايتها من التعطيل عن بُعد."
-    },
-    {
      "title": "مطور يشغل روبوت محادثة داخل آلة حاسبة من كاسيو",
      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQQ2l6SEY2MXdwVUNid1dpcEcyZFZsZEpIVEFiWlRFTDB2TUhtU05HSzIyandWcGd1VWVMY2ZWNVQ1UkpvUHpGYXNzbGhYTDhWY19VVk1mMGJMU3VQTUlYdl93NC1rMWR3akVPc2I2NXVKSjBPeW14R281dmlMRExNd3hWZ29wOTMtejBqVUlMNDlxb3ZWVWg5dGp5ZGpNNXZMSUFEZm8xdy1rT29icDF2RE92UmJmaGtRdnRuNnpTdFJWRnpzdlhWQjUxdUtZLTZlNzUyQXNpYnF6TE5VTGktaDJqdjFBbmlzOWVjZHhsSFM5dDE4YmRLaFptSG40dmgxSkVlQVNQUVJWSUxGODA3SmpTbW5VbGl5Y1RGWlBFc0xRc0NZRjJkZ0dtQVhiUmxrYXFSQkdiTURiNjJ3cFJhWWFRTGFUZTNaUktOV2VMUHJFX2N6cDlLdWp4RUZVTmtKU2s3VmZxNDE3UEg3R295cTZiT01aZ1ZnTFNjeEQ1SkllMklUZzdOQ0p1MThsd2ltNVp2YmtB0gGQA0FVX3lxTE9jTWNqeDV4YTBWbmVETE1wbzJ6YjRCeS1NU2VnVS1KVy1hS0J6RGlhQzBzV29PaUFta2w1dmZfWldwcUFlQnhuN1hiamphSzlZeGxndkpaUEJnNVdtTmpoTXlGR09aeHZweXhORTRudUxMaUdFcllYNS0xWFRJZVpPQ0dwLU1Ccnl3VmQ4R0x0Q1pQNkxTamxaTnM4OHpORzdCSjM5b1VIN1Z0dkRPMmdFN0RRYi1uU0VRTFdYU1d2cksyMVZLVjEwRGVWaWE0bFphRHZOZ2tNM1lwT3RHbkc2S3FyS1lXWVJtUy0zRk9BN1kzZWllTFAzUHFxMkt0SDRyVmNBSldhZWFPaXl2UWMxZXByN21kOUQ1ekpYTnhwRHVSSk1MclJCSS1Nc0hMNkFmd2s5U0l6S2ZGNU1xN2hTbzd4c2lRc2hNOGltWkplb0FENmpnWDc2Z2lVcHFWQS1uUU1nN2dkTVg4X1I1bzFnQlRZcmFZUHRVcnRxdTVxUHVMM2xGMGtvS05McFZJQlk?oc=5",
      "source": "اليوم السابع",
      "time": "2026-12-29T20:30:00.000Z",
      "seen": "2026-12-29T22:46:14.924Z"
-    },
-    {
-     "title": "تأجيل لعبة Warhammer 40,000: Dark Heresy إلى 25 فبراير 2027",
-     "url": "https://arabhardware.net/news/warhammer-40000-dark-heresy-delayed",
-     "source": "عرب هاردوير",
-     "time": "2026-12-29T20:29:35.000Z",
-     "seen": "2026-12-29T20:46:14.221Z"
     },
     {
      "title": "46.8 مليون مشاهد لمسلسل \"هاري بوتر\" في إنجاز قياسي جديد",
@@ -3545,6 +3543,13 @@
    "id": "sports",
    "title": "رياضة",
    "items": [
+    {
+     "title": "سيتي يهدر فرصة الاقتراب من أرسنال بالتعادل مع إيفرتون",
+     "url": "https://www.skynewsarabia.com/sport/1914476-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D9%87%D8%AF%D8%B1-%D9%81%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%A8-%D8%A3%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A5%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-30T02:37:29.000Z",
+     "seen": "2026-12-30T02:47:40.640Z"
+    },
     {
      "title": "ريال مدريد يكتب كلمة الحسم في مستقبل فينيسيوس.. وموقف مفاجئ من مورينيو",
      "url": "https://news.google.com/rss/articles/CBMikgVBVV95cUxQMmZwTzFpaVZKbFhNeVB5Q1llRGhUZ1dTM0Fia0FXOXRnY0pfSjBxWnBEY1ljdlVFd19UMXZ0b0NMRmUxNlYtMXJocjBHOF9CRlhYOWNnRkJrVGNZVHB4VnJfOWlDdXZlUTBHel9vYkFJdkIyX0NmUkljQWRGSU9KLUs4THB1aHFFeFNLS2xKcXI3V1JjeU1LZUdoV3hTU0puV2luSzI2bDV1WFhTajQ0NHY0ckxmYjVUdWRKTFlNX1Y2cVlJVG83YjBSTzFRcGo3UHBacTRvOXphcHl4WW5pZFJJa19vdV92UU1PRTlxU05fMmF0b0c5ZHJBZ3o2a0tCTHFySnNoZFVxU3NFSU8yVlBfMkRMRDNWLVRBbXMyczg2LVo0Ym8wMjFINFBCc0lqVmkyeE8yYzllTkx2ZXVfQ1JEbjgwUXdwbEtWcjFxQUZJUXY0d0hsaWtDYmF4OWZZTUItVEQ1aEFNZXNLcWlBUWo2T2k0VmR5Vzd3Ti1CaXIyRjFtNkpKWTU5V1pwcEFEc2ZGbW9Qb2JhZUpMYVh6dGtLX00xeUJERGxPZW1MM041T0s5N2RSeVBUd0Z0ZmwxUGgweXJpV1VNc1pMcXk2ZWREWktiZU5mOW5GRHJuRFpfYmxhcXZyN042di16TTJ0cDQ4NzA4Y3JCUlZwNk1Oa0RUVXlPclBqRVRPNmZYTEJfdzFRc2pSVWxCYUwyT0tWLTljQTNpMElaUTVnckNfQXFwVWl0NEkzRDJORHdOUlRZeXQtT1A1MGo3S0N0VTJoZVJua0JRcEVfcFdxcWtSVVZRU3JjUHg2aFpKVDh6TXRVNkF1Q1BGekhNZXpXQ0dJeUZ4MWx3WU5wSDM4ZU1ld2JB?oc=5",
@@ -3635,13 +3640,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-29T19:36:00.000Z",
      "seen": "2026-12-29T22:46:14.924Z"
-    },
-    {
-     "title": "بعد قرابة شهر على إغضابهم.. ويسلي فوفانا يطلب الصفح من جماهير تشيلسي",
-     "url": "https://arabic.cnn.com/sport/article/2026/12/29/wesley-fofana-chelsea-fans",
-     "source": "CNN بالعربية",
-     "time": "2026-12-29T18:03:12.000Z",
-     "seen": "2026-12-29T18:05:51.230Z"
     }
    ],
    "ai": false
@@ -3650,17 +3648,17 @@
  "failed": [
   {
    "section": "egypt",
+   "feed": "اليوم السابع",
+   "error": "no items"
+  },
+  {
+   "section": "egypt",
+   "feed": "اليوم السابع",
+   "error": "no items"
+  },
+  {
+   "section": "jobs",
    "feed": "www.bing.com",
-   "error": "no items"
-  },
-  {
-   "section": "egypt",
-   "feed": "اليوم السابع",
-   "error": "no items"
-  },
-  {
-   "section": "egypt",
-   "feed": "اليوم السابع",
    "error": "no items"
   }
  ],
