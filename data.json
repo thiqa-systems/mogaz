@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:36:14.721Z",
+ "updated": "2026-12-30T01:37:40.609Z",
  "minute": [
   "تضمنت الأخبار المحلية في مصر استقرار أسعار الذهب والدولار، وتطبيق قرار بوقف تجديد تصاريح انتظار السيارات أمام العقارات بالقاهرة.",
   "وعلى المستوى الدولي، تواصلت التطورات والإدانات بشأن الضربات الأمريكية في كوبا إلى جانب الأحداث الميدانية في اليمن.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 5,
   "impacts": 7,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: The operation was aborted due to timeout; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-30T01:36:14.721Z"
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.8-flash key3: HTTP 503; gemini-3.8-flash key4: HTTP 503; gemini-3.8-flash key5: The operation was aborted due to timeout; gemini-3.6-flash key1: The operation was aborted due to timeout; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-30T01:37:40.609Z"
  },
  "markets": [
   {
@@ -32,9 +32,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5362,
-   "change": -1.82,
-   "asOf": "2026-12-30T01:27:21.000Z",
+   "value": 5373,
+   "change": -1.62,
+   "asOf": "2026-12-30T01:30:32.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -43,9 +43,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6122,
-   "change": -1.82,
-   "asOf": "2026-12-30T01:27:21.000Z",
+   "value": 6135,
+   "change": -1.62,
+   "asOf": "2026-12-30T01:30:32.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -53,9 +53,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4596,
-   "change": -1.82,
-   "asOf": "2026-12-30T01:27:21.000Z",
+   "value": 4606,
+   "change": -1.62,
+   "asOf": "2026-12-30T01:30:32.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -63,9 +63,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 42898,
-   "change": -1.82,
-   "asOf": "2026-12-30T01:27:21.000Z",
+   "value": 42985,
+   "change": -1.62,
+   "asOf": "2026-12-30T01:30:32.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -74,9 +74,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3547,
-   "change": -1.56,
-   "asOf": "2026-12-30T01:27:21.000Z",
+   "value": 3554,
+   "change": -1.36,
+   "asOf": "2026-12-30T01:30:32.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -145,9 +145,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0626,
-   "change": -0.47,
-   "asOf": "2026-12-30T01:36:44.000Z",
+   "value": 1.0627,
+   "change": -0.46,
+   "asOf": "2026-12-30T01:39:44.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -156,9 +156,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 86.53,
-   "change": -4.02,
-   "asOf": "2026-12-30T01:25:26.000Z",
+   "value": 86.54,
+   "change": -4,
+   "asOf": "2026-12-30T01:30:12.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -177,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48157,
-   "change": -1.65,
-   "asOf": "2026-12-30T01:37:20.000Z",
+   "value": 48206,
+   "change": -1.55,
+   "asOf": "2026-12-30T01:40:26.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -3038,6 +3038,13 @@
      "seen": "2026-12-29T19:05:52.079Z"
     },
     {
+     "title": "مشكلات تقنية تعرقل تفعيل قانون الضريبة العقارية الجديد بمصر",
+     "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxQTWd0cW5jdVlRRXZwdHh3bTBocmY5R2dOZjAzMGJtdmZrcndYbmJiZmRqeU43U2lwLS10OW5SV2pqc3pYZlJqWUxUWlJBS0Q0al9PNVUxRVZ6VkpLQUg1ZFMzNUVoVmV3ZnJ1NnplWGJHR2hQTnpGREZOZGV3YzAzdC1OdTF3Ul92RXA0bE9UMlVEZHY4MC04bXZ4bVowakxZcUFuR2pVVFU3Skx0ZS1GTVlkY3oxc1pDTDZMSzI4VXdwQjlaMmE0b096eUQ1TjBJOW8xLTVVcklULWNiaFpnS0JTcVZaSlJWQzZTakQ4Q2JMTlhpZ2g2SlU2QnFtcVNOUVpicUV6d0VfOXRUTi0zdklwUi1iWEIyOWFmR2tQUktVRXBvMElERlQwSHhKOVFxZThIUnBDMzMwd0pEWldLX2xLcnpMTl8yeWJvLWg4MlhjU3dFZkpLREIyaHdZM0Y2ZkoyTEVLQzh4VVBqWHk5M0c2WGtDdWlsdHo1TzhpOHhmdFVFTzg1LUpEWElyLWswZ21yajNmSFNpTTE1UDRYNFpsNG1QUUZSRXVoRVFzT2JhLUpOUGpDT0V4X1FxdHFyQWRNNjJrUmdrdkF6ZnlJanBFajd6RC1Da3pGcVFXX1dEYV9tNUJ4YzZ5STBtcmo4Z2JlTVhydm1ZQmQtTENvSVF3dFg1c1ZHQ0txOWFfVVVaUXhaQzBWbmQ1QWoweFFWSFIyeQ?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-29T17:32:29.000Z",
+     "seen": "2026-12-30T01:37:40.609Z"
+    },
+    {
      "title": "الإسكان الاجتماعي في فرنسا.. 6.76 يورو متوسط المتر و4 أنظمة رئيسية",
      "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxPcjc4OTZLcGt0cWJPYl9SZG9GQXMyM0hQQlVrRXhocjlFbkktYTB4RG4zRXhFS1BxZzBpWWtKZk9faldiQmcxRnVoaDFCUTV2YlZRT2kxZTF5ZU42eHhSZHJ3MlVrbFR5TUYtSHNDanktMkZxVk93ZWtDY3pldDZvNjB6UVkwN1pveXpZbTFFZXhZMld4c3RrekFDc3d6YjJYQVBKT0FacmZBZ0JKaU9wYVN6aHdHNG53TVJCTDA4YVVzVUlPYVVNWVdNX0FVTGN1QzlHZk5YUFUtR0dyYjJvb0tkbWNNZUdmdkRPQy1LWk94Tjl3WlpfZHU4cVNpTlFZdGpUc2dVVjRieExTMk5BZ3BQOGRDdWNNRF91ZEMwMkl5SGJDWEZ2V3ZXeW9SNEZkdkhQd0xnbjVOMGVHc09TOE9yNEpZdF9MQVdkREQ5NXNZNW1IblRTQnRUT2FuaWJwZklnNUR6bXZMbmctRVp2elB1OXpFVEJpblVROHFVdkppbkROVVNiT2F5MlJETXJwc0RKRFBPUko1NXU3SnhaY0FlcEpRNUtLZEtsRXY2V1hmX19qMXhqeW94ajJhSXVYZnBlWDRSOWVmZUE4UjZnMThqSDREdHhzZTBCQ0JXdzA0RUkxWjBGeHdDX1hpRmszSVdIOWxSMC1sdVk?oc=5",
      "source": "الجريدة العقارية",
@@ -3099,13 +3106,6 @@
      "source": "العين الإخبارية",
      "time": "2026-12-29T13:15:24.000Z",
      "seen": "2026-12-29T13:25:24.892Z"
-    },
-    {
-     "title": "شقق سكن لكل المصريين وظلال وديارنا.. خريطة المشروعات الجديدة وتفاصيل التنفيذ",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCbXlvSmI2WHhvVlpFNWtaYXBYZGlfYmQ5V3p5UzdXY3ZZRml5Ymg5SXJFZi14d09HNDhVQ1lvQTdUM1gwUDZz?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-29T13:00:55.000Z",
-     "seen": "2026-12-30T01:26:15.015Z"
     }
    ],
    "ai": false
@@ -3258,13 +3258,6 @@
      "impact": "ينبه القاطنين والمستثمرين في العقارات القديمة بضرورة الاهتمام بالسلامة الإنشائية ومتابعة تقارير اللجان الهندسية."
     },
     {
-     "title": "آخر موعد للتقديم على شقق السكن البديل للإيجار القديم 2027.. الشروط والأوراق المطلوبة وخطوات التسجيل",
-     "url": "https://www.dostor.org/5829351",
-     "source": "جريدة الدستور",
-     "time": "2026-12-29T17:27:00.000Z",
-     "seen": "2026-12-30T00:06:14.376Z"
-    },
-    {
      "title": "شهادات حية من كارثة انهيار عقار المصلى بأسيوط: \"افتكرناه انفجار أسطوانة غاز\" -فيديو وصور",
      "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxOTXBxOUtJRldRSHRfRGs1RWR6SndGQjFWY0Y4TFBzeVo5ME9ycHpTQXNSVHlObDQwQkliOG1mMFFJTzlHWlVLY2pWcjcxUFE2ZDdGTGEzbGl6bkJpRGI4bnRSTzJsVFU4YmlURER0VnhlUk9Yb3lXaWo5eEk4NTRzX2owd1BzOUhPQkF1NzE5Y0dxYmY5ek1RaHd6WnJycEhZaXprTUtRWnVLTHljUUxKeFJLbjQ2SHFtWl9KMkFSSHNGMUNyZUhPSHBNLU1kbFpqYjBLQjUzNmZYY2RuWWhsakpHR2RxemdxanlNM3FMQTBIRmpzVWhjV0FNak9rbVZTeUhiajNYc3AySlRDNFVydnlmVzNyUGVGZ0ZHRTBFWFo2d3BiSXhRc0ZwR3JibmpIamo0ZnV0MEt0SGx2X2xnNTBmd2xROC1WanVBWGlKUmVkLXFkYXAwcDY1cVFjTHlWdmktTWQ5T1JGS3lHeGNtUVFkOXhHUkRhUFZXdU5CSmpuWXZzWHNvUXh0UVMxdUhkSkE3YVJaUlVRa29NaE5QdGNHN3VoLU1jOW02MkZONWVWNHE4bDFhX1dZQWlLaF9mLTZyTUl0V1FhNzRzYlUxSUhhZlotRURQYUUtcEFHdXdtbUFNTElxVndYR0YtSzRkcHYwYV9RdWR4eTVqY1hUR2NRX3dzRXJtLUZFWHpmV3dlQlA0VUFyUW5Pbm5xa0lYWkJhY1diUkc5ZklfRHhTUmVONmRweTU3UG5Gek5GR3I0dU1EeUpKMzFkTWdTNWk5RTlwVGVjdFpHV09jMWfSAccFQVVfeXFMUDhhZmRuT2VtbUtMSE9VdXNWNUl4dXRHMm5WQzJFRXV5ZGlVX0lNSzJlZEg2WGVVU1ZpeVRlMkRGZDRMTmlkOGlDOFA1QmhvZ0gyaEREQmZyVzRRdjRqbzF1MmVCSE9yUFBCRFdnYXNGQXJfXzZ3ZEh3TDlGakZGNTMwVHN2UDBjejJaUzJQVmRRanNoQVFqc2FDYXUwcFA0MzNoc1VRcVY4R19rRFlwOGxQTzJMZkJSLVFJZXdWSmVqdmNCZXBRWjJhYjRobjBYaGtCRWZ2YlQycHlOZGp4MFN0QzRuSC00cTFBNUhFdlZNNkFoTmZ1bXk5VzZ0LVNZNWRJNWFVS3RKeWtkMlVrUEk3YUVPb2pqUXhsb1FoeVdUYTU2MFdEd3Q4RTNxR3hNNkJSZlB3TWtVTnIwMEdRU0d5a3dvTGs5ajR4U1A1c0p1Y01QbGNycFJ4Q281eGZvR2hCemZhMTNPMTN4emZSMktaUGNPOTZsbVY5c3huZ1NiaGJMekY3bVhzLWVnek02a1RfLTJ3RlpTai1yQW9wSGFHaTJyYzRxZU9Iai1GcngtMFFSamsxUnZHMW1yaDJRaFpDNURQMndaVndUWFRCcUdkdERTWVVjTk5BcDh3SzVQOVJkNkJ3LVZRbHAyWW9VcU1QaDB5eEpGclA2NzV2NGFiQVloRGZ6cE1WbEx5WTN0cEtxQTZQTzV2RTM1bG9QMEJ6WkRLVm54OVBYQkwtSmpFR0t1Q3I2czRXaUxtdkdUY2t3Vm00SHlPeFlKTlF1cmpvaVhxNEFTY0VELWpKQWQ4Y1VsOGtVTTZTZkZzYm03Um5Tc0RNaXFMT3VLcm5vcVNGVW14NE4xX3hlTy0wcHJreW9HZkVrc29sakd5c3VjSlhVaGxDNHBINGpxa3ZxVFBKYnNPNUpUV2I1ckFWODZmQWJWYy1r?oc=5",
      "source": "Masrawy",
@@ -3286,6 +3279,13 @@
      "time": "2026-12-29T16:03:47.000Z",
      "seen": "2026-12-29T16:15:51.895Z",
      "impact": "توضح المحاور الأربعة المطروحة من غرفة التطوير العقاري ملامح القواعد التنظيمية المتوقعة لشركات التطوير العقاري والعملاء."
+    },
+    {
+     "title": "آخر موعد للتقديم على شقق السكن البديل للإيجار القديم 2027.. الشروط والأوراق المطلوبة وخطوات التسجيل",
+     "url": "https://www.dostor.org/5829351",
+     "source": "جريدة الدستور",
+     "time": "2026-12-29T15:47:00.000Z",
+     "seen": "2026-12-30T00:06:14.376Z"
     },
     {
      "title": "إلغاء تصاريح انتظار السيارات الشهرية والسنوية أمام العقارات بالقاهرة",
@@ -3648,12 +3648,22 @@
  "failed": [
   {
    "section": "egypt",
+   "feed": "www.bing.com",
+   "error": "no items"
+  },
+  {
+   "section": "egypt",
    "feed": "اليوم السابع",
    "error": "no items"
   },
   {
    "section": "egypt",
    "feed": "اليوم السابع",
+   "error": "no items"
+  },
+  {
+   "section": "citizen",
+   "feed": "www.bing.com",
    "error": "no items"
   }
  ],
