@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:09:05.801Z",
+ "updated": "2026-12-30T16:19:06.027Z",
  "minute": [
   "شهدت الأخبار الاقتصادية تراجع أسعار الذهب ومتابعة سعر الدولار مقابل الجنيه في البنوك المصرية.",
   "وافقت الحكومة المصرية على إسناد 12 مشروعًا للصرف الصحي في عدد من القرى.",
@@ -11,7 +11,9 @@
   "at": "2026-12-30T15:59:06.022Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 8
+  "impacts": 8,
+  "error": "gemini-3.8-flash key1: The operation was aborted due to timeout; gemini-3.8-flash key2: HTTP 503; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 503; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-30T16:19:06.027Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5324,
-   "change": -1.37,
-   "asOf": "2026-12-30T15:59:02.000Z",
+   "value": 5317,
+   "change": -2.99,
+   "asOf": "2026-12-30T16:04:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6078,
-   "change": -1.37,
-   "asOf": "2026-12-30T15:59:02.000Z",
+   "value": 6070,
+   "change": -2.99,
+   "asOf": "2026-12-30T16:04:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4563,
-   "change": -1.37,
-   "asOf": "2026-12-30T15:59:02.000Z",
+   "value": 4557,
+   "change": -2.99,
+   "asOf": "2026-12-30T16:04:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 42589,
-   "change": -1.37,
-   "asOf": "2026-12-30T15:59:02.000Z",
+   "value": 42532,
+   "change": -2.99,
+   "asOf": "2026-12-30T16:04:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3548,
-   "change": -0.44,
-   "asOf": "2026-12-30T15:59:02.000Z",
+   "value": 3544,
+   "change": -2.07,
+   "asOf": "2026-12-30T16:04:58.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -83,9 +85,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 56.65,
-   "change": -1.4,
-   "asOf": "2026-12-30T16:05:42.000Z",
+   "value": 56.62,
+   "change": -1.45,
+   "asOf": "2026-12-30T16:20:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -123,9 +125,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 67.92,
-   "change": -1.26,
-   "asOf": "2026-12-30T16:05:42.000Z",
+   "value": 67.88,
+   "change": -1.32,
+   "asOf": "2026-12-30T16:20:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0612,
-   "change": -0.6,
-   "asOf": "2026-12-30T16:08:42.000Z",
+   "value": 1.061,
+   "change": -0.62,
+   "asOf": "2026-12-30T16:20:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 84.91,
-   "change": -4.99,
-   "asOf": "2026-12-30T15:59:06.000Z",
+   "value": 84.88,
+   "change": -6.37,
+   "asOf": "2026-12-30T16:04:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -165,9 +167,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7359,
-   "change": -0.46,
-   "asOf": "2026-12-30T16:09:10.000Z",
+   "value": 7356,
+   "change": -0.51,
+   "asOf": "2026-12-30T16:20:57.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 48788,
-   "change": 1.57,
-   "asOf": "2026-12-30T16:09:06.000Z",
+   "value": 48764,
+   "change": 1.52,
+   "asOf": "2026-12-30T16:20:54.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2805,25 +2807,25 @@
    "title": "مصر",
    "items": [
     {
-     "title": "بعد اشتعال حريق به، محافظ أسوان: نقل مخزن شرطة المرافق إلى منطقة الشلال (صور)",
-     "url": "https://www.vetogate.com/5802119",
+     "title": "الأمن يفحص فيديو التعدي على شخص بسلاح أبيض وإصابته في كفر الشيخ",
+     "url": "https://www.vetogate.com/5802127",
      "source": "فيتو",
-     "time": "2026-12-30T17:08:23.000Z",
-     "seen": "2026-12-30T16:09:05.801Z"
+     "time": "2026-12-30T17:15:45.000Z",
+     "seen": "2026-12-30T16:19:06.027Z"
     },
     {
-     "title": "محافظ الشرقية يصدر كتابًا دوريًا استعدادًا لاستقبال رأس السنة وعيد الميلاد المجيد",
-     "url": "https://www.vetogate.com/5802096",
+     "title": "اتحاد الكرة يعلن جدول ومواعيد مباريات الدور الثاني من دوري المحترفين بعد تعديله",
+     "url": "https://www.vetogate.com/5802128",
      "source": "فيتو",
-     "time": "2026-12-30T17:07:46.000Z",
-     "seen": "2026-12-30T16:09:05.801Z"
+     "time": "2026-12-30T17:14:42.000Z",
+     "seen": "2026-12-30T16:19:06.027Z"
     },
     {
-     "title": "تأكد غياب نجمي برشلونة عن ديربي كتالونيا أمام إسبانيول في الليجا",
-     "url": "https://www.vetogate.com/5802124",
+     "title": "آخر تطورات سعر القصدير اليوم الأربعاء",
+     "url": "https://www.vetogate.com/5801744",
      "source": "فيتو",
-     "time": "2026-12-30T17:02:20.000Z",
-     "seen": "2026-12-30T16:09:05.801Z"
+     "time": "2026-12-30T17:13:24.000Z",
+     "seen": "2026-12-30T16:19:06.027Z"
     },
     {
      "title": "التحقيقات في بلاغ رئيس الجامعة الألمانية بشأن نشر أخبار كاذبة حول واقعة انتحار طالبة بالجامعة",
@@ -2847,25 +2849,25 @@
      "seen": "2026-12-30T15:29:05.767Z"
     },
     {
-     "title": "حزب الجبهة الوطنية يعلن تشكيل هيئة مكتب أمانة الشئون الدستورية والتشريعية",
-     "url": "https://www.elbalad.news/7237714",
+     "title": "مسلسل «نصف أم» الحلقة 14.. حادث مريم يقلب الأحداث ويضع زينب في مواجهة اتهامات جديدة",
+     "url": "https://www.elbalad.news/7237727",
      "source": "صدى البلد",
-     "time": "2026-12-30T16:08:07.000Z",
-     "seen": "2026-12-30T16:09:05.801Z"
+     "time": "2026-12-30T16:18:35.000Z",
+     "seen": "2026-12-30T16:19:06.027Z"
     },
     {
-     "title": "مع انخفاض مناسيب النيل.. \"الري\" تكشف خطة تشغيل السد العالي واستعدادات مواجهة السيول",
-     "url": "https://www.elbalad.news/7237694",
+     "title": "سفير سلطنة عُمان بالقاهرة ينعى الدكتور نصر فريد واصل",
+     "url": "https://www.elbalad.news/7237730",
      "source": "صدى البلد",
-     "time": "2026-12-30T16:07:23.000Z",
-     "seen": "2026-12-30T16:09:05.801Z"
+     "time": "2026-12-30T16:18:24.000Z",
+     "seen": "2026-12-30T16:19:06.027Z"
     },
     {
-     "title": "الكرملين: موسكو تتمسك بتسوية شاملة للأزمة الأوكرانية وترفض الاكتفاء بوقف إطلاق النار",
-     "url": "https://www.elbalad.news/7237707",
+     "title": "الحوثي تعلن تنفيذ عمليات عسكرية في 4 مواقع بالسعودية",
+     "url": "https://www.elbalad.news/7237731",
      "source": "صدى البلد",
-     "time": "2026-12-30T16:04:29.000Z",
-     "seen": "2026-12-30T16:09:05.801Z"
+     "time": "2026-12-30T16:17:58.000Z",
+     "seen": "2026-12-30T16:19:06.027Z"
     },
     {
      "title": "مجلس الوزراء يوافق على قرار جديد بشأن أراضي أملاك الدولة (تفاصيل)",
@@ -2909,6 +2911,20 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "أسعار الذهب اليوم الأربعاء 30 ديسمبر 2026 في التعاملات المسائية.. عيار 21 يسجل 5560 جنيها",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SQktBMDAyalFRTkF1SExmT011ejZYdkVyTHRoVm94QXBsRFR6VmhORnJldV9sYThMbjk0UFlCZTVQN1F0d3dqZFprZXRydzlnbVcxMUVMYXRiWFMw?oc=5",
+     "source": "الوطن",
+     "time": "2026-12-30T16:14:17.000Z",
+     "seen": "2026-12-30T16:19:06.027Z"
+    },
+    {
+     "title": "ترامب يرجح حصول كوبا على أسلحة متطورة من إيران",
+     "url": "https://alborsaanews.com/2026/12/30/2017168",
+     "source": "البورصة",
+     "time": "2026-12-30T16:12:59.000Z",
+     "seen": "2026-12-30T16:19:06.027Z"
+    },
+    {
      "title": "سعر الدولار الأمريكى أمام الجنيه المصرى اليوم الأربعاء 30 ديسمبر 2026",
      "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxQY2tVeXZiQzBTZkYyd291cXNYaks2QmlsNFk0V3ZkZ2pzVUFRVWpoTnlPbExsd25iTnEzN0hNdzZRaURrZTVubXFoOUZJbXQta3lTX2VPRGpMZXdJU01Wc0R2LVFuNWd5cm12QTlVSElvQnJPbEozaWJQQUZzaDhudkI0QzVEejJBZ2FKWTF1N3J3Mk1tRkhGd29ZSk9kbjJPS1c0QmVTVUFJVWxlMWFZa3hfRDZXbGVzdE1qWkdQVDc1cld2VGVmT25vN3dEY00ycjlWelZRUFVfNXN2UlVMRGJ1R2xtUFd4WWxqRkFPQ3Yxd3JPX2t2TExLSFNDVHJpQTk5SHhjNHd2bnVkNzFRbXhRYUNJbTdBbW91QUpGRUQtZXRKeG00V0h1cl94bUV1eTUxeWJTLUcwa3ZybExnZ0hBampCQWM2bmZDVjdUN2tWdVlVYmZ0SDVyME9OdUdzNVhtS0xuSlFWcWRjX3dpMUtFUmx5S0dmajNDamdoR20xMFVyV0JhZWJZMDFJM1UwYW9JQ1JnWEZoSnRFbGV5S3NaLVFnN0JybVpDWldmSTkzY1VodXlDRTFRQmRWSlowNjFZSGJXUkFzdU9aNERMRF9SQ1QyQ1BMSTFXLV85QnVLd2FJVEdOVlBGaDBUODl2RFIxdERtYkszSVFPU0Rjb2NYYVB2ZFBHSXkyWEY1cmMzUdIBjARBVV95cUxNSnRock5pU2RtemhOTFg1TGUzWlRoY2xJU3RtN2UwY18tT2luU0FwR21qTEVkWEE0LU9mdXBWeUhETHZkMnVCY1hCSzk3bTRWb0VZVTRGVExtV0VvZVhaRjE4U0xBRWtRR25taU1XWGhPbkxMTDRibjZObnpocXRyTDZZYVVKa0RBQkJTYlYwZ1pGYTZyaTNRNy01WFZBaHQ1cFhfZm1GRFU0UnJEUzNhYlpxSjFaLTYwSU5RVnk2SEJPUlRRT2JtanpJcWFHNWV5M3ZwY3BGOHJSYXBfWWR2eXhmS3NfSklxMVJaaW5fQjVrX3M0Z2s4RzVKazBQUzV5QVprZ2FFeVpkRGtJbEs1VW1FNFFmSWV6eWt4MGlsRG9XNjM1UmJ3MXhDTk5Pa1Z6ZXZvUF84YXYxWHdoY2d4TnpuTHpHX0VsTFBzN1lMSFZiamEtV1k0eGstbjBBWWg4V3phRFEyWm5IVDdEclQ5NkE4VldXYThURXh0eWEwdEw1STVaVnJyMExhZUxtRnFCRkl6akdiWTdYeEF5OWQ0eXEwbDRlOXhsOUZEZGpwWE5MZFJZdTRzdmYwTEZfQ1poY2IyaXJ2SXBlYzhqY1kya3lTa0o2cW5hNGVmcEVnLTFKYmF6VXd0dXpxekpzcDd1M1U3aTlhcVZxS1JDczk0MkIwSzY5T01LWmFudA?oc=5",
      "source": "اليوم السابع",
@@ -2921,6 +2937,13 @@
      "source": "اليوم السابع",
      "time": "2026-12-30T16:00:00.000Z",
      "seen": "2026-12-30T16:09:05.801Z"
+    },
+    {
+     "title": "كم يبلغ سعر سبيكة الفضة اليوم في مصر؟",
+     "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQUy1oaFJnVTJOQXp4TS1HQ1phTzhZVzVscnhqZkhIZ2VZMENTZFR1U2lfeTMtQjBPV1hQMldLeUR6WmEzcl94b2hYcUZfQTRzb1lScXc1QUhVZ2dOZG1paUhUTUxLTUhJM1NESnFhNGZ2MUtScmI0RjZ5RnBJcXJHRlhHcXFuWjZKSDFTTTZqN0U4U1Z0YVVWRjFjQjc5RU8zTUhoZWR6cW15V1VoWXhQNV94d1RqX3lRbUxRcEVmZ1dBUUw3TUV5RUlQMlNTU3VvdjZBd1FvLWktTERIQnAzbGhzS253T2JvOG1mbGZubmpGMnh2Tlo3SDhVRDRxWTk1N05Wa0lQcE0yTm56bWw0MDF5eEFTYzRvZnhWdTJRVlFmUzVfSTZZSDdEUjlaWDZxcF9iT1FCSUtMNEx3WGdpVmdtMHdQXy1pWHJqWmRQd01SRTBTUlRKcy1HZ3dNcjhVMk9pUWlvUkl5cHPSAfACQVVfeXFMTThZLTcyWWlHUV8wRHNVREcwMW9FT05FTU5oTXFIbzB3clhvWTZzelYzS180SEVnMktWQkphemptU0NDcEY4T1dVOEs4WUJ6U2kybkNrUkNVaEhJYy1qTk12M0RtRUhSTW9zelQ5OS1ZYXpqOXJkNUlVdUtrRG1yQk8tSmY5dUlOZkgzWE40NEMyc3Nvd0FQQ1BsbTlQQzZEdENWVjJXYUlOVWd3czJXVnNCeXdzTExlUE9jTHVJVFNYVDR5SktUblk0YXZHdC1mcWtxZHVFQXROMU02ZU8xMmViUk5rbmtBMkJvSlhMdnhLNHREUkdENlhkXzNkNW9RV1VWNFRDeGhkUU0zZlI4MzloVGxWNURkV3N0Y2lDVzlySEFCeW9sUVFYaFhxcEJIWFhlaktSQUJkX1ktNW9lTS1jcDBfQWJ5aHZCN0hMM0V5dDFsRzluaU9yU2xfVDgydmEzUFJGcjNDYVVET3daeHo?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-30T15:51:21.000Z",
+     "seen": "2026-12-30T16:19:06.027Z"
     },
     {
      "title": "سعر الدولار مقابل الجنيه في البنوك المصرية اليوم الأربعاء 30 ديسمبر 2026",
@@ -2938,6 +2961,13 @@
      "seen": "2026-12-30T15:49:06.003Z"
     },
     {
+     "title": "أسعار المحاصيل الزراعية العالمية تتجه لتسجيل أكبر مكاسب سنوية منذ 2021",
+     "url": "https://alborsaanews.com/2026/12/30/2017146",
+     "source": "البورصة",
+     "time": "2026-12-30T15:41:51.000Z",
+     "seen": "2026-12-30T16:19:06.027Z"
+    },
+    {
      "title": "تراجع أسعار الذهب في مصر بحلول تعاملات مساء اليوم الأربعاء 30 ديسمبر",
      "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxNV2pzMmRlYzdKSkMyR3NKUFZ4ekxDNzd1bHFEZlNSRGlhYkFLTGpKbnhfTGgta1FxMHlJVVc4ZG5zNmhmelphbHVfZWxXMmRDZjhOSlJBanV1QzExLVVPc2psODNlMHdudjl0Tzd6LXNWcjQ5RHQ0VVBDMXd4MTRLREJ6RUZwR3Q3RDVUQ1lLd2hnTV83bHVqTWtqeXhVem1rMWlvd19ocGRFWGhFRUUxd3N6QjF0LURJaXViVEZnNFlHR2k0V1BMUEphTU9QaVhNTFR2ZGZnai14ZzhUbjhiTm5hM2RzX0FoNXF2NmV5cmdLYW5xaklzaUJtSTJpN2dydlh0VGpVaURjbjlTX1NvSDQ3OGROSWJVNERjcmNqYXVXMUg1RDJIMktnQm9oeEFfc004VGJ0OGNBblZ1MVJnbHpIYzFTQU1vQ1pVR01hY0E0anhKS1ZBTDVvLTRLYThRX0pVZGsyRDUzTkRDQmM0TzFvZzV4X0Q2OUhxMHdwV3I0NlFvcjRYS0xsQVU0VjdISlhHNktKeU90X0ZUc0dsbXRKSEROLVNFRFdfQzhQVi1IWGZLXy0wSmN6eHN4MHROZ0hza3lHS2FUYmpNQ3lKOGktU0p1MFE4OGZoUEUyOHVUd2lZMXhBbnBHVVZMUGliYkNGVUtITFNNT3RscFZBNzlYd2dweTBkSHZPNmVXZ2dSYnlpODJtdQ?oc=5",
      "source": "مباشر بنوك مصر",
@@ -2946,19 +2976,18 @@
      "impact": "تراجع أسعار الذهب يهم المواطنين والمستثمرين المهتمين بالادخار وإعادة تقييم محفظتهم المالية في مصر."
     },
     {
+     "title": "تراجع العقود الآجلة للكاكاو لأدنى مستوى في أسبوعين",
+     "url": "https://alborsaanews.com/2026/12/30/2017141",
+     "source": "البورصة",
+     "time": "2026-12-30T15:22:19.000Z",
+     "seen": "2026-12-30T16:19:06.027Z"
+    },
+    {
      "title": "الجيش الإسرائيلي يعلن استهداف حافلة يقول إنها شحنة أسلحة لحزب الله في طرابلس شمال لبنان",
      "url": "https://www.bbc.com/arabic/articles/cvx220g5zzkeo?at_medium=RSS&at_campaign=rss",
      "source": "BBC عربي",
      "time": "2026-12-30T15:09:44.000Z",
      "seen": "2026-12-30T14:59:05.696Z"
-    },
-    {
-     "title": "استقرار الأسهم الأمريكية قبيل صدور محضر اجتماع الفيدرالى",
-     "url": "https://alborsaanews.com/2026/12/30/2017144",
-     "source": "البورصة",
-     "time": "2026-12-30T15:06:22.000Z",
-     "seen": "2026-12-30T15:19:05.476Z",
-     "impact": "يهتم به المستثمرون في مصر لمتابعة اتجاهات الأسواق العالمية وتأثير قرارات الفيدرالي الأمريكي على أسواق المال."
     },
     {
      "title": "انخفاض أسعار الذهب فى مصر 60 جنيها خلال أقل من 24 ساعة",
@@ -2982,34 +3011,6 @@
      "time": "2026-12-30T14:54:00.000Z",
      "seen": "2026-12-30T14:59:05.696Z",
      "impact": "تراجع سعر الدولار في البنوك يؤثر مباشرة على تكلفة واردات الشركات وتقييم المعاملات المالي للمواطنين والمستثمرين."
-    },
-    {
-     "title": "سهم تسلا يقترب من تسجيل ثالث خسارة سنوية فى تاريخه",
-     "url": "https://alborsaanews.com/2026/12/30/2017140",
-     "source": "البورصة",
-     "time": "2026-12-30T14:52:51.000Z",
-     "seen": "2026-12-30T15:09:05.436Z"
-    },
-    {
-     "title": "أوروبا تتجاوز مخاوف نقص وقود الطائرات مع ارتفاع المخزونات",
-     "url": "https://alborsaanews.com/2026/12/30/2017130",
-     "source": "البورصة",
-     "time": "2026-12-30T14:50:16.000Z",
-     "seen": "2026-12-30T15:09:05.436Z"
-    },
-    {
-     "title": "سعر الدولار مقابل الجنيه المصري ختام تعاملات اليوم الأربعاء 30 ديسمبر 2026.. تراجع العملة الأمريكية في البنوك",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhRUFMa0FocUN3dllDajY2eTFkaUpWaGxJa2hkZzdRXzk1QnQ1TVMzY2xBcVNCMEV5RkJ1VkNZajZVM2tqaHVKSVJwSnBXLXJLTGp6T3EzcmtUS25rN3pR?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-30T14:50:00.000Z",
-     "seen": "2026-12-30T14:59:05.696Z"
-    },
-    {
-     "title": "سعر الدولار ينخفض مقابل الجنيه في 8 بنوك مع نهاية تعاملات الأربعاء",
-     "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxNaFZacXM3UUI2X0ZKVmlzaGtuajh6b2lGeE1rVTdwWl83enNBM3kxVTBMS01MX2VSVEVHZHhKajQxeDQ4aFVjcjNGUndBbFAtU3o1YnlOclZ5UElfNjhyYkQ1aFRxQ2ExazFEbWRJSjRoQXYyajVESFlsOUpuMC1wV0lyYzJoSGowTUppNUtPaFkzMFdncHlndjhaT3VBdXI3OENZOF9sbEdEZHVVbTFQTVpUVjQtdldmWTdlM2xmLUFuakhyVU1QcEphY2E4S1g3ZDJrMzF6TExXUEw5bkJBdlI3Y3djTGdWakNOZk42U00wZG5CZWh4VWw4OUV4VnFtSUh1U1hjbzB2eHBRZWo0TWktUUJZeTI1MzY0cElRTDlBQ09ZTTAwTC1la2cyNk5EcG50TnQ3Z3BYb3NNUTFpMEk2MmI0WFY0MTJCUzkzcVQxUEZmM2xGWEY2bXpnYmRvaTdQdVp5Ry1nV1ZtczZkSTdpcjIwMzBhYzlwUFRaYkxiN01NNFZubUtNLXdfUlRkcWpsYnJRZE1CZ2hvSkFJcFpKN1UzdVdBbVBiMjJrRzNZdGc4UTRjaUg3SE1YYkxHTXhDM0FOTjkwRkVWYzdvLVdaVmJYaFluZ0VoeEJLQ1paNzdFQk1zYU1GVHFHc1hKanJRNURqS09PdHlqajJJSWtrTTA5eklLVnNMT18yR0Q2U0lrNjdETmFudDhQbUh1aDdEMjNZc0t1UGdycVBRRExHeG5KblpT0gG-BEFVX3lxTE1lRjNqc0pBYjFTRGRhWGpYX1hCQ09mTUF4ZEg2MzNodGp4dzVlZTJpckM0Z1VnM2hSTnNkMFl3RkNIUGZXcFdTZUJIOU5ieG9NSUVPMjU5NER0S0tVX1hXeEUxbE9yaTNOVEt0RFdCLWFyMW1qYlhrTVZLclNCcFpuUllJNVA2b0c3bGtmenlhYnlNdDl4NWJfRzFaV04xWUtpekdpcWd1a0RMUHloQW90dVVYXzNVRVBtUXR4Tzlmb3NhNUNubW8zSDBIYkhPT1FMVU9rWjJZejU3ZG5YRVJlemhZQ1JPbGJMdWRaUk9IN3ZMQ3R3V2hPc0w2eGVNb2dUdW9jWXNTWWRIbVdicVBRd3dQYllnRVRZcE5TejZSX3ZCNjRYZDcwLXdfWFNhLVcyYmZyYUdjTkdJVkdoYTFPZC1OU2hiczdKMlhkTVl0M0Y1anB5SFZBanVtOENKc0gxX3l2blNreEVzUEp1c1FxakVPUC1GZTF0dGlsYVF2eFFxNGhmYVBDSXhGZGFzQzFNWHR2Y3hGR0hjRk14YzZHNTJlZzluNEYyejZwWUYwbXNkWEtnQ1JRZ3pROFdDUHBPb19yejlrSGs1cklnSzVUZ0FNX0djT0VkbEcxUGFwZlNqaVNfX2E0MTVLbGxON3JtbVBNQmE4Qlpndkg0RXZJY1l5UFBFRDBVSW13am1IZHV6TVN0M3cwMFh5bm9ZVU50bkNkdGJZLVdXVlNyZHRoNjJuc2JZR3JrakFnbHc?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-30T14:44:45.000Z",
-     "seen": "2026-12-30T14:59:05.696Z"
     }
    ]
   },
@@ -3228,6 +3229,13 @@
    "title": "عقارات",
    "items": [
     {
+     "title": "أب وايد للتطوير العقاري تعلن التشغيل الكامل لمشروع Granoy بالقاهرة الجديدة",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1LRVBUWjJnVUxSYU53Yk5DYURrNnp5bW9MNUdMQnF6b3g0NmZzV1VSR2V1c1FwQ3ZNemh1S3RZNmNUcjh2Q3c?oc=5",
+     "source": "القاهرة 24",
+     "time": "2026-12-30T16:08:46.000Z",
+     "seen": "2026-12-30T16:19:06.027Z"
+    },
+    {
      "title": "غاز مصر: المعاينة الفنية تؤكد سلامة شبكة الغاز بعقار المرج وعدم وجود تسرب",
      "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxNOHp5WjlfWWN2QVRtOXV5T1J3S1dvbjBiVUNNVWlCWkwwNUo0bGkzUDdBX05GbEprVDNhekxaY0pDaTl1c2ozRUdLU0tEZ09jLXNPUDl0N1hWQ0hqbkdSR29pSGtzR3d1Z0Y0czlMcWxUcV9VUUxSbTNFNGYxdkdrQWVidy11d2R2eExxNGhkZVV6am5DalNVeVNVT2x0Y2o1T0JQclVTSGNvcmFCaGRwanhOajlaQ0lJVWktdnpDNWJjRnN5cU40Ri1ZQzJDSmZGRmE0VmZDQXY0a05DbVcwSFBLYU9Hc0wwWHpTSmt5QlJSMWtNTVNaRDFCT2h1bGZKVUY1Z1o2SzJoV1ZfLUlyWnYxWlA0T3lLVVVfSjRndmNWZWg1WmFSOXdGb2w4TGlfWkpZdWVhWDZvcDMzZWJ2YkM4OTI3VUFtMmlSRnJXbWhYempRblgwVmJJTHg0azZLWkFRZWpGaWV1VHRXVm83SjAwUi1GdE1FR3ZpcFRSVGRKSmFWd3RZSEFXWWlNdDdDbEk4SlZfSDFDOElycHoyUUNfY3lGZ1BTb1lvZmVPOUNmZy1TN1htSm5WRzRMZWZtQ1MwUzJxRS1xcDduY2hOR1NRcHBaZTUxbEtha0xoMkJhQndKZU1R?oc=5",
      "source": "اليوم السابع",
@@ -3249,14 +3257,6 @@
      "time": "2026-12-30T14:17:00.000Z",
      "seen": "2026-12-30T14:39:05.741Z",
      "impact": "توقعات ارتفاع أسعار العقارات وتراجع القدرة الشرائية تهم الراغبين في الشراء أو الاستثمار العقاري مستقبلاً."
-    },
-    {
-     "title": "أب وايد للتطوير العقاري تعلن التشغيل الكامل لمشروع Granoy بالقاهرة الجديدة",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE00MjBxYm9uN01iaXZVZnBGc2pmNDBHdy12dHdjLWR5OG8tTjBULW9RcFhIWk50QVVrdnBUYVVLQ0hack5SVmc?oc=5",
-     "source": "بوابة الوفد الإلكترونية",
-     "time": "2026-12-30T14:02:33.000Z",
-     "seen": "2026-12-30T14:09:06.061Z",
-     "impact": "يهم المستثمرين والمتعاملين في القطاع العقاري بالقاهرة الجديدة لمتابعة تشغيل المشروعات الجديدة."
     },
     {
      "title": "الحكومة توافق على طلب «الإسكان» بإسناد 12 مشروعًا للصرف الصحي بعدد من القرى",
@@ -3307,11 +3307,10 @@
     },
     {
      "title": "إلغاء تجديد تراخيص انتظار السيارات أمام العقارات بالقاهرة.. من يشمله القرار؟",
-     "url": "https://news.google.com/rss/articles/CBMi_ARBVV95cUxQUDZabldiODhUb21PdHZLSG13bnBHV3o4WDQ1OVUyVnMwclhRWndGTUpXUlFqZGVvQk9QVEwxWmNIanVNYlctWVFTWmNlYWQwcXdINVRWYlZwVVlKcXVFVENlc21DaElfWUlkdk1fVWZaZkVscUJ3MnpKLUVpM2lnaU1HaTRFdTZWUnJvemJGd2dSaUpfVFdwbnRDQ1JpaTNzUl95aWVFTlpBWGpiNHdaUjJfdHBadXd3OW4yR0VUdjlXZkJ3U2pEUWxqZFpUU085b3REV1FxMWRBZ0c4VVY2YXdNam1kXzR2VlNLWDNjdlRlTWMxZzl0eXMydURoOGt2Q3o0UmY4NFlsSlA4RUIxQy1ZajU4THJGVU90eFY2U1hxc0FEQmExYjNVMkI5bjBzejFQdWFINEg1SnFtSTh3T1Q2RG1GaVB0Ukstd09CMEQ2RWVjaTNfZXRsWno3dFVMNE9aUkcyWWFJVy1iei1kSDhoNV9TSGMxcGRscUJjZnZfX081NURxakJ5ZGZDUnhRMmYwY3dpMTRGdzUtelc3bUlqV0RSRWVSLTA3WHJsYkZZY0ZvTm9IdUFhQ0Nna1dDdHZXLVdYSU5LZ1VPLU9hZnJyV1E1ZmxMbzByeWdZaERfZW8weEVnZUROakRuYU9VbGpPaWxQTGFSeUpTbXp3NzZPWmQtelExczJRM0EtSnFuWjFITG5IWHlaNkI3ZTJoX1ViMUJ5UDFyaUlQc0lUVUdURDNiVnkzNF9YSlVDMUZhVjdpeXY2N2dIN1hFQTlQSDFNWGxLTGNYZ2dlSWhnN0l6Vl96TUJBTHRlbGZGX0NXT25paWtrbWZzSjLSAYIFQVVfeXFMUEJrYmVLNm5hdGplcWdnUUIwRFN0aXVHbFBrMWFHMkk1U3Q3WnpNcGJjNTFxeXNXU1ZPSmtYMl8zcUk0SDFrYkZuams0YkFwcF9waDh1aHZrME5aT29Jcnl1X2ZaVUdfRnVka0Q2akJ6Ui1yNDE4cUkzZ01mMXk2RnBYTUVvRXg2LUxKSXhnYlJFa2tKbS1Wd1VUOGhTbUxkbWJjcDBJSlFGMHRfNEdKbmRTUFktdWUyZkxBMFBaNmhUY3BSUHFQaVpxZG1nbzY3dDMybF85Z1paQUpncXBOX1RQT25KZTdBSGxmYzVTSmtIWHpwa3FfTGVhdTV2ZGkxRC03NkNKUjllVXppc0tTV0VVUVlIYmM0VmFYa3ZxLU13SVR3eGU4ZkdQclduWnZlYmhwY3JlcmhQbzZBdXAzUHJBdFV6NWVqRlNGWUU5SVlmWWZId3V3NVN0NVlPcGVjaTJJU1lvSmdCODJkNF81R0tzb3JYWlNoLTEyR1UwOHdRV01HeXJuWDdZZEF5MEZDeGZGbXZPVEdRVTh4clpsRllaRzhlQ3hRWmFUWnRYenpEQW9IUl9pbW1FQ3hZb3Y3Rk15OUVTWHkyV05BTi1ucFJ5OHRDNzVPNE45NHlXVnZHNGYwTDg1d0lEUkhvVklrWTgzQXcyZGgtMHlwWEVJMFFhb2F0MjMtRWcyaHhwRnNIMVRYSHU0bWZUN2JnSFptYzlHMjlLSTg1RW5lbnplM3pDVWpDZWJmcm1YcmNWWXY0SEZvbkE3ZVVCazRwejVSc3JQc241MnFNaDJsYTg2X09YNkU3SzNuODdneldKWFVTYUZ1QnBJYUhpSXVMRjI4YUFB?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhT1dQTTFleEhwbERkNklCRjNqY2tUZ1lSem9Rb3M0TGdrQll2M3BFdG9zSW5PUV83SnFDMkNFYk1aNkdjRXlCejlXQlRlakQ0R09nd2FZYk5OdkJWNEdjYVRTYVZERzVzOEJBek5kMDlqZ0FL0gGCBUFVX3lxTFBCa2JlSzZuYXRqZXFnZ1FCMERTdGl1R2xQazFhRzJJNVN0N1p6TXBiYzUxcXlzV1NWT0prWDJfM3FJNEgxa2JGbmprNGJBcHBfcGg4dWh2azBOWk9vSXJ5dV9mWlVHX0Z1ZGtENmpCelItcjQxOHFJM2dNZjF5NkZwWE1Fb0V4Ni1MSkl4Z2JSRWtrSm0tVndVVDhoU21MZG1iY3AwSUpRRjB0XzRHSm5kU1BZLXVlMmZMQTBQWjZoVGNwUlBxUGlacWRtZ282N3QzMmxfOWdaWkFKZ3FwTl9UUE9uSmU3QUhsZmM1U0prSFh6cGtxX0xlYXU1dmRpMUQtNzZDSlI5ZVV6aXNLU1dFVVFZSGJjNFZhWGt2cS1Nd0lUd3hlOGZHUHJXblp2ZWJocGNyZXJoUG82QXVwM1ByQXRVejVlakZTRllFOUlZZllmSHd1dzVTdDVZT3BlY2kySVNZb0pnQjgyZDRfNUdLc29yWFpTaC0xMkdVMDh3UVdNR3lyblg3WWRBeTBGQ3hmRm12T1RHUVU4eHJabEZZWkc4ZUN4UVphVFp0WHp6REFvSFJfaW1tRUN4WW92N0ZNeTlFU1h5MldOQU4tbnBSeTh0Qzc1TzROOTR5V1Z2RzRmMEw4NXdJRFJIb1ZJa1k4M0F3MmRoLTB5cFhFSTBRYW9hdDIzLUVnMmh4cEZzSDFUWEh1NG1mVDdiZ0habWM5RzI5S0k4NUVuZW56ZTN6Q1VqQ2ViZnJtWHJjVll2NEhGb25BN2VVQms0cHo1UnNyUHNuNTJxTWgybGE4Nl9PWDZFN0szbjg3Z3pXSlhVU2FGdUJwSWFIaUl1TEYyOGFBQQ?oc=5",
      "source": "Masrawy",
      "time": "2026-12-30T10:20:56.000Z",
-     "seen": "2026-12-30T10:28:28.234Z",
-     "impact": "يهم سكان وسائقي السيارات في القاهرة لمعرفة مدى انطباق قرار إلغاء تجديد تراخيص الانتظار أمام العقارات عليهم."
+     "seen": "2026-12-30T16:19:06.027Z"
     },
     {
      "title": "إصابة 4 أشخاص وسقوط جزء من عقار في انفجار أسطوانة غاز بعين شمس | تفاصيل",
@@ -3341,6 +3340,13 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "رئيس الذكاء الاصطناعي في ميتا يعتذر عن تصريحات مسيئة في لقاء خاص",
+     "url": "https://arabic.euronews.com/2026/12/30/metas-ai-chief-apologises-for-offensive-remarks-made-at-a-private-event",
+     "source": "يورونيوز",
+     "time": "2026-12-30T16:12:07.000Z",
+     "seen": "2026-12-30T16:19:06.027Z"
+    },
     {
      "title": "ديمقراطيون أميركيون يطالبون حكومة آيزنكوت بالإفراج عن فلسطيني أميركي معتقل في \"عوفر\"",
      "url": "https://arabic.euronews.com/2026/12/30/us-democrats-demand-israel-release-palestinian-american-hatem-mohtaseb",
@@ -3389,13 +3395,6 @@
      "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261230-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%82%D9%88%D9%84-%D8%A5%D9%86-%D8%B1%D9%88%D8%A8%D9%8A%D9%88-%D9%8A%D8%AC%D8%B1%D9%8A-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A7%D8%AA-%D8%AC%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D8%BA%D8%A7%D9%8A%D8%A9-%D9%85%D8%B9-%D9%83%D9%88%D8%A8%D8%A7",
      "source": "فرانس 24",
      "time": "2026-12-30T15:32:14.000Z",
-     "seen": "2026-12-30T15:39:06.039Z"
-    },
-    {
-     "title": "رشى لموظف في \"إنفيديا\".. تقرير: شبهات بسعي شبكة مرتبطة بإيران وحزب الله للحصول على رقائق متطورة",
-     "url": "https://arabic.euronews.com/2026/12/30/bribes-to-an-nvidia-employee-report-iran-and-hezbollah-linked-network-suspected-of-se",
-     "source": "يورونيوز",
-     "time": "2026-12-30T15:30:12.000Z",
      "seen": "2026-12-30T15:39:06.039Z"
     },
     {
@@ -3553,6 +3552,13 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "فينيسيوس وآرسنال.. قرار نهائي بشأن ميركاتو يناير",
+     "url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxNb05pZDlZc1o3QTlVdmpKeVk2dkpaYTVCRFlXQ19aTjJQenFpS1NRclpDNkd1RlNHeWVfR3d5bXIzRld5ZEN2ZWhzZzFRRHBIU3JUZjVVNlRqcFRQNE1pN0FLbGFjUmZXdzdBRDNDdXQ5UlZzQVBhM05FRVhGVDhaV2xIVkRTSjFGMDZvUHJ5OGxsM0lIOXlqT3JKaTctNHExRzhPRmJ3WGNPWkt2M0IzRTRTem1hN2R0anQ0RmVpTk5wbm9JSUdNVHBDbjR6Y282UTgyam5oR1JoTHRMejU0OERWTTZQUktaVDJ6SlBWbGFVV3hyeTVWMTE3M0E4cHZ0U1prbGgweW1KZUc0bGdqMkxOU1Z2WEVEM1pzWmZOdGIyU1ZPTXhyQmNsdVZVN0hsMndaYWFXTXAtSmszZkRGZUlqVDlLaU03RlBLVEVEaEtjRFVfZ2lyLUptZ3lmUU11NEZseUU5WHZ3bkpVTVVJTWxyZzhhcVBJeHVNRElpdTlGRlVQTlpiaWlXY09Ia3lpcnFibXhXVVF1bFZWckxKWDh3dW4xMDlmMk80UmUzamxOcVQybDFHdHQtdnQ3ZkNYbG9ZOVp6XzFIWFpMRGE1cEVJeE1VbkdKdTNrY3o2UlVrUXBmeFVSd19kX0ZHa1RZOU1UazZMR3FLUkN4MkhSaXFMU1dWWnpaQWRZVnZLeGxlZmc?oc=5",
+     "source": "Kooora",
+     "time": "2026-12-30T15:03:56.000Z",
+     "seen": "2026-12-30T16:19:06.027Z"
+    },
+    {
      "title": "تشلسي يتخذ قرارا ضد لعبة \"فانتازي\".. ويحذر لاعبيه",
      "url": "https://www.skynewsarabia.com/sport/1914691-%D8%AA%D8%B4%D9%84%D8%B3%D9%8A-%D9%8A%D8%AA%D8%AE%D8%B0-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7-%D8%B6%D8%AF-%D9%84%D8%B9%D8%A8%D8%A9-%D9%81%D8%A7%D9%86%D8%AA%D8%A7%D8%B2%D9%8A-%D9%88%D9%8A%D8%AD%D8%B0%D8%B1-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A%D9%87",
      "source": "سكاي نيوز عربية",
@@ -3642,13 +3648,6 @@
      "source": "Kooora",
      "time": "2026-12-30T10:36:17.000Z",
      "seen": "2026-12-30T12:49:05.921Z"
-    },
-    {
-     "title": "ماذا نعلم عن حارس سانتوس البرازيلي المفقود في حادث بحري؟",
-     "url": "https://arabic.cnn.com/sport/article/2026/12/30/santos-goalkeeper-missing-at-sea",
-     "source": "CNN بالعربية",
-     "time": "2026-12-30T10:31:06.000Z",
-     "seen": "2026-12-30T10:38:27.678Z"
     }
    ],
    "ai": false
