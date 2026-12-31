@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:34:20.034Z",
+ "updated": "2026-12-31T04:44:19.357Z",
  "minute": [
   "شهدت الموارد الأجنبية لمصر قفزة ليتبعها ارتفاع الاحتياطي النقدي متجاوزاً 57 مليار دولار، بالتوازي مع استقرار أسعار اليورو والدولار والذهب بالبنوك المحلية.",
   "تتجه أنظار الأسواق نحو اجتماعات الفيدرالي الأمريكي لعام 2027 التي تحسم مصير الفائدة والدولار والذهب، بينما استعادت بيتكوين مستوى 50 ألف دولار.",
@@ -12,8 +12,8 @@
   "model": "gemini-3.6-flash",
   "key": 4,
   "impacts": 9,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-31T04:34:20.034Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-31T04:44:19.357Z"
  },
  "markets": [
   {
@@ -148,7 +148,7 @@
    "group": "global",
    "value": 1.0597,
    "change": -0.3,
-   "asOf": "2026-12-31T04:33:42.000Z",
+   "asOf": "2026-12-31T04:45:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -178,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 51179,
-   "change": 6.55,
-   "asOf": "2026-12-31T04:34:22.000Z",
+   "value": 51223,
+   "change": 6.64,
+   "asOf": "2026-12-31T04:46:00.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2828,6 +2828,20 @@
    "title": "مصر",
    "items": [
     {
+     "title": "تعليق العمل بالقنصلية الروسية في الغردقة لمدة 10 أيام بمناسبة احتفالات رأس السنة.. تعرف على موعد استئناف العمل",
+     "url": "https://www.cairo24.com/2556890",
+     "source": "القاهرة 24",
+     "time": "2026-12-31T05:42:47.000Z",
+     "seen": "2026-12-31T04:44:19.357Z"
+    },
+    {
+     "title": "6.4 مليون حيازة تحت المجهر، كيف تراقب وزارة الزراعة المحاصيل لصرف الأسمدة المدعومة",
+     "url": "https://www.vetogate.com/5802366",
+     "source": "فيتو",
+     "time": "2026-12-31T05:37:08.000Z",
+     "seen": "2026-12-31T04:44:19.357Z"
+    },
+    {
      "title": "ارتفاع السلفات 1105 جنيهات، أسعار الأسمدة نهاية عام 2026 بالأسواق",
      "url": "https://www.vetogate.com/5802282",
      "source": "فيتو",
@@ -2840,13 +2854,6 @@
      "source": "فيتو",
      "time": "2026-12-31T05:28:05.000Z",
      "seen": "2026-12-31T04:34:20.034Z"
-    },
-    {
-     "title": "لحظة وصول مايا دياب إلى مصر استعدادا لإحياء أولى حفلاتها الغنائية في 2027 (فيديو)",
-     "url": "https://www.vetogate.com/5802407",
-     "source": "فيتو",
-     "time": "2026-12-31T05:20:27.000Z",
-     "seen": "2026-12-31T04:24:19.374Z"
     },
     {
      "title": "إزالة 3 حالات تعدٍ على أراضي أملاك الدولة بساقلتة في سوهاج ضمن الموجة 30",
@@ -2862,13 +2869,6 @@
      "time": "2026-12-31T05:06:12.000Z",
      "seen": "2026-12-31T04:14:19.637Z",
      "impact": "يسهم استقرار أسعار اليورو في ثبات تكلفة التعاملات التجارية والتسوق بالعملة الأوروبية للمواطنين والمستوردين."
-    },
-    {
-     "title": "ديروط يواجه تيم إف سي في الجولة 19 بدوري المحترفين",
-     "url": "https://www.cairo24.com/2556982",
-     "source": "القاهرة 24",
-     "time": "2026-12-31T05:06:06.000Z",
-     "seen": "2026-12-31T04:14:19.637Z"
     },
     {
      "title": "سبب اعتراض بيراميدز.. كواليس اجتماع اتحاد الكرة مع أندية السوبر المصري",
@@ -3282,6 +3282,13 @@
      "impact": "يهتم به رجال الأعمال والمستثمرون البحثون عن فرص ومساحات جديدة لبيئات الأعمال في مصر."
     },
     {
+     "title": "مصريون يتكبدون خسائر مالية نتيجة «التسعير المبالغ فيه» للعقارات",
+     "url": "https://news.google.com/rss/articles/CBMisAVBVV95cUxOT0dKMk91Nmp4TnZCb3MxS0xzVF9LUExXWVdJWFZmWXl6MFlfZEoxMG1jWFozeXJwVGdJd1dTUVhDaUd5WXhCdjJuRVhyWVZyMTZWeG9ub3BtSTlXRGt2MERSeG5WYndZMXd1U0dTRGtSSnlIUkFwUGNrLXNrc3UwMHgzanpQaEdXeHFQd2hmbi1iejBqODV3UG9HTGV6VDNKLUFvU053T1pZSGd6U3lZa0FpVFZGRWx0NjI3NEgxTUY1WjZVWklLWWduSFRIakRkRzctbGFWUk1OUUJZZTlGTXp6dGdoWjRDMXlWZm03V0h4YUdxMXNWSmFZWmdGTFlWeW9fc3hjVkRISlRtR3hUV2JueVhXcnB2UDMtTVg1WEIwaVpJN1lnTGZDZDd2N2xPV2RXZ3ZtSy1TQ1d3RS1ZakE2VEwtbVNmMHZ2ZTZrYTVJOS1aSFp3dzQza0loX3d2aW16V1VhZVNPS1hiVGd5U0JXT1RJdFltNTJTcWduSHdXcy1QNU83ZjZyRjFrcXRqcWFXNTBvckMtaEZhUzFGZW5JUzJOR1h6UjZIVVNLZDFEeE43T3JYMVFZcDFiVUJ3QVdPb19SZHMyZkczWTRuc0kzb2huQXNvSEZDazZuUnN6bFF3RktmcWRQelZ0OGZCTC13emlwVzVnbl82aExXSFoyaWtGbXpEWXB5SVNsV04wMXVrY3ZneTJOVHQtTUowYmI3QlIydkhCbmtzTmhjS0hiX3NNMFZhNkVYWFJQY0lhNmZKbldOWGlqMkY1T1pqc2NOWkpoQXVKazVaOWRwdFlrSUNNdHRPWERmcmZLTlNjZGRKMnRWX0Z5ZkVLMjlYei1NU0RzbnBPb1pOQjZibG5aRzNsLUJyV1NNSWRlYlp4OElvWEluRXdGa3VqWkRU?oc=5",
+     "source": "الشرق الأوسط",
+     "time": "2026-12-30T17:14:30.000Z",
+     "seen": "2026-12-31T04:44:19.357Z"
+    },
+    {
      "title": "ينتهي 31 يناير.. التفاصيل الكاملة لحجز شقق «بيتك في مصر» للمصريين بالخارج",
      "url": "https://www.elwatannews.com/news/details/8428088",
      "source": "الوطن",
@@ -3324,13 +3331,6 @@
      "time": "2026-12-30T14:21:00.000Z",
      "seen": "2026-12-30T14:29:05.437Z",
      "impact": "يلفت حادث إخلاء العقارات المتضررة انتباه الأفراد لأهمية السلامة المنزلية والتأمين العقاري."
-    },
-    {
-     "title": "استشاري عقاري: أسعار العقارات سترتفع في 2027 وتراجع القدرة الشرائية أبرز التحديات",
-     "url": "https://news.google.com/rss/articles/CBMimwVBVV95cUxNMzAxc1h1ZXFVU1QxWVJKQVpxSlJlUmRqMlhOaVJZak9wX0RRWHdMNS02aXJERloyYTgwdnF6eGF0bGpqajRkVDNWWmJTaGtHU005ZW1iRVJHb1dVOVBwT1ZlQUVCTnd2d25BZnJDSTBrUkJrUXFiMnVKSkhiR1U3RFotRVB0QmhmY29fQ0tnRE5BUXp3Z2hacm43czNHTmVDbTlSSldBclE4aVA2Nl9UREhWdHA5WGFPakNpUTJvOXU0UWcxM0lXUUoyYkRENnFyTlc2ZkJfTms1NmQtZ3ZfTVJ1d3Q4VFd0S0psSGVjNmlJOWVmZ2lpbGlzZkNjdkpJMjIwWS14VXBkcmV0eDFJQUtWR1RNbHR2U0JkdEVrUkp5WTNGMGlCQkRiRzNmVmZYeUM2aUZsT1h3WEZLVU8xTUpiVFJhRERSVkpSaHJpek1pU3NSeTVlQmhrVnhkS0MzM2tBVTdvTGZxZmhodlFTUTJ1U2hGMUJnY0xsdWhEVy0zZ2E1NUpYQWFweDB2NmUwQ3lpNVJfQk9yd3JDZ3JCREp2TTBaa09NR05wZS1KOWFORE9LRjlZTzNkbVl5U0VSMFlsU3ZpWTFpSi1IYTFGTXZfbEFROWtWcWkyR09QRm1DLWRHMEFRY1NraEFXMHhFUW1HcTg3VzNFdE9EdjJEZUY3SDVVaVF2NUZpMGlRVGQwU1ByNE9pcGk3aE9IWGdnM3FYZEpkNXBzcFJ6RVFLc0szcUktZm5VY0c2dUxsTXpLeUN3cmJvMFFCNklNYUFSVnVPNExaVVFNcExzMGp3YzlvX0xsNFpXYXRLUnV3OVJIbnJPdmpQRXJrTnAwXzRPSWNKVjk2WnJFdHU3UGlQbFdPQ2cya3BXNk1B0gGgBUFVX3lxTE5ZOHJ0ZTJNbGdoVmFkOHppR1lrYUV2WUxTbGlqeGNRVkJDckVxRWtDc3M3WHZOc201cFlidFJqcURlZkhNdHE3SVU2cy1Ed00teDlucHVxd21qU2tWQzlpdTQ0SnNHNHFyY2FMaUIzVWN0eFo0cXN2OUM3LVZfbGYwVkRiNXZJSmt6eGxRbmhQVGNjWTNRa09WWWN0QWp1SEt0SnBSRjAtbVYxaEJnMFJ1aGtzZEJqSzN1SkJ2UGxsVHVZa0dNM0plSEFBdHJHaFFLX3FvdWVDeS1DTWZFV2xadExCVWtDVXhwZEpqTUhrZ2x1M3BCV2Rzc08zLXdZN1FkX19OQTVkamNkeGY3VmtSbzJibFkteHJRdzliMkVoZ1MwTDkzSEpuZnRnaERseUU0NGlOOThxV2EyU3NSMTZrNHl1MG5fZUZUYnJaNVg5SFNLakZrOTRQR1N4alMxWFFOSVBMV09DN3lTaUNOM0dGcld6MVRBMjBRbnNYS2tSSHo4UDMzQUt6cXN2OXg4OUdwdm5RTV9hdkFxTXV6dlUwNWRZbHgwUml4MTNreHY4VTlIUDdabTM2SHVkdTRpMkw2YThGajJLTkFOX0VPMkJQbVcyYWxMYzdXLW9iQU1jWEl1WTJBdE9jSjBLSWpTZXJETG5lc1poMkdYazFseU9saXVVRWZON3RTNFdwNXlhTC02SklURUs2aHNGaUg1QWRYbW9oa0R4UjdCZjRsUUxVQ0xhMWZiMmx0dEpCWWFVb214NEM1cG9tcXVIRjNpcDB1dWY3VGUxVlRna1NIT1RHb01RYm1IeTJEVXMxSmZnZ2RKWWRWUXpTem80anhXQ2UxWnZiY19lZ2JwcUpqNk96eUs1NGlHVERSMXdUUl9XZg?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-30T14:17:00.000Z",
-     "seen": "2026-12-30T21:53:24.220Z"
     }
    ]
   },
@@ -3338,6 +3338,13 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "مصادر لـCNN: ترامب يدرس بجدية شن ضربات جديدة على إيران لكنه لم يعطِ الضوء الأخضر بعد",
+     "url": "https://arabic.cnn.com/middle-east/video/2026/12/31/v207930-trump-iran-strikes-meeting",
+     "source": "CNN بالعربية",
+     "time": "2026-12-31T04:34:57.000Z",
+     "seen": "2026-12-31T04:44:19.357Z"
+    },
     {
      "title": "توم باراك يعلق على إعلان الدفاع التركية مغادرة منظومة صواريخ S400 الروسية للبلاد",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/31/turkey-s400-missile-departure-f35-us-case",
@@ -3360,11 +3367,11 @@
      "seen": "2026-12-31T03:34:19.740Z"
     },
     {
-     "title": "\"استباحوا الأمّة يا أبي\".. ابنه صدام حسين تنشر فيديو بالذكرى العشرين لمقتله",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/31/raghad-saddam-hussien-video-anniversary-death",
-     "source": "CNN بالعربية",
-     "time": "2026-12-31T03:00:40.000Z",
-     "seen": "2026-12-31T03:04:19.569Z"
+     "title": "سماع دوي انفجار في العاصمة السعودية بعد تحذير السلطات من تهديد جوي",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJeUJ2MjZxYldtQWxHejBqV1p0UzY3b0pXcFgtTE1XUW5rVVotQlM4UHpLZkw0bnA4LU9aazVXTnU2bzBtNWtDZTFPN0NPRWJvOW0zZVZTaUxhd2J4YWfSAWNBVV95cUxPNjZ5SnhTRXdOV1NwT01UeU9zbVJaWVRTYjJWdFRjd0RNRm1oa2tlbk4wOVI4OFc2d0ZlOEVXMnhtRi1KYWtUWktUQmRrMGFSdEVlUmtlVDhva1haWEFCb0lMdGc?oc=5",
+     "source": "BBC",
+     "time": "2026-12-31T03:19:08.000Z",
+     "seen": "2026-12-31T04:44:19.357Z"
     },
     {
      "title": "سوريا تدين توغلا إسرائيليا في جنوب البلاد أسفر عن إصابات واعتقال مدنيين",
@@ -3429,13 +3436,6 @@
      "source": "يورونيوز",
      "time": "2026-12-30T23:14:59.000Z",
      "seen": "2026-12-30T23:23:24.053Z"
-    },
-    {
-     "title": "الزيدي يرحب بإعلان 4 فصائل مسلحة التزامها بحصر السلاح بيد الدولة",
-     "url": "https://www.aljazeera.net/news/2026/12/31/%d8%a7%d9%84%d8%b2%d9%8a%d8%af%d9%8a-4-%d9%81%d8%b5%d8%a7%d8%a6%d9%84-%d9%85%d8%b3%d9%84%d8%ad%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d9%84%d8%aa%d8%b2%d8%a7%d9%85%d9%87%d8%a7-%d8%a8%d8%ad%d8%b5%d8%b1?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-30T23:13:58.000Z",
-     "seen": "2026-12-31T02:24:19.282Z"
     }
    ]
   },
@@ -3450,6 +3450,13 @@
      "time": "2026-12-31T03:27:46.000Z",
      "seen": "2026-12-31T03:34:19.740Z",
      "impact": "تزيد تحذيرات اختراق أنظمة التشفير بالذكاء الاصطناعي من أهمية تعزيز الحماية الرقمية للأفراد والمؤسسات."
+    },
+    {
+     "title": "CISA تؤكد استغلال ثغرة في VMware vCenter: إليك إصدارات الإصلاح",
+     "url": "https://arabhardware.net/news/vmware-vcenter-exploited-cve-2026-149566",
+     "source": "عرب هاردوير",
+     "time": "2026-12-31T03:17:53.000Z",
+     "seen": "2026-12-31T04:44:19.357Z"
     },
     {
      "title": "أمريكا تحدد خوارزميات التشفير المطلوب استبدالها أولًا | مواعيد جديدة",
@@ -3513,13 +3520,6 @@
      "source": "البوابة العربية للأخبار التقنية",
      "time": "2026-12-30T20:22:27.000Z",
      "seen": "2026-12-30T20:23:23.918Z"
-    },
-    {
-     "title": "ألعاب PlayStation Plus لشهر يناير 2027 تضم Ghost of Yōtei Legends",
-     "url": "https://arabhardware.net/news/playstation-plus-january-2027-games",
-     "source": "عرب هاردوير",
-     "time": "2026-12-30T19:31:48.000Z",
-     "seen": "2026-12-30T20:43:24.177Z"
     },
     {
      "title": "قبل سنوات من النوبة القلبية.. تقنية ترصد الخطر الصامت",
@@ -3599,10 +3599,10 @@
     },
     {
      "title": "بتسجيل هدف وصناعة آخر.. راشفورد يقود يونايتد للفوز على سندرلاند والابتعاد عن مناطق الهبوط",
-     "url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxONklvOWxOdmVjOWR4LVJRQnRFYTZzNDNETUpXM3Y2ZE02RXFzMWZaalpYX0M1RFRiY3VPYklTX3FablNLdmFvaFZmMkJkRHNHTzhCNVAtRE15M1hGZzRwbzZySFJDM1BIbnk4UlJ1Z0JYdUswOF8xb2trNlFvR002cnE3bVJkQW93N2wyZm9xUGVlZEJFY012WXFnU2hSOUNfcEw0OUt4QUV0dWk5ZnRqbHYxLVYwT1N1dFN5cGg1dEtmU0Fud1o5bXgzUV9GakwtWUsxUEZCTzQ5T1BOa1hRLVJxZ0JVMDEyLXh3X3dCajZ1QjRSWG04SEJZanBwdWpiemJQSkUxaVdFLWw2OFBPVHVubEQxakNScnFldzRuRUVtVDlsNm85d3B3MWV5UUIxVVNycmlKU3B4UmhXVDhwaHNuUFh0NXNqX3RWb1JvNjEyTWktM0tqQXNJZWRWZy13dE9Lb0FKZW5qazEzOWNZNzk3T1RtNG4tVGxQY00ycnN0NFRLOXExNEJJMjZiN2xiRmZjLWdvbjB5X3lfZWhsUkhsRGJLXzhBTUFydDM4NE5UWDVVcXBMU3BDNDBfYWNNMXY3OXNlNWZLVHFyVlB0bnkxLS1KM1VVNzQzXzUxTkhEUDc5YzFvZE40bFZNSFdKbUM5eTBuY2czR29uOGFKLU9MUTdsbUtQQUp4RUR2MUpZTUhiMDYyWFdFMVN2dy1rbklCb2d5em5oSllhMEUtUFg4YWZlTmhPLWhwMnM4WlVpWFpIckpoSkltTGFiT2MzNWdmYXJYdzVCeHdza2NhZkZKQlA4bDlvYkdhWnZlWEl3X3NNUF9IdzRlZWVIdkNkOW45X3B1Z3VkWlE5WmhsTE81eUM4OFdYbjh0VTNkUDJ5Nl9VRmlTcHhMRjE1bzNOWWdN0gG4BUFVX3lxTFBpeXBYQ1M2cXd6Z3NaQUFWZGo1ZDZOWWVPUHBYaEpwNW11NDBCXzJHUi1BUkRQbktadE14dVdNMEVqOWUzQzdESGdWVXFta3V1eG9kcDByNVM2YWVRYXFxLVdSWGZWbkpXRUhfOEdqTDhDOGVXRUFpeHhNeHV3Y0xoYW93Q3RGODBnSVE1ajJncnBlZWpuX3J4TGJrOXpaRUxPRGxFUVo1WjF5cXNGYkZ4LUdMSzVINWJTVDNNQXhTR2FXX0xoVXN1dnFmQWI2TG5FdU01OFVuY2pGNUhEVlZwazRZUVVlWjBKdWdXbGFBcHM5YVl0NjFxNnB0UEJ5UUNac0lWV0NhZmFDUG54ZzVldnhibnJaM2J4UUVTbnRDSnplck1ka0k1LTZoNmIyWkllMS1mNk1RTzZvdWFmbHRzT3gtaGVPLVVMYVE0MXYzbFZOa01tTHlDQTFIMkk0QktoMEVIcnV4aWJRUTQ1MWVrU0t4ZUVkOFVVdjZpdWFUNHBUMHpJSE80dkFmVHl6Q0k3ZkVqZmR4R1VQUUtwUk0tXzltWWs2eGhLb3gxcUpzSktkT2FxeXdFTjdoM1RsNjF1MmhXREItYkdmSW5BOGpHaDFHMkNjUVZWWXRPSDRMSmo4cG90OXNwb0R6RmdQYmhSQzJETGdwdlctRVRtZ2dRNjRGd2gzeG5iWGc0WkJiTUxyR0VfdGNSdndGV0hZVVNrajhPMlpDbU1EMUNNUHBHMVd3UmRIOHctVWNwMUlnZlYtTWtoWkxYSHN5UzN2OUJKclZkRTNnRll6Ty0tQ0M3SGNKdFVoWW9nX2hTMnotVDdTTTdSNnFuOU1lc3ZNcUJ1RTNlWktwaXVSaGdQN0N2a2Rtam50cjRlY2tGeHowR0tuMmNqX1lsRXhVYVVwT1BIcXU3YXRBdA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MYVlpaEhRYU1PcklNSkFTd0RjUXd2T3EtYTJzRW80YklGaldGbWtVc0ZrS1MyazkyOEQ1NGo3UGxZSzcxZ3YxZzFMMm83MDIy0gG4BUFVX3lxTFBpeXBYQ1M2cXd6Z3NaQUFWZGo1ZDZOWWVPUHBYaEpwNW11NDBCXzJHUi1BUkRQbktadE14dVdNMEVqOWUzQzdESGdWVXFta3V1eG9kcDByNVM2YWVRYXFxLVdSWGZWbkpXRUhfOEdqTDhDOGVXRUFpeHhNeHV3Y0xoYW93Q3RGODBnSVE1ajJncnBlZWpuX3J4TGJrOXpaRUxPRGxFUVo1WjF5cXNGYkZ4LUdMSzVINWJTVDNNQXhTR2FXX0xoVXN1dnFmQWI2TG5FdU01OFVuY2pGNUhEVlZwazRZUVVlWjBKdWdXbGFBcHM5YVl0NjFxNnB0UEJ5UUNac0lWV0NhZmFDUG54ZzVldnhibnJaM2J4UUVTbnRDSnplck1ka0k1LTZoNmIyWkllMS1mNk1RTzZvdWFmbHRzT3gtaGVPLVVMYVE0MXYzbFZOa01tTHlDQTFIMkk0QktoMEVIcnV4aWJRUTQ1MWVrU0t4ZUVkOFVVdjZpdWFUNHBUMHpJSE80dkFmVHl6Q0k3ZkVqZmR4R1VQUUtwUk0tXzltWWs2eGhLb3gxcUpzSktkT2FxeXdFTjdoM1RsNjF1MmhXREItYkdmSW5BOGpHaDFHMkNjUVZWWXRPSDRMSmo4cG90OXNwb0R6RmdQYmhSQzJETGdwdlctRVRtZ2dRNjRGd2gzeG5iWGc0WkJiTUxyR0VfdGNSdndGV0hZVVNrajhPMlpDbU1EMUNNUHBHMVd3UmRIOHctVWNwMUlnZlYtTWtoWkxYSHN5UzN2OUJKclZkRTNnRll6Ty0tQ0M3SGNKdFVoWW9nX2hTMnotVDdTTTdSNnFuOU1lc3ZNcUJ1RTNlWktwaXVSaGdQN0N2a2Rtam50cjRlY2tGeHowR0tuMmNqX1lsRXhVYVVwT1BIcXU3YXRBdA?oc=5",
      "source": "FilGoal",
      "time": "2026-12-30T21:31:00.000Z",
-     "seen": "2026-12-31T04:34:20.034Z"
+     "seen": "2026-12-31T04:44:19.357Z"
     },
     {
      "title": "المصرى البورسعيدى: لم نحسم موقفنا من المشاركة فى السوبر ونطالب بالعدالة",
@@ -3659,6 +3659,11 @@
   {
    "section": "egypt",
    "feed": "اليوم السابع",
+   "error": "no items"
+  },
+  {
+   "section": "economy",
+   "feed": "www.bing.com",
    "error": "no items"
   }
  ],
