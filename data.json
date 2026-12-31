@@ -1,16 +1,17 @@
 {
- "updated": "2026-12-30T23:54:19.981Z",
+ "updated": "2026-12-31T00:04:19.384Z",
  "minute": [
-  "شهدت الأسواق تراجعاً في أسعار النفط والذهب، في حين تباينت أسعار السلع الغذائية بمصر بين ارتفاع السكر والشاي وانخفاض الفول السائب.",
-  "وعلى الصعيد المحلي، أصيب 6 أشخاص إثر انفجار عقار بالمرج وصدر بيان من غاز مصر، في حين توقع خبراء عقاريون ارتفاع الأسعار في 2027.",
-  "عالمياً وتكنولوجياً، تخطط دول أوروبية لفرض قيود على استخدام الأطفال لوسائل التواصل في 2027، فيما رفضت المحكمة العليا الصينية اعتبار الذكاء الاصطناعي مخترعاً."
+  "شهدت الأسواق المصرية استقراراً في سعر الدولار في البنوك مع تراجع أسعار الذهب محلياً وعالمياً.",
+  "وجه محافظ أسوان برفع درجة الاستعداد لمواجهة الأمطار وانقطاع الكهرباء وتأمين حركة المركبات.",
+  "أعلنت لجنة الإسكان بالنواب عن توافق مبدئي لتأسيس اتحاد للمطورين العقاريين وهيئة لتنظيم السوق.",
+  "وعلى الصعيد العالمي والمحلي تواصلت التطورات التكنولوجية والأحداث الأمنية والتحقيقات في حوادث الانفجارات."
  ],
  "minuteFallback": false,
  "ai": {
-  "at": "2026-12-30T23:44:19.931Z",
+  "at": "2026-12-31T00:04:19.384Z",
   "model": "gemini-3.6-flash",
-  "key": 3,
-  "impacts": 8
+  "key": 1,
+  "impacts": 6
  },
  "markets": [
   {
@@ -112,7 +113,7 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 170.75,
+   "value": 170.9,
    "change": -0.93,
    "asOf": "2026-12-30T21:26:23.000Z",
    "source": "محسوب من سعر الدولار"
@@ -143,9 +144,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0599,
-   "change": -0.72,
-   "asOf": "2026-12-30T23:53:41.000Z",
+   "value": 1.06,
+   "change": -0.28,
+   "asOf": "2026-12-31T00:07:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -175,9 +176,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49844,
-   "change": 3.77,
-   "asOf": "2026-12-30T23:54:20.000Z",
+   "value": 49998,
+   "change": 4.09,
+   "asOf": "2026-12-31T00:07:59.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1903,7 +1904,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-30T23:33:23.917Z",
+  "at": "2026-12-31T00:04:19.384Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2806,7 +2807,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-30T23:33:23.917Z",
+   "at": "2026-12-31T00:04:19.384Z",
    "arabic": 52,
    "total": 204,
    "errors": []
@@ -2818,17 +2819,32 @@
    "title": "مصر",
    "items": [
     {
+     "title": "إعلام إيراني رسمي ينشر فيديو يهدد بـ\"اغتيال ترامب\"",
+     "url": "https://www.vetogate.com/5802367",
+     "source": "فيتو",
+     "time": "2026-12-31T01:03:52.000Z",
+     "seen": "2026-12-31T00:04:19.384Z"
+    },
+    {
+     "title": "مواقيت الصلاة، موعد أذان الفجر اليوم الخميس في القاهرة والمحافظات",
+     "url": "https://www.vetogate.com/5794306",
+     "source": "فيتو",
+     "time": "2026-12-31T01:00:43.000Z",
+     "seen": "2026-12-31T00:04:19.384Z"
+    },
+    {
+     "title": "بعد مباغتة الأمطار وانقطاع الكهرباء، محافظ أسوان يوجه برفع درجة الاستعداد وتأمين حركة المركبات (صور)",
+     "url": "https://www.vetogate.com/5802361",
+     "source": "فيتو",
+     "time": "2026-12-31T00:58:10.000Z",
+     "seen": "2026-12-31T00:04:19.384Z",
+     "impact": "يهم القاطنين وسائقي المركبات في أسوان لتوخي الحذر أثناء التنقل ومتابعة إجراءات السلامة أثناء سوء الأحوال الجوية."
+    },
+    {
      "title": "إدارة برشلونة تعقد اجتماعًا مطلع يناير لتقييم مستقبل حمزة عبد الكريم",
      "url": "https://www.cairo24.com/2557010",
      "source": "القاهرة 24",
      "time": "2026-12-31T00:52:51.000Z",
-     "seen": "2026-12-30T23:54:19.981Z"
-    },
-    {
-     "title": "أكسيوس: ترامب يعقد اجتماعا لبحث ضربات محتملة على إيران",
-     "url": "https://www.vetogate.com/5802365",
-     "source": "فيتو",
-     "time": "2026-12-31T00:48:16.000Z",
      "seen": "2026-12-30T23:54:19.981Z"
     },
     {
@@ -2839,13 +2855,6 @@
      "seen": "2026-12-30T23:54:19.981Z"
     },
     {
-     "title": "تشيلسي يضرب إيبسويتش تاون برباعية في الدوري الإنجليزي",
-     "url": "https://www.vetogate.com/5802305",
-     "source": "فيتو",
-     "time": "2026-12-31T00:45:29.000Z",
-     "seen": "2026-12-30T23:54:19.981Z"
-    },
-    {
      "title": "بريطانيا تحذر من هجمات الدعم السريع على ولاية القضارف السودانية انطلاقًا من إثيوبيا وتطالب بوقف التصعيد",
      "url": "https://www.cairo24.com/2557008",
      "source": "القاهرة 24",
@@ -2853,39 +2862,31 @@
      "seen": "2026-12-30T23:54:19.981Z"
     },
     {
-     "title": "أسعار السلع الغذائية اليوم، ارتفاع السكر والشاي وانخفاض الفول السائب",
-     "url": "https://www.vetogate.com/5802286",
-     "source": "فيتو",
-     "time": "2026-12-31T00:34:48.000Z",
-     "seen": "2026-12-30T23:43:23.563Z",
-     "impact": "يمس الميزانية اليومية للمستهلك في مصر مع تغير أسعار السلع الأساسية كالسكر والشاي والفول."
+     "title": "إنذار مبكر في الرياض عقب تحذير حوثي.. استنفار أمني وترقب لتطورات الموقف في السعودية",
+     "url": "https://www.elbalad.news/7238231",
+     "source": "صدى البلد",
+     "time": "2026-12-31T00:02:10.000Z",
+     "seen": "2026-12-31T00:04:19.384Z"
     },
     {
-     "title": "محافظ أسوان يهنئ الرئيس السيسي بالعام الميلادي الجديد 2027",
-     "url": "https://www.elbalad.news/7238223",
+     "title": "«عبدالغني» ينتقد قرار الأهلي بشأن السوبر .. ويكشف سر تصريحات «موكوينا» مع لاعبي بيراميدز",
+     "url": "https://www.elbalad.news/7238184",
      "source": "صدى البلد",
-     "time": "2026-12-30T23:53:39.000Z",
-     "seen": "2026-12-30T23:54:19.981Z"
+     "time": "2026-12-31T00:00:00.000Z",
+     "seen": "2026-12-31T00:04:19.384Z"
     },
     {
-     "title": "ريما الرحباني تستعيد ذكريات شقيقها زياد بكلمات مؤثرة وتنشر صورة جديدة لوالدتها فيروز",
-     "url": "https://www.elbalad.news/7238230",
+     "title": "بعد نوة عيد الميلاد.. مفاجأة في طقس رأس السنة وتحذير عاجل من مركز المناخ",
+     "url": "https://www.elbalad.news/7238169",
      "source": "صدى البلد",
-     "time": "2026-12-30T23:51:22.000Z",
-     "seen": "2026-12-30T23:54:19.981Z"
+     "time": "2026-12-31T00:00:00.000Z",
+     "seen": "2026-12-31T00:04:19.384Z"
     },
     {
      "title": "يطبق اليوم.. قرار جديد من رئيس الوزراء يدخل حيز التنفيذ",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRZGZTcFFPdU53akpWMWdYTVZXRjFLdUVnQkF6amZ2NG9pMmVuZHVieno4V0ZPM2trWTVRNlZFaFNWYVphZUZ4MEFENS1kVWxZREJwQkJlcDhFSHJnTW1F?oc=5",
      "source": "المصري اليوم",
      "time": "2026-12-30T23:50:00.000Z",
-     "seen": "2026-12-30T23:54:19.981Z"
-    },
-    {
-     "title": "سامح العيدروس: كنت قريب من الانضمام للأهلي وحسام البدري رفض ضمي بسبب السن",
-     "url": "https://www.elbalad.news/7238229",
-     "source": "صدى البلد",
-     "time": "2026-12-30T23:44:36.000Z",
      "seen": "2026-12-30T23:54:19.981Z"
     },
     {
@@ -2923,11 +2924,20 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "استقرار سعر الدولار تحت سقف الـ54 جنيها في البنوك اليوم الخميس",
+     "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPX09tTGQwclVwVjBNX2JtX2RNakliRzhGMkJBZzJzOGtRNW50eVpscV9uYl9zMTJybXJXaWtjZ0FqYnNFRktwWmx1T2thR1ItWFE1UUZLNng4cG9rakt6a0RpR3dvM19WdjR2NlBqZ24wNUVvVWtGdFoxM19Ed0J3WXV1cHFBR1VPNmZVeUlYRnR4RlNjWnc0YnRYRklsNVdZbnkyS2RKZnZzWWVyR21VWlVuVm9HUVF6M1QzWkhaMlRTZEZPZmtGS3RVRFJsUjBjcmx4enEtZjI5ZzdFUlAweU1KZlZUMG0wQ0VVQTlFLVA0WVZUWUw0T0NNMXlvN2NGdkNyd1NJSWNkVkNKX1RzNFNuS0NLeW85MnZ5eDVJYUFHei1kTkRBMlBvVXhmX0lxWWVQa0xPYzduaFJrWVFPVkZoVDBPNXJsVV9FZktnMERxMlAyeGZQTks1SVBFdnFOQkJzYS1GbkpzbTJiT09LQ2o2a0VfVXUzUTdhXzQ1ZzdDMWphazJnOEFLbmtvZDR2dzRIRllfenFXODJjLXNfMnlpYkVNbjVNeFpRd0I3cFpEaFR4RWcweTRhaUxBc1ZYaWhZenVTOU1Dd9IBxANBVV95cUxPQmUybkwtX3oyOVhvVnQtVlZlWjJfMlZFN1RNZEpvVkRJQmktb1hMbzBMd2ktSTE2ZHVVMzV5WlVWMkRJc1FZTWFRREd1c0ctR2ViWElUaXFNNUhMdUpzNnR4S3M3ZHpieGY1OUc4Zkd0OGkzekRtOXpjcF9vU2xvdUFxdGRYYUdQN1N6UDJ3ZzcwYll4QmJJbkNlbUJ2WFFwakZ0ejVZNDhvSU03M0F5Ym5NTEUzVjBlaEdJT010UGFCQXlyU18xZWRfSDV0TGR1bndPTkJrZXRfQW82QURLNE94cHRRWDNDVHVDWXNHSGhPS1RCc09FdGFIUkRfcmJRVjVzRW01RHNVeVg0VDF2V3FjQmlQcmNmZ0xZQWtETmtDX1d1SVRRZ2Z4VzZrY1lNWlFJZmFrLXZha2NXZFhhQnJxUHRmQmpvb09MVVVKUS1oWlFjcHRnSGdfOVByYVJDTFh2OXkxYmJtTVFHd3ZRU3B1cjNkcUR5WldoSjQ2cm9tMU41UnNoQ0o4RUQ4SkxIVkVOZWR4aGJhVXNQS0FLTnJ1enB3X2w2aVkxRm5Sc3EwNnpPVjBnLWpraGwzZ25kSDhheA?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-31T00:00:00.000Z",
+     "seen": "2026-12-31T00:04:19.384Z",
+     "impact": "يفيد المستثمرين والمواطنين في مصر لمتابعة استقرار سوق الصرف وتأثيره على أسعار السلع والاستيراد."
+    },
+    {
      "title": "عيار 21 الآن بعد الانخفاض الكبير.. سعر الذهب اليوم الخميس 30 ديسمبر بالصاغة محليًا وعالميًا",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzQVhyc3VuUy1kQVBtTV9wTVdYNUtrcTFZNFdMTm5JNjBuV0NGYnNCdzdxVUdRXzRZNlJFTEZ2ay03djZITXBjVk0xYXRFTDAxcnRCQTU0VWZrQjFDRTE4?oc=5",
      "source": "المصري اليوم",
      "time": "2026-12-30T23:46:00.000Z",
-     "seen": "2026-12-30T23:54:19.981Z"
+     "seen": "2026-12-30T23:54:19.981Z",
+     "impact": "ساعد الراغبين في الادخار والشراء على متابعة مستجدات أسعار الذهب محلياً وعالمياً قبل اتخاذ قرارات مالية."
     },
     {
      "title": "سعر الدولار اليوم الخميس في البنك الأهلي المصري وبنك مصر",
@@ -3004,13 +3014,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-30T22:00:00.000Z",
      "seen": "2026-12-30T23:03:23.714Z"
-    },
-    {
-     "title": "سعر الذهب اليوم في مصر مع الإغلاق.. عيار 21 يخسر 60 جنيها",
-     "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOWE1qN1prWHlCSDJzT0pkNU5qVlZJOG5CejRzZ3lqbm5DYTN3WUFQWEV6dDVRYThyQXpWclBNYjQ3cGFlOFUzV3lIUTZkYUR6SlB5VDhVUFdzTXpWenZlOEpYM2lFXzNtbjJMODJVZnpNS2hPdEZnNnBkUmhrWlBpeHJUbVRHMGNYaXhpUUtzWVF2dFVmd0FmcWtuUFJ6dThPSS11ZHNhYkRhME4wb3R0dWdLQVIyX29JTzlqTUxVMWUzbnNvbzlBU1hpb0lXNVM2V3o2ZndQRjFlUFo2ZU5GZm5xWkVhYVEzNlVsTjZVQ3BDcjZVVm9mbkJWYUExamhVOEpuMnRYTC0tUnJpUEhUUmJCVW1hVXR6VjJBVTJHdEVHSnh6VU8yLTFxNm9TcmJoamRKcmhrVlJnZkQ3VTRzZms0aE1qZTlSckZyTWJGNVVsZl9KeUtCTmZpejdlWVNYWFZ4RmtvMEhEUXpxVTRnVDU3Wnc0Z2U1dVRDeGdFQ2tqd9IB_AJBVV95cUxPZGRyeVpnSS1xVXlrUTdaLVNHbHFiMjBhVDh3NEtVX2t5SzhFMFpLWms4cXZMN1hLZDFNRS1DeWlTUl9Kd1ZteE4xMUpCNExQbFhLcXBOX1R3d1dPSDRQYnRBR0pJZlZxczlOWFRVY1Qtam5oMl9SOWRNZ0ZXRVVtSDFoOUVKc3p3QjdwT210QzV3TzJLM1RQcS1rdTBEbW1HRW91YVN0MVJMSUdOcUtlbTdVMDlQRG1yaVMwZ2pxTldObDVBQ1M2cXBYalZzaVNJUVNKbUR2ZFhRNGhXS29TcjVtdzlNV0ZXS0VGSk52c1d3MmdGTjhkX2pIbmswdnZXbDcwV05YV1A4dUVScUw1cUhqSDY1RE91SzdWcnRCWUhEZnJOUkZtNW5sS2FaRE5fSTJxejZHYUs4VHdzNUpYTmYxSURqOUxoWTBsdDFDVERhdV9WQjdmcjAyelRxZVNUWDlxdTV1NGVwbDlPZ01uOG1haGZBb09wUVdhTw?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-30T21:08:17.000Z",
-     "seen": "2026-12-30T23:54:19.981Z"
     },
     {
      "title": "أسعار الذهب اليوم الأربعاء في مصر.. عيار 24 والسبيكة بكام؟",
@@ -3243,7 +3246,7 @@
      "source": "المصري اليوم",
      "time": "2026-12-30T20:13:00.000Z",
      "seen": "2026-12-30T20:23:23.918Z",
-     "impact": "بيان شركة الغاز بشأن حادث المرج يهم السكان والمستثمرين للوقوف على معايير السلامة والتوضيحات الرسمية."
+     "impact": "يهم قاطني العقارات ومستخدمي الغاز الطبيعي لمتابعة توضيحات الشركة حول السلامة وتجنب مخاطر التسريب."
     },
     {
      "title": "جلال الشيخ: أسعار العقارات مرشحة للارتفاع في 2027 بفعل زيادة تكاليف البناء والوقود",
@@ -3251,7 +3254,7 @@
      "source": "بروبرتي بلس",
      "time": "2026-12-30T19:26:59.000Z",
      "seen": "2026-12-30T19:33:23.360Z",
-     "impact": "توقعات ارتفاع أسعار العقارات في 2027 تساعد الراغبين في الشراء أو الاستثمار العقاري على التخطيط المستقبلي."
+     "impact": "ساعد الراغبين في الشراء والمستثمرين العقاريين في مصر على التخطيط المالي المستقبلي وتوقع تكلفة البناء."
     },
     {
      "title": "حيطان بتطير وناس بتقع على الأرض.. القصة الكاملة لحادث انفجار عقار بالمرج وإصابة 6 أشخاص",
@@ -3267,7 +3270,7 @@
      "source": "بروبرتي بلس",
      "time": "2026-12-30T18:22:38.000Z",
      "seen": "2026-12-30T18:33:23.781Z",
-     "impact": "التوافق المبدئي على تأسيس اتحاد للمطورين وهيئة تنظيمية يؤثر على بيئة الاستثمار والتنظيم التشريعي لسوق العقارات المصري."
+     "impact": "يهم المتعاملين في السوق العقاري بمصر لأنه يستهدف تنظيم القطاع وحماية حقوق المطورين والمشترين."
     },
     {
      "title": "مشروع FORMS .. رؤية جديدة من هضاب بروبرتيز للتطوير العقاري وتجربة متكاملة لبيئات الأعمال",
@@ -3562,10 +3565,17 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "ليفربول يقلب تأخره بهدفين إلى فوز خماسي على أستون فيلا",
+     "url": "https://www.skynewsarabia.com/sport/1914738-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%8A%D9%82%D9%84%D8%A8-%D8%AA%D8%A3%D8%AE%D8%B1%D9%87-%D8%A8%D9%87%D8%AF%D9%81%D9%8A%D9%86-%D9%81%D9%88%D8%B2-%D8%AE%D9%85%D8%A7%D8%B3%D9%8A-%D8%A3%D8%B3%D8%AA%D9%88%D9%86-%D9%81%D9%8A%D9%84%D8%A7",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-31T00:00:05.000Z",
+     "seen": "2026-12-31T00:04:19.384Z"
+    },
+    {
      "title": "أخبار الانتقالات | دي بروينه يرحب بالانتقال إلى باريس وبرشلونة يقتحم سباق التعاقد مع خليفة رونالدو",
      "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxOeGNpVUJ2N1YtVjVndkdSQVZOLTRuMXRhY0QyMnMtWXVTdzYyVFJsREtDemU5dEYxQmVfOVVac0tWWW9zRWl1SVpZQW05dUU5bDZNRjVfZEZpREllWThoODd2Yl9QT3dfeTN5dEItWG5Sa0Jjb3NjM2JVZ0ljVVo0WXJoU1E0YUQ1UExRRWFtSlNpcHNCTDQ4OTQ1enR3Z1A0MDU0VkdFMW1VRTkwM29LUEJJSGVWYUN6ME5KOWVmSUprUGxRaklfcGk4aEtzcHZibkN2YXFiWXJDU3VQNlJrM1hXQmh6dl9pNTVCdUEyMnFGa3lRVEpzN0laTWZUbFpWbTBIamRqRHRhTE1INjVKQzN1bG9sSDZvY0VqZHlBYmZqRDZFNGJEWEt3dUl6RGw4RmVyRzZFbVI5bUFuQlBKa19SazZMZmFpZzFLaV9QdXNnNU10SzB6LS1vdDN2M3gzcUFGb29pTnRtU05GLXA0T0loVDRpNXoxQTVlU1hYdEFQRll2MzdzcDRDNHpWWGtHNnFjbGFxbGo0NFJIbVhYU2JMUVJkeWVSSERlR1lpNzVsaHdVUHVfLTBKR3JsaC1lbV9FVnpXTmxYVUxlMHMyU0RuNUNvR21aTUxRaVgzQmFGbHpxalBFY0FrdHBiYjRkT2twTTJSZm80cm1rZ1hyeEplcEFNaTlYX25XTmp4SFRNbE5PeExoakxYLVdYTDB3WUlBUFcwZXIzVkgwME5pbjZB?oc=5",
      "source": "Goal.com",
-     "time": "2026-12-30T23:36:02.000Z",
+     "time": "2026-12-30T23:58:22.000Z",
      "seen": "2026-12-30T19:33:23.360Z"
     },
     {
@@ -3651,13 +3661,6 @@
      "source": "BBC عربي",
      "time": "2026-12-30T17:58:47.000Z",
      "seen": "2026-12-30T18:09:06.147Z"
-    },
-    {
-     "title": "بين الدكة والرحيل.. مستقبل فينيسيوس مع ريال مدريد على المحك",
-     "url": "https://www.skynewsarabia.com/sport/1914708-%D8%A7%D9%84%D8%AF%D9%83%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D9%81%D9%8A%D9%86%D9%8A%D8%B3%D9%8A%D9%88%D8%B3-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D8%AD%D9%83",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-30T17:40:54.000Z",
-     "seen": "2026-12-30T17:49:05.918Z"
     }
    ],
    "ai": false
