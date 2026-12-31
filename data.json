@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:25:17.223Z",
+ "updated": "2026-12-31T05:35:17.898Z",
  "minute": [
   "تتناول الأخبار الاقتصادية تحركات أسعار الذهب والدولار ومستجدات الفائدة وتوقعات ارتفاع أسعار العقارات في عام 2027.",
   "تم الإعلان عن تفاصيل وتطويرات طرح شقق سكن لكل المصريين 8 ببورسعيد ومهلة توفيق أوضاع الأراضي الصناعية.",
@@ -11,7 +11,9 @@
   "at": "2026-12-31T05:15:17.770Z",
   "model": "gemini-3.6-flash",
   "key": 4,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-31T05:35:17.898Z"
  },
  "markets": [
   {
@@ -83,9 +85,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 56.65,
-   "change": -0.85,
-   "asOf": "2026-12-31T05:20:43.000Z",
+   "value": 56.63,
+   "change": -0.89,
+   "asOf": "2026-12-31T05:30:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -123,9 +125,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 67.9,
-   "change": -0.81,
-   "asOf": "2026-12-31T05:20:43.000Z",
+   "value": 67.88,
+   "change": -0.84,
+   "asOf": "2026-12-31T05:30:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0597,
-   "change": -0.3,
-   "asOf": "2026-12-31T05:24:43.000Z",
+   "value": 1.0594,
+   "change": -0.33,
+   "asOf": "2026-12-31T05:35:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 51131,
-   "change": 6.45,
-   "asOf": "2026-12-31T05:25:20.000Z",
+   "value": 51206,
+   "change": 6.61,
+   "asOf": "2026-12-31T05:35:47.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1914,7 +1916,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-31T05:04:20.003Z",
+  "at": "2026-12-31T05:35:17.898Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2817,7 +2819,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-31T05:04:20.003Z",
+   "at": "2026-12-31T05:35:17.898Z",
    "arabic": 52,
    "total": 204,
    "errors": []
@@ -2829,6 +2831,41 @@
    "title": "مصر",
    "items": [
     {
+     "title": "اللقطات الأولى لزلزال جاوة في إندونيسيا ولحظة هروب السكان من منازلهم (فيديو)",
+     "url": "https://www.vetogate.com/5802417",
+     "source": "فيتو",
+     "time": "2026-12-31T06:32:30.000Z",
+     "seen": "2026-12-31T05:35:17.898Z"
+    },
+    {
+     "title": "أول تعليق من المخرج محمد سامي على استعانته بعراف والمشي وراء تنبؤاته",
+     "url": "https://www.vetogate.com/5802416",
+     "source": "فيتو",
+     "time": "2026-12-31T06:31:44.000Z",
+     "seen": "2026-12-31T05:35:17.898Z"
+    },
+    {
+     "title": "اليوم.. منتخب الشباب يواجه السودان وديا استعدادا لـ أمم أفريقيا",
+     "url": "https://www.cairo24.com/2556864",
+     "source": "القاهرة 24",
+     "time": "2026-12-31T06:30:08.000Z",
+     "seen": "2026-12-31T05:35:17.898Z"
+    },
+    {
+     "title": "خطط لإنشاء مركز إقليمي لوجستي لشركة دونج فونج في مصر للتصدير لأوروبا وإفريقيا",
+     "url": "https://www.cairo24.com/2556547",
+     "source": "القاهرة 24",
+     "time": "2026-12-31T06:29:29.000Z",
+     "seen": "2026-12-31T05:35:17.898Z"
+    },
+    {
+     "title": "محافظ مطروح: مبادرات لخفض أسعار السلع الغذائية وأسطوانات الغاز بنسبة 50% للعاملين بالوحدات المحلية",
+     "url": "https://www.cairo24.com/2556990",
+     "source": "القاهرة 24",
+     "time": "2026-12-31T06:28:50.000Z",
+     "seen": "2026-12-31T05:35:17.898Z"
+    },
+    {
      "title": "ذروة متوقعة في رأس السنة، متحور \"بيريجوف\" يضرب 45 ولاية أمريكية",
      "url": "https://www.vetogate.com/5802415",
      "source": "فيتو",
@@ -2836,34 +2873,25 @@
      "seen": "2026-12-31T05:14:20.205Z"
     },
     {
-     "title": "اليوم، محاكمة سائق بتهمة دهس طفل بمنشأة ناصر",
-     "url": "https://www.vetogate.com/5802309",
-     "source": "فيتو",
-     "time": "2026-12-31T06:10:41.000Z",
-     "seen": "2026-12-31T05:25:17.223Z"
+     "title": "كان بيستخبى منهم.. موقف إنساني من ضابط يغيّر نظرة الطفل مالك لرجال الشرطة",
+     "url": "https://www.elbalad.news/7238272",
+     "source": "صدى البلد",
+     "time": "2026-12-31T05:31:41.000Z",
+     "seen": "2026-12-31T05:35:17.898Z"
     },
     {
-     "title": "كأس مصر، بيراميدز يبدأ اختبارا جديدا أمام البنك الأهلي",
-     "url": "https://www.vetogate.com/5802372",
-     "source": "فيتو",
-     "time": "2026-12-31T06:04:32.000Z",
-     "seen": "2026-12-31T05:14:20.205Z"
+     "title": "CNN: وجود محدود للحرس الثوري الإيراني في كوبا.. وغموض بشأن دوره في برنامج المسيّرات",
+     "url": "https://www.elbalad.news/7238224",
+     "source": "صدى البلد",
+     "time": "2026-12-31T05:30:35.000Z",
+     "seen": "2026-12-31T05:35:17.898Z"
     },
     {
-     "title": "دراسة: استخدام الهواتف الذكية لأكثر من 4 ساعات يوميًا يزيد خطر آلام الظهر",
-     "url": "https://www.cairo24.com/2556665",
-     "source": "القاهرة 24",
-     "time": "2026-12-31T05:44:26.000Z",
-     "seen": "2026-12-31T04:54:19.520Z",
-     "impact": "تهم الأفراد في مصر للتوعية بالآثار الصحية الناتجة عن استخدام الهواتف الذكية لأكثر من 4 ساعات يومياً."
-    },
-    {
-     "title": "تعليق العمل بالقنصلية الروسية في الغردقة لمدة 10 أيام بمناسبة احتفالات رأس السنة.. تعرف على موعد استئناف العمل",
-     "url": "https://www.cairo24.com/2556890",
-     "source": "القاهرة 24",
-     "time": "2026-12-31T05:42:47.000Z",
-     "seen": "2026-12-31T04:44:19.357Z",
-     "impact": "تهم المتعاملين والمقيمين في الغردقة لتنظيم مراجعاتهم للقنصلية الروسية قبل فترة التوقف وبعد استئناف العمل."
+     "title": "موعد مباراة الزمالك والشرقية إنبي في كأس مصر والقناة الناقلة",
+     "url": "https://www.elbalad.news/7238262",
+     "source": "صدى البلد",
+     "time": "2026-12-31T05:30:00.000Z",
+     "seen": "2026-12-31T05:35:17.898Z"
     },
     {
      "title": "اجتماع مجلس الوزراء الأسبوعي برئاسة «مدبولي» | ألبومات",
@@ -2871,34 +2899,6 @@
      "source": "المصري اليوم",
      "time": "2026-12-31T05:23:25.000Z",
      "seen": "2026-12-31T04:04:19.508Z"
-    },
-    {
-     "title": "إزالة 3 حالات تعدٍ على أراضي أملاك الدولة بساقلتة في سوهاج ضمن الموجة 30",
-     "url": "https://www.cairo24.com/2556918",
-     "source": "القاهرة 24",
-     "time": "2026-12-31T05:06:17.000Z",
-     "seen": "2026-12-31T04:14:19.637Z"
-    },
-    {
-     "title": "4 أنواع سلطات مختلفة لتزيين سفرتك في احتفالات الكريسماس",
-     "url": "https://www.elbalad.news/7238183",
-     "source": "صدى البلد",
-     "time": "2026-12-31T05:02:00.000Z",
-     "seen": "2026-12-31T05:04:20.003Z"
-    },
-    {
-     "title": "أمير هشام: اختبار أخير لعمر جابر قبل مواجهة إنبي.. والونش يغيب عن رحلة تنزانيا",
-     "url": "https://www.elbalad.news/7238155",
-     "source": "صدى البلد",
-     "time": "2026-12-31T05:01:00.000Z",
-     "seen": "2026-12-31T05:04:20.003Z"
-    },
-    {
-     "title": "موعد مباراة بيراميدز والبنك الأهلي في كأس مصر والقناة الناقلة",
-     "url": "https://www.elbalad.news/7238260",
-     "source": "صدى البلد",
-     "time": "2026-12-31T05:00:00.000Z",
-     "seen": "2026-12-31T05:04:20.003Z"
     },
     {
      "title": "اعتبارًا من اليوم.. مدبولي يدمج معهدين صحيين بالقوات المسلحة ويحدد مصير الطلاب والخريجين",
@@ -2934,6 +2934,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الدولار الآن في مصر.. مفاجأة في أسعار البنوك الكبرى",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuQjNVLWRRa0R3eFlYby1CWUcxV21WWUhSMVA1bmFHcnFhZlNEU2V1Ri1KWjZaUXBZYjRTdVdqa2xHbXVELUkwbjFXQnNENzJQSTB5YXJ4OUdIOG5SbDhN?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-31T05:32:00.000Z",
+     "seen": "2026-12-31T05:35:17.898Z"
+    },
     {
      "title": "عام سعيد.. هل يستأنف \"المركزي\" خفض الفائدة خلال 2027؟.. مهلة لتوفيق أوضاع الأراضي الصناعية",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BZi0zMTBENW9mamVYSUtHeklial9zUU5xY2dFcUdlYXpGT2xnaEtHUzk3a1BYVWRYTDVka19PeUJIMlgzcUhCN09vMmpwMENK?oc=5",
@@ -3032,14 +3039,6 @@
      "time": "2026-12-31T02:00:00.000Z",
      "seen": "2026-12-31T02:04:19.680Z",
      "impact": "يهم المهتمين بشراء الجنيه الذهب في مصر لمعرفة أحدث التطورات والتراجعات السعرية في سوق الصاغة."
-    },
-    {
-     "title": "انخفاض عالمي الآن.. سعر الذهب اليوم الخميس 31-12-2026",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5LUlvU2o1VTN0MHVGQWRleWFZSzFtbmJ3dVlycUR0MlV4S19tS01OY3gxOVpobnFCRDVUUWx6YjdCNWhtbS1LTFJkN2NXblJwR2NidVh6bmVCVDRzeDZN?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-31T01:25:00.000Z",
-     "seen": "2026-12-31T01:34:20.039Z",
-     "impact": "يساعد الأفراد والمستثمرين في مصر على تقييم توقيت شراء أو بيع الذهب كملاذ آمن بعد هبوطه عالمياً."
     }
    ]
   },
@@ -3240,7 +3239,7 @@
      "title": "شقق سكن لكل المصريين 8 في بورسعيد 2027.. شروط الحجز وآخر موعد للتقديم ومقدم جدية الحجز",
      "url": "https://www.dostor.org/5830444",
      "source": "جريدة الدستور",
-     "time": "2026-12-30T21:15:00.000Z",
+     "time": "2026-12-30T21:35:00.000Z",
      "seen": "2026-12-31T00:34:19.681Z",
      "impact": "تهم المواطنين الراغبين في الحصول على وحدات سكنية لمعرفة شروط ومواعيد حجز شقق سكن لكل المصريين 8 ببورسعيد."
     },
@@ -3251,6 +3250,13 @@
      "time": "2026-12-30T20:13:00.000Z",
      "seen": "2026-12-30T20:23:23.918Z",
      "impact": "تهم السكان والمتابعين لمعرفة التوضيح الرسمي من شركة غاز مصر بشأن ملابسات حادث عقار المرج."
+    },
+    {
+     "title": "المعاينة الفنية تحسم الجدل.. لا علاقة للغاز الطبيعي بانفجار عقار المرج",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1PRUNlZUh3ZjdVSmpKMlZpTmRHQkItLS15RjVYbGhQalpDclZiZ0p3Ulg3ZGxha2Z3WHNOZEtnRGRHalJyYk9z?oc=5",
+     "source": "صدى البلد",
+     "time": "2026-12-30T20:00:27.000Z",
+     "seen": "2026-12-31T05:35:17.898Z"
     },
     {
      "title": "جلال الشيخ: أسعار العقارات مرشحة للارتفاع في 2027 بفعل زيادة تكاليف البناء والوقود",
@@ -3333,14 +3339,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-30T15:24:00.000Z",
      "seen": "2026-12-30T15:29:05.767Z"
-    },
-    {
-     "title": "انفجار غازي يهز المرج.. إخلاء عقار سكني وتضرر 3 عقارات مجاورة وتدخل الجهات المعنية",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5IVjFuNVhmZ0x5aTBQOWRQVGNQZEViWDZVVG5EUXpoT2JETnVpVWdOM2FGUE1QRTVJM3MtR21rT0M0NjlhN2tz?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-30T14:21:00.000Z",
-     "seen": "2026-12-30T14:29:05.437Z",
-     "impact": "يلفت حادث إخلاء العقارات المتضررة انتباه الأفراد لأهمية السلامة المنزلية والتأمين العقاري."
     }
    ]
   },
@@ -3349,25 +3347,32 @@
    "title": "العالم",
    "items": [
     {
+     "title": "\"أنت لست يهوديا\".. حملة عنصرية تلاحق آيزنكوت في إسرائيل",
+     "url": "https://www.skynewsarabia.com/world/1914754-%D8%A3%D9%86%D8%AA-%D9%84%D8%B3%D8%AA-%D9%8A%D9%87%D9%88%D8%AF%D9%8A%D8%A7-%D8%AD%D9%85%D9%84%D8%A9-%D8%B9%D9%86%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D9%84%D8%A7%D8%AD%D9%82-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-31T05:28:30.000Z",
+     "seen": "2026-12-31T05:35:17.898Z"
+    },
+    {
+     "title": "\"لن نخضع للإمبراطورية\".. رسالة تحد من هافانا لواشنطن",
+     "url": "https://www.skynewsarabia.com/world/1914762-%D9%84%D9%86-%D9%86%D8%AE%D8%B6%D8%B9-%D9%84%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%AA%D8%AD%D8%AF-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D9%84%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-31T05:27:27.000Z",
+     "seen": "2026-12-31T05:35:17.898Z"
+    },
+    {
+     "title": "معركة السلاح في العراق ولبنان.. أين تقف إيران؟",
+     "url": "https://www.skynewsarabia.com/middle-east/1914765-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AA%D9%82%D9%81-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-31T05:24:08.000Z",
+     "seen": "2026-12-31T05:35:17.898Z"
+    },
+    {
      "title": "مؤيدو حزب الله يقطعون طرق بيروت بإشعال الإطارات احتجاجاً على مساعي نزع سلاحه",
      "url": "https://arabic.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres",
      "source": "يورونيوز",
      "time": "2026-12-31T05:15:42.000Z",
      "seen": "2026-12-31T05:25:17.223Z"
-    },
-    {
-     "title": "\"مبدأ مونرو\" يعود للواجهة.. ماذا وراء ضربة ترامب لكوبا؟",
-     "url": "https://www.skynewsarabia.com/world/1914763-%D9%85%D8%A8%D8%AF%D8%A3-%D9%85%D9%88%D9%86%D8%B1%D9%88-%D9%8A%D8%B9%D9%88%D8%AF-%D9%84%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%88%D8%B1%D8%A7%D8%A1-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%84%D9%83%D9%88%D8%A8%D8%A7",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-31T05:09:21.000Z",
-     "seen": "2026-12-31T05:15:17.770Z"
-    },
-    {
-     "title": "ترامب يدرس بجدية ضرب إيران.. هدف نووي على الطاولة",
-     "url": "https://www.skynewsarabia.com/world/1914748-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%A8%D8%AC%D8%AF%D9%8A%D8%A9-%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%87%D8%AF%D9%81-%D9%86%D9%88%D9%88%D9%8A-%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-31T05:05:07.000Z",
-     "seen": "2026-12-31T05:14:20.205Z"
     },
     {
      "title": "أسواق المال في 2027 تحت تأثير الذكاء الاصطناعي ورفع الفائدة والانتخابات الرئاسية في فرنسا",
@@ -3424,14 +3429,6 @@
      "source": "Masrawy",
      "time": "2026-12-31T02:50:30.000Z",
      "seen": "2026-12-31T05:14:20.205Z"
-    },
-    {
-     "title": "مسؤولون: ترامب لم يحسم قراره بشأن ضرب إيران",
-     "url": "https://www.skynewsarabia.com/world/1914744-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%88%D9%86-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AD%D8%B3%D9%85-%D9%82%D8%B1%D8%A7%D8%B1%D9%87-%D8%A8%D8%B4%D8%A3%D9%86-%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-31T02:45:51.000Z",
-     "seen": "2026-12-31T02:54:19.758Z",
-     "impact": "تؤثر التطورات بشأن احتمالية ضرب إيران على استقرار حركة الملاحة والتجارة الإقليمية ومخاطر الاستثمار في المنطقة."
     },
     {
      "title": "الأردن يطارد \"الشموسة\".. لماذا تواصل مدفأة محظورة حصد الأرواح؟",
@@ -3559,6 +3556,13 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "حصاد الرياضة 2026.. أبطال جدد ووداع ميسي ورونالدو",
+     "url": "https://www.skynewsarabia.com/sport/1914606-%D8%AD%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-2026-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%AC%D8%AF%D8%AF-%D9%88%D9%88%D8%AF%D8%A7%D8%B9-%D9%85%D9%8A%D8%B3%D9%8A-%D9%88%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-31T05:26:01.000Z",
+     "seen": "2026-12-31T05:35:17.898Z"
+    },
+    {
      "title": "مباريات الجولة 14 من الدوري المصري.. المواعيد والملاعب والقناة الناقلة",
      "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxNV2pESW1qX2pEaWt0TXB6eVJMTTB2aU1hZEZtekJNR3NYTjR0VEg2bEVScVRxVDIyeEdMOGowMk1fTERNbEhqZ2lSNU1IempWX19jWkVyVk1aelR0ekZMRllIbGptYzdfY09XNmUxR0E0UTlJdThqbm1RekI5WWM1N010QTY0cHUwaFI4eUotbVBtQjUyMXd3NXN0SU5zUEd6NV9EdUdjSS1Ga285eHk0am5RNWY3UmE1eUlHZWIxZEVsRW9GTmxzd3RkOUp2S1pYRllQNksyam1LTHBKN1Vodm9obTdiWkFEd1hCZXhWZGZtSHlUZ3hwRUFZcU5SOEFWd3Z6YUwyRGJUTXZaeGtNZmxPZWdMZVlEcWpfMUQ3ck5FeWhWbUFjcjJncnZFNkFMVDNGSVV1QS1jTjhBT1M5aTQ5LUc5TElCTzJ6NkFmODZHSHNZUl9xVWdHY09YV3hUMmpQOUQwb3ZQMTExSDhodGhXZ1BDbkNfeGlveThQTzlfWlFsdnFXSDFkT3kzWk85UC1jT3pwZVRhSmF3d19oU2hnMldEY0JCSnRSYklZd0ZTZmF0cGhuTDIwZC1hQ2NaYkpfVVpyQWpZaVYxa21rcEdna3B3aGc4aUt4YTRQcE9uUzVQbE0xSWZuNXhnQWw3VXZlMWxyVFJmYzZ6dmhHT3V5aDBJMWN4SUwwLTRGbVZ2eGlDZzUwTm5ObGhMVHhWcWhNVXM5VWxqOE1PbVBhYUFR?oc=5",
      "source": "اليوم السابع",
@@ -3648,13 +3652,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-30T20:30:04.000Z",
      "seen": "2026-12-30T21:33:23.710Z"
-    },
-    {
-     "title": "عبد الحليم علي يتعرض لحادث سير",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5YUE0TFZId21Qbmh2UTlxRlhqR1c1Y3RWSkpGTmNLY2poX3ZlQm9DZ3BWU21rVEJ0VnhsU19YUDZQcTFpUnVzQXNndVpEWEFR0gGmAkFVX3lxTE5RTld6MlFndkI5WEJ3MHRzOFIxNUZPOWJmSURWbGU4R1Itd1JMYk0zbVZyQjVVSG5tNGJsSVhYOUJ0WUZwUTZ0UE4ybi1NTG1MWFJBSl93NklYWXZ2VlZHcGtBTmJiS016THFoM3E4UmdFSk4wTVk5T2FFM0g0NUxrb2k2QmlSaHZfLVU0RG9NWkhMSXdaRVFwWnBPanZoNXpHRkFRT1ZQWUUtSlZMeDUyQW9kSG5fZ0FISnkxQlgyaTRMRFE0SlVyNEFKRUJoeHhnaUEtRGtXbXJqZjQxZ1J2M05qZ003RFQwVEtNaGQ1d1VaNUcweEwyNU9zSlFsVU1PdDdxdWFPWnpUOENJRjhtcnBxMTJhWDN5VmxXdTJ2UTJMeXExQQ?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-30T19:50:00.000Z",
-     "seen": "2026-12-31T00:54:19.501Z"
     }
    ],
    "ai": false
