@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:28:49.339Z",
+ "updated": "2026-12-31T20:38:49.730Z",
  "minute": [
   "شهدت الأسواق المصرية اهتماماً بمتابعة أسعار الذهب وتوقعات سعر صرف الدولار مقابل الجنيه.",
   "ناقش خبراء ومسؤولون أداء وتحديات القطاع العقاري ومدى احتمالية تعرضه لفقاعة عقارية إضافة إلى الحقوق القانونية للمشترين.",
@@ -11,7 +11,9 @@
   "at": "2026-12-31T20:18:49.641Z",
   "model": "gemini-3.8-flash",
   "key": 4,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 503; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: The operation was aborted due to timeout; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: The operation was aborted due to timeout; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: The operation was aborted due to timeout; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-31T20:38:49.730Z"
  },
  "markets": [
   {
@@ -146,7 +148,7 @@
    "group": "global",
    "value": 1.0543,
    "change": -0.81,
-   "asOf": "2026-12-31T20:28:41.000Z",
+   "asOf": "2026-12-31T20:41:42.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -165,9 +167,9 @@
    "name": "S&P 500",
    "unit": "نقطة",
    "group": "global",
-   "value": 7264,
-   "change": -0.92,
-   "asOf": "2026-12-31T20:28:52.000Z",
+   "value": 7260,
+   "change": -0.98,
+   "asOf": "2026-12-31T20:42:32.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49264,
-   "change": -1.35,
-   "asOf": "2026-12-31T20:28:49.000Z",
+   "value": 49206,
+   "change": -1.47,
+   "asOf": "2026-12-31T20:42:27.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -244,7 +246,8 @@
    "url": "https://www.npa-ar.com/news/business/316975/"
   },
   "sources": [
-   "نبأ العرب"
+   "نبأ العرب",
+   "بانكير"
   ],
   "auto": true,
   "items": [
@@ -1952,7 +1955,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-31T20:08:50.158Z",
+  "at": "2026-12-31T20:38:49.730Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2843,19 +2846,19 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-31T18:32:08.233Z",
-   "articles": 1,
+   "at": "2026-12-31T20:42:33.236Z",
+   "articles": 2,
    "items": 8,
-   "changed": 6
+   "changed": 0
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-31T18:32:12.105Z",
-   "headlines": 7
+   "at": "2026-12-31T20:42:38.422Z",
+   "headlines": 6
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-31T20:08:50.158Z",
+   "at": "2026-12-31T20:38:49.730Z",
    "arabic": 52,
    "total": 204,
    "errors": []
@@ -2867,6 +2870,41 @@
    "title": "مصر",
    "items": [
     {
+     "title": "مصدر بالزمالك: استقالات مرتقبة داخل قطاع الناشئين على رأسها حازم إمام بسبب تعيين بدر حامد",
+     "url": "https://www.cairo24.com/2557469",
+     "source": "القاهرة 24",
+     "time": "2026-12-31T21:36:58.000Z",
+     "seen": "2026-12-31T20:38:49.730Z"
+    },
+    {
+     "title": "لعشاق الأثير، تعرف على أسعار الراديو في الأسواق المحلية",
+     "url": "https://www.vetogate.com/5802824",
+     "source": "فيتو",
+     "time": "2026-12-31T21:36:31.000Z",
+     "seen": "2026-12-31T20:38:49.730Z"
+    },
+    {
+     "title": "«مسجونة في الصمت»، سرقة السماعة الطبية لطفلة بمغاغة.. والأم تستغيث: ابنتي فقدت وسيلتها للتواصل مع العالم",
+     "url": "https://www.vetogate.com/5802946",
+     "source": "فيتو",
+     "time": "2026-12-31T21:35:30.000Z",
+     "seen": "2026-12-31T20:38:49.730Z"
+    },
+    {
+     "title": "المنصورة تتزين بالبهجة والفرحة لاستقبال 2027.. أجواء احتفالية على ضفاف النيل في ليلة رأس السنة",
+     "url": "https://www.cairo24.com/2557465",
+     "source": "القاهرة 24",
+     "time": "2026-12-31T21:33:19.000Z",
+     "seen": "2026-12-31T20:38:49.730Z"
+    },
+    {
+     "title": "نقيب البيطريين يشيد بتوصية البرلمان بفصل سنة الامتياز لخريجي الطب البيطري",
+     "url": "https://www.vetogate.com/5802930",
+     "source": "فيتو",
+     "time": "2026-12-31T21:32:38.000Z",
+     "seen": "2026-12-31T20:38:49.730Z"
+    },
+    {
      "title": "ضبط سائق لاتهامه بسرقة بضائع من مندوب توصيل بالتجمع الخامس",
      "url": "https://www.cairo24.com/2557464",
      "source": "القاهرة 24",
@@ -2874,60 +2912,25 @@
      "seen": "2026-12-31T20:28:49.339Z"
     },
     {
-     "title": "ترامب: نعمل على إخراج الأمريكيين العالقين في كوبا",
-     "url": "https://www.vetogate.com/5802947",
-     "source": "فيتو",
-     "time": "2026-12-31T21:28:03.000Z",
-     "seen": "2026-12-31T20:28:49.339Z"
-    },
-    {
-     "title": "بوسي: عمرو دياب في حتة تانية وبقاله 30 سنة رقم واحد (فيديو)",
-     "url": "https://www.vetogate.com/5802936",
-     "source": "فيتو",
-     "time": "2026-12-31T21:23:48.000Z",
-     "seen": "2026-12-31T20:28:49.339Z"
-    },
-    {
-     "title": "4 تركيبات قد تؤثر على امتصاص الأدوية.. طبيب يحذر من الازدحام المروري للمكملات داخل الأمعاء",
-     "url": "https://www.cairo24.com/2557463",
-     "source": "القاهرة 24",
-     "time": "2026-12-31T21:23:39.000Z",
-     "seen": "2026-12-31T20:28:49.339Z"
-    },
-    {
-     "title": "إخلاء سبيل مطرب المهرجانات أحمد موزة بكفالة 20 ألف جنيه",
-     "url": "https://www.cairo24.com/2557462",
-     "source": "القاهرة 24",
-     "time": "2026-12-31T21:23:36.000Z",
-     "seen": "2026-12-31T20:28:49.339Z"
-    },
-    {
-     "title": "90.3 % صافي تعاملات المصريين بالبورصة خلال جلسة نهاية الأسبوع",
-     "url": "https://www.vetogate.com/5802918",
-     "source": "فيتو",
-     "time": "2026-12-31T21:21:39.000Z",
-     "seen": "2026-12-31T20:28:49.339Z"
-    },
-    {
-     "title": "حزب «المصريين»: مبادرة الجامعة العربية لهدنة رمضان تستعيد الدور العربي الجامع في حقن الدماء وصون الأبرياء",
-     "url": "https://www.elbalad.news/7239222",
+     "title": "أندريه زكي: تجديد الخطاب الديني لا يكتمل بفهم النص دون العودة إلى الواقع ومخاطبة الشباب",
+     "url": "https://www.elbalad.news/7239226",
      "source": "صدى البلد",
-     "time": "2026-12-31T20:25:37.000Z",
-     "seen": "2026-12-31T20:28:49.339Z"
+     "time": "2026-12-31T20:34:26.000Z",
+     "seen": "2026-12-31T20:38:49.730Z"
     },
     {
-     "title": "نيويورك تايمز تكشف الخطة 110.. هكذا استعدت إيران لليوم الذي يقتل فيه خامنئي",
-     "url": "https://www.elbalad.news/7239221",
+     "title": "سقوط لص سرق متعلقات من داخل سيارة بالإسماعيلية",
+     "url": "https://www.elbalad.news/7239225",
      "source": "صدى البلد",
-     "time": "2026-12-31T20:24:24.000Z",
-     "seen": "2026-12-31T20:28:49.339Z"
+     "time": "2026-12-31T20:30:22.000Z",
+     "seen": "2026-12-31T20:38:49.730Z"
     },
     {
-     "title": "سفير الهند بالقاهرة: 2027 عام استثنائي في تاريخ العلاقات مع مصر.. واحتفالات بمرور 80 عاماً على العلاقات الدبلوماسية",
-     "url": "https://www.elbalad.news/7239220",
+     "title": "إزاي تعالج نقص فيتامين د بسرعة",
+     "url": "https://www.elbalad.news/7239179",
      "source": "صدى البلد",
-     "time": "2026-12-31T20:23:48.000Z",
-     "seen": "2026-12-31T20:28:49.339Z"
+     "time": "2026-12-31T20:30:00.000Z",
+     "seen": "2026-12-31T20:38:49.730Z"
     },
     {
      "title": "الزمالك يتسلم القرار الوزاري الخاص بفرعه في حدائق أكتوبر",
@@ -2970,6 +2973,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "تدفقات الأموال الساخنة في مصر تسجل 18.3 مليار دولار خلال 2026",
+     "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxOMzFERUZOTndPVllIX3l1N0l3SGVIdlZfNHBxSVBYRFdxX0RfWHdkcnh1VlVtdGtvT3huSkFzUGFmemFCcFpzbW5rajdRZzlQY3U4RDNIRmtReXZBc2oyYmxBUTFYRS1ldUVsYnRVR0c3aW9zYUgxRmtLX2ozekxrN2NIMDdrZGEzbUdvYlRuMTk1ZmJIbGpNTlRycXFkY01ZQzlWRG51TFR5U0hVODFhNjJQcDlGUFBmenNOekV3V3VIZHhPSllENVF6RXJxdFM0WU81QjZKLXFOdG15N1B3YmxuRjQ0dUUyV0d6ZjFhQjU5X0Zwb3NjdkNOQmgwUHVhMXJteDNHN3hlUTI5WTk4YTRlRGdtdTJhMjFybDlBNXVldkhlQ0VVNFlTWG9TcFdadVUtS3h3aVZXQzBCTnlHb2xJcnBpVllpazh4M2tUdmlRamN3dEhLZ2x4MnpIQW01OW44ZllTN3NqZEJZNldmaUUxMmtiWXZuZGZRYW4zM0k3ZlZ2a2g0RDB1dkdIRWNndHo1VGdlUkc3SmM4dXFsbjllNU80cmtRT1M3WWNJeFkwQkczM25Ccm9rSzFFOEdCd0JDWWhvblVXTXdWbWxKSlc0emloSW_SAdwDQVVfeXFMTkZUTlhCYmk1SHgwM01abVFRdmFWcjhXNEFydkt4cUtrbFQ5UDlPWEdxSi1WY1lUbFVwUmt0Q2l5ejVWTlI3Vk0yY1BlM1AtZ1ZuSDF5TXFwdkpvMzI5MWx0UmU3eHhtZVYyU1J5Z0MxSFF6SkJ5bDREckhPbVE4Mlk4NC1FdFY4cDQ4cmE2TTExYmJyekxTdW1lSU5nTURJVGo5aWZKRWxqUlFwYWR5bWpjQ0Rfa1hqVkQwMVRUSVowSlN4clVOLU1EV0F2TWlZYjRoZnRaaG9HYWROdDlEX05XMFNRTXZhOE90MEZ2dXRaSlFELUM4RFpRaGw4LThBV2hJelY5YjlLblNpMXpnb1pvU3Y1LVJmOHJhT1ZrblF0dUJMOEZBcUxYUkFFRUNxUGV6dl9XT2hQbEk1clc1cjZmeW94Y193cWh3X040eG5VNnBaMTRCbzZ5VW8tbjR6MTRrNFNjODlMNm9uN1VVR2lXQzlTRHBsLWVKZ1QxMnZKNzlXTzBJcnBUNGVpRUtVYWJBSzhGQlFOMmtrZVh1S1NUOVNCQWphcllKeXdmWnlFVVZwYUtmQjZUZEI0NUxQRmdidm1uMFJuRkR0SVBBWGt4bGtraUpvbUFSNjE?oc=5",
+     "source": "العربية",
+     "time": "2026-12-31T20:27:00.000Z",
+     "seen": "2026-12-31T20:38:49.730Z"
+    },
     {
      "title": "سعر الذهب اليوم الخميس 31-12-2025 في مصر.. بكام عيار 21؟",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NRFV4RXF1UkxUb3paZzJ5RVMxaWxDX3lFZHY3WWxnNHRmZHAwRWVCeE0ySDBkZkFvNWRNRXBnWlpjXy1saUJMUUJOa2s4aFZkWWxQa0tR?oc=5",
@@ -3062,14 +3072,6 @@
      "time": "2026-12-31T19:00:00.000Z",
      "seen": "2026-12-31T19:08:49.544Z",
      "impact": "يساعد المستثمرين والأفراد في تقييم تكلفة الواردات وأثر تحركات سعر الصرف بعد تسجيل الدولار ارتفاعاً بنسبة 12% خلال عام."
-    },
-    {
-     "title": "انخفاض عيار 24.. كم تسجل أسعار سبائك الذهب اليوم؟",
-     "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQVnhOSEF3N0VaZ3pzZGkwSl96TDVXbjJWTkF5Q2NCMU1WVkFNS0VncGRUS2ItUXg2WENWLWhxd3I4RnFIZ3VkOFZ0aWpqZ2pMS3d3X05ENVNxX1dXdUdWN0FjZGV6NS1Vc3M1REEtaXdhVFBwUlNma2dscVd5cUJtdzk2bzZCM250b05BRTQxVWVDZjdFUlBoUWF4dUQyeFNjemFLN1ByeTNhdjJ1NXk5Tldwdkl3SzMxVDNVR1dXdGQ3dUctS1dwRDFnclJ4ZEFRN251LTF2VXh5M2hjSm1sNmdmZ0NSRXhJU19LZnZsdHM3eWRuQ3hzS1YxNS1nU3dZMlJETkRyajBGUWx4LVh2RTlSamEwSUtyUUlWMW1pXzVTZFI5ZW9EY2tSN0dpT0hkZHY5anVRSHVPbUVuUWNvX1NaOEg5ZW83OUh6dl9DdWc2YVB5Y1N6d2h2OFFLWFdmblBKSlNSQ1JEaEE5RVRONmVDUTVjc2IyT2N1djJGaVhFVTM4bEwybHgzYkxzeHl5d3hEc3ZCQ2VBdXFocHJsNTh1bmhiRVHSAawDQVVfeXFMT2lzcmlqQkIxd1E5VFZROFJuMGZDNjVjaVlpSG95N0tUVWhyUUlfWlFhNHd6WWU5ak5XbXhSTkJoOVJvYmNpVXBuNXF0OHdEUTBkS3BBeU0tYUxyTEMzc0VBVUw4V0tsRkhGR0FaeVRIVUFsb2JFUzNnd0lFbzF3LTNsZGVWVHNtczlrRjlJQkpUY0JxZ3Y4VUdUbHl1RE5pakM5NE9RM0w0VkhjUTJoY1R3ak5wYlJWaUZiR1hUZDNFQ1dYc3czMGF2NjhqRnphcUV0cTNNQXQwYmNZOU1JWjE2UkJhMkhOUEdua2tjUUpiVEdqTnEyZHA0Y2s2cXVna29JR2s1VVM5Nk5oMTZPV3MtdWY3OE5MM0U1R0Jyb0U2a2V2UzZjMzFWMnhzb1VlQUZPbk5oZWRWMnRnZVFuQkUwZVRsdVdjSjdFRHJRTS01N1lCeHBpU21YNENrc0hTNFlKblp2TEF4T2RONlJRbERYcXphVVdILTZMV0xnQUVSZHFEcVdxTzdYLXFPY0l5SU9uRGVEM3dSNDg2NE8tNFJXVHhFaDhONVJXdlA?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-31T19:00:00.000Z",
-     "seen": "2026-12-31T19:08:49.544Z",
-     "impact": "يهم المستثمرين في السبائك الذهبية لمتابعة اتجاهات أسعار عيار 24 وتحديد توقيتات إعادة تسعير محافظهم."
     },
     {
      "title": "تحديث لحظى.. جرام الذهب عيار 18 يسجل 4797 جنيها",
@@ -3409,6 +3411,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "بيسنت: إيران تعيد تجربة زيمبابوي وتمول نفسها بطباعة النقود",
+     "url": "https://www.skynewsarabia.com/world/1914958-%D8%A8%D9%8A%D8%B3%D9%86%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%B2%D9%8A%D9%85%D8%A8%D8%A7%D8%A8%D9%88%D9%8A-%D9%88%D8%AA%D9%85%D9%88%D9%84-%D9%86%D9%81%D8%B3%D9%87%D8%A7-%D8%A8%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%86%D9%82%D9%88%D8%AF",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-31T20:34:20.000Z",
+     "seen": "2026-12-31T20:38:49.730Z"
+    },
+    {
+     "title": "الرئيس الكوبي يدعو إلى \"حوار جاد ومسؤول\" مع واشنطن بعد الضربات الأميركية على هافانا",
+     "url": "https://arabic.euronews.com/2026/12/31/cuban-president-calls-for-serious-and-responsible-dialogue-with-washington-following-us",
+     "source": "يورونيوز",
+     "time": "2026-12-31T20:30:10.000Z",
+     "seen": "2026-12-31T20:38:49.730Z"
+    },
+    {
      "title": "الأمم المتحدة: نحو 4400 شخص ضحايا على مسارات الهجرة البحرية عام 2026",
      "url": "https://www.dw.com/ar/الأمم-المتحدة-نحو-4400-شخص-ضحايا-على-مسارات-الهجرة-البحرية-عام-2026/a-80327814?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
@@ -3434,13 +3450,6 @@
      "url": "https://arabic.euronews.com/2026/12/31/france-two-men-arrested-after-causing-panic-by-shouting-allahu-akbar-inside-two-churche",
      "source": "يورونيوز",
      "time": "2026-12-31T20:00:16.000Z",
-     "seen": "2026-12-31T20:08:50.158Z"
-    },
-    {
-     "title": "دراسة تكشف فوائد محتملة للتوت الأزرق في تحسين تدفق الدم إلى الدماغ لدى كبار السن",
-     "url": "https://arabic.euronews.com/2026/12/31/study-reveals-potential-benefits-of-blueberries-in-improving-blood-flow-to-the-brain-in-ol",
-     "source": "يورونيوز",
-     "time": "2026-12-31T20:00:02.000Z",
      "seen": "2026-12-31T20:08:50.158Z"
     },
     {
@@ -3499,13 +3508,6 @@
      "source": "CNN بالعربية",
      "time": "2026-12-31T18:15:13.000Z",
      "seen": "2026-12-31T18:18:50.038Z"
-    },
-    {
-     "title": "الجيش اللبناني يؤكد \"احترام استقلال القضاء\" وأنصار حزب الله يقطعون عدة طرق",
-     "url": "https://www.bbc.com/arabic/articles/cq8jjewzmzk9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-31T18:07:40.000Z",
-     "seen": "2026-12-31T13:05:38.150Z"
     }
    ]
   },
@@ -3513,6 +3515,13 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "سعر Honor Magic9 Pro Max في السعودية ومواصفاته: هل يستحق الشراء؟",
+     "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%b3%d8%b9%d8%b1-honor-magic9-pro-max-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d9%88%d9%85%d9%88%d8%a7%d8%b5%d9%81%d8%a7%d8%aa%d9%87-%d9%87%d9%84-%d9%8a%d8%b3%d8%aa%d8%ad/",
+     "source": "عالم التقنية",
+     "time": "2026-12-31T20:32:06.000Z",
+     "seen": "2026-12-31T20:38:49.730Z"
+    },
     {
      "title": "Google تحذف ميزة Camera Coach من هواتف Pixel 10 وPixel 11 في 31 يناير",
      "url": "https://www.tech-wd.com/wd/2026/12/31/google-%d8%aa%d8%ad%d8%b0%d9%81-%d9%85%d9%8a%d8%b2%d8%a9-camera-coach-%d9%85%d9%86-%d9%87%d9%88%d8%a7%d8%aa%d9%81-pixel-10-%d9%88pixel-11-%d9%81%d9%8a-31-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/",
@@ -3529,18 +3538,18 @@
      "seen": "2026-12-31T20:08:50.158Z"
     },
     {
-     "title": "iQOO 16R يفتح الحجز في الصين وسط تسريبات ببطارية 9,100mAh",
-     "url": "https://www.tech-wd.com/wd/2026/12/31/iqoo-16r-%d9%8a%d9%81%d8%aa%d8%ad-%d8%a7%d9%84%d8%ad%d8%ac%d8%b2-%d9%81%d9%8a-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%88%d8%b3%d8%b7-%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8%d8%a7%d8%aa-%d8%a8%d8%a8%d8%b7%d8%a7/",
-     "source": "عالم التقنية",
-     "time": "2026-12-31T19:38:48.000Z",
-     "seen": "2026-12-31T19:48:49.618Z"
-    },
-    {
      "title": "الشتاء يستنزف جسمك.. كيف تواجه نقص المعادن والفيتامينات؟",
      "url": "https://www.skynewsarabia.com/technology/1914924-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1-%D9%8A%D8%B3%D8%AA%D9%86%D8%B2%D9%81-%D8%AC%D8%B3%D9%85%D9%83-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D9%86%D9%82%D8%B5-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86-%D9%88%D8%A7%D9%84%D9%81%D9%8A%D8%AA%D8%A7%D9%85%D9%8A%D9%86%D8%A7%D8%AA",
      "source": "سكاي نيوز عربية",
      "time": "2026-12-31T18:28:32.000Z",
      "seen": "2026-12-31T18:38:49.645Z"
+    },
+    {
+     "title": "الجيش اللبناني يؤكد \"احترام استقلال القضاء\" وأنصار حزب الله يقطعون عدة طرق",
+     "url": "https://www.bbc.com/arabic/articles/cq8jjewzmzk9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-31T18:07:40.000Z",
+     "seen": "2026-12-31T13:05:38.150Z"
     },
     {
      "title": "دار الإفتاء المصرية توقف طرح الأسئلة في منصة حصين مؤقتًا لمراجعة الإجابات",
@@ -3606,13 +3615,6 @@
      "source": "الجزيرة نت",
      "time": "2026-12-31T14:17:40.000Z",
      "seen": "2026-12-31T17:48:49.607Z"
-    },
-    {
-     "title": "واشنطن تسرّع الانتقال إلى التشفير ما بعد الكمي.. ما الذي يتغيّر في 2028؟",
-     "url": "https://aitnews.com/2026/12/31/%d9%85%d9%88%d8%a7%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%83%d9%85%d9%8a/",
-     "source": "البوابة العربية للأخبار التقنية",
-     "time": "2026-12-31T13:45:40.000Z",
-     "seen": "2026-12-31T13:45:37.734Z"
     }
    ]
   },
@@ -3620,6 +3622,13 @@
    "id": "sports",
    "title": "رياضة",
    "items": [
+    {
+     "title": "نبيل عماد لـ في الجول: أدرس عروضا مصرية وخليجية بعد فسخ عقدي مع النجمة",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hV0RtQUpRWGFZWjVudVlFbFVBaVR5NUFSTDJUUXNZMDdzS0VuLXZzZG9QcUhKU2VkRTIyQkxXb2t0R05zdmVHTGhTc3VBQUZm0gGoBEFVX3lxTFBiUHEzNGVpTmw0OFZuT0U0ZGRhR2c5RzY5RE91UW1IX0x6RTJJbmVOeEcxRU5iWFBXNTdKeEoxT2xSVVZHY3JNTmVEQzQwam41elBiUGQwNVZ2ZUVxVGJteUhtLVdqVGpEXzN5RDhFancza2NkWUVkTm91UmIwVDNwM2tKaFNGTWVoY3FtYTZpU0xoSjJ2Q3NEN3AyV21nenhwZ1VWdDhnVXNXMV8tQVpVWU1hOTlQUEVETmdTWFg3X05mNXVKSjQ3ellFeWZWamJja3VzQTNOcUppY3QtYnQ3NTZ1UHd1QlREak04WTYxa213NkFMazA1TnU3bFdtR1RpcnBBVlFhbHJhQzhRY2dyWmVlY1M5MGpOd2h5YVo1bjVaOGNIYUwyaUVWTFluSHZlbWFEUEJVQ1plalpscUgxQmwzN3JTeEtNcUo1WHduTklFQ2FGWWRKelJ6clN6UEN3Z3VtQmlBZHphOEpxZDZmdUtvTHN6cVU3Q1ZPbDFMeTRLZEowZ0YxV3NKNVU4dlBsMTRxb3d4NlJtLVBsSFNwNXZiWUpZblVDc1pkdDc5SENiVHhsTzJwOVlNV2EtZDVMeFY3RXZtODJ6aEgtcDdzcTFfc2tkSk4zdk0xOEs0YWFBY2h3Vl94ZGJOejFHVkVxTjVGdmJPOHhmZUhhQTlHbnVEZXh2NC1vR0Y0cEhiSWJGNERwVlBPOWRKdnVkZzdWbktuNnNnWQ?oc=5",
+     "source": "FilGoal",
+     "time": "2026-12-31T19:43:15.000Z",
+     "seen": "2026-12-31T20:38:49.730Z"
+    },
     {
      "title": "القنوات الناقلة لديربي الرياض بين النصر والهلال.. وطريقة المشاهدة عبر الإنترنت",
      "url": "https://news.google.com/rss/articles/CBMipgVBVV95cUxNRFFDcy1QVWhuQV9Ya0hJMERZTFNQaG5yYzE5MTNWT1J2T195RlVqZFRUQVdDZ2kwUFpNTmtMd2tJMG1LeE1BcmhremxJWnNTWkJyYkxORW43dV91dHBVSVFyQm1NSkdXcWFHMXdnLUF6NFBPajBDajZOT2FNYWtFS3NVaDRjMXJnV2piMFJkekVydlRQcjZvV240QmJ1aU9tc3RiOFQtUVVxVlJBUFFqZE5LQXFNY1FvZzdjRERKLWtHV19PQW82OVpnU2pTMHhrZFB5andZYTZ2TXh5Ukp1LWJSTnF1WlpHM1E2WVM2WWpfeWpCbXV4Zl9ZZkNyYzlWdWVjOVYyaDlhM0k1akM0blJwSEtoNUdDZ0dvek9SdVhVY1VTd01jNFhCLVNqTEFEN3RaVFlrM0F1bWt3MVJxUV9rNXl4UGtnblFiQ2hfZUx6SDhDczdoTEdFTm4tbEZaUXZOcU1BUTdFelk3WUZQMl9aelJURW1aNkZXRmZ4cVVpTGZJVGRHVDRyTFllZnlkVGlSRF93OEdzRUVKdTFXQm9LSDRzd2Nzd1V3enczeGV0VlhvRkV1c2lCZ3gxTGtuLUdJV1pHSGN0enNVRjZkX1A2ODdNaUxoNnk5UC0zbWhhYmJlSk9zU184UHl5bW5DdW1XcklqZzZnVENGXzVPc3dDLUw2RkUxbWQ2RkRqYWRxNW9TUU1aQ2ZDaDNkcXNfQ2QtalVZNUZVR2Y4dHdhMUt3ZTVNTU9LZWxLUGdRMUF3ZmxqeGFyVGNNLUZoMlFiaHVHM0tUb3NwZjdiSC1JLXZiVXVZMHl2NHI1d0J2UnpSQWxkdTFHNW1TbHVTN01DNi1IT2UxSlhleXdXTjlMdkxIU3ppS3JWQ0RMRG9GdnFIbTdSdWc?oc=5",
@@ -3684,13 +3693,6 @@
      "seen": "2026-12-31T19:58:49.707Z"
     },
     {
-     "title": "تقرير يكشف مدة غياب كورتوا بعد إصابته في الكاحل",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Vb3FRRk9SMzVfN0FMeHFvbVIzaFRBUVZDUUN0MHBEOWtUZkZQaFhjRDNvMEZBZE9BTmI4My1RdVE0ZVZoS2hOVHRTWFJRSEZi0gGaA0FVX3lxTE5lZ2lWbUlEVkZ0aGI3UTNmQXlvVk9CQmpONHQtdW9KVHFqcng2SUlhOW9fSVEwS0VWOUpEUVZUaGtTVUREaGVtX3lXY3MxVUhZMU42R0JHY1JFa3YzY2RiNm8yRGx4QTFQdHNNTWV6ejhmaWRtcWF3QjRyOUVCRjlkc2FFYWd2Y1pzbzZLRFBZMGdKbDFmR2tpV29YV1h2UXFZa1NXSUlYQTdtU093dHNRMzdiSzdnRW4zNjZpQVFGTGNUXzdJUU8zMWxDTzB5ajA4WjMxREVzVUpnTkYtT2g2cHJ5Qld1ckp2cTZ1eU5GRXFSZlZvVDZpWmxaSXJIbXdSU2Rub09ESkM4dXhOYXFKakJiQ2taTDFEdDIxSGZKTzV4cnVCNkpyVEFUMHFBS3U5T3dvVTdxOGdmczJvSzIydURobG5DUWowd3BiRnRKa3FuLVNJVXNieXlxWTc5UDk0X0lxSU1Va3JRY0NjaWtZY2MxTVNBS3U0SDd4ODVUb1VHalNrU29QYWNTUmI0S0Z0c1BHS01XdFJR?oc=5",
-     "source": "FilGoal",
-     "time": "2026-12-31T17:23:00.000Z",
-     "seen": "2026-12-31T19:58:49.707Z"
-    },
-    {
      "title": "من الكالتشيو.. صفقة هجومية تقتحم حسابات بايرن ميونخ",
      "url": "https://news.google.com/rss/articles/CBMijARBVV95cUxNZDBWdTlvRS1raG1fcUZ6VTZtNTk0a2JEZkdGM2VhNXRHRUtLcm50akRfbzRJNUluQTI0cC13S3VpVnpVckpFVlg1RmZQTmt0dzVZdm5qRkJsZ0FoYkZJUmVBWVpqZTBFQ3ZTT1k2QU8wUmp3MW1mLUVuRXc5SDd0a2x6RGN5OG5QejVmeDFGVkd3YURBY3l2VkdYLTU3XzFCZUdZVUlaT09NSEdBOUkyV0lRX2pMWjZWcUJlNXpPLWJHem9tZWV2THZER2hpWTdmS2tvSjlhc2Q3cUgzb3lHNHlZOHUyRkFRVmxZcW9zcU1oLU9GdnduZzZrcGNOWGdLeXJycTBrd1hudmpLLWRyY0FuRzBtQzBTSGk2Vi15b2lWdWFtQkFHX3VZNkVfbzUyRUQ4b3BENGdJRzU3b3k5eGJ2V241bUI4c1B5UEpSR0tfbXBHN2x3aGxGR2UzMEpaVVJpejQ0bWI5UkwzVkxTUHVySlItOTF6Q2tXdktfYTI4OUFqT3A3bW45RWdTSXVpNXZfXzUwbkV5Y3J6UFROMnpkaWh3a3I3WnY1cWhxR1ZDOEVUNGVrOW04dlQzZzltaTNFdHJGVG5YSEJ5R1owTm9VRXdNby1MRkpZSnIzNlN6MkVBY2Z3MGdRRmVvTGtvbXh5TkdaY2pKWWlFMWc5Y0NrbFVwOWF1aDlDWg?oc=5",
      "source": "Kooora",
@@ -3732,11 +3734,6 @@
    "section": "egypt",
    "feed": "اليوم السابع",
    "error": "no items"
-  },
-  {
-   "section": "tech",
-   "feed": "البوابة العربية للأخبار التقنية",
-   "error": "HTTP 403"
   }
  ],
  "marketErrors": []
