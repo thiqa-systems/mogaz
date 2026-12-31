@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:14:19.510Z",
+ "updated": "2026-12-31T03:24:19.435Z",
  "minute": [
   "شهدت الأسواق المصرية استقرارًا في أسعار الدولار والذهب مع نهاية عام 2026، وسط توقعات بارتفاع أسعار العقارات في عام 2027 نتيجة زيادة التكاليف.",
   "أعلنت القليوبية حالة الطوارئ بالمستشفيات ونشر سيارات الإسعاف قرب الكنائس والميادين تزامناً مع الاستعدادات لليلة رأس السنة.",
@@ -11,7 +11,9 @@
   "at": "2026-12-31T03:04:19.569Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 7
+  "impacts": 7,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-31T03:24:19.435Z"
  },
  "markets": [
   {
@@ -31,9 +33,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 5314,
-   "change": -2.91,
-   "asOf": "2026-12-31T02:04:58.000Z",
+   "value": 5371,
+   "change": -1.85,
+   "asOf": "2026-12-31T03:04:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -42,9 +44,9 @@
    "unit": "ج.م/جرام",
    "group": "gold",
    "home": true,
-   "value": 6067,
-   "change": -2.91,
-   "asOf": "2026-12-31T02:04:58.000Z",
+   "value": 6133,
+   "change": -1.85,
+   "asOf": "2026-12-31T03:04:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -52,9 +54,9 @@
    "name": "ذهب عيار 18 (تقديري)",
    "unit": "ج.م/جرام",
    "group": "gold",
-   "value": 4554,
-   "change": -2.91,
-   "asOf": "2026-12-31T02:04:58.000Z",
+   "value": 4604,
+   "change": -1.85,
+   "asOf": "2026-12-31T03:04:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -62,9 +64,9 @@
    "name": "الجنيه الذهب (تقديري)",
    "unit": "ج.م",
    "group": "gold",
-   "value": 42508,
-   "change": -2.91,
-   "asOf": "2026-12-31T02:04:58.000Z",
+   "value": 42971,
+   "change": -1.85,
+   "asOf": "2026-12-31T03:04:58.000Z",
    "source": "محسوب من سعر الذهب العالمي وسعر الدولار"
   },
   {
@@ -73,9 +75,9 @@
    "unit": "$/أونصة",
    "group": "gold",
    "home": true,
-   "value": 3542,
-   "change": -2.13,
-   "asOf": "2026-12-31T02:04:58.000Z",
+   "value": 3580,
+   "change": -1.06,
+   "asOf": "2026-12-31T03:04:58.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,7 +148,7 @@
    "group": "global",
    "value": 1.0601,
    "change": -0.27,
-   "asOf": "2026-12-31T03:13:45.000Z",
+   "asOf": "2026-12-31T03:24:45.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -155,9 +157,9 @@
    "unit": "$/برميل",
    "group": "global",
    "home": true,
-   "value": 86.5,
-   "change": -4.58,
-   "asOf": "2026-12-31T02:04:30.000Z",
+   "value": 86.97,
+   "change": -4.06,
+   "asOf": "2026-12-31T03:04:33.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 50748,
-   "change": 5.65,
-   "asOf": "2026-12-31T03:14:18.000Z",
+   "value": 50805,
+   "change": 5.77,
+   "asOf": "2026-12-31T03:24:56.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2826,6 +2828,27 @@
    "title": "مصر",
    "items": [
     {
+     "title": "حالة الطقس الآن، الأرصاد تحذر سكان جنوب الصعيد والبحر الأحمر من أمطار وشيكة",
+     "url": "https://www.vetogate.com/5802403",
+     "source": "فيتو",
+     "time": "2026-12-31T04:22:45.000Z",
+     "seen": "2026-12-31T03:24:19.435Z"
+    },
+    {
+     "title": "صحة القليوبية ترفع درجة الاستعداد القصوى بالمستشفيات لتأمين احتفالات رأس السنة وعيد الميلاد المجيد",
+     "url": "https://www.cairo24.com/2556976",
+     "source": "القاهرة 24",
+     "time": "2026-12-31T04:18:31.000Z",
+     "seen": "2026-12-31T03:24:19.435Z"
+    },
+    {
+     "title": "الزمالك وبيراميدز ومواجهات دوري السعودي، مواعيد مباريات اليوم والقنوات الناقلة",
+     "url": "https://www.vetogate.com/5802368",
+     "source": "فيتو",
+     "time": "2026-12-31T04:17:36.000Z",
+     "seen": "2026-12-31T03:24:19.435Z"
+    },
+    {
      "title": "التحالف: اعتراض وتدمير صاروخ باليستي أطلقته مليشيا الحوثي تجاه منطقة الرياض",
      "url": "https://www.vetogate.com/5802401",
      "source": "فيتو",
@@ -2840,21 +2863,6 @@
      "seen": "2026-12-31T03:14:19.510Z"
     },
     {
-     "title": "مواقيت الصلاة اليوم الخميس 31 - 12 - 2026 في القاهرة والمحافظات",
-     "url": "https://www.vetogate.com/5794301",
-     "source": "فيتو",
-     "time": "2026-12-31T04:00:35.000Z",
-     "seen": "2026-12-31T03:04:19.569Z"
-    },
-    {
-     "title": "إعلان الطوارئ بمستشفيات القليوبية وانتشار سيارات الإسعاف بمحيط الكنائس والميادين استعدادا لرأس السنة",
-     "url": "https://www.vetogate.com/5802393",
-     "source": "فيتو",
-     "time": "2026-12-31T04:00:12.000Z",
-     "seen": "2026-12-31T03:04:19.569Z",
-     "impact": "يهتم المواطنون بمعرفة الجاهزية الطبية وانتشار الإسعاف لتأمين السلامة العامة خلال احتفالات رأس السنة."
-    },
-    {
      "title": "محافظ الأقصر يوجه بتسريع تقنين أراضي الدولة وتذليل عقبات المواطنين",
      "url": "https://www.cairo24.com/2556957",
      "source": "القاهرة 24",
@@ -2862,18 +2870,18 @@
      "seen": "2026-12-31T03:14:19.510Z"
     },
     {
-     "title": "الجيش الإسرائيلي يرفع حالة التأهب مع احتمال ضرب إيران",
-     "url": "https://www.cairo24.com/2557020",
-     "source": "القاهرة 24",
-     "time": "2026-12-31T03:26:20.000Z",
-     "seen": "2026-12-31T02:34:19.893Z"
-    },
-    {
      "title": "كواليس اجتماع اتحاد الكرة مع أندية السوبر المصري وسبب اعتراض بيراميدز",
      "url": "https://www.elbalad.news/7238258",
      "source": "صدى البلد",
      "time": "2026-12-31T03:09:00.000Z",
      "seen": "2026-12-31T03:14:19.510Z"
+    },
+    {
+     "title": "اعتبارًا من اليوم.. مدبولي يدمج معهدين صحيين بالقوات المسلحة ويحدد مصير الطلاب والخريجين",
+     "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPSkZjX3kzY0llS1cyNGZzNVYxMTk4MThwN05IOTJUNlNOMWRpaUl0dHM1dnNmWTd4TUtRdFc4VVBfdVF5dHN6TlBCY215VEIxQ2xpdS1KUnA5ZTJ6VFVZYW5zRDUxa3BXYTN0LTNfb3I2NlBmT045UW5vSm1NQmpCbHNuNWV4QkJKemE4WXd6NWNtd2loNGttcF9DS3Fqbm5pY2FmLUE1VmRDa1hybmpDdGZtQTlBWkZ1UXpHenRGbWpaWTlMX0l3anFVRWtHSFdmUFJvdDVQMGQyYUZXTC1OdDhhcTNrSFhBdzJpRWxOZXFEV3o2Z1RNVU9pakRnNVl6b3hPX05xTkF3ekkwaFAzZHJKMXRIbkRLb0JEN1drUmxhZmQ4b2d5S3NkT1lJdFVOQmd2V3R0anVCN1lOVHBPS0ZrbU55eTJMYnBuaE1VSWJHVVE?oc=5",
+     "source": "الوطن اليوم",
+     "time": "2026-12-31T03:07:32.000Z",
+     "seen": "2026-12-31T03:24:19.435Z"
     },
     {
      "title": "شبانة: الأهلي يبدأ إجراءات تسجيل علامة «النادي التاريخي» السبت",
@@ -2888,6 +2896,13 @@
      "source": "صدى البلد",
      "time": "2026-12-31T03:00:00.000Z",
      "seen": "2026-12-31T03:04:19.569Z"
+    },
+    {
+     "title": "أول بيان من الداخلية بشأن واقعة \"فتاة أبويا لواء\" وسائق أوبر في مدينة نصر",
+     "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxPdnZRWURZVnlHSjJwUnpiSVhTLUdDeDRlYmZ5WHJQblhMU2hXZkk0LVZfY3dPYS15MXlmNnJMSW5TaExPcjIyNXc3OGZtX1Y1bjR5Z2hHdDNqaVhmYS1zVWU5MzQtVmRqN3FLYXpKOHVUMTdqbEhvZVVPTDVKRnB6V3RyTDRkSndZRU5WTG1ZQXljWWFvV0ZVdGtYRXJYLW1kdFVmVDBBdW1LUTE0VktZcUh1VGUxU2oxSEllanJuYzY0dUQ3SmhVMVFUbEw0OW5WWjIyY291ci10cmQ0WWExTkk5NTRKSG11NmJfeERlakxiWUxycS1JQWp6dVF2ZmxCUnZ2V05pZEZrMGFNZkhMQjBsbGExd0dYX0VwbjUtOUF3UXBKY1A3b2VZVU4yV2Jjcl9lRjgwdGxFX2M5X3B1eldENDZiTTF4VWhKbFhnSW9xQm15TU9Ca1FMVldZT2hYUkhVYl9PUWxZVkFGWDdpUE9OM3l4R0xDZnRJb1g5XzFCVjJaRkJHdGxYNEtCWUgxUlN4YVZFdmQ0UnpzLUR2TWdnYU5mVGVVZ29nWVc1aWIyZUhuMFRxbFJlaHN0RXFhUWRucWxCd20tVnU5TjhPZzctV0xzRVFHODRDUnFSSUtKOGhJdHdzd3FVeGFjWHBXNVpiRjVRTHQ3bTNZQ09LNnpQZHZxbHpsZHUzUnNFN0tOMktoV2o2THNONDh6ZlVCZVNJM2ZCNjBYSHJvMTlOdlNHaGpITzh0S082bmxaSnBNakdlZk54T21VY2VDWnhyVmNWNFp0d9IB3ARBVV95cUxONE5VZ05WX0dJTGRHYmJkd0hIRDJqQ2lvcEEwLWhEU1MtZlptRnAwV2dtcFZmbVluU0t3eUI3OThFSUlKUlpEeGluREZNeGkyTzYxM01aREhoWUVxbzJCRWRuV3duaWoyWGJwLUZTbEJ1Q0ZSbGpsWEQtYVZfSWpxeDNfYXBFUjlzOHB4MGJrVXJpSk9RbnZaYmw5Y2FDZDllS3FYQzFyY0pfeGpWWDlXX21RZmtOQ2sxaER2QU1keGhWem1CaUlua0h2c2FzdFFNQmp6cHZ4cl9JeWNUNWNqS0E2TmhRY01tdU1rcnBEMnE1RUtNQ3N5QnhWbFR3cjJCRURDTzh0NW9NcXptRGEtOGlUV05FdkdUZ3RuQ0VBZnZaeU5ya1pWb0pQc2tjY0h2V3I2ak53V2lDWjdVdEpMTDM5V1FzV0twTTNsWW90RGVoWDhkM3p4QjE5aXBDbWxBMm9ZTUF0MFFhQXBpQ0owcVFfLV9abm5mV2FITjdXczFWeFZ3dTI4VmRFNHphTlNCRGtqNF9ucU8yRWZSNE1MTDA3UWxoVGtHOGtESENkN3NURF80NVk0Q25lamMwMGZGaTBrWHFrUFlraWpqUUgtejJ2REM3dHZJT1dERXdGWGM0SWVNSXJNV3RuMWNOTTQxRXBoQVFGNlFHZnVnWXpZNEVYamVlWkFLMERpUUI1THgwTUQ5VlZtdGxERFpETUprR3J5OGVaNVRXdjRrUTlLZ1FTWGJrY1k1XzFSMnlOTEp6UTl5X2s4NlYzLVRud1ZUY2p5eWJSb2lPUzZC?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-31T00:52:55.000Z",
+     "seen": "2026-12-31T03:24:19.435Z"
     },
     {
      "title": "يطبق اليوم.. قرار جديد من رئيس الوزراء يدخل حيز التنفيذ",
@@ -2909,20 +2924,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-30T21:22:00.000Z",
      "seen": "2026-12-31T03:04:19.569Z"
-    },
-    {
-     "title": "أزمة حفل زفاف بالقلعة.. السياحة تحيل الواقعة لجهات التحقيق",
-     "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxNS1VZaW83eURHRlNCLW4zb3pObE02ZDg1MmFiMDZfMm9ycnZ0dmJuTGU0aVd4Q3FFSm5XS2dKNDNUaXgzU2N1ZUM4Y05nRjRYUld3SmpWSkJaQWloeEZlTEpabXdTTjdDUmhVUURROWNibzVnUnA3a3BFQkNyOVVNSHJTam41eVVtcEo2akwwbDNmS1JfcVNFbno0VHFNMHFzZFNnSlEzRmhGTm83MlgzWDZmbzJPcGVYbzNLa2FlYng3cWYwbUduNmMxc080elV5Nnc0R3NjVUxWcUhJY3Y4RzJzZmdjWndldXFzcnRkNW8tMjRUbndTRHVmc1l6S0tqN25HS0tBLUhjOGFKc2h3ZU1ER29WRmlCN0J5SU5fSVV3NXlvby1JcElIX0dycjVDczl6UTM2N2luRDlRQ0FXMTdOckljMWZ0OEh5SGN6ODJnQk1ubDgzOFJfX05hLU8tUUpjVEFXeVdHMEJXdjU0Y1JiNE1jSW1VaE05cWM5NDBPSW9VWWR0QVhjaWpnUllVUndnX1RfQ3pPdDVYQkJQUjA3SHdvQXZtNWtYSTBnSlUzZTA2SHg2ejNET2cwZnZ1MjB6WWd3cFNmeTNMcUotWjhDS215emxGU1RoaURobEJramo1SEJ0TXdBQzRNWkFkaE9IRmxTc1FybkNod0VMa9IBhgRBVV95cUxQNDM3MVZ4RmV2TlQ4VnE4dWxjOXQzVWlfT01WZVZZQ3BDeFVoZXp1T04yejVvRDNjQmo0ZzBLZkFhMG4ydFN5REZNbjRTS3JWZ3ItYmdrVk5FT3hKOXBOb3FxU2RHOHNtaEl1NlZoR1NEYnhuSEYwZ0dDekc1WFdZRF9Cc1Q1N01SdWJ4RjZqc0JLV2pxRmRmQnM0bnBsV1g2bzVfN0xFY0V2SkZVYU5MX1RGTjVNdW91OG1aT0tKWVF6Y2RQNGpUNW0zbHBvbzdOUDhZSlVLY1BNN3JzVE4ydEU2ZXNyR3FjaXdXQ2U2dlJXVHlJalZRNnZQaUZnNnVYaWNFSXd6ekJjdV8xbTBKZG8xcmRKdU5xVGF2Nm9aeEV5ZHVaM1J0aUVHOGY0SEdQaDBETXRnWTlESEZweFIzVGFKamNXTlpEMHBzWHM3YzJGZ0FJZ21NTXJlbDJQbVZfNHZnODJwOEowQWFpZWpma0lGNmV5TlVfc2lnaXRPZC1SbDR5c0V2SFFqYThnSG5Ka2FMMDhRdVdyalBJdnNhU3c3VmQ4WHRYSkRlWlV0NXdjRmZBMEVmQ2FNRWRHZ192WVY3bERKRURlTTdpVzIxR2FTOGdSMm5hYkhyN09xcjBuRW10Q09OcEJjNkVucl9oanlkT1BIdFBNektMX1JPaXpYRFY4UQ?oc=5",
-     "source": "Masrawy",
-     "time": "2026-12-30T21:01:27.000Z",
-     "seen": "2026-12-30T22:33:23.521Z"
-    },
-    {
-     "title": "القضاء المصري يعاقب محامية بالإعدام في جريمة قتل والدتها بالإسكندرية",
-     "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxQakdqTzJOOVJSVURVTXppeHVnNU9PcjN3U3NOdWhuUDR0YnUtWXZHOHdpUmkxSlpPRjZlRldQeVFJbGhBcHRCMHIzTzlMc2ZrYVlqNWh4ZlBRRHlFWlgtX2FtNXBmVTRUbE03ckVBYWJoTkhuakNJUnd1SkpmenJOZTl4SnFOTnFocURwRXFiaEJnSVo3TGVROUt6VmgyWmRhTUxaY3ROVkdxMWdQMzRDUllxSkp2LVkwWTE5ZXBzY2RtXzV0Wm9WbmltZ280VlJ2OHUySDB3WWVLNlg3bVFGdDl6OGx3VU5vZ0h6WVdOaldadWRkM0JLM0lMVVBOTmJtUUtpaUpOZ1NnYmVBRkdTX3pPQjZzaEpIa0h0TWtXejNMaW9OVzNpRXlUMkE2OWJFa2lqVjZrb19iU1A2dGtGRXNjV0xpaVdkMVVEOVlzOHVpTHpxeGlMcWpOODI0cVB5UGtUOFlhd2JYUnZHOFREMmdVdWppdUplME5ma3NTZlZhMDI3Q0tZd2NIQ0phMzBEU042dWhVOFhuQUhON21qVVJoWUZCeXJ6Tk80cFdQY0FHWUdBOTZKTXUwelBnTngyUWNpWkpJc3FMbGF5NVJjVHB0V2tWTl9UUXFkTFFsZ1dwNndsSDN5TzRiWWduLWRoQzRKdTUtbGdacHVLRVdHWERDVHREWWlUZzRoNG9HTzNPYU96cjdjTGVLSmJUNlhIZE13UHhpcHAzVkx6ZmFIU3FqbXhZbEpNTGFyXzhwMktlR2NvYTlkRGNFbm5LQdIB0wRBVV95cUxNNTFfV1RfTVpMOTdjQlZwaExheDZxVHhRSWVBY2VOcFQtNkw0aXdnRlpxaDdwSUFJZmFiZ1VwQkFTQzAtdFZrcjJpMEw0U2ZuQlZUUzQ0cmNqdy1adGZsNjJsaXd0b01tbm5ic1ZfaWFGTGZEZVh4MG5SZFBlNTRhRTIwMTc4a21UWDBkTXBJTUV3MWphUzZkLTZqV09ZcG9WTkpaUW1xNGNCbDVKOXJzeG41NWs1VXhqQTFGd0xoZVBRLXBWdjZuVmJhUXZJTDBYc2NvVHdPVHQxajBTRmlyV1NoUEVkLXpoRlRoYWthejl0SjNDMlJXQzZyX3pSclQ5cXRWMnJxYUEtVWM1aTZEUi1YMmtqZjRUVVlFWUhBeWt2cVhtcHZlOXFFQjVTeE12V1dnV2hDWm1OTWIyZzRaaTJ5V2kydXFiVWZQX2ZXWXczUnZIQThPS0NKYmVOa251SWw2S0dzTDFYUWxhR2tBTko5d090REhPNjlhUHdoN2xBOUVxckViVWJOSFVXU1p0ZDJNaWhuNEw1TXFfMHZCeXloa3dfNk9yZWh6TkFDOTJrMFdFRG1DMEt6SlJBTDZ1WkZyOTlwb2g1YnZoT1l2UTBqamdkZzh6NEJDRVlOX0d5akpFWUl5UUJlOGpjektCMlRIanNXSC1ERXlGdVYwNDlXcnZNaTNibU5ZcU5PbS0wLThjd1FMQVdFMlk2M04yN1lVa0xyeU5udkpJaUw0SkwzSk1QVVZzZEtXQnBnWWg1ZHlOUWtfSUh4TnBXbUpCb1o4?oc=5",
-     "source": "العربية",
-     "time": "2026-12-30T20:33:00.000Z",
-     "seen": "2026-12-30T23:43:23.563Z"
     }
    ]
   },
@@ -3051,10 +3052,10 @@
     },
     {
      "title": "«المشروعات الكبرى» تصبح واقعا حياتيا..من «سكن لكل المصريين» إلى «الإسكان الاجتماعى».. قراءة فى حصاد العام",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXbkwxa2ZsOHh1TG41SWpLMXhpc1JhZzhXRDlrWHdmNFVPWjRjdUhFY2NmLWlLdXpvUHRPa2hEVm9HZEFLX05lMWxoNmNVc1BoWjJ6SUJHMzdHbjE0Ulow?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYQzNZa3NzX0I2U3FoNkdSNUY1VGdCNnNrQ3dfNFJsYVBueGI4ZUFLOV9Ba1k2OEtJYTc5YUM2ZUdTVFl1UHp2REF5UU5WWWZ3clFWQklfUEMzRUl0NFE?oc=5",
      "source": "بوابة الأهرام",
      "time": "2026-12-30T21:57:38.000Z",
-     "seen": "2026-12-31T03:14:19.510Z"
+     "seen": "2026-12-31T03:24:19.435Z"
     },
     {
      "title": "مهلة 14 يومًا لإنهاء التصالح في مخالفات البناء بكرداسة وتحذير بقطع المرافق",
@@ -3062,6 +3063,13 @@
      "source": "فيتو",
      "time": "2026-12-30T20:16:00.000Z",
      "seen": "2026-12-30T20:23:23.918Z"
+    },
+    {
+     "title": "شحن كارت الكهرباء من فوري أم الشركة؟.. 5 فروق مهمة قد تؤثر على رصيد العداد وحساب الشرائح",
+     "url": "https://www.elwatannews.com/news/details/8428097",
+     "source": "الوطن",
+     "time": "2026-12-30T19:23:00.000Z",
+     "seen": "2026-12-31T03:24:19.435Z"
     },
     {
      "title": "معدلات تنفيذ شقق «سكن لكل المصريين» بقطاع (ب) غرب المطار بأكتوبر الجديدة",
@@ -3132,13 +3140,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-30T15:24:00.000Z",
      "seen": "2026-12-30T15:29:05.767Z"
-    },
-    {
-     "title": "غاز مصر: المعاينة الفنية تؤكد عدم ارتباط انفجار عقار المرج بشبكة الغاز الطبيعي",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5VeTJ2MkM5MGFONHNrcHhpdFpxNVBWOF90QnZFUFNkUDhibEZWVGdSaUgwVjNPRjBDVXVGR2FpX19XbXluZ1E?oc=5",
-     "source": "القاهرة 24",
-     "time": "2026-12-30T15:12:26.000Z",
-     "seen": "2026-12-30T15:19:05.476Z"
     }
    ],
    "ai": false
@@ -3223,13 +3224,6 @@
      "source": "بوابة أخبار اليوم الإلكترونية",
      "time": "2026-12-29T16:00:00.000Z",
      "seen": "2026-12-30T11:38:27.409Z"
-    },
-    {
-     "title": "«التنمية المحلية»: تطوير 36 قرية بصعيد مصر.. مشروعات اقتصادية وفرص عمل مستدامة",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MNUNPU1kyN2lINnpOVDNUeTFOWkVFY29XUG1zSFltQlBBS0VGR0RpbXd4dmY4UGgwTThWd1RxNTI0THpjUkpMUXRIWURxd0ZnQjM4bVk0YVdJX1JJ?oc=5",
-     "source": "الوطن",
-     "time": "2026-12-29T15:18:53.000Z",
-     "seen": "2026-12-29T15:25:51.443Z"
     }
    ],
    "ai": false
@@ -3258,7 +3252,7 @@
      "title": "شقق سكن لكل المصريين 8 في بورسعيد 2027.. شروط الحجز وآخر موعد للتقديم ومقدم جدية الحجز",
      "url": "https://www.dostor.org/5830444",
      "source": "جريدة الدستور",
-     "time": "2026-12-30T19:03:00.000Z",
+     "time": "2026-12-30T19:14:00.000Z",
      "seen": "2026-12-31T00:34:19.681Z",
      "impact": "تهتم الفئات الراغبة في الحصول على مسكن مدعوم بمعرفة شروط ومواعيد حجز شقق سكن لكل المصريين 8 ببورسعيد."
     },
@@ -3409,6 +3403,13 @@
      "impact": "يشير لمتعاملي البنوك إلى إمكانية تحديث إجراءات الأمان والحماية لحساباتهم المصرفية الإلكترونية."
     },
     {
+     "title": "من أحلام العقارات إلى \"متلازمة هافانا\".. لهذا يريد ترمب إخضاع كوبا",
+     "url": "https://www.aljazeera.net/politics/2026/12/31/%d9%83%d9%8a%d9%81-%d8%aa%d8%ad%d9%88%d9%84%d8%aa-%d8%a3%d8%ad%d9%84%d8%a7%d9%85-%d8%aa%d8%b1%d9%85%d8%a8-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-%d8%a5%d9%84%d9%89?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-30T23:52:21.000Z",
+     "seen": "2026-12-31T03:24:19.435Z"
+    },
+    {
      "title": "انهيار مبنى سكني في ليفركوزن يقتل 8 أشخاص والسلطات تحقق في سبب الانفجار",
      "url": "https://arabic.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed",
      "source": "يورونيوز",
@@ -3443,13 +3444,6 @@
      "time": "2026-12-30T22:30:36.000Z",
      "seen": "2026-12-30T22:33:23.521Z",
      "impact": "تفيد نتائج الدراسة الصحية حول نقص فيتامين B1 والأرق أو الإفراط في النوم الأفراد المهتمين بتحسين جودة نومهم وصحتهم."
-    },
-    {
-     "title": "الاحتلال الإسرائيلي يواصل خروقه بريف درعا ودمشق تدين الاعتداءات",
-     "url": "https://www.aljazeera.net/news/2026/12/31/%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a-%d9%8a%d8%ae%d8%aa%d8%b7%d9%81-%d9%85%d8%af%d9%86%d9%8a%d9%8a%d9%86-%d9%81%d9%8a?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-30T22:25:47.000Z",
-     "seen": "2026-12-31T01:44:19.628Z"
     }
    ]
   },
@@ -3612,10 +3606,10 @@
     },
     {
      "title": "بتسجيل هدف وصناعة آخر.. راشفورد يقود يونايتد للفوز على سندرلاند والابتعاد عن مناطق الهبوط",
-     "url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxONklvOWxOdmVjOWR4LVJRQnRFYTZzNDNETUpXM3Y2ZE02RXFzMWZaalpYX0M1RFRiY3VPYklTX3FablNLdmFvaFZmMkJkRHNHTzhCNVAtRE15M1hGZzRwbzZySFJDM1BIbnk4UlJ1Z0JYdUswOF8xb2trNlFvR002cnE3bVJkQW93N2wyZm9xUGVlZEJFY012WXFnU2hSOUNfcEw0OUt4QUV0dWk5ZnRqbHYxLVYwT1N1dFN5cGg1dEtmU0Fud1o5bXgzUV9GakwtWUsxUEZCTzQ5T1BOa1hRLVJxZ0JVMDEyLXh3X3dCajZ1QjRSWG04SEJZanBwdWpiemJQSkUxaVdFLWw2OFBPVHVubEQxakNScnFldzRuRUVtVDlsNm85d3B3MWV5UUIxVVNycmlKU3B4UmhXVDhwaHNuUFh0NXNqX3RWb1JvNjEyTWktM0tqQXNJZWRWZy13dE9Lb0FKZW5qazEzOWNZNzk3T1RtNG4tVGxQY00ycnN0NFRLOXExNEJJMjZiN2xiRmZjLWdvbjB5X3lfZWhsUkhsRGJLXzhBTUFydDM4NE5UWDVVcXBMU3BDNDBfYWNNMXY3OXNlNWZLVHFyVlB0bnkxLS1KM1VVNzQzXzUxTkhEUDc5YzFvZE40bFZNSFdKbUM5eTBuY2czR29uOGFKLU9MUTdsbUtQQUp4RUR2MUpZTUhiMDYyWFdFMVN2dy1rbklCb2d5em5oSllhMEUtUFg4YWZlTmhPLWhwMnM4WlVpWFpIckpoSkltTGFiT2MzNWdmYXJYdzVCeHdza2NhZkZKQlA4bDlvYkdhWnZlWEl3X3NNUF9IdzRlZWVIdkNkOW45X3B1Z3VkWlE5WmhsTE81eUM4OFdYbjh0VTNkUDJ5Nl9VRmlTcHhMRjE1bzNOWWdN0gG4BUFVX3lxTFBpeXBYQ1M2cXd6Z3NaQUFWZGo1ZDZOWWVPUHBYaEpwNW11NDBCXzJHUi1BUkRQbktadE14dVdNMEVqOWUzQzdESGdWVXFta3V1eG9kcDByNVM2YWVRYXFxLVdSWGZWbkpXRUhfOEdqTDhDOGVXRUFpeHhNeHV3Y0xoYW93Q3RGODBnSVE1ajJncnBlZWpuX3J4TGJrOXpaRUxPRGxFUVo1WjF5cXNGYkZ4LUdMSzVINWJTVDNNQXhTR2FXX0xoVXN1dnFmQWI2TG5FdU01OFVuY2pGNUhEVlZwazRZUVVlWjBKdWdXbGFBcHM5YVl0NjFxNnB0UEJ5UUNac0lWV0NhZmFDUG54ZzVldnhibnJaM2J4UUVTbnRDSnplck1ka0k1LTZoNmIyWkllMS1mNk1RTzZvdWFmbHRzT3gtaGVPLVVMYVE0MXYzbFZOa01tTHlDQTFIMkk0QktoMEVIcnV4aWJRUTQ1MWVrU0t4ZUVkOFVVdjZpdWFUNHBUMHpJSE80dkFmVHl6Q0k3ZkVqZmR4R1VQUUtwUk0tXzltWWs2eGhLb3gxcUpzSktkT2FxeXdFTjdoM1RsNjF1MmhXREItYkdmSW5BOGpHaDFHMkNjUVZWWXRPSDRMSmo4cG90OXNwb0R6RmdQYmhSQzJETGdwdlctRVRtZ2dRNjRGd2gzeG5iWGc0WkJiTUxyR0VfdGNSdndGV0hZVVNrajhPMlpDbU1EMUNNUHBHMVd3UmRIOHctVWNwMUlnZlYtTWtoWkxYSHN5UzN2OUJKclZkRTNnRll6Ty0tQ0M3SGNKdFVoWW9nX2hTMnotVDdTTTdSNnFuOU1lc3ZNcUJ1RTNlWktwaXVSaGdQN0N2a2Rtam50cjRlY2tGeHowR0tuMmNqX1lsRXhVYVVwT1BIcXU3YXRBdA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MYVlpaEhRYU1PcklNSkFTd0RjUXd2T3EtYTJzRW80YklGaldGbWtVc0ZrS1MyazkyOEQ1NGo3UGxZSzcxZ3YxZzFMMm83MDIy0gG4BUFVX3lxTFBpeXBYQ1M2cXd6Z3NaQUFWZGo1ZDZOWWVPUHBYaEpwNW11NDBCXzJHUi1BUkRQbktadE14dVdNMEVqOWUzQzdESGdWVXFta3V1eG9kcDByNVM2YWVRYXFxLVdSWGZWbkpXRUhfOEdqTDhDOGVXRUFpeHhNeHV3Y0xoYW93Q3RGODBnSVE1ajJncnBlZWpuX3J4TGJrOXpaRUxPRGxFUVo1WjF5cXNGYkZ4LUdMSzVINWJTVDNNQXhTR2FXX0xoVXN1dnFmQWI2TG5FdU01OFVuY2pGNUhEVlZwazRZUVVlWjBKdWdXbGFBcHM5YVl0NjFxNnB0UEJ5UUNac0lWV0NhZmFDUG54ZzVldnhibnJaM2J4UUVTbnRDSnplck1ka0k1LTZoNmIyWkllMS1mNk1RTzZvdWFmbHRzT3gtaGVPLVVMYVE0MXYzbFZOa01tTHlDQTFIMkk0QktoMEVIcnV4aWJRUTQ1MWVrU0t4ZUVkOFVVdjZpdWFUNHBUMHpJSE80dkFmVHl6Q0k3ZkVqZmR4R1VQUUtwUk0tXzltWWs2eGhLb3gxcUpzSktkT2FxeXdFTjdoM1RsNjF1MmhXREItYkdmSW5BOGpHaDFHMkNjUVZWWXRPSDRMSmo4cG90OXNwb0R6RmdQYmhSQzJETGdwdlctRVRtZ2dRNjRGd2gzeG5iWGc0WkJiTUxyR0VfdGNSdndGV0hZVVNrajhPMlpDbU1EMUNNUHBHMVd3UmRIOHctVWNwMUlnZlYtTWtoWkxYSHN5UzN2OUJKclZkRTNnRll6Ty0tQ0M3SGNKdFVoWW9nX2hTMnotVDdTTTdSNnFuOU1lc3ZNcUJ1RTNlWktwaXVSaGdQN0N2a2Rtam50cjRlY2tGeHowR0tuMmNqX1lsRXhVYVVwT1BIcXU3YXRBdA?oc=5",
      "source": "FilGoal",
      "time": "2026-12-30T21:31:00.000Z",
-     "seen": "2026-12-30T22:23:23.999Z"
+     "seen": "2026-12-31T03:24:19.435Z"
     },
     {
      "title": "المصرى البورسعيدى: لم نحسم موقفنا من المشاركة فى السوبر ونطالب بالعدالة",
