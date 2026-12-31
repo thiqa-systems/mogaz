@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:24:19.435Z",
+ "updated": "2026-12-31T03:34:19.740Z",
  "minute": [
   "شهدت الأسواق المصرية استقرارًا في أسعار الدولار والذهب مع نهاية عام 2026، وسط توقعات بارتفاع أسعار العقارات في عام 2027 نتيجة زيادة التكاليف.",
   "أعلنت القليوبية حالة الطوارئ بالمستشفيات ونشر سيارات الإسعاف قرب الكنائس والميادين تزامناً مع الاستعدادات لليلة رأس السنة.",
@@ -12,8 +12,8 @@
   "model": "gemini-3.6-flash",
   "key": 1,
   "impacts": 7,
-  "error": "bad JSON: Unexpected end of JSON input",
-  "errorAt": "2026-12-31T03:24:19.435Z"
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: The operation was aborted due to timeout; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: The operation was aborted due to timeout; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-31T03:34:19.740Z"
  },
  "markets": [
   {
@@ -146,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0601,
-   "change": -0.27,
-   "asOf": "2026-12-31T03:24:45.000Z",
+   "value": 1.06,
+   "change": -0.28,
+   "asOf": "2026-12-31T03:36:46.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -178,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 50805,
-   "change": 5.77,
-   "asOf": "2026-12-31T03:24:56.000Z",
+   "value": 50952,
+   "change": 6.08,
+   "asOf": "2026-12-31T03:37:29.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1913,7 +1913,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-31T03:04:19.569Z",
+  "at": "2026-12-31T03:34:19.740Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2816,7 +2816,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-31T03:04:19.569Z",
+   "at": "2026-12-31T03:34:19.740Z",
    "arabic": 52,
    "total": 204,
    "errors": []
@@ -2827,6 +2827,20 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "لمنع وجود إعاقة لحركة المواطنين.. رئيس حي غرب الإسكندرية يتابع ميدانيًا جهود التعامل مع مياه الأمطار",
+     "url": "https://www.cairo24.com/2557001",
+     "source": "القاهرة 24",
+     "time": "2026-12-31T04:32:37.000Z",
+     "seen": "2026-12-31T03:34:19.740Z"
+    },
+    {
+     "title": "اعترافات نصاب الهرم تكشف حيلته للاستيلاء على أموال بالترويج للقطع الأثرية",
+     "url": "https://www.vetogate.com/5802344",
+     "source": "فيتو",
+     "time": "2026-12-31T04:24:38.000Z",
+     "seen": "2026-12-31T03:34:19.740Z"
+    },
     {
      "title": "حالة الطقس الآن، الأرصاد تحذر سكان جنوب الصعيد والبحر الأحمر من أمطار وشيكة",
      "url": "https://www.vetogate.com/5802403",
@@ -2849,13 +2863,6 @@
      "seen": "2026-12-31T03:24:19.435Z"
     },
     {
-     "title": "التحالف: اعتراض وتدمير صاروخ باليستي أطلقته مليشيا الحوثي تجاه منطقة الرياض",
-     "url": "https://www.vetogate.com/5802401",
-     "source": "فيتو",
-     "time": "2026-12-31T04:02:38.000Z",
-     "seen": "2026-12-31T03:04:19.569Z"
-    },
-    {
      "title": "أديب الشباب.. محمد خضير يشارك في معرض القاهرة بكتاب عن إحسان عبد القدوس",
      "url": "https://www.cairo24.com/2557019",
      "source": "القاهرة 24",
@@ -2863,18 +2870,25 @@
      "seen": "2026-12-31T03:14:19.510Z"
     },
     {
-     "title": "محافظ الأقصر يوجه بتسريع تقنين أراضي الدولة وتذليل عقبات المواطنين",
-     "url": "https://www.cairo24.com/2556957",
-     "source": "القاهرة 24",
-     "time": "2026-12-31T03:55:15.000Z",
-     "seen": "2026-12-31T03:14:19.510Z"
+     "title": "ترامب يوقع أمراً تنفيذياً بحظر تحويل الأموال من الولايات المتحدة إلى الصومال",
+     "url": "https://www.elbalad.news/7238278",
+     "source": "صدى البلد",
+     "time": "2026-12-31T03:31:27.000Z",
+     "seen": "2026-12-31T03:34:19.740Z"
     },
     {
-     "title": "كواليس اجتماع اتحاد الكرة مع أندية السوبر المصري وسبب اعتراض بيراميدز",
-     "url": "https://www.elbalad.news/7238258",
+     "title": "آلاف رجال الشرطة .. نيويورك ترفع درجة الاستعداد الأمني في تايمز سكوير ليلة رأس السنة",
+     "url": "https://www.elbalad.news/7238246",
      "source": "صدى البلد",
-     "time": "2026-12-31T03:09:00.000Z",
-     "seen": "2026-12-31T03:14:19.510Z"
+     "time": "2026-12-31T03:30:35.000Z",
+     "seen": "2026-12-31T03:34:19.740Z"
+    },
+    {
+     "title": "مجدي عبدالغني: نشعر أحيانًا بانتماءات الحكام.. والأخطاء واردة لأنهم بشر",
+     "url": "https://www.elbalad.news/7238171",
+     "source": "صدى البلد",
+     "time": "2026-12-31T03:30:00.000Z",
+     "seen": "2026-12-31T03:34:19.740Z"
     },
     {
      "title": "اعتبارًا من اليوم.. مدبولي يدمج معهدين صحيين بالقوات المسلحة ويحدد مصير الطلاب والخريجين",
@@ -2882,20 +2896,6 @@
      "source": "الوطن اليوم",
      "time": "2026-12-31T03:07:32.000Z",
      "seen": "2026-12-31T03:24:19.435Z"
-    },
-    {
-     "title": "شبانة: الأهلي يبدأ إجراءات تسجيل علامة «النادي التاريخي» السبت",
-     "url": "https://www.elbalad.news/7238173",
-     "source": "صدى البلد",
-     "time": "2026-12-31T03:05:00.000Z",
-     "seen": "2026-12-31T03:14:19.510Z"
-    },
-    {
-     "title": "دعاء استقبال العام الجديد 2027.. أدعية للرزق والستر وراحة البال وتحقيق الأمنيات",
-     "url": "https://www.elbalad.news/7238217",
-     "source": "صدى البلد",
-     "time": "2026-12-31T03:00:00.000Z",
-     "seen": "2026-12-31T03:04:19.569Z"
     },
     {
      "title": "أول بيان من الداخلية بشأن واقعة \"فتاة أبويا لواء\" وسائق أوبر في مدينة نصر",
@@ -3052,10 +3052,10 @@
     },
     {
      "title": "«المشروعات الكبرى» تصبح واقعا حياتيا..من «سكن لكل المصريين» إلى «الإسكان الاجتماعى».. قراءة فى حصاد العام",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYQzNZa3NzX0I2U3FoNkdSNUY1VGdCNnNrQ3dfNFJsYVBueGI4ZUFLOV9Ba1k2OEtJYTc5YUM2ZUdTVFl1UHp2REF5UU5WWWZ3clFWQklfUEMzRUl0NFE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXbkwxa2ZsOHh1TG41SWpLMXhpc1JhZzhXRDlrWHdmNFVPWjRjdUhFY2NmLWlLdXpvUHRPa2hEVm9HZEFLX05lMWxoNmNVc1BoWjJ6SUJHMzdHbjE0Ulow?oc=5",
      "source": "بوابة الأهرام",
      "time": "2026-12-30T21:57:38.000Z",
-     "seen": "2026-12-31T03:24:19.435Z"
+     "seen": "2026-12-31T03:34:19.740Z"
     },
     {
      "title": "مهلة 14 يومًا لإنهاء التصالح في مخالفات البناء بكرداسة وتحذير بقطع المرافق",
@@ -3241,20 +3241,20 @@
      "impact": "تساعد متابعة توضيحات شركة غاز مصر المواطنين على الوقوف على أسباب حادث المرج واشتراطات السلامة المنزلية."
     },
     {
+     "title": "شقق سكن لكل المصريين 8 في بورسعيد 2027.. شروط الحجز وآخر موعد للتقديم ومقدم جدية الحجز",
+     "url": "https://www.dostor.org/5830444",
+     "source": "جريدة الدستور",
+     "time": "2026-12-30T19:34:00.000Z",
+     "seen": "2026-12-31T00:34:19.681Z",
+     "impact": "تهتم الفئات الراغبة في الحصول على مسكن مدعوم بمعرفة شروط ومواعيد حجز شقق سكن لكل المصريين 8 ببورسعيد."
+    },
+    {
      "title": "جلال الشيخ: أسعار العقارات مرشحة للارتفاع في 2027 بفعل زيادة تكاليف البناء والوقود",
      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQZ1VqVDlPOHJfdF9iWkh6Y2I2eDdKQlNncFVzRjUyMjg1SE5NWmdoMGJkNmw3WWV0YnA2ZjlhdlJFRVR1VDBLQnJJc1ZZMUZEd3M5REdRNXNhRnV1SlBOaHo2cmkyRFBaczhpOHFoeDQwdlJMcFQ2djNwdzJZckJnVXh6VlJuM21CR0tCaHZqTzkxM0JxVnQtNmpKdzNza3Y5emZJeWhlWXIxc0Fja0dvT1lPbFFwQjRubnZxVUZlazR6MXpJUHJULUxRTUhaNTdWZFJGWjJFaGN0VUZLOEVyMHFUUUN2ZTRtd00wdWlncFlURmlrazV6NTh0RHNVNzZRa1ZSRmoyczR2eG5yY1dQOUxDbUJCakdrOVIySXAwbnZ5OEp5ZncxMXJlR2dVMGlIdHBhVjhVc3U5dzFOR1dmY3BBLW84bE5Y?oc=5",
      "source": "بروبرتي بلس",
      "time": "2026-12-30T19:26:59.000Z",
      "seen": "2026-12-30T19:33:23.360Z",
      "impact": "تفيد توقعات زيادة أسعار العقارات في 2027 المشترين والمستثمرين للتخطيط لميزانيات العقارات قبل بدء ارتفاع التكاليف."
-    },
-    {
-     "title": "شقق سكن لكل المصريين 8 في بورسعيد 2027.. شروط الحجز وآخر موعد للتقديم ومقدم جدية الحجز",
-     "url": "https://www.dostor.org/5830444",
-     "source": "جريدة الدستور",
-     "time": "2026-12-30T19:14:00.000Z",
-     "seen": "2026-12-31T00:34:19.681Z",
-     "impact": "تهتم الفئات الراغبة في الحصول على مسكن مدعوم بمعرفة شروط ومواعيد حجز شقق سكن لكل المصريين 8 ببورسعيد."
     },
     {
      "title": "حيطان بتطير وناس بتقع على الأرض.. القصة الكاملة لحادث انفجار عقار بالمرج وإصابة 6 أشخاص",
@@ -3346,6 +3346,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "السودان: مسيّرات تستهدف فندقا شرق البلاد وتوقع قتيلا وعددا من الجرحى",
+     "url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261231-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%81%D9%86%D8%AF%D9%82-%D8%A7%D9%84%D8%B1%D8%A8%D9%88%D8%A9-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%B1%D9%81-%D9%85%D9%82%D8%AA%D9%84-%D9%85%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D9%85%D8%B9-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7",
+     "source": "فرانس 24",
+     "time": "2026-12-31T03:23:47.000Z",
+     "seen": "2026-12-31T03:34:19.740Z"
+    },
+    {
      "title": "\"استباحوا الأمّة يا أبي\".. ابنه صدام حسين تنشر فيديو بالذكرى العشرين لمقتله",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/31/raghad-saddam-hussien-video-anniversary-death",
      "source": "CNN بالعربية",
@@ -3393,14 +3400,6 @@
      "source": "فرانس 24",
      "time": "2026-12-31T00:31:49.000Z",
      "seen": "2026-12-31T00:34:19.681Z"
-    },
-    {
-     "title": "هجمات إلكترونية متصاعدة تدفع مصارف عالمية إلى تشديد إجراءات الأمن السيبراني",
-     "url": "https://www.france24.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/20261231-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D8%B5%D8%A7%D8%B1%D9%81-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9",
-     "source": "فرانس 24",
-     "time": "2026-12-31T00:19:45.000Z",
-     "seen": "2026-12-31T00:24:19.629Z",
-     "impact": "يشير لمتعاملي البنوك إلى إمكانية تحديث إجراءات الأمان والحماية لحساباتهم المصرفية الإلكترونية."
     },
     {
      "title": "من أحلام العقارات إلى \"متلازمة هافانا\".. لهذا يريد ترمب إخضاع كوبا",
@@ -3452,6 +3451,13 @@
    "title": "تكنولوجيا",
    "items": [
     {
+     "title": "تحذير أميركي من اختراق أنظمة تشفير عبر الذكاء الاصطناعي",
+     "url": "https://www.skynewsarabia.com/technology/1914747-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D8%A3%D9%86%D8%B8%D9%85%D8%A9-%D8%AA%D8%B4%D9%81%D9%8A%D8%B1-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-31T03:27:46.000Z",
+     "seen": "2026-12-31T03:34:19.740Z"
+    },
+    {
      "title": "أمريكا تحدد خوارزميات التشفير المطلوب استبدالها أولًا | مواعيد جديدة",
      "url": "https://arabhardware.net/news/nist-post-quantum-migration-priorities",
      "source": "عرب هاردوير",
@@ -3483,7 +3489,7 @@
      "title": "تحذير روسي لماسك.. أقمار \"ستارلينك\" قد تصبح أهدافا",
      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPSldHb1JwRWcxenk0Ul9GTmJibVdVWlVOc0g0engxbDBQbTVLY3F0dGVWZlhGTlVYaTIxNlF1akRseTYxTXRyUXpmQXBfVENYRDNudExmdWNyWS1XTmk1NWRaQTVPWTJZaVVSb00yX2w1Z3FXSDJWc2pueV82NmpVbTd4UHJXRkw0LTVJblg5RTQtZGZVQXptbDVKOVZYN1ZqdEN3cHFHaXNCNHI4R3ZvSlZyWEEyWnVPSng4cHF5cG9kNW5iZmFIeDFubDVkY01iWXlWMTlmZGRWSlduSGxqeXVLaU5OTFluX0ZoR1RHOGxpTHF1SDZCOWY3aTBUQWJwX0xnUDdEcWNLR2FNM00yWkRBNzZvLS13M3ZnVWkzZHV3RHVNTXY2WTZHS0t4U0QwNEFOSDRHNkEwLWlCaEVpcE1jNk4zQmNzWnFITXhDNlBiNU5mUU9IUV9yUmZPSHd0M3QwV3E4TVYyRFpnbEU3R05wXzV2UDhwdV9Za0ZGNGU2T2JQZUtB0gGMA0FVX3lxTE12QlBXZzJwdHRnZkRwUjhWNWo5eXIyMXVPd2sxbkU5VjE1U3lhcC1FN2pNVzY2RVRuLWZNWTUyS0JSTTRGcV9EbTJmQVNWbGtjRGlZbjFSNldUUXFrTHZZSUNTd2NSa09oR0NpUnBhbjNzMFF6ZFZHUUpacjhZSjZPVlZHQjFvTjNjZU8tYzlLTXNMdDhUV0xPckxKQXZwZU5iZ0txRnlzbzVkcDh4eS1RN0ZvRkFEMWtlRl8yNFBqZktKSWk3RHhIOUpVVmFlb19iRWl4Uk1wb1ZTM3VxeEdBXzBMSGcwQlhpOVNBWXBreE5uSTZYUExmUS1sLWtVendkYUJ1NUhTLXlLNzFWY0JzRHVxNzdqS3lxcG5RMWdITlFrSk1ONXNhdmF1RU1XM3lZQnhPX1d6d2dZcnNVZXJWRDVHNTRpX3JQMy11SmoyUEVJODFnMUVrQ2hiMVpqYVpOMTllQXUwMGM3cXJYR2NYbXpIVU1ESGpSWlZfa3pfZWZhckhGaGQwSWtnWQ?oc=5",
      "source": "سكاي نيوز عربية",
-     "time": "2026-12-30T21:21:07.000Z",
+     "time": "2026-12-30T21:21:43.000Z",
      "seen": "2026-12-30T21:33:23.710Z"
     },
     {
@@ -3527,13 +3533,6 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-30T19:09:48.000Z",
      "seen": "2026-12-30T22:53:23.406Z"
-    },
-    {
-     "title": "آيزنكوت: أهداف الحرب المستمرة على جبهات متعددة لم تتحقق بعد",
-     "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNOHh5VlQ0c3QxYUVKb3lONTRuVDF1dl8wdkFXRnJHNnhFZDBneTJSVVZjZ0NDWUxFSm5QQlpiSnlJRW5OVVA3c3c5TjMtMlRLR2phT2JLU05YeEc3NG5MbGRSTDJOUml1SkNBaEdaMVFUY2VPV0gtNnB5SGlJTXhrdXhKbWRnY2hZcHVKa0R2SGswenRPQkxwNHVYOWZTODE1Skc5anRmbUVWZElrV0kydURmc2ticDNfWjBxUWM0d2JleXE3dmVXM2lxeGpRQU1Bb0FtdVlpUFlEdlRxUF9pNHgyTXFqZXdUVGI1MlR3MnhRZFBDN1g0WE1QWWtjeGRTRzZJM3FEVHZzVFFfUVdEbm9Kcmlrak5mV01NMS1tRmUtSnNjamVQTFpmc1JzX3Vna3E5czRyOGdGV2xxMWpNbXplVWNtbURCZkY4blpCNUMwX0gxdzdERzFqMWJVWUNCSGFlZnFYUXBiOXlBQ1VidXdFUnQzcVN6NTdLbUtHeVFhZWd1cUhRRU5IMzktZWxUNGEwT2lGMXVOWVdtdmF0VXF5Uk85NUXSAawDQVVfeXFMTUt6R1BEa3dfTzZHcEJ4YWZsS2c4V3h5ekMzY0ZfX2c3dmlBQlF0UTdXcFpxUDJpbkVjak8xLXlKbVRPR0pIX2FrSDU0bk9pVG9RaG5FS3YtX2ZFTEZBZ2tWRi1LUTdQbDM5Rmh4QXRLOHNycmdnZmszZVFxcGVYSDE3OTN5aWpTX2N4ZS1lZWtaaWx6V204TzlncnNoNEprUDNPSzlFRFRGZTFXYmE1Vjc0Ykc2OS1ZRjM0NUFWak9PTGxWNllScGdCcVdYRlAzUWN6dTdJTkFBcV9jM2pTVlJhcUFFRGo0VkhRSkt2T0JDRGxJQkFaMkNFMnJBUVU3UGFjdUlTRDR0N3psZ01pTVRJZlZFVzl6cnFSLWRMQVVmaTdBenFlMENrcEstZGpXMHYwUEJKSTlSTC1zSndUYXNnWGo2UVNLLXhvVkFEaWM5VzZkR0xHay15SXpWLUxwMjJrbjdTeGhhZ3dfT3dpbmNmRzFVQXhJR3EzZFhQRzU2dEJKUElhUTRyV0tyenFJNVQzNjI5czdnRnhhZDZleXRiNkFmLTNwN3ZZdTk?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-30T18:46:54.000Z",
-     "seen": "2026-12-30T23:54:19.981Z"
     },
     {
      "title": "حزب الله ينفي وجود أسلحة في حافلة استهدفتها إسرائيل شمال لبنان والجيش اللبناني يعلن نتائج الكشف الأولي",
