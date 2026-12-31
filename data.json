@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:54:19.947Z",
+ "updated": "2026-12-31T04:04:19.508Z",
  "minute": [
   "ارتفعت أسعار النفط العالمية بنسبة 2% ليسجل خام برنت 86.33 دولاراً للبرميل وسط توترات جيوسياسية وتكهنات بشأن ضربة أمريكية لإيران.",
   "استقرت أسعار الذهب محلياً في مصر عند 5570 جنيهاً لعيار 21، بعد تراجعها بنحو 26.3% عن ذروتها التاريخية السابقة.",
@@ -11,7 +11,9 @@
   "at": "2026-12-31T03:44:19.929Z",
   "model": "gemini-3.8-flash",
   "key": 5,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: The operation was aborted due to timeout; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: The operation was aborted due to timeout; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-31T04:04:19.508Z"
  },
  "markets": [
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0594,
-   "change": -0.33,
-   "asOf": "2026-12-31T03:53:41.000Z",
+   "value": 1.0595,
+   "change": -0.32,
+   "asOf": "2026-12-31T04:06:41.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 51031,
-   "change": 6.24,
-   "asOf": "2026-12-31T03:54:18.000Z",
+   "value": 51230,
+   "change": 6.66,
+   "asOf": "2026-12-31T04:06:50.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1911,7 +1913,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-31T03:34:19.740Z",
+  "at": "2026-12-31T04:04:19.508Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2802,19 +2804,19 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-31T01:56:53.929Z",
+   "at": "2026-12-31T04:06:54.605Z",
    "articles": 2,
    "items": 4,
    "changed": 0
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-31T01:56:56.861Z",
+   "at": "2026-12-31T04:06:57.910Z",
    "headlines": 8
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-31T03:34:19.740Z",
+   "at": "2026-12-31T04:04:19.508Z",
    "arabic": 52,
    "total": 204,
    "errors": []
@@ -2825,6 +2827,20 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "زلزال بقوة 6،8 درجات يضرب منطقة جنوب جزيرة جاوة الإندونيسية",
+     "url": "https://www.vetogate.com/5802409",
+     "source": "فيتو",
+     "time": "2026-12-31T05:03:00.000Z",
+     "seen": "2026-12-31T04:04:19.508Z"
+    },
+    {
+     "title": "اليوم، نظر رد المحكمة في محاكمة مرتضى منصور بتهمة سب وقذف الفنانة إلهام شاهين ودان آدم",
+     "url": "https://www.vetogate.com/5802172",
+     "source": "فيتو",
+     "time": "2026-12-31T05:00:12.000Z",
+     "seen": "2026-12-31T04:04:19.508Z"
+    },
     {
      "title": "استعدادًا لرأس السنة.. انتشار أمني وحملات مرورية مكثفة بمحيط الكنائس وشوارع المنوفية",
      "url": "https://www.cairo24.com/2556807",
@@ -2838,21 +2854,6 @@
      "source": "فيتو",
      "time": "2026-12-31T04:49:10.000Z",
      "seen": "2026-12-31T03:54:19.947Z"
-    },
-    {
-     "title": "ترامب يوقع أمرا تنفيذيا يحظر تحويل أموال من أمريكا أو عبرها إلى الصومال",
-     "url": "https://www.vetogate.com/5802406",
-     "source": "فيتو",
-     "time": "2026-12-31T04:42:11.000Z",
-     "seen": "2026-12-31T03:44:19.929Z"
-    },
-    {
-     "title": "ارتفاع أسعار النفط 2 % بعد عزم ترامب ضرب إيران وبرنت يسجل 86.33 دولار للبرميل",
-     "url": "https://www.vetogate.com/5802404",
-     "source": "فيتو",
-     "time": "2026-12-31T04:34:56.000Z",
-     "seen": "2026-12-31T03:44:19.929Z",
-     "impact": "يؤثر صعود أسعار النفط العالمية على تكاليف استيراد الطاقة وفاتورة الوقود والإنتاج في مصر."
     },
     {
      "title": "لمنع وجود إعاقة لحركة المواطنين.. رئيس حي غرب الإسكندرية يتابع ميدانيًا جهود التعامل مع مياه الأمطار",
@@ -2871,25 +2872,32 @@
      "impact": "يطمئن رفع درجة الاستعداد بمستشفيات القليوبية المواطنين بشأن توافر الخدمات الصحية الطارئة خلال احتفالات رأس السنة والأعياد."
     },
     {
-     "title": "ترامب يوقع أمراً تنفيذياً بحظر تحويل الأموال من الولايات المتحدة إلى الصومال",
-     "url": "https://www.elbalad.news/7238278",
+     "title": "ترامب يوقع تشريعًا يحظر دخول السيارات الصينية إلى الولايات المتحدة حتى عام 2042",
+     "url": "https://www.elbalad.news/7238279",
      "source": "صدى البلد",
-     "time": "2026-12-31T03:31:27.000Z",
-     "seen": "2026-12-31T03:34:19.740Z"
+     "time": "2026-12-31T04:03:48.000Z",
+     "seen": "2026-12-31T04:04:19.508Z"
     },
     {
-     "title": "آلاف رجال الشرطة .. نيويورك ترفع درجة الاستعداد الأمني في تايمز سكوير ليلة رأس السنة",
-     "url": "https://www.elbalad.news/7238246",
+     "title": "زلزال بقوة 6.1 درجات يضرب جنوب جزيرة جاوة الإندونيسية",
+     "url": "https://www.elbalad.news/7238282",
      "source": "صدى البلد",
-     "time": "2026-12-31T03:30:35.000Z",
-     "seen": "2026-12-31T03:34:19.740Z"
+     "time": "2026-12-31T04:03:27.000Z",
+     "seen": "2026-12-31T04:04:19.508Z"
     },
     {
-     "title": "مجدي عبدالغني: نشعر أحيانًا بانتماءات الحكام.. والأخطاء واردة لأنهم بشر",
-     "url": "https://www.elbalad.news/7238171",
+     "title": "مواعيد مباريات اليوم الخميس 31 ديسمبر 2026 والقنوات الناقلة.. مواجهات قوية في الدوري السعودي وكأس مصر",
+     "url": "https://www.elbalad.news/7238259",
      "source": "صدى البلد",
-     "time": "2026-12-31T03:30:00.000Z",
-     "seen": "2026-12-31T03:34:19.740Z"
+     "time": "2026-12-31T04:01:00.000Z",
+     "seen": "2026-12-31T04:04:19.508Z"
+    },
+    {
+     "title": "اجتماع مجلس الوزراء الأسبوعي برئاسة «مدبولي» | ألبومات",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yMkdPZkdCaHJLbW9XVTd1cEVmZ3hUb3h3WmhuQ0liX0RwUXdiYTVmR3BZWmMyalg3TDI3UnNMRnMyajI5S1IybW5fbTIzbUo4a0NUcERn?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-31T03:53:25.000Z",
+     "seen": "2026-12-31T04:04:19.508Z"
     },
     {
      "title": "اعتبارًا من اليوم.. مدبولي يدمج معهدين صحيين بالقوات المسلحة ويحدد مصير الطلاب والخريجين",
@@ -2918,13 +2926,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-30T22:00:00.000Z",
      "seen": "2026-12-31T00:24:19.629Z"
-    },
-    {
-     "title": "«الصحة»: ظهور متحور جديد لكورونا لا يعنى بداية جائحة أخرى",
-     "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOdnlINl9pZnd6bTVzbklOY2FUVnppSUU4VExYYWJQaVZFNzAwRXBfdWtxTml4UEVJbU03ZVJhcF9sdGdmVk11WEdHVFhKRlRLVmJqNDUzX1p5Q0xFOGtSTlU0V3Z6ZklPTEhJVzRHdE9XSUUwcVBlR0VyU0lacnlaVm92RGQtRG12RkdSczRHMHg1TkJxMS0zMnNqRlZ2dDNHLUZOUkRrb3JlLUFGWEs3WTBBSzhqZktycEJ3TnJMeHh4Tl8zNThhYUtTcXE5SW1BTWR6bVRVOU9kalJMcjlOcTd6QXNpVVY3ZjJuMXFzbDc2eTEtcGpQaWs3VEgzUG85TzgzemxvZXM0SkJhTEtXa0NxZGx0Snl3QjVadVJQZTVURUE4azBXV2NxZHRRSXBGRkk5c3lrbTRFS0FieU54eGpaeVczRU9KZXBoSnlMM3kwU2hyMEpPdzY1ZWlta2wtNDdpc2JiNHV6SzVqeTl2bnYzM1JTVXBCNDdhU01WUnMteTR6SVhSeGdKN1hqa2dXRjFSQnBkcUNBMWktN1g3dzduQVRkcm1qXzJYNnlwVzZaVUxubDdnV0VNX3NocFFKVEE3TEF2Zm05d0ZtMTd5SThnay1FN3pMQnZTR0ZJY9IB2gNBVV95cUxQT0x5U3BadWZGOWY3dkkyb28wcGdjeXJGRGI1UHpldTFtbDNlRW1ZN2hHQWExel92eVQxazNyT2xoWWV0Y0NXb1ZkRUNicHV0N1BwVG9ZWDRqWlRkTk03ZzJSMVhUa2laV2hJMFV4OEVZMkUtZnh1cTI1S294Y2xEeDZOT0EtNnNnSE1SdjEwZ09JQ3ZxaTktaGNNUk5QRk92MGpTd0JPLWd0dEtMZ2ZjQkVSeVUxbUFtMlZRNk4zU0RuQTJJMHFtaXZYMzdVTTRYdWJMQWh1MnNpdkFmcTdLRmlDY0hFWjhoNnpSUXBMUTJ2cVRmVzhFaGd4TkV6dV9EcE44VDNIaVhUQU03emdFT0RJR09uU2NNb2s4eXpiMEZjckpWb21STUtYbXJYNE5kWW0ySTRrNEgwMk92TE8tSnQ3bDlGUXNPcHZlR1hScHo3WTJRVzlWUi1JbDBCTF9XeFU0SlgtV2JMclpuS0JRQXhEZEdSbW1hbEEzYUNrOTdvS0VCVjZyZVhURzBWT3RkM1R0ckdmQjBrOTdETHQwWDdJTzdoWURhR1BDdjhIVTY2LThvX2dTLXh4YVV3WlFvSnVoUVdKUGtaWm0wVUNxc0tSSkpQMUw2VkE?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-30T21:22:00.000Z",
-     "seen": "2026-12-31T03:04:19.569Z"
     }
    ]
   },
@@ -2932,6 +2933,20 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "مواعيد اجتماعات الفيدرالي الأمريكي 2027.. 7 محطات تحسم مصير الفائدة والدولار والذهب",
+     "url": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxOejNNbHN2V29MUEtRcFBpMm82SXJOX3ltTXdGd2hfenFySFpIaUpnZVp4M2RsUmFJUm1PMG04enlnUm1rcnV6QUkyWE1UcTBObUVFODZoU3RIb2NGTkNqbjJidS1xWk12RkZneUNab3hSbU9NQWFkQmNiejR2YmNIZk1lVU5DeHd1MVh5N3BjelBtdWc5RXVQdEZvUktzNExDOHpDUGRnS05yZzY3aWFieW4zNGFocTRxZzlMWTRIWDZPMWltUjRxajJBNzU0WmRXaEVDR1M1MHloVDFYN0pZZUIwS0RGOE12anF6REt2SUJqeVlKdGVrQ3FoOVhDZHdVVU9Ed1kzU1BfZ1RNcjhUNnRFaGZEM19OM2d1WHBpS2ZRZEx5TnhYYmMzeEJMUjgxanNCLUt6Q3JGalBaUFdLOW92TzZLQnF5T3hlekxRUVVvcl81WFFkeWxmWXdRd253WmRaRWIxUEtZZ0JJYVAwV3BQMmM4V2kteDUxUjlVMndsaEk1RE9CZU9VZnMyT1hpRkZ3N2RRSm1ITHU2bjdKZXdUM0NEUy1wUnBCYW5YSEctQm9rbFBtRzd3NUxzRWVkQ1FlY3FhejBEeWpXcUNON25OMktYNnN5NWEtUnBaX0ZRNXRQcFVleTF1V21SSGM1T3BsYzlWUk1OTjJUTkNIbjRiVW5RQ0Nod0RsNTNfcVRqVEtpVmtETk5KMUIwc3Bka3dEUWplMlQ1X0p5bVloY2hIbU9WLXY3bUphZE9tZ1I3MVRmTGZSQXgwY1BET0xwenF2VkVoQk5wTWtibVI0TkNQdDAtUW5FMUYybDFZaw?oc=5",
+     "source": "مبتدا",
+     "time": "2026-12-31T04:00:18.000Z",
+     "seen": "2026-12-31T04:04:19.508Z"
+    },
+    {
+     "title": "اعرف بقى بكام.. سعر الدولار اليوم 31 ديسمبر 2026 في البنوك",
+     "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNRTExbW91WlN2MjhPRWNiODF1MGx1TWJaYmgyVHFDQkNzZnhVdDRROWhFNFVkMVZHbExObl8tajBnRG9fRXdLZEY2RlZabDRUcm02Qkh1aktTNkNPV2lfckN4VGlWNWQzNDZmczdWb0tMN2Zvd2xLU3AyQlRYR0hzLUZNU2RDSEpNWnRIVUxsZ19JY0tuRzdJWXo1WFFnWElnenNkLXplSDNtNzVSbWZYTDRrMTBwbnpvak9vSzBiaXpvVUJKTTVEZlZjbU9tNXh0RzY3VXQ4MXd5UVVQVzljVmRsN1F1YWNSc0JUNEw5YXlRbTkyNG5jZl9ycnpRWXdibk9vV0dhTmV4WXFOaFpHM05zODdzVkxRdC13TVRBRElPZjlHd0FCVkpENVFlcU03dUduZFVQdFpQZ1FHRUQteXY4S2JMMXdxX21GSXF4VTZNTWtKNnRTU2dLcEg0dnhndUtGd0Z1Z2U1VF92cWF5ZWE5YjZDQ1B1eUhHdkVlYlJmRGZTNDd4bjNDdTRVdUh1SWY2NEJOd1dXeTdNVy13RUN6cjR1Ukk?oc=5",
+     "source": "مبتدا",
+     "time": "2026-12-31T04:00:09.000Z",
+     "seen": "2026-12-31T04:04:19.508Z"
+    },
     {
      "title": "سماع دوي انفجار في العاصمة السعودية بعد تحذير السلطات من تهديد جوي",
      "url": "https://www.bbc.com/arabic/articles/c8zxx1yq2lv9o?at_medium=RSS&at_campaign=rss",
@@ -3022,21 +3037,6 @@
      "time": "2026-12-31T01:03:00.000Z",
      "seen": "2026-12-31T01:14:20.175Z",
      "impact": "يمكن الأفراد والمتعاملين من المقارنة بين البنوك لاختيار أفضل أسعار صرف الدولار المتاحة بالسوق."
-    },
-    {
-     "title": "الرئيس الكوبي يتعهّد بعدم \"الخضوع لإمبرطورية\" الولايات المتحدة، ويقول: \"لسنا مستعدين لأن نوصَم بالجبن\"",
-     "url": "https://www.bbc.com/arabic/articles/ck9qqw4gg3xno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-31T00:48:37.000Z",
-     "seen": "2026-12-31T00:54:19.501Z"
-    },
-    {
-     "title": "عيار 21 الآن بعد الانخفاض الكبير.. سعر الذهب اليوم الخميس 30 ديسمبر بالصاغة محليًا وعالميًا",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzQVhyc3VuUy1kQVBtTV9wTVdYNUtrcTFZNFdMTm5JNjBuV0NGYnNCdzdxVUdRXzRZNlJFTEZ2ay03djZITXBjVk0xYXRFTDAxcnRCQTU0VWZrQjFDRTE4?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-30T23:46:00.000Z",
-     "seen": "2026-12-30T23:54:19.981Z",
-     "impact": "يهتم به الراغبون في الادخار أو الاستثمار لمتابعة أسعار الذهب محلياً وعالمياً وتحديد أوقات الشراء أو البيع."
     }
    ]
   },
@@ -3053,10 +3053,10 @@
     },
     {
      "title": "«المشروعات الكبرى» تصبح واقعا حياتيا..من «سكن لكل المصريين» إلى «الإسكان الاجتماعى».. قراءة فى حصاد العام",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXbkwxa2ZsOHh1TG41SWpLMXhpc1JhZzhXRDlrWHdmNFVPWjRjdUhFY2NmLWlLdXpvUHRPa2hEVm9HZEFLX05lMWxoNmNVc1BoWjJ6SUJHMzdHbjE0Ulow?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYQzNZa3NzX0I2U3FoNkdSNUY1VGdCNnNrQ3dfNFJsYVBueGI4ZUFLOV9Ba1k2OEtJYTc5YUM2ZUdTVFl1UHp2REF5UU5WWWZ3clFWQklfUEMzRUl0NFE?oc=5",
      "source": "بوابة الأهرام",
      "time": "2026-12-30T21:57:38.000Z",
-     "seen": "2026-12-31T03:54:19.947Z"
+     "seen": "2026-12-31T04:04:19.508Z"
     },
     {
      "title": "شقق سكن لكل المصريين 8",
@@ -3218,13 +3218,6 @@
      "source": "بوابة الوفد الإلكترونية",
      "time": "2026-12-29T18:02:02.000Z",
      "seen": "2026-12-29T20:56:14.443Z"
-    },
-    {
-     "title": "5784 فرصة عمل في 10 محافظات .. وزير العمل يعلن تفاصيل نشرة التوظيف الجديدة",
-     "url": "https://akhbarelyom.com/news/newdetails/4930841/1/5784-%D9%81%D8%B1%D8%B5%D8%A9-%D8%B9%D9%85%D9%84-%D9%81%D9%8A-10-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA--%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-",
-     "source": "بوابة أخبار اليوم الإلكترونية",
-     "time": "2026-12-29T16:00:00.000Z",
-     "seen": "2026-12-30T11:38:27.409Z"
     }
    ],
    "ai": false
@@ -3346,6 +3339,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "توم باراك يعلق على إعلان الدفاع التركية مغادرة منظومة صواريخ S400 الروسية للبلاد",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/31/turkey-s400-missile-departure-f35-us-case",
+     "source": "CNN بالعربية",
+     "time": "2026-12-31T03:56:05.000Z",
+     "seen": "2026-12-31T04:04:19.508Z"
+    },
+    {
      "title": "العراق.. رئيس الوزراء يعقّب على إعلان 4 جماعات مسلحة التزامها بتنظيم السلاح بيد الدولة",
      "url": "https://arabic.cnn.com/middle-east/article/2026/12/31/iraq-pm-reaction-4-millitias-weapons-in-hands-of-state-post-x",
      "source": "CNN بالعربية",
@@ -3382,13 +3382,6 @@
      "impact": "تؤثر التطورات بشأن احتمالية ضرب إيران على استقرار حركة الملاحة والتجارة الإقليمية ومخاطر الاستثمار في المنطقة."
     },
     {
-     "title": "وكالة إيرانية تنشر صورة تزعم أنها جديدة للمرشد الأعلى مجتبى خامنئي \"للمرة الأولى\"",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/31/iran-supreme-leader-new-photo-claim-tasnim",
-     "source": "CNN بالعربية",
-     "time": "2026-12-31T02:42:05.000Z",
-     "seen": "2026-12-31T02:44:20.001Z"
-    },
-    {
      "title": "مصر.. السجن 15 عاما لـ86 متهما في قضية \"داعش مدينة نصر\"",
      "url": "https://www.skynewsarabia.com/middle-east/1914742-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-15-%D8%B9%D8%A7%D9%85%D8%A7-%D9%8486-%D9%85%D8%AA%D9%87%D9%85%D8%A7-%D9%82%D8%B6%D9%8A%D8%A9-%D8%AF%D8%A7%D8%B9%D8%B4-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%86%D8%B5%D8%B1",
      "source": "سكاي نيوز عربية",
@@ -3401,6 +3394,13 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-31T00:51:10.000Z",
      "seen": "2026-12-31T02:54:19.758Z"
+    },
+    {
+     "title": "الرئيس الكوبي يتعهّد بعدم \"الخضوع لإمبرطورية\" الولايات المتحدة، ويقول: \"لسنا مستعدين لأن نوصَم بالجبن\"",
+     "url": "https://www.bbc.com/arabic/articles/ck9qqw4gg3xno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-31T00:48:37.000Z",
+     "seen": "2026-12-31T00:54:19.501Z"
     },
     {
      "title": "أرسنال ينهي العام في صدارة الدوري الإنكليزي وليفربول يقلب تأخره إلى فوز عريض",
@@ -3436,13 +3436,6 @@
      "source": "الجزيرة",
      "time": "2026-12-30T23:13:55.000Z",
      "seen": "2026-12-31T02:24:19.282Z"
-    },
-    {
-     "title": "دول أوروبية تستعد لفرض قيود على استخدام الأطفال لوسائل التواصل في 2027",
-     "url": "https://arabic.euronews.com/2026/12/31/social-media-bans-for-children-which-european-countries-are-introducing-restrictions-in-20",
-     "source": "يورونيوز",
-     "time": "2026-12-30T23:00:11.000Z",
-     "seen": "2026-12-30T23:03:23.714Z"
     }
    ]
   },
