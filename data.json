@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:29:57.067Z",
+ "updated": "2026-12-31T22:39:56.931Z",
  "minute": [
   "شهدت أسواق الصرف تراجعًا في سعر الدولار مقابل الجنيه المصري، بينما سجل صافي الأصول الأجنبية للقطاع المصرفي انخفاضًا إلى 19.31 مليار دولار بنهاية نوفمبر.",
   "ارتفعت أسعار الذهب محليًا حيث وصل عيار 21 إلى 5600 جنيه بالتوازي مع صعود الأونصة عالميًا، وقفزت أسعار النفط بنسبة 7% مسجلة مكاسب سنوية ملحوظة.",
@@ -11,7 +11,9 @@
   "at": "2026-12-31T22:19:56.952Z",
   "model": "gemini-3.8-flash",
   "key": 5,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2026-12-31T22:39:56.931Z"
  },
  "markets": [
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49512,
-   "change": -0.85,
-   "asOf": "2026-12-31T22:29:58.000Z",
+   "value": 49572,
+   "change": -0.73,
+   "asOf": "2026-12-31T22:40:05.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1953,7 +1955,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2026-12-31T22:09:56.234Z",
+  "at": "2026-12-31T22:39:56.931Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2856,7 +2858,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2026-12-31T22:09:56.234Z",
+   "at": "2026-12-31T22:39:56.931Z",
    "arabic": 52,
    "total": 204,
    "errors": []
@@ -2868,6 +2870,41 @@
    "title": "مصر",
    "items": [
     {
+     "title": "لماذا تختلف مواعيد الاحتفال بعيد الميلاد بين الكنائس؟.. السر وراء 25 ديسمبر و7 يناير و6 يناير",
+     "url": "https://www.cairo24.com/2557521",
+     "source": "القاهرة 24",
+     "time": "2026-12-31T23:39:45.000Z",
+     "seen": "2026-12-31T22:39:56.931Z"
+    },
+    {
+     "title": "برنت يحقق مكاسب سنوية 48%.. أسعار النفط ترتفع لأعلى مكاسب سنوية منذ 2021",
+     "url": "https://www.cairo24.com/2557508",
+     "source": "القاهرة 24",
+     "time": "2026-12-31T23:39:25.000Z",
+     "seen": "2026-12-31T22:39:56.931Z"
+    },
+    {
+     "title": "أمير قطر وترامب يبحثان خفض التصعيد وتفادي اتساع رقعة الصراع بالمنطقة",
+     "url": "https://www.vetogate.com/5803019",
+     "source": "فيتو",
+     "time": "2026-12-31T23:37:53.000Z",
+     "seen": "2026-12-31T22:39:56.931Z"
+    },
+    {
+     "title": "تزامنًا مع اقتراب رمضان، افتتاح أول مسجد ببني سويف في 2027",
+     "url": "https://www.vetogate.com/5802992",
+     "source": "فيتو",
+     "time": "2026-12-31T23:37:04.000Z",
+     "seen": "2026-12-31T22:39:56.931Z"
+    },
+    {
+     "title": "أمن أسيوط يكثف انتشاره بالشوارع لمنع أي مشاجرات أو محاولة تحرش خلال ليلة رأس السنة",
+     "url": "https://www.vetogate.com/5802990",
+     "source": "فيتو",
+     "time": "2026-12-31T23:34:05.000Z",
+     "seen": "2026-12-31T22:39:56.931Z"
+    },
+    {
      "title": "مدير عام الإرشاد والدعوة بالأوقاف: الإسراء والمعراج يقدمان معاني الانتقال والترقي مع العام الجديد",
      "url": "https://www.cairo24.com/2557519",
      "source": "القاهرة 24",
@@ -2875,39 +2912,11 @@
      "seen": "2026-12-31T22:29:57.067Z"
     },
     {
-     "title": "عقوبات قوية من اتحاد السلة بعد أحداث مباراة الأهلي وسبورتنج للسيدات",
-     "url": "https://www.vetogate.com/5803013",
-     "source": "فيتو",
-     "time": "2026-12-31T23:29:35.000Z",
-     "seen": "2026-12-31T22:29:57.067Z"
-    },
-    {
-     "title": "تعرف على أسباب عقوبات أحداث نهائي دوري المرتبط للسيدات بين الأهلي وسبورتنج",
-     "url": "https://www.cairo24.com/2557518",
-     "source": "القاهرة 24",
-     "time": "2026-12-31T23:29:23.000Z",
-     "seen": "2026-12-31T22:29:57.067Z"
-    },
-    {
-     "title": "خلال قداس رأس السنة.. الأنبا بافلي: إحنا هنفضل نحب إخواتنا المسلمين مهما أي حد عمل أي حاجة",
-     "url": "https://www.cairo24.com/2557516",
-     "source": "القاهرة 24",
-     "time": "2026-12-31T23:28:48.000Z",
-     "seen": "2026-12-31T22:29:57.067Z"
-    },
-    {
-     "title": "تراجع في سعر الدينار الكويتي مقابل الجنيه في البنوك مساء اليوم الخميس",
-     "url": "https://www.vetogate.com/5803012",
-     "source": "فيتو",
-     "time": "2026-12-31T23:28:21.000Z",
-     "seen": "2026-12-31T22:29:57.067Z"
-    },
-    {
-     "title": "نورث ويست ابنة كيم كارداشيان تخطف الأنظار خلال احتفالها بالعام الجديد 2027",
-     "url": "https://www.vetogate.com/5803009",
-     "source": "فيتو",
-     "time": "2026-12-31T23:27:52.000Z",
-     "seen": "2026-12-31T22:29:57.067Z"
+     "title": "جمال حمزة: منتخب مصر قادر على التتويج بكأس الأمم.. وبيراميدز يتعمله ألف حساب",
+     "url": "https://www.elbalad.news/7239307",
+     "source": "صدى البلد",
+     "time": "2026-12-31T22:36:11.000Z",
+     "seen": "2026-12-31T22:39:56.931Z"
     },
     {
      "title": "ترامب يرفع الرسوم الجمركية على السيارات الكندية إلى 35%",
@@ -2921,13 +2930,6 @@
      "url": "https://www.elbalad.news/7238693",
      "source": "صدى البلد",
      "time": "2026-12-31T22:17:41.000Z",
-     "seen": "2026-12-31T22:19:56.952Z"
-    },
-    {
-     "title": "الأهلي يرفض فسخ عقد رضا سليم مجانًا ويتمسك بالحصول على مقابل مادي لرحيله",
-     "url": "https://www.elbalad.news/7239301",
-     "source": "صدى البلد",
-     "time": "2026-12-31T22:16:15.000Z",
      "seen": "2026-12-31T22:19:56.952Z"
     },
     {
@@ -3086,6 +3088,13 @@
    "title": "خدماتك",
    "items": [
     {
+     "title": "آخر موعد لحجز شقق سكن لكل المصريين 8 لمتوسطي الدخل بمدينة بورفؤاد 2027",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9QWkNGTUlWeUpWdE42LUNoempmV3hkdFI1dGI4Y2RlQlJEenhlYVF0VlkxNEpHUWRpbWdOdDFoZmV3bWx6?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2026-12-31T22:38:05.000Z",
+     "seen": "2026-12-31T22:39:56.931Z"
+    },
+    {
      "title": "أخبار × 24 ساعة.. مد فترة تقديم إقرارات الضريبة العقارية لـ31 مارس 2027",
      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNcDYzYmozaFJPd3BmNUhQSlFKSldVMFZuN2M0TTN2am95d0VPcVl1LW81ZVVxb3c3RE16VE9KcThDemVsWFQyRjYxbzlVQTZfVUlXdER6Qk1pdnVkS1MzMlVpa2pQTnpiU2dWMDdjaUo5bTNNQ2VmNTRIVHRvQXJxVmNYbk1wZ0YzbWcySG93QmVNOUs2UlF4VmV5MHBIbjdmRmx4Z25CTWFZNmhyT0l3d1MwdVBXREU5OTF0MzVFbm5TaFNOaC1ndGZUQ2Q4SGdhQXRjQndLSTBrR1MwaHhXLWpZVzFYWVZsZnE1VW5sbWpXN1NOMkNxOE9fWk9Gdm5pQlZJNElCamE5SnoxMm0tNTl1UmtaV3ZVR21xaXVINlVWcU5XOUhzYU5tMTl4enJFT3k5WWFaSnQ0dzBKZnQyRjd4NE9UQ1d0RnUzZ2x2OWN5VC04ZjFBeHZ3WDh2MGg2ZGtaTmZVN2RsOGdIc0s2VVF4T1p0TmRUeVhSNDNsbEtuTjhlWDYyMzFxSEhTbnpsWlk3eVR3VnF0SzlGdUxsODZTNzZxbDY5bVhQOG9JYjJDdWVjYV9aVHozQXNwX1XSAboDQVVfeXFMTk93WjA3VVN0MDJJTUttelhfZzhjWUMyYjVtakZ1WFdOTEZEcEdicXVEUFFxWUlnWGZIMjZlZWtabzNQRWNaV3E3djRSLURlMEhoanFjdzQ5Um12RWpEZXpLT29UbWNnQkVtZWJGaEpTcHRZU3B4dVpsaldGVVl1TklNRDh0N2dKdHplUl9taklkaXhPUkJPX2I0SlNIV3BvRTU4U011bDVvb3BKbGwydXJTSjJWem90TWVPd0g0cF9JYTJRRmFPQWhkSXVvcThDVmpPZEY0VlA4Zi02ckNoUXU3S1llYkc0SGh1N05Nc1RIWjkxUzJjWDBMSGxhbVNSOEl1dlRqQVR4ZklscW9xM2ZFM2h4TzNKYWFqbElWaXN1eXZ6NlRHUTdRdm5NdktmTEpnQ1lxbWF2NlRrWUw1Mk0xVkFhZlV4YUlRWWZTTW1vdkVoTloxQ3FPNjV1ZktDcFZUdGRpN1hsUGVhcU05ZkhrQ2pnNFladmxnaXpWU2dhYU91d3BUQnphUlBaR0ppNHh2NGpaVl91cXZ5MVJONnJHb2pTX3F0R1l2Uk9RcFJpVjRjbG1PWEdXUQ?oc=5",
      "source": "اليوم السابع",
@@ -3175,13 +3184,6 @@
      "source": "المصري اليوم",
      "time": "2026-12-31T15:35:00.000Z",
      "seen": "2026-12-31T15:45:38.099Z"
-    },
-    {
-     "title": "مصر تمدد مهلة تقديم إقرارات الضريبة العقارية 3 أشهر حتى نهاية مارس 2027",
-     "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxNNVpwWW8xdzFqam42UmVQRU5uU1RJVEd6OHpIc1VfY2Vrb05DSlAtdHEydGxEM3JfeFVtLXpnaEFPZTJrV1RYREtvamFCVkN4bnZSRmMtNndDOGVYOTZLa2pvb2N6LXVsNzJ2eFFncmtRS25qRXlfeXJ3bGIySWpNc0taVUhSMTk0TGNyLUY2MC1jUVlIU2tZeXMyREFZT3NoVTJ6TEpaVExzWll1ZFlMdkNIZkdkNFFpa2NPWkI0VzJVRmJ3Zk9FNmRpX3MweXRkSFZkdUl4Tmswbm5fdVIwSHg2M2dQcTVrQjAzbDd2MXh6QktBZGN2U0ZnQjBsRzNBbWpYNDNMOTAtMjlGQnZ1YnZBTV9NNklyZmZ0SG5kajhNeWY3RDhWdmgyNkZIODI4SnBoMjFfYkI5R3RwRFR4MVB6U0lNVGZoRHBldFN6dWIwZFJPeHhlZkM1SVJlMmoxMFpka2VhS2xxTnctRXRreTNKdnU0MVI2MDFXdmNkZ2hwZFI2UzZSNEY1dzVfemoteW9fWGNIYVRFUmZhUU9fczFtd2Ywa2Ytdk9fRXM1MkM5Y2NuUGR1UW0wOFVBWlRwakRaYVR1WU1qcFVnUjdCY1M3aThnOFh5aWFhLWtpdW1aTWxMRkQta0RhNy1JNkNHOEt4MXZqMWZPVVhaakI3U3dsVUFZV2N0X3EwandtNlVkMXhId0VWbg?oc=5",
-     "source": "مباشر",
-     "time": "2026-12-31T15:19:23.000Z",
-     "seen": "2026-12-31T18:28:49.888Z"
     }
    ],
    "ai": false
@@ -3408,6 +3410,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "انتشار عسكري في كوبا وسط تصاعد التوتر مع الولايات المتحدة",
+     "url": "https://www.skynewsarabia.com/world/1914966-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%83%D9%88%D8%A8%D8%A7-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-31T22:25:20.000Z",
+     "seen": "2026-12-31T22:39:56.931Z"
+    },
+    {
      "title": "أمير قطر يحث ترامب على \"إعطاء الأولوية للحوار\" في ظل دراسة أمريكا ضرب إيران",
      "url": "https://arabic.cnn.com/middle-east/article/2027/01/01/qatari-emir-urges-trump-to-prioritize-dialogue-as-us-weighs-renewed-iran-strikes",
      "source": "CNN بالعربية",
@@ -3442,13 +3451,6 @@
      "source": "DW عربية",
      "time": "2026-12-31T21:54:00.000Z",
      "seen": "2026-12-31T21:59:56.437Z"
-    },
-    {
-     "title": "نتنياهو: إسرائيل جاهزة لتوجيه ضربة لإيران حتى من دون أميركا",
-     "url": "https://www.skynewsarabia.com/world/1914961-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AC%D8%A7%D9%87%D8%B2%D8%A9-%D9%84%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%B6%D8%B1%D8%A8%D8%A9-%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AD%D8%AA%D9%89-%D8%AF%D9%88%D9%86-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-31T21:39:18.000Z",
-     "seen": "2026-12-31T21:48:49.761Z"
     },
     {
      "title": "طهران تؤكد استعدادها للحرب إذا استأنفت واشنطن عملياتها والتحالف يعلن إزالة ألغام بحرية نشرها الحوثيون",
