@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:44:19.628Z",
+ "updated": "2026-12-31T01:54:19.682Z",
  "minute": [
   "شهدت الأسواق استقراراً في أسعار صرف الدولار والريال السعودي بالبنوك بالتزامن مع تراجع عالمي في أسعار الذهب.",
   "ناقشت لجنة الإسكان بالبرلمان مقترحات لتنظيم السوق العقاري وسط توقعات بارتفاع أسعار العقارات نتيجة تكاليف البناء.",
@@ -11,7 +11,9 @@
   "at": "2026-12-31T01:34:20.039Z",
   "model": "gemini-3.8-flash",
   "key": 4,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-31T01:54:19.682Z"
  },
  "markets": [
   {
@@ -144,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0599,
-   "change": -0.28,
-   "asOf": "2026-12-31T01:43:43.000Z",
+   "value": 1.0594,
+   "change": -0.33,
+   "asOf": "2026-12-31T01:56:44.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 50726,
-   "change": 5.61,
-   "asOf": "2026-12-31T01:44:22.000Z",
+   "value": 50826,
+   "change": 5.81,
+   "asOf": "2026-12-31T01:56:49.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2795,15 +2797,15 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2026-12-30T23:54:24.640Z",
+   "at": "2026-12-31T01:56:53.929Z",
    "articles": 2,
    "items": 4,
    "changed": 0
   },
   "indicators": {
    "ok": true,
-   "at": "2026-12-30T23:54:28.740Z",
-   "headlines": 9
+   "at": "2026-12-31T01:56:56.861Z",
+   "headlines": 8
   },
   "aijobs": {
    "ok": true,
@@ -2819,6 +2821,27 @@
    "title": "مصر",
    "items": [
     {
+     "title": "أحمد جمال يزف خبرا سعيدا لجمهوره خبأه فترة حزنا على الفنان محمد منير (صور)",
+     "url": "https://www.vetogate.com/5802390",
+     "source": "فيتو",
+     "time": "2026-12-31T02:52:20.000Z",
+     "seen": "2026-12-31T01:54:19.682Z"
+    },
+    {
+     "title": "ضبط أكثر من 2 طن مواد سائلة مجهولة المصدر لتصنيع الصابون داخل مخزن غير مرخص بدسوق بكفر الشيخ",
+     "url": "https://www.cairo24.com/2556949",
+     "source": "القاهرة 24",
+     "time": "2026-12-31T02:48:28.000Z",
+     "seen": "2026-12-31T01:54:19.682Z"
+    },
+    {
+     "title": "912 ألف طن مخلفات برتقال سنويا، البحوث الزراعية يكشف كنزا لتوفير 28% من الأعلاف",
+     "url": "https://www.vetogate.com/5802363",
+     "source": "فيتو",
+     "time": "2026-12-31T02:46:21.000Z",
+     "seen": "2026-12-31T01:54:19.682Z"
+    },
+    {
      "title": "على أنغام محمد منير.. مكتبة الإسكندرية تكرم الفائزين بجائزة المبدعين الشباب في دورتها الثانية",
      "url": "https://www.cairo24.com/2557018",
      "source": "القاهرة 24",
@@ -2833,13 +2856,6 @@
      "seen": "2026-12-31T01:34:20.039Z"
     },
     {
-     "title": "أبويا لواء، ضبط السيدة المعتدية على سائق النقل الذكي وتهديده ورفض سداد الأجرة",
-     "url": "https://www.vetogate.com/5802383",
-     "source": "فيتو",
-     "time": "2026-12-31T02:31:59.000Z",
-     "seen": "2026-12-31T01:34:20.039Z"
-    },
-    {
      "title": "تحذير روسي لماسك.. أقمار \"ستارلينك\" قد تصبح أهدافًا",
      "url": "https://www.cairo24.com/2557017",
      "source": "القاهرة 24",
@@ -2847,19 +2863,11 @@
      "seen": "2026-12-31T01:34:20.039Z"
     },
     {
-     "title": "بعد تحذير الحوثيين، الدفاع المدني السعودي ‏يطلق إنذارا مبكرا في الرياض",
-     "url": "https://www.vetogate.com/5802386",
-     "source": "فيتو",
-     "time": "2026-12-31T02:25:10.000Z",
-     "seen": "2026-12-31T01:34:20.039Z"
-    },
-    {
-     "title": "استقرار أسعار الريال السعودي في البنوك اليوم الخميس 31 ديسمبر 2026",
-     "url": "https://www.cairo24.com/2556623",
-     "source": "القاهرة 24",
-     "time": "2026-12-31T02:20:26.000Z",
-     "seen": "2026-12-31T01:24:19.444Z",
-     "impact": "يهم الأفراد والمستثمرين لتحديد تكلفة السفر أو التعاملات التجارية المرتبطة بالسعودية في ظل ثبات سعر الصرف."
+     "title": "رغم إعلان توقفه.. طرح برومو فيلم شمس الزناتي 2 وهذا موعد عرضه",
+     "url": "https://www.elbalad.news/7238253",
+     "source": "صدى البلد",
+     "time": "2026-12-31T01:45:18.000Z",
+     "seen": "2026-12-31T01:54:19.682Z"
     },
     {
      "title": "إزالة الإشغالات.. 3 مناطق في قبضة حملات انضباط أجهزة حي شرق بورسعيد",
@@ -2871,13 +2879,6 @@
     {
      "title": "المصري: لم نحسم موقفنا من المشاركة في السوبر بعد تعديل نظامه ونطالب بالعدالة",
      "url": "https://www.elbalad.news/7238248",
-     "source": "صدى البلد",
-     "time": "2026-12-31T01:30:00.000Z",
-     "seen": "2026-12-31T01:34:20.039Z"
-    },
-    {
-     "title": "«شبانة» يُشيد بالمشروع القومي للساحة الشعبية: خطوة مهمة لنشر ممارسة الرياضة مجانًا في مصر",
-     "url": "https://www.elbalad.news/7238180",
      "source": "صدى البلد",
      "time": "2026-12-31T01:30:00.000Z",
      "seen": "2026-12-31T01:34:20.039Z"
@@ -2986,6 +2987,13 @@
      "impact": "يتيح معرفة سعر الدولار بالبنك الأهلي وبنك مصر للمواطنين والمستثمرين التخطيط للتعاملات المالية والتحويلات الرسمية."
     },
     {
+     "title": "سعر الذهب الآن وعيار 21 اليوم ببداية تعاملات الخميس 31 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLeC1BMHZNSjVlbWUtNVItZ0EteEdCR2dIOXFJdjhjX3ZmMTZPOTBhQllVSUZYNkZpY2lMeVdSRjZzcEN1OElKTHA0VGRGcHNuMHQ4WlR2T0tfMW9kTVpB?oc=5",
+     "source": "المصري اليوم",
+     "time": "2026-12-30T22:30:00.000Z",
+     "seen": "2026-12-31T01:54:19.682Z"
+    },
+    {
      "title": "تراجع بقيمة 35 جنيها.. سعر الذهب عيار 21 بنهاية التعاملات المسائية الأربعاء 30-12-2026",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uV0ctS1kxWlVnTW1BcDhLMTQ5OFdHYzYzNjRTc3o2UlRrZTgtU3FFTm9mVWJ6bzRGUk4yUF9sUGE2eXBXd244WTU1TWR6dUJ5eTZaajVaQ0N5OHBt?oc=5",
      "source": "الوطن",
@@ -3021,14 +3029,6 @@
      "source": "البورصة",
      "time": "2026-12-30T22:03:15.000Z",
      "seen": "2026-12-30T22:43:23.870Z"
-    },
-    {
-     "title": "الجرام يخسر 280 جنيها.. سعر الذهب عيار 21 الان في مصر",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBvV3BlUmlYS3VPZGloZE9ubUZpMWtsamdGb0tFQ3NyekN6bWg5TGMtVVpQNDA2eHBiZVVTbjNNNHNqNnF3SjhJ?oc=5",
-     "source": "صدى البلد",
-     "time": "2026-12-30T22:01:00.000Z",
-     "seen": "2026-12-30T22:13:23.955Z",
-     "impact": "تراجع سعر الذهب عيار 21 وخسارة الجرام 280 جنيهاً يهم المدخرين والمستثمرين في المعدن النفيس بمصر."
     }
    ]
   },
@@ -3224,13 +3224,6 @@
      "source": "الوطن",
      "time": "2026-12-29T15:18:53.000Z",
      "seen": "2026-12-29T15:25:51.443Z"
-    },
-    {
-     "title": "«التعليم» توضح موقف متقدمي مسابقة التعيين الذين تغيبوا عن كشف الهيئة",
-     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPOFRVSXlQTkNGTEVNOEtVcFZXTS14Nkp4VXNzNUhHakw5TUdRN3JNNlM1bzgtSjRTdFdzRU13T05ucFJBQ1pBVWhiRl9jd1RSUWdxSE1KUWNjcFRFX0dTM2VsYmlYMXNkMGE3Q2lxcWtjSHhpY21TYnBVNmlxSXRRZS0xOEdkcVRTOTRlMVBSQ21pSDVid1BWWnFxRXBpRkNqejVyX2NRVzlhTFZQeDFIbFlDSkVMVllNeW5qclpMaXFzLXN4ZWhMeTVmUkhLLW5YOV9ST3dORWdmRkRqa2NsRXRfT3lzVmp6dmdMNTNtODFCUG4zV2lKWERRTG12ZkIyQnU5aVAyUmZjdFhwOFR1QUxncDExMURUbnlOY0lURFV0SXM1Mko1ZHlFMGFjV1pYbVlfcVNXalRmYnk2MkpQWFhBMmJCZTAteEZycG1CY0pzYlhOWE5CWjI2T05Vb0dXYjk1RnNUTUlWMkRfcTBCX3VjeGgtNm8?oc=5",
-     "source": "بوابة أخبار اليوم الإلكترونية",
-     "time": "2026-12-29T13:52:30.000Z",
-     "seen": "2026-12-29T15:15:51.542Z"
     }
    ],
    "ai": false
@@ -3283,7 +3276,7 @@
      "title": "شقق سكن لكل المصريين 8 في بورسعيد 2027.. شروط الحجز وآخر موعد للتقديم ومقدم جدية الحجز",
      "url": "https://www.dostor.org/5830444",
      "source": "جريدة الدستور",
-     "time": "2026-12-30T17:34:00.000Z",
+     "time": "2026-12-30T17:54:00.000Z",
      "seen": "2026-12-31T00:34:19.681Z"
     },
     {
