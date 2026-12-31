@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:04:20.003Z",
+ "updated": "2026-12-31T05:14:20.205Z",
  "minute": [
   "شهدت الموارد الأجنبية لمصر قفزة ليتبعها ارتفاع الاحتياطي النقدي متجاوزاً 57 مليار دولار، بالتوازي مع استقرار أسعار اليورو والدولار والذهب بالبنوك المحلية.",
   "تتجه أنظار الأسواق نحو اجتماعات الفيدرالي الأمريكي لعام 2027 التي تحسم مصير الفائدة والدولار والذهب، بينما استعادت بيتكوين مستوى 50 ألف دولار.",
@@ -12,8 +12,8 @@
   "model": "gemini-3.6-flash",
   "key": 4,
   "impacts": 9,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: The operation was aborted due to timeout; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2026-12-31T05:04:20.003Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2026-12-31T05:14:20.205Z"
  },
  "markets": [
   {
@@ -85,9 +85,9 @@
    "name": "اليورو / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 56.55,
-   "change": -1.03,
-   "asOf": "2026-12-31T05:00:42.000Z",
+   "value": 56.66,
+   "change": -0.85,
+   "asOf": "2026-12-31T05:10:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -125,9 +125,9 @@
    "name": "الإسترليني / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 67.78,
-   "change": -0.98,
-   "asOf": "2026-12-31T05:00:42.000Z",
+   "value": 67.9,
+   "change": -0.81,
+   "asOf": "2026-12-31T05:10:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -146,9 +146,9 @@
    "name": "اليورو / دولار",
    "unit": "$",
    "group": "global",
-   "value": 1.0597,
-   "change": -0.3,
-   "asOf": "2026-12-31T05:04:42.000Z",
+   "value": 1.0598,
+   "change": -0.29,
+   "asOf": "2026-12-31T05:14:43.000Z",
    "source": "Yahoo Finance"
   },
   {
@@ -178,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 51267,
-   "change": 6.73,
-   "asOf": "2026-12-31T05:05:18.000Z",
+   "value": 51252,
+   "change": 6.7,
+   "asOf": "2026-12-31T05:14:57.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2828,6 +2828,20 @@
    "title": "مصر",
    "items": [
     {
+     "title": "ذروة متوقعة في رأس السنة، متحور \"بيريجوف\" يضرب 45 ولاية أمريكية",
+     "url": "https://www.vetogate.com/5802415",
+     "source": "فيتو",
+     "time": "2026-12-31T06:12:35.000Z",
+     "seen": "2026-12-31T05:14:20.205Z"
+    },
+    {
+     "title": "كأس مصر، بيراميدز يبدأ اختبارا جديدا أمام البنك الأهلي",
+     "url": "https://www.vetogate.com/5802372",
+     "source": "فيتو",
+     "time": "2026-12-31T06:04:32.000Z",
+     "seen": "2026-12-31T05:14:20.205Z"
+    },
+    {
      "title": "أقل 2% عن 2026، الأمم المتحدة تقر ميزانية 2027 وسط أزمة مالية",
      "url": "https://www.vetogate.com/5802414",
      "source": "فيتو",
@@ -2847,20 +2861,6 @@
      "source": "القاهرة 24",
      "time": "2026-12-31T05:42:47.000Z",
      "seen": "2026-12-31T04:44:19.357Z"
-    },
-    {
-     "title": "6.4 مليون حيازة تحت المجهر، كيف تراقب وزارة الزراعة المحاصيل لصرف الأسمدة المدعومة",
-     "url": "https://www.vetogate.com/5802366",
-     "source": "فيتو",
-     "time": "2026-12-31T05:37:08.000Z",
-     "seen": "2026-12-31T04:44:19.357Z"
-    },
-    {
-     "title": "ارتفاع السلفات 1105 جنيهات، أسعار الأسمدة نهاية عام 2026 بالأسواق",
-     "url": "https://www.vetogate.com/5802282",
-     "source": "فيتو",
-     "time": "2026-12-31T05:28:31.000Z",
-     "seen": "2026-12-31T04:34:20.034Z"
     },
     {
      "title": "إزالة 3 حالات تعدٍ على أراضي أملاك الدولة بساقلتة في سوهاج ضمن الموجة 30",
@@ -2939,6 +2939,13 @@
      "seen": "2026-12-31T05:04:20.003Z"
     },
     {
+     "title": "عام سلبي للذهب.. تحديث سعر الذهب اليوم الخميس 31 ديسمبر 2026",
+     "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNOXh2ZW9Ra1NnRG9Vc2taVnN6aHBudDdtYTJFZGZXek5VUzktdS1sOWxtNG5PWmJqM1dlR2FDS2ZyM1F1b1BlVVRyMnpmdThiODVjek02djQ5UG01VndqVXp4clZ6Zi1OaTVScXpERDZOamdhLTlOX1lXU2pOaGYwTHdfaVZhSEdpTXZDSC1VMC0zQzBWcmp4NGczS1gyV25ZdkUtMm5DeTJHT1BvbnloQjRCSWg4ZUUyMEZXam0xUElxQS1iUWg3NTR3b2NSWUhTUlVfOHFWY1ROMEJKcXNiSFFRcmsyT3N2Y0pIVjdUSm1GYmFHOThHaEJ1MTNIZlpBZzJLbzR5NFp0aWFWLXd4VHpGTDdmUEFFQ0RzTDZrVWxSSnFwV3lVdkI1Vi05cEtXaUJSUXZjbkloUjN4d3VuUUxtQUZ6UVFMbmlsRHhpVm1nRlVVYUhCZEdfMUtTVU95eURTTklBSTV5X0NLR0tWVmFaSFRxeEI4MlozZjU4d3dJY0lraFZ4OFFHS1hvWnpQNVRoWGhSQURMVFpRRWdXYlo5NWFrYWpqbEdQWTJodjJzYkxSendNZkhn0gG0A0FVX3lxTE1OOVhUUG0tOVlFcWlUWjlpbXZDSTdqdEF4OVBEdHQ2MGVEaHR0bzJoQ1oyQUdHMXFieXB0bFNRNlE4NDRxVmpxRVFzc0l1Q0pUZjB5aWhyanZUclgwMnAzUHk5b3JadmVOamVUOGIwMllRM1VSdTFTRU9LX1VwY3NhWUxzTUl3ZU0xb3RSZEdMeTdHeDBVYmFWLWJLalg1QkI3UnBQN01fS1lKZU5feXVBbkRGbnB5Zl9FZjUyMmlKWUk1WVdranR5YktYLUxqN1NNbnZ2Mk96OVV2bmNtQUdNTEJ4OTBuN0FVNUZHRnZYa18tVjJnYzN4S2xrV3FhelZjS2tQeFpCQTNURDFRUUxtZDdVUmgyTzN1dFFodi03S0dvYlE2SzY4VnRkeERiMlVtWHNXSUVUUTBJSWlMaVFtckxEcEFsVEdjMUlZR0NtOUFmX2hGNTY5bWVwaU50YVZYUXEwS0thM2s5Z2FhUmdVLTdWdXowbFJFa0dvcWw0UjNyLUUxcmdDOTdmRnBaaGFmUmJLSTdvWmdyc2tSUGJ5eGpOMWRlX2w5aDM0STdJblZIMXQ?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-31T05:00:00.000Z",
+     "seen": "2026-12-31T05:14:20.205Z"
+    },
+    {
      "title": "أسعار جرام الذهب اليوم في مصر.. تحركات جديدة لـ السبائك والأعيرة مع نهاية 2026",
      "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxNVEg3RmVUZ25IcEc4NGx6cEhZRnN3QzZKR2hMZjFhcDVZTVFtd0RUTGF3VTdXSmdRYlRwbGVBeldGcjc0ZFh0Qjd1NVpGVzNzV0hKc3BCRUk0NFgwNFluQnNJYl9QUzlqTUItUERWQ29oSU93Yms3SmhuUmFnRk9nWmpoNXRtYzdqbGhEY2gxVHdOa3NfaDhoamxDSHlmaTA1SnVRcjYxaG1xZmhjdkNhMnE4ZnpYZ19qWlJFb3UzbVRPQWVQWkxmQVo1WDFYRmRfUEpmR2JFdWR3bnIyYmFzQlB4MVdtV2x6bkoxZV9qR19nM09aLVZ0OV9IS2ZHR0xQbGY1akZra1NNQ1hrd1RDUWZjYjhBZFBpbVVMcDJfT2Q3OHdJSGU4SW94Sk10c0U0X0ZsOHRMNXY2Y3BGZWptV1BNcWJuQUh4azNuZ05ya1IyNzlodDZtS1NYTnNTY1VYN3J1M1dlM3BVaUh4V3YyLW4ycjNKaklpNXM1VFVqUmFJLXBYUGVzTFVHMU9PeDFXOTJnZTF0Q2ZpeXhrTWh3OWZQN0p1dTRQWFh2U0tGQW9ZSVEzOG9qd2FGMlhEblhsU1l1Q3k4UWRGRUpnSFlDcGNLUFViMGJnWWppakk4TFBKZlBmVVNZSlNYM0hRM29nU1o3ZWJrRVIyYmoxamswVjRwdFltOWw4WUhUQXJiN0Jub2FTZXNrT2VLbG50eTljRG9UUUwyZmNBbXQ1Y1lTMWJ4YzVlZDM0YUlVb1Etc3I?oc=5",
      "source": "مبتدا",
@@ -2982,14 +2989,6 @@
      "source": "BBC عربي",
      "time": "2026-12-31T03:33:34.000Z",
      "seen": "2026-12-31T03:44:19.929Z"
-    },
-    {
-     "title": "سعر الذهب الخميس 31 ديسمبر 2026.. استقرار عيار 21 عند 5570 جنيهًا",
-     "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQZ0d2c1VLbFE1bmVHdFY3RnA0dWRIV000NmlWZWpGY2ppdjZjRF9BR3ZXZDdpX0M4clRreW9DcDJPOTFXSXdfbDNRNnNvRGZtaUNWTVZUTHdFMDJ3YnJhRGg2SldhTEpramNxUG9xdlh5eVhBc21hNDcxci1IbGtCUThGRnRjWlBpYkJrelI2OFlKcnBxdDlEM2lqaFMxb2hTVWdZa1dmMzJZOWNoWTlaeldPaGFMZG0ydVhtVDZnc21CVEFzSDNfdU9WVzBBX0ZTMFlYamUwa0xVYjhYanZGYVFtREVUVWJZSmo1UjhlV0NCRkRmMnpNMHdFeXRmdzZwejFuVzg4RzN2dVZfN0FRWHFxYTZ5RmdNUGJUVFVXOTVfR0JhVnM0Mm1TbFFDajhIWWVZUWtrUnNsSEZLSmdJWTJNc203cnhZWmhURTBZUDZJYXdablB1ZWlkdVUwT2U3cWtMNV9IbC0wUG1rTHVscl9Dc1drTnJrUk4tcUl5UkZud9IB_AJBVV95cUxNYmo4RHZtS1R3LUNrVDU4QngzdVM4cUpnNVpCTmZhdmoxM3Rmb0ZmZE5QOG1aVGhIYVJXNWh1VV9sSjhTVDJpaU96VF9OMkZaUlc2NVlZaHg0SUM2c0MyY1RRLVlwMl9OOUR6ZjBBaXJGa1ozLUR3RnVqbUxySTJaMzlWOEEwV3dkaXhacjc2dnNHcXM0VzRjVm9rRWNMNWlyQV8yU1U5MUQ0SG5pbmJaQ2NGb0tFUG9abWQ0c0lYeFkxQmlZeWRYUnlmaTZXODlpUlpqTGJkLTFxSWpzQVlhNGtSQS1UWHpEaGhycFFwMDduaTBjQXJ5YkNtMGZTMjJ5MDlBakt4N05hN25DWGhHaXNwRk1zZl8tMGlQcDJEQ1JhdHU4VGszLURWejNuX3hET2xFRWxwVktQaGNyb2MwaWNRUm4zM0kxcGkzMGhzaFBMdXR6cjBpTUg4NmF3LXhGNU9YbHZzRk9lQmZQY0dLYWlWaERVVXgyNUtZRw?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-31T03:00:00.000Z",
-     "seen": "2026-12-31T03:14:19.510Z",
-     "impact": "يفيد استقرار سعر جرام الذهب عيار 21 الأفراد والمستثمرين في مصر عند اتخاذ قرارات الادخار أو الشراء."
     },
     {
      "title": "ماذا حدث لـ سعر الذهب اليوم الخميس في بداية المعاملات الفورية؟",
@@ -3043,6 +3042,13 @@
    "title": "خدماتك",
    "items": [
     {
+     "title": "معدلات تنفيذ 23 ألف شقة بـ\"سكن لكل المصريين\" بأكتوبر الجديدة",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55SGx3UmwtSnNkY3J2UEJmNUhKMWk0SVFHci1oMUdUQzNBQnVIRVVOOFhzUmQyNmd0Z2lwNGpoUkN0Z09kZFRR?oc=5",
+     "source": "فيتو",
+     "time": "2026-12-31T05:00:00.000Z",
+     "seen": "2026-12-31T05:14:20.205Z"
+    },
+    {
      "title": "شقق سكن لكل المصريين 8 في بورسعيد 2027.. شروط الحجز وآخر موعد للتقديم ومقدم جدية الحجز",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1xWWxwSHh3NVU0NnpQTTFIcHQxNGt4cFB2TTdVeWNEYUlMbHQ0cVZXbHlIWEJQNjh6MnZlcjd0NGJSSGhE?oc=5",
      "source": "جريدة الدستور",
@@ -3060,7 +3066,7 @@
      "title": "شقق سكن لكل المصريين 8",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdWxnU1ZWeDRKUzZ2T3hSVmpMaTN2bW9penRHcmwwNURuajJjR0NpT2FCOVFla1pjTDVzOGpfSXExNzh5VkhqRkJ6VTZacC1lWlRQaEFPdU51VmtoX21CX1pyZktkaWQ0Uy1rZW9vQUFDS1pqZXNCOWpLeThETEJxX0lITU5xaE1ob2RPaVljTXlUSWRKY3hpMXVyYS0xWUhXS0tSb3ZuX05GaWtTci1PRnpTcHF0SHBnbWVwRm1IT1dQdHl2cXVab1JFMDdGNUpocTExS0toZDJDNnRRdjdBZ2RaTFJmMGJNTldZ?oc=5",
      "source": "اليوم السابع",
-     "time": "2026-12-30T21:28:05.000Z",
+     "time": "2026-12-30T21:28:04.000Z",
      "seen": "2026-12-31T03:44:19.929Z"
     },
     {
@@ -3132,13 +3138,6 @@
      "source": "البوابة نيوز",
      "time": "2026-12-30T16:50:00.000Z",
      "seen": "2026-12-30T16:59:05.763Z"
-    },
-    {
-     "title": "خبر سار.. 23 ألف وحدة بـ«سكن لكل المصريين» في أكتوبر الجديدة",
-     "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOWURPd25jNUZPSC00czdtOV9SWnYwVWlKUjkxTXVpajR2UmxaZU8zSVlOenh2emFHRzZyQ3FVWUpUeFZnV3JaVks4UEROLWdteF9scHM5Y0EzOU9FcU9OeEJ2R0lqTVRQYTRnOEtjb1VGTjBRV0lqc2xVVUMyaVZyOC1PNFN2UXYyQXNuVmZUbUpsa3EwY2hGdkR1R0d5YzhyNUFFX1Vid05Fb2J4R05pY0JBWDJuYmJYQVcwUEFwTXdINjFoaTQzVUplZmhQM0dBNmdoQzhfVzFMeExxckhsNGxBRldDX1ppeDR0bFpoLW9YR1o2SmQ0d2pndkVDTHQydGVvNDg4Tkk4MVFMSUpWT1pqekVFVFR3TEZzbjRsZmVPRjZZN0t2cU9ISXo0ZTVvOW0tRW1UV0tmbHkxeFozc2ZZM1VhUEdndmF6MUFMTFpqYnF3aENOdlpZRDNlN25ITVdGVVp4c0pDNGc4MUdhYUlILWZlSWVvYnhFaTRIMm5acHBSTFBsWkVJVWZiaTNTRW5WX2JsRFE4YVZoMEVrbG85Z21kblFKbFlzdlhDMTdhbk1wTFFzVDJrU1Rra1A3SmdvRWZrOWxqNUhaWFJZZEpKcDB6cVlyYV96TFRjOA?oc=5",
-     "source": "الجريدة العقارية",
-     "time": "2026-12-30T16:04:50.000Z",
-     "seen": "2026-12-30T16:09:05.801Z"
     }
    ],
    "ai": false
@@ -3228,7 +3227,7 @@
      "title": "شقق سكن لكل المصريين 8 في بورسعيد 2027.. شروط الحجز وآخر موعد للتقديم ومقدم جدية الحجز",
      "url": "https://www.dostor.org/5830444",
      "source": "جريدة الدستور",
-     "time": "2026-12-30T20:54:00.000Z",
+     "time": "2026-12-30T21:14:00.000Z",
      "seen": "2026-12-31T00:34:19.681Z",
      "impact": "تتيح تفاصيل طرح شقق سكن لكل المصريين 8 ببورسعيد للمواطنين الراغبين في الحصول على مسكن ملائم إمكانية الاستعداد وتوفير مقدم الحجز."
     },
@@ -3337,6 +3336,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "ترامب يدرس بجدية ضرب إيران.. هدف نووي على الطاولة",
+     "url": "https://www.skynewsarabia.com/world/1914748-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%A8%D8%AC%D8%AF%D9%8A%D8%A9-%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%87%D8%AF%D9%81-%D9%86%D9%88%D9%88%D9%8A-%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9",
+     "source": "سكاي نيوز عربية",
+     "time": "2026-12-31T05:05:07.000Z",
+     "seen": "2026-12-31T05:14:20.205Z"
+    },
+    {
      "title": "أسواق المال في 2027 تحت تأثير الذكاء الاصطناعي ورفع الفائدة والانتخابات الرئاسية في فرنسا",
      "url": "https://arabic.euronews.com/2026/12/31/ai-rate-hikes-and-frances-presidential-race-the-big-themes-shaping-markets-in-2027",
      "source": "يورونيوز",
@@ -3386,6 +3392,13 @@
      "seen": "2026-12-31T02:54:19.758Z"
     },
     {
+     "title": "البيت الأبيض: ترامب وقع أمرا يحظر تحويل أموال من أمريكا للصومال",
+     "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxPaHJ5eC1oOTlCQ2lmcXhNNE1UNk9HOUtFM3gtNWU2blhqcU5GejJZQUJ2aVFiU0hZdUJNMnljTGpqWmxsQ3o0TW9uQmFyTHJyTGtSTTBjSURfb1dCRUJ5elNSeU9ITDlCM2tDNVpjTWkzd3o0d3BxUG9qLTRfRnhXQnlqb291S3pDZ20yclJVX3pVNWs2dzkydXlMR3hiVTJxRzlhQ19CWnh2c1JMa0FYcV9aSS15NzlkdHFhZGtZb3UwZlV5Um1jbmVLZTlDeWlVRDEyZE5FM0I3aTJ6YTZveW1RVl9PZF92ZmVKeVU1bXdYS1gtNUlrQW01dXA2VWtQUWlhbExLb1J2ZmV2UTBvOVlnVUJvS0FneXJCVG85WU54VDR1U2dBRjEzaTRsOXlNM0h0UXpFZUpNZ2VWbTJxWUJOdlpuVUM0dTF4akduZ3VsQUM0dEoyYjRRNHpDTmJOSVo5NUpvcWNxQmI0WlNsZEtfaUpiZlZPZXhJSHlLcTQ3dlFwMFlFYzNnZVJDVXN1S0p0cHhRQnhuQXhpcElaTU5pTWFVMEZKN3RaYzJUUFl3RzEzeUR6b1lSdVRXLXFfR0dsbExrcDZMT1BwelRtOXF1RUE2VzVkeHBPZjdWSjJsSkx2SUs1TlFzNTh1VUZ3MURNOUkybDJ0Nmw0c0pQTWkyTkNJOEpSSlQtSjRPOGtuLWRWUE04QnlRc0g4ZllwSm45dUVlNFFNX3JCM0HSAbMEQVVfeXFMUHdOQmpwdXFLd3N4WkFVNEN6MlN0dzZvZGRVRENvcDZ0c3B3c3RwNzExRjUtcjFjY1JSMV9IZkF0U3pybnFfRlQ4aFNvNjVEdFB4ZU9QTlg4ajBTY0VlYlRQZGkyTUFVT3VJX0c0eUdQY09zeTBmSi1JSk9HYkp1TVgwMlZyUXJ3eFV0TFNDSE92TloxeU53YUl6YTlpQndEVXZmeVRrWW1OaUc3NFRDdkszdHBub3VFZjlINkc5NGRUTHNhM2FyUEdMaWRtRTVFZ3BQUW05cjQ0Z2tPZUNyaEdtYzBRbFZyZmwweWJGUGFsLXkyQnBhTkNTeHNEM0hpclYzWG5SZm5heFVwQU1kcUtKMklzczhxdnhGRnhaVDZWdV9Kc0hZZ0pSQ005TG9pUWlKQ3FqRERMcVc3Z3A0bG41VElYTTN6c0c2a1N1V29IeGhrVGV6X3gxcFBxaHo2eWxydHBuQ1BVbTlXRkljVDloeDFxMzRPRU5IWVBQejZYTE1meS1vYmU5WnR1WUh6QkloM1VwUWdybWd0RDFfcTNQVnVqWGhqUzk1ZUNmOXhrc0NvZkVwR1MzMnpSdWgzM21ING11SlBDN2V5M2I5SWhsd1hwZlIwV3NqN1h5LWdzcUNMSE9iVDBzbkM1d21uV1Utd0t2OGQ4Vm5UcDJNV3RxdENjWVNfMlNHbmRad0YtV08zbU40YmJId2xEVHhSd09UVlZxNi1VbHduRjZNVVFPdTQ?oc=5",
+     "source": "Masrawy",
+     "time": "2026-12-31T02:50:30.000Z",
+     "seen": "2026-12-31T05:14:20.205Z"
+    },
+    {
      "title": "مسؤولون: ترامب لم يحسم قراره بشأن ضرب إيران",
      "url": "https://www.skynewsarabia.com/world/1914744-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%88%D9%86-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AD%D8%B3%D9%85-%D9%82%D8%B1%D8%A7%D8%B1%D9%87-%D8%A8%D8%B4%D8%A3%D9%86-%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
      "source": "سكاي نيوز عربية",
@@ -3415,25 +3428,11 @@
      "seen": "2026-12-31T01:34:20.039Z"
     },
     {
-     "title": "الجيش الإسرائيلي يرفع حالة التأهب مع احتمال ضرب إيران",
-     "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPb2ZGX0JXWlNiU0J1UG54eXB2MkxLWi16Z2w3SWtMeVA2N3NLZ1NqN3hJaklDa1NTRkNwYVhlU3A1d3BzZWtnOUxTZWg1T25HcUVkU05DMVA1UVBNMFlDdERzb0VmOWVrbExwTGRnMkZrQTRNVGZ3OFdjd2NQWUZMV2Y4TkRZMURyQWtQNV9xbktUbzliaW9GR0lxT3Q1eWY4LUxwc3JjSE9FXzQ2X2RZcE1oNmZDWURIRU5xanE5YUZBekpRTW5oVmtDY0p6SWEtOW9pWk9EdngweHA3YVQ2dlAzTmlDbEFtU1J6NTZOS2NUTEFNTVlMZVMwWlM5UFFHNUpFZGo5UWFLUXoxM09DYndJSGd6LUkyc2FlWGJYN2RrRjhCSWlNYjh5R1dBOGVMSERLS1N3RDItVEN4RUp1TmlRMUtQTnBkWWN6OHMtRy1sTmk4Ymt6TE0tT3hlQjI5RkowSGktT2N6LWVIZzhQckMxeEF4WkZZUS13Nk1ld3NGeHNJZ0drUDF3OGpMOXRiN0xRanhsSUJDRXNmaFBFZmYzVFFNSmQ3QkQ2dVI3QUVLbW90VlN1MdIBvgNBVV95cUxQYW5XbFg0T3kxaFJGZnFpUmpfcDY0RV9LcU5GN0dSWjZyd2lNYjZacXNNeDhMSWxRYzJKblMxSUg2c3l3ZlY1dW5HUm9FX1pNZ2VvUmpORUp4YS1rd1JidW9FWXRTLXIxUHhpQlRzNE44ZnVRTXFQUDcxZVpxRXZzRGNBMi1LTWRveFlUYWt6UVBmXzFNZ3hJSklETnBlUklOem5TVklrM3d1WGo5ZVVIaEQxLWdVdjVLTVN2cnJPWVdObjFtZmpya2ptNkplUTJnZmVVNDVnY2RnbU0tU3k2Ykg4N1VIa1hoYy1oUF9zX2MtTzFHc3lRM2dnMVlSQ3BYNjdxblpSLXlRWUFQN3VkUjFmb1UtSGNQS01BMnA0SGFjWUJ2RHAtT3RMQW94V0ZDbkVnNDFCQ2Z3MVE4ZXA2dGlhMTRUX2hqWDFDSDZTcDhadU9mZW5MTW5uTUI3ZmtyVGV3cldaZktnM3pmSHp4bUdhTGdyWUFkVWp4R1pEdDEyT1ZzcVNsQ1NPQjh5aDlYZmJQQ21naVZodXljbF9HUG03M3RsUUUyd01QazBGU1ZnQkpBQ3gtY1lOVnMxQQ?oc=5",
-     "source": "سكاي نيوز عربية",
-     "time": "2026-12-31T01:19:57.000Z",
-     "seen": "2026-12-31T02:54:19.758Z"
-    },
-    {
      "title": "4400 قتيل ومفقود في رحلات الهجرة البحرية خلال عام",
      "url": "https://www.aljazeera.net/news/2026/12/31/%d9%85%d9%81%d9%88%d8%b6%d9%8a%d8%a9-%d8%a7%d9%84%d9%84%d8%a7%d8%ac%d8%a6%d9%8a%d9%86-4400-%d9%82%d8%aa%d9%8a%d9%84-%d8%a3%d9%88-%d9%85%d9%81%d9%82%d9%88%d8%af-%d9%81%d9%8a?traffic_source=rss",
      "source": "الجزيرة",
      "time": "2026-12-31T00:50:12.000Z",
      "seen": "2026-12-31T04:24:19.374Z"
-    },
-    {
-     "title": "الرئيس الكوبي يتعهّد بعدم \"الخضوع لإمبرطورية\" الولايات المتحدة، ويقول: \"لسنا مستعدين لأن نوصَم بالجبن\"",
-     "url": "https://www.bbc.com/arabic/articles/ck9qqw4gg3xno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-31T00:48:37.000Z",
-     "seen": "2026-12-31T00:54:19.501Z"
     }
    ]
   },
@@ -3462,6 +3461,13 @@
      "source": "عرب هاردوير",
      "time": "2026-12-31T01:47:21.000Z",
      "seen": "2026-12-31T02:44:20.001Z"
+    },
+    {
+     "title": "الرئيس الكوبي يتعهّد بعدم \"الخضوع لإمبرطورية\" الولايات المتحدة، ويقول: \"لسنا مستعدين لأن نوصَم بالجبن\"",
+     "url": "https://www.bbc.com/arabic/articles/ck9qqw4gg3xno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2026-12-31T00:48:37.000Z",
+     "seen": "2026-12-31T00:54:19.501Z"
     },
     {
      "title": "المحكمة العليا الصينية ترفض اعتبار الذكاء الاصطناعي مخترعًا",
@@ -3499,6 +3505,13 @@
      "seen": "2026-12-30T21:23:23.390Z"
     },
     {
+     "title": "أسواق المال في 2027 تحت تأثير الذكاء الاصطناعي ورفع الفائدة والانتخابات الرئاسية في فرنسا",
+     "url": "https://www.msn.com/ar-ae/news/other/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D8%A7%D9%84-%D9%81%D9%8A-2027-%D8%AA%D8%AD%D8%AA-%D8%AA%D8%A3%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D9%81%D8%B1%D9%86%D8%B3%D8%A7/ar-AA2kEsPX",
+     "source": "يورونيوز",
+     "time": "2026-12-30T21:00:47.000Z",
+     "seen": "2026-12-31T05:14:20.205Z"
+    },
+    {
      "title": "كوريا الجنوبية تمنع صفقة بـ11.3 مليار دولار لشراء مشغّلة منصة «أب بت»",
      "url": "https://aitnews.com/2026/12/31/%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%aa%d9%85%d9%86%d8%b9-%d8%a7%d8%b3%d8%aa%d8%ad%d9%88%d8%a7%d8%b0-%d9%86%d8%a7%d9%81%d8%b1-%d8%af%d9%88%d9%86%d8%a7%d9%85%d9%88/",
      "source": "البوابة العربية للأخبار التقنية",
@@ -3525,20 +3538,6 @@
      "source": "سكاي نيوز عربية",
      "time": "2026-12-30T19:09:48.000Z",
      "seen": "2026-12-30T22:53:23.406Z"
-    },
-    {
-     "title": "حزب الله ينفي وجود أسلحة في حافلة استهدفتها إسرائيل شمال لبنان والجيش اللبناني يعلن نتائج الكشف الأولي",
-     "url": "https://www.bbc.com/arabic/articles/cvx220g5zzkeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-30T18:24:45.000Z",
-     "seen": "2026-12-30T14:59:05.696Z"
-    },
-    {
-     "title": "التحالف يعلن سقوط مقذوف في جازان، والحوثيون يعلنون مقتل 12 في الضالع",
-     "url": "https://www.bbc.com/arabic/articles/cr4ggplw8pg9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-30T18:18:08.000Z",
-     "seen": "2026-12-30T06:37:40.752Z"
     }
    ]
   },
