@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:29:56.709Z",
+ "updated": "2027-01-01T00:39:56.278Z",
  "minute": [
   "شهدت مصر احتفالات برأس السنة الجديدة 2027 وسط تحذيرات من طقس شديد البرودة ونشاط للرياح وشبورة كثيفة.",
   "سجلت أسواق الذهب استقرار الجنيه الذهب عند 44720 جنيهاً مع ترقب حركة أسعار العملات في أول أيام العام.",
@@ -11,7 +11,9 @@
   "at": "2027-01-01T00:19:56.596Z",
   "model": "gemini-3.8-flash",
   "key": 5,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2027-01-01T00:39:56.278Z"
  },
  "markets": [
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49396,
-   "change": -1.09,
-   "asOf": "2027-01-01T00:29:54.000Z",
+   "value": 49227,
+   "change": -1.42,
+   "asOf": "2027-01-01T00:42:52.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1955,7 +1957,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2027-01-01T00:09:56.431Z",
+  "at": "2027-01-01T00:39:56.278Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2858,7 +2860,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2027-01-01T00:09:56.431Z",
+   "at": "2027-01-01T00:39:56.278Z",
    "arabic": 52,
    "total": 204,
    "errors": []
@@ -2869,6 +2871,27 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "موعد مباراة النصر والهلال في الدوري السعودي.. صراع الصدارة والتشكيل المتوقع",
+     "url": "https://www.cairo24.com/2557076",
+     "source": "القاهرة 24",
+     "time": "2027-01-01T01:39:03.000Z",
+     "seen": "2027-01-01T00:39:56.278Z"
+    },
+    {
+     "title": "وفاة المنتج الأمريكي سيدني كيميل منتج فيلم Crazy Rich Asians عن عمر 98 عامًا",
+     "url": "https://www.cairo24.com/2557342",
+     "source": "القاهرة 24",
+     "time": "2027-01-01T01:32:07.000Z",
+     "seen": "2027-01-01T00:39:56.278Z"
+    },
+    {
+     "title": "انخفاض 8 أصناف منها الزيت والسكر وارتفاع الشاي، أسعار السلع الغذائية أول أيام العام الجديد",
+     "url": "https://www.vetogate.com/5802649",
+     "source": "فيتو",
+     "time": "2027-01-01T01:31:15.000Z",
+     "seen": "2027-01-01T00:39:56.278Z"
+    },
     {
      "title": "التصريح بدفن شخص لقي مصرعه إثر سقوط دراجة نارية في مياه النيل بمنشأة القناطر",
      "url": "https://www.cairo24.com/2557479",
@@ -2891,48 +2914,32 @@
      "seen": "2027-01-01T00:29:56.709Z"
     },
     {
-     "title": "لمواجهة أخطار السيول.. البحر الأحمر تنفذ بحيرات وسدودًا وحواجز لحماية المدن والتجمعات السكنية",
-     "url": "https://www.cairo24.com/2557075",
-     "source": "القاهرة 24",
-     "time": "2027-01-01T01:21:24.000Z",
-     "seen": "2027-01-01T00:29:56.709Z"
-    },
-    {
-     "title": "طقس أول أيام 2027، شديد البرودة وشبورة كثيفة وأمطار ورياح تضرب عدة مناطق",
-     "url": "https://www.vetogate.com/5803020",
-     "source": "فيتو",
-     "time": "2027-01-01T01:16:04.000Z",
-     "seen": "2027-01-01T00:19:56.596Z",
-     "impact": "يساعد الأفراد على توخي الحذر أثناء التنقل وتجنب حوادث الطرق بسبب الشبورة والرياح والأمطار."
-    },
-    {
-     "title": "الكهرباء تحذر منتفعي نظام الممارسة من محاضر سرقة التيار وتطالب بتركيب العدادات الكودية",
-     "url": "https://www.cairo24.com/2557220",
-     "source": "القاهرة 24",
-     "time": "2027-01-01T01:07:07.000Z",
-     "seen": "2027-01-01T00:09:56.431Z",
-     "impact": "يحث المواطنين المعتمدين على نظام الممارسة على سرعة التقدم لتركيب العدادات الكودية لتجنب المساءلة القانونية والغرامات."
-    },
-    {
-     "title": "زعيم كوريا الشمالية يوجه رسالة تضامن إلى كوبا ويدعوها للدفاع عن سيادتها",
-     "url": "https://www.elbalad.news/7239345",
+     "title": "بداية 2027.. الارصاد تحذر من تقلبات جوية حادة وموعد نوة رأس السنة في المحافظات الساحلية",
+     "url": "https://www.elbalad.news/7239334",
      "source": "صدى البلد",
-     "time": "2027-01-01T00:14:39.000Z",
-     "seen": "2027-01-01T00:19:56.596Z"
+     "time": "2027-01-01T00:33:11.000Z",
+     "seen": "2027-01-01T00:39:56.278Z"
     },
     {
-     "title": "شبح الحرب يعود في إيران.. انفجارات بقشم وبندر عباس وأصفهان وأنباء عن استهداف قاعدة جوية",
-     "url": "https://www.elbalad.news/7239344",
+     "title": "عمر كمال: نزلت القاهرة بـ20 جنيه واشتغلت دليفري وكاشير وعامل نظافة",
+     "url": "https://www.elbalad.news/7239327",
      "source": "صدى البلد",
-     "time": "2027-01-01T00:03:43.000Z",
-     "seen": "2027-01-01T00:09:56.431Z"
+     "time": "2027-01-01T00:30:00.000Z",
+     "seen": "2027-01-01T00:39:56.278Z"
     },
     {
-     "title": "أطفال أقباط بورسعيد الأرثوذكس بملابس الكريسماس يخطفون الأنظار في ليلة رأس السنة",
-     "url": "https://www.elbalad.news/7239343",
+     "title": "3 أيام إجازة متواصلة.. أول عطلة رسمية في 2027 وقرار حكومي مرتقب",
+     "url": "https://www.elbalad.news/7239099",
      "source": "صدى البلد",
-     "time": "2027-01-01T00:00:53.000Z",
-     "seen": "2027-01-01T00:09:56.431Z"
+     "time": "2027-01-01T00:30:00.000Z",
+     "seen": "2027-01-01T00:39:56.278Z"
+    },
+    {
+     "title": "الآلاف يحتشدون في الكوربة احتفالات بالعام الجديد.. أغانى وألعاب وفرحة",
+     "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxPVFRtRk52MlJLRmNKUFJFWWVqa3cwTG81dDBkdlZtYjJuU0M0SVVYM3lUZVdtb3dFTDhNZ29JX0hFd0xabi15SDZZSWVFRTZGRWNJZnlVbThtRmNyNVVPNk1vaVJvUHdVTTdtVFIxRzkzczl3RWgyVjZ4am83elludlRxbmdnck10eEZ2YnhDbXR1WHYyZ3ZjZ3oyTmtYR2pmVldxa3Jybkg2dUJIWGd5ME43SUpIREZsekJMLVE2QmNSZFNBcW42a2VjS3lwbE1fUDd1MWU3VHFXS0V1Vm1CU3ctNTBfOGdzOHJJOW1KRDhaQ1kwclV6NFBFR2U4OXN4bzMySWhSTVA5WWRIY3pyVFZlY1FxbVBOby0wZmRxNk13djZZdC1zZ0xwWm5zajVrTEpzS2VqSExmUEFBcDJabkVmRmFUczV0RU82S2trZDE1cU5BeDRJYk5YSkpscldIRm9WRTg2WDZWTE9JMERwTUh3QjlFYkhFQm9yZjN1dXllSXRyNjF3aHdIcTRvM1lqcEhKRVp1UlhNakJXeHRVaUJ5TkgtcEsxZ29uclBCRDVqLTI5Q1VBOXJ1LXY3d2tLS0IwUUx5QUpUX2RSRzRkcXpBMWctS1NGQlhoSlpwNUt3dWtITmNIbUl4TEtVWFBINmkwX2d5VHZSWVJLLWJNam1ZdC1hdGdrNzF4S2loYVFPa2R3ZWtFeG9FeXJVdFltY29ONGpucklybDlHNF9KenhjUljSAa8EQVVfeXFMUDA4bzA2aXVQeVVkeHN4aGpWcjBQb3p0Z2lLbzUwV3VSSTZpSmtpbG5DcE51R0lCSG1tVGV1bUpGbl83OU12cnVtTVRuVWlKc1plTXhtNzFfa253T1I3X0xSc3BjRkdveHBDVUhveVVySnEzVEx2enlvZ0ptR1pYb0FtZUFKMk9WbHdKVGxDaktITEtxV2EzQi13M1dCMHhWUlBuQ2hKMUhRclUtNXdOSzJUeUNMb1hOTTRGZl9mSnNJdDJqZkh4aFZ3dFlzUjBjUVJIYlAxQ3lPelpwYjJYQWpQMFVnbnVKUzYtMndoT1lDYnVJaDNVNHJodHpfZmxUQkEwNDd2Mno0R1AxNEZ6WC0tamxsdE9mVUxvajI0SDJZWFZMRGNzcmgwcmVLZ0o0X3p1VmVaT3hFM0xNMG5OelQ0MUVJLTJ4RHlWY2J0aWc5Zkd1U09iWXV5V3duXzdPYjhncS1WVHhPa1ZkOVJVQkJLRDhlb3o0cHRpVURZYzhHdUNQek5FcEY0VFk4cFZERE8zVzRUM0EyckJkNGNudEN6V2FnZW52b0YxR1AtaDIwbG5sbWtfVzZWb2kxNHBpQVdrRmw0MGtsRmlUUWRXVEJoTkRlY1RlLWRqVUxQOUVXcWIwcHAyNVNXQnA5elRqM2Nla2NaTzJoLWNmNGtLekJ0bmZfdktlTVF0Z1RUeExhMjdKckl4YVlyU1ZhdTZCeF9FcDA0dlhrc1lTSkxNdw?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-31T22:00:00.000Z",
+     "seen": "2027-01-01T00:39:56.278Z"
     },
     {
      "title": "«الجو هيقلب».. إنذار جوى بشأن حالة الطقس غدا الجمعة 1 يناير 2027",
@@ -2961,13 +2968,6 @@
      "source": "الشرق الأوسط",
      "time": "2026-12-31T17:23:12.000Z",
      "seen": "2026-12-31T20:08:50.158Z"
-    },
-    {
-     "title": "مدبولي يهنئ الشعب المصري بمناسبة العام الميلادي الجديد",
-     "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPTFJabHdPcE1kdXp4T3QwMDgtNkV3NWVkTFFlR3pNMkg1N2hJLThTLWlYWW1BckJXZEZoVS14d21xMzdCT1p5S2s3NS1WQ3lpQjVnb0xobEZzM1hRZFNIVldDdjgxUnRhU0JSZkkyZE9pZF9LSElGMHRJNm9ublpZT3Z4ZTRfR1Rib3NmdTZvZjFSemxmeUVyUDloUERzdkN6R2FiSk13LXFRaU16c3VmdjhDaVRQc1oxWWFieHY5UjBVLTI1UUQ0M0d6aWViUTNMcXl5TzlRN0VxVkhYTm56NWIxWkRabFk1SUxvSW9hRUV1WmppNTJnUTFkQjNWUzFJcVpaZVVnMjFwd2N5SEJoUUNpcmswN3JtRUhTV05ONHFUVWctVEJvOWc2SnNaV2RlWFlZVUM0cW90VndRUGxvdjlBRUpHc2p1ZzNWYlNZcXBGNmwwY2dCLQ?oc=5",
-     "source": "وكالة أنباء الشرق الأوسط - mena",
-     "time": "2026-12-31T17:11:56.000Z",
-     "seen": "2026-12-31T18:08:49.314Z"
     }
    ]
   },
@@ -3372,6 +3372,13 @@
      "impact": "يوفر للمواطنين والباحثين عن سكن معلومات حول شروط التمويل وتكلفة فائدة الـ 10% المتاحة لتقسيط الإسكان المتوسط والفاخر لعام 2027."
     },
     {
+     "title": "آخر موعد لحجز شقق سكن لكل المصريين 8 لمتوسطي الدخل بمدينة بورفؤاد 2027",
+     "url": "https://www.dostor.org/5831362",
+     "source": "جريدة الدستور",
+     "time": "2026-12-31T16:29:00.000Z",
+     "seen": "2027-01-01T00:39:56.278Z"
+    },
+    {
      "title": "مصر تمد مهلة تقديم إقرارات الضرائب العقارية حتى نهاية مارس 2027",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14VkhSUzFXUUhISWJ0TTFuM3ZGYWR6dWdfTmxxdV93b3ZjLXlKRmRHdG9qNjNiVk1zYllxeVdYUnJUdk90dXRBdERERXZZTE5v?oc=5",
      "source": "ايكونومي بلس",
@@ -3399,14 +3406,6 @@
      "time": "2026-12-31T13:43:00.000Z",
      "seen": "2026-12-31T13:55:37.331Z",
      "impact": "يهم الفئات المستحقة والمواطنين في الشرقية لمعرفة خطط توفير الوحدات السكنية المخصصة بالإيجار الرمزي."
-    },
-    {
-     "title": "توقعات بتراجع أقساط تأمين العقارات 15% عالميًا خلال 2027 مع عودة المنافسة",
-     "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQMkVqTU9LZ0hlMmpOSE9pNjIwWjlPV2xBaXpSR2duYTdoY2hfajNXblFmcjFjNDBYYnkwSUp2RGlkejZ1eXUyZUZfNXN1LWkzT1EzV21pcXNKTGFBSTFNUTdra18xZzZlbkM3eEtoTWNFLVdoeWlfbWNUZDBUSnNmVC1EU2VGN3EwWjRSbHI5cDJsb0x1T09uRUxiemllbjB3SUx6MDJsOVB2UzhtUUVCSjBKdFRpSG9vWUFoWFRQUnc2Q2YtdXFBQUhERnhuZEd1Sjd1bGtFZWY0Qmp0eXM3YWVtbURGLWI0ZDg4X2ZidWFHdVZwNTVDbU9ZZzEtVnZpUzBjQW1WQ2Zyc2F0MGNHSXdvb3FmS3NBYmpwbjhIc29IR0hGcEQwbnNKMGRKVDhCTklKOUw5Mi1xdU5EbGphSnYxSlhfQlRoMlZ4YzdGZkxWUFdzUzlRODFlcTdheHVSdWtWeEtwTXp5a242MTFKZXA1ZG1McG10?oc=5",
-     "source": "جريدة المال",
-     "time": "2026-12-31T13:32:17.000Z",
-     "seen": "2026-12-31T13:35:37.918Z",
-     "impact": "يساعد الشركات والملاك في مصر على ترقب التغير في تكاليف وثائق التأمين العقاري استناداً للتراجعات العالمية."
     }
    ]
   },
@@ -3494,25 +3493,25 @@
      "seen": "2026-12-31T21:38:49.723Z"
     },
     {
+     "title": "حصر سلاح الفصائل.. هل تفقد إيران ذراعها العسكرية في العراق؟",
+     "url": "https://www.aljazeera.net/politics/2027/1/1/%d8%ad%d8%b5%d8%b1-%d8%b3%d9%84%d8%a7%d8%ad-%d8%a7%d9%84%d9%81%d8%b5%d8%a7%d8%a6%d9%84-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82%d9%8a%d8%a9-%d9%87%d9%84-%d8%aa%d9%81%d9%82%d8%af?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-31T21:27:21.000Z",
+     "seen": "2027-01-01T00:39:56.278Z"
+    },
+    {
+     "title": "أمريكا على صفيح ساخن.. 2027 عام الحسم السياسي وخلافة ترمب",
+     "url": "https://www.aljazeera.net/politics/2027/1/1/%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7-%d8%b9%d9%84%d9%89-%d8%b5%d9%81%d9%8a%d8%ad-%d8%b3%d8%a7%d8%ae%d9%86-2027-%d8%b9%d8%a7%d9%85-%d8%a7%d9%84%d8%ad%d8%b3%d9%85?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2026-12-31T21:18:55.000Z",
+     "seen": "2027-01-01T00:39:56.278Z"
+    },
+    {
      "title": "صيحات \"الله أكبر\" داخل كنيستين تثير الذعر في ستراسبورغ الفرنسية",
      "url": "https://www.dw.com/ar/صيحات-الله-أكبر-داخل-كنيستين-تثير-الذعر-في-ستراسبورغ-الفرنسية/a-80327969?maca=ara-rss-ar-all-1125-rdf",
      "source": "DW عربية",
      "time": "2026-12-31T21:16:00.000Z",
      "seen": "2026-12-31T21:28:49.961Z"
-    },
-    {
-     "title": "بين استعادة إرث تاريخي وتغيير إداري.. 12 بلدة بولندية تنضم إلى قائمة المدن في 2027",
-     "url": "https://arabic.euronews.com/2026/12/31/between-reclaiming-historical-heritage-and-administrative-change-12-polish-towns-to-gain",
-     "source": "يورونيوز",
-     "time": "2026-12-31T21:00:46.000Z",
-     "seen": "2026-12-31T21:08:49.470Z"
-    },
-    {
-     "title": "أول تعليق لترامب عن اجتماع إدارته \"رفيع المستوى\" بشأن إيران",
-     "url": "https://arabic.cnn.com/middle-east/article/2027/01/01/iran-threatens-painful-middle-east-war-as-trump-mulls-new-strikes",
-     "source": "CNN بالعربية",
-     "time": "2026-12-31T20:49:37.000Z",
-     "seen": "2026-12-31T20:58:49.426Z"
     }
    ]
   },
