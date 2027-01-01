@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:30:46.316Z",
+ "updated": "2027-01-01T04:40:46.274Z",
  "minute": [
   "شهدت الأسواق المصرية استقراراً في سعر الدولار مقابل الجنيه مع تسجيل الذهب عيار 21 سعر 5590 جنيهاً وقفزة في أسعار اللحوم بداية عام 2027.",
   "أعلنت وزارة المالية مد فترة تقديم إقرارات الضريبة العقارية حتى مارس 2027، مع إتاحة فرصة مشاركة للباحثين المصريين في برنامج صيفي بالنمسا.",
@@ -10,7 +10,9 @@
   "at": "2027-01-01T04:20:47.153Z",
   "model": "gemini-3.6-flash",
   "key": 4,
-  "impacts": 9
+  "impacts": 9,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2027-01-01T04:40:46.274Z"
  },
  "markets": [
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49143,
-   "change": -1.59,
-   "asOf": "2027-01-01T04:30:46.000Z",
+   "value": 49035,
+   "change": -1.81,
+   "asOf": "2027-01-01T04:40:59.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -1954,7 +1956,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2027-01-01T04:10:47.063Z",
+  "at": "2027-01-01T04:40:46.274Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2857,7 +2859,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2027-01-01T04:10:47.063Z",
+   "at": "2027-01-01T04:40:46.274Z",
    "arabic": 52,
    "total": 204,
    "errors": []
@@ -2868,6 +2870,20 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "الدوري السعودي، النصر يستضيف الهلال في ديربي الرياض",
+     "url": "https://www.vetogate.com/5803059",
+     "source": "فيتو",
+     "time": "2027-01-01T05:36:49.000Z",
+     "seen": "2027-01-01T04:40:46.274Z"
+    },
+    {
+     "title": "التحقيق مع منادي سيارات بدون ترخيص تعدى على مواطن بالسب وطلب أموالًا مقابل ركن سيارته بالجيزة",
+     "url": "https://www.cairo24.com/2557481",
+     "source": "القاهرة 24",
+     "time": "2027-01-01T05:30:56.000Z",
+     "seen": "2027-01-01T04:40:46.274Z"
+    },
     {
      "title": "الصقيع يهدد الفول البلدي،\"البحوث الزراعية\" تكشف طرق الوقاية ومكافحة التبقع البني",
      "url": "https://www.vetogate.com/5803036",
@@ -2883,14 +2899,6 @@
      "seen": "2027-01-01T04:20:47.153Z"
     },
     {
-     "title": "فرصة للباحثين المصريين، شروط التقديم للمشاركة في البرنامج الصيفي للعلماء الشباب بالنمسا",
-     "url": "https://www.vetogate.com/5803029",
-     "source": "فيتو",
-     "time": "2027-01-01T05:15:14.000Z",
-     "seen": "2027-01-01T04:20:47.153Z",
-     "impact": "يوفر للباحثين والعلماء الشباب في مصر فرصة للتقدم والمشاركة في برنامج صيفي بالنمسا."
-    },
-    {
      "title": "عمرها نحو 1480 عامًا.. كنيسة التجلي بدير سانت كاترين تحفة معمارية وتاريخية تروي حكايات القرن السادس الميلادي",
      "url": "https://www.cairo24.com/2557197",
      "source": "القاهرة 24",
@@ -2900,13 +2908,6 @@
     {
      "title": "ما حكم الاحتفال بليلة الإسراء والمعراج؟ المفتي يجيب",
      "url": "https://www.cairo24.com/2557362",
-     "source": "القاهرة 24",
-     "time": "2027-01-01T05:00:56.000Z",
-     "seen": "2027-01-01T04:10:47.063Z"
-    },
-    {
-     "title": "تشكيل الأهلي المتوقع أمام منتخب السويس بتروجيت في الدوري",
-     "url": "https://www.cairo24.com/2557536",
      "source": "القاهرة 24",
      "time": "2027-01-01T05:00:56.000Z",
      "seen": "2027-01-01T04:10:47.063Z"
@@ -2973,6 +2974,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "الآن في 5 بنوك.. سعر الدولار اليوم الجمعة 1-1-2027 مقابل الجنيه المصري",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45VHFtWUp6YlZIN0IyNkRjbGNlNDlYVURNSm5aT29HcFpzZmxmOGI2R2prNE82cm01NHVlSU5SSkN4U3JRMkZWcXh1WkgxVEJwSHVlTUlZT0dDbi1nV2ow?oc=5",
+     "source": "المصري اليوم",
+     "time": "2027-01-01T04:31:00.000Z",
+     "seen": "2027-01-01T04:40:46.274Z"
+    },
     {
      "title": "أسعار الدولار في أول أيام2027.. اعرف ماذا حدث في البنوك",
      "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOVThCUF9jcHVab0g3Q1pFcmE5WWt2NGlZUGRQQUFQTkZuSUgzZGNBTVEwYzJfMS1wM0tYMUtoU196UnNvYmdkRF9oZFNJSS1ISkdkOUhiRVBFRjBpa19HbEFMUERJSkt5YUdrZGFNV2p3aENjdUQwZDdacnJFbkpSLU1zYWQtLWl0YVNYQUZ3bjItQmhicmVJSnpBNlhGdFpHWWFXZFhGeU04VlpQTkMzSnY0MGo4ekp6RGtNMnllMUNad3hnUE04ZE5hRzNUQ1Z3amxzYTVndjViV0plaTBnUVAwdVRnTG4tVHdBREZ2d05JanBuSndaS04yLXQ5WTczN0tQbkxlLXBDbXRxbjl1ZEh6V1Ewd0hfTncxZXN0ektVVTk2U185YU9YS282bTc5TjhkT3cxMWM4dlVDclNCM1JDR3pCTTBHTDlMbnB6VkNDdHNqRG1ZQVFRU0wwZlY3ZXlZeTZpVU5WZ0YteDByTGNtV1VHYW5VV0hTcGI2cGJpZTJ6d0pkX3VIYWozc1VGNmVoOXhxNW5LdU13emZNTGNuUQ?oc=5",
@@ -3065,14 +3073,6 @@
      "time": "2026-12-31T22:13:00.000Z",
      "seen": "2026-12-31T23:19:57.164Z",
      "impact": "يؤثر ارتفاع سعر عيار 21 بالمصنعية مباشرة على القدرة الشرائية للراغبين في اقتناء الذهب بمصر."
-    },
-    {
-     "title": "رسميًا الآن بعد الانخفاض الجديد.. سعر الدولار اليوم مقابل الجنيه المصري الجمعة 1 يناير 2027",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qQWpOZ1VrR3lKYjZnelA2cXVnRWVWLVBodWtpWkNFTldYUG05Z0d6M1RGS245MG10OWJKLXpnOF9YOHpoSi11LWg5SzJOV0wteVNCSEdXOUNEeXhjcDQ0?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-31T22:13:00.000Z",
-     "seen": "2026-12-31T22:19:56.952Z",
-     "impact": "ينعكس تراجع سعر الدولار أمام الجنيه المصري على تكلفة المعاملات وقيم الواردات."
     },
     {
      "title": "أقل سعر ذهب في الصاغة الآن",
@@ -3467,6 +3467,13 @@
      "seen": "2027-01-01T02:59:57.083Z"
     },
     {
+     "title": "ترمب يعيّن لي زيلدين سفيرا بالإنابة لدى الأمم المتحدة",
+     "url": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%b9%d9%8a%d9%86-%d9%85%d8%af%d9%8a%d8%b1-%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%a8%d9%8a%d8%a6%d8%a9?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2027-01-01T01:12:21.000Z",
+     "seen": "2027-01-01T04:40:46.274Z"
+    },
+    {
      "title": "بعد نقله للمستشفى.. حركة النهضة تطالب الحكومة بتوضيح الوضع الصحي للغنوشي",
      "url": "https://www.aljazeera.net/news/2027/1/1/%d8%a8%d8%b9%d8%af-%d9%86%d9%82%d9%84%d9%87-%d9%84%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%ad%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%86%d9%87%d8%b6%d8%a9-%d8%aa%d8%b7%d8%a7%d9%84%d8%a8?traffic_source=rss",
      "source": "الجزيرة",
@@ -3496,13 +3503,6 @@
      "impact": "تؤثر التوترات الجيوسياسية والاضطرابات الإقليمية على ثقة المستثمرين وتذبذب أسعار الطاقة وأسواق المال."
     },
     {
-     "title": "تهديد أمريكي بهجوم محتمل وطهران تتوعد وإسرائيل تفتح ملاجئها",
-     "url": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d9%87%d8%af%d9%8a%d8%af-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d8%a8%d9%87%d8%ac%d9%88%d9%85-%d9%85%d8%ad%d8%aa%d9%85%d9%84-%d9%88%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%aa%d9%88%d8%b9%d8%af?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2026-12-31T23:15:33.000Z",
-     "seen": "2027-01-01T02:29:56.528Z"
-    },
-    {
      "title": "انشقاق ابن شقيقة حميدتي عن الدعم السريع وانضمامه إلى الجيش السوداني",
      "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxQbVRWTVZzUjVvQWlzdGFDU0VSaDRJVnFVOE9ad2VmSUpqdWlGU2hEM0sxekZyRjFhSzZKbUZET2I1MHdFcUtwREpBbEpuNC05eEctRXdEYmV0NHQ0TVczamdmdnZEcjNsRktSekRXdXl0aHhZNU1vOU9WSkdhMkRXcG1fRlVOazd2c1N4eUpxalVqaUpHV3htLWN0TmRndzBDV0lRRjJQT2tPRzVRSmhtMFduWHU2Z0dUakN4OXZINGMwQzFKb1owNXZHdDBxUDNkdW9pSVRqeDY0V3lmR1dTc2I0czRPZEt5bDYwcXhlZ0dqRHg2VV95Ynh5ZGlBMWV6R2kwaWVJSGJ3RTZHdzItYjc4TVhaN1BRMmNiWDFvZUxFYWw1Z2pETUJiYl9LYi1CZHBLeGZUVFFRTHFPVG4zZEY0dmNXTlRDTjhUamlLU1pnSExhMXFnQlBMSHc1NFhEUWgwX05lYmpjYlhHUXlPMlNvbWFvTE9zNTFMQmNaeEladXExb21saWpLNGd5aVc5M1JqZk55ZThSbVh6Slp3Y2l1QUhOTjJjOTI2ODRmWDk3X25xNEFCX2lUVnNjTS1PeV9FMFFRV3htdWtqWk5sc0NsR3pHZzZUNDZ2Mml0ZHBfWjJoLTdBUVNLNDRtN2VLTVBGME5hczhhLWJ0ZjB1NzVrYXRaMVE3bGZfVy1PYmpvQ2NfN2FZTjZkeWFJdXNXVjVBSE95aEttRlN6ejlUQ3JxMmREZG9XZ2VsU0N0LUt4WFk4TC1waUJZeGR5c09rdzVJ0gHYBEFVX3lxTE9mazNDM0ttZE00OE5SV1VRMHM0dXlob1VnTWZlYVdDZFlreXBIVElpbzRuSG1xdndiTzA0bDdTb0VPOHQ3dXpQYUlyVDIxS2FCUHJYR2Vvc0NqMUVGSVgtZE8yMTR0djVMSWZEdVJDbUtqaHJBSWRQUzdicnQ5dGpycUhjRTRpZXkzLS1pV0QtaEFnb1RuTFJuUkwzeXNRRWJrY3IxblBiQUx6UGlMLVNqREgzNVFZTno3c2xpekhMc2kwMF9KMVhYYTdKQkhubGVvWGtZZ1ZrRi1DcHVQQlg2OG5EZWNDNGQ5TGVwUWNudTVnbVJqdkUtZmxXb1dpTmZsQ0ZrY0lUNW1LNDR1dHNrd1RqWlg0SlA0SGtPbFdCeVI5ZW93Q1ZKWWJCWXFGMDBxYjZFSE5pMDNlZkpsT3hpQWdFc0pnOXgyd2VOMUlWald1Vk1STFJYeExDU1JrRUMybXpYbzdVYUNSQTJsRWZ2Ym9tejNyVWtESGstN05JbldYSzBwb2xXeVpMVV9uN1diVUFPU2N0cGN6OXFzeHVuR0xLN2R5YXJJUmtPT1NyZlB4c0hWSUU4MjUta19fUEhZejVUSkNhdjVUM2UtVjhvWFRXZXhic3JSWHdBQmExN3ZTMy12LURWbXF2RE5ndVZlX2VvZk9FWUtnbEJDSmR1ZTFQQURWSGt0ZXJWSzFtNW83VVlLU3M0YWw1WWNiVHF4dnU5R2NfZ1pUYlBzUnc0UjF5cEhGMzVQMlhJQzQ5elBLSmpzTC1EZTliRGU0TEZlOTluaFlwZA?oc=5",
      "source": "Masrawy",
@@ -3515,6 +3515,13 @@
    "id": "tech",
    "title": "تكنولوجيا",
    "items": [
+    {
+     "title": "ولاية فيرجينيا تعلن حالة الطوارئ بعد هجمات سيبرانية على جهات حكومية",
+     "url": "https://arabhardware.net/news/virginia-state-of-emergency-ai-cyberattacks",
+     "source": "عرب هاردوير",
+     "time": "2027-01-01T03:42:54.000Z",
+     "seen": "2027-01-01T04:40:46.274Z"
+    },
     {
      "title": "قواعد IATA الجديدة تمنع المسافرين من حمل باور بانك أعلى من 100 واط ساعة",
      "url": "https://arabhardware.net/news/iata-power-bank-flight-rules",
@@ -3543,13 +3550,6 @@
      "source": "عرب هاردوير",
      "time": "2027-01-01T00:47:39.000Z",
      "seen": "2027-01-01T02:49:57.046Z"
-    },
-    {
-     "title": "OpenAI تعترف بخلل في Codex أرسل تعديلات الكود رغم إيقاف التحليلات",
-     "url": "https://arabhardware.net/news/codex-git-diffs-analytics-bug",
-     "source": "عرب هاردوير",
-     "time": "2026-12-31T23:47:39.000Z",
-     "seen": "2027-01-01T00:49:56.893Z"
     },
     {
      "title": "«ريفر» تتيح نموذجًا بـ2.66 تريليون معامل طوّره أربعة أشخاص في نحو شهرين",
