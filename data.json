@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:01:24.889Z",
+ "updated": "2027-01-01T13:11:24.408Z",
  "minute": [
   "تابعت الأسواق في مصر أسعار العملات والذهب مع بداية عام 2027.",
   "تواصلت التطورات في القطاع العقاري بين تحديد مواعيد لحجز الشقق وتوقعات الحركة الاستثمارية بالسوق.",
@@ -11,7 +11,9 @@
   "at": "2027-01-01T12:51:25.168Z",
   "model": "gemini-3.6-flash",
   "key": 1,
-  "impacts": 6
+  "impacts": 6,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2027-01-01T13:11:24.408Z"
  },
  "markets": [
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49352,
-   "change": 0.06,
-   "asOf": "2027-01-01T13:01:25.000Z",
+   "value": 49451,
+   "change": 0.26,
+   "asOf": "2027-01-01T13:17:09.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -241,9 +243,10 @@
   "source": {
    "ar": "بوابة أسعار السلع – مركز المعلومات ودعم اتخاذ القرار",
    "en": "Commodity Prices Portal – Cabinet IDSC",
-   "url": "https://www.npa-ar.com/news/business/316975/"
+   "url": "https://www.cairo24.com/2557653"
   },
   "sources": [
+   "القاهرة 24",
    "نبأ العرب",
    "المصري اليوم"
   ],
@@ -442,6 +445,12 @@
    "4kythv": [
     20819,
     18
+   ],
+   "11fgt4i": [
+    20819
+   ],
+   "4vhrwy": [
+    20819
    ],
    "1bsmvtb": [
     20818
@@ -1989,32 +1998,12 @@
     "n": 1
    }
   ],
-  "total": 481,
+  "total": 483,
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2027-01-01T12:41:24.939Z",
+  "at": "2027-01-01T13:11:24.408Z",
   "items": [
-   {
-    "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
-    "company": "RWS TrainAI",
-    "loc": "Beijing",
-    "url": "https://jobs.lever.co/rws/ae8ab0ed-cffd-4475-879a-b5efc7506a96",
-    "date": "2026-12-21T07:50:31.841Z",
-    "arabic": true,
-    "cat": "eval",
-    "seen": "2026-12-30T16:29:06.283Z"
-   },
-   {
-    "title": "Multilingual AI Data Annotator & Evaluator - Saudi Arabic",
-    "company": "RWS TrainAI",
-    "loc": "Beijing",
-    "url": "https://jobs.lever.co/rws/32023f0f-9fea-4ad8-93cf-5c07f0033ce8",
-    "date": "2026-12-21T07:46:35.939Z",
-    "arabic": true,
-    "cat": "eval",
-    "seen": "2026-12-30T16:29:06.283Z"
-   },
    {
     "title": "Remote Audio Tasks – Arabic Language - New",
     "company": "Lionbridge AI",
@@ -2024,26 +2013,6 @@
     "arabic": true,
     "cat": "voice",
     "seen": "2026-12-12T20:27:56.701Z"
-   },
-   {
-    "title": "AI Language Evaluators - Arabic (Saudi Arabia)",
-    "company": "RWS TrainAI",
-    "loc": "Riyadh",
-    "url": "https://jobs.lever.co/rws/906ae20d-b146-477a-a8ed-1eb5b3d7ce55",
-    "date": "2026-12-08T15:44:36.807Z",
-    "arabic": true,
-    "cat": "eval",
-    "seen": "2026-12-30T16:29:06.283Z"
-   },
-   {
-    "title": "AI Language Evaluators - Arabic (Morocco)",
-    "company": "RWS TrainAI",
-    "loc": "Casablanca",
-    "url": "https://jobs.lever.co/rws/bd59fe02-f340-4af3-89cb-11253d0cf223",
-    "date": "2026-12-08T15:35:52.387Z",
-    "arabic": true,
-    "cat": "eval",
-    "seen": "2026-12-30T16:29:06.283Z"
    },
    {
     "title": "Language Alignment & Resource Partner (Arabic) - Freelance AI Trainer Project",
@@ -2306,16 +2275,6 @@
     "seen": "2027-01-01T10:11:24.733Z"
    },
    {
-    "title": "Search Engine Evaluator - Arabic (Saudi Arabia)",
-    "company": "RWS TrainAI",
-    "loc": "Riyadh",
-    "url": "https://jobs.lever.co/rws/ef9762f2-d4ec-4c73-852a-d5f3aaae3237",
-    "date": "2026-10-02T11:45:47.851Z",
-    "arabic": true,
-    "cat": "eval",
-    "seen": "2026-12-30T16:29:06.283Z"
-   },
-   {
     "title": "Remote Audio Tasks – Arabic Language",
     "company": "Lionbridge AI",
     "loc": "Egypt",
@@ -2394,6 +2353,56 @@
     "arabic": true,
     "cat": "voice",
     "seen": "2026-12-30T17:59:05.724Z"
+   },
+   {
+    "title": "Expert Audio Transcriber, Libyan Arabic",
+    "company": "Perle",
+    "loc": "Libya - Remote",
+    "url": "https://ats.rippling.com/perle/jobs/a8cc9970-b178-4f69-b377-85a87204a02a",
+    "date": null,
+    "arabic": true,
+    "cat": "voice",
+    "seen": "2027-01-01T13:11:24.408Z"
+   },
+   {
+    "title": "Expert Audio Transcriber, Mesopotamian Arabic (Iraqi)",
+    "company": "Perle",
+    "loc": "Iraq - Remote",
+    "url": "https://ats.rippling.com/perle/jobs/d0c74c1d-e896-47e7-9e49-6d56acebd21c",
+    "date": null,
+    "arabic": true,
+    "cat": "voice",
+    "seen": "2027-01-01T13:11:24.408Z"
+   },
+   {
+    "title": "Expert Audio Transcriber, Moroccan Arabic (Darija)",
+    "company": "Perle",
+    "loc": "Morocco - Remote",
+    "url": "https://ats.rippling.com/perle/jobs/525a4f27-baaa-4bcf-92ef-557d5ed94a8f",
+    "date": null,
+    "arabic": true,
+    "cat": "voice",
+    "seen": "2027-01-01T13:11:24.408Z"
+   },
+   {
+    "title": "Expert Audio Transcriber, Nahari Arabic (Yemeni)",
+    "company": "Perle",
+    "loc": "Yemen - Remote",
+    "url": "https://ats.rippling.com/perle/jobs/2994a0da-4c91-42b1-9f1b-1db395eee84a",
+    "date": null,
+    "arabic": true,
+    "cat": "voice",
+    "seen": "2027-01-01T13:11:24.408Z"
+   },
+   {
+    "title": "Expert Audio Transcriber, Najdi Arabic",
+    "company": "Perle",
+    "loc": "Saudi Arabia - Remote",
+    "url": "https://ats.rippling.com/perle/jobs/58ef8bc1-057c-4836-ac02-d48fe0ccac5e",
+    "date": null,
+    "arabic": true,
+    "cat": "voice",
+    "seen": "2027-01-01T13:11:24.408Z"
    },
    {
     "title": "Market Curation Editor — Politics",
@@ -2852,12 +2861,6 @@
     "ar": 0
    },
    {
-    "name": "RWS TrainAI",
-    "url": "https://jobs.lever.co/rws",
-    "n": 5,
-    "ar": 5
-   },
-   {
     "name": "Cohere",
     "url": "https://jobs.ashbyhq.com/cohere",
     "n": 0,
@@ -2877,29 +2880,31 @@
    }
   ],
   "counts": {
-   "arabic": 52,
-   "total": 204
+   "arabic": 47,
+   "total": 199
   }
  },
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2027-01-01T11:04:44.543Z",
-   "articles": 2,
+   "at": "2027-01-01T13:17:11.574Z",
+   "articles": 3,
    "items": 8,
    "changed": 0
   },
   "indicators": {
    "ok": true,
-   "at": "2027-01-01T11:04:49.988Z",
-   "headlines": 8
+   "at": "2027-01-01T13:17:17.445Z",
+   "headlines": 10
   },
   "aijobs": {
    "ok": true,
-   "at": "2027-01-01T12:41:24.939Z",
-   "arabic": 52,
-   "total": 204,
-   "errors": []
+   "at": "2027-01-01T13:11:24.408Z",
+   "arabic": 47,
+   "total": 199,
+   "errors": [
+    "RWS TrainAI"
+   ]
   }
  },
  "sections": [
@@ -2908,25 +2913,25 @@
    "title": "مصر",
    "items": [
     {
-     "title": "بدرية طلبة: اتقال عليا مدمنة بسبب نحافتي.. واكتشفت بعد 10 سنين معاناة إصابتي بغدة",
-     "url": "https://www.cairo24.com/2557663",
+     "title": "محافظ أسوان يؤدي صلاة الجمعة بمسجد الشيخ صالح الجعفري بحي العقاد.. ويستمع لمطالب المواطنين",
+     "url": "https://www.cairo24.com/2557668",
      "source": "القاهرة 24",
-     "time": "2027-01-01T14:00:56.000Z",
-     "seen": "2027-01-01T13:01:24.889Z"
+     "time": "2027-01-01T14:08:54.000Z",
+     "seen": "2027-01-01T13:11:24.408Z"
     },
     {
-     "title": "تفاصيل تحليل لجنة الحكام لحالات الجولتين 12 و13 من الدوري الممتاز",
-     "url": "https://www.cairo24.com/2557659",
+     "title": "نادي نقابة المهن التمثيلية يحتفل باستقبال العام الجديد 2027 في أجواء فنية واحتفالية مميزة",
+     "url": "https://www.cairo24.com/2557661",
      "source": "القاهرة 24",
-     "time": "2027-01-01T13:58:20.000Z",
-     "seen": "2027-01-01T13:01:24.889Z"
+     "time": "2027-01-01T14:08:48.000Z",
+     "seen": "2027-01-01T13:11:24.408Z"
     },
     {
-     "title": "بينهم نجل عم الإخواني حسن مالك.. تجديد حبس المتهمين في قضية المخدرات الكبرى بالجيزة 45 يومًا",
-     "url": "https://www.cairo24.com/2557660",
+     "title": "نرمين الفقي تحاول قتل ابنها وتفقد والدها في مسلسل فوبيا الحلقة 11",
+     "url": "https://www.cairo24.com/2557669",
      "source": "القاهرة 24",
-     "time": "2027-01-01T13:57:24.000Z",
-     "seen": "2027-01-01T13:01:24.889Z"
+     "time": "2027-01-01T14:05:29.000Z",
+     "seen": "2027-01-01T13:11:24.408Z"
     },
     {
      "title": "قمصان يراجع خطة مباراة بتروجت مع لاعبي الأهلي",
@@ -2943,25 +2948,25 @@
      "seen": "2027-01-01T12:21:24.799Z"
     },
     {
-     "title": "الرسوم الجديدة وكيفية استخراج قيد عائلي 2027",
-     "url": "https://www.elbalad.news/7239707",
+     "title": "الصين تتولى رسميا الرئاسة الدورية لمجموعة بريكس خلفا للهند",
+     "url": "https://www.elbalad.news/7239762",
      "source": "صدى البلد",
-     "time": "2027-01-01T13:00:00.000Z",
-     "seen": "2027-01-01T13:01:24.889Z"
+     "time": "2027-01-01T13:10:23.000Z",
+     "seen": "2027-01-01T13:11:24.408Z"
     },
     {
-     "title": "البجوات بالوادي الجديد.. مدينة الموتى وأقدم جبانة مسيحية.. تضم 263 قبة من الطوب اللبن تحكي قصص الأنبياء منذ 1800 عام",
-     "url": "https://www.elbalad.news/7239688",
+     "title": "حياة خفية على الكوكب الأحمر.. أين تختبئ كائنات المريخ؟",
+     "url": "https://www.elbalad.news/7239756",
      "source": "صدى البلد",
-     "time": "2027-01-01T13:00:00.000Z",
-     "seen": "2027-01-01T13:01:24.889Z"
+     "time": "2027-01-01T13:09:23.000Z",
+     "seen": "2027-01-01T13:11:24.408Z"
     },
     {
-     "title": "سعر ومواصفات كيا سبورتاج 2027 في السعودية.. صور",
-     "url": "https://www.elbalad.news/7239663",
+     "title": "19 شهيدًا خلال 12 ساعة من 2027.. قصف مكثف على مناطق متفرقة في غزة",
+     "url": "https://www.elbalad.news/7239761",
      "source": "صدى البلد",
-     "time": "2027-01-01T13:00:00.000Z",
-     "seen": "2027-01-01T13:01:24.889Z"
+     "time": "2027-01-01T13:08:57.000Z",
+     "seen": "2027-01-01T13:11:24.408Z"
     },
     {
      "title": "من الفاروا التي دمرت ثلثي المناحل إلى طفيل «تروبيلايلابس».. أمراض ومبيدات ومضادات حيوية تهدد عسل النحل المصري",
@@ -3012,6 +3017,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "\"أنثروبيك\" تراجع سياسات جمع البيانات بعد حادثتي خصوصية",
+     "url": "https://www.skynewsarabia.com/business/1915088-%D8%A3%D9%86%D8%AB%D8%B1%D9%88%D8%A8%D9%8A%D9%83-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A7%D8%AA-%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%AD%D8%A7%D8%AF%D8%AB%D8%AA%D9%8A-%D8%AE%D8%B5%D9%88%D8%B5%D9%8A%D8%A9",
+     "source": "سكاي نيوز عربية",
+     "time": "2027-01-01T12:57:58.000Z",
+     "seen": "2027-01-01T13:11:24.408Z"
+    },
     {
      "title": "بالصور: كيف استقبل العالم سنة 2027؟",
      "url": "https://www.bbc.com/arabic/articles/cxr55d9zq71yo?at_medium=RSS&at_campaign=rss",
@@ -3091,13 +3103,6 @@
      "source": "BBC عربي",
      "time": "2027-01-01T12:29:35.000Z",
      "seen": "2027-01-01T07:30:46.290Z"
-    },
-    {
-     "title": "مالكة \"غوتشي\" تتخلص من منتجات بقيمة تقدر بـ78.5 مليون دولار",
-     "url": "https://www.skynewsarabia.com/business/1915079-%D9%85%D8%A7%D9%84%D9%83%D8%A9-%D8%BA%D9%88%D8%AA%D8%B4%D9%8A-%D8%AA%D8%AA%D8%AE%D9%84%D8%B5-%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-%D8%AA%D9%82%D8%AF%D8%B1-%D8%A878-5-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1",
-     "source": "سكاي نيوز عربية",
-     "time": "2027-01-01T12:23:32.000Z",
-     "seen": "2027-01-01T12:31:24.821Z"
     },
     {
      "title": "سعر الجنيه الذهب اليوم الجمعة 1 يناير 2027",
@@ -3225,6 +3230,20 @@
    "title": "وظائف",
    "items": [
     {
+     "title": "وظائف مصر للطيران 2027، تعرف على التخصصات وشروط التقديم",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sUVFsblROcVFDLTNSOFNLWDNVNHNpSzRzeEJTTDRHX1YyeTFZWEFtX1pWc1U4Y2dyamJTVFdTbndsVl9LRXNF?oc=5",
+     "source": "فيتو",
+     "time": "2027-01-01T13:07:00.000Z",
+     "seen": "2027-01-01T13:11:24.408Z"
+    },
+    {
+     "title": "خريطة وظائف مصر للطيران ومواعيد التقديم.. دبلومات وإعدادية ومؤهلات عليا",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WY0pCbS1fbnlfcXFtYTVUZ1JjM0RoOVZvbExXU3NpVVc3bm1pZ1RvZEFJRVlzdGV2dWlJLWlteEVrNWZ5Rl9UT295VXE5Y3VscS1hVFExLVRzSDNO?oc=5",
+     "source": "الوطن",
+     "time": "2027-01-01T13:00:47.000Z",
+     "seen": "2027-01-01T13:11:24.408Z"
+    },
+    {
      "title": "وظائف وزارة العمل الجديدة 2027.. 6198 فرصة عمل جديدة في 42 شركة بالقطاع الخاص | تحذير هام للشباب",
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1WVEhfTS1YN3hhUHJ5MU5DMVN1amMxc0NUWDUzVWxlZjA0M1hubGxucDBCbkJjSEVseDloS0M0TTdQRHVmcWc?oc=5",
      "source": "القاهرة 24",
@@ -3307,20 +3326,6 @@
      "source": "مبتدا",
      "time": "2027-01-01T00:55:00.000Z",
      "seen": "2027-01-01T07:40:47.088Z"
-    },
-    {
-     "title": "وظائف جديدة لأعضاء هيئة التدريس ومساعديهم بجامعة الملك سلمان الأهلية (تفاصيل)",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5LMF9xbHVDWWtESlhrbEQtRlptZGRMSWRnbkhJZk9ieXlobWtNRXg0UTlnbDRpUUN0Zl9PdDdESDY1RGVB?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2026-12-31T18:24:56.000Z",
-     "seen": "2026-12-31T18:38:49.645Z"
-    },
-    {
-     "title": "وزارة العمل تعلن فرص عمل جديدة فى طنطا برواتب تصل إلى 15 ألف جنيه",
-     "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPOFZibXRZQUdVNHE5UHgzR1NHYVhaek5iLXhVX2x5RlVkVjhHN0NxSTdYYWZ0X2pZWGIydS1wa0EzdnBJeEUyWVBMLVcwdmdYTXhfTUo3V3V2ME1tZ0ExaWh3WlhxNVlvdVVaOXJjMkRaSkM2a3psLUY2V1dqSUFZWE1zMldpM19NbjFyTUx3aEgtSHEwT1dQcTV2Snd3TkpTYnJfdU4zdG5VOWE5N294d3BZbFZyejBRYlF5ckItTHZCWVhhZzF6N0pnN3UzQi1tWFdKTzhSeWV6ZFhpVkZuUXdzemUyQmNQenNobTU4OE1yelgwUzFxTWxzR3Vzc0tnQkRxTHduTE5UVnRlNWplZTB3aVN0NktGYlo4aDFuY1BIT3V5SHkzOHhNZnRiaTFDWjRoNW42TUZIbEpKZEtFUFJQSTJfNmI2bHVkT3hNLTRINmYwQWQ2dXZXQmFIZWVpWnp6ekExdHI2V2NINHYxMm1GZzc3alJoYmduYU1XS0taT1dmVHItUzVIQWJ6eUpTbDVyUG9OQjZaMVVfRGE2X0h5cmFZUTTSAaIDQVVfeXFMTkhxQ0p0N2tOeklTV19jTUQ5Mk41OFQ3eWdOOV9oR3pyLWI4WUsxczRCSDZOWVZudDdiY2NGTG5pSDN0SHlsQ2ZvMWg1aTlySTY1YlBvb1lNV09mUWU1VmhMc09TQzlrbExwTmJMTWJETmJtTXhQeklpN3BxSTlGYnkwUUNNaDA4c01tUG5TVWJJb2h5YnBNMmdWcWppZXVPaFNWM3hPQ3JfSXBmTzRveE45YkFhZjJPcFY5UVltQjBSSWhtVHZhRGx5d1l4RnZBMk5nMUVSTU5Wd2pUNnhlaFVHQ1pyVVVza3BVdU1XS1N4ZC1Ga01IdU41SklKRWJtOUdMUlZqSXpMMl9qSTlEMHFLOGY1YW9oN0czM3VNa1Zsa0x4bnZJMnc2dlZFYTlVejVhTzk2cG52eDI3SzBrLU03a21JdXhyV0ZtY0Z0Nkt2S2lmclBkVHpfeVV3WUpvVXJrX0RISzh3US14anJkd2lvWmxMRGlxU2dqaTYyR0RqcGdyb0QydFJoMDRPQWxNNm5yeE9mSE1tR2JTMlk4QTltdw?oc=5",
-     "source": "اليوم السابع",
-     "time": "2026-12-31T12:05:00.000Z",
-     "seen": "2026-12-31T12:15:37.716Z"
     }
    ],
    "ai": false
@@ -3329,6 +3334,13 @@
    "id": "realestate",
    "title": "عقارات",
    "items": [
+    {
+     "title": "وزيرة الإسكان تتابع مشروعات رفع كفاءة الخدمات بالشروق",
+     "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOWndnenM3MHNnaHFlTktuMTg1NFZoZzJGcEFlMzhKdHItMGNtNmxERzJDMVh3Q2hyN3RlelVpQ2tBekdZNnRFLXA5TkhvektQX2czN3NXTjZraUVqX2VVbnE1TmdDRV9hLWxVckluWlhBMEFVQkVQX2RKUU54MndKMXVfa1NvQXc2TXFfbUNaT3lVQktSR0lEb0hRSHJsdllnTi16TENEX0tkOUpKWGVJdHlhdFpCaFFUR05wd1dub1dDbXB1VTRwX21OMUFYVE1RejhlOG9UTkFJM0VycUUzcHlDVnlTVnRlT2N1eDNTeG5rVnZldnVZOW1GMnc5ZXBjVGNmWGZRS2xiM2RWWXRsSElWT2VVYTJSc2JkODlhc19UYXBqcVpLZDBJVmdQUmlyLWxmbE44d0tGdDI4dVZPRk41U0xSWjNlM01Qd2otMDZaemM?oc=5",
+     "source": "صدى البلد عقارات",
+     "time": "2027-01-01T13:08:26.000Z",
+     "seen": "2027-01-01T13:11:24.408Z"
+    },
     {
      "title": "736.2 مليار درهم تصفات عقارات دبي خلال 2026",
      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPSlZwazEySDdsa2VFVkdWN2wxaUJCeE1FdURaNXhNRmo4QkxNcE5OMVE1TS1OTWZDSS1JdktXYU5PQ09pYXlvOHRBZFZuVFVzV2Q5bk1PckYyVm90TVdmdGwtRWtmNkdNQlo4dlh6X2k3RmtJSHJ0UUtsdXJZc2xCVk0wdlB2aW5va2g0OFdKNC1UZ0Uxazh6Q21zSUQwTmhWbXgxZDVJdzh1NV9IMzZjTUVLNWtNSVlhc3VYclZ6TGxxRHc4VzVzRk5hU0hWOE9fQmZyYXhDOG03UlZaOGhhX2pFUkRrb1EzVF9HcjdpOG5pZGJhZnV1Zm9KRGVSZmd2R2MxZ2swNnRKRVNycE9SUU5kanRRZHgtSWxLYlpEcWxmR3BDaWt6U09SeFlldDZoOEdVcl9lbEV4M3YyVUhB?oc=5",
@@ -3426,13 +3438,6 @@
      "time": "2026-12-31T18:12:49.000Z",
      "seen": "2027-01-01T00:19:56.596Z",
      "impact": "يمنح ملاك العقارات في مصر مهلة إضافية حتى مارس 2027 لتقديم إقراراتهم الضريبية دون الوقوع في غرامات تأخير."
-    },
-    {
-     "title": "وزارة “الإسكان” طرحت مشاريع تطوير عقاري بقيمة 2,8 مليار دولار.. والعمل جار على مشروع مدينة جديدة في دير الزور",
-     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQbUZBejR4MkVrV1ZKUDRZdUFNRGdOVlQzRzNiZFJUYnQxTTJWN3ZFQjMtTXJJakctSmllNEhfaVlKOUNhWWdsSjlQajdjYXFQNlU4WUZBZTQ4ZEJPZFN5RVB2QWlqZ2tfUmRXRU9vZXA0M1JHY3FDTllGMUpVc0RLLUNlQzF2UXVKbXFuQzJOSmN1RE1veTd2R3VITURqSFZIQ0MxWHlfY280Q00yTmIyRGtXLXRYRWM1Nmk1YU1DTFpXM2V5YUluSkNQZnNZN3phMlVNeUxNZEJ5S1pKN1k5YlZIUjZFbmdFRjlYT21EdkI1Q3dnUG40elpkREpVX005cnMwdGlRaHp4eHVoSHdKY2JZLWxRSDY3TTdqYlZIanpJbk9UMzdlQkk4bzl5R1JhZFdVN25n?oc=5",
-     "source": "صحيفة الوطن السورية",
-     "time": "2026-12-31T17:51:46.000Z",
-     "seen": "2026-12-31T17:58:50.056Z"
     }
    ]
   },
@@ -3446,6 +3451,13 @@
      "source": "يورونيوز",
      "time": "2027-01-01T13:00:21.000Z",
      "seen": "2027-01-01T13:01:24.889Z"
+    },
+    {
+     "title": "مدينتان إسرائيليتان تستعدان لتجدد الحرب مع إيران",
+     "url": "https://www.skynewsarabia.com/world/1915030-%D9%85%D8%AF%D9%8A%D9%86%D8%AA%D8%A7%D9%86-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%AA%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D9%86-%D9%84%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+     "source": "سكاي نيوز عربية",
+     "time": "2027-01-01T12:56:29.000Z",
+     "seen": "2027-01-01T13:11:24.408Z"
     },
     {
      "title": "ليبيا.. بوادر توافق سياسي لإنهاء الانقسام وتوحيد المؤسسات",
@@ -3474,13 +3486,6 @@
      "source": "CNN بالعربية",
      "time": "2027-01-01T12:21:14.000Z",
      "seen": "2027-01-01T12:31:24.821Z"
-    },
-    {
-     "title": "إيران تعلن عن اجتماع إقليمي وسط مخاوف من \"ضربة\"",
-     "url": "https://www.skynewsarabia.com/world/1915065-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A-%D9%88%D8%B3%D8%B7-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%B6%D8%B1%D8%A8%D8%A9",
-     "source": "سكاي نيوز عربية",
-     "time": "2027-01-01T12:20:01.000Z",
-     "seen": "2027-01-01T12:21:24.799Z"
     },
     {
      "title": "مجموعة قرصنة مرتبطة بإيران تزعم اختراق كاميرات الشاباك.. ماذا تكشف التسجيلات التي نشرتها؟",
@@ -3651,6 +3656,13 @@
    "title": "رياضة",
    "items": [
     {
+     "title": "إصابة قوية تحرم إندريك من مغادرة ريال مدريد",
+     "url": "https://www.skynewsarabia.com/sport/1915039-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%82%D9%88%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B1%D9%85-%D8%A5%D9%86%D8%AF%D8%B1%D9%8A%D9%83-%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF",
+     "source": "سكاي نيوز عربية",
+     "time": "2027-01-01T13:00:26.000Z",
+     "seen": "2027-01-01T13:11:24.408Z"
+    },
+    {
      "title": "هل يبتسم الحظ؟.. برشلونة يتخذ قرارا غير معتاد في الديربي",
      "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxPUHUtYkh4RXo5alF2bzhGYk9LZFRPRzJrNFM1TnBabmJMYTZWcDBKbVhnYVhVbUJZWEoyZXhqUGFSRFJUekdKMWlkS0VPYkloM0RXYlFSMk95eUk2YUdMem0zVEtWOWhEaURrbU5VdC1hVjIxNlBXSWdZOUVCM3pScW5jSm92d1ZLZEpjSDFlQTV1Qk9vMlBNOFVBbnF2NWZFYVg1OHVNU3VCOTRYdFpOM25tNnNtWFQzc2R1bUF0TGM4cXMwazl1c25KLXNfak1JLUZJdmRRMVRBYXd4QWdMWDZtdmZKMU9CcHNaYmhvZDNOREJSN0NmWjZGUlByVlJKWDA1eGl3VkFuUjRkSTEyVlhaWnp5OG5XbnlnUkJPUTZwUEJyTFBlZzhjMTJsXzFlZk81aDdtaFA1VkhYdEJkVklCLUp2eDhMNmJmRWpaWGQxbFk0d1ZHWXBjbTdDcmdZeWMwZm95UXpFMjFBdVJrTmxsakdLaTFQMEhpN2Y0NGtIN3p3MEpoWG5zcDBON2FTRUdKVXRhSWxGYUdSZW9ZekZYZmI1eVQxM25ROWhOX29oVjNOcDRDRUZNWExZNW9YMjQ1OVVIQklVVVY1dllucjVqR2hkbVdIV0lPdWF2NUJGbDJpc0VTanQxLURyVXJTZzJsbkt5b0xUeW1GSDhwVW83cFItRHJfRy1pZkl4QjdQblpvLVlqV25BbUgwanM?oc=5",
      "source": "Kooora",
@@ -3740,13 +3752,6 @@
      "source": "صدى البلد",
      "time": "2027-01-01T00:59:00.000Z",
      "seen": "2027-01-01T08:20:47.005Z"
-    },
-    {
-     "title": "محمد سيحا يعتذر لجماهير المصري: «حقكم عليا.. ومفيش مبرر للغلط اللي حصل مني»",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MFBKWk1SZklJRG5lbXlqZ284NXVmbUFkM0FUdGEya0FORTFQaXFOQVA5WGhMd2hGV3JZUEE3RFB1b1VCc2tnM0dqbTNlNDlzR1RhemxMQlNMZzJKR05Z?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-31T22:53:00.000Z",
-     "seen": "2027-01-01T02:19:56.404Z"
     }
    ],
    "ai": false
@@ -3762,11 +3767,6 @@
    "section": "egypt",
    "feed": "اليوم السابع",
    "error": "no items"
-  },
-  {
-   "section": "economy",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
   }
  ],
  "marketErrors": []
