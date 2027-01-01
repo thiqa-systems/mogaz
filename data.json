@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:10:47.134Z",
+ "updated": "2027-01-01T07:20:46.251Z",
  "minute": [
   "بدأت مصر تطبيق التعديلات التأمينية الجديدة التي تتضمن رفع الحدين الأدنى والأقصى للاشتراك.",
   "سجلت أسواق الذهب في مصر تحركات سعرية تضمنت وصول عيار 21 إلى 5600 جنيه وجنيه الذهب إلى 44800 جنيهاً بالتوازي مع تراجع أعيرة أخرى.",
@@ -11,7 +11,9 @@
   "at": "2027-01-01T07:00:46.474Z",
   "model": "gemini-3.8-flash",
   "key": 3,
-  "impacts": 9
+  "impacts": 9,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2027-01-01T07:20:46.251Z"
  },
  "markets": [
   {
@@ -176,9 +178,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49321,
-   "change": -1.24,
-   "asOf": "2027-01-01T07:10:45.000Z",
+   "value": 49264,
+   "change": -0.12,
+   "asOf": "2027-01-01T07:20:47.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2874,6 +2876,13 @@
    "title": "مصر",
    "items": [
     {
+     "title": "سعر الخضار اليوم، انخفاض 9 أصناف منها الطماطم والبصل وارتفاع الكوسة 7 جنيهات",
+     "url": "https://www.vetogate.com/5802624",
+     "source": "فيتو",
+     "time": "2027-01-01T08:11:15.000Z",
+     "seen": "2027-01-01T07:20:46.251Z"
+    },
+    {
      "title": "بعد انتهاء العام.. ماذا قدم الأهلي والزمالك وبيراميدز في 2026؟",
      "url": "https://www.cairo24.com/2557448",
      "source": "القاهرة 24",
@@ -2910,33 +2919,25 @@
      "impact": "يمس الموظفين وأصحاب الأعمال في مصر لمعرفة حدود وقيمة الاشتراكات التأمينية الجديدة الواجب سدادها."
     },
     {
-     "title": "أسعار الأسماك اليوم، انخفاض البلطي والبوري والكابوريا وارتفاع المكرونة والجمبري الوسط",
-     "url": "https://www.vetogate.com/5802634",
-     "source": "فيتو",
-     "time": "2027-01-01T07:34:00.000Z",
-     "seen": "2027-01-01T06:40:47.181Z",
-     "impact": "يساعد المستهلكين في مصر على متابعة تكلفة ميزانية الغذاء مع تباين أسعار الأسماك والجمبري."
+     "title": "لص يستولي على متعلقات شخصية من سيارة.. وقرار بشأنه",
+     "url": "https://www.elbalad.news/7239439",
+     "source": "صدى البلد",
+     "time": "2027-01-01T07:18:48.000Z",
+     "seen": "2027-01-01T07:20:46.251Z"
     },
     {
-     "title": "ترامب يتوقع رحيل عائلة كاسترو عن كوبا",
-     "url": "https://www.elbalad.news/7239432",
+     "title": "6 مسلسلات تتمسك بالـ30 حلقة في رمضان 2027",
+     "url": "https://www.elbalad.news/7239428",
      "source": "صدى البلد",
-     "time": "2027-01-01T07:09:11.000Z",
-     "seen": "2027-01-01T07:10:47.134Z"
+     "time": "2027-01-01T07:16:49.000Z",
+     "seen": "2027-01-01T07:20:46.251Z"
     },
     {
-     "title": "أول يوم بالسنة.. سعر الذهب الان في مصر",
-     "url": "https://www.elbalad.news/7239427",
+     "title": "خطأ شائع يرتكبه السائقون في الشتاء",
+     "url": "https://www.elbalad.news/7239418",
      "source": "صدى البلد",
-     "time": "2027-01-01T07:07:04.000Z",
-     "seen": "2027-01-01T07:10:47.134Z"
-    },
-    {
-     "title": "بسبب هجمات إلكترونية.. فيرجينيا خامس ولاية أمريكية تعلن حالة الطوارئ",
-     "url": "https://www.elbalad.news/7239422",
-     "source": "صدى البلد",
-     "time": "2027-01-01T07:04:32.000Z",
-     "seen": "2027-01-01T07:10:47.134Z"
+     "time": "2027-01-01T07:15:21.000Z",
+     "seen": "2027-01-01T07:20:46.251Z"
     },
     {
      "title": "نزع ملكية أراضٍ لتوسعة محطة معالجة الصرف الصحي بالمنوفية",
@@ -2944,6 +2945,13 @@
      "source": "Masrawy",
      "time": "2027-01-01T01:30:00.000Z",
      "seen": "2027-01-01T01:39:57.070Z"
+    },
+    {
+     "title": "عمره أكثر من 200 عام.. منزل تاريخى بقنا يكشف أسرار عائلة القلفة «صور»",
+     "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPSUZ6SkZuMm9yUHdOVnQ3eW9Ud28xdk9fbEhGLW90RXFpZTZMWkZ6WEp5X3YxTUtLVlg2Ym5oc242MzNoa1JnQUhQbXJUbno0LVhSV3IwQjFoTDVfUTJSTXRXeExCbG11WjFIeVFRNTVPSTUyaWdOVkZ5NXVVYjlSbEhxYTE1Q2locFhNcEUwdjBUWUR6UTFydHdVNVJjQTFmVHZMMDFZZmllNExOVWl3YUhXZGIwSjV3ZktJaFBtOWl1Q2hWX3hiV1QweEZzOG95SW5aRnlhem81VmRmTjhuTTRNQlN1clhfRGNKaGZ6a21MX0FhUl8xTWR2bmlPWi1CZW9nWXNiR3hjNUtoeUJPcW4yb1JXSWpiR1FLejlsZGhfd2JvVi0yXzZRMVFZVjBDVEhQYTZ2OWdrdVNXTHB6YW9NQWlNV3NNeExpVFZDeTA1MHQ5YkZEdmNLd2h3MGp3Z2U2UkRPMW9kWk5aOF8zS19TVFJUZUpDcExaMkVHZ2ZHTlRMRTcwVg?oc=5",
+     "source": "اليوم السابع",
+     "time": "2027-01-01T00:30:00.000Z",
+     "seen": "2027-01-01T07:20:46.251Z"
     },
     {
      "title": "سعر أنبوبة البوتاجاز في أول أيام العام الجديد 2027",
@@ -2965,13 +2973,6 @@
      "source": "اليوم السابع",
      "time": "2026-12-31T22:00:00.000Z",
      "seen": "2027-01-01T00:39:56.278Z"
-    },
-    {
-     "title": "«الجو هيقلب».. إنذار جوى بشأن حالة الطقس غدا الجمعة 1 يناير 2027",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MRVVUTVhyUlg2VXhiOFE4YnRkbERZQlVmZDU2X3lpYmRvc1cyVjR2cU00UlFwdGJKTXlpVElxbl9SbXktQ3M5dTVzN3B3WGJvWF9iMTNSR3JOZnVqUDRv?oc=5",
-     "source": "المصري اليوم",
-     "time": "2026-12-31T19:39:00.000Z",
-     "seen": "2026-12-31T23:49:56.918Z"
     }
    ]
   },
@@ -2979,6 +2980,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "سعر الذهب اليوم الجمعة 1 يناير 2027| عيار 21 بـ 5600 جنيه ومكاسب الأوقية 50 دولار",
+     "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOYnhfTnpxbXJQbndxTmp5OFJkQlo2SmpiUklQSncwZzhGUmlNUGhXNXZZN2hTVHYwakU3Z0hJc3pJOF9ub2hUNmV4ckJ4OWwtc3Z1b0FJZE9leXNYWHRobVl5alZsM28taUtiNEpLeUt2c2JFanQzNDZtNHgtSTRVenhKbHFRT2w1S3VCY0ROc1RoNjdmTVlVeGNWX2ljV0hib3VDb05MVHNSRXNoX3lVdjkwb2lDcFFWbUs3VUpURTRCcmJQOVp0R1VFQXBNOWRZMlNacHBKUXRyX1lOMUZyRVhLbExwSDZDdHUtRnhSNWNMcjJ4SDZmaWRUZkV1TWs4Y0dMV2d0MC1VX1BaWHBrX0dOU0xRQXdyV1ZUV3RPUzdOaDVINGthZ0ExSTdQclNpcWc1Y0RYcm9wX1RfcUJvTVotWkRMa3pwYk84MDJ1OA?oc=5",
+     "source": "بوابة أخبار اليوم الإلكترونية",
+     "time": "2027-01-01T07:16:16.000Z",
+     "seen": "2027-01-01T07:20:46.251Z"
+    },
     {
      "title": "أول يوم بالسنة.. سعر الذهب الان في مصر",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAwY3hybFFGb3hIM3lmRTdQWllqaHljWmhZX3MwaDdfc2tod0o3WUI5YWZBTmJvbTJQU0EwV2s3WHljZEF5SEYw?oc=5",
@@ -3071,14 +3079,6 @@
      "source": "BBC عربي",
      "time": "2027-01-01T05:16:05.000Z",
      "seen": "2027-01-01T05:20:47.259Z"
-    },
-    {
-     "title": "سعر الدولار اليوم الجمعة في البنوك المصرية.. استقرار العملة الأمريكية أمام الجنيه",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1JWEJyRHRGbXdsRFVMYTFCS1E2bUFPNGZaZWdvamN1LU9Nb0NGcWdkdWtOYzBjbWJQQ2F0ZHNmN1lBbGg3bEE?oc=5",
-     "source": "القاهرة 24",
-     "time": "2027-01-01T05:03:21.000Z",
-     "seen": "2027-01-01T05:10:46.728Z",
-     "impact": "يُساعد استقرار سعر الدولار أمام الجنيه المستثمرين والأفراد في مصر على التخطيط المالي وتحديد التكاليف اليومية."
     }
    ]
   },
@@ -3409,6 +3409,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "ترامب يستبعد عملًا عسكريًا \"وشيكًا\" ضد إيران.. وطهران تستعد لاستضافة اجتماع إقليمي",
+     "url": "https://arabic.euronews.com/2027/01/01/trump-iran-bad-behavior-regional-meeting-tehran",
+     "source": "يورونيوز",
+     "time": "2027-01-01T07:19:07.000Z",
+     "seen": "2027-01-01T07:20:46.251Z"
+    },
+    {
      "title": "قرقاش يوضح \"الرسالة الصادقة\" من جيران إيران مع مطلع العام الجديد",
      "url": "https://arabic.cnn.com/middle-east/article/2027/01/01/emirates-gargash-iran-new-year-honest-msg",
      "source": "CNN بالعربية",
@@ -3472,13 +3479,6 @@
      "seen": "2027-01-01T06:20:46.811Z"
     },
     {
-     "title": "السياحة الصحية في أوروبا.. أبرز المنتجعات ووجهات الاسترخاء في عام 2027",
-     "url": "https://arabic.euronews.com/2027/01/01/new-year-new-me-european-health-retreats-and-new-wellness-hotels-for-2027",
-     "source": "يورونيوز",
-     "time": "2027-01-01T06:00:12.000Z",
-     "seen": "2027-01-01T06:00:46.604Z"
-    },
-    {
      "title": "أوروبا 2027.. زلزال انتخابي قد يعيد رسم خريطة القارة",
      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNWlRjbUVueXBZa0g2RUpNYl9UYkV5cFJaemt3TGRaWlJjaVFaNzNKM3NGY3FLYkg5bHFEZ3hneUpNRjJtSlZWdTdPZXc3bjdNZEpkZ3lrZjhQc3FiMTNvQXNvTW5jcTFKUU8zY2Y5aTFBZjA5Unk0WV9VbkhmVzNkQVpjSlJWRUJ0VDhPdGs3UzYzVzcyWFkyX3plbGowME9yV3JhM2VBWVo5aFhLOGJZYUo1MVQ3QmpZS2NOUFpBZHpUODF4WjBBam93VHZCeVRHTUxjR3hybWc4aUl2alI1eGF5RDI0bHg1YVlaTVA5WTc5ZzFDUnIxamNPQU5FR2pGQ3Eyb096WjB0Si1CWVZaVHRSUkNoUDJTc2thQVB2cnBPS1l2ZEJRWGlPalFDMjJucTdkMVc1UHV3ejB3NWU5QjRrZ3duclpLd2dKYVQ2NElMUHY4S3ZUUDJVN2ZIUG9IT1VmN3FQQ0NjQ0xnOXBmb2lxR1E2QU4tM2lrdDRGekttTzlUanfSAYsDQVVfeXFMUEhQdzRFQUNTbTU5cFItbGJtT0UtWnJUQkwtTUpYSk11Y2xsLUxXUklqVVM2UjY1ak4wTXFIaUFya0M1dmE3ZGFxa3RBWmYtMzF2VUMzR2phQU15MnJUMVcxSEhteFgtV0tYVzVManNiX3lrWTBxYm9BZWdVSGZKNW5xSHZqTmFSMWNCMDRfRXE4NUpTWEtKV0xnelVxSWVpM05KTXVpWXFnLWdaVGZ6WHVCbkgzMzlLamo0NmlacEpTQm1Iblp2UzFBSHhhZV9tR0UzR3VaQjJORVkzVGZfWjBIa3VNV0pnWWhIN3pHdU4zMW9vRjhRR2EteVh0SDIzWGpIZTdVWXdBeWZGdGZMR1V4TGpfVENFcVdNZkZWN0VBaG1aZ1p4M1RxR2d5dVNEV3B5dDlLS1plelFobmg2QnBUS3lWbGRvZDFIOVFoUUdmZDE5dUEzZUpERTlGVktndUY4aFJReVE1by1jRlBKRGdQeHQtSS0ybEtKRzJOeGhCVy1zcFlBX0JrTjA?oc=5",
      "source": "سكاي نيوز عربية",
@@ -3493,18 +3493,18 @@
      "seen": "2027-01-01T04:30:46.316Z"
     },
     {
-     "title": "ترمب يتوقع رحيل عائلة كاسترو عن كوبا ويلمّح لاحتمال ضربات جديدة",
-     "url": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%aa%d9%88%d9%82%d8%b9-%d8%b1%d8%ad%d9%8a%d9%84-%d8%b9%d8%a7%d8%a6%d9%84%d8%a9-%d9%83%d8%a7%d8%b3%d8%aa%d8%b1%d9%88-%d8%b9%d9%86-%d9%83%d9%88%d8%a8%d8%a7?traffic_source=rss",
+     "title": "عضة فأر تنتهي ببتر جزء من ساق نجم سويدي سابق",
+     "url": "https://www.aljazeera.net/sport/2027/1/1/%d9%86%d8%ac%d9%85-%d8%b3%d9%88%d9%8a%d8%af%d9%8a-%d9%81%d9%82%d8%af-%d8%b3%d8%a7%d9%82%d9%87-%d8%b9%d8%b6%d8%a9-%d9%81%d8%a3%d8%b1?traffic_source=rss",
      "source": "الجزيرة",
-     "time": "2027-01-01T03:13:53.000Z",
-     "seen": "2027-01-01T06:50:46.957Z"
+     "time": "2027-01-01T04:11:33.000Z",
+     "seen": "2027-01-01T07:20:46.251Z"
     },
     {
-     "title": "الاشتراكات الرقمية المنسية.. كيف تستعيد الأسر السيطرة على ميزانياتها؟",
-     "url": "https://www.aljazeera.net/ebusiness/2027/1/1/%d8%a7%d9%84%d8%a7%d8%b4%d8%aa%d8%b1%d8%a7%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d9%86%d8%b3%d9%8a%d8%a9-%d9%83%d9%8a%d9%81?traffic_source=rss",
+     "title": "\"ضربوني بعصيّ فيها مسامير\".. جمعة عزام يروي تفاصيل تنكيل المستوطنين به",
+     "url": "https://www.aljazeera.net/politics/2027/1/1/%d9%85%d8%b3%d8%aa%d9%88%d8%b7%d9%86%d9%88%d9%86-%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1%d8%aa-%d9%87%d8%ac%d9%85%d8%a7%d8%aa?traffic_source=rss",
      "source": "الجزيرة",
-     "time": "2027-01-01T03:09:00.000Z",
-     "seen": "2027-01-01T06:50:46.957Z"
+     "time": "2027-01-01T04:10:32.000Z",
+     "seen": "2027-01-01T07:20:46.251Z"
     }
    ]
   },
@@ -3627,6 +3627,13 @@
      "seen": "2027-01-01T02:09:56.867Z"
     },
     {
+     "title": "موعد مباراة الأهلي ومنتخب السويس بتروجت اليوم بالكأس والقناة الناقلة",
+     "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxQcE42UEpLQnRDRXpTekhFSDZJMzA4SXotc0RaSDZ1c3k0MER0Y2FsYVFwV1FzY3hWUlpRT00xWDlfWHNLOW8wb3h1VFVJbFdzRWpPVy1YRUU1RmlQZGlJRG02Q0ZVWXpKM2U3Q1Y1blFNWGZheEJ2RmFsYjcxTlhDTkZ2WVJJUi1rUGtDTzI1d2ktaEdkc3RSdXNWcGRjUFFjbzdzMXlVdFE2NXpocTBfc2RVSzJzMFpPMVRzM1pFaElka2Nma0d2QW9hS0EzMkRzVWlLR2pLZlJLNU1vNlZhX3haWl9sSzlsRldjbkxIakR4MkYzeHphYi1vTmdnNWtxU2M3NHJNbW9nSDEtVTdIUVN2SmZFYVQ1U1BYYkZFc3Q3NFJaS2luRnc5S2JlbjFXVzdCLUNMNHpPdHBQcHllbmdpLTVrdDRjWERzVks5QlZWWUJQWDdwd1JqNmZfcHhucGdsTVU4cml5WC1jdG8xc05MRG1fRFJGNXJHUG9jaDlkbkp6N29QenZnbzNPZ01kRC1qWFNtMENmUzQxaWdQaWVsMzE1S3k2cHdxdllRZ3BCYzNrN2dzY1gwLTFYZ2JjMUlYWkpEM1UtYkJ1OTV0ZjNGdUpYSmdJSUZhVEZMcXhxVnllb2V5Tlg1aUpXR1BNbVBhVUR2MkV6T0ZwN0RhNlE4cXFuWk5fRnVKbjdBVkUxV2NpVERveUdCWDVMbWIxVk9Od2stTHNNTTJKTzhRZnRCQVl6WHpERFk0S9IBtwRBVV95cUxOdURDVFl6ZlRSNy04cEpvMkw5VWJxbGVUbndsd3hPS2w4X3pqWHFUS1ZaNHB4NUlPRUhCWnVKTy04OGVKUlVnY2lUOVJhdk1sMWZKOFdTOHNfUVhwX1p6R2RSbmpLZUZqMk5wZTBzLXlfNHhsdnEyS29nMks1WVhKZnVDanRxOWY2NFNOai14VjJzWVN6VGlLMUVvaE9KVnQ5SEdCU0ZkS2lSbnFKTkpocDR5dXEyR1Y5VFY4NExUVHJPd2hFekFOWmVNbkZKZnB1ZlI2enpaeC04U2dJaV9UTWdmdmEyajhzYTlKU2RkMHVhQlVXSy1mSEpWZ2NWSzhNdHRPQ2lMaW0yWFNzT0E5SDhGVUhTTzItUHVmeEphQ1kwMm9MTHhfNTFPU05wZTRQeWI5ME42RC0tUkNPSTE1QkxmVkw2c0RLQXJNcFZ4Y3NGRzYtcjVCU1ZYUG9KbHBpUFZxMmxOVjJ4a3NIUm8xYXZUX2d3ZkJOendOS0JyZVgtbG1teDNvb2gwcm9wdnZXczJFcHVGdDF6QWNoUFRzOVduc1U3Mjd4M0ttbW9Tcm9XODhkZVVMdk9TRGRsb2toeU1NZzhURDhYUVpCUUtHaUZlbHJiRHpPbVQ4Ymdoa3BNMjhsUHJ2S3JGNTEyamFCM2xCME1KaDhpbEhfZGtKV2p6OHFROE1NMVRyZDg2ajlmdXEyd1BWNkJDSE9KQU5FMEpDOGphYlNHem8xZUZiZ2h5X18weEE?oc=5",
+     "source": "اليوم السابع",
+     "time": "2026-12-31T23:00:00.000Z",
+     "seen": "2027-01-01T07:20:46.251Z"
+    },
+    {
      "title": "محمد سيحا يعتذر لجماهير المصري: «حقكم عليا.. ومفيش مبرر للغلط اللي حصل مني»",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2MFBKWk1SZklJRG5lbXlqZ284NXVmbUFkM0FUdGEya0FORTFQaXFOQVA5WGhMd2hGV3JZUEE3RFB1b1VCc2tnM0dqbTNlNDlzR1RhemxMQlNMZzJKR05Z?oc=5",
      "source": "المصري اليوم",
@@ -3676,6 +3683,13 @@
      "seen": "2026-12-31T23:09:56.946Z"
     },
     {
+     "title": "حمد الله يسجل في الاتحاد ويصبح الهداف التاريخي للدوري السعودي",
+     "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxQQVNyakdiQlJYbVVmUnB4ZU1kSzZQNGpPQVVrQU9CN3lwQ09DNGJRaGI3a0VBYXZqZkx1TVdtSzh1RTlUVzAxTUVramNCNjV2bGV1RG1GUDhQcWVfOHdON3NlWG1MOGVhNG9rdzh0Q2haTkJIT1hDT3JZSWRGakpGd3J0Q0N3UFFKN3dPOHhIOFZ0SG1VMHQzVUM2VmdPMkJ3bHBYa3VUamtTVmY2azRlWUVVMmxRTGxVSEFSMWlyRmN1b0ZMMmxnR0NTWVNVc21hTW9GSmRhLU5IRC0zRTJlZnluanFQbThQZlFWWGlUdlhESm51Wl9VaGZrRHUyV0s0QVN4OWt6UENhU2hyTC1KVDBCNXR5ZjVHVE1UQzltSkptX1FRc3NZRkZSMWhjSkFCdmtLYlhYdWZvSGF2cnZoVHkzU0U4YmZkYzlwbGhBMVU0b1UycGM0S28yNE1kaGpEemFKT050RkRNaUVZWlFFdXBpLW1GRUpFM2h1UG10TTVPQ2JHTVhvU01GSmw2OHVCSmZBRjg3TmdQOWxGTUNzZGhjRVRET2oyUVdPWklsZnFKaXRUVzJkOXVNZG1RaUhFUUFETmRSN1ZXQThPV3I2WmkwNVhOWFBuTkhfWmIyUkdBUkRTTWpENGd6SnltR01wcWNXME1BNTk2Smp6TWc2TFhEYmZUZFIwXy02bW5JaE9GVnc0TkZZYjBSaFlBajVpaVhqMG9WbVJ4ek5HX2JvNG5TblFXV2xqNFVVUXhXQnEzODFUUXNoRzN6MHRJMUx3M3dmRk1Dei1lem1HM3VEX25JbWpQRGRYYksxX3FjcHNORWlhU2NJX1ZsTHNLd2VZUkk0WUNnM1NILWhTTEREY3l3WWQxSVFEdlBnRmZIaV9jNWZKZzU4VlFzUUdGTEFTcVl0OHhfYUZpOUU?oc=5",
+     "source": "beIN SPORTS",
+     "time": "2026-12-31T20:41:14.000Z",
+     "seen": "2027-01-01T07:20:46.251Z"
+    },
+    {
      "title": "بعد خروج الزمالك وتأهل بيراميدز.. تعرف على مواجهات ربع نهائي كأس مصر",
      "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxNSGlyOGphazBqQVBuRVJmYmVOZ1NSeWJxbVg1bHNOVVdqLWdQZkQ1YnlyOFZJM25VWHlOei1JeWh2VEplYXIzTVhwRWV1aTBQaWdYem9udmtqZE45em52bUt6N1VVWFVJdDZWSmhiZHJPYl92VldfSERfMHg2dEtBX2c2aVhCTHAwUi1CRFFrcF9Ta2RQRnEwYUtBNUI4czItZWVtMzZqZkdSZm4tNmlGU1Axc0hKN2lLQ1owYVBUcjROLUZxaDNHSjNEcHpaTGZXRXBMZUlBcVBSNnA4Wkh2NWRudDBlb1NrMk9raUR2QXo3aXIwX3M3TEJIMFEyazlQVDJ5MEVKdGkzbEh6MVNjLS15eUVQNjhsck1ZdDFwWFdvMWdyRm01eHhoclEtbkxsdWZEWTZKNkVoQkNnakhkNWNmOTR2LVYxX25iazV4eU9rdW5YXzFibGVGY2VnMy1RVEVHQkJOaEtzdFkwczNIM0U3U3FYMi1OOFlPbmtTNzJUX0pKeElPUU1BUnBqQkxkVjBGN0hZODVrTGttb20wa3dZYmxCVGxYTk84RmFybFR5SExaTnY2aG9EOThZVGZxb3NPMHY3OVBHeFRhbllENDc1TEJqZjRXSVlPSWw0RmF2VnBELV9RelBUQ1dJbEtmNnBLbHdUM1cwbGNfcmlYRUJqa0lEXzMzUF93MzR4WnhIRTBabHJVZGIxX09sMGw0Y1I4ZXZPQko1aTBmSmxmRU5sNFROZGhXMVFXOExtM0HSAcYEQVVfeXFMUDV5cnZlbTNXcVBrZlg3NS1QdGJQdHNyeE1HdHBqVkN6aXh2ZXVaRDY0VjJaaW83NFQzSW9ZVjlmX1dHSHJreUhhMmpCd0NQdWp2MHNZYjdhVXJ6S2x2aG40ZEdsLTVSNERBMVF0TUdiOVJpQzVLeGQzZ1dLWlVRbjI2TTdZS2JpR1BjZUY3STlJaEE5UkpmRXZWSkRtN014QktvLXNOdFExZHJuVXZPYURlaTI4djRFX0lucG9UYmYxZVd2emdQdjk0NmJKRjVlY3dlQkczbVFsdXA4aGJ3R0VaSkVCbEdXNkxHNTZLdnBILUlOS3Y4MHVrOFhHVTZkWk5NMFZKWmF0RmN3Y19qcmdfdmcwd29UOTFnRXo4UWtwV1p0d2t2RUZBaHRIYm5nWUhiQXVsb2R4TVpzM0dpMUJEcWVGN29nMXFBZUJKVW1VZDdWMXA5MkFpWFY5UTlKVW1ZZlZHR09keWJMM0VVYldhSk5jZUpQUEZiWWcyS3FEbDBDeEhVSGdLaGxyUWFyNkRKUGlsd2FRZ3ZIbXJsMUgwS0NBZnhfSlYtT2Y0V2M1YXB3SDI2YlpUajNFRjZORlZwR2ZLYU11ZXp5b25iM2VWRG5sN2ZfRGJrdGYybHhpSHl0Zmo4ZWtiVlJFNDluRjMwMnp1TnhNWE1FcWY1aHFna2NnSTRPR2VlbTlpM0tTaWxEWDdMb1Z3MmJ0SWp6SVotRkFjQ19jU3ZFRWJqa3VvNGpsSnZkbkRQNm5QZEZ4Q1FKQXpR?oc=5",
      "source": "Masrawy",
@@ -3702,20 +3716,6 @@
      "source": "يلاكورة",
      "time": "2026-12-31T19:54:00.000Z",
      "seen": "2026-12-31T20:48:49.467Z"
-    },
-    {
-     "title": "ليبرمان يُمهل مجلس السلام لنزع سلاح حماس قبل \"التدخل عسكرياً\"",
-     "url": "https://www.bbc.com/arabic/articles/cwzrrv26y2vro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2026-12-31T19:38:01.000Z",
-     "seen": "2026-12-31T19:48:49.618Z"
-    },
-    {
-     "title": "القنوات الناقلة لديربي الرياض بين النصر والهلال.. وطريقة المشاهدة عبر الإنترنت",
-     "url": "https://news.google.com/rss/articles/CBMipgVBVV95cUxNRFFDcy1QVWhuQV9Ya0hJMERZTFNQaG5yYzE5MTNWT1J2T195RlVqZFRUQVdDZ2kwUFpNTmtMd2tJMG1LeE1BcmhremxJWnNTWkJyYkxORW43dV91dHBVSVFyQm1NSkdXcWFHMXdnLUF6NFBPajBDajZOT2FNYWtFS3NVaDRjMXJnV2piMFJkekVydlRQcjZvV240QmJ1aU9tc3RiOFQtUVVxVlJBUFFqZE5LQXFNY1FvZzdjRERKLWtHV19PQW82OVpnU2pTMHhrZFB5andZYTZ2TXh5Ukp1LWJSTnF1WlpHM1E2WVM2WWpfeWpCbXV4Zl9ZZkNyYzlWdWVjOVYyaDlhM0k1akM0blJwSEtoNUdDZ0dvek9SdVhVY1VTd01jNFhCLVNqTEFEN3RaVFlrM0F1bWt3MVJxUV9rNXl4UGtnblFiQ2hfZUx6SDhDczdoTEdFTm4tbEZaUXZOcU1BUTdFelk3WUZQMl9aelJURW1aNkZXRmZ4cVVpTGZJVGRHVDRyTFllZnlkVGlSRF93OEdzRUVKdTFXQm9LSDRzd2Nzd1V3enczeGV0VlhvRkV1c2lCZ3gxTGtuLUdJV1pHSGN0enNVRjZkX1A2ODdNaUxoNnk5UC0zbWhhYmJlSk9zU184UHl5bW5DdW1XcklqZzZnVENGXzVPc3dDLUw2RkUxbWQ2RkRqYWRxNW9TUU1aQ2ZDaDNkcXNfQ2QtalVZNUZVR2Y4dHdhMUt3ZTVNTU9LZWxLUGdRMUF3ZmxqeGFyVGNNLUZoMlFiaHVHM0tUb3NwZjdiSC1JLXZiVXVZMHl2NHI1d0J2UnpSQWxkdTFHNW1TbHVTN01DNi1IT2UxSlhleXdXTjlMdkxIU3ppS3JWQ0RMRG9GdnFIbTdSdWc?oc=5",
-     "source": "Goal.com",
-     "time": "2026-12-31T19:12:36.000Z",
-     "seen": "2026-12-31T20:28:49.339Z"
     }
    ],
    "ai": false
