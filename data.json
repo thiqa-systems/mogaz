@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:10:46.728Z",
+ "updated": "2027-01-01T05:20:47.259Z",
  "minute": [
   "شهدت الأسواق المصرية استقراراً في سعر الدولار مقابل الجنيه مع تسجيل الذهب عيار 21 سعر 5590 جنيهاً وقفزة في أسعار اللحوم بداية عام 2027.",
   "أعلنت وزارة المالية مد فترة تقديم إقرارات الضريبة العقارية حتى مارس 2027، مع إتاحة فرصة مشاركة للباحثين المصريين في برنامج صيفي بالنمسا.",
@@ -11,8 +11,8 @@
   "model": "gemini-3.6-flash",
   "key": 4,
   "impacts": 9,
-  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2027-01-01T05:10:46.728Z"
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2027-01-01T05:20:47.259Z"
  },
  "markets": [
   {
@@ -177,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49102,
-   "change": -1.67,
-   "asOf": "2027-01-01T05:11:11.000Z",
+   "value": 49087,
+   "change": -1.7,
+   "asOf": "2027-01-01T05:21:39.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2871,17 +2871,31 @@
    "title": "مصر",
    "items": [
     {
+     "title": "شبكة من \"طبيب وسكرتيره ووسيطان\"، تفاصيل محاكمة 4 متهمين بالاتجار بالبشر في الجيزة",
+     "url": "https://www.vetogate.com/5802996",
+     "source": "فيتو",
+     "time": "2027-01-01T06:18:50.000Z",
+     "seen": "2027-01-01T05:20:47.259Z"
+    },
+    {
+     "title": "للحوامل المقبلات على الولادة، اعرفي الفرق بين الطلق الكاذب والحقيقي",
+     "url": "https://www.vetogate.com/5803028",
+     "source": "فيتو",
+     "time": "2027-01-01T06:17:52.000Z",
+     "seen": "2027-01-01T05:20:47.259Z"
+    },
+    {
+     "title": "الأهلي يسعى لمواصلة انتصاراته أمام بتروجت وحسم التأهل لربع نهائي كأس مصر",
+     "url": "https://www.vetogate.com/5803074",
+     "source": "فيتو",
+     "time": "2027-01-01T06:16:56.000Z",
+     "seen": "2027-01-01T05:20:47.259Z"
+    },
+    {
      "title": "الألعاب النارية والبالونات المضيئة تزين سماء الأقصر في احتفالات العام الجديد| صور",
      "url": "https://www.cairo24.com/2557547",
      "source": "القاهرة 24",
      "time": "2027-01-01T06:09:35.000Z",
-     "seen": "2027-01-01T05:10:46.728Z"
-    },
-    {
-     "title": "في رحاب الإسراء والمعراج، الجامع الأزهر وإذاعة القرآن الكريم يستحضران اليوم \"مكانة النبي ﷺ\"",
-     "url": "https://www.vetogate.com/5802967",
-     "source": "فيتو",
-     "time": "2027-01-01T06:04:39.000Z",
      "seen": "2027-01-01T05:10:46.728Z"
     },
     {
@@ -2897,20 +2911,6 @@
      "source": "القاهرة 24",
      "time": "2027-01-01T06:00:56.000Z",
      "seen": "2027-01-01T05:10:46.728Z"
-    },
-    {
-     "title": "حكاية الرئيس البرازيلي المثير للجدل، بولسونارو من الحكم إلى الحرمان من الترشح",
-     "url": "https://www.vetogate.com/5803003",
-     "source": "فيتو",
-     "time": "2027-01-01T06:00:04.000Z",
-     "seen": "2027-01-01T05:00:46.479Z"
-    },
-    {
-     "title": "عاطل متهم بخطف وهتك عرض فتاة بالبساتين يطعن على حكم سجنه 7 سنوات",
-     "url": "https://www.vetogate.com/5802965",
-     "source": "فيتو",
-     "time": "2027-01-01T05:59:06.000Z",
-     "seen": "2027-01-01T05:00:46.479Z"
     },
     {
      "title": "أبو الدهب ينتقد الزمالك بعد الخسارة من بيراميدز.. ويثير الجدل بشأن كرة الدباغ",
@@ -2974,6 +2974,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "ترامب: \"لم أتخذ بعد قراراً بشأن استئناف الضربات العسكرية ضد إيران\"، والبيت الأبيض ينفي شن أي هجمات خلال الساعات الأخيرة",
+     "url": "https://www.bbc.com/arabic/articles/cq999p9x4m2zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2027-01-01T05:16:05.000Z",
+     "seen": "2027-01-01T05:20:47.259Z"
+    },
     {
      "title": "سعر الدولار اليوم الجمعة في البنوك المصرية.. استقرار العملة الأمريكية أمام الجنيه",
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1JWEJyRHRGbXdsRFVMYTFCS1E2bUFPNGZaZWdvamN1LU9Nb0NGcWdkdWtOYzBjbWJQQ2F0ZHNmN1lBbGg3bEE?oc=5",
@@ -3070,14 +3077,6 @@
      "time": "2026-12-31T23:00:00.000Z",
      "seen": "2026-12-31T23:29:57.130Z",
      "impact": "يهم المستوردين والأفراد الراغبين في تدبير العملة لتحديد تكلفة المعاملات والواردات بأفضل سعر متاح."
-    },
-    {
-     "title": "عيار 18 يسجل 4800 جنيه للبيع.. تعرف على أسعار الذهب في مصر ببداية 2027",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA4WW02d0RVZzAzcV9uOWJtb00zTlR4dlBXM1o5cGwzaEoxN0w2dVlmT21EZ3RGSDlHcTVqaUlRWVNwM1lxMnc?oc=5",
-     "source": "القاهرة 24",
-     "time": "2026-12-31T22:27:24.000Z",
-     "seen": "2026-12-31T22:29:57.067Z",
-     "impact": "يمكّن مشتري المشغولات الذهبية من متابعة تكلفة الشراء لعيار 18 وتحديد التوقيت المناسب لمشترياتهم."
     }
    ]
   },
@@ -3135,13 +3134,6 @@
      "seen": "2026-12-31T21:38:49.723Z"
     },
     {
-     "title": "قطع المياه لمدة 12 ساعة عن عدة مناطق بالدقهلية غدا.. اعرف المواعيد والأماكن المتأثرة",
-     "url": "https://www.elwatannews.com/news/details/8428772",
-     "source": "الوطن",
-     "time": "2026-12-31T21:10:00.000Z",
-     "seen": "2027-01-01T04:20:47.153Z"
-    },
-    {
      "title": "مصر تستهدف زيادة إنتاج الغاز 62% بحلول 2030.. والوصول إلى 6 مليارات قدم مكعبة يوميًا",
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1fQkFNenp5OFQzVjdhWXhaSmc0VEJOcWNqRW40ZDNtcnpFMVZfTVRxUmp0cnpfMlQydUd6ekw4M0Y5cFhFYUE?oc=5",
      "source": "القاهرة 24",
@@ -3154,6 +3146,13 @@
      "source": "المصري اليوم",
      "time": "2026-12-31T20:22:00.000Z",
      "seen": "2026-12-31T20:28:49.339Z"
+    },
+    {
+     "title": "قطع المياه لمدة 12 ساعة عن عدة مناطق بالدقهلية غدا.. اعرف المواعيد والأماكن المتأثرة",
+     "url": "https://www.elwatannews.com/news/details/8428772",
+     "source": "الوطن",
+     "time": "2026-12-31T20:11:00.000Z",
+     "seen": "2027-01-01T04:20:47.153Z"
     },
     {
      "title": "مصر تعلن عن مهلة جديدة لتقديم إقرارات الضريبة العقارية",
@@ -3471,25 +3470,25 @@
      "seen": "2027-01-01T02:59:57.083Z"
     },
     {
+     "title": "فيديو.. المغربي حمد الله يتربع على عرش هدافي الدوري السعودي",
+     "url": "https://www.aljazeera.net/sport/2027/1/1/%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d9%84%d9%87-%d9%87%d8%af%d8%a7%d9%81-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2027-01-01T02:04:52.000Z",
+     "seen": "2027-01-01T05:20:47.259Z"
+    },
+    {
+     "title": "انتشال 6 شهداء بينهم طفل بقصف إسرائيلي لمنزل شرقي غزة",
+     "url": "https://www.aljazeera.net/news/2027/1/1/%d8%a7%d9%86%d8%aa%d8%b4%d8%a7%d9%84-6-%d8%b4%d9%87%d8%af%d8%a7%d8%a1-%d8%a8%d9%8a%d9%86%d9%87%d9%85-%d8%b7%d9%81%d9%84-%d8%a8%d9%82%d8%b5%d9%81-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a?traffic_source=rss",
+     "source": "الجزيرة",
+     "time": "2027-01-01T02:02:31.000Z",
+     "seen": "2027-01-01T05:20:47.259Z"
+    },
+    {
      "title": "شاهد.. ماذا يتمنى أطفال غزة واليمن والسودان وإيران في 2027؟",
      "url": "https://www.aljazeera.net/politics/2027/1/1/%d8%b4%d8%a7%d9%87%d8%af-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%aa%d9%85%d9%86%d9%89-%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d8%ba%d8%b2%d8%a9-%d9%88%d8%a7%d9%84%d9%8a%d9%85%d9%86?traffic_source=rss",
      "source": "الجزيرة",
      "time": "2027-01-01T01:39:13.000Z",
      "seen": "2027-01-01T05:10:46.728Z"
-    },
-    {
-     "title": "ترمب يعيّن لي زيلدين سفيرا بالإنابة لدى الأمم المتحدة",
-     "url": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%b9%d9%8a%d9%86-%d9%85%d8%af%d9%8a%d8%b1-%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%a8%d9%8a%d8%a6%d8%a9?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2027-01-01T01:12:21.000Z",
-     "seen": "2027-01-01T04:40:46.274Z"
-    },
-    {
-     "title": "بعد نقله للمستشفى.. حركة النهضة تطالب الحكومة بتوضيح الوضع الصحي للغنوشي",
-     "url": "https://www.aljazeera.net/news/2027/1/1/%d8%a8%d8%b9%d8%af-%d9%86%d9%82%d9%84%d9%87-%d9%84%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%ad%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%86%d9%87%d8%b6%d8%a9-%d8%aa%d8%b7%d8%a7%d9%84%d8%a8?traffic_source=rss",
-     "source": "الجزيرة",
-     "time": "2027-01-01T01:05:04.000Z",
-     "seen": "2027-01-01T04:10:47.063Z"
     },
     {
      "title": "ألمانيا تستقبل عام 2027 وسط احتفالات صاخبة واستنفار أمني واسع",
@@ -3559,7 +3558,7 @@
      "title": "طائرات مسيّرة تستهدف فندقاً في مدينة سودانية قرب الحدود مع إثيوبيا",
      "url": "https://news.google.com/rss/articles/CBMikgVBVV95cUxOaUNDUldPQzJYZTNveldOMWN3RWJjNnltMG9VVmtFUnBXdUd4Q1FIaUxwV1VjN2d4YWVRbnJkcEJmUUNfVC1SSlBzSkZBbGZMTjYtak5vM01Rdk5vNlNSR3V2bHg4YXhOT0VpY2l6TXhTMWQyZ1ZiUVllSUlKajJkUURkZG9QckJmaDgxMmVqTE5POUVVeXRtOUFkRHNsbGJvU1JvOWw4akllMzlTanVTWV9CMnhDVkFZdTRlZjRzOGlHd095N0VUMHB5bkZSdnNvazlfejhvOE50RmlJNFdzYnl5d1ZXRGptVC1sb2s4ajNKUmF2Y1FWTEY0Vl9xQ3V3ai1nTER2ZzhXdzZqeUdER0xmaHoxWmoyRWFLa0Vpa3lmdFNzaUdLMHI0UUc2ZWRTRDMyV1E1NnZNaW51ejd2djY3Y2d6czgzRzh6WFFtRGVKbGkxcHBNTFg0WnIwdmwwLXVUOXdiNDZSZkxIWGRSVVhyZnR5SW5sblVJQjZYM0UyQ1pKcWt6VXE1QlVKWGY3TTNMQ19ub2Z3VFd4eXFVdzhJZmJma1FUZC1ieTlYNmtXdm5EYk5iN2x5ZEVsMGZTWHBveHVPMERySndvdUdUNXJxeTNta2VDMnJOQUNhVWJWUUZOc1htd2hpVmxqekRwR3JuYlA2SG82QU1pS25NcGV0WmpRV3ZhcC1rZEVtTldjaEJDQkc2RkJxd0dRS1lyd1lQVHUyVHJzWWlEVXdsaWpZbk5fbUNJa0ZUOU9KYVB3MTZJaFpQYzBRVjQ5Y2dhSFp3YTh6VVFGcWw0YjY2NWxIaXZlMVhJWHpCU0NJSzZGTlRHVVBFT2dhUzlZbmZ0bm95VG5TWHlZUkdLVVR1bFp3?oc=5",
      "source": "الشرق الأوسط",
-     "time": "2026-12-31T22:46:37.000Z",
+     "time": "2026-12-31T21:48:49.000Z",
      "seen": "2027-01-01T05:00:46.479Z"
     },
     {
@@ -3731,6 +3730,11 @@
    "section": "egypt",
    "feed": "اليوم السابع",
    "error": "no items"
+  },
+  {
+   "section": "tech",
+   "feed": "البوابة العربية للأخبار التقنية",
+   "error": "The operation was aborted due to timeout"
   }
  ],
  "marketErrors": []
