@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:32:16.455Z",
+ "updated": "2027-01-01T23:42:17.117Z",
  "minute": [
   "تشهد الساحة الدولية تصعيداً عسكرياً مع استئناف الضربات الجوية بين الولايات المتحدة وإسرائيل وإيران.",
   "محلياً في مصر، استقرت أسعار الدولار والذهب مع بداية التعاملات بينما واصلت أسعار الفضة انخفاضها، وأعلنت مياه مطروح انقطاع المياه ببعض المناطق.",
@@ -10,7 +10,9 @@
   "at": "2027-01-01T23:22:16.815Z",
   "model": "gemini-3.6-flash",
   "key": 4,
-  "impacts": 10
+  "impacts": 10,
+  "error": "bad JSON: Unexpected end of JSON input",
+  "errorAt": "2027-01-01T23:42:17.117Z"
  },
  "markets": [
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47065,
-   "change": -4.58,
-   "asOf": "2027-01-01T23:32:16.000Z",
+   "value": 47252,
+   "change": -4.2,
+   "asOf": "2027-01-01T23:42:38.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -236,7 +238,7 @@
   }
  ],
  "food": {
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "source": {
    "ar": "بوابة أسعار السلع – مركز المعلومات ودعم اتخاذ القرار",
    "en": "Commodity Prices Portal – Cabinet IDSC",
@@ -255,7 +257,7 @@
     "unit": "kg",
     "price": 35.04,
     "basket": 5,
-    "asOf": "2027-01-01"
+    "asOf": "2027-01-02"
    },
    {
     "id": "rice_loose",
@@ -264,7 +266,7 @@
     "unit": "kg",
     "price": 27.89,
     "basket": 0,
-    "asOf": "2027-01-01"
+    "asOf": "2027-01-02"
    },
    {
     "id": "sugar",
@@ -273,7 +275,7 @@
     "unit": "kg",
     "price": 34.44,
     "basket": 4,
-    "asOf": "2027-01-01"
+    "asOf": "2027-01-02"
    },
    {
     "id": "flour",
@@ -282,7 +284,7 @@
     "unit": "kg",
     "price": 27.62,
     "basket": 2,
-    "asOf": "2027-01-01"
+    "asOf": "2027-01-02"
    },
    {
     "id": "pasta",
@@ -309,7 +311,7 @@
     "unit": "kg",
     "price": 71.15,
     "basket": 1,
-    "asOf": "2027-01-01"
+    "asOf": "2027-01-02"
    },
    {
     "id": "sunoil",
@@ -327,7 +329,7 @@
     "unit": "l",
     "price": 133.9,
     "basket": 0,
-    "asOf": "2027-01-01"
+    "asOf": "2027-01-02"
    },
    {
     "id": "chicken",
@@ -336,7 +338,7 @@
     "unit": "kg",
     "price": 100.92,
     "basket": 6,
-    "asOf": "2027-01-01"
+    "asOf": "2027-01-02"
    },
    {
     "id": "meat",
@@ -345,7 +347,7 @@
     "unit": "kg",
     "price": 439.09,
     "basket": 2,
-    "asOf": "2027-01-01"
+    "asOf": "2027-01-02"
    },
    {
     "id": "egg",
@@ -2042,7 +2044,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2027-01-01T23:12:16.496Z",
+  "at": "2027-01-01T23:42:17.117Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2933,19 +2935,19 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2027-01-01T21:42:27.982Z",
+   "at": "2027-01-01T23:42:42.551Z",
    "articles": 2,
    "items": 8,
    "changed": 0
   },
   "indicators": {
    "ok": true,
-   "at": "2027-01-01T21:42:32.330Z",
-   "headlines": 12
+   "at": "2027-01-01T23:42:46.136Z",
+   "headlines": 11
   },
   "aijobs": {
    "ok": true,
-   "at": "2027-01-01T23:12:16.496Z",
+   "at": "2027-01-01T23:42:17.117Z",
    "arabic": 52,
    "total": 204,
    "errors": []
@@ -2957,17 +2959,24 @@
    "title": "مصر",
    "items": [
     {
+     "title": "أبرزهم السولية وبيكهام وبسام، سيراميكا يتجاهل التجديد لـ7 لاعبين مع اقتراب نهاية عقودهم",
+     "url": "https://www.vetogate.com/5803543",
+     "source": "فيتو",
+     "time": "2027-01-02T00:37:54.000Z",
+     "seen": "2027-01-01T23:42:17.117Z"
+    },
+    {
+     "title": "بعد العروض الخليجية، عدي الدباغ يحسم موقفه من الرحيل عن الزمالك في يناير",
+     "url": "https://www.vetogate.com/5803537",
+     "source": "فيتو",
+     "time": "2027-01-02T00:35:07.000Z",
+     "seen": "2027-01-01T23:42:17.117Z"
+    },
+    {
      "title": "وكالة فارس: سماع دوي 3 انفجارات في مدينة مشهد الإيرانية",
      "url": "https://www.vetogate.com/5803545",
      "source": "فيتو",
      "time": "2027-01-02T00:26:35.000Z",
-     "seen": "2027-01-01T23:32:16.455Z"
-    },
-    {
-     "title": "نادر نور الدين يوجه رسائل نارية لآبي أحمد بعد بيانه الغريب",
-     "url": "https://www.vetogate.com/5803517",
-     "source": "فيتو",
-     "time": "2027-01-02T00:23:52.000Z",
      "seen": "2027-01-01T23:32:16.455Z"
     },
     {
@@ -2993,32 +3002,25 @@
      "seen": "2027-01-01T23:12:16.496Z"
     },
     {
-     "title": "ليدز يفوز على إيفرتون 3-1 ويقتحم المربع الذهبي بالدوري الإنجليزي",
-     "url": "https://www.vetogate.com/5803531",
-     "source": "فيتو",
-     "time": "2027-01-02T00:03:49.000Z",
-     "seen": "2027-01-01T23:12:16.496Z"
+     "title": "مديرية الصحة في بني سويف تحتفل باليوم العالمي للإيدز",
+     "url": "https://www.elbalad.news/7240277",
+     "source": "صدى البلد",
+     "time": "2027-01-01T23:40:00.000Z",
+     "seen": "2027-01-01T23:42:17.117Z"
     },
     {
-     "title": "صعد بالونش إلى قلب الحريق.. حكاية بطل الإسماعيلية الذي أنقذ 3 فتيات بمساكن السابعة",
-     "url": "https://www.elbalad.news/7240293",
+     "title": "إيران تعلن إغلاق المجال الجوي للبلاد حتى الثامنة صباحا",
+     "url": "https://www.elbalad.news/7240327",
      "source": "صدى البلد",
-     "time": "2027-01-01T23:30:31.000Z",
-     "seen": "2027-01-01T23:32:16.455Z"
+     "time": "2027-01-01T23:36:14.000Z",
+     "seen": "2027-01-01T23:42:17.117Z"
     },
     {
-     "title": "وكيل صحة الإسكندرية يتابع تطوير الحميات.. وخدماتها تمتد إلى 3 محافظات",
-     "url": "https://www.elbalad.news/7240248",
+     "title": "ترامب : هجوم إيران على منشآت الطاقة في الخليج سيؤدي إلى تدمير اقتصاد طهران",
+     "url": "https://www.elbalad.news/7240324",
      "source": "صدى البلد",
-     "time": "2027-01-01T23:30:00.000Z",
-     "seen": "2027-01-01T23:32:16.455Z"
-    },
-    {
-     "title": "الصواريخ الإيرانية بدأت .. قرار ‏إسرائيلي بحظر إقامة الأنشطة التعليمية",
-     "url": "https://www.elbalad.news/7240322",
-     "source": "صدى البلد",
-     "time": "2027-01-01T23:25:22.000Z",
-     "seen": "2027-01-01T23:32:16.455Z"
+     "time": "2027-01-01T23:33:10.000Z",
+     "seen": "2027-01-01T23:42:17.117Z"
     },
     {
      "title": "بعد احتفالات رأس السنة بالكوربة.. تحرك عاجل من الحكومة ورسالة للمواطنين للحفاظ على التطوير",
@@ -3078,6 +3080,13 @@
      "impact": "يتيح معرفة أقل سعر للدولار بالمقاصة والمفاضلة بين البنوك لإتمام المعاملات بأسعار مناسبة."
     },
     {
+     "title": "سعر الذهب الآن وعيار 21 اليوم السبت 2 يناير2027",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80UXdYekl4VDExazVyaDY2dm5VRDBicURSeFNjZnh5dU1NMExzNXhXZGlwdDJYakFYalEzUzNNSU1CaGFiU0xnSEVwc3puT2NPb2FNVVRsb3ZJdjMyZXg0?oc=5",
+     "source": "المصري اليوم",
+     "time": "2027-01-01T22:46:00.000Z",
+     "seen": "2027-01-01T23:42:17.117Z"
+    },
+    {
      "title": "أسعار الفضة في مصر تواصل نزيف الخسائر بأول أيام 2027.. عيار 999 يفقد جنيهًا جديدًا",
      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPOTJxRk1mNDlWV3VfbGJJNkZvWkRxSVY2S0FPQzZwSWprZld3ZUFHSGItbHFyRlFUTWR4X2s0ZXNxdE9QbHNQaG1uTlJMb21USE1SV1BRN2ZxaTNGUzRKTkdoWHF1QjRrZ2JLdVRnWTRSQWJpZ04yZURyaXJKbzVFNV9lY1ZCSFpiQjV0bkk3RWNyVXluVzZBRXo4bC1LclZpVXF5elY4UlR2M1FUX1l1TXNEMU1xSXg5bTBidllWZ1lGUk5yN0tEdmkyaUI0ZzlnaDl2Y3lfb1FaV01wMmRFMEtjMlZETWh0cFp4aXhiTE5MNFYyMW5aTTlxYlNXVEQ0WTRDa3d6aENKUUQzQ3BRbEZKZFRnVjBWRThvWTFDRU40UkhmZjRvSVZOY01wZTBTeURFbzlsaURQUmoxcGhmbkgxeHJkUQ?oc=5",
      "source": "جريدة المال",
@@ -3101,6 +3110,13 @@
      "impact": "يمس استقرار سعر الذهب مستويات التضخم ومدخرات الأفراد الراغبين في حفظ قيمة أموالهم."
     },
     {
+     "title": "عيار 21 يعود الآن للارتفاع.. سعر الذهب اليوم السبت 2 يناير 2027 بالصاغة محليًا وعالميًا",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Xc3Vuc2J2Mk5UTDJLY0d4eVFMYUc0bUJqYVZKbGNaZDgxbFctakszUnZBVUw1V1k1bWF4T3ptZDhackJBNHB6dGlrZHBEMVBDbkhwM3VxMjBiemx0aE1B?oc=5",
+     "source": "المصري اليوم",
+     "time": "2027-01-01T22:08:00.000Z",
+     "seen": "2027-01-01T23:42:17.117Z"
+    },
+    {
      "title": "رسميًا بعد الانخفاض بالبنوك.. سعر الدولار مقابل الجنيه المصري اليوم السبت 2 يناير 2027",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVVVfUmxGbmhLUGNXbnlSVC1DYWIzbVFSMDNlN29hRVNTc1VydVpkME4xMWlwSTdmMUdaT0NteUM0VG1xY05kODVsa0h6TVdCYjhpXzQzUXRoYW16RFRr?oc=5",
      "source": "المصري اليوم",
@@ -3122,21 +3138,6 @@
      "source": "فيتو",
      "time": "2027-01-01T21:30:00.000Z",
      "seen": "2027-01-01T22:22:16.704Z"
-    },
-    {
-     "title": "العملة الخضراء الآن.. سعر الدولار مقابل الجنيه المصري اليوم الجمعة",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sRjJJWGtlS2NGN2JQQzJ4UnFwLTdndzZRWDl5M2hsa01IUDhKZGdWRDU0a2xWc0ZPU2cycGI4ZzRCMFRrY1pIOW5YS2ZzSFRuX01RYUJwN21XWlVzWTE4?oc=5",
-     "source": "المصري اليوم",
-     "time": "2027-01-01T21:25:00.000Z",
-     "seen": "2027-01-01T21:32:16.351Z"
-    },
-    {
-     "title": "عيار 21 الآن.. سعر الذهب اليوم الجمعة 1-1-2027 في الصاغة (آخر تحديث رسمي)",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JVFdxUXYzdE1zLTdFRlV5Y0huaENEZU56RE5RRWdDWnNBS1hWLU1zNGdlTU9SZk1aWjUtZUJqVVFKc0pGQm1SbFZkVTdGOW80aVdCc29zUGFuMWRjOGRz?oc=5",
-     "source": "المصري اليوم",
-     "time": "2027-01-01T21:08:00.000Z",
-     "seen": "2027-01-01T21:12:16.998Z",
-     "impact": "يُمكّن معرفة سعر الذهب عيار 21 الأفراد والمستثمرين من متابعة أسعار السوق المحلي وتحديد مواعيد الشراء أو البيع."
     },
     {
      "title": "سعر الذهب اليوم الجمعة 1-1-2027 في مصر.. بكام عيار 21؟",
@@ -3499,6 +3500,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "أول تعليق لترامب عن الغارات الجديدة على إيران",
+     "url": "https://arabic.cnn.com/middle-east/article/2027/01/02/us-president-trump-says-country-struck-the-islamic-republic-of-iran",
+     "source": "CNN بالعربية",
+     "time": "2027-01-01T23:36:46.000Z",
+     "seen": "2027-01-01T23:42:17.117Z"
+    },
+    {
      "title": "محاولة إسرائيلية لاغتيال مجتبى خامنئي في مشهد",
      "url": "https://www.skynewsarabia.com/middle-east/1915160-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%84%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D9%85%D8%AC%D8%AA%D8%A8%D9%89-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D9%85%D8%B4%D9%87%D8%AF",
      "source": "سكاي نيوز عربية",
@@ -3579,25 +3587,18 @@
      "seen": "2027-01-01T22:32:16.935Z"
     },
     {
+     "title": "انفجار يهز حي بـ \"أكمله\" في نيويورك يسفر عن 8 إصابات",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVER1WlZOUUUyT3hOVXZaSF8zQmJRNG1EblZDT0Vrckdkc05vVVIwMS1qN0VWR25UNGxxSVVjQjJpQjFuamIySGctenlkMlJxWEdYOVptVlAxRy1UdWc?oc=5",
+     "source": "BBC",
+     "time": "2027-01-01T22:09:03.000Z",
+     "seen": "2027-01-01T23:42:17.117Z"
+    },
+    {
      "title": "حصيلة الإعدامات في السعودية خلال 2026.. 248 إعداماً وتراجع بنحو 30 بالمئة عن العام السابق",
      "url": "https://arabic.euronews.com/2027/01/01/saudi-arabias-2026-execution-toll-248-executions-down-nearly-30-from-the-previous-year",
      "source": "يورونيوز",
      "time": "2027-01-01T22:00:52.000Z",
      "seen": "2027-01-01T22:02:16.997Z"
-    },
-    {
-     "title": "بعدما وصفها بأنها \"تتصرف بشكل سيئ\".. اجتماع \"مرتقب\" لترامب مع إدارته بشأن إيران",
-     "url": "https://arabic.cnn.com/middle-east/article/2027/01/02/trump-expected-to-meet-with-senior-officials-to-discuss-next-steps",
-     "source": "CNN بالعربية",
-     "time": "2027-01-01T21:52:48.000Z",
-     "seen": "2027-01-01T22:02:16.997Z"
-    },
-    {
-     "title": "ترامب يقرر العودة لضرب إيران.. والتوقيت غامض",
-     "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQMWgyN2RwY3FrSXRUd3RQbDl1UzRzM1MzYnBmQ1hoX1BTT0hSVlVocWZWVlZHeV9BclJjT3JXOUNXSXBiOXd4NnNHT3dJcmFKdEFpM3dKbU9IXy0yRVdBUUMtc0lzQkRRbUc3MFc4VUJUSmRhV1ZYUGpBX2M1Wnh1dnpvdWJiVS1zZVEwWGQtSHNlVVJsU1BtX0dISWZYTnR2SjJQQkJmQkNvZlJiQnE2VHhSOW1La3hyYS1Zd0V0OUUxbm8yeTVVQU9lcEFqRzlzMExZZXlaWlEtZW1RVTBxOWVVcUNKVGdrQnR6eG96X2ZMV09xMWtrU3d5Y29zT3BOczFTdmdfOS05QXB3eHZ6V29zR2RJNXhBU1FkZ01ZMXprcGR6M2xyTjVkelFNVVFVeGhMOU5xbnNodkV3amM4NnNNU29hR2RrZzBUeklZdFNQTGNLMWxtSXYtX1FhV0ZRa2V2QXVmaDJpRF9jaW1jeXV2WjRCZnhpRVlnUtIBggNBVV95cUxPZ3o3MVVlT3JrMVpYejQwcVE4TUlKa2lRRElVOThaNElMY2VnMDZLU1dOMGZqZG1waDU0WmVTQkF2VzYybzVhVE41NHRULXpBZG5Tc2todVZLNllIZGZES1JyZEFPa1RoQWwyTmRZeHA0QWc3cW5WcEJIOTdHME1nZWhmc1QzWklQOXlFWTA5MEc2YnNfZ1pMSGJFWW5udXlKcndQNW9vdV9sRVJBRTZzbTQwWHBkb2ZjOEJtOFZ5RU1LcHBHMmtyMnJOMTgxQUpNZHNzR2JmNk5zem5tak11LWlLWHpIc19kWERReFBlMU5TRVFUWWJFdUhGeXJqMXNPTFIyVUtaVnMwZ3BxT2Nwd3NIS3p0MnZXZ3dhRlhTejk0dm1TdUZEQkRRd2Vnd25FWDQyUjEtTGgzTzhucjJYU1hWMkpZZVNKai1DNl9NU0dPWFU1cG5oOFVxems5OU1qeFBYRWpfUVJkekpNMGFzME00Q0tWRFF0VENDU3ItREZnUQ?oc=5",
-     "source": "العربية",
-     "time": "2027-01-01T21:47:00.000Z",
-     "seen": "2027-01-01T22:42:16.561Z"
     }
    ]
   },
