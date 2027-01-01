@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:01:24.969Z",
+ "updated": "2027-01-01T09:11:25.159Z",
  "minute": [
   "سجلت أسعار الذهب والعملات الأجنبية مثل الدولار والدرهم الإماراتي في مصر تحديثات جديدة بالتزامن مع بداية تعاملات عام 2027.",
   "شهد القطاع العقاري إعلان مهلة جديدة لتقديم إقرارات الضريبة العقارية، بجانب متابعة مواعيد حجز وحدات سكنية وتوقعات أداء السوق.",
@@ -10,7 +10,9 @@
   "at": "2027-01-01T08:50:46.986Z",
   "model": "gemini-3.8-flash",
   "key": 1,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 503; gemini-3.8-flash key2: The operation was aborted due to timeout; gemini-3.8-flash key3: HTTP 503; gemini-3.8-flash key4: HTTP 503; gemini-3.8-flash key5: HTTP 503; gemini-3.6-flash key1: HTTP 503; gemini-3.6-flash key2: HTTP 503; gemini-3.6-flash key3: HTTP 503; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2027-01-01T09:11:25.159Z"
  },
  "markets": [
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 49335,
-   "change": 0.02,
-   "asOf": "2027-01-01T09:01:28.000Z",
+   "value": 49436,
+   "change": 0.23,
+   "asOf": "2027-01-01T09:13:50.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -420,6 +422,13 @@
    "w5pl40": [
     20819,
     18
+   ],
+   "1tskla5": [
+    20819,
+    18
+   ],
+   "1w9syga": [
+    20819
    ],
    "1bsmvtb": [
     20818
@@ -1947,6 +1956,11 @@
     "n": 4
    },
    {
+    "ar": "للعمل بالخارج",
+    "en": "Jobs abroad",
+    "n": 3
+   },
+   {
     "ar": "سائق",
     "en": "Drivers",
     "n": 2
@@ -1957,21 +1971,16 @@
     "n": 2
    },
    {
-    "ar": "للعمل بالخارج",
-    "en": "Jobs abroad",
-    "n": 2
-   },
-   {
     "ar": "خدمة عملاء",
     "en": "Customer service",
     "n": 1
    }
   ],
-  "total": 475,
+  "total": 477,
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2027-01-01T08:40:47.080Z",
+  "at": "2027-01-01T09:11:25.159Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2096,8 +2105,8 @@
    {
     "title": "Medical Specialist (Fluent in Arabic) - Freelance AI Trainer Project",
     "company": "Meridial (Invisible)",
-    "loc": "United States of America",
-    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4699864101",
+    "loc": "World Wide - Remote",
+    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4699862101",
     "date": "2026-11-09T13:14:29-05:00",
     "arabic": true,
     "cat": "expert",
@@ -2106,8 +2115,8 @@
    {
     "title": "Medical Specialist (Fluent in Arabic) - Freelance AI Trainer Project",
     "company": "Meridial (Invisible)",
-    "loc": "World Wide - Remote",
-    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4699862101",
+    "loc": "United States of America",
+    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4699864101",
     "date": "2026-11-09T13:14:29-05:00",
     "arabic": true,
     "cat": "expert",
@@ -2874,7 +2883,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2027-01-01T08:40:47.080Z",
+   "at": "2027-01-01T09:11:25.159Z",
    "arabic": 52,
    "total": 204,
    "errors": []
@@ -2886,11 +2895,39 @@
    "title": "مصر",
    "items": [
     {
-     "title": "هل يجوز إقامة صلاة الجمعة في المنزل مع كثرة عدد المصلين؟ الأزهر للفتوى يرد",
-     "url": "https://www.vetogate.com/5802933",
+     "title": "بينهم طفلان.. 10 شهداء في قصف إسرائيلي على مدينة غزة ودير البلح",
+     "url": "https://www.cairo24.com/2557566",
+     "source": "القاهرة 24",
+     "time": "2027-01-01T10:09:11.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
+    },
+    {
+     "title": "كل ما تريد معرفته عن مباراة الأهلي وبتروجت في كأس مصر.. الموعد والقنوات الناقلة والتشكيل المتوقع",
+     "url": "https://www.cairo24.com/2557565",
+     "source": "القاهرة 24",
+     "time": "2027-01-01T10:06:29.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
+    },
+    {
+     "title": "الشناوي يقترب من حراسة مرمى الأهلي أمام بتروجت اليوم",
+     "url": "https://www.vetogate.com/5803112",
      "source": "فيتو",
-     "time": "2027-01-01T10:00:33.000Z",
-     "seen": "2027-01-01T09:01:24.969Z"
+     "time": "2027-01-01T10:05:49.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
+    },
+    {
+     "title": "تقنين دفعة من أراضي العبور الجديدة 2 مايو (صور)",
+     "url": "https://www.vetogate.com/5802476",
+     "source": "فيتو",
+     "time": "2027-01-01T10:03:58.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
+    },
+    {
+     "title": "القصة الكاملة لواقعة استغلال ربة منزل لابنتها في أعمال منافية للآداب داخل وخارج مصر",
+     "url": "https://www.vetogate.com/5803119",
+     "source": "فيتو",
+     "time": "2027-01-01T10:02:37.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
     },
     {
      "title": "في أول أيام 2027.. بابا نويل يزور أطفال مستشفى الأورام بالأقصر",
@@ -2900,54 +2937,25 @@
      "seen": "2027-01-01T09:01:24.969Z"
     },
     {
-     "title": "نص خطبة الجمعة الأخيرة من شهر رجب 2027.. عام جديد وآمال جديدة",
-     "url": "https://www.cairo24.com/2557555",
-     "source": "القاهرة 24",
-     "time": "2027-01-01T09:54:47.000Z",
-     "seen": "2027-01-01T09:01:24.969Z"
-    },
-    {
-     "title": "صندوق دعم الجمعيات الأهلية يطلق مبادرة لتمكين المرأة المعيلة اقتصاديًا",
-     "url": "https://www.vetogate.com/5803121",
-     "source": "فيتو",
-     "time": "2027-01-01T09:53:28.000Z",
-     "seen": "2027-01-01T09:01:24.969Z"
-    },
-    {
-     "title": "محافظ المنوفية يوجه برفع درجة الاستعداد القصوى تزامنًا مع احتفالات رأس السنة وأعياد الميلاد",
-     "url": "https://www.cairo24.com/2557562",
-     "source": "القاهرة 24",
-     "time": "2027-01-01T09:52:05.000Z",
-     "seen": "2027-01-01T09:01:24.969Z"
-    },
-    {
-     "title": "أسعار الذهب في أول أيام العام الجديد 2027 بأسواق الصاغة",
-     "url": "https://www.vetogate.com/5803076",
-     "source": "فيتو",
-     "time": "2027-01-01T09:50:42.000Z",
-     "seen": "2027-01-01T08:50:46.986Z",
-     "impact": "تساعد متابعة أسعار الذهب مع بداية العام الأفراد في تقييم مدخراتهم الشخصية وتكاليف الشراء في أسواق الصاغة."
-    },
-    {
-     "title": "8500 جنيه.. تحرك برلماني عاجل لتطبيق الحد الأدنى لأجور القطاع الخاص",
-     "url": "https://www.elbalad.news/7239513",
+     "title": "خبير: مصر قادرة على مواجهة الأزمات العالمية.. والمخزون الاستراتيجي يكفي 6 أشهر",
+     "url": "https://www.elbalad.news/7239512",
      "source": "صدى البلد",
-     "time": "2027-01-01T09:00:06.000Z",
-     "seen": "2027-01-01T09:01:24.969Z"
+     "time": "2027-01-01T09:06:41.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
     },
     {
-     "title": "طارق يحيى يحذر مجلس الزمالك: هتودونا في حتة مش حلوة",
-     "url": "https://www.elbalad.news/7239416",
+     "title": "8 شهداء .. مجـ.زرة إسرائيلية بحق إحدى عائلات غزة",
+     "url": "https://www.elbalad.news/7239516",
      "source": "صدى البلد",
-     "time": "2027-01-01T09:00:00.000Z",
-     "seen": "2027-01-01T09:01:24.969Z"
+     "time": "2027-01-01T09:05:47.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
     },
     {
-     "title": "سعر الدولار اليوم الجمعة 1 يناير 2027 في البنوك",
-     "url": "https://www.elbalad.news/7239397",
+     "title": "نواب إيرانيون: الأنشطة النووية لم تتوقف ونقلت إلى مواقع أكثر أمانًا",
+     "url": "https://www.elbalad.news/7239517",
      "source": "صدى البلد",
-     "time": "2027-01-01T09:00:00.000Z",
-     "seen": "2027-01-01T09:01:24.969Z"
+     "time": "2027-01-01T09:04:06.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
     },
     {
      "title": "تجديد نزع ملكية أراضٍ لتوسعة الطريق الدائري بالقاهرة والقليوبية - تفاصيل",
@@ -2991,11 +2999,46 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "أسعار الذهب اليوم الجمعة 1 يناير 2027.. عيار 21 يسجل 5600 جنيه",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE43UVBqQnpOZEYybnJ2aWpOblhkYUlyUnBKYXVRZGFzYVBwTGxjY1Zid2ExRjYxVXhXXzAtWjd0RV9iSVo3YkE?oc=5",
+     "source": "القاهرة 24",
+     "time": "2027-01-01T09:02:21.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
+    },
+    {
+     "title": "سعر الدولار اليوم الجمعة 1 يناير 2027 في البنوك",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mYkQzbkpFc0RqSHVmQ3d1d2g4QkxVZjBNdzZfblhMV0NteGxOVlNsNjBUWGFlU014REkwQUJvSjlQNUdKb2w0?oc=5",
+     "source": "صدى البلد",
+     "time": "2027-01-01T09:00:00.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
+    },
+    {
+     "title": "سعر الذهب يرتفع 5 جنيهات أول أيام 2027.. وعيار 21 يسجل هذا الرقم",
+     "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMld6a1p1OVRkVkZTSFlBLXdyaXc5d1hNc29tTnlfTVBGdjNJMlYzUGVKOTgxS25xWFZaUzhaMTllRlZLc01GeEtvR2JjN05ER25iWkpfZVU4RDdGMHpxTGY2aFBlS2tSN2Z4ZjJacFBQVGlUdUFTUm1CbDNfSHREc3dBbGczQ0luZHBwb0xJVVFhaFJKT1dUWU9xNTVvS2ZRZTh3dk9URE1kZXVGQkwwSWJ1cU1FNkVzWXcxcUs2ZmN0cm5iSVd4QWZLY0ROdTRxRTAtcGFxN1FKbE5aZmxVYk9famJsNHQxXzJsMEp0WnVjREYyWjFfYlRGaTdSU1VFYmZ5bXVESUx3M1ZwMXJiWldlb1RyMlBJRVR3a0hkX2ZwendhdHZQbDZIOXJROGVQd3laeEx2M2FaODYyMHBESmVnc0ZXVEFxdnlyd2EtQmh2TXBUQVNOU2tEZjVmYjRyaGdjU1RB0gHgAkFVX3lxTE81QjlsaTQ0ZUx0OGpILWlpS0dMQ254YkR2SmxfaW9FdXB1SlNTSXF4VXFxNFdmcnM5a3k2Y05wYjNiakI1YzRGZ1hCNnhTMElwbVpqd3ctRGEtcVVYRTdVUUIyeFg4V3dhQ3Vkdy1kaGJKSURXR1QtUjRvR212bnlIUjltS1pnajhjMHdxS1RqQ1M0OXdOV2VQdW5ucHNwZ2xWRjNIS19rbEN5M0tUdmVDVDhnZlhGSDlKTUR3Yk5SemxTX1VJOVJiZDQwZFdWLTZ0WDNGTDZEVHFDU1MwdlJLN3R5V3FpT0NpNHZYampXSkIzcndMdmxEenNDX2lnX1VLUk44aWZJeTlta3VoVkNaekZFb2NXME91dVpvNE1YbWlUaFFSVkFXSnZtT2FJMGNmNFZ5aVZDM0xIZmpQYVQ1NThYRE9QeXJOblhGQjZtWktzV2ZmNjN3UmxzeG11cmc?oc=5",
+     "source": "اليوم السابع",
+     "time": "2027-01-01T09:00:00.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
+    },
+    {
+     "title": "تعرف على سعر اليورو أمام الجنيه اليوم 1 يناير 2027 بالبنوك المصرية",
+     "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPTEFWUmpNYVEwaFNzc1Q2NUY3bDJ5RGx4MFVPVXVueVdYMHR5Zk8tcTlaUkNacjUwT3N3b1VMV3RGSTlYQnlPUUxpQ2ZPaHlTamZzRGZESkpCYTRfMW1UOFpYR2x1WG5nVFd1b20yNENnYjFWY3VwUW8xYWQ5V1BjaFBDQ04xaHJoRHU5S3pCN0lOMm5fd014UmQweklqOG1EZFhESG9RaVp1MFpUMzRFNVZCTF9LOW5aSDZLWG0xdklkcE9lVFc1aTRIN0Jrb2lnMW41TEtOTW9wdjNUM3FvbXVwaGVJVGZsbjVQaXdzdmV3UlNvRG1jUElBWk5oaWZ0QzlIV3M5YXA2S0JLZzN3bXdmRExGT05sWEhDZ3lMSTNxUGl2bThVdWtGVlp1RFhHNmJpUU5CVzVKM0xzOHNYc0txSGtzcEwtVzJNUlNFbElybmp6MG1yV1ZmQUc0UUNFSldQcExsSEpiVXJRRkZUTVZnYWdzZVNjVWltOXRYUkdudm5WNzk4TUIxSdIBhgNBVV95cUxQQzFHZWk5bEltT3kyTkxjV09GZ1ZyU1YtNkRpRWVUVHhkeGNlTHZxdFAyYjlaYWdVQnRRV2djWVZIOUFENjFLOEpxLVJielBDcXNkeXZZakN2dzJsa3dBTGZ6NXFQSkU3MGVZVlhBTjdqcDlBLU11d1duNnVHMDJtemVCM25SVWdrWWtZcXlITUxUeFpSb2lDMERQM2JoSUxHMzVBNjdzaEpIUG5INGZfbzdLLUQwUGhVaEVWZU1NX0FtcGh2ajM1SDBMRlhoVHhYX0o2ci1UU1g2YlpCRnVRbTV3c3JKY2N1WGRmZHpnVUhZc1c2NXNRaXFUUzVrdUVicjNlVFZOOGZFV3pQQmtoUkwzQWF0bGwydDNDal9UM01BNzRDdHB4SWowQkw3d3BlY21Rb3BFR2lfeE5WSzJJWEpZYlRPMEhJLTBCZ05HTlM5RmxwVkZtZnlCZm1CdTJsQ3NicjlXVS1fWTROWEYzbVBtVGthRnZGaE1HTU5ha2RFcGRyc0E?oc=5",
+     "source": "اليوم السابع",
+     "time": "2027-01-01T08:56:00.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
+    },
+    {
      "title": "الصين تعتزم اتخاذ إجراءات مضادة بعد تشريع أمريكى يحظر سياراتها",
      "url": "https://alborsaanews.com/2027/01/01/2017380",
      "source": "البورصة",
      "time": "2027-01-01T08:33:20.000Z",
      "seen": "2027-01-01T08:51:24.649Z"
+    },
+    {
+     "title": "أسعار الذهب اليوم الجمعة 1 يناير 2027",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE52SWUybm5RUnNuRHByZFhvRFBSWjVBMnd5enJJbGtNOVB3d3lLejFwMV8wZHpMdDcwQ2hNRFVvTjlxTTBQUDg4?oc=5",
+     "source": "صدى البلد",
+     "time": "2027-01-01T08:30:00.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
     },
     {
      "title": "سعر الذهب الآن وعيار 21 اليوم ببداية تعاملات الجمعة 1 يناير 2027",
@@ -3055,41 +3098,6 @@
      "source": "الوطن",
      "time": "2027-01-01T07:37:53.000Z",
      "seen": "2027-01-01T07:50:46.413Z"
-    },
-    {
-     "title": "سعر الدولار اليوم الجمعة 1 يناير 2027 في البنوك",
-     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNNElXTHVBOEYzemZyT1JVRHFDb1ZkTTd6ZXhJdnM5QmFwNEJLNHUyTmhMcV9JRVo3anFPQ1V3eGpkWGZBeHJDUjhrMmdpUzZCcVRFMzBvYmFlaTkxbTBkREctbnY2LVpCcWY5bHdCRDBtWXNKRkx2Z3Z0Vks4NHJiWUZWT0YxX0VZUTViNGlLRlVWYUFtXzRWQ2dhNFZrZkgxRk5TWmJDU3dZOXJ1QzlUVzA2bWljeTZMVFY0QU55YmFtRGZveGZYc0FPVFBCeWo3WjZYWXRFVXRSeG9ZRFhQSTNnTENiRHd4QTNSU1hLMmJIR0xKOVFmMUxsbW9WREFsWjEwYzlnbmhzdXhaSVB0M2piSWlMTTFPdi10cFNVWTVXd0JBTGlFY1ExdzFOUDVxbXQ5MHItYlpQX0hLLW4xSlJVVQ?oc=5",
-     "source": "قناة صدى البلد",
-     "time": "2027-01-01T07:33:22.000Z",
-     "seen": "2027-01-01T07:40:47.088Z"
-    },
-    {
-     "title": "مطار دبي يتوقع استقبال 7.2 مليون مسافر خلال يناير",
-     "url": "https://www.skynewsarabia.com/business/1915000-%D9%85%D8%B7%D8%A7%D8%B1-%D8%AF%D8%A8%D9%8A-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-7-2-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%85%D8%B3%D8%A7%D9%81%D8%B1-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1",
-     "source": "سكاي نيوز عربية",
-     "time": "2027-01-01T07:32:32.000Z",
-     "seen": "2027-01-01T07:40:47.088Z"
-    },
-    {
-     "title": "مستقر.. سعر الذهب في أول أيام عام 2027",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fZ0loYmlnRVdXMXZGWFF0ellNaVU2TUlVM3drcjh6Q0RjV1d1em8wcjE2SFVnTGtwSVJvVG43RFpRaWZVYi1J?oc=5",
-     "source": "صدى البلد",
-     "time": "2027-01-01T07:32:00.000Z",
-     "seen": "2027-01-01T07:40:47.088Z"
-    },
-    {
-     "title": "حظر الغاز المسال الروسي يدخل حيز التنفيذ في الاتحاد الأوروبي",
-     "url": "https://www.skynewsarabia.com/business/1914998-%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A-%D9%8A%D8%AF%D8%AE%D9%84-%D8%AD%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A",
-     "source": "سكاي نيوز عربية",
-     "time": "2027-01-01T07:29:27.000Z",
-     "seen": "2027-01-01T07:40:47.088Z"
-    },
-    {
-     "title": "ليبرمان يُمهل مجلس السلام لنزع سلاح حماس قبل \"التدخل عسكرياً\"",
-     "url": "https://www.bbc.com/arabic/articles/cwzrrv26y2vro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC عربي",
-     "time": "2027-01-01T07:22:08.000Z",
-     "seen": "2027-01-01T07:30:46.290Z"
     }
    ]
   },
@@ -3143,7 +3151,7 @@
      "title": "أحياء القاهرة: إجراءات قانونية ضد المتأخرين في استكمال ملفات التصالح على مخالفات البناء",
      "url": "https://www.elwatannews.com/news/details/8428852",
      "source": "الوطن",
-     "time": "2027-01-01T01:01:00.000Z",
+     "time": "2027-01-01T01:11:00.000Z",
      "seen": "2027-01-01T08:00:46.650Z"
     },
     {
@@ -3210,6 +3218,20 @@
      "seen": "2027-01-01T09:01:24.969Z"
     },
     {
+     "title": "تحذير من وزارة العمل بشأن وظائف بالخارج.. لا ترسل صورة بطاقتك أو جواز سفرك",
+     "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxPUnNIWlRJOTZ2Zi0wanplZWlhbGlTNDRBOUQ5WTFBcDdHUm4wSW5PaF90dGNiZjY5YTRpaU5lVzl3aC1kN01HMFRKcldqSm5zVnl6U3JaTHZkWWE0bEpoU09ZTFlIT3N4ZklWY1IxTUxoN0tXM1ZsY24tS0RHZFl6dUlkRHgtd0hsazdfN294ZnRrUmh2TjF0a3ZZU3VsaXg0ZVVjTV80SzlRa2E3eHRnNWVDS1BLTFRDcUNHY3hRUjhtYUpURDlkaERFQldUMVV3MWI3MGVPbjAxcHpzM0ZTcDNGMkN0cExFYnhCQU1XbU9aLS1rV19mQzVvYTNQZmlNazNCRURlVFZhX2ZoS1pjLUhhMWt2NTAzdlJVZlRtZjlRcVJKOHMwd0dHdENSUG9oVU5oVkU2dkhXLXFpcmZ3VWxWOWZ0SDhQR1RHeko5U1Z3QkxaV3Jfdnk2MWxCaWVrdDdiX084b3JIanRmdVY4V28xNW1CdXhKMURVYkN0UThVVnhFQjdFcUpjc3VLWXNjZG9vM19vYXlWMmhUMDRzQVFSM2FDWmRVTFc0MXdhSWtmdDE1MndwaEc3RV9KRC1kc1c5TkhiVmVGeWptU3pGcjZpUjlvRm90YTBWbUZCa1VEcmtldWlDU3YwRXVPaWV1R0kwM3hjY1l4WDVfYnQ3dFhvSG9tQnJLc1ptZHdsRndFS1hCdGlxdFZpNnUxLWtlc0p1RjJxQWdUMEJEWG40blBMcl9ERlpUSXNWN1VmeU8tMkJxNElvRUo0QTZWR1AwSm9IT3lCVTJOXzMx0gHiBEFVX3lxTE9rNlVUVENOTHhFVXBXWFo1dThyLW9xdkhDTGpMbnlPT0xFSFRXYVhOcXNTUExUYWNhVEQyMWlsd3JEZjY2NmFEZ0RQNnBoaWljUU5FcmZncmZWLV9xSWFvQS1reTd6VTdHOUlsUnR5eXZkZ3JjQVlrbVB5eXBQaWVKTEdRMG1nWjVYc2NmVDJRREVLM25ZLXdaYnUxUWgyWUdFdC1la1RHeU9iZ3dLc08za3gtR3I0dklDZGhKQzg2WUlpeHhFUzJldzctTzdQeVc2YmxyaGJteXI4VVhLVEFPNUpOSUhFVmVDeXIteFRsSTJaMkpGampBQlU4X0NtRm1LaGpBZElDRlhpUFllN0RxZW5CMnZfSXhLa2tQX3BGUGhvc0FnMDFySEdIMUx5aVFUbE5TX2VDZ24zc2paeVhxek1Na1ZnY1NuWGFIeWs5dTFiLWZJdnZ5YXBoZWtXa3pTc2ZvZEQ2b2I1RDNab2JNUGtNVXhUMFlHSERPdmUxMVhKRlYxUEJvbXJRS05GRVNidlluZkpodVNDN0hKWFMybEQ0a1BmRkJQcXd4NXdybXNCV1BDTXBVdVZRR1N1WmVUWmVZcmtZS0NzcnRfY043Ry1wM0NxN2ZGM0pZek1rSFBTN1JGZGpCNUlMcVVIMkR5T2FjdFJZN1ZDZFJvU2s1ZE1xVFZwWDYxTk5KVHhrVXpwTEhHd0J0UmVfSkJKV1hRTWtaamNGLXZ4OFkzckthZW9uZDBzOThVOTN2OC1FSjByNnZ3NGdDaGpkX2t1VnJZQU0wMmpIQWt1bmJscHMweVE?oc=5",
+     "source": "Masrawy",
+     "time": "2027-01-01T08:54:00.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
+    },
+    {
+     "title": "6 آلاف فرصة عمل جديدة في 15 محافظة.. التخصصات والتقديم",
+     "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQUldHVGxKLXctNTVnTHJ3TkpFQW9NUWdVSXRseVYzVHFWZnkwTGxVZDBUY3hGUTRGSFBNVlc5WjRMQ0I3X1dhd3VxdU9GMk9aMnBZYlFIRnBZV1lMVDNOLVp5NmdQUzU5Y1AtbFFZX0RQRXBueUkzR0VPVzNuN1hBSUJCY3J1RjVmRlpqdUN1WWlKcG1yMDRLUHhJcWRnTTYzclFUa3FqQTZROVdLWVlJWnRBWHJQTS1RMUVvMnB5WHJiZjIzVi00c0Q5dGhJOTg1UVZKaXNRZHRaMDg2czU3b3ZhR1lvSDNLcG5PYk9TTGE1SkZfZlF4MXFaN2JyRXMydUpsSzlOcy1iSGE1UEZnNjBpZGlXZVItNV9VVEpRSHlHeEg4c3RJMWNaa0VRTl9od0VkVG9YeGRJTjZJUXlqUWRObUZYbTVrT2gzS0RmeDVyYmJHSjdILThNdG1IX2t2blM0QVRzM2NBMTMtUV9objBmZ2dVbWxVbXBOMkpITkU5cVJCMnlJOHo3OUJTemdEVHRiaEh4cHNqM2hoeVNCMmJRbm9XSWV3cGxpYlpUdmdnTFE0cTlvMzV4ZW93Uk5QS3o00gHIA0FVX3lxTFBEa2FKUml3OERhREg5S2JSYVc0Sk80U0VnMFVFUk9NWVdXOXUzNEFfTTBDcUpGTnVJUGpDelc0Z1FyZDFSbW9rWExQNkVrZFdTOXEzLUJfWW9aN2FHaUFOX3BNVGplWTVRdS1vVGRHYmpTVmhVUktyMUN0LUE0cFA1QlBfRndxNWctRXp3WHBUMUdLTEVMSUxBSVhCZGNjaFROcVdySE82bkV0eE9vd0llQURrZHJtSWZRQUJibXNuSTdiSGxJOEJuUGtmbTVYWXh2ZWZ6UU9uLV9RSHJ2MW5kVzljR2puT1VNaDNTMnBwYzhWZUhUSHB1N0xYaE4tNmJ5Z1BMMlRuSUVKNFZmMzY4ZUNMYmdQN1d0cDFWRWcxS3VXR3NsNDNsbnpfQUZQYkZJVTlRbjdSN1dnRTUwU29XSi1lb214RWpLMFc5OVEwMklWNUg3Q0paRjlMaktMZE5DOUkyNEhYZkxENzhDSXRGVmRiV2RJbVZDeUVLQmZwd1diSm1JVFpzNmdsa1FNbGFtNEdpY2lFYktOU3U4RE1aeHhpOGJ3a3JNM0M3M2VhaUY0VGNGdGloYmJxd1BNbmtsQ1E3czdzUQ?oc=5",
+     "source": "Masrawy",
+     "time": "2027-01-01T08:52:41.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
+    },
+    {
      "title": "التنظيم والإدارة يعلن مواعيد اختبارات وظائف وزارة النقل خلال يناير 2027",
      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNRFI4S0plVDh3TmtrRzFjeVMyamVtZk11czNOYXlKdFVLSnItVlZqclZDZUxzaDRlbmF0WEV0V2NfV2hFTDd2N2pWWkI0TTZxUnFEa1Z6N182UHdmUGpGcXlZRFZfV1Uyemg5N1Z2ME5BelpzVktOSWhsUWg5MU9ZNUpfNWtpWW1kZmJVNko4enJPR3FHajRTQWZCUHFYelJ4WXF0dndoMkFvRVR4RjF3SzRWcGJLRXJ6bGU3NGZhTkU2UWdoaFUtV2R2LVNTUTViT1c3LWlrYV9mUUJNaF9DeGI5cExhR2hIckNGMlhzMnFsc3V3a29oNVBYOHQ3c0ZUZkVaT0V3RkJHNVZtYzFDTkhINUVBVXI4SUFyR0JsOVZqM1V4NC1sSFVzNklhaDVock1jYWJWdlhmM09LZDdz?oc=5",
      "source": "قناة صدى البلد",
@@ -3241,7 +3263,7 @@
      "title": "عاجل.. 6198 فرصة عمل جديدة في 42 شركة بالقطاع الخاص بمرتبات 16 ألفا",
      "url": "https://www.mobtada.com/economy/1683930/عاجل-6198-فرصة-عمل-جديدة-في-42-شركة-بالقطاع-الخاص-بمرتبات-16-ألفا",
      "source": "مبتدا",
-     "time": "2027-01-01T00:51:00.000Z",
+     "time": "2027-01-01T00:55:00.000Z",
      "seen": "2027-01-01T07:40:47.088Z"
     },
     {
@@ -3285,20 +3307,6 @@
      "source": "قناة صدى البلد",
      "time": "2026-12-31T10:19:36.000Z",
      "seen": "2026-12-31T10:25:17.219Z"
-    },
-    {
-     "title": "وزارة العمل تعلن عن وظائف جديدة ببيت التصميم وصناعة الأثاث في مدينة بدر",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA0dkU1NVZMTFBkd1FUZVdZSFVtcFF0UVZBRkFhSlZKaWMyWjVhT05MX2E2anJXVm9sdDVuV1VtMjRra0M3VkE?oc=5",
-     "source": "بوابة الوفد الإلكترونية",
-     "time": "2026-12-31T10:01:24.000Z",
-     "seen": "2026-12-31T10:05:17.788Z"
-    },
-    {
-     "title": "\"النقل\" تعلن مواعيد اختبارات المتقدمين لشغل وظائف بالسكة الحديد",
-     "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNYzFFWF9oWTVCWTRZTC1iZlVhRTFTT19fTlVJLVRpZnRNS1EzYVhPMzlHbWNlVEl3SE5peWktVUZjckxfM0dWaURJSG9ZSEZEeGpIZzk1TDQzTExzbHlOSG9qYUhGMWxOTWZLMTkxOXIyUVpFNXJOb0hQZ2NKbnFIbVBZT0FCUjhIN1l3Nk52eWhfck5TcDZqaWRPRDY5dVBlYS1ONTdiSk9hVUxMNWFoend4UlFwMVctYWNobHJQTVJQdWdfMVdmSkpSZDJBT0hPNXh6a3dHeGhWcjlfd2syZmI3eDh3VE5abE5Wck85NEZuUTZVVVBSVlRNZXBYMEx3Z1FyZjZtOF9WQkV2ZVZvcktWSnFYREc4YTMyT2pPelRZa295MTR1WXdQcGVPaVU5cG1LM2VuNHhLbjdONEYzaG43UndDblM0cHNjVkJyc0JSemZMYmQ0YWVQOGg2cUFlLTNMY294ejV4SFBqQ2N3VktXSmNlNEFYWG1VR3lVa1VqRkFRY1JrVGpSYXd3UFpfTDd1S1YwcWJXUDRnOWhYSER0UFh1OU1pMG55Vm04bWNGSzUwc3h3Mjh2RUpIbDBmdzU4MWxyTk54TlpYR0NlZlktU3lmUDFPZ2N1a0JSZHJuMXRUT1ZpRmF2VHNibGtsbHQ1ZFgxT0JBc2JaUjlqNHhkTmdMZnV3VmdOUnVXTQ?oc=5",
-     "source": "الهيئة الوطنية للإعلام",
-     "time": "2026-12-31T09:29:00.000Z",
-     "seen": "2026-12-31T09:35:17.412Z"
     }
    ],
    "ai": false
@@ -3329,6 +3337,13 @@
      "time": "2026-12-31T22:38:05.000Z",
      "seen": "2026-12-31T22:39:56.931Z",
      "impact": "يفيد الموعد النهائي لحجز شقق سكن لكل المصريين 8 المواطنين من متوسطي الدخل في بورفؤاد لتقديم طلباتهم قبل الإغلاق."
+    },
+    {
+     "title": "379.2 مليون ريال حجم تداول العقارات في قطر خلال أسبوع.. والوكرة والدوحة والريان تستحوذ على أبرز الصفقات",
+     "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQc0s4cGo4bWtFbnYzYTZON3kwNV9nZWxObm5YREt4OHpYOG5reVpZQlRfc2pPV21aSlBJdWxQWDhfNmhEYW1hZ0NNangtV29US3AxUlIxemdlSjVMTDRSS1d4YkNUNTkzdlB1cmVYOWgzcm8wQnV0OGFpRU1WXzY2MnFCaFpnVFhfcUlJRlRSck52aWQ4U1pnVklzdDd0NGhDdUJPeFhDOXBxSDVXclU5WTRLSW43akV0VlVBUXc3ckJWTUpyRHFfd1F3UnQ0SHBSOG8wSEFIa1FYRC1Ya183eWpoclQxa3g2Z0Vta2VKUGMxY0xGOEFHd0ZmRndGN081Y3R6RkxQbVlCM2QxdU00VVdvWGxSUnZVdzZRRzdPMzBUVllpNHJ1a25zNFlUb25KeVdMbHZuRHNES0ozb3hMMENWUEE1QXp2M04zLVJZQ1FpT08zZTBsVzJaOUJjZVgwM2poeVVGSlB4MGx1Y1pxdmswSXFUTy03dTNrT0tFdTA0QUF4S3VPNUFVSGlHSVlGdG8yazh4WTBNRmM?oc=5",
+     "source": "الجريدة العقارية",
+     "time": "2026-12-31T22:19:51.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
     },
     {
      "title": "هل السوق العقارى المصرى معرض لحدوث فقاعة عقارية؟.. فى بود كاست اختار صح",
@@ -3405,13 +3420,6 @@
      "source": "الجريدة العقارية",
      "time": "2026-12-31T16:57:43.000Z",
      "seen": "2026-12-31T18:18:50.038Z"
-    },
-    {
-     "title": "مصريون يتكبدون خسائر مالية نتيجة «التسعير المبالغ فيه» للعقارات",
-     "url": "https://news.google.com/rss/articles/CBMisAVBVV95cUxOT0dKMk91Nmp4TnZCb3MxS0xzVF9LUExXWVdJWFZmWXl6MFlfZEoxMG1jWFozeXJwVGdJd1dTUVhDaUd5WXhCdjJuRVhyWVZyMTZWeG9ub3BtSTlXRGt2MERSeG5WYndZMXd1U0dTRGtSSnlIUkFwUGNrLXNrc3UwMHgzanpQaEdXeHFQd2hmbi1iejBqODV3UG9HTGV6VDNKLUFvU053T1pZSGd6U3lZa0FpVFZGRWx0NjI3NEgxTUY1WjZVWklLWWduSFRIakRkRzctbGFWUk1OUUJZZTlGTXp6dGdoWjRDMXlWZm03V0h4YUdxMXNWSmFZWmdGTFlWeW9fc3hjVkRISlRtR3hUV2JueVhXcnB2UDMtTVg1WEIwaVpJN1lnTGZDZDd2N2xPV2RXZ3ZtSy1TQ1d3RS1ZakE2VEwtbVNmMHZ2ZTZrYTVJOS1aSFp3dzQza0loX3d2aW16V1VhZVNPS1hiVGd5U0JXT1RJdFltNTJTcWduSHdXcy1QNU83ZjZyRjFrcXRqcWFXNTBvckMtaEZhUzFGZW5JUzJOR1h6UjZIVVNLZDFEeE43T3JYMVFZcDFiVUJ3QVdPb19SZHMyZkczWTRuc0kzb2huQXNvSEZDazZuUnN6bFF3RktmcWRQelZ0OGZCTC13emlwVzVnbl82aExXSFoyaWtGbXpEWXB5SVNsV04wMXVrY3ZneTJOVHQtTUowYmI3QlIydkhCbmtzTmhjS0hiX3NNMFZhNkVYWFJQY0lhNmZKbldOWGlqMkY1T1pqc2NOWkpoQXVKazVaOWRwdFlrSUNNdHRPWERmcmZLTlNjZGRKMnRWX0Z5ZkVLMjlYei1NU0RzbnBPb1pOQjZibG5aRzNsLUJyV1NNSWRlYlp4OElvWEluRXdGa3VqWkRU?oc=5",
-     "source": "الشرق الأوسط",
-     "time": "2026-12-31T16:42:58.000Z",
-     "seen": "2027-01-01T04:50:47.188Z"
     }
    ]
   },
@@ -3419,6 +3427,27 @@
    "id": "world",
    "title": "العالم",
    "items": [
+    {
+     "title": "تحقيق يكشف: قوات خاصة أوكرانية ساندت الدعم السريع في معركة السيطرة على الفاشر",
+     "url": "https://arabic.euronews.com/2027/01/01/ukraine-rapid-support-forces-sudan-russia-africa",
+     "source": "يورونيوز",
+     "time": "2027-01-01T09:08:03.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
+    },
+    {
+     "title": "حشود تملأ تايمز سكوير ونيويورك تستقبل 2027 بإنزال الكرة التقليدي",
+     "url": "https://arabic.euronews.com/video/2027/01/01/crowds-fill-times-square-as-new-york-welcomes-2027-with-the-ball-drop",
+     "source": "يورونيوز",
+     "time": "2027-01-01T09:01:35.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
+    },
+    {
+     "title": "فتح ملاجئ في إسرائيل تحسبًا لتجدد الحرب مع إيران.. ماذا عن تعليمات الجبهة الداخلية؟",
+     "url": "https://arabic.euronews.com/2027/01/01/iran-war-fears-lieberman-israeli-home-front-instructions",
+     "source": "يورونيوز",
+     "time": "2027-01-01T09:00:58.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
+    },
     {
      "title": "حظر الاتحاد الأوروبي استيراد الغاز المسال الروسي يدخل حيز التنفيذ مع بداية العام الجديد",
      "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20270101-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D8%AD%D8%B8%D8%B1-%D8%A7%D8%B3%D8%AA%D9%8A%D8%B1%D8%A7%D8%AF-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A",
@@ -3432,27 +3461,6 @@
      "source": "CNN بالعربية",
      "time": "2027-01-01T08:51:15.000Z",
      "seen": "2027-01-01T08:51:24.649Z"
-    },
-    {
-     "title": "ردًا على اتهامات أميركية.. إيران تنفي توفير أي مساعدة عسكرية لكوبا",
-     "url": "https://arabic.euronews.com/2027/01/01/iran-denies-military-aid-to-cuba-us-accusations",
-     "source": "يورونيوز",
-     "time": "2027-01-01T08:50:20.000Z",
-     "seen": "2027-01-01T08:51:24.649Z"
-    },
-    {
-     "title": "أكثر من 2,400 سبّاح يقتحمون مياه بحر الشمال المتجمدة في سوندرفيغ بالدنمارك",
-     "url": "https://arabic.euronews.com/video/2027/01/01/more-than-2400-swimmers-braved-the-icy-north-sea-in-denmarks-new-year-swim",
-     "source": "يورونيوز",
-     "time": "2027-01-01T08:32:22.000Z",
-     "seen": "2027-01-01T08:40:47.080Z"
-    },
-    {
-     "title": "خسائر الجيش الإسرائيلي في 2026.. كم بلغ عدد قتلى العمليات العسكرية وحالات الاشتباه بالانتحار؟",
-     "url": "https://arabic.euronews.com/2027/01/01/israeli-army-deaths-suicide-lebanon-gaza-military-operations",
-     "source": "يورونيوز",
-     "time": "2027-01-01T08:30:46.000Z",
-     "seen": "2027-01-01T07:50:46.413Z"
     },
     {
      "title": "إيران تستضيف 6 وزراء خارجية من دول المنطقة حول الأمن القومي هذا الأسبوع",
@@ -3471,10 +3479,10 @@
     },
     {
      "title": "انفجارات غامضة في إيران.. ومسؤولون في \"سنتكوم\" يعلّقون",
-     "url": "https://www.skynewsarabia.com/world/1915005-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D8%BA%D8%A7%D9%85%D8%B6%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%88%D9%86-%D8%B3%D9%86%D8%AA%D9%83%D9%88%D9%85-%D9%8A%D8%B9%D9%84%D9%82%D9%88%D9%86",
+     "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQQ2d0UEJQUzFzWUhaTXdyRlNrQU5wTk1fYmQ1VTRmNV9LVFN3bFVHSDY3U2R3a2QtYl9QVDlxb19RMEpoaHFJOHRWREw1cDJIRzFNdE9NazNxX3locllMVWdGdS11NktOS3paOGJZeXljZkR1RnBQVjlKZHNoVU9pak53QWNUREIxeHB1MDRpQ3kyckxZRW5zdnFqYVR1Y0lZTWZWVjJIUVo5UFpFTDYtZ3BPdGJPOU81MFZpLWNVRTZzRERSdUptRzJMcUVVa0Nkb0tycU9QWXJhMHd3N0V2Uk5HbElEX0tXTDVjR1JOcV9VN3duNnJSTVBNOGVfNlNiOFhaT1dzR2ZESmNPaG5nWGNOYnRkb0R4QmVEMnpiTmRRVVFET3g5VWJrZmpQWF9teDZsNHlkc2o0THVvTW96Z2NvZzVDd0FDQWljczJIR3lKMFFmWVB6djBoaHFlWU52Vm9NZG9fMXJuWllGTWxVNklzMElBX1duXzVuMHliU2dKNjAxSW9hQ1NmS1Btd9IBkwNBVV95cUxNOXJQOWpNYkY5REQ1blo5MWRNdU1rV244empCRGpGTkxFaGVSSkpVd1pLdWNiUFRJQWRxOWFRdG5aa2pkZGVzdE1tNktreElENklxTVlBa3lkUGRSWXhaZy1nMDVTRGx5SkFZeEduRHo5dmE3WG9yOGdjQWNqd3lWZ2VMRHZ3b1VVWlhwemxSVXhqM3hNWXNyczktZFJFMUdZSU85SXdELXB1alRNOS1VNE41RTkwTHEzRzdJaHlVM3otbzN5eUVnaUlMRUd0V2dRVHNkTDhsdF9vV09TdU0wNmtGYWd6OTNRV1QyVm1oeGdmVW1jUzZoc1RTdzJHcHF3dnFEbkpNWEhPSU11VWdzOGhRUXR3QjU0ZE1tel9VOTVVdUtrUTcxVEhYYWZ5cU1NR2xuSVRiUDJpX2NKUm9oeHpzckcwNGpSTTRZYTVYdkZFSmw4YmtvVWJHQXRmVzlSY1c2bjh1bGlHQjhoNDVfbkYtZUJkS1VpbWdhTGFmSVJwcGRoX1BoTXp6Rzd4V3pPb0tB?oc=5",
      "source": "سكاي نيوز عربية",
-     "time": "2027-01-01T08:15:34.000Z",
-     "seen": "2027-01-01T08:20:47.005Z"
+     "time": "2027-01-01T08:16:15.000Z",
+     "seen": "2027-01-01T09:11:25.159Z"
     },
     {
      "title": "قتلى فلسطينيون إثر ضربات إسرائيلية في غزة",
@@ -3491,7 +3499,7 @@
      "seen": "2027-01-01T08:30:46.355Z"
     },
     {
-     "title": "ليبرمان يضع مهلة أمام مجلس السلام لنزع سلاح حماس، أو \"التدخل عسكرياً\"",
+     "title": "ليبرمان يُمهل مجلس السلام لنزع سلاح حماس قبل \"التدخل عسكرياً\"",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xd0ZYS3FEVU1TSThUZW5ZZ24tdmhubWxfWXdwVVF6RUJkZkprRkVaRlRoMlZLX3ZMcnc0RUp0dmtsQmVtUWRMbkhVTGF3T3hPSTl0akhoUnlfcWRkM2fSAWNBVV95cUxQOTJHdzdlOVhLTHoxMzdIa21IWVowOXBmS3hoMWtfaWNac05SZFZsRmwza09RaWxncGxhemtqcWlZaGZvVUc1MUh0dVFnazN0THpqZnczOHVZakxzYlZTSDhqdnM?oc=5",
      "source": "BBC",
      "time": "2027-01-01T07:27:42.000Z",
@@ -3530,6 +3538,13 @@
      "source": "عرب هاردوير",
      "time": "2027-01-01T07:54:08.000Z",
      "seen": "2027-01-01T08:40:47.080Z"
+    },
+    {
+     "title": "ليبرمان يُمهل مجلس السلام لنزع سلاح حماس قبل \"التدخل عسكرياً\"",
+     "url": "https://www.bbc.com/arabic/articles/cwzrrv26y2vro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC عربي",
+     "time": "2027-01-01T07:22:08.000Z",
+     "seen": "2027-01-01T07:30:46.290Z"
     },
     {
      "title": "River AI تطلق نموذج River-1-Base مفتوح الأوزان بـ 2.66 تريليون معلمة",
@@ -3616,14 +3631,6 @@
      "source": "الجزيرة نت",
      "time": "2026-12-31T21:25:54.000Z",
      "seen": "2027-01-01T06:30:46.666Z"
-    },
-    {
-     "title": "فرجينيا خامس ولاية أمريكية تعلن الطوارئ في ديسمبر بسبب الهجمات الإلكترونية",
-     "url": "https://aitnews.com/2027/01/01/%d9%81%d8%b1%d8%ac%d9%8a%d9%86%d9%8a%d8%a7-%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9/",
-     "source": "البوابة العربية للأخبار التقنية",
-     "time": "2026-12-31T21:15:29.000Z",
-     "seen": "2026-12-31T21:28:49.961Z",
-     "impact": "ينبه مسؤولي أمن المعلومات والشركات إلى تصاعد مخاطر الهجمات السيبرانية عالميًا وضرورة تعزيز الحماية."
     }
    ]
   },
@@ -3737,27 +3744,12 @@
   {
    "section": "egypt",
    "feed": "اليوم السابع",
-   "error": "no items"
+   "error": "HTTP 503"
   },
   {
    "section": "egypt",
    "feed": "اليوم السابع",
-   "error": "no items"
-  },
-  {
-   "section": "egypt",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
-  },
-  {
-   "section": "realestate",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
-  },
-  {
-   "section": "world",
-   "feed": "news.google.com",
-   "error": "HTTP 429"
+   "error": "HTTP 503"
   }
  ],
  "marketErrors": []
