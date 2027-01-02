@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:02:16.601Z",
+ "updated": "2027-01-02T00:12:17.022Z",
  "minute": [
   "تشهد الساحة الدولية تصعيداً عسكرياً مع استئناف الضربات الجوية بين الولايات المتحدة وإسرائيل وإيران.",
   "محلياً في مصر، استقرت أسعار الدولار والذهب مع بداية التعاملات بينما واصلت أسعار الفضة انخفاضها، وأعلنت مياه مطروح انقطاع المياه ببعض المناطق.",
@@ -12,7 +12,7 @@
   "key": 4,
   "impacts": 10,
   "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 503; gemini-3.6-flash key5: HTTP 503; gemini-2.5-flash key1: HTTP 404",
-  "errorAt": "2027-01-02T00:02:16.601Z"
+  "errorAt": "2027-01-02T00:12:17.022Z"
  },
  "markets": [
   {
@@ -114,7 +114,7 @@
    "name": "الدينار الكويتي / جنيه",
    "unit": "ج.م",
    "group": "fx",
-   "value": 170.55,
+   "value": 170.66,
    "change": -0.91,
    "asOf": "2026-12-31T23:18:56.000Z",
    "source": "محسوب من سعر الدولار"
@@ -159,8 +159,7 @@
    "value": 90.26,
    "change": 0.12,
    "asOf": "2026-12-31T21:59:50.000Z",
-   "source": "Yahoo Finance",
-   "stale": true
+   "source": "Yahoo Finance"
   },
   {
    "id": "sp500",
@@ -178,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 47271,
-   "change": -4.16,
-   "asOf": "2027-01-02T00:02:33.000Z",
+   "value": 47062,
+   "change": -4.58,
+   "asOf": "2027-01-02T00:12:20.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -2045,7 +2044,7 @@
   "since": "2026-12-06T00:00:00.000Z"
  },
  "aiJobs": {
-  "at": "2027-01-01T23:42:17.117Z",
+  "at": "2027-01-02T00:12:17.022Z",
   "items": [
    {
     "title": "Multilingual AI Data Annotator & Evaluator - Egyptian Arabic",
@@ -2948,7 +2947,7 @@
   },
   "aijobs": {
    "ok": true,
-   "at": "2027-01-01T23:42:17.117Z",
+   "at": "2027-01-02T00:12:17.022Z",
    "arabic": 52,
    "total": 204,
    "errors": []
@@ -2959,6 +2958,20 @@
    "id": "egypt",
    "title": "مصر",
    "items": [
+    {
+     "title": "قناة عبرية: وضع إسرائيل بأكملها في \"الحالة الحمراء\" وفرض قيود مشددة وصفارات تدوي في جميع المناطق",
+     "url": "https://www.vetogate.com/5803555",
+     "source": "فيتو",
+     "time": "2027-01-02T01:06:31.000Z",
+     "seen": "2027-01-02T00:12:17.022Z"
+    },
+    {
+     "title": "عودة الحرب.. أمريكا وإسرائيل تشنان ضربات واسعة على مدن إيرانية",
+     "url": "https://www.cairo24.com/2557924",
+     "source": "القاهرة 24",
+     "time": "2027-01-02T01:05:17.000Z",
+     "seen": "2027-01-02T00:12:17.022Z"
+    },
     {
      "title": "منصة عبرية: عشرات الطائرات الإسرائيلية تشارك في ضربات واسعة على إيران",
      "url": "https://www.vetogate.com/5803554",
@@ -2981,13 +2994,6 @@
      "seen": "2027-01-02T00:02:16.601Z"
     },
     {
-     "title": "أجواء خريفية في عز الشتاء، الأرصاد تعلن حالة الطقس اليوم السبت",
-     "url": "https://www.vetogate.com/5803535",
-     "source": "فيتو",
-     "time": "2027-01-02T00:57:05.000Z",
-     "seen": "2027-01-02T00:02:16.601Z"
-    },
-    {
      "title": "لم يتحمل فراقها.. وفاة مسن بعد رحيل زوجته بأيام في المنوفية",
      "url": "https://www.cairo24.com/2557921",
      "source": "القاهرة 24",
@@ -2995,33 +3001,25 @@
      "seen": "2027-01-02T00:02:16.601Z"
     },
     {
-     "title": "شركة مياه مطروح تعلن انقطاع المياه بعدد من المناطق بسبب غلق ترعة النصر لمدة 8 أيام",
-     "url": "https://www.cairo24.com/2557915",
-     "source": "القاهرة 24",
-     "time": "2027-01-02T00:16:21.000Z",
-     "seen": "2027-01-01T23:22:16.815Z",
-     "impact": "يستدعي انقطاع المياه لعدة أيام في مناطق بمطروح تدبير السكان والأنشطة التجارية لاحتياجاتهم المائية المسبقة."
+     "title": "الأهلي يترقب قرار ياسين مرعي لحسم صفقة محمود الجزار من البنك الأهلي",
+     "url": "https://www.elbalad.news/7240341",
+     "source": "صدى البلد",
+     "time": "2027-01-02T00:08:09.000Z",
+     "seen": "2027-01-02T00:12:17.022Z"
     },
     {
-     "title": "بدء موجة جديدة من هجمات إيران على الأراضي المحتلة..وسوريا تعلق المجال الجوي",
-     "url": "https://www.elbalad.news/7240336",
+     "title": "مستشفى سوهاج الجامعي يستقبل 3 مصابين من أسرة واحدة مصابين بطلق ناري",
+     "url": "https://www.elbalad.news/7240340",
      "source": "صدى البلد",
-     "time": "2027-01-02T00:01:17.000Z",
-     "seen": "2027-01-02T00:02:16.601Z"
+     "time": "2027-01-02T00:07:38.000Z",
+     "seen": "2027-01-02T00:12:17.022Z"
     },
     {
-     "title": "احتفالاً بذكرى تأسيس بورفؤاد.. نجاح مبادرة غرفة بورسعيد بتوفير سلع بأسعار مخفضة",
-     "url": "https://www.elbalad.news/7240330",
+     "title": "انفجارات قوية في سوريا وتل أبيب تفتح محطات القطار ملاجئ للمواطني",
+     "url": "https://www.elbalad.news/7240339",
      "source": "صدى البلد",
-     "time": "2027-01-02T00:00:25.000Z",
-     "seen": "2027-01-02T00:02:16.601Z"
-    },
-    {
-     "title": "شوبير يكشف مفاجأة بشأن غياب شيكو بانزا عن الزمالك: اللاعب سليم طبيًا",
-     "url": "https://www.elbalad.news/7240294",
-     "source": "صدى البلد",
-     "time": "2027-01-02T00:00:00.000Z",
-     "seen": "2027-01-02T00:02:16.601Z"
+     "time": "2027-01-02T00:06:29.000Z",
+     "seen": "2027-01-02T00:12:17.022Z"
     },
     {
      "title": "بعد احتفالات رأس السنة بالكوربة.. تحرك عاجل من الحكومة ورسالة للمواطنين للحفاظ على التطوير",
@@ -3064,6 +3062,13 @@
    "id": "economy",
    "title": "اقتصاد وأسواق",
    "items": [
+    {
+     "title": "أسعار السجائر والتبغ المسخن اليوم السبت في مصر.. كليوباترا بـ48 جنيهًا",
+     "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxPWk5sVzRISjlsTDRGUzRVSXVXX3RiSGx3REEtcHFpYS1CQ1BaT3Y0NVFjNm5HcXNLcFRRYkc1Q2w3WmZRcXZxNDdadGQ1Ukw0cE01VUQwelI3dzByNUNMcGczdjk4UV9RQzY0X2tVZHM2dXV1M092LVlnWHRHOU5CekU5NnVLbnYtTlEzRHBsVEZWbGR3cEZWdTlxbE5xbHB3elJ2NmwtS09KNEdpb090WUlyN1FZdXdkWjN3QVdveC1OaWVGYXVOZ0RYUUpRSEltXzNHOVdkeHBVRDRwM3NWVFlVU1pkZUMyeThWMF9TaUxFUUsxbzA1eHZhQXZ6dks5aFZKOHhicTJfa2tHQnlmUTJoanFMb3VvMlYwQnFnVFpuX1NWcU96LTFHX3NsSmc3RzJmRFl0aFJUc3VHMjViOXNFWjlzaWVGME4yOVpJU0VEaVk3Mkg0cVRub0ktLXdvZUJQRFJRQ0FsM1Z1andkbWUyZEQ5dDAxQ2g4R2JUbUxUY1FWUFlHSmRoMUM1RTVUZVJuQkF2alQyaDlRbllNajczcFVlYkJNWWVNcEUyWTJXQXBZeEFvbTB4TzNYODNEaXlKOWlDUnNJWVh0QmFzRDdYcDEyMzgxV2xCUGI0R2NVSXhUUkpkVG5fX3VLYUtMT1M4T3BpQWpjWTF0SVVEeG02djBBeDZsOGFvTEpVSTlhYnQtV013TnB3?oc=5",
+     "source": "مبتدا",
+     "time": "2027-01-02T00:01:40.000Z",
+     "seen": "2027-01-02T00:12:17.022Z"
+    },
     {
      "title": "سعر الدولار اليوم السبت 2 يناير 2027 مقابل الجنيه المصري.. استقرار أسعار العملة بالبنوك",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA0eEZza2xmMkwzTDhVVkJqemtYOGh3WWh5Z0I1enRIbXRIUkZjUDUtcFZsOXZzSk40RlJnRFVobGV3Y1Nx?oc=5",
@@ -3162,14 +3167,6 @@
      "source": "BBC عربي",
      "time": "2027-01-01T19:54:55.000Z",
      "seen": "2027-01-01T20:02:16.534Z"
-    },
-    {
-     "title": "سعر الدولار في البنوك اليوم 1 يناير 2027.. كم في البنك الأهلي المصري؟",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ocVhsLXFtN0hvTnlZWmcyWGpETk95Sy1tWjlNaWowdmhoNEFRR21XSVg0SkxqTWtOUC1hRWZFQ3A5eVhRZ1lF?oc=5",
-     "source": "صدى البلد",
-     "time": "2027-01-01T19:00:00.000Z",
-     "seen": "2027-01-01T19:01:44.380Z",
-     "impact": "تفيد متابعة أسعار الدولار في البنوك المصرية المتعاملين في التصدير والاستيراد والمستهلكين في تقييم أسعار السلع."
     }
    ]
   },
@@ -3183,6 +3180,13 @@
      "source": "جريدة الدستور",
      "time": "2027-01-01T23:59:50.000Z",
      "seen": "2027-01-01T22:32:16.935Z"
+    },
+    {
+     "title": "قانون التصالح يحدد موقف تغيير استخدام العقارات في المناطق ذات المخططات التفصيلية المعتمدة",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9hbjQ2WFI4cTlLSnhNeU9hZE1lcDNORVIyWTY5TWxSckNEU2U4QTc2Q1hveXBudUxxczNXMDIzYVl4cFhC?oc=5",
+     "source": "جريدة الدستور",
+     "time": "2027-01-01T22:18:11.000Z",
+     "seen": "2027-01-01T08:50:46.986Z"
     },
     {
      "title": "مشكلات تقنية تعرقل تفعيل قانون الضريبة العقارية الجديد بمصر",
@@ -3220,6 +3224,14 @@
      "seen": "2027-01-01T16:11:44.467Z"
     },
     {
+     "title": "شركة مياه مطروح تعلن انقطاع المياه بعدد من المناطق بسبب غلق ترعة النصر لمدة 8 أيام",
+     "url": "https://www.cairo24.com/2557915",
+     "source": "القاهرة 24",
+     "time": "2027-01-01T16:00:00.000Z",
+     "seen": "2027-01-01T23:22:16.815Z",
+     "impact": "يستدعي انقطاع المياه لعدة أيام في مناطق بمطروح تدبير السكان والأنشطة التجارية لاحتياجاتهم المائية المسبقة."
+    },
+    {
      "title": "موعد طرح شقق الإسكان الاجتماعي 2027 وشروط الحجز",
      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPUHF0NnpOTk9xdm9KSjliRklRNkQ2dzJzaVliQ0hfdnlzUnRvTGlMYTNvRlg3U2VrbmRscW1aSjdydDBGWkZNcDN1dnNNWGVUSXB2TEJnYjQyNkZTZFNOMVVnSDkzZ0RtQURGYnI4VEozaE8za0xQYklaNEZOTlZWcWJ4RlE4eEFvX0x0VVhaZVMtdXlhSFRlMV81VTY1VmpwS05rTXR3ZEpydEF1V0owbk9yaHFZM1B2Y2Jtbi1aUWc4cHoyTnhkTC12ZWFRS0JSWm42dGJvRVgzNlFXdVQwVlJ2VlI2eVhJZXFiOGdyUWxUSFpDemItRDJGQ0xiTDNvYm5Mc3RueU9haEdhTjZidE9wLVd6Y2VJVlZjMlpLQ0NTT2xNdzE0NFY3MlFlZnBwX09xUkxvUHNwR2xaZjI0?oc=5",
      "source": "قناة صدى البلد",
@@ -3248,13 +3260,6 @@
      "seen": "2027-01-01T12:01:24.409Z"
     },
     {
-     "title": "قانون التصالح يحدد موقف تغيير استخدام العقارات في المناطق ذات المخططات التفصيلية المعتمدة",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9hbjQ2WFI4cTlLSnhNeU9hZE1lcDNORVIyWTY5TWxSckNEU2U4QTc2Q1hveXBudUxxczNXMDIzYVl4cFhC?oc=5",
-     "source": "جريدة الدستور",
-     "time": "2027-01-01T08:47:20.000Z",
-     "seen": "2027-01-01T08:50:46.986Z"
-    },
-    {
      "title": "قانون التصالح يحدد ضوابط إجراء تعديلات جديدة على العقارات بعد تقنين أوضاعها",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1uWnNfRlRKUm1MX0NpdWtpTWROQlFINHI0RVRsQmpLT3JleDBTcHdoaU9pTXg1c0JpSjNhLWllX0E0OFB1?oc=5",
      "source": "جريدة الدستور",
@@ -3267,13 +3272,6 @@
      "source": "بانكير",
      "time": "2027-01-01T08:36:00.000Z",
      "seen": "2027-01-01T17:01:44.347Z"
-    },
-    {
-     "title": "لو فاضل 20 جنيه في كارت عداد الكهرباء.. 6 حيل تخلي الرصيد يكمل معاك اليوم وتقلل الاستهلاك من غير ما ...",
-     "url": "https://www.almasryalyoum.com/news/details/4454384",
-     "source": "المصري اليوم",
-     "time": "2027-01-01T08:00:00.000Z",
-     "seen": "2027-01-01T16:21:44.901Z"
     }
    ],
    "ai": false
@@ -3501,6 +3499,13 @@
    "title": "العالم",
    "items": [
     {
+     "title": "صفارات الإنذار تدوي في تل أبيب بعد سلسلة انفجارات في إيران",
+     "url": "https://arabic.cnn.com/middle-east/video/2027/01/02/v208044-israel-tel-aviv-sirens-iran-latam-intl",
+     "source": "CNN بالعربية",
+     "time": "2027-01-02T00:10:03.000Z",
+     "seen": "2027-01-02T00:12:17.022Z"
+    },
+    {
      "title": "هجمات سيبرانية تعطل خدمات حكومية مصرفية في عدة دول",
      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270102-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B7%D9%84-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B9%D8%AF%D8%A9-%D8%AF%D9%88%D9%84",
      "source": "فرانس 24",
@@ -3529,13 +3534,6 @@
      "seen": "2027-01-01T23:52:16.327Z"
     },
     {
-     "title": "أول تعليق لترامب عن الغارات الجديدة على إيران",
-     "url": "https://arabic.cnn.com/middle-east/article/2027/01/02/us-president-trump-says-country-struck-the-islamic-republic-of-iran",
-     "source": "CNN بالعربية",
-     "time": "2027-01-01T23:36:46.000Z",
-     "seen": "2027-01-01T23:42:17.117Z"
-    },
-    {
      "title": "محاولة إسرائيلية لاغتيال مجتبى خامنئي في مشهد",
      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOTVppN0o2S3hPT0lxNV83V21BTVZZSzRBa1NjRXl1TURWbm80ZVFlMS1XU0hnV1VVejZIVUZzbmttWV9yYkdSWUV1WkZSYjZhT18xMTNPUlZhY1B6VWduZHQzekhTUzdoMUVUNTdlemZjYVZnblNZY2NBa1ozMnB2dEZQUU01aEhJNFpjd1RTRjNua3V4R2Q3eTVYMElQUzlSSUpPSFBxMExPYWhrNTRaUTFmOVFTVUpNcW0zb3VMRlV2cUxVOC1DaFgtbU5NYmlmb2ZNMVlxUlViWU1yUGpnMjE3VWVKM1lCdVROTGJSbXhxRU9vMmdCS1kxUE9oVFVkbWRUTGxiNDFZT1k5MEcxOThyMm01LW9fVUlZWllPWS12dXBVdWZjVXJVQ0pfMUpYQzJSeHdUdzBWMGNUajBVR0tNR2h5aWxRdlMtejdFYnNGRmpadzBGaFR3Z0pxTTN5TXVGd2FtbWFFV2o5VTZDUGRNZk1tZlhjNmZOVUN6ZUpuSE52bndRaDhIcGx1d9IBkwNBVV95cUxNQy1nWE52NnA1NjRLd1RCdkwyeFY2WUhBd3RTUDVBTmp0NGVscXJrUGFjZFFnX19Uc2Jvd3J6dlhscmtSVVozSWdYc0Q2b3FFczZjbXM0NGdNRWNPcnUzSndqWmpqbVZMTDJGeWpKWTRWZmVSS0ZOQ2xSb083LTZ4MVBDeUxVbHlnNkFWZGZscGhJQklENmRuWlpoazFIR0ZaN1c2Mm1ucXZtcXljNTBkX1l6aGZaa3JJNDVGb3Zqb1BCVTNTdWpYcFdhLWJCaXFxTTRQWjItUWEtOFVwRUJiaFFSc0N6R2FYak1ScndOZkpRbkJZaFpWQXluWGdhbVZ0aGZoWGpOaHlxMHVzbFIxTVJlejIyQ29QUnlTWG1QdXJfTVJpRUhRckc0Rkc5eW9ENmpBaGdfS01IOGptYm00ZWV2cENXZ2FoeDF5dXFhdTEzY295OFJfVmR0ejViS3k5Sks2NzkwTzVqaEQ4anc3TUJTM0NtSkNTVkVHQWQxREljdkMzZE5SZjRIamNuOTQ3am4w?oc=5",
      "source": "سكاي نيوز عربية",
@@ -3555,6 +3553,13 @@
      "source": "سكاي نيوز عربية",
      "time": "2027-01-01T23:18:32.000Z",
      "seen": "2027-01-02T00:02:16.601Z"
+    },
+    {
+     "title": "الولايات المتحدة وإسرائيل تشنان ضربات على إيران وطهران ترد بالصواريخ",
+     "url": "https://www.dw.com/ar/الولايات-المتحدة-وإسرائيل-تشنان-ضربات-على-إيران-وطهران-ترد-بالصواريخ/live-80333407?maca=ara-rss-ar-all-1125-rdf",
+     "source": "DW عربية",
+     "time": "2027-01-01T23:13:00.000Z",
+     "seen": "2027-01-02T00:12:17.022Z"
     },
     {
      "title": "الولايات المتحدة وإسرائيل تشنان ضربات على إيران",
@@ -3587,18 +3592,11 @@
      "seen": "2027-01-01T23:02:16.925Z"
     },
     {
-     "title": "عاجل: دوي انفجارات في طهران",
+     "title": "الولايات المتحدة وإسرائيل تعلنان ضرب إيران، وآكسيوس تقول إن إسرائيل حاولت اغتيال مجتبى خامنئي",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2VGZNVnBnMGNYRzdfZVlyOVlfTEN3aHIwU0Z2M2l0TWlNWXNmWkd6QWlqWmdOVUlnZC1vQlQ3eUJ6TVQ2cFV6TURvMXpTc0xXenY3bHN1SXRqVkRaM3fSAWNBVV95cUxQdGRNOHVwY0FHLXZ2cWVLX0NoUnNlVmY1SVQtbVpTZzZtMWZOWlNDV1N6QzdBZkVIbkIxZzg1NWFfZXJheXNKUGxNckI5TjJKVVBqWWF4V05aem5yQzF0RjhLZVU?oc=5",
      "source": "BBC",
      "time": "2027-01-01T22:48:53.000Z",
      "seen": "2027-01-01T23:32:16.455Z"
-    },
-    {
-     "title": "أنباء عن قصف أميركي إسرائيلي لإيران واستهداف مجتبى خامنئي",
-     "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOVFc5Tkx5aHZnd09GX3BhSWVrMF9QRzdnNEhjMWYyZDZQdFp3UWNqNHVtVGF0aDEwa0FnaE01aktDZjBfVWJLMHFVV3FJRDI0LUdRRUZUVXIwc2VVM0hOOEwyc056bGFFMzVEYklnRzhfUmo4NzJnSW5sLURpTHU2UnNGR1B0dkJUcGxpLUplMGFCdU5xbXZTQTRkYml6SnFIdVZScDQ5aFBqbnZmQU4talI2eFNKUDNmVjRHNEM0YUNLY0NZT0xuZVdub3F5enk0aTFRdjZDZF9KaFduY1U5cVgyb21PdTFyak5MWkJpSGxUYjVWSjluMlh1clV6MDllVm9kQU5JNzVTNkJKVDJOeExyNC04MXVJd0ttdjVJN1ZfZWZQRmRJVWdXNlVEOG1HeTd3SnV5andOR1dNR1N6RmFCYjd3U0ttTWR2QVFOeU5xMmFxNWo2aDR5Q1hrOVE3NGpKT3BhSVN2VWRydzBfWDNza0NmeFNlVC0yZ0FaR21fWFlEOWV6emJnUXFxQVJydjVuNTIzRlIxaVVJRlh6Q1RGTDMyS016YkxDcFZ0aWhfaVRHQkxUUGduWFd3cVVYcVRTZUJOUdIBzANBVV95cUxONTItNGZ0RGhlRGdhczdnQjB6UGppOTZfQWEzYXoxcFIyQ1J5T3lOcjNBTGVsODVDR0thNkhLMjZsSW1VY1VhVmlWZDBDOW1QS3pMeDNhTXd4Wml3TGZaM0xSazc2LVdkQlZHbjFfdnJVN3lCbzJpNEJ6QWRtaEo2R1o3RUIydUh2bjRlM3dPdWprNTRSYXNyMWx2bnl0WXBCb055cmVmdHBsMFlvQWdVX3VFM2VhWHNwUzRvWGFFTjZ4UlpNU1RkSDk1LVN2WDQ3Qi1BM1hWeFRIOTlxTTNLTUpKdThnaXRJQ2hzeEM5d0Z1cEhPNXJzVGg4aW04U1NwMlpZaXZScVowc2d4cTVONTY1QnlCLXdxQ3Y5YzlIcGJZcXdTZFY5RklDRHZZX1RaQjZkUXN0MlZndU5Ta1RmRjc3OGZ4V25UYVVkRDVxRFoyaWloeER4cG1vdlJ5dlRnQVdMWmE5MjE0RG1iejVFYUU2TUJXZ2Nlel8yUnFsRkJIeVhGT3hEQWlOMnp5b3h6RmVOVm9fdjQ4T0g2anpnOUpsVjZxYkhXVzljWm9kRVdoc20xdGhGYXVmbnFMZUpsemgya0huLWlXSmVp?oc=5",
-     "source": "العربية",
-     "time": "2027-01-01T22:38:00.000Z",
-     "seen": "2027-01-01T23:52:16.327Z"
     }
    ]
   },
@@ -3829,7 +3827,5 @@
    "error": "HTTP 503"
   }
  ],
- "marketErrors": [
-  "brent: The operation was aborted due to timeout"
- ]
+ "marketErrors": []
 }
