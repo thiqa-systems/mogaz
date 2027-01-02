@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:43:02.086Z",
+ "updated": "2027-01-02T05:53:01.605Z",
  "minute": [
   "شهدت الأحداث العالمية ضربات عسكرية استهدفت مواقع إيرانية ومطالبة إيران باجتماع طارئ لمجلس الأمن الدولي.",
   "على الصعيد الاقتصادي، سجلت أسعار الدولار استقراراً في البنوك المصرية مع تراجع الجنيه الإسترليني وتغيرات في أسعار الذهب والريال السعودي.",
@@ -10,7 +10,9 @@
   "at": "2027-01-02T05:33:01.538Z",
   "model": "gemini-3.6-flash",
   "key": 2,
-  "impacts": 10
+  "impacts": 10,
+  "error": "gemini-3.8-flash key1: HTTP 429; gemini-3.8-flash key2: HTTP 429; gemini-3.8-flash key3: HTTP 429; gemini-3.8-flash key4: HTTP 429; gemini-3.8-flash key5: HTTP 429; gemini-3.6-flash key1: HTTP 429; gemini-3.6-flash key2: HTTP 429; gemini-3.6-flash key3: HTTP 429; gemini-3.6-flash key4: HTTP 429; gemini-3.6-flash key5: HTTP 429; gemini-2.5-flash key1: HTTP 404",
+  "errorAt": "2027-01-02T05:53:01.605Z"
  },
  "markets": [
   {
@@ -175,9 +177,9 @@
    "unit": "$",
    "group": "global",
    "home": true,
-   "value": 46884,
-   "change": -4.95,
-   "asOf": "2027-01-02T05:43:03.000Z",
+   "value": 46842,
+   "change": -5.03,
+   "asOf": "2027-01-02T05:53:05.000Z",
    "source": "Yahoo Finance"
   }
  ],
@@ -240,9 +242,10 @@
   "source": {
    "ar": "بوابة أسعار السلع – مركز المعلومات ودعم اتخاذ القرار",
    "en": "Commodity Prices Portal – Cabinet IDSC",
-   "url": "https://www.cairo24.com/2557653"
+   "url": "https://www.npa-ar.com/news/business/318171/"
   },
   "sources": [
+   "نبأ العرب",
    "القاهرة 24",
    "نبأ العرب"
   ],
@@ -2936,15 +2939,15 @@
  "autoStatus": {
   "food": {
    "ok": true,
-   "at": "2027-01-02T03:45:05.847Z",
-   "articles": 2,
+   "at": "2027-01-02T05:53:12.019Z",
+   "articles": 3,
    "items": 8,
    "changed": 0
   },
   "indicators": {
    "ok": true,
-   "at": "2027-01-02T03:45:11.676Z",
-   "headlines": 10
+   "at": "2027-01-02T05:53:16.888Z",
+   "headlines": 9
   },
   "aijobs": {
    "ok": true,
@@ -2960,11 +2963,25 @@
    "title": "مصر",
    "items": [
     {
-     "title": "تعليق الرحلات في 4 دول بالشرق الأوسط بعد تجدد الحرب الإيرانية",
-     "url": "https://www.vetogate.com/5803632",
+     "title": "الجامع الأزهر يعقد اليوم ملتقى \"القراءات العشر\" لخدمة علوم القرآن الكريم",
+     "url": "https://www.vetogate.com/5803476",
      "source": "فيتو",
-     "time": "2027-01-02T06:39:34.000Z",
-     "seen": "2027-01-02T05:43:02.086Z"
+     "time": "2027-01-02T06:51:40.000Z",
+     "seen": "2027-01-02T05:53:01.605Z"
+    },
+    {
+     "title": "ارتفاع جديد في أسعار اللحوم اليوم السبت بالأسواق",
+     "url": "https://www.vetogate.com/5803404",
+     "source": "فيتو",
+     "time": "2027-01-02T06:50:32.000Z",
+     "seen": "2027-01-02T05:53:01.605Z"
+    },
+    {
+     "title": "فتح باب التقديم للدراسات العليا بآداب العاصمة، اعرف الموعد والشروط ورابط التسجيل",
+     "url": "https://www.vetogate.com/5803526",
+     "source": "فيتو",
+     "time": "2027-01-02T06:49:04.000Z",
+     "seen": "2027-01-02T05:53:01.605Z"
     },
     {
      "title": "اليوم.. محاكمة مونيكا حنا بتهمة سب وإزعاج زاهي حواس",
@@ -2972,13 +2989,6 @@
      "source": "القاهرة 24",
      "time": "2027-01-02T06:36:58.000Z",
      "seen": "2027-01-02T05:43:02.086Z"
-    },
-    {
-     "title": "رويترز عن مصدر: الجيش الأمريكي ألقى قنبلة GBU-43 المعروفة بـ \"أم القنابل\" على جزيرة فارسي",
-     "url": "https://www.vetogate.com/5803631",
-     "source": "فيتو",
-     "time": "2027-01-02T06:30:25.000Z",
-     "seen": "2027-01-02T05:33:01.538Z"
     },
     {
      "title": "في ذكرى رحيله الـ23.. كمال الشيخ صاحب لقب هيتشكوك مصر وأبرز محطات مشواره الفني",
@@ -2996,11 +3006,11 @@
      "impact": "يهتم به الأفراد الراغبون في متابعة نصائح التغذية والصحة العامة لإدارة مستويات سكر الدم."
     },
     {
-     "title": "اليوم، استئناف موظف سابق على حكم سجنه في تلقي رشاوى ببولاق",
-     "url": "https://www.vetogate.com/5803478",
-     "source": "فيتو",
-     "time": "2027-01-02T06:26:31.000Z",
-     "seen": "2027-01-02T05:33:01.538Z"
+     "title": "الحرس الثوري يعلن تدمير مسيرة إسرائيلية من طراز هرمس 450",
+     "url": "https://www.elbalad.news/7240417",
+     "source": "صدى البلد",
+     "time": "2027-01-02T05:42:50.000Z",
+     "seen": "2027-01-02T05:53:01.605Z"
     },
     {
      "title": "العراق .. الهجوم على عدد من مقار الحشد الشعبي ومصرع وإصابة 20 شخصا",
@@ -3015,13 +3025,6 @@
      "source": "صدى البلد",
      "time": "2027-01-02T05:31:01.000Z",
      "seen": "2027-01-02T05:33:01.538Z"
-    },
-    {
-     "title": "دعاء أول سبت في 2027.. بـ6 كلمات تعيش سنة مليئة بأجمل الأرزاق",
-     "url": "https://www.elbalad.news/7240415",
-     "source": "صدى البلد",
-     "time": "2027-01-02T05:30:00.000Z",
-     "seen": "2027-01-02T05:43:02.086Z"
     },
     {
      "title": "الموظفين بالدولة المنتقلين للعاصمة الجديدة",
@@ -3065,27 +3068,25 @@
    "title": "اقتصاد وأسواق",
    "items": [
     {
+     "title": "سعر الدرهم الإماراتي اليوم السبت في البنوك المصرية.. أين تبيع بأعلى سعر وتشتري بأقل تكلفة؟",
+     "url": "https://news.google.com/rss/articles/CBMirAVBVV95cUxPRTNkOVRWbnpUWi1hOFA0blZPZnVkLW9qeWYzSHBjaXJsWEM2ajN2VWxYTm0yaDNJR1VvVmUwR3RERHVBUW9CcmtoMjRKYmstT1E1NnBDLXhYRUhqN1k4ZnVMVFVyRTgxM3kwaGp0YWVCUHFHc0lIb3NtQnpJZ2F2dkY2TURZT1pyWVRnc1NhRm5VeXlDRTJhSktsT1I5MUUwWUYxM3l3dmV6S2JrOHVGUmtWdmJjaWhucDBINjhGLWV0WlhBcW1SbTk2ZDBlbHBQZGJkNmJ2cFFYRW9BTXdOQW1pNHhwWVBDbmg2UkhwOXJtcU5jYzRGRWhGWWk5aTQ5LUVMMUNvWnZaMkdUcmFmZmlWVTRHY1BvU0lWSHZWb1ZEcXNmS2RHRDM0TEI4MUp0alN4c0dpZXNrTjRNRXlSYWx0UlJvNkZJRm0xMXJBX19Tc2d1Yl9MUGNtcXZ6NkdVSlV0QUo0eC1iTGV5SEFMSEhDM1o0a3pVUHpFSjBjbFFLTlptZS1qeVpPd1V0dkJFRldBWVg2ZzVDTF90VnlHRmRVdXJFX3BWb29kRnRpdUl0eEZvajBKZ3RwaXRTSFlNR0VPODd1V19FOERpb0JOY2pjTnV3bk85Vi11dGs2UGVZTS1qZDFpLTFia1dub3BGakF3Zkt5SlFrTGFXY2QyTlc0dzh1cEphNlpMbFh4SmpPQTFtT3JjcE1oeUFPekVkN052NGE2MnFtUndiMzRXcHRNVmhWZXpsbkE2RHlVa1pnMlAwSmdOUldjVmFnaURMeEhPcC1Yb1BzREY2X1VvQThZSFNHU1NSYTRnOTk4czZZSTN5MFZXRXh0Z29wYjBBdGJmU2p0c043Q0pydUhvMnAzOFR1NjNQWVNzOTMwN3ZneHZBaWNjVmYyYjE?oc=5",
+     "source": "مبتدا",
+     "time": "2027-01-02T05:48:19.000Z",
+     "seen": "2027-01-02T05:53:01.605Z"
+    },
+    {
+     "title": "4 قطاعات ذهب جديدة باستثمارات كندية في مصر.. 69 منطقة تعدين على خريطة الاستثمار و800 ألف أوقية مستهدفة بحلول 2030",
+     "url": "https://news.google.com/rss/articles/CBMiiAZBVV95cUxPcFU3STNZeDNMNDB2Rllrc3VNSU9wMW1YWUFzT2ItSTBJQnRiRDJNUlYzT3BQNWJHbHpIWnFSRURzNm9sU1RSaWR4TzRranoxcTlhZF9rMTZicElTT21EOTdkdm1Ja214bFhkN19tYktLYk51S3pGMnd2S1R6OXNXdGVrN0plaUtIQTFmMGJpc05DN29rWDNFamcxc1dGbUpFVHdkdGs0VjVBMDlpTTVCajN1YXFiVTRhdkY0RkhGOURTZUNrdms3akZwNlNHbFM1dnE5eGRoWGpBYmZGcEhFVnctcmdGQnhDaGdKNTlXaTRHWFcxU0kyYnhIZVctMXN1aDBMSzZrSWJMSDJqdk5UWUprUDl4aGZSY3l2aTRwU2xXazROQ3RJYWFyUGZBTGlXWDk1Uk9GQ0o3NElGVElMaEtOYnk0aWtnTWxXc0tXU2FHekNaNXg1ck9reFo0d3IxZmZCbGdpdXdfZEdlUHB2eHhIbWhkMElYWnNseUpJX05KLXd2RHdYM2QtdkRScjFQek1SdkkxWmZXNXpPY01NRzdWSUllazRKN1ZWNVZPUkFfWURsaFFfYXdqVzdyN2JFcTE0WEJrSkhQX0p5NTJ1Z0FvRl9QODZLQXZGc3VuOVhFRHFTb2hWRkhfeTN6Und2UEgxc1NDNEprLXl5QzlOcnpOdldsWG93X25VdnQxZzJnZXV4ZVVITmxXZFRfcFRFMjFmMmgySVlVakhxT1dDdDQzTUZpM2JxRUM1YkIza0FyTTJrMkRqdHFDS0t4UEYtc3JiLTVHYjVOa19BaVdnSEdJVlZCSjc0WkYya1NUeldCaWVMTk9CZWQ4eTd5OUw5dDhMYURmM216bFFfbER6Y0l6c3ltZnc4b1MtbEpuMjdZdTU1S1JqbjYxSVBMR3NhNWVRUE9PVWJ0VkNIb0kzdkNzNnRsMExlZHBWZE1faTBOZzdWdTJuU2VrZGhSZERPUDZPLTJ4Z0FiYWZpRWxuWlFkbEtLSUZiQVBPRUthOU9JNXZJbk1MUA?oc=5",
+     "source": "مبتدا",
+     "time": "2027-01-02T05:46:44.000Z",
+     "seen": "2027-01-02T05:53:01.605Z"
+    },
+    {
      "title": "الدينار الكويتي يقترب من 173 جنيهًا في البنوك.. أين تحصل على أعلى سعر للبيع وأفضل سعر للشراء؟",
      "url": "https://news.google.com/rss/articles/CBMimwVBVV95cUxOeFFpNVRWWHFKZ0E4WDNLSE1vZC03cVhuajdaUVk5T3VQRTNKdU9DemhaTmpBbi1KWlZscFVNNDJFTl9Ba2VRM0RkSXBFdXU3bFlrNUlNX1VBdjREUEtBN095NjBLWGgtZjF2aG5UX0hpckQzODlrcWhEWUs1YlF4bFhpeDBHV3NTVkpBT2NnTlJ6dGhTZXJ1czhzalZzQXlqR1d1X3FVQjlZTU9ONnRlNDFlbkZPTGQ1ZmJvQlBJbTlvY2xFTFViSGpXNUFTNXZlMkYzSWVUcjQxdGZOWXlIOHhXazF0OHlCR3RDYXRHZzFfOEw5dndNOVJWVUc5RXkzeF9DSXQxcU1Ea0ZsUjA2MFhxZTQ5T0VycWUwVEhhcnk4NnFkeEdhbjUtR3RfeFRMazBYLVF1a2ctOThtU1QwSFlRak4yLTE3X3lOQTBDOVExaC1mOGlpN18zajhaUU5lLUl1ZXpZN2tKV1hueXgxb1pybTg3QUdZNmV0X3Y3SmJpY2JpbzdVMzgwdXpuekpQelJMbW8wY2dhOHZobURJSFc3RnZpMXJ2a1RCNGpSTzFreS1yMFRhOS01Z2R5T1JCUzhYUG1ZbklKUVNlbVJlNUttTnd6N0l5QUJ0UXdsSURaSUp6Wi1XTFJOdV8zWVBRWkd6cFdTdzlJU0lCQ1dmcjNOaV9oQ053LTkwcl9Db3VYMk5jM0U4VFg3cjdXOTZpc3llODlFaVhUTE4yR3FHZnB6UzhBZ1RZTVNlUkFyUW55ZTdzeTgzZVY4VU1hNkkxbkhDTThpbEZ5Nmlyd3c5aWRPQW5qckhHeDcyNGdkbmVsN3Q5V1hVWjdvc3ktbnpaZ1dteEJiX0VqbmU4Mnc5VjhSZmNvRldiLUln?oc=5",
      "source": "مبتدا",
      "time": "2027-01-02T05:40:41.000Z",
      "seen": "2027-01-02T05:43:02.086Z"
-    },
-    {
-     "title": "770 دولارًا خسائر الذهب في عام واحد.. وقرابة 2000 دولار بعيدًا عن القمة",
-     "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxQQ0lmaE1GaVA1bFZfMHB5SGFfbnQ5RThMYTJFMlNBUDAwYXh5dkFZcVk3ZE9EWEdQOW10d0h4eDllRUJzUXdPRXROaDBpRENrUEk2TnFnQVp0MXoxTmhxUjc2ZUJyeFZzVzdmbEZKQ25Cb3JuVDcwX3NrMm9rQ0RURFFkTWpmYWdTaVlSNDJLY3FBOHUxaUI0cklvb0duZHJtWUNEOTFBM2NjNy1fLXVFdkNuUkZuVF9WaGF2UkFNSzc0SGhPWWJiUEU5TUJaVmhlSlpIWHl0VFZ5LWFsVnVNNlVvZWJpOHh2azZkREFCN3lsZDY5elpjQjNNNEVGYmVEaGRjcXZ3Nk10MHZqNFNkRUV0Nm9mVlFoWk5hN1NMc1dGUlVLRXBvQ1M1cjlHRjN3Y0ZlMFUtME0xeDJTeDBsRTAydVpxV2FzSnBoY3NLbXc3ZmFhaVd1WnBYM0pTdlZMWEhoOUw4ZUdLUkNpRDYwd2tRbGZzV29YZ01QUmRkbHdpbFY4M3pVdF8zRTVjbTZ4M0lOVE5lYmFIVVVuaU1mbDZlM0IzRGVId2l2QzBzaGFVT1RyVE9zdDM1cnVuUnJLcjdUV2lsR2RlelN3NjBFUExFQkNBd3JFTUlZLXZCWUVyaFlkbFRaY1NUVQ?oc=5",
-     "source": "مبتدا",
-     "time": "2027-01-02T05:31:11.000Z",
-     "seen": "2027-01-02T05:33:01.538Z",
-     "impact": "يهتم به متابعو أسواق المعادن النفيسة لتقييم حركة وحجم التغيرات في أسعار الذهب العالمية."
-    },
-    {
-     "title": "سعر الريال السعودي اليوم السبت في البنوك.. 14.18 جنيه أعلى سعر للشراء وتحركات جديدة مع بداية 2027",
-     "url": "https://news.google.com/rss/articles/CBMiowVBVV95cUxQZURLaE5XOXUyQ1dLZnJpUlJXNUY4Tl8wQ2lwTmgzZ0xDVWttWnNZSXpjOGNzSlMwSWJiOE9VY3VlVG5EMjFkMTk5bzNueUdUZzExRWo5NDBENUJza2Q2M3lXUWg5OGtBVHQyZWJRQWhCaEVuMTluN2NzQnphQkZ0SWN5TVVqclcySkp3XzVab3RQaGpEdmNqYTBqenM5b1hHckdkZzBGSy1ENE9nMTZHSlNfeDAxM000UlpFZ1BlS3dzc0tlTlZaaHRkdTdiT0tJbm9sMW9sQ2QyQTdCZ243WDhKNzN5MXlBR3BrVmZLcUtacmVIbERWVkNSWnVYOElOcEVwMTF1N040Vm9WRm5jSzhrRTRCUWJkSjRicUJEYThPdDNPR281R2tHdXlEcGxqRzVScWZvaUpkWWg1Z2t5b0pCNTY5QUhCM0p4dGJnRlExMVBVclRMMHMtaWZOUGpwTTlSN01odFFfWWF0TGljM0dGUkE5U0s4OWtqTVlkUkdDWi0wMERfV0Y0WjNFWmg1aVRYc19XMWJTNGhJa0hCQS1DWUdiNW5XdXhCeVp2QXpNRkhfTmJnbEVPRGI0dUNXb24yTlIzNU1wcTVxNWZ3SUQzUVRPMkFoWWhnSFQycXdiems5TW5IYXlMNTZQVGN4eDBlS2x6clo0aXYwVzlxak05RXNNdXg5MS1hTzVlOTFZeE50elpJQkhFQTVHQ1VFZWxXMVdzbDZpQ3RROFVvYVdqbk14N3JFQW03QVVzamxrcnlvcEMtYk0xR2trQndUYVB6eHgwbk5tNk16dEJGN0xqeEFLaW85bmNoOGVHdkpfWmRfQlZBTjNCQk1LMWlMN2hWcThGZEIzWk8yU3ZOY3o2Z3p4YjJWMndDV2tpSEdqZFE?oc=5",
-     "source": "مبتدا",
-     "time": "2027-01-02T05:28:00.000Z",
-     "seen": "2027-01-02T05:33:01.538Z",
-     "impact": "يهُم المسافرين والمتعاملين بالريال السعودي لمعرفة أعلى أسعار الشراء وتكاليف الصرف في البنوك."
     },
     {
      "title": "سعر الدولار اليوم السبت 2 يناير 2027 مقابل الجنيه المصري.. استقرار أسعار العملة بالبنوك",
@@ -3154,7 +3155,7 @@
      "title": "سعر الدولار اليوم السبت 2 يناير في البنوك",
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5qNWVpdEozOEk4dGR1SU5TSHBLQmx4WjIyNTJtQVFrcnVvVS1UVDdTZWNlUlQ3dUFXNW02UlRkTGZHVWJ0aWc?oc=5",
      "source": "القاهرة 24",
-     "time": "2027-01-02T01:21:34.000Z",
+     "time": "2027-01-02T01:22:19.000Z",
      "seen": "2027-01-02T03:23:02.229Z"
     },
     {
@@ -3179,6 +3180,13 @@
    "id": "citizen",
    "title": "خدماتك",
    "items": [
+    {
+     "title": "جهز ورقك واستعد، آخر موعد للتقديم على وحدات \"سكن لكل المصريين 8\"",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xQV80Q3ZiNzZ2azhJWlRBVGFTTnFMRHFqZXNJSDAyQVhGQ3JGMUdTRDZmaXZjUUZEZkU3S0hwN0lLa2VoSHA0?oc=5",
+     "source": "فيتو",
+     "time": "2027-01-02T05:47:00.000Z",
+     "seen": "2027-01-02T05:53:01.605Z"
+    },
     {
      "title": "شقق الإسكان الاجتماعي 2027.. خريطة المدن المستفيدة من الطروحات الجديدة ومواعيد الحجز",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1obDk3dFpmd1BIMDRtak1PSEJpazE2ZGtPNFYtUGJtanJCTHpfUXBXcUJzMlVrRURUb080Si1oTVBJbjRq?oc=5",
@@ -3270,13 +3278,6 @@
      "source": "قناة صدى البلد",
      "time": "2027-01-01T13:10:00.000Z",
      "seen": "2027-01-01T21:22:17.076Z"
-    },
-    {
-     "title": "مصر تواصل خفض واردات الغاز المسال في يناير تحت ضغط ارتفاع الأسعار",
-     "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPb3RUZkp3d0h1RmVIdmR6dGFvTG00SXpBd0ZrUDRDNWF5Y2NJdGhQZGtTb3hNd0FKQ0YtcmxxdHR0RllIYnhWdW52ZUhqNTU2Zlo0dHpLcUlfcnEwNUs3UTVrckFBSEpQNFA3WGg1UHRmN3RsTmZ6Y1hzTHpnd3cteUowOEdXUTQwWmU0NVJUYmVHa09BOUFnVTlFZmMyMDlFVVU5dXRTVFVjeGNBS3FlUUxFZzFPY0tvNndzcjVpeGpVWXlRbkhCZU9jVERxNE11VkpTaUpTQUdHQVI4Sk92TGhHYzVPYWVPTG9uOEI5cHJSNFFEcVdxOHlZMkpkTHdZM2ZJdW9FWVlaLUZZNkh4TV9FaDJxS0FOWi1QQ2JKaWN2czIwWmJqMERWUzdZbGpmT1NSRlo1blQ4TXV3bWotdnZsTjlQTjIwNlowTGhxYmQ4T1M1b09LNGdVSG5hSW1QU2QwSkEtY21pck9lRzVUTEstajRrTTJlcEFQZm5jcC15WG05a3VVSUpkTjR1TnNHSnBVem05Zm02REdHNkhxaHB2R3R3b3AxaTRHdms1VjItNmVHWkt6QnhzdEdqWXFBZzlKWTFNajhrcWR4c0lkeG9RbjNwclN3TVYxN0lJYUc4ajFZUURmN05ENVhnd2NC?oc=5",
-     "source": "الشرق بلومبرغ",
-     "time": "2027-01-01T11:01:40.000Z",
-     "seen": "2027-01-01T12:01:24.409Z"
     }
    ],
    "ai": false
@@ -3289,7 +3290,7 @@
      "title": "عاجل.. وظائف وزارة العمل الجديدة 2027.. 6198 فرصة عمل في 42 شركة بالقطاع الخاص",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1abU9OemtzWFh6RklFQW5SZHZGVGRaRWJ5T2hQSHdZLXpVUHhBT254WnB1Q05UMUlVN19yTU94RzA2MUJa?oc=5",
      "source": "جريدة الدستور",
-     "time": "2027-01-02T04:15:52.000Z",
+     "time": "2027-01-02T05:25:00.000Z",
      "seen": "2027-01-01T22:22:16.704Z"
     },
     {
@@ -3406,19 +3407,19 @@
      "impact": "يهم الأفراد من ذوي الدخل المحدود البحث عن فرص الحصول على وحدات سكنية جديدة."
     },
     {
+     "title": "شقق الإسكان الاجتماعي 2027.. خريطة المدن المستفيدة من الطروحات الجديدة ومواعيد الحجز",
+     "url": "https://www.dostor.org/5832177",
+     "source": "جريدة الدستور",
+     "time": "2027-01-01T21:53:00.000Z",
+     "seen": "2027-01-02T02:33:01.620Z",
+     "impact": "يهُم المواطنين الراغبين في التقديم على شقق الإسكان الاجتماعي للتعرف على خريطة المدن ومواعيد الحجز."
+    },
+    {
      "title": "الحكومة: مواقع التشجير في مدينة سلمان لم تكن مُعدّة للوحدات السكنية",
      "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxOaFYwdHhCM1pqRTNoOXNia0gwb19nZnlxMW50eE9HSERkWms5TFVlaHdPUl9pX3VfcVI3TkYwMWJwZEtsV3U5TGRnZ2NTZGt0akNvU2tqcWJPdVdCbzBPY1lxRVZ2V2pzaXJYVEN2d291UEJab3RybzJZN09sODM0YlA2ekhGbk5JTHZWZjgzNUxCU1RVT0FtWEtTRkV4Q2kwaDJMcWF6SjVKbE8wNDVlT0U0ZjkxVDBXcDZ0UktWSmpTWjBQT01lYm1VTlBnYUgwZ0ZCNEZTRThFcXcwR3R6NXlOX1VpclRNdTdSeTlfbEJCNzdQWkl0NWhVSDVsWUs5WVZVWDRXS2hoX1dSa3BxSkhvN2tVanhGb05iZmVDLVNjWEtjTnFUZWxUQ2JYakt5b1JRQWNrbXIyLW5ySy1Lc2V0dVRqRldJdnVBMHNFQU5Fa0R5bVJDeTJSZ3E2WEJrNWoxMXY5Y1VEUDY1WUVzcml3cXVDdk9OZHl4YW5oUDRsWHBocHEyU1lwTlI1TDR5TFBBTzhXeGVlRi1EcUlPdDNBRldOc2FPQzJoRHdDbFJFMzRHbG1ZZ2dsYXo2ZEF4d3pBUVlCSEhwcmZObHU3Y2NVdVV1MUtjcnRhRnczN1QtX2lIel95ZjVGVmJnWlJ5WDR3c0VmUVJnaTkwWUNyYjk2dXowZmc1Ui1aSWh5d1BQSi1POWd3b2NR0gFUQVVfeXFMTm5GSXp4WnBKXy1uSl9QQi1XTzFZbUhHeGlnY1pwRjJ2Vnpsb21zYlVKNGo5clZkRi0yYUFOdlBPMkJOUUpRejQ5bkpxNVp6S0Q1RFVp?oc=5",
      "source": "صحيفة الوطن",
      "time": "2027-01-01T21:43:39.000Z",
      "seen": "2027-01-01T23:32:16.455Z"
-    },
-    {
-     "title": "شقق الإسكان الاجتماعي 2027.. خريطة المدن المستفيدة من الطروحات الجديدة ومواعيد الحجز",
-     "url": "https://www.dostor.org/5832177",
-     "source": "جريدة الدستور",
-     "time": "2027-01-01T21:43:00.000Z",
-     "seen": "2027-01-02T02:33:01.620Z",
-     "impact": "يهُم المواطنين الراغبين في التقديم على شقق الإسكان الاجتماعي للتعرف على خريطة المدن ومواعيد الحجز."
     },
     {
      "title": "6 قرارات جديدة تدخل حيز التنفيذ في مصر اليوم.. وزير المالية يقرر إزالة تعديات على أراضٍ وعقارات في 3 محافظات وتسليمها للدولة في إطار تطبيق القواعد القانونية المنظمة للتعامل مع الأموال والممتلكات",
@@ -3505,6 +3506,20 @@
    "title": "العالم",
    "items": [
     {
+     "title": "الحرس الثوري يعلن ما استهدفه في الخليج بأول رد بعد الضربات الأمريكية الإسرائيلية",
+     "url": "https://arabic.cnn.com/middle-east/article/2027/01/02/gulf-nations-report-intercepts-as-iran-claims-it-targeted-us-military-assets",
+     "source": "CNN بالعربية",
+     "time": "2027-01-02T05:52:30.000Z",
+     "seen": "2027-01-02T05:53:01.605Z"
+    },
+    {
+     "title": "الحشد الشعبي يعلن مقتل 10 من عناصره في ضربات بالعراق",
+     "url": "https://www.skynewsarabia.com/middle-east/1915201-%D8%A7%D9%84%D8%AD%D8%B4%D8%AF-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%82%D8%AA%D9%84-10-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1%D9%87-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+     "source": "سكاي نيوز عربية",
+     "time": "2027-01-02T05:44:20.000Z",
+     "seen": "2027-01-02T05:53:01.605Z"
+    },
+    {
      "title": "دبي: وفاة شخص وإصابة اثنين إثر سقوط شظايا ناجمة عن عملية اعتراض ناجحة",
      "url": "https://arabic.cnn.com/middle-east/article/2027/01/02/one-person-killed-during-strike-interception-in-dubai-media-office-says",
      "source": "CNN بالعربية",
@@ -3526,13 +3541,6 @@
      "seen": "2027-01-02T05:23:01.551Z"
     },
     {
-     "title": "شاهد.. الجيش الأمريكي ينشر لقطات لضربات استهدفت مواقع عسكرية إيرانية",
-     "url": "https://arabic.cnn.com/middle-east/video/2027/01/02/v208066-centcom-footage-of-us-strike-on-iranian-military-targets",
-     "source": "CNN بالعربية",
-     "time": "2027-01-02T05:14:11.000Z",
-     "seen": "2027-01-02T05:23:01.551Z"
-    },
-    {
      "title": "تجدد الحرب على إيران: ضربة أمريكية بقنبلة شديدة التدمير ومصير المرشد مجتبى خامنئي مجهول",
      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20270102-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A8%D9%82%D9%86%D8%A8%D9%84%D8%A9-%D8%B4%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D9%88%D9%85%D8%B5%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D8%B4%D8%AF-%D9%85%D8%AC%D8%AA%D8%A8%D9%89-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D9%85%D8%AC%D9%87%D9%88%D9%84",
      "source": "فرانس 24",
@@ -3544,13 +3552,6 @@
      "url": "https://www.skynewsarabia.com/middle-east/1915197-%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%82%D8%AA%D9%84-%D9%86%D8%A7%D8%A6%D8%A8-%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%B4%D8%A6%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
      "source": "سكاي نيوز عربية",
      "time": "2027-01-02T05:03:46.000Z",
-     "seen": "2027-01-02T05:13:02.145Z"
-    },
-    {
-     "title": "وفاة شخص وإصابة 2 في دبي من جراء سقوط شظايا",
-     "url": "https://www.skynewsarabia.com/middle-east/1915199-%D9%88%D9%81%D8%A7%D8%A9-%D8%B4%D8%AE%D8%B5-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-2-%D8%AF%D8%A8%D9%8A-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%B3%D9%82%D9%88%D8%B7-%D8%B4%D8%B8%D8%A7%D9%8A%D8%A7",
-     "source": "سكاي نيوز عربية",
-     "time": "2027-01-02T05:01:48.000Z",
      "seen": "2027-01-02T05:13:02.145Z"
     },
     {
